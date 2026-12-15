@@ -1,28 +1,12 @@
 ---
-// Получаем все пропсы, кроме href, чтобы передать их дальше (class, id, target и т.д.)
 const { href, ...props } = Astro.props;
-
-// import.meta.env.BASE_URL автоматически берет значение из astro.config.mjs
-// При локальной разработке (без base) это будет "/", при деплое - "/pf1e-srd-ru3"
 const base = import.meta.env.BASE_URL;
-
-// Не трогаем внешние ссылки, якоря, почту и телефоны
 const isExternal = href.startsWith('http') || href.startsWith('mailto:') || href.startsWith('tel:') || href.startsWith('#');
-
-// Собираем итоговый путь, избегая двойных слешей (//)
-const finalHref = isExternal 
-  ? href 
+const finalHref = isExternal
+  ? href
   : (base + (href.startsWith('/') ? href : '/' + href)).replace(/\/+/g, '/');
 ---
 
 <a href={finalHref} {...props}>
   <slot />
 </a>
-
-<style>
-  /* Сюда можно добавить глобальные стили для всех ссылок, если нужно */
-  :global(a) {
-    text-decoration: none;
-    color: inherit;
-  }
-</style>

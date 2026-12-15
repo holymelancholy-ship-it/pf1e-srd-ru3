@@ -1,7 +1,7 @@
 export const collectionNamesRu: Record<string, string> = {
-  class: 'Классы',
-  feat: 'Черты',
-  spell: 'Заклинания',
+ // class: 'Классы',
+ // feat: 'Черты',
+ // spell: 'Заклинания',
   race: 'Расы',
   item: 'Предметы',
   rules: 'Правила',
