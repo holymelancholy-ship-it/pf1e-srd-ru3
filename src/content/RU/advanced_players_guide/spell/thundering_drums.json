@@ -1,0 +1,48 @@
+{
+  "body": "<p>Вы ударяете землю перед собой, наполняя область перед вами громом грохочущих барабанов. Любое существо в этой области получает <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> пунктов звукового урона за уровень заклинателя (максимум <a href=\"/dice?notation=5d8&roll\" class=\"link\">5d8</a>) и подвержено сотрясению. Успешное испытание Стойкости вдвое уменьшает урон и сводит на нет вероятность быть сбитым с ног.</p>",
+  "school": "разрушение",
+  "saving_throw": "Стойкость частично;",
+  "description": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> урона/1 УЗ и сбит с ног.",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Spells/Thundering Drums",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Бард: 3; Скальд: 3",
+  "descriptor": [
+    "sonic"
+  ],
+  "range": "15 футов",
+  "levels": [
+    {
+      "class": "Бард",
+      "level": 3
+    },
+    {
+      "class": "Скальд",
+      "level": 3
+    }
+  ],
+  "descriptor_text": "sonic",
+  "effects": [
+    {
+      "name": "Область",
+      "text": "конусообразный взрыв"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "мгновенное",
+  "type": "spell",
+  "component_text": "С, Ж",
+  "name": "Громовые Барабаны",
+  "engName": "Thundering Drums",
+  "area": "конусообразный взрыв",
+  "subschool_text": "звук",
+  "translator": "Максим Максименко"
+}

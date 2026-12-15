@@ -1,0 +1,47 @@
+{
+  "body": "<p>Вы окропляете одну стрелу или арбалетный болт естественным ядом, когда стреляете. В дополнение к обычному урону, на каждого, кого ударила эта стрела или болт, действует заклинание <a href=\"https://pathfinder.family/spell/poison\" class=\"link\">яд</a>. Если стрела не была выпущена немедленно, заклинание заканчивается без эффекта.</p>",
+  "school": "некромантия",
+  "saving_throw": "Стойкости отменяет; см. текст;",
+  "description": "Стрела или болт отравляют цель.",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Spells/Venomous Bolt",
+  "spell_resistance": "да",
+  "casting_time": "1 быстрое действие",
+  "level_text": "Охотник: 3; Следопыт: 3",
+  "descriptor": [
+    "poison"
+  ],
+  "range": "0 футов",
+  "levels": [
+    {
+      "class": "Охотник",
+      "level": 3
+    },
+    {
+      "class": "Следопыт",
+      "level": 3
+    }
+  ],
+  "descriptor_text": "poison",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "одна стрела или болт"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "мгновенное",
+  "type": "spell",
+  "component_text": "С, Ж",
+  "name": "Ядовитый Болт",
+  "engName": "Venomous Bolt",
+  "target": "одна стрела или болт",
+  "translator": "Максим Максименко"
+}

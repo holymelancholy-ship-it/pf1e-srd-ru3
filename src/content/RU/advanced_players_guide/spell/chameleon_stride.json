@@ -1,0 +1,49 @@
+{
+  "body": "<p>Вы уходите на задний план, и хотя вы не совсем невидимы, вас трудно точно определить из-за вашего полупрозрачного состояния.\nНаходясь под воздействием этого заклинания, вы получаете бонус +4 к проверкам <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> и имеете сокрытие от существ, находящихся на расстоянии более 5 футов (у шансов 20% шанс промаха).</p>",
+  "school": "иллюзия",
+  "description": "Дает бонус +4 к проверкам <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>.",
+  "url": "pfsrd://Advanced Players Guide/Spells/Chameleon Stride",
+  "casting_time": "1 основное действие",
+  "level_text": "Охотник: 2; Следопыт: 2",
+  "source": "Advanced Player's Guide",
+  "range": "на себя",
+  "levels": [
+    {
+      "class": "Охотник",
+      "level": 2
+    },
+    {
+      "class": "Следопыт",
+      "level": 2
+    }
+  ],
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "вы сами"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    },
+    {
+      "type": "DF"
+    }
+  ],
+  "duration": "1 мин./1 УЗ",
+  "subschool_text": "морок",
+  "subschool": [
+    "glamer"
+  ],
+  "type": "spell",
+  "component_text": "С, Ж, СФ",
+  "name": "Шаг Хамелеона",
+  "engName": "Chameleon Stride",
+  "spell_resistance": "нет",
+  "target": "вы сами",
+  "translator": "Максим Максименко"
+}

@@ -1,0 +1,44 @@
+{
+  "body": "<p>Вы используете жизненный канал, чтобы делиться пунктами здоровья со своим <a href=\"/bestiary/eidolon\" class=\"link\">эйдолоном</a>. Пока это заклинание активно, вы можете потратить быстрое действие на передачу <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов здоровья между вами и вашим <a href=\"/bestiary/eidolon\" class=\"link\">эйдолоном</a>, либо получая урон себе и исцеляя своего эйдолона, либо вылечивая себя и повреждая своего эйдолона. Если ваш эйдолон отойдет от вас на 50 футов, заклинание заканчивается.</p>",
+  "school": "воплощение",
+  "description": "Вы привязаны к своему <a href=\"/bestiary/eidolon\" class=\"link\">эйдолону</a> еще крепче, чем обычно, и можете поделиться с ним <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктами здоровья, используя свои жизненные связи.",
+  "as_spell_id": 58,
+  "url": "pfsrd://Ultimate Combat/Spells/Life Conduit/Improved",
+  "casting_time": "1 основное действие",
+  "level_text": "Нескованный призыватель: 3; Призыватель: 3",
+  "source": "Ultimate Combat",
+  "range": "на себя",
+  "levels": [
+    {
+      "class": "Нескованный призыватель",
+      "level": 3
+    },
+    {
+      "class": "Призыватель",
+      "level": 3
+    }
+  ],
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "вы сами"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "1 раунд/1 УЗ",
+  "subschool_text": "исцеление",
+  "type": "spell",
+  "component_text": "С, Ж",
+  "name": "Жизненный Канал, Улучшенный",
+  "engName": "Life Conduit, Improved",
+  "spell_resistance": "нет",
+  "target": "вы сами",
+  "translator": "Максим Максименко"
+}

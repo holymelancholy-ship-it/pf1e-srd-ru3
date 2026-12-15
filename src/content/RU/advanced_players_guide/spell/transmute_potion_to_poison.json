@@ -1,0 +1,102 @@
+{
+  "body": "<p>Этот экстракт делает вас бледным и болезненным в течение 1 раунда. В течение этого времени, если вы употребляете зелье, оно не действует. Вместо этого ваш рот наполняется мерзким ядом, который вы можете плюнуть на оружие в качестве свободного действия. Если вы не выплевываете яд за 1 раунд, он действует на вас. Эффект яда зависит от уровня заклинания, содержащегося в потребляемом зелье (см. ниже). Если яд не используется в течение 1 минуты за уровень заклинателя, он становится инертным. Таким образом, вы можете создать только одну дозу яда за одно наложение этого заклинания.\n<span class=\"textHeader\">Зелье в яд 0 уровня:</span> Тип яда: ранение; Испытание: Стойкости СЛ 10; Частота: 1/раунд в течение 2 раундов; Эффект: 1 пункт урона Ловк; Лечение: 1 успешное испытание.\n<span class=\"textHeader\">Зелье в яд 1 уровня:</span> Тип яда: ранение; Испытание: Стойкости СЛ 11; Частота: 1/раунд в течение 4 раундов; Эффект: 1d2 пункта урона Ловк; Лечение: 1 успешное испытание.\n<span class=\"textHeader\">Зелье в яд 2 уровня:</span> Тип яда: ранение; Испытание: Стойкости СЛ 13; Частота: 1/раунд в течение 6 раундов; Эффект: 1d4 пункта урона Сил; Лечение: 1 успешное испытание.\n<span class=\"textHeader\">Зелье в яд 3 уровня:</span> Тип яда: ранение; Испытание: Стойкости СЛ 14; Частота: 1/раунд в течение 6 раундов; Эффект: 1d4 пункта урона Вын; Лечение: 2 успешных испытания подряд.</p>",
+  "school": "превращение",
+  "description": "Вы выплевываете яд на оружие после питья зелья.",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Spells/Transmute Potion To Poison",
+  "type": "spell",
+  "casting_time": "1 основное действие",
+  "level_text": "Алхимик: 2; Следователь: 2",
+  "descriptor": [
+    "poison"
+  ],
+  "range": "на себя",
+  "levels": [
+    {
+      "class": "Алхимик",
+      "level": 2
+    },
+    {
+      "class": "Следователь",
+      "level": 2
+    }
+  ],
+  "descriptor_text": "poison",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "вы сами"
+    }
+  ],
+  "components": [
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "1 раунд, затем 1 минута/уровень; см. текст",
+  "sections": [
+    {
+      "body": "<p>The following poisons are created through the <i>transmute potion to poison</i> spell. The power of the poison depends on the level of the spell contained in the transmuted potion.</p>",
+      "name": "Transmuted Poisons",
+      "url": "pfsrd://Advanced Players Guide/Spells/Transmute Potion To Poison/Transmuted Poisons",
+      "type": "section",
+      "source": "Advanced Player's Guide",
+      "sections": [
+        {
+          "name": "0-Level Potion Poison",
+          "source": "Advanced Player's Guide",
+          "url": "pfsrd://Advanced Players Guide/Spells/Transmute Potion To Poison/Transmuted Poisons/0-Level Potion Poison",
+          "contracted": "injury",
+          "effect": "1 Dex damage",
+          "subtype": "poison",
+          "cure": "1 save",
+          "frequency": "1/round for 2 rounds",
+          "save": "Fortitude DC 10",
+          "type": "affliction"
+        },
+        {
+          "name": "1st-Level Potion Poison",
+          "source": "Advanced Player's Guide",
+          "url": "pfsrd://Advanced Players Guide/Spells/Transmute Potion To Poison/Transmuted Poisons/1st-Level Potion Poison",
+          "contracted": "injury",
+          "effect": "1d2 Dex damage",
+          "subtype": "poison",
+          "cure": "1 save",
+          "frequency": "1/round for 4 rounds",
+          "save": "Fortitude DC 11",
+          "type": "affliction"
+        },
+        {
+          "name": "2nd-Level Potion Poison",
+          "source": "Advanced Player's Guide",
+          "url": "pfsrd://Advanced Players Guide/Spells/Transmute Potion To Poison/Transmuted Poisons/2nd-Level Potion Poison",
+          "contracted": "injury",
+          "effect": "1d4 Str damage",
+          "subtype": "poison",
+          "cure": "1 save",
+          "frequency": "1/round for 6 rounds",
+          "save": "Fortitude DC 13",
+          "type": "affliction"
+        },
+        {
+          "name": "3rd-Level Potion Poison",
+          "source": "Advanced Player's Guide",
+          "url": "pfsrd://Advanced Players Guide/Spells/Transmute Potion To Poison/Transmuted Poisons/3rd-Level Potion Poison",
+          "contracted": "injury",
+          "effect": "1d4 Con damage",
+          "subtype": "poison",
+          "cure": "2 consecutive saves",
+          "frequency": "1/round for 6 rounds",
+          "save": "Fortitude DC 14",
+          "type": "affliction"
+        }
+      ]
+    }
+  ],
+  "component_text": "Ж",
+  "name": "Превращение зелья в яд",
+  "engName": "Transmute Potion To Poison",
+  "spell_resistance": "нет",
+  "target": "вы сами",
+  "translator": null
+}

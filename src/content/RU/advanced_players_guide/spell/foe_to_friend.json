@@ -1,0 +1,59 @@
+{
+  "body": "<p>Используйте это заклинание, когда враг собирается атаковать союзника. Вместо этого существо проводит атаку против действующей цели по вашему выбору или атака отменяется.\nКроме того, цель считается союзником для определения фланкирования на 1 раунд.</p>",
+  "school": "очарование",
+  "saving_throw": "Воли отменяет",
+  "description": "Перенаправить атаку вражеского существа.",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Spells/Foe To Friend",
+  "spell_resistance": "да",
+  "casting_time": "1 прерывающее действие",
+  "level_text": "Бард: 5; Гипнотизёр: 5; Скальд: 5; Экстрасенс: 7",
+  "descriptor": [
+    "mind-affecting"
+  ],
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "levels": [
+    {
+      "class": "Бард",
+      "level": 5
+    },
+    {
+      "class": "Гипнотизёр",
+      "level": 5
+    },
+    {
+      "class": "Скальд",
+      "level": 5
+    },
+    {
+      "class": "Экстрасенс",
+      "level": 7
+    }
+  ],
+  "descriptor_text": "mind-affecting",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "одно живое существо"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "1 раунд",
+  "subschool_text": "принуждение,разум",
+  "subschool": [
+    "compulsion"
+  ],
+  "type": "spell",
+  "component_text": "С, Ж",
+  "name": "Дружелюбный Враг",
+  "engName": "Foe To Friend",
+  "target": "одно живое существо",
+  "translator": "Максим Максименко"
+}

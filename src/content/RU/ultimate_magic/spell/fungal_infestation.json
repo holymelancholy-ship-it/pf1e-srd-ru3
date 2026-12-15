@@ -1,0 +1,48 @@
+{
+  "body": "<p>Вы покрываете цель некротическим грибком, который делает ее кожу мягкой и хрупкой. Бородавки, стригущий лишай и другие отвратительные грибковые отростки прорастают из его кожи. Цель получает <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> пунктов урона <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>. Любая физическая атака против цели автоматически добавляет <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона с кровотечением.</p>",
+  "school": "некромантия",
+  "saving_throw": "Стойкости отменяет",
+  "description": "Цель получает кровотечение от атак.",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Spells/Fungal Infestation",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Друид: 3; Охотник: 3",
+  "descriptor": [
+    "disease"
+  ],
+  "range": "касание",
+  "levels": [
+    {
+      "class": "Друид",
+      "level": 3
+    },
+    {
+      "class": "Охотник",
+      "level": 3
+    }
+  ],
+  "descriptor_text": "disease",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "существо (которого коснулись)"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> дней",
+  "type": "spell",
+  "component_text": "С, Ж",
+  "name": "Грибковое Заражение",
+  "engName": "Fungal Infestation",
+  "target": "существо (которого коснулись)",
+  "subschool_text": "болезнь",
+  "translator": "Максим Максименко"
+}

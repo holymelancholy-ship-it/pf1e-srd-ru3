@@ -1,0 +1,109 @@
+{
+  "body": "<p>Душа цели прочно привязана к ее телу, предотвращая смерть от урона ПЗ. Независимо от того, насколько низкими становятся ПЗ цели, она остается живой (хотя и не обязательно в сознании).\nЭто заклинание не предотвращает смерть от других источников, кроме урона ПЗ, таких как урон или вытягивание <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>, смертельные эффекты или вытягивание жизни. Заклинания, исцеляющие ПЗ, воздействуют на существо обычным образом.\n<dfn>Мифическое:</dfn> если вы используете одно использование мифической силы при накладывании заклинания, вы становитесь якорем для вашей души и душ ваших соратников. Радиус действия увеличивается до 30 футов, и вместо воздействия на одно существо он воздействует на всех союзников в пределах эманация радиусом 30 футов, с центром на вас.\n<dfn>Расширенное (8):</dfn> Если вы израсходуете три использования мифической силы, дальность увеличится до 1 мили, а площадь - до эманации радиусом 1 миля, с центром на вас.</p>",
+  "school": "некромантия",
+  "saving_throw": "Стойкости отменяет (безвредно)",
+  "description": "Предотвратите смерть существа от урона ПЗ.",
+  "url": "pfsrd://Mythic Adventures/Spells/Deathless",
+  "type": "spell",
+  "spell_resistance": "нет",
+  "casting_time": "1 основное действие",
+  "level_text": "Алхимик: 4; Арканист: 4; Ведьма: 4; Волшебник: 4; Жрец: 4; Жрец Войны: 4; Инквизитор: 4; Медиум: 4; Омдура: 4; Оракул: 4; Охотник на вампиров: 4; Следователь: 4; Чародей: 4; Экстрасенс: 4",
+  "source": "Mythic Adventures",
+  "range": "касание",
+  "levels": [
+    {
+      "class": "Алхимик",
+      "level": 4
+    },
+    {
+      "class": "Арканист",
+      "level": 4
+    },
+    {
+      "class": "Ведьма",
+      "level": 4
+    },
+    {
+      "class": "Волшебник",
+      "level": 4
+    },
+    {
+      "class": "Жрец",
+      "level": 4
+    },
+    {
+      "class": "Жрец Войны",
+      "level": 4
+    },
+    {
+      "class": "Инквизитор",
+      "level": 4
+    },
+    {
+      "class": "Медиум",
+      "level": 4
+    },
+    {
+      "class": "Омдура",
+      "level": 4
+    },
+    {
+      "class": "Оракул",
+      "level": 4
+    },
+    {
+      "class": "Охотник на вампиров",
+      "level": 4
+    },
+    {
+      "class": "Следователь",
+      "level": 4
+    },
+    {
+      "class": "Чародей",
+      "level": 4
+    },
+    {
+      "class": "Экстрасенс",
+      "level": 4
+    }
+  ],
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "живое существо (которого коснулись)"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "1 раунд/УЗ",
+  "sections": [
+    {
+      "body": "<p>If you expend one use of mythic power when you cast the spell, you become an anchor for the souls of you and your cohorts. The range increases to 30 feet, and instead of affecting one creature, it affects all allies within a 30-foot-radius emanation centered on you.</p>",
+      "name": "Deathless",
+      "url": "pfsrd://Mythic Adventures/Spells/Deathless/Deathless",
+      "type": "mythic_spell",
+      "source": "Mythic Adventures",
+      "spell_source": "deathless",
+      "sections": [
+        {
+          "body": "<p>If you expend three uses of mythic power, the range increases to 1 mile, and the area to a 1-mile-radius emanation centered on you.</p>",
+          "source": "Mythic Adventures",
+          "type": "section",
+          "name": "Augmented (8th)"
+        }
+      ]
+    }
+  ],
+  "component_text": "С, Ж",
+  "name": "Бессмертие",
+  "engName": "Deathless",
+  "target": "живое существо (которого коснулись)",
+  "translator": null
+}

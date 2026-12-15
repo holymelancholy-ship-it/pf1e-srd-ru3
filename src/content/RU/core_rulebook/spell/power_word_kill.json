@@ -1,0 +1,61 @@
+{
+  "body": "<p>Вы произносите слово силы, которое мгновенно убивает одно существо по вашему выбору, даже если оно не может вас слышать. Если у существа в данный момент 101 ПЗ или больше, то заклинание на него не действует.</p>",
+  "school": "очарование",
+  "saving_throw": "нет",
+  "description": "Убивает существо со 100 или менее ПЗ.",
+  "source": "Core Rulebook",
+  "url": "pfsrd://Core Rulebook/Spells/Power Word Kill",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Арканист: 9; Ведьма: 9; Волшебник: 9; Чародей: 9; Экстрасенс: 9",
+  "descriptor": [
+    "death",
+    "mind-affecting"
+  ],
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "levels": [
+    {
+      "class": "Арканист",
+      "level": 9
+    },
+    {
+      "class": "Ведьма",
+      "level": 9
+    },
+    {
+      "class": "Волшебник",
+      "level": 9
+    },
+    {
+      "class": "Чародей",
+      "level": 9
+    },
+    {
+      "class": "Экстрасенс",
+      "level": 9
+    }
+  ],
+  "descriptor_text": "death, mind-affecting",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "одно живое существо со 100 ПЗ или меньше"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    }
+  ],
+  "duration": "мгновенное",
+  "subschool_text": "принуждение,смерть,разум",
+  "subschool": [
+    "compulsion"
+  ],
+  "type": "spell",
+  "component_text": "С",
+  "name": "Слово силы: смерть",
+  "engName": "Power Word Kill",
+  "target": "одно живое существо со 100 ПЗ или меньше",
+  "translator": null
+}

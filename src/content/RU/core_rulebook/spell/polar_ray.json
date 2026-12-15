@@ -1,0 +1,56 @@
+{
+  "body": "<p>С вашей руки срывается бело-голубой ледяной луч. Вам нужно попасть в цель дистанционной атакой касанием; луч наносит 1d6 урона от холода за единицу УЗ (максимум 25d6) и вызывает постоянную потерю 1d4 пунктов Ловкости.</p>",
+  "school": "разрушение",
+  "saving_throw": "нет",
+  "description": "Дистанционная атака касанием, наносит 1d6/У3 урона от холода и обеспечивает потерю 1d4 пунктов Ловкости.",
+  "source": "Core Rulebook",
+  "url": "pfsrd://Core Rulebook/Spells/Polar Ray",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Арканист: 8; Волшебник: 8; Чародей: 8",
+  "descriptor": [
+    "cold"
+  ],
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "levels": [
+    {
+      "class": "Арканист",
+      "level": 8
+    },
+    {
+      "class": "Волшебник",
+      "level": 8
+    },
+    {
+      "class": "Чародей",
+      "level": 8
+    }
+  ],
+  "descriptor_text": "cold",
+  "effects": [
+    {
+      "name": "Эффект",
+      "text": "луч"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    },
+    {
+      "text": "a white ceramic cone or prism",
+      "type": "F"
+    }
+  ],
+  "duration": "мгновенное",
+  "type": "spell",
+  "component_text": "С, Ж, Ф (белый керамический конус или призма)",
+  "name": "Морозный луч",
+  "engName": "Polar Ray",
+  "effect": "луч",
+  "subschool_text": "холод",
+  "translator": null
+}

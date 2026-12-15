@@ -1,0 +1,56 @@
+{
+  "body": "<p>Вы наполняете свой доспех святой аурой. Он получает +1 бонус (улучшение)/4 УЗ (максимум +5 на 20-м уровне). При использовании способности приговор или сокрушение вы получаете СУ 5/зло.\nОбычная одежда считается броней, которая не дает бонуса КБ для цели этого заклинания.</p>",
+  "school": "преграждение",
+  "saving_throw": "Воли отменяет (безвредно, предмет)",
+  "description": "+1 КБ/4 УЗ (максимум +5).",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Spells/Sanctify Armor",
+  "spell_resistance": "нет",
+  "casting_time": "1 основное действие",
+  "level_text": "Инквизитор: 4; Омдура: 4; Охотник на вампиров: 4; Паладин: 3",
+  "descriptor": [
+    "good"
+  ],
+  "range": "касание",
+  "levels": [
+    {
+      "class": "Инквизитор",
+      "level": 4
+    },
+    {
+      "class": "Омдура",
+      "level": 4
+    },
+    {
+      "class": "Охотник на вампиров",
+      "level": 4
+    },
+    {
+      "class": "Паладин",
+      "level": 3
+    }
+  ],
+  "descriptor_text": "good",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "доспех (которого коснулись)"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "1 мин./1 УЗ",
+  "type": "spell",
+  "component_text": "С, Ж",
+  "name": "Освящение доспеха",
+  "engName": "Sanctify Armor",
+  "target": "доспех (которого коснулись)",
+  "subschool_text": "добро",
+  "translator": null
+}

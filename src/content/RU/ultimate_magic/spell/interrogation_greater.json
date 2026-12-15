@@ -1,0 +1,58 @@
+{
+  "body": "<p>Вы подвергаете сомнению слова цели, и спрашиваете под угрозой магической боли. Вы можете задать один вопрос на уровень заклинателя. Цель может либо ответить на вопрос, либо получить <a href=\"/dice?notation=1d48roll\" class=\"link\">1d4</a> пунктов урона плюс ваш бонус <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>. Цель не обязана отвечать правдиво, но угроза боли дает ей -4 штраф на проверки <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, чтобы убедить вас, если цель лжет.</p>",
+  "school": "некромантия",
+  "saving_throw": "Стойкости отменяет",
+  "name": "Допрос, Высший",
+  "as_spell_id": 105,
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Spells/Interrogation/Greater",
+  "spell_resistance": "да",
+  "casting_time": "1 раунд",
+  "level_text": "Инквизитор: 4; Омдура: 4; Охотник на вампиров: 4; Экстрасенс: 4",
+  "descriptor": [
+    "evil",
+    "pain"
+  ],
+  "range": "касание",
+  "levels": [
+    {
+      "class": "Инквизитор",
+      "level": 4
+    },
+    {
+      "class": "Омдура",
+      "level": 4
+    },
+    {
+      "class": "Охотник на вампиров",
+      "level": 4
+    },
+    {
+      "class": "Экстрасенс",
+      "level": 4
+    }
+  ],
+  "descriptor_text": "evil, pain",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "живое существо (которого коснулись)"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "1 мин./1 УЗ",
+  "type": "spell",
+  "component_text": "С, Ж",
+  "engName": "Interrogation, Greater",
+  "description": "Цель отвечает на большее количество вопросов или страдает от большей боли.",
+  "target": "живое существо (которого коснулись)",
+  "subschool_text": "зло,боль",
+  "translator": "Максим Максименко"
+}

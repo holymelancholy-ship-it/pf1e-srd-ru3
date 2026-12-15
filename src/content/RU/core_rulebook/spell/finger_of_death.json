@@ -1,0 +1,60 @@
+{
+  "body": "<p>Это заклинание мгновенно наносит 10 урона за единицу вашего УЗ. Если жертва успешно проходит испытание Стойкости, то вместо этого получает только 3d6 урона +1 за единицу УЗ. Это означает, что жертва может умереть от полученных ранений, даже если пройдет испытание.</p>",
+  "school": "некромантия",
+  "saving_throw": "Стойкости ослабляет",
+  "description": "Наносит 10 урона/У3.",
+  "source": "Core Rulebook",
+  "url": "pfsrd://Core Rulebook/Spells/Finger Of Death",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Арканист: 7; Волшебник: 7; Друид: 8; Чародей: 7; Экстрасенс: 7",
+  "descriptor": [
+    "death"
+  ],
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "levels": [
+    {
+      "class": "Арканист",
+      "level": 7
+    },
+    {
+      "class": "Волшебник",
+      "level": 7
+    },
+    {
+      "class": "Друид",
+      "level": 8
+    },
+    {
+      "class": "Чародей",
+      "level": 7
+    },
+    {
+      "class": "Экстрасенс",
+      "level": 7
+    }
+  ],
+  "descriptor_text": "death",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "существо"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "мгновенное",
+  "type": "spell",
+  "component_text": "С, Ж",
+  "name": "Палец смерти",
+  "engName": "Finger Of Death",
+  "target": "существо",
+  "subschool_text": "смерть",
+  "translator": null
+}

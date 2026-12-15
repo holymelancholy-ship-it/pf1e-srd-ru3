@@ -1,0 +1,94 @@
+{
+  "body": "<p>Каждый раунд вы грозно смотрите на одно живое существо, поражая его темной магией. Эффекты зависят от количества КЗ этого существа.\n<div class=\"tableBlock\">\n\t<table class=\"commonTable\">\n\t\t<thead>\n\t\t\t<tr>\n\t\t\t\t<td>КЗ</td>\n\t\t\t\t<td>Эффект</td>\n\t\t\t</tr>\n\t\t</thead>\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td>10 и больше</td>\n\t\t\t\t<td>Дезориентация</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>5-9</td>\n\t\t\t\t<td>Паника, дезориентация</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>4 и меньше</td>\n\t\t\t\t<td>Кома, паника, дезориентация</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t</table>\n</div>\nВсе эффекты складываются и вступают в силу одновременно.\n<span class=\"textSubheader\">Дезориентация</span>: Существо ощущает внезапную боль, его лихорадит. Оно остается в таком состоянии 10 минут за УЗ. Это состояние нельзя снять исцелением от болезней или излечением, но снятие проклятия его устраняет.\n<span class=\"textSubheader\">Паника</span>: Существо впадает в панику на 1d4 раунда. Даже когда паника кончается, оно остается потрясенным на 10 минут за единицу вашего УЗ, и если за это время оно снова окажется у вас на линии зрения, то снова автоматически впадет в панику. Это эффект ужаса.\n<span class=\"textSubheader\">Кома</span>: Существо впадает в кому на 10 минут за УЗ. В это время его никак нельзя разбудить, не рассеяв предварительно это заклинание. Данное состояние не является сном, и эльфы восприимчивы к нему так же, как все остальные.\nКаждый раунд после первого вы можете совершить быстрое действие, чтобы взглянуть на нового противника.</p>",
+  "school": "некромантия",
+  "saving_throw": "Стойкости отменяет",
+  "description": "Заставляет цель паниковать, дезориентирует или вводит в кому.",
+  "source": "Core Rulebook",
+  "url": "pfsrd://Core Rulebook/Spells/Eyebite",
+  "type": "spell",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Алхимик: 6; Арканист: 6; Бард: 6; Ведьма: 6; Волшебник: 6; Гипнотизёр: 6; Скальд: 6; Следователь: 6; Спиритуалист: 6; Чародей: 6",
+  "descriptor": [
+    "emotion",
+    "pain"
+  ],
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "levels": [
+    {
+      "class": "Алхимик",
+      "level": 6
+    },
+    {
+      "class": "Арканист",
+      "level": 6
+    },
+    {
+      "class": "Бард",
+      "level": 6
+    },
+    {
+      "class": "Ведьма",
+      "level": 6
+    },
+    {
+      "class": "Волшебник",
+      "level": 6
+    },
+    {
+      "class": "Гипнотизёр",
+      "level": 6
+    },
+    {
+      "class": "Скальд",
+      "level": 6
+    },
+    {
+      "class": "Следователь",
+      "level": 6
+    },
+    {
+      "class": "Спиритуалист",
+      "level": 6
+    },
+    {
+      "class": "Чародей",
+      "level": 6
+    }
+  ],
+  "descriptor_text": "emotion, pain",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "одно живое существо"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "1 раунд/1 УЗ",
+  "sections": [
+    {
+      "body": "<table><thead><tr><th>HD</th><th>Effect</th></tr></thead><tbody><tr class=\"odd\"><td>10 or more</td><td>Sickened</td></tr><tr class=\"even\"><td>5&ndash;9</td><td>Panicked, sickened</td></tr><tr class=\"odd\"><td>4 or less</td><td>Comatose, panicked, sickened</td></tr></tbody></table>",
+      "url": "pfsrd://Core Rulebook/Spells/Eyebite/HD",
+      "type": "table",
+      "name": "HD",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>The effects are cumulative and concurrent.</p><p><i>Sickened</i>: Sudden pain and fever sweeps over the subject's body. A creature affected by this spell remains sickened for 10 minutes per caster level. The effects cannot be negated by a <i>remove disease</i> or <i>heal</i> spell, but a <i>remove curse</i> is effective.</p><p><i>Panicked</i>: The subject becomes panicked for 1d4 rounds. Even after the panic ends, the creature remains shaken for 10 minutes per caster level, and it automatically becomes panicked again if it comes within sight of you during that time. This is a fear effect.</p><p><i>Comatose</i>: The subject falls into a catatonic coma for 10 minutes per caster level. During this time, it cannot be awakened by any means short of dispelling the effect. This is not a <i>sleep</i> effect, and thus elves are not immune to it.</p><p>You must spend a swift action each round after the first to target a foe.</p>",
+      "source": "Core Rulebook",
+      "type": "section"
+    }
+  ],
+  "component_text": "С, Ж",
+  "name": "Грозные очи",
+  "engName": "Eyebite",
+  "target": "одно живое существо",
+  "translator": null
+}

@@ -1,0 +1,31 @@
+---
+interface Props {
+  sections?: any[];
+  level?: number;
+}
+
+const { sections = [], level = 2 } = Astro.props;
+
+// Хелпер: берёт русский перевод (если он не пустой), иначе — английский оригинал
+const pickText = (item: any, field: string) => {
+  const ruVal = item?.[`${field}_ru`];
+  if (typeof ruVal === 'string' && ruVal.trim() !== '') return ruVal;
+  return item?.[field] || '';
+};
+---
+
+{Array.isArray(sections) && sections.map((sec) => {
+  const title = pickText(sec, 'name');
+  const text = pickText(sec, 'text') || pickText(sec, 'body') || pickText(sec, 'description');
+  const HeadingTag = `h${Math.min(level, 6)}` as any;
+
+  return (
+    <section class="psrd-section">
+      {title && <HeadingTag>{title}</HeadingTag>}
+      {text && <div set:html={text} />}
+      {Array.isArray(sec.sections) && sec.sections.length > 0 && (
+        <Astro.self sections={sec.sections} level={level + 1} />
+      )}
+    </section>
+  );
+})}

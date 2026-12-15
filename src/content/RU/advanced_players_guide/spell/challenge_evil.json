@@ -1,0 +1,47 @@
+{
+  "body": "<p>Вы бросаете вызов злому существу, чтобы то вступило в бой или было наказано. Вы получаете +2 сакральный бонус на все атаки ближнего боя против субъекта заклинания. В конце своего хода, если цель не сделала хотя бы одной атаки против вас, она становится \nДезориентированной. Если вы отойдете от цели, заклинание заканчивается.</p>",
+  "school": "очарование",
+  "saving_throw": "Воли отменяет",
+  "description": "Существо дезориентировано, если оно отказывается бороться с вами.",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Spells/Challenge Evil",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Паладин: 1",
+  "descriptor": [
+    "mind-affecting"
+  ],
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "levels": [
+    {
+      "class": "Паладин",
+      "level": 1
+    }
+  ],
+  "descriptor_text": "mind-affecting",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "одно злое существо"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "DF"
+    }
+  ],
+  "duration": "1 мин./1 УЗ (П)",
+  "subschool_text": "принуждение,разум",
+  "subschool": [
+    "compulsion"
+  ],
+  "type": "spell",
+  "component_text": "С, СФ",
+  "name": "Принуждение Зла",
+  "engName": "Challenge Evil",
+  "target": "одно злое существо",
+  "translator": "Максим Максименко"
+}

@@ -1,0 +1,109 @@
+{
+  "body": "<p>Это заклинание позволяет призвать <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> Маленьких или более мелких животных, таких как <a href=\"/bestiary/beast/bat\" class=\"link\">летучие мыши</a>, <a href=\"/bestiary/beast/lizard\" class=\"link\">ящерицы</a>, <a href=\"/bestiary/beast/monkey\" class=\"link\">обезьяны</a>, <a href=\"/bestiary/beast/rat\" class=\"link\">крысы</a>, <a href=\"/bestiary/beast/raven\" class=\"link\">вороны</a>, <a href=\"/bestiary/beast/toad\" class=\"link\">жабы</a> или <a href=\"/bestiary/beast/weasel\" class=\"link\">ласки</a>. Все призванные животные должны быть однотипными существами. Они появляются там, где вы укажете, и немедленно начинают действовать в ваш ход: нападают на ваших противников как умеют.\nЕсли вы способны с ними общаться, то можете приказать не драться, драться с определенным противником или производить иные действия. При каждом сотворении заклинания вы сами выбираете, кого из списка призывать.\nПризванное существо не может призывать других, а также пользоваться средствами для телепортации или путешествия между планами. Нельзя призвать существо в среду, где оно нежизнеспособно.\nПризванные существа не могут использовать заклинания и псевдозаклинания, воспроизводящие чары с дорогими реагентами (например, <a href=\"/spell/wish\" class=\"link\">желание</a>).\nСущества призываются либо с шаблоном <a href=\"/bestiary/appendix/simpleTemplates?menu=celestial\" class=\"link\">«небожитель»</a> (если вы добрый), либо <a href=\"/bestiary/appendix/simpleTemplates?menu=fiendish\" class=\"link\">«бестия»</a> (если вы злой).\nЕсли вы нейтральны, то можете выбрать, какой из шаблонов применять. Существа всегда имеют такое же мировоззрение, как вы. Заклинание при этом получает соответствующие вашему мировоззрению дескрипторы.</p>",
+  "school": "воплощение",
+  "saving_throw": "нет",
+  "description": "Вызов <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> крошечных животных.",
+  "as_spell_id": 557,
+  "url": "pfsrd://Ultimate Magic/Spells/Summon Minor Monster",
+  "spell_resistance": "нет",
+  "casting_time": "1 раунд",
+  "level_text": "Антипаладин: 1; Арканист: 1; Бард: 1; Ведьма: 1; Волшебник: 1; Жрец: 1; Жрец Войны: 1; Медиум: 1; Нескованный призыватель: 1; Омдура: 1; Оракул: 1; Призыватель: 1; Скальд: 1; Чародей: 1; Экстрасенс: 1",
+  "source": "Ultimate Magic",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "levels": [
+    {
+      "class": "Антипаладин",
+      "level": 1
+    },
+    {
+      "class": "Арканист",
+      "level": 1
+    },
+    {
+      "class": "Бард",
+      "level": 1
+    },
+    {
+      "class": "Ведьма",
+      "level": 1
+    },
+    {
+      "class": "Волшебник",
+      "level": 1
+    },
+    {
+      "class": "Жрец",
+      "level": 1
+    },
+    {
+      "class": "Жрец Войны",
+      "level": 1
+    },
+    {
+      "class": "Медиум",
+      "level": 1
+    },
+    {
+      "class": "Нескованный призыватель",
+      "level": 1
+    },
+    {
+      "class": "Омдура",
+      "level": 1
+    },
+    {
+      "class": "Оракул",
+      "level": 1
+    },
+    {
+      "class": "Призыватель",
+      "level": 1
+    },
+    {
+      "class": "Скальд",
+      "level": 1
+    },
+    {
+      "class": "Чародей",
+      "level": 1
+    },
+    {
+      "class": "Экстрасенс",
+      "level": 1
+    }
+  ],
+  "descriptor_text": "see text",
+  "effects": [
+    {
+      "name": "Эффект",
+      "text": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> вызванных существ"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    },
+    {
+      "text": "a tiny bag and a small candle",
+      "type": "F"
+    },
+    {
+      "text": "a tiny bag and a small candle",
+      "type": "DF"
+    }
+  ],
+  "duration": "1 раунд/1 УЗ (П)",
+  "subschool_text": "призывание",
+  "subschool": [
+    "summoning"
+  ],
+  "type": "spell",
+  "component_text": "С, Ж, Ф/СФ (крошечная сумка и маленькая свеча)",
+  "name": "Призыв меньшего монстра",
+  "engName": "Summon Minor Monster",
+  "effect": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> вызванных существ",
+  "translator": "Максим Максименко, Руслан Саяхов"
+}

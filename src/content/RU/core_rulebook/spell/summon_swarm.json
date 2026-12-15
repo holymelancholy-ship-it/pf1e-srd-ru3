@@ -1,0 +1,91 @@
+{
+  "body": "<p>Вы призываете стаю тварей: <a href=\"/bestiary/beast/ratSwarm\" class=\"link\">крыс</a>, <a href=\"/bestiary/beast/spiderSwarm\" class=\"link\">пауков</a> или <a href=\"/bestiary/beast/batSwarm\" class=\"link\">летучих мышей</a> по своему выбору.\nСущества, составляющие стаю, кусают всех, кто оказывается в его пределах.\nВы можете призвать тварей прямо на клетки, уже занятые другими существами.\nЕсли в пределы стаи тварей никто не попал, она движется и бросается на ближайшее живое существо. Вы не можете управлять ее движением или назначать цели.</p>",
+  "school": "воплощение",
+  "saving_throw": "нет",
+  "description": "Призывает стаю летучих мышей, пауков или крыс.",
+  "url": "pfsrd://Core Rulebook/Spells/Summon Swarm",
+  "spell_resistance": "нет",
+  "casting_time": "1 раунд",
+  "level_text": "Арканист: 2; Бард: 2; Ведьма: 2; Волшебник: 2; Друид: 2; Нескованный призыватель: 2; Охотник: 2; Призыватель: 2; Скальд: 2; Чародей: 2; Шаман: 2",
+  "source": "Core Rulebook",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "levels": [
+    {
+      "class": "Арканист",
+      "level": 2
+    },
+    {
+      "class": "Бард",
+      "level": 2
+    },
+    {
+      "class": "Ведьма",
+      "level": 2
+    },
+    {
+      "class": "Волшебник",
+      "level": 2
+    },
+    {
+      "class": "Друид",
+      "level": 2
+    },
+    {
+      "class": "Нескованный призыватель",
+      "level": 2
+    },
+    {
+      "class": "Охотник",
+      "level": 2
+    },
+    {
+      "class": "Призыватель",
+      "level": 2
+    },
+    {
+      "class": "Скальд",
+      "level": 2
+    },
+    {
+      "class": "Чародей",
+      "level": 2
+    },
+    {
+      "class": "Шаман",
+      "level": 2
+    }
+  ],
+  "effects": [
+    {
+      "name": "Эффект",
+      "text": "одна стая крыс, пауков или летучих мышей"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    },
+    {
+      "text": "a square of red cloth",
+      "type": "M"
+    },
+    {
+      "text": "a square of red cloth",
+      "type": "DF"
+    }
+  ],
+  "duration": "концентрация + 2 раунда",
+  "subschool_text": "призывание",
+  "subschool": [
+    "summoning"
+  ],
+  "type": "spell",
+  "component_text": "С, Ж, Р/СФ (кусок красной ткани)",
+  "name": "Призыв стаи тварей",
+  "engName": "Summon Swarm",
+  "effect": "одна стая крыс, пауков или летучих мышей",
+  "translator": null
+}

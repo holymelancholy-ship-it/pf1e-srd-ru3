@@ -1,0 +1,67 @@
+{
+  "body": "<p>Сотворив это заклинание, вы получаете возможность зайти в дерево и слиться с ним. Будучи внутри, вы можете переместиться из него в другое дерево. Оба дерева должны принадлежать к одному виду, быть живыми и по толщине быть не меньше вас. Переместившись в дуб (к примеру), вы мгновенно узнаете, где еще в пределах дистанции есть другие дубы, и можете выбрать, хотите ли вы переместиться в один из них или просто выйти из того дерева, в которое зашли. Максимальная дистанция до следующего дерева зависит от его вида, как указано на таблице внизу.\n<div class=\"tableBlock\">\n\t<table class=\"commonTable\">\n\t\t<thead>\n\t\t\t<tr>\n\t\t\t\t<td>Вид дерева</td>\n\t\t\t\t<td>Дистанция перемещения</td>\n\t\t\t</tr>\n\t\t</thead>\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td>Дуб, ясень, тис</td>\n\t\t\t\t<td>3 000 футов</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>Вяз, липа</td>\n\t\t\t\t<td>2 000 футов</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>Другие лиственные</td>\n\t\t\t\t<td>1 500 футов</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>Любые хвойные</td>\n\t\t\t\t<td>1 000 футов</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t</table>\n</div>\nВы можете переместиться между деревьями максимум один раз за единицу УЗ; каждое перемещение - действие полного хода. Заклинание длится час за единицу УЗ или пока вы не покинете дерево. Вы покидаете дерево по окончании времени действия заклинания. Если дерево, внутри которого вы находитесь, кто-то срубает или сжигает, вы погибаете, если не успеваете вовремя выбраться.</p>",
+  "school": "воплощение",
+  "description": "Позволяет вам войти в одно дерево и выйти из другого.",
+  "url": "pfsrd://Core Rulebook/Spells/Tree Stride",
+  "type": "spell",
+  "casting_time": "1 основное действие",
+  "level_text": "Друид: 5; Охотник: 4; Следопыт: 4",
+  "source": "Core Rulebook",
+  "range": "на себя",
+  "levels": [
+    {
+      "class": "Друид",
+      "level": 5
+    },
+    {
+      "class": "Охотник",
+      "level": 4
+    },
+    {
+      "class": "Следопыт",
+      "level": 4
+    }
+  ],
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "вы сами"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    },
+    {
+      "type": "DF"
+    }
+  ],
+  "duration": "1 час/1 УЗ или пока не будет израсходовано; см. текст",
+  "subschool_text": "телепортация",
+  "subschool": [
+    "teleportation"
+  ],
+  "sections": [
+    {
+      "body": "<table><thead><tr><th>Type of Tree</th><th>Transport Range</th></tr></thead><tbody><tr class=\"odd\"><td>Oak, ash, yew</td><td>3,000 feet</td></tr><tr class=\"even\"><td>Elm, linden</td><td>2,000 feet</td></tr><tr class=\"odd\"><td>Other deciduous</td><td>1,500 feet</td></tr><tr class=\"even\"><td>Any coniferous</td><td>1,000 feet</td></tr></tbody></table>",
+      "url": "pfsrd://Core Rulebook/Spells/Tree Stride/Type of Tree",
+      "type": "table",
+      "name": "Type of Tree",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>You may move into a tree up to one time per caster level (passing from one tree to another counts only as moving into one tree). The spell lasts until the duration expires or you exit a tree. Each transport is a full-round action.</p><p>You can, at your option, remain within a tree without transporting yourself, but you are forced out when the spell ends. If the tree in which you are concealed is chopped down or burned, you are slain if you do not exit before the process is complete.</p>",
+      "source": "Core Rulebook",
+      "type": "section"
+    }
+  ],
+  "component_text": "С, Ж, СФ",
+  "name": "Древесный путь",
+  "engName": "Tree Stride",
+  "spell_resistance": "нет",
+  "target": "вы сами",
+  "translator": null
+}

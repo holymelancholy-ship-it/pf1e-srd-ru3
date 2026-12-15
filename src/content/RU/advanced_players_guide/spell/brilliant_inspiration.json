@@ -1,0 +1,49 @@
+{
+  "body": "<p>Пока действует заклинание, вы устанавливаете связь между своим разумом и разумом цели, давая ей советы и поддержку. Каждый раз, когда цель заклинания совершает бросок атаки, проверку характеристики или проверку навыков, она бросает два <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a> и выбирает лучший результат. Если на каком-либо броске выпала натуральная 20, эффект заклинания немедленно заканчивается — ваш блестящий совет использован.</p>",
+  "school": "разрушение",
+  "saving_throw": "Воли отменяет (безвредно)",
+  "description": "Возьмите лучший из двух бросков <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a>.",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Spells/Brilliant Inspiration",
+  "spell_resistance": "нет",
+  "casting_time": "1 основное действие",
+  "level_text": "Бард: 6; Скальд: 6; Экстрасенс: 8",
+  "descriptor": [
+    "language-dependent"
+  ],
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "levels": [
+    {
+      "class": "Бард",
+      "level": 6
+    },
+    {
+      "class": "Скальд",
+      "level": 6
+    },
+    {
+      "class": "Экстрасенс",
+      "level": 8
+    }
+  ],
+  "descriptor_text": "language-dependent",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "одно живое существо"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    }
+  ],
+  "duration": "1 раунд/1 УЗ и особая (см. текст)",
+  "type": "spell",
+  "component_text": "С",
+  "name": "Блестящее вдохновение",
+  "engName": "Brilliant Inspiration",
+  "target": "одно живое существо",
+  "subschool_text": "язык",
+  "translator": "Максим Максименко, Руслан Саяхов"
+}

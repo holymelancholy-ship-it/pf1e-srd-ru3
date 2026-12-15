@@ -1,0 +1,55 @@
+{
+  "body": "<p>Вы заражаете существо болезненной, зудящей сыпью. Цель заболевает и получает штраф -4 к Ловкости (этот штраф не может снизить Ловкость ниже 0). Цель может потратить действие перемещения, яростно царапая сыпь, чтобы снять болезненное состояние (но не штраф к Ловкости) до начала своего следующего хода.</p>",
+  "school": "некромантия",
+  "saving_throw": "Стойкости отменяет",
+  "description": "Субъект болен и получает -4 к Ловкости.",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Spells/Pox Pustules",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Ведьма: 2; Друид: 2; Охотник: 2",
+  "descriptor": [
+    "disease"
+  ],
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "levels": [
+    {
+      "class": "Ведьма",
+      "level": 2
+    },
+    {
+      "class": "Друид",
+      "level": 2
+    },
+    {
+      "class": "Охотник",
+      "level": 2
+    }
+  ],
+  "descriptor_text": "disease",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "одно существо"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    },
+    {
+      "text": "leaves from a toxic plant",
+      "type": "M"
+    }
+  ],
+  "duration": "1 мин./уровень",
+  "type": "spell",
+  "component_text": "С, Ж, Р (листья ядовитого растения)",
+  "name": "Сыпь оспы",
+  "engName": "Pox Pustules",
+  "target": "одно существо",
+  "translator": null
+}

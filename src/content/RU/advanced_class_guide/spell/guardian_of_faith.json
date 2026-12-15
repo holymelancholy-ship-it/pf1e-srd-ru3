@@ -1,0 +1,63 @@
+{
+  "body": "<p>Цель получает выгоду от <a href=\"/spell/shieldOfFaith\" class=\"link\">щита веры</a> и вашего выбора <a href=\"/spell/protectionFromChaos\" class=\"link\">защиты от хаоса</a>, <a href=\"/spell/protectionFromEvil\" class=\"link\">защиты от зла</a>, <a href=\"/spell/protectionFromGood\" class=\"link\">защиты от добра</a> или <a href=\"/spell/protectionFromLaw\" class=\"link\">защиты от принципиальности</a>. В качестве сопутствующего действия цель может передать это заклинание союзнику, которого коснулась, который становится новой целью заклинания.\nДескриптор мировоззрения этого заклинания совпадает с дескриптором мировоззрения защитного заклинания, которое вы выбрали при его использовании. Например, предоставление цели <a href=\"/spell/protectionFromEvil\" class=\"link\">защиты от зла</a> дает этому заклинанию дескриптор добро.</p>",
+  "school": "преграждение",
+  "saving_throw": "Воли отменяет (безвредно)",
+  "description": "Цель защищена <a href=\"/spell/shieldOfFaith\" class=\"link\">щитом веры</a> и защитным заклинанием и может передавать эффекты другому существу.",
+  "source": "Advanced Class Guide",
+  "url": "pfsrd://Advanced Class Guide/Spells/Guardian of Faith",
+  "spell_resistance": "нет",
+  "casting_time": "1 основное действие",
+  "level_text": "Жрец: 4; Жрец Войны: 4; Омдура: 4; Оракул: 4; Паладин: 4",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "levels": [
+    {
+      "class": "Жрец",
+      "level": 4
+    },
+    {
+      "class": "Жрец Войны",
+      "level": 4
+    },
+    {
+      "class": "Омдура",
+      "level": 4
+    },
+    {
+      "class": "Оракул",
+      "level": 4
+    },
+    {
+      "class": "Паладин",
+      "level": 4
+    }
+  ],
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "один союзник"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    },
+    {
+      "type": "M",
+      "text": "пергамент с написанным на нем священным текстом"
+    }
+  ],
+  "duration": "1 минута/УЗ",
+  "type": "spell",
+  "component_text": "С, Ж, Р (пергамент с написанным на нем священным текстом)",
+  "name": "Хранитель веры",
+  "engName": "Guardian of Faith",
+  "translator": null,
+  "subschool_text": "см. текст",
+  "subschool": [
+    "см. текст"
+  ],
+  "target": "один союзник"
+}

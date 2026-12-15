@@ -1,0 +1,244 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import Layout from '../../../../layouts/Layout.astro';
+import PsrdSections from '../../../../components/PsrdSections.astro';
+
+export async function getStaticPaths() {
+  const feats = await getCollection('feat');
+
+  return feats.map((feat) => {
+    const parts = feat.id.split('/');
+    const [lang, book, , ...slugParts] = parts;
+    return {
+      params: {
+        lang,
+        book,
+        slug: slugParts.join('/'),
+      },
+      props: { feat },
+    };
+  });
+}
+
+const { lang, book, slug } = Astro.params;
+const { feat } = Astro.props;
+
+const ruPeer = lang === 'RU' ? feat : await getEntry('feat', `RU/${book}/feat/${slug}`);
+const engPeer = lang === 'ENG' ? feat : await getEntry('feat', `ENG/${book}/feat/${slug}`);
+
+const ruData = ruPeer?.data || feat.data;
+const engData = engPeer?.data || feat.data;
+
+const ruTitle = ruData.name_ru || ruData.name;
+const engTitle = engData.name || ruData.engName || ruData.name;
+const translator = ruData.translator || ruData.translator_ru;
+const normalizeTypes = (val: any): string[] => {
+  if (Array.isArray(val)) return val;
+  if (val && typeof val === 'object' && val.feat_type) return [val.feat_type];
+  return [];
+};
+
+const ruTypes = normalizeTypes(ruData.feat_types);
+const engTypes = normalizeTypes(engData.feat_types);
+const initialMode = lang === 'ENG' ? 'eng' : 'ru';
+---
+
+<Layout title={`${ruTitle} (${engTitle})`}>
+  <div class="breadcrumbs">
+    <a href="/">Главная</a> /
+    <a href={`/${lang}`}>{lang}</a> /
+    <a href={`/${lang}/${book}/feat`}>Черты ({book.replace(/_/g, ' ')})</a>
+  </div>
+
+  <article class="card feat-card" data-view={initialMode}>
+    <header class="feat-header">
+      <div class="title-block">
+        <h1>{ruTitle}</h1>
+        {engTitle && engTitle !== ruTitle && (
+          <div class="eng-subtitle">{engTitle}</div>
+        )}
+        <div class="meta-badges">
+          <span class="badge">Источник: {ruData.source || book}</span>
+          {ruTypes.map((t: string) => (
+            <span class="badge badge-type">{t}</span>
+          ))}
+          {translator && (
+            <span class="badge badge-translator">Перевод: {translator}</span>
+          )}
+        </div>
+      </div>
+
+      <div class="lang-switcher" role="group" aria-label="Переключатель языка">
+        <button type="button" data-mode="ru" class={initialMode === 'ru' ? 'active' : ''}>RU</button>
+        <button type="button" data-mode="eng" class={initialMode === 'eng' ? 'active' : ''}>ENG</button>
+        <button type="button" data-mode="both">RU + ENG</button>
+      </div>
+    </header>
+
+    <div class="bilingual-grid">
+      <div class="col-ru">
+        {(ruData.description_ru || ruData.description) && (
+          <div class="short-summary">{ruData.description_ru || ruData.description}</div>
+        )}
+        <div class="feat-body">
+          {(ruData.body_ru || ruData.body) && <div set:html={ruData.body_ru || ruData.body} />}
+          {Array.isArray(ruData.sections) && <PsrdSections sections={ruData.sections} />}
+        </div>
+      </div>
+
+      <div class="col-eng">
+        {engTypes.length > 0 && (
+          <p style="margin-top: 0;"><strong>Type:</strong> {engTypes.join(', ')}</p>
+        )}
+        {engData.description && (
+          <div class="short-summary">{engData.description}</div>
+        )}
+        <div class="feat-body">
+          {engData.body && <div set:html={engData.body} />}
+          {Array.isArray(engData.sections) && (
+            <PsrdSections
+              sections={engData.sections.map((s: any) => ({
+                ...s,
+                name_ru: '',
+                text_ru: '',
+                body_ru: '',
+                description_ru: '', // <-- Добавить вот эту строку
+              }))}
+            />
+          )}
+        </div>
+      </div>
+    </div>
+  </article>
+  <style>
+    .breadcrumbs {
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .breadcrumbs a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .feat-header {
+      background: transparent;
+      color: var(--text);
+      padding: 0 0 1rem 0;
+      margin-bottom: 1.25rem;
+      border-bottom: 2px solid var(--accent);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .title-block h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      color: var(--accent);
+    }
+    .eng-subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 0.15rem;
+    }
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.6rem;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      background: #efeae1;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .badge-type {
+      background: #e8eef3;
+      border-color: #bccad8;
+      color: #1c497a;
+      font-weight: 600;
+    }
+    .badge-translator {
+      background: #f3e8e8;
+      border-color: #d8bcbc;
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .lang-switcher {
+      display: inline-flex;
+      border: 1px solid var(--accent);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .lang-switcher button {
+      background: transparent;
+      color: var(--accent);
+      border: none;
+      padding: 0.45rem 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switcher button.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .short-summary {
+      background: #f6f2ea;
+      border-left: 3px solid var(--accent);
+      padding: 0.6rem 0.9rem;
+      margin-bottom: 1rem;
+      font-style: italic;
+      color: var(--muted);
+      border-radius: 0 4px 4px 0;
+    }
+    .feat-body {
+      line-height: 1.65;
+    }
+    .feat-card[data-view="ru"] .col-eng {
+      display: none;
+    }
+    .feat-card[data-view="eng"] .col-ru {
+      display: none;
+    }
+    .feat-card[data-view="both"] .bilingual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+    .feat-card[data-view="both"] .col-eng {
+      border-left: 1px dashed var(--border);
+      padding-left: 1.5rem;
+    }
+    @media (max-width: 768px) {
+      .feat-card[data-view="both"] .bilingual-grid {
+        grid-template-columns: 1fr;
+      }
+      .feat-card[data-view="both"] .col-eng {
+        border-left: none;
+        border-top: 1px dashed var(--border);
+        padding-left: 0;
+        padding-top: 1.5rem;
+      }
+    }
+  </style>
+
+  <script>
+    const card = document.querySelector('.feat-card');
+    const buttons = document.querySelectorAll('.lang-switcher button');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-mode') || 'ru';
+        card?.setAttribute('data-view', mode);
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+</Layout>

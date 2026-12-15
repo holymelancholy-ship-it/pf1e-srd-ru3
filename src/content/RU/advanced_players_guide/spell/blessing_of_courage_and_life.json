@@ -1,0 +1,66 @@
+{
+  "body": "<p>С этой молитвой вы оказываете длительную помощь раненому существу. Пока эффект длится, цель получает бонус +2 (боевой дух) к проверкам против эффектов страха и смерти. В любой момент, пока заклинание действует, цель может закончить заклинание быстрым действием для выброса исцеляющей энергии. Цель теряет бонус к проверкам, но излечивается от <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> + 1 ПЗ за уровень заклинателя (максимум +10).</p>",
+  "school": "воплощение",
+  "saving_throw": "Воли отменяет (безвредно)",
+  "description": "+2 к проверкам против страха и смерти.",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Spells/Blessing Of Courage And Life",
+  "spell_resistance": "нет",
+  "casting_time": "1 основное действие",
+  "level_text": "Жрец: 2; Жрец Войны: 2; Омдура: 2; Оракул: 2; Паладин: 2",
+  "descriptor": [
+    "emotion"
+  ],
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "levels": [
+    {
+      "class": "Жрец",
+      "level": 2
+    },
+    {
+      "class": "Жрец Войны",
+      "level": 2
+    },
+    {
+      "class": "Омдура",
+      "level": 2
+    },
+    {
+      "class": "Оракул",
+      "level": 2
+    },
+    {
+      "class": "Паладин",
+      "level": 2
+    }
+  ],
+  "descriptor_text": "emotion",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "одно живое существо"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    },
+    {
+      "type": "DF"
+    }
+  ],
+  "duration": "1 мин./уровень; см. текст",
+  "subschool_text": "исцеление",
+  "subschool": [
+    "healing"
+  ],
+  "type": "spell",
+  "component_text": "С, Ж, СФ",
+  "name": "Благословение отваги и жизни",
+  "engName": "Blessing Of Courage And Life",
+  "target": "одно живое существо",
+  "translator": "Руслан Саяхов"
+}

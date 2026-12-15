@@ -1,0 +1,85 @@
+{
+  "body": "<p>Это заклинание действует как <a href=\"/spell/animateDead\" class=\"link\">оживить мертвецов</a>, за исключением того, что вы можете создать только один маленький или средний скелет или зомби. Вы не можете создавать варианты скелетов или зомби с этим заклинанием.</p>",
+  "school": "некромантия",
+  "saving_throw": "нет",
+  "description": "Создайте один скелет или зомби.",
+  "as_spell_id": 16,
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Spells/Animate Dead/Lesser",
+  "spell_resistance": "нет",
+  "casting_time": "1 основное действие",
+  "level_text": "Арканист: 3; Волшебник: 3; Жрец: 2; Жрец Войны: 2; Оккультист: 2; Омдура: 2; Оракул: 2; Спиритуалист: 2; Чародей: 3; Шаман: 2",
+  "descriptor": [
+    "evil"
+  ],
+  "range": "касание",
+  "levels": [
+    {
+      "class": "Арканист",
+      "level": 3
+    },
+    {
+      "class": "Волшебник",
+      "level": 3
+    },
+    {
+      "class": "Жрец",
+      "level": 2
+    },
+    {
+      "class": "Жрец Войны",
+      "level": 2
+    },
+    {
+      "class": "Оккультист",
+      "level": 2
+    },
+    {
+      "class": "Омдура",
+      "level": 2
+    },
+    {
+      "class": "Оракул",
+      "level": 2
+    },
+    {
+      "class": "Спиритуалист",
+      "level": 2
+    },
+    {
+      "class": "Чародей",
+      "level": 3
+    },
+    {
+      "class": "Шаман",
+      "level": 2
+    }
+  ],
+  "descriptor_text": "evil",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "один труп"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    },
+    {
+      "text": "an onyx gem worth at least 25 gp per Hit Die of the undead",
+      "type": "M"
+    }
+  ],
+  "duration": "мгновенное",
+  "type": "spell",
+  "component_text": "С, Ж, Р (оникс стоимостью минимум 25 зм за каждый КЗ будущей нежити)",
+  "name": "Оживить Мертвецов, Низшее",
+  "engName": "Animate Dead, Lesser",
+  "target": "один труп",
+  "subschool_text": "зло",
+  "translator": "Максим Максименко"
+}

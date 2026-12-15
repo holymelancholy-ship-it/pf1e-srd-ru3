@@ -1,0 +1,68 @@
+{
+  "body": "<p>Ваша атака касанием заставдяет противника мучительно деформироваться. Его конечности гнутся и искривляются, а тело корчится, меняя форму и очертания. Каждый раунд жертва страдает от мучительной боли, получая <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> несмертельного урона, 1 урон <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> и 1 урон <a href=\"/ability/constitution\" class=\"link\">Вын</a>, а её скорость уменьшается на 10 футов. Один раз за раунд в свой ход в качестве свободного действия противник может совершить испытание Стойкости, чтобы отменить действие заклинания на 1 раунд.</p>",
+  "school": "превращение",
+  "saving_throw": "Стойкости ослабляет (см. ниже)",
+  "description": "Цель получает урон <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> и <a href=\"/ability/constitution\" class=\"link\">Вын</a>.",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Spells/Excruciating Deformation",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Арканист: 3; Ведьма: 3; Волшебник: 3; Кровавая ярость: 3; Чародей: 3; Экстрасенс: 3",
+  "descriptor": [
+    "evil",
+    "pain"
+  ],
+  "range": "касание",
+  "levels": [
+    {
+      "class": "Арканист",
+      "level": 3
+    },
+    {
+      "class": "Ведьма",
+      "level": 3
+    },
+    {
+      "class": "Волшебник",
+      "level": 3
+    },
+    {
+      "class": "Кровавая ярость",
+      "level": 3
+    },
+    {
+      "class": "Чародей",
+      "level": 3
+    },
+    {
+      "class": "Экстрасенс",
+      "level": 3
+    }
+  ],
+  "descriptor_text": "evil, pain",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "существо (которого коснулись)"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "1 раунд/1 УЗ",
+  "subschool_text": "полиморфизм,зло‚боль",
+  "subschool": [
+    "polymorph"
+  ],
+  "type": "spell",
+  "component_text": "С, Ж",
+  "name": "Мучительная деформация",
+  "engName": "Excruciating Deformation",
+  "target": "существо (которого коснулись)",
+  "translator": null
+}

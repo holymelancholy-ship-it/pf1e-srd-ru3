@@ -1,0 +1,73 @@
+{
+  "body": "<p>Раскаленный металл делает предметы обжигающе горячими. Шансы избежать этого, пройдя испытание, имеют только магический металл и вещи, которые кто-то носит или держит. Первые проходят испытание со своими собственными модификаторами, вторые используют модификаторы существа, если только их собственные не выше.\nЕсли нагретые предметы являются частью снаряжения существа (например это его доспех, щит или оружие), то их обладатель начинает получать урон от огня. Если существо не носит эти предметы близко к телу, то оно всегда получает минимальный урон из возможного (1 либо 2 пункта урона, см. таблицу).\nВ первый раунд действия заклинания металл становится теплым и неприятным на ощупь, но пока не причиняет вреда; это же относится к самому последнему раунду. Все остальное время раскаленный металл обжигает, причем на третий, четвертый и пятый раунд он оказывается особенно горячим и опасным - см. таблицу ниже.\n<div class=\"tableBlock\">\n\t<table class=\"commonTable\">\n\t\t<thead>\n\t\t\t<tr>\n\t\t\t\t<td>Раунд</td>\n\t\t\t\t<td>Температура металла</td>\n\t\t\t\t<td>Урон</td>\n\t\t\t</tr>\n\t\t</thead>\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td>1</td>\n\t\t\t\t<td>Теплый</td>\n\t\t\t\t<td>Нет</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>2</td>\n\t\t\t\t<td>Горячий</td>\n\t\t\t\t<td>1d4</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>3-5</td>\n\t\t\t\t<td>Раскаленный</td>\n\t\t\t\t<td>2d4</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>6</td>\n\t\t\t\t<td>Горячий</td>\n\t\t\t\t<td>1d4</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>7</td>\n\t\t\t\t<td>Теплый</td>\n\t\t\t\t<td>Нет</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t</table>\n</div>\nЛюбой холод, способный причинить вред существу, отменяет этот урон от огня (и наоборот) по одному пункту урона за каждый свой пункт урона. Под водой раскаленный металл наносит половину урона и заставляет воду вокруг кипеть.\nРаскаленный металл нейтрализует и рассеивает ледяной металл.</p>",
+  "school": "превращение",
+  "saving_throw": "Воли отменяет (предмет)",
+  "description": "Металл раскаляется и наносит урон тем, кто его касается.",
+  "source": "Core Rulebook",
+  "url": "pfsrd://Core Rulebook/Spells/Heat Metal",
+  "type": "spell",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Друид: 2; Оккультист: 2; Охотник: 2; Экстрасенс: 2",
+  "descriptor": [
+    "fire"
+  ],
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "levels": [
+    {
+      "class": "Друид",
+      "level": 2
+    },
+    {
+      "class": "Оккультист",
+      "level": 2
+    },
+    {
+      "class": "Охотник",
+      "level": 2
+    },
+    {
+      "class": "Экстрасенс",
+      "level": 2
+    }
+  ],
+  "descriptor_text": "fire",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "металлическое снаряжение одного существа за 2 УЗ, все в пределах 30 футов друг от друга; либо 25 фунтов металлических предметов/1 УЗ, все в пределах 30 футов друг от друга"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    },
+    {
+      "type": "DF"
+    }
+  ],
+  "duration": "7 раундов",
+  "sections": [
+    {
+      "body": "<table><thead><tr><th>Round</th><th>Metal Temperature</th><th>Damage</th></tr></thead><tbody><tr class=\"odd\"><td>1</td><td>Warm</td><td>None</td></tr><tr class=\"even\"><td>2</td><td>Hot</td><td>1d4 points</td></tr><tr class=\"odd\"><td>3&ndash;5</td><td>Searing</td><td>2d4 points</td></tr><tr class=\"even\"><td>6</td><td>Hot</td><td>1d4 points</td></tr><tr class=\"odd\"><td>7</td><td>Warm</td><td>None</td></tr></tbody></table>",
+      "url": "pfsrd://Core Rulebook/Spells/Heat Metal/Round",
+      "type": "table",
+      "name": "Round",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>Any cold intense enough to damage the creature negates fire damage from the spell (and vice versa) on a point-for-point basis. If cast underwater, <i>heat metal</i> deals half damage and boils the surrounding water.</p><p><i>Heat metal</i> counters and dispels <i>chill metal</i>.</p>",
+      "source": "Core Rulebook",
+      "type": "section"
+    }
+  ],
+  "component_text": "С, Ж, СФ",
+  "name": "Раскаленный металл",
+  "engName": "Heat Metal",
+  "target": "металлическое снаряжение одного существа за 2 УЗ, все в пределах 30 футов друг от друга; либо 25 фунтов металлических предметов/1 УЗ, все в пределах 30 футов друг от друга",
+  "subschool_text": "огонь",
+  "translator": null
+}

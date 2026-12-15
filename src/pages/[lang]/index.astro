@@ -1,0 +1,81 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'RU' } },
+    { params: { lang: 'ENG' } },
+  ];
+}
+
+const { lang } = Astro.params;
+const allSpells = await getCollection('spell');
+const allFeats = await getCollection('feat');
+const allClasses = await getCollection('class');
+
+const booksMap = new Map<string, { spells: number; feats: number; classes: number }>();
+
+const ensureBook = (book: string) => {
+  if (!booksMap.has(book)) booksMap.set(book, { spells: 0, feats: 0, classes: 0 });
+  return booksMap.get(book)!;
+};
+
+for (const entry of allSpells) {
+  if (entry.id.toLowerCase().startsWith(`${lang.toLowerCase()}/`)) {
+    const book = entry.id.split('/')[1];
+    if (book) ensureBook(book).spells++;
+  }
+}
+
+for (const entry of allFeats) {
+  if (entry.id.toLowerCase().startsWith(`${lang.toLowerCase()}/`)) {
+    const book = entry.id.split('/')[1];
+    if (book) ensureBook(book).feats++;
+  }
+}
+
+for (const entry of allClasses) {
+  if (entry.id.toLowerCase().startsWith(`${lang.toLowerCase()}/`)) {
+    const book = entry.id.split('/')[1];
+    if (book) ensureBook(book).classes++;
+  }
+}
+
+const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b[0]));
+---
+
+<Layout title={`Раздел ${lang}`}>
+  <div class="card">
+    <a href="/">← На главную</a>
+    <h1 style="margin: 0.5rem 0;">
+      {lang === 'RU' ? 'Русская версия справочника (RU)' : 'English SRD (ENG)'}
+    </h1>
+    <p>Выберите книгу и раздел:</p>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1rem;">
+    {books.map(([book, counts]) => (
+      <div class="card" style="margin-bottom: 0; display: flex; flex-direction: column; justify-content: space-between;">
+        <h3 style="margin: 0 0 0.75rem;">{book.replace(/_/g, ' ')}</h3>
+        <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+          {counts.classes > 0 && (
+            <a href={`/${lang}/${book}/class`} style="font-weight: 600; color: #1c5c1c;">
+              Классы ({counts.classes}) →
+            </a>
+          )}
+          {counts.spells > 0 && (
+            <a href={`/${lang}/${book}/spell`} style="font-weight: 600; color: var(--accent);">
+              Заклинания ({counts.spells}) →
+            </a>
+          )}
+          {counts.feats > 0 && (
+            <a href={`/${lang}/${book}/feat`} style="font-weight: 600; color: #1c497a;">
+              Черты ({counts.feats}) →
+            </a>
+          )}
+        </div>
+      </div>
+    ))}
+  </div>
+</Layout>

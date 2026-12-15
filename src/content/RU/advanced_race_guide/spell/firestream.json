@@ -1,0 +1,68 @@
+{
+  "body": "<p>Стремительный поток огня вырывается из вашей протянутой руки, нанося <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов урона огнем каждому существу в области. Каждый раунд, когда вы продолжаете концентрироваться на заклинании, вы можете выбрать новую область, на которую оно повлияет.\nОгненный поток поджигает горючие материалы и повреждает находящиеся поблизости объекты. Он может плавить металлы с низкой температурой плавления, такие как свинец, золото, медь, серебро и бронзу. Если повреждение промежуточного барьера разрушается или прорывается через него, поток огня может продолжаться за барьером, если это позволяет площадь; в противном случае он останавливается у барьера, как и любой другой эффект заклинания.</p>",
+  "school": "разрушение",
+  "saving_throw": "Реакции 1/2 урона",
+  "description": "Стремительный поток огня вырывается из вашей руки, нанося урон огнем каждому существу в области.",
+  "source": "Advanced Race Guide",
+  "url": "pfsrd://Advanced Race Guide/Races/Ifrits/New Racial Rules/Ifrit Spells/Firestream",
+  "type": "spell",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Арканист: 3; Волшебник: 3; Колдун: 3; Кровавая ярость: 3; Чародей: 3",
+  "descriptor": [
+    "fire"
+  ],
+  "range": "20 футов",
+  "levels": [
+    {
+      "class": "Арканист",
+      "level": 3
+    },
+    {
+      "class": "Волшебник",
+      "level": 3
+    },
+    {
+      "class": "Колдун",
+      "level": 3
+    },
+    {
+      "class": "Кровавая ярость",
+      "level": 3
+    },
+    {
+      "class": "Чародей",
+      "level": 3
+    }
+  ],
+  "descriptor_text": "fire",
+  "effects": [
+    {
+      "name": "Область",
+      "text": "20-футовая линия"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "концентрация, до 1 раунда/уровень; см. текст",
+  "sections": [
+    {
+      "body": "<p id=\"firestream\"> sets fire to combustibles and damages objects in the area. It can melt metals with low melting points, such as lead, gold, copper, silver, and bronze. If the damage caused to an interposing barrier shatters or breaks through it, the firestream may continue beyond the barrier if the area permits; otherwise it stops at the barrier just as any other spell effect does.</p>",
+      "source": "Advanced Race Guide",
+      "type": "section",
+      "name": "Firestream"
+    }
+  ],
+  "component_text": "С, Ж",
+  "name": "Огненный поток",
+  "engName": "Firestream",
+  "area": "20-футовая линия",
+  "subschool_text": "огонь",
+  "translator": null
+}

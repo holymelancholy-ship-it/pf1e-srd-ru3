@@ -1,0 +1,97 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../../../layouts/Layout.astro';
+
+export async function getStaticPaths() {
+  const spells = await getCollection('spell');
+  const pairs = new Set<string>();
+
+  for (const spell of spells) {
+    const [lang, book] = spell.id.split('/');
+    if (lang && book) pairs.add(`${lang}/${book}`);
+  }
+
+  return Array.from(pairs).map((pair) => {
+    const [lang, book] = pair.split('/');
+    return { params: { lang, book } };
+  });
+}
+
+const { lang, book } = Astro.params;
+
+// Загружаем все заклинания текущей книги и языка
+const spells = await getCollection('spell', ({ id }) =>
+  id.startsWith(`${lang}/${book}/spell/`)
+);
+
+// Сортируем по алфавиту (учитывая name_ru, если он заполнен)
+const sortedSpells = spells.sort((a, b) => {
+  const nameA = (a.data.name_ru || a.data.name || '').toString();
+  const nameB = (b.data.name_ru || b.data.name || '').toString();
+  return nameA.localeCompare(nameB, 'ru');
+});
+---
+
+<Layout title={`Заклинания — ${book} (${lang})`}>
+  <div class="card">
+    <a href="/">← На главную</a>
+    <h1 style="margin: 0.5rem 0;">Заклинания: {book.replace(/_/g, ' ')} ({lang})</h1>
+    <p>Всего в разделе: <strong>{sortedSpells.length}</strong></p>
+
+    <input
+      type="search"
+      id="spell-search"
+      placeholder="Поиск по названию (на русском или английском)..."
+      style="width: 100%; padding: 0.6rem 0.8rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 4px; box-sizing: border-box;"
+    />
+  </div>
+
+  <div class="card" style="padding: 0;">
+    <table style="margin: 0;">
+      <thead>
+        <tr>
+          <th>Название</th>
+          <th>Школа</th>
+          <th>Круг / Классы</th>
+        </tr>
+      </thead>
+      <tbody id="spells-tbody">
+        {sortedSpells.map((spell) => {
+          const slug = spell.id.replace(`${lang}/${book}/spell/`, '');
+          const ruTitle = spell.data.name_ru || spell.data.name;
+          const engTitle = spell.data.name;
+          const school = spell.data.school_ru || spell.data.school || '—';
+          const levelText = spell.data.level_text_ru || spell.data.level_text || '—';
+
+          return (
+            <tr data-search={`${ruTitle} ${engTitle}`.toLowerCase()}>
+              <td>
+                <a href={`/${lang}/${book}/spell/${slug}`} style="font-weight: 600; color: var(--accent);">
+                  {ruTitle}
+                </a>
+                {ruTitle !== engTitle && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                )}
+              </td>
+              <td>{school}</td>
+              <td>{levelText}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    const input = document.getElementById('spell-search') as HTMLInputElement;
+    const rows = document.querySelectorAll('#spells-tbody tr');
+
+    input?.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      rows.forEach((row) => {
+        const text = row.getAttribute('data-search') || '';
+        (row as HTMLElement).style.display = text.includes(q) ? '' : 'none';
+      });
+    });
+  </script>
+</Layout>

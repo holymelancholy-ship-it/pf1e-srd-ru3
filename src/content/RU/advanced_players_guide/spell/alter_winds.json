@@ -1,0 +1,77 @@
+{
+  "body": "<p>Вы незаметно усиливаете или уменьшаете воздействие естественных ветров в области заклинания - неподвижной эманации вокруг точки, к которой вы прикоснулись во время его сотворения. В пределах этой области сила естественных (но не магических) эффектов ветра либо увеличивается, либо уменьшается на одну ступень. Максимальная сила ветра, на которую вы можете повлиять с помощью этого заклинания, зависит от вашего УЗ, как показано в таблице ниже. Заклинание не влияет на магические эффекты ветра.</p>",
+  "school": "превращение",
+  "saving_throw": "Воли отменяет",
+  "description": "Увеличение/уменьшение силы естественных ветров.",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Spells/Alter Winds",
+  "type": "spell",
+  "spell_resistance": "да",
+  "casting_time": "1 минута",
+  "level_text": "Арканист: 1; Волшебник: 1; Друид: 1; Оккультист: 1; Охотник: 1; Спиритуалист: 1; Чародей: 1",
+  "descriptor": [
+    "air"
+  ],
+  "range": "касание",
+  "levels": [
+    {
+      "class": "Арканист",
+      "level": 1
+    },
+    {
+      "class": "Волшебник",
+      "level": 1
+    },
+    {
+      "class": "Друид",
+      "level": 1
+    },
+    {
+      "class": "Оккультист",
+      "level": 1
+    },
+    {
+      "class": "Охотник",
+      "level": 1
+    },
+    {
+      "class": "Спиритуалист",
+      "level": 1
+    },
+    {
+      "class": "Чародей",
+      "level": 1
+    }
+  ],
+  "descriptor_text": "air",
+  "effects": [
+    {
+      "name": "Область",
+      "text": "неподвижная эманация радиусом 10 футов"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "1 час/1 УЗ",
+  "sections": [
+    {
+      "body": "<table><thead><tr><th>Caster Level</th><th>Wind Force</th></tr></thead><tbody><tr class=\"odd\"><td>1st&ndash;3rd</td><td>Light</td></tr><tr class=\"even\"><td>4th&ndash;9th</td><td>Moderate</td></tr><tr class=\"odd\"><td>10th&ndash;15th</td><td>Strong</td></tr><tr class=\"even\"><td>16th or higher</td><td>Severe</td></tr></tbody></table>",
+      "url": "pfsrd://Advanced Players Guide/Spells/Alter Winds/Caster Level",
+      "type": "table",
+      "name": "Caster Level",
+      "source": "Advanced Player's Guide"
+    }
+  ],
+  "component_text": "С, Ж",
+  "name": "Изменение Ветров",
+  "engName": "Alter Winds",
+  "area": "неподвижная эманация радиусом 10 футов",
+  "subschool_text": "воздух",
+  "translator": "Официальный перевод от Hobby Games"
+}

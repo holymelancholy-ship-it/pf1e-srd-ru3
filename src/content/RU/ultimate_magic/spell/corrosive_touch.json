@@ -1,0 +1,71 @@
+{
+  "body": "<p>Ваша успешная рукопашная атака наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов кислотного урона за уровень заклинателя (максимум <a href=\"/dice?notation=5d4&roll\" class=\"link\">5d4</a>).</p>",
+  "school": "воплощение",
+  "saving_throw": "нет",
+  "description": "Атака касанием наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> кислоты/1 УЗ",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Spells/Corrosive Touch",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Арканист: 1; Волшебник: 1; Колдун: 1; Кровавая ярость: 1; Нескованный призыватель: 1; Призыватель: 1; Чародей: 1",
+  "descriptor": [
+    "acid"
+  ],
+  "range": "касание",
+  "levels": [
+    {
+      "class": "Арканист",
+      "level": 1
+    },
+    {
+      "class": "Волшебник",
+      "level": 1
+    },
+    {
+      "class": "Колдун",
+      "level": 1
+    },
+    {
+      "class": "Кровавая ярость",
+      "level": 1
+    },
+    {
+      "class": "Нескованный призыватель",
+      "level": 1
+    },
+    {
+      "class": "Призыватель",
+      "level": 1
+    },
+    {
+      "class": "Чародей",
+      "level": 1
+    }
+  ],
+  "descriptor_text": "acid",
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "существо или объект (которого коснулись)"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "мгновенное",
+  "subschool_text": "созидание,кислота",
+  "subschool": [
+    "creation"
+  ],
+  "type": "spell",
+  "component_text": "С, Ж",
+  "name": "Кислотное Касание",
+  "engName": "Corrosive Touch",
+  "target": "существо или объект (которого коснулись)",
+  "translator": "Максим Максименко"
+}

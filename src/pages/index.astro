@@ -1,16 +1,73 @@
 ---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+
+const spells = await getCollection('spell');
+const feats = await getCollection('feat');
+const classes = await getCollection('class');
+
+const booksMap = new Map<string, { lang: string; book: string; spells: number; feats: number; classes: number }>();
+
+const ensureBook = (lang: string, book: string) => {
+  const key = `${lang}/${book}`;
+  if (!booksMap.has(key)) {
+    booksMap.set(key, { lang, book, spells: 0, feats: 0, classes: 0 });
+  }
+  return booksMap.get(key)!;
+};
+
+for (const entry of spells) {
+  const [lang, book] = entry.id.split('/');
+  if (lang && book) ensureBook(lang, book).spells++;
+}
+
+for (const entry of feats) {
+  const [lang, book] = entry.id.split('/');
+  if (lang && book) ensureBook(lang, book).feats++;
+}
+
+for (const entry of classes) {
+  const [lang, book] = entry.id.split('/');
+  if (lang && book) ensureBook(lang, book).classes++;
+}
+
+const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(b.book));
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="Главная">
+  <div class="card">
+    <h1>Справочник Pathfinder 1e</h1>
+    <p>
+      Загружено в индекс: <strong>{classes.length}</strong> классов, <strong>{spells.length}</strong> заклинаний и <strong>{feats.length}</strong> черт.
+    </p>
+  </div>
+
+  <h2>Книги в базе</h2>
+  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem;">
+    {books.map(({ lang, book, spells: spellsCount, feats: featsCount, classes: classesCount }) => (
+      <div class="card" style="margin-bottom: 0; display: flex; flex-direction: column; justify-content: space-between;">
+        <div>
+          <span style="font-size: 0.8rem; color: var(--muted); text-transform: uppercase;">{lang}</span>
+          <h3 style="margin: 0.25rem 0 0.75rem;">{book.replace(/_/g, ' ')}</h3>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 0.35rem;">
+          {classesCount > 0 && (
+            <a href={`/${lang}/${book}/class`} style="font-weight: 600; color: #1c5c1c;">
+              Классы ({classesCount}) →
+            </a>
+          )}
+          {spellsCount > 0 && (
+            <a href={`/${lang}/${book}/spell`} style="font-weight: 600; color: var(--accent);">
+              Заклинания ({spellsCount}) →
+            </a>
+          )}
+          {featsCount > 0 && (
+            <a href={`/${lang}/${book}/feat`} style="font-weight: 600; color: #1c497a;">
+              Черты ({featsCount}) →
+            </a>
+          )}
+        </div>
+      </div>
+    ))}
+  </div>
+</Layout>

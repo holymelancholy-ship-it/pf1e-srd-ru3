@@ -1,0 +1,49 @@
+{
+  "body": "<p>Защитный дух - это невидимая, бессмысленная, бесформенная сила, которая витает вокруг вас, защищая вас от неожиданных атак. Когда существо совершает атаку против вас, защитный дух немедленно атакует, используя ваш базовый модификатор атаки и ваш модификатор <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>. При успешном попадании дух не наносит урона, но существо пропускает внеочередную атаку. Защитный дух может защищать от нескольких внеочередных атак, равных вашему бонусу <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> (минимум 1) за раунд.\nЗащитный дух занимает ваше пространство и движется вместе с вами. Он не может быть атакован физическими атаками, ему не может быть нанесен вред, кроме как <a href=\"/spell/dispelMagic\" class=\"link\">Рассеиванием Магии</a>, <a href=\"https://pathfinder.family/spell/disintegrate\" class=\"link\">Дезинтеграцией</a>, <a href=\"/magicItem/sphereOfAnnihilation\" class=\"link\">Сферой Аннигиляции</a> или <a href=\"/magicItem/cancellation\" class=\"link\">Скипетром Отмены</a>. КД защитного духа от касательных атак - 10 + ваш модификатор <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>.</p>",
+  "school": "воплощение",
+  "description": "Защищает от внеочередных атак.",
+  "url": "pfsrd://Advanced Players Guide/Spells/Protective Spirit",
+  "casting_time": "1 основное действие",
+  "level_text": "Охотник: 2; Следопыт: 2",
+  "source": "Advanced Player's Guide",
+  "range": "на себя",
+  "levels": [
+    {
+      "class": "Охотник",
+      "level": 2
+    },
+    {
+      "class": "Следопыт",
+      "level": 2
+    }
+  ],
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "вы сами"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    },
+    {
+      "type": "DF"
+    }
+  ],
+  "duration": "1 раунд/1 УЗ",
+  "subschool_text": "созидание",
+  "subschool": [
+    "creation"
+  ],
+  "type": "spell",
+  "component_text": "С, Ж, СФ",
+  "name": "Защитный Дух",
+  "engName": "Protective Spirit",
+  "spell_resistance": "нет",
+  "target": "вы сами",
+  "translator": "Максим Максименко"
+}

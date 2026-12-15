@@ -1,0 +1,40 @@
+{
+  "body": "<p>Вы предугадываете самые уязвимые части разума вашего противника и перегружаете его избытком психической информации. Эта атака наносит <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> единиц урона за уровень заклинателя (максимум <a href=\"/dice?notation=10d8&roll\" class=\"link\">10d8</a>). Цель может пройти испытание Воли для уменьшения урона на половину. Эта атака не действует на существ без значения <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a>. Это заклинание может быть занижено.</p>",
+  "school": "прорицание",
+  "saving_throw": "Воли 1/2 урона",
+  "description": "Ментально нанесите <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> единиц урона за уровень (максимум <a href=\"/dice?notation=10d8&roll\" class=\"link\">10d8</a>).",
+  "source": "Occult Adventures",
+  "url": "pfsrd://Occult Adventures/Spells/Mind Thrust III",
+  "spell_resistance": "да",
+  "casting_time": "1 основное действие",
+  "level_text": "Экстрасенс: 3",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "levels": [
+    {
+      "class": "Экстрасенс",
+      "level": 3
+    }
+  ],
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "одно существо"
+    }
+  ],
+  "components": [
+    {
+      "type": "S"
+    }
+  ],
+  "duration": "мгновенное",
+  "type": "spell",
+  "component_text": "Ж",
+  "name": "Удар разума III",
+  "engName": "Mind Thrust III",
+  "translator": null,
+  "subschool_text": "разум",
+  "subschool": [
+    "разум"
+  ],
+  "target": "одно существо"
+}

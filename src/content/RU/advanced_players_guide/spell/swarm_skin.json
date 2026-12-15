@@ -1,0 +1,68 @@
+{
+  "body": "<p>Вы превращаете все свои мягкие ткани в рой насекомых или других существ и отправляете их выполнять задания, не оставляя ничего, кроме ваших костей и снаряжения. Эти рои обладают всеми своими обычными качествами и способностями, но также несут крошечную часть вашего сознания, которая позволяет вам воспринимать то, что они делают, и контролировать их действия. Находясь в этой форме, вы не можете использовать какие-либо свои собственные способности или предпринимать какие-либо действия, кроме контроля над роями.\nКаждый раз, когда вы используете это заклинание, вы получаете количество уровней, равное вашему УЗ, и любой рой, выбранный вами для создания, стоит одного или нескольких из этих уровней. Вы можете «тратить» свои уровни на создание любой комбинации стай, если их общее количество не превышает ваш УЗ.\n<div class=\"tableBlock\">\n\t<table class=\"commonTable\">\n\t\t<thead>\n\t\t\t<tr>\n\t\t\t\t<td>Количество уровней</td>\n\t\t\t\t<td>Тип роя</td>\n\t\t\t</tr>\n\t\t</thead>\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td>2</td>\n\t\t\t\t<td>Рой пауков</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>4</td>\n\t\t\t\t<td>Рой крыс</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>6</td>\n\t\t\t\t<td>Рой крабов, рой ос</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>8</td>\n\t\t\t\t<td>Рой многоножек, рой кровососов</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>10</td>\n\t\t\t\t<td>Рой муравьев-солдатов</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t</table>\n</div>\nКак только вы создадите эти рои, они будут существовать до уничтожения или пока вы не прикажете им вернуться в ваше тело. Когда все рои вернутся в ваше тело или будут уничтожены, ваша плоть снова обернется вокруг ваших костей, и вы вновь обретете способность действовать нормально. Если ваши кости находятся не там, где вы их оставили, вам необходимо будет сначала найти их, чтобы получить доступ к своему телу. Вы всегда знаете, уничтожены ли ваши кости, а ваше сознание остается контролировать рои, пока они тоже не будут уничтожены (и тогда наступит ваша смерть). Вы можете использовать рои, чтобы получить помощь, и договориться о том, чтобы кто-то восстановил ваши кости (используя все, что обычно восстанавливает жизнь), после чего вы можете вернуть рои в ваше тело.</p>",
+  "school": "превращение",
+  "description": "Превращает ваше тело в рой вредителей.",
+  "url": "pfsrd://Advanced Players Guide/Spells/Swarm Skin",
+  "type": "spell",
+  "casting_time": "1 основное действие",
+  "level_text": "Ведьма: 6; Друид: 6; Охотник: 6",
+  "source": "Advanced Player's Guide",
+  "range": "на себя",
+  "levels": [
+    {
+      "class": "Ведьма",
+      "level": 6
+    },
+    {
+      "class": "Друид",
+      "level": 6
+    },
+    {
+      "class": "Охотник",
+      "level": 6
+    }
+  ],
+  "effects": [
+    {
+      "name": "Цель",
+      "text": "вы сами"
+    }
+  ],
+  "components": [
+    {
+      "type": "V"
+    },
+    {
+      "type": "S"
+    },
+    {
+      "text": "a crushed insect hive",
+      "type": "M"
+    },
+    {
+      "text": "a crushed insect hive",
+      "type": "DF"
+    }
+  ],
+  "duration": "см. текст",
+  "sections": [
+    {
+      "body": "<table><thead><tr><th>Number of Levels</th><th>Swarm Type(s)</th></tr></thead><tbody><tr class=\"odd\"><td>2 caster levels</td><td>Spider swarm</td></tr><tr class=\"even\"><td>4 caster levels</td><td>Rat swarm</td></tr><tr class=\"odd\"><td>6 caster levels</td><td>Crab swarm, wasp swarm</td></tr><tr class=\"even\"><td>8 caster levels</td><td>Centipede swarm, leech swarm</td></tr><tr class=\"odd\"><td>10 caster levels</td><td>Army ant swarm</td></tr></tbody></table>",
+      "url": "pfsrd://Advanced Players Guide/Spells/Swarm Skin/Number of Levels",
+      "type": "table",
+      "name": "Number of Levels",
+      "source": "Advanced Player's Guide"
+    },
+    {
+      "body": "<p>Once you create these swarms they remain in existence until destroyed or you order them to return to your body. When all swarms have returned to your body or are destroyed, your flesh wraps itself back around your bones and you regain the ability to act normally. If your bones are not where you left them you must first locate them in order to regain access to your body. You always know if your bones are destroyed and your consciousness remains in control of the swarms until they too are destroyed (and your die). If you can use the swarms to get help and arrange for someone to repair your bones (using anything that would normally restore you to life), at which point you can return the swarms to your body. </p>",
+      "source": "Advanced Player's Guide",
+      "type": "section"
+    }
+  ],
+  "component_text": "С, Ж, Р/СФ (разрушенный улей насекомых)",
+  "name": "Кожа из роя",
+  "engName": "Swarm Skin",
+  "spell_resistance": "нет",
+  "target": "вы сами",
+  "translator": null
+}
