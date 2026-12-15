@@ -45,9 +45,9 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
 
 <Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
-    <a href="/">Главная</a> /
-    <a href={`/${lang}`}>{lang}</a> /
-    <a href={`/${lang}/${book}/feat`}>Черты ({book.replace(/_/g, ' ')})</a>
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/feat`}>Черты ({book.replace(/_/g, ' ')})</AppLink>
   </div>
 
   <article class="card feat-card" data-view={initialMode}>

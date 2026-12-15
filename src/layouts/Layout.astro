@@ -1,4 +1,7 @@
 ---
+import AppLink from '../components/AppLink.astro';
+// ... остальные импорты
+
 interface Props {
   title: string;
 }
@@ -71,10 +74,10 @@ const { title } = Astro.props;
   </head>
   <body>
     <header>
-      <a href="/">Pathfinder 1e SRD (RU / ENG)</a>
+      <AppLink href="/">Pathfinder 1e SRD (RU / ENG)</AppLink>
       <nav>
-        <a href="/RU" style="margin-right: 1rem;">Русский (RU)</a>
-        <a href="/ENG">English (ENG)</a>
+    <AppLink href="/RU">Русский (RU) </AppLink>
+    <AppLink href="/ENG">English (ENG)</AppLink>
       </nav>
     </header>
     <main>

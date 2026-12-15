@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../../../../layouts/Layout.astro';
+import AppLink from '../../../../components/AppLink.astro';
 
 export async function getStaticPaths() {
   const spells = await getCollection('spell');
@@ -34,7 +35,7 @@ const sortedSpells = spells.sort((a, b) => {
 
 <Layout title={`Заклинания — ${book} (${lang})`}>
   <div class="card">
-    <a href="/">← На главную</a>
+    <AppLink href="/">← На главную</AppLink>
     <h1 style="margin: 0.5rem 0;">Заклинания: {book.replace(/_/g, ' ')} ({lang})</h1>
     <p>Всего в разделе: <strong>{sortedSpells.length}</strong></p>
 
@@ -66,9 +67,9 @@ const sortedSpells = spells.sort((a, b) => {
           return (
             <tr data-search={`${ruTitle} ${engTitle}`.toLowerCase()}>
               <td>
-                <a href={`/${lang}/${book}/spell/${slug}`} style="font-weight: 600; color: var(--accent);">
+                <AppLink href={`/${lang}/${book}/spell/${slug}`} style="font-weight: 600; color: var(--accent);">
                   {ruTitle}
-                </a>
+                </AppLink>
                 {ruTitle !== engTitle && (
                   <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
                 )}

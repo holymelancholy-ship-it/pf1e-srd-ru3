@@ -1,525 +1,525 @@
 {
-    "body": "<p>For some, there is only rage. In the ways of their people, in the fury of their passion, in the howl of battle, conflict is all these brutal souls know. Savages, hired muscle, masters of vicious martial techniques, they are not soldiers or professional warriors&mdash;they are the battle possessed, creatures of slaughter and spirits of war. Known as barbarians, these warmongers know little of training, preparation, or the rules of warfare; for them, only the moment exists, with the foes that stand before them and the knowledge that the next moment might hold their death. They possess a sixth sense in regard to danger and the endurance to weather all that might entail. These brutal warriors might rise from all walks of life, both civilized and savage, though whole societies embracing such philosophies roam the wild places of the world. Within barbarians storms the primal spirit of battle, and woe to those who face their rage.</p>", 
-    "name": "Barbarian", 
-    "source": "Core Rulebook", 
-    "url": "pfsrd://Core Rulebook/Classes/Barbarian", 
-    "type": "class", 
-    "image": "Barbarian.png", 
-    "subtype": "core", 
-    "hit_die": "d12", 
-    "alt": "Amiri", 
-    "sections": [
+  "body": "<p>Для некоторых в жизни есть только ярость. В делах, в любви или в сражениях им важно только одно — борьба. Они дикари, наемники, мастера жестокого боя. Из них не выходит хороших солдат или профессиональных воинов — слишком они одержимы жаждой убийства и духом войны. Их называют варварами. Муштра, планирование и правила честного боя не для них. Им важен лишь тот единственный миг, когда они сойдутся с врагом лицом к лицу и жизнь их повиснет на волоске. Они обладают чутьем на опасность и способны вынести любые тяготы. Варваров можно найти и в цивилизованных, и в диких землях. Есть в мире места, где обитают целые племена таких дикарей. В груди варвара бушует первобытное пламя битвы, и горе тому, кто вызовет его ярость.</p>",
+  "name": "Варвар",
+  "source": "Core Rulebook",
+  "url": "pfsrd://Core Rulebook/Classes/Barbarian",
+  "type": "class",
+  "image": "Barbarian.png",
+  "subtype": "core",
+  "hit_die": "d12",
+  "alt": "Amiri",
+  "sections": [
+    {
+      "body": "<p>Варвары — превосходные бойцы, чья стойкость и воинственность позволяют справляться с врагами, кажущимися превосходящими их силой. Ярость дарует им мощь и храбрость, равных которым нет. Варвары устремляются в бой, сметая все на своем пути.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Роль"
+    },
+    {
+      "body": "<p>В таблице ниже указано стартовое богатство персонажей-варваров. Кроме того, каждый персонаж начинает игру с экипировкой на сумму 10 зм или меньше.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p>Barbarians excel in combat, possessing the martial prowess and fortitude to take on foes seemingly far superior to themselves. With rage granting them boldness and daring beyond that of most other warriors, barbarians charge furiously into battle and ruin all who would stand in their way.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Role"
-        }, 
-        {
-            "body": "<p>The following table lists the starting gold piece value for barbarian characters. In addition, each character begins play with an outfit worth 10 gp or less.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<table><caption>Table: Starting Wealth</caption><thead><tr><th>Class</th><th>Starting Wealth</th><th>Average</th></tr></thead><tr class=\"even\"><td>Barbarian</td><td>3d6 &times; 10 gp</td><td>105 gp</td></tr></table>", 
-                    "source": "Core Rulebook", 
-                    "type": "table"
-                }
-            ], 
-            "name": "Starting Wealth", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>The barbarian's class skills are Acrobatics (Dex), Climb (Str), Craft (Int), Handle Animal (Cha), Intimidate (Cha), Knowledge (nature) (Int), Perception (Wis), Ride (Dex), Survival (Wis), and Swim (Str).</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p>4 + Int modifier.</p>", 
-                    "type": "section", 
-                    "sections": [
-                        {
-                            "body": "<table id=\"table-3-2-barbarian\"><caption>Table: Barbarian</caption><thead><tr><th>Level</th><th>Base Attack Bonus</th><th>Fort Save</th><th>Ref Save</th><th>Will Save</th><th>Special</th></tr></thead><tr class=\"odd\"><td>1st</td><td>+1</td><td>+2</td><td>+0</td><td>+0</td><td>Fast movement, rage</td></tr><tr class=\"even\"><td>2nd</td><td>+2</td><td>+3</td><td>+0</td><td>+0</td><td>Rage power, uncanny dodge</td></tr><tr class=\"odd\"><td>3rd</td><td>+3</td><td>+3</td><td>+1</td><td>+1</td><td>Trap sense +1</td></tr><tr class=\"even\"><td>4th</td><td>+4</td><td>+4</td><td>+1</td><td>+1</td><td>Rage power</td></tr><tr class=\"odd\"><td>5th</td><td>+5</td><td>+4</td><td>+1</td><td>+1</td><td>Improved uncanny dodge</td></tr><tr class=\"even\"><td>6th</td><td>+6/+1</td><td>+5</td><td>+2</td><td>+2</td><td>Rage power, Trap sense +2</td></tr><tr class=\"odd\"><td>7th</td><td>+7/+2</td><td>+5</td><td>+2</td><td>+2</td><td>Damage reduction 1/&mdash;</td></tr><tr class=\"even\"><td>8th</td><td>+8/+3</td><td>+6</td><td>+2</td><td>+2</td><td>Rage power</td></tr><tr class=\"odd\"><td>9th</td><td>+9/+4</td><td>+6</td><td>+3</td><td>+3</td><td>Trap sense +3</td></tr><tr class=\"even\"><td>10th</td><td>+10/+5</td><td>+7</td><td>+3</td><td>+3</td><td>Damage reduction 2/&mdash;, Rage power</td></tr><tr class=\"odd\"><td>11th</td><td>+11/+6/+1</td><td>+7</td><td>+3</td><td>+3</td><td>Greater rage</td></tr><tr class=\"even\"><td>12th</td><td>+12/+7/+2</td><td>+8</td><td>+4</td><td>+4</td><td>Rage power, Trap sense +4</td></tr><tr class=\"odd\"><td>13th</td><td>+13/+8/+3</td><td>+8</td><td>+4</td><td>+4</td><td>Damage reduction 3/&mdash;</td></tr><tr class=\"even\"><td>14th</td><td>+14/+9/+4</td><td>+9</td><td>+4</td><td>+4</td><td>Indomitable will, Rage power</td></tr><tr class=\"odd\"><td>15th</td><td>+15/+10/+5</td><td>+9</td><td>+5</td><td>+5</td><td>Trap sense +5</td></tr><tr class=\"even\"><td>16th</td><td>+16/+11/+6/+1</td><td>+10</td><td>+5</td><td>+5</td><td>Damage reduction 4/&mdash;, Rage power</td></tr><tr class=\"odd\"><td>17th</td><td>+17/+12/+7/+2</td><td>+10</td><td>+5</td><td>+5</td><td>Tireless rage</td></tr><tr class=\"even\"><td>18th</td><td>+18/+13/+8/+3</td><td>+11</td><td>+6</td><td>+6</td><td>Rage power, Trap sense +6</td></tr><tr class=\"odd\"><td>19th</td><td>+19/+14/+9/+4</td><td>+11</td><td>+6</td><td>+6</td><td>Damage reduction 5/&mdash;</td></tr><tr class=\"even\"><td>20th</td><td>+20/+15/+10/+5</td><td>+12</td><td>+6</td><td>+6</td><td>Mighty rage, Rage power</td></tr></table>", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Skills/Skill Ranks per Level/Table Barbarian", 
-                            "type": "table", 
-                            "name": "Table: Barbarian", 
-                            "source": "Core Rulebook"
-                        }
-                    ], 
-                    "name": "Skill Ranks per Level", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Class Skills", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>All of the following are class features of the barbarian.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p>A barbarian is proficient with all simple and martial weapons, light armor, medium armor, and shields (except tower shields).</p>", 
-                    "source": "Core Rulebook", 
-                    "type": "section", 
-                    "name": "Weapon and Armor Proficiency"
-                }, 
-                {
-                    "body": "<p id=\"fast-movement\">A barbarian's land speed is faster than the norm for her race by +10 feet. This benefit applies only when she is wearing no armor, light armor, or medium armor, and not carrying a heavy load. Apply this bonus before modifying the barbarian's speed because of any load carried or armor worn. This bonus stacks with any other bonuses to the barbarian's land speed.</p>", 
-                    "name": "Fast Movement", 
-                    "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Fast Movement", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"rage\">A barbarian can call upon inner reserves of strength and ferocity, granting her additional combat prowess. Starting at 1st level, a barbarian can rage for a number of rounds per day equal to 4 + her Constitution modifier. At each level after 1st, she can rage for 2 additional rounds. Temporary increases to Constitution, such as those gained from rage and spells like <i>bear's endurance</i>, do not increase the total number of rounds that a barbarian can rage per day. A barbarian can enter rage as a free action. The total number of rounds of rage per day is renewed after resting for 8 hours, although these hours do not need to be consecutive.</p><p>While in rage, a barbarian gains a +4 morale bonus to her Strength and Constitution, as well as a +2 morale bonus on Will saves. In addition, she takes a &ndash;2 penalty to Armor Class. The increase to Constitution grants the barbarian 2 hit points per Hit Dice, but these disappear when the rage ends and are not lost first like temporary hit points. While in rage, a barbarian cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration.</p><p>A barbarian can end her rage as a free action and is fatigued after rage for a number of rounds equal to 2 times the number of rounds spent in the rage. A barbarian cannot enter a new rage while fatigued or exhausted but can otherwise enter rage multiple times during a single encounter or combat. If a barbarian falls unconscious, her rage immediately ends, placing her in peril of death.</p>", 
-                    "name": "Rage", 
-                    "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"rage-powers\">As a barbarian gains levels, she learns to use her rage in new ways. Starting at 2nd level, a barbarian gains a rage power. She gains another rage power for every two levels of barbarian attained after 2nd level. A barbarian gains the benefits of rage powers only while raging, and some of these powers require the barbarian to take an action first. Unless otherwise noted, a barbarian cannot select an individual power more than once.</p>", 
-                    "name": "Rage Powers", 
-                    "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers", 
-                    "sections": [
-                        {
-                            "body": "<p id=\"rage-powers-animal-fury\">While raging, the barbarian gains a bite attack. If used as part of a full attack action, the bite attack is made at the barbarian's full base attack bonus &ndash;5. If the bite hits, it deals 1d4 points of damage (assuming the barbarian is Medium; 1d3 points of damage if Small) plus half the barbarian's Strength modifier. A barbarian can make a bite attack as part of the action to maintain or break free from a grapple. This attack is resolved before the grapple check is made. If the bite attack hits, any grapple checks made by the barbarian against the target this round are at a +2 bonus.</p>", 
-                            "name": "Animal Fury", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Animal Fury", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-clear-mind\"> <i></i>A barbarian may reroll a failed Will save. This power is used as an immediate action after the first save is attempted, but before the results are revealed by the GM. The barbarian must take the second result, even if it is worse. A barbarian must be at least 8th level before selecting this power. This power can only be used once per rage.</p>", 
-                            "name": "Clear Mind", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Clear Mind", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-fearless-rage\">While raging, the barbarian is immune to the shaken and frightened conditions. A barbarian must be at least 12th level before selecting this rage power.</p>", 
-                            "name": "Fearless Rage", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Fearless Rage", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-guarded-stance-copy-346\"> <i></i>The barbarian gains a +1 dodge bonus to her Armor Class against melee attacks for a number of rounds equal to the barbarian's current Constitution modifier (minimum 1). This bonus increases by +1 for every 6 levels the barbarian has attained. Activating this ability is a move action that does not provoke an attack of opportunity.</p>", 
-                            "name": "Guarded Stance", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Guarded Stance", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-increased-damage-reduction\"> <i></i>The barbarian's damage reduction increases by 1/&mdash;. This increase is always active while the barbarian is raging. A barbarian can select this rage power up to three times. Its effects stack. A barbarian must be at least 8th level before selecting this rage power.</p>", 
-                            "name": "Increased Damage Reduction", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Increased Damage Reduction", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-internal-fortitude\">While raging, the barbarian is immune to the sickened and nauseated conditions. A barbarian must be at least 8th level before selecting this rage power.</p>", 
-                            "name": "Internal Fortitude", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Internal Fortitude", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-intimidating-glare\"> <i></i>The barbarian can make an Intimidate check against one adjacent foe as a move action. If the barbarian successfully demoralizes her opponent, the foe is shaken for 1d4 rounds + 1 round for every 5 points by which the barbarian's check exceeds the DC.</p>", 
-                            "name": "Intimidating Glare", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Intimidating Glare", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-knockback\"> <i></i>Once per round, the barbarian can make a bull rush attempt against one target in place of a melee attack. If successful, the target takes damage equal to the barbarian's Strength modifier and is moved back as normal. The barbarian does not need to move with the target if successful. This does not provoke an attack of opportunity.</p>", 
-                            "name": "Knockback", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Knockback", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-low-light-vision\"> <i></i>The barbarian's senses sharpen and she gains low-light vision while raging.</p>", 
-                            "name": "Low-Light Vision", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Low-Light Vision", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-mighty-swing\"> <i></i>The barbarian automatically confirms a critical hit. This power is used as an immediate action once a critical threat has been determined. A barbarian must be at least 12th level before selecting this power. This power can only be used once per rage.</p>", 
-                            "name": "Mighty Swing", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Mighty Swing", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-moment-of-clarity\"> <i></i>The barbarian does not gain any benefits or take any of the penalties from rage for 1 round. Activating this power is a swift action. This includes the penalty to Armor Class and the restriction on what actions can be performed. This round still counts against her total number of rounds of rage per day. This power can only be used once per rage.</p>", 
-                            "name": "Moment of Clarity", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Moment of Clarity", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-night-vision\"> <i></i>The barbarian's senses grow incredibly sharp while raging and she gains darkvision 60 feet. A barbarian must have low-light vision as a rage power or a racial trait to select this rage power.</p>", 
-                            "name": "Night Vision", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Night Vision", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-no-escape\">The barbarian can move up to double her normal speed as an immediate action but she can only use this ability when an adjacent foe uses a withdraw action to move away from her. She must end her movement adjacent to the enemy that used the withdraw action. The barbarian provokes attacks of opportunity as normal during this movement. This power can only be used once per rage.</p>", 
-                            "name": "No Escape", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/No Escape", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-powerful-blow\">The barbarian gains a +1 bonus on a single damage roll. This bonus increases by +1 for every 4 levels the barbarian has attained. This power is used as a swift action before the roll to hit is made. This power can only be used once per rage.</p>", 
-                            "name": "Powerful Blow", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Powerful Blow", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-quick-reflexes\">While raging, the barbarian can make one additional attack of opportunity per round.</p>", 
-                            "name": "Quick Reflexes", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Quick Reflexes", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-raging-climber\">When raging, the barbarian adds her level as an enhancement bonus on all Climb skill checks.</p>", 
-                            "name": "Raging Climber", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Raging Climber", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-raging-leaper\">When raging, the barbarian adds her level as an enhancement bonus on all Acrobatics skill checks made to jump. When making a jump in this way, the barbarian is always considered to have a running start.</p>", 
-                            "name": "Raging Leaper", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Raging Leaper", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-raging-swimmer\">When raging, the barbarian adds her level as an enhancement bonus on all Swim skill checks.</p>", 
-                            "name": "Raging Swimmer", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Raging Swimmer", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-renewed-vigor\"> <i></i>As a standard action, the barbarian heals 1d8 points of damage + her Constitution modifier. For every four levels the barbarian has attained above 4th, this amount of damage healed increases by 1d8, to a maximum of 5d8 at 20th level. A barbarian must be at least 4th level before selecting this power. This power can be used only once per day and only while raging.</p>", 
-                            "name": "Renewed Vigor", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Renewed Vigor", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-rolling-dodge\">The barbarian gains a +1 dodge bonus to her Armor Class against ranged attacks for a number of rounds equal to the barbarian's current Constitution modifier (minimum 1). This bonus increases by +1 for every 6 levels the barbarian has attained. Activating this ability is a move action that does not provoke an attack of opportunity.</p>", 
-                            "name": "Rolling Dodge", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Rolling Dodge", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-roused-anger\"> <i></i>The barbarian may enter a rage even if fatigued. While raging after using this ability, the barbarian is immune to the fatigued condition. Once this rage ends, the barbarian is exhausted for 10 minutes per round spent raging.</p>", 
-                            "name": "Roused Anger", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Roused Anger", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-scent\"> <i></i>The barbarian gains the scent ability while raging and can use this ability to locate unseen foes (see Special Abilities for rules on the scent ability).</p>", 
-                            "name": "Scent", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Scent", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-strength-surge\"> <i></i>The barbarian adds her barbarian level on one Strength check or combat maneuver check, or to her Combat Maneuver Defense when an opponent attempts a maneuver against her. This power is used as an immediate action. This power can only be used once per rage.</p>", 
-                            "name": "Strength Surge", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Strength Surge", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-superstition\">The barbarian gains a +2 morale bonus on saving throws made to resist spells, supernatural abilities, and spell-like abilities. This bonus increases by +1 for every 4 levels the barbarian has attained. While raging, the barbarian cannot be a willing target of any spell and must make saving throws to resist all spells, even those cast by allies.</p>", 
-                            "name": "Superstition", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Superstition", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-surprise-accuracy\"> <i></i>The barbarian gains a +1 morale bonus on one attack roll. This bonus increases by +1 for every 4 levels the barbarian has attained. This power is used as a swift action before the roll to hit is made. This power can only be used once per rage.</p>", 
-                            "name": "Surprise Accuracy", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Surprise Accuracy", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-swift-foot\"> <i></i>The barbarian gains a 5-foot enhancement bonus to her speed. This increase is always active while the barbarian is raging. A barbarian can select this rage power up to three times. Its effects stack. </p>", 
-                            "name": "Swift Foot", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Swift Foot", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-terrifying-howl\"> <i></i>The barbarian unleashes a terrifying howl as a standard action. All shaken enemies within 30 feet must make a Will save (DC equal to 10 + 1/2 the barbarian's level + the barbarian's Strength modifier) or be panicked for 1d4+1 rounds. Once an enemy has made a save versus terrifying howl (successful or not), it is immune to this power for 24 hours. A barbarian must have the intimidating glare rage power to select this rage power. A barbarian must be at least 8th level before selecting this power.</p>", 
-                            "name": "Terrifying Howl", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Terrifying Howl", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"rage-powers-unexpected-strike\">The barbarian can make an attack of opportunity against a foe that moves into any square threatened by the barbarian, regardless of whether or not that movement would normally provoke an attack of opportunity. This power can only be used once per rage. A barbarian must be at least 8th level before selecting this power.</p>", 
-                            "name": "Unexpected Strike", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Unexpected Strike", 
-                            "ability_types": {
-                                "ability_type": "Extraordinary"
-                            }, 
-                            "subtype": "barbarian_rage_power", 
-                            "type": "ability"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "source": "Advanced Player's Guide", 
-                    "type": "link", 
-                    "name": "Rage Powers: Advanced Player's Guide"
-                }, 
-                {
-                    "source": "Ultimate Combat", 
-                    "type": "link", 
-                    "name": "Rage Powers: Ultimate Combat"
-                }, 
-                {
-                    "body": "<p id=\"uncanny-dodge-barbarian\">At 2nd level, a barbarian gains the ability to react to danger before her senses would normally allow her to do so. She cannot be caught flat-footed, even if the attacker is invisible. She still loses her Dexterity bonus to AC if immobilized. A barbarian with this ability can still lose her Dexterity bonus to AC if an opponent successfully uses the feint action against her.</p><p>If a barbarian already has uncanny dodge from a different class, she automatically gains improved uncanny dodge (see below) instead.</p>", 
-                    "name": "Uncanny Dodge", 
-                    "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Uncanny Dodge", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"trap-sense-barbarian\">At 3rd level, a barbarian gains a +1 bonus on Reflex saves made to avoid traps and a +1 dodge bonus to AC against attacks made by traps. These bonuses increase by +1 every three barbarian levels thereafter (6th, 9th, 12th, 15th, and 18th level). Trap sense bonuses gained from multiple classes stack.</p>", 
-                    "name": "Trap Sense", 
-                    "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Trap Sense", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"improved-uncanny-dodge-barbarian\">At 5th level and higher, a barbarian can no longer be flanked. This defense denies a rogue the ability to sneak attack the barbarian by flanking her, unless the attacker has at least four more rogue levels than the target has barbarian levels.</p><p>If a character already has uncanny dodge (see above) from another class, the levels from the classes that grant uncanny dodge stack to determine the minimum rogue level required to flank the character.</p>", 
-                    "name": "Improved Uncanny Dodge", 
-                    "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Improved Uncanny Dodge", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"damage-reduction-barbarian\">At 7th level, a barbarian gains damage reduction. Subtract 1 from the damage the barbarian takes each time she is dealt damage from a weapon or a natural attack. At 10th level, and every three barbarian levels thereafter (13th, 16th, and 19th level), this damage reduction rises by 1 point. Damage reduction can reduce damage to 0 but not below 0.</p>", 
-                    "name": "Damage Reduction", 
-                    "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Damage Reduction", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"greater-rage\">At 11th level, when a barbarian enters rage, the morale bonus to her Strength and Constitution increases to +6 and the morale bonus on her Will saves increases to +3.</p>", 
-                    "name": "Greater Rage", 
-                    "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Greater Rage", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"indomitable-will\">While in rage, a barbarian of 14th level or higher gains a +4 bonus on Will saves to resist enchantment spells. This bonus stacks with all other modifiers, including the morale bonus on Will saves she also receives during her rage.</p>", 
-                    "name": "Indomitable Will", 
-                    "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Indomitable Will", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"tireless-rage\">Starting at 17th level, a barbarian no longer becomes fatigued at the end of her rage.</p>", 
-                    "name": "Tireless Rage", 
-                    "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Tireless Rage", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"mighty-rage\">At 20th level, when a barbarian enters rage, the morale bonus to her Strength and Constitution increases to +8 and the morale bonus on her Will saves increases to +4.</p>", 
-                    "name": "Mighty Rage", 
-                    "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Mighty Rage", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }
-            ], 
-            "name": "Class Features", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Barbarian Archetypes", 
-            "type": "section", 
-            "sections": [
-                {
-                    "source": "Advanced Player's Guide", 
-                    "type": "link", 
-                    "name": "Barbarian Archetypes: Advanced Player's Guide"
-                }, 
-                {
-                    "source": "Ultimate Combat", 
-                    "type": "link", 
-                    "name": "Barbarian Archetypes: Ultimate Combat"
-                }
-            ], 
-            "name": "Barbarian Archetypes", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>A barbarian who becomes lawful loses the ability to rage and cannot gain more levels as a barbarian. She retains all other benefits of the class.</p>", 
-            "url": "pfsrd://Core Rulebook/Classes/Barbarian/Ex-Barbarians", 
-            "type": "section", 
-            "name": "Ex-Barbarians", 
-            "source": "Core Rulebook"
+          "body": "<table><caption>Таблица: Стартовое богатство</caption><thead><tr><th>Класс</th><th>Стартовое богатство</th><th>Среднее</th></tr></thead><tr class=\"even\"><td>Варвар</td><td>3d6 × 10 зм</td><td>105 зм</td></tr></table>",
+          "source": "Core Rulebook",
+          "type": "table"
         }
-    ], 
-    "alignment": "Any nonlawful."
+      ],
+      "name": "Стартовое богатство",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>Классовыми навыками варвара являются: Акробатика (Лвк), Верховая езда (Лвк), Внимание (Мдр), Выживание (Мдр), Дрессировка (Хар), Запугивание (Хар), Знание (природа) (Инт), Лазание (Сил), Плавание (Сил), Ремесло (Инт).</p>",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p>4 + модификатор Интеллекта.</p>",
+          "type": "section",
+          "sections": [
+            {
+              "body": "<table id=\"table-3-2-barbarian\"><caption>Таблица: Варвар</caption><thead><tr><th>Уровень</th><th>БМА</th><th>Стойкость</th><th>Реакция</th><th>Воля</th><th>Special</th></tr></thead><tr class=\"odd\"><td>1st</td><td>+1</td><td>+2</td><td>+0</td><td>+0</td><td>Быстрое перемещение, ярость</td></tr><tr class=\"even\"><td>2nd</td><td>+2</td><td>+3</td><td>+0</td><td>+0</td><td>Дар ярости, невероятное уклонение</td></tr><tr class=\"odd\"><td>3rd</td><td>+3</td><td>+3</td><td>+1</td><td>+1</td><td>Чутье на ловушки +1</td></tr><tr class=\"even\"><td>4th</td><td>+4</td><td>+4</td><td>+1</td><td>+1</td><td>Дар ярости</td></tr><tr class=\"odd\"><td>5th</td><td>+5</td><td>+4</td><td>+1</td><td>+1</td><td>Невероятное уклонение+</td></tr><tr class=\"even\"><td>6th</td><td>+6/+1</td><td>+5</td><td>+2</td><td>+2</td><td>Дар ярости, чутье на ловушки +2</td></tr><tr class=\"odd\"><td>7th</td><td>+7/+2</td><td>+5</td><td>+2</td><td>+2</td><td>Снижение урона 1/-</td></tr><tr class=\"even\"><td>8th</td><td>+8/+3</td><td>+6</td><td>+2</td><td>+2</td><td>Дар ярости</td></tr><tr class=\"odd\"><td>9th</td><td>+9/+4</td><td>+6</td><td>+3</td><td>+3</td><td>Чутье на ловушки +3</td></tr><tr class=\"even\"><td>10th</td><td>+10/+5</td><td>+7</td><td>+3</td><td>+3</td><td>Снижение урона 2/—, Дар ярости</td></tr><tr class=\"odd\"><td>11th</td><td>+11/+6/+1</td><td>+7</td><td>+3</td><td>+3</td><td>Бешеная ярость</td></tr><tr class=\"even\"><td>12th</td><td>+12/+7/+2</td><td>+8</td><td>+4</td><td>+4</td><td>Дар ярости, Чутье на ловушки +4</td></tr><tr class=\"odd\"><td>13th</td><td>+13/+8/+3</td><td>+8</td><td>+4</td><td>+4</td><td>Снижение урона 3/—</td></tr><tr class=\"even\"><td>14th</td><td>+14/+9/+4</td><td>+9</td><td>+4</td><td>+4</td><td>Несокрушимая воля, дар ярости</td></tr><tr class=\"odd\"><td>15th</td><td>+15/+10/+5</td><td>+9</td><td>+5</td><td>+5</td><td>Чутье на ловушки +5</td></tr><tr class=\"even\"><td>16th</td><td>+16/+11/+6/+1</td><td>+10</td><td>+5</td><td>+5</td><td>Снижение урона 4/—, Дар ярости</td></tr><tr class=\"odd\"><td>17th</td><td>+17/+12/+7/+2</td><td>+10</td><td>+5</td><td>+5</td><td>Безмерная ярость</td></tr><tr class=\"even\"><td>18th</td><td>+18/+13/+8/+3</td><td>+11</td><td>+6</td><td>+6</td><td>Дар ярости, Чутье на ловушки +6</td></tr><tr class=\"odd\"><td>19th</td><td>+19/+14/+9/+4</td><td>+11</td><td>+6</td><td>+6</td><td>Снижение урона 5/—</td></tr><tr class=\"even\"><td>20th</td><td>+20/+15/+10/+5</td><td>+12</td><td>+6</td><td>+6</td><td>Сокрушительная ярость, Дар ярости</td></tr></table>",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Skills/Skill Ranks per Level/Table Barbarian",
+              "type": "table",
+              "name": "Table: Barbarian",
+              "source": "Core Rulebook"
+            }
+          ],
+          "name": "Пункты навыков за уровень",
+          "source": "Core Rulebook"
+        }
+      ],
+      "name": "Классовые навыки",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>У класса Варвар есть следующие особенности.</p>",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p>Варвар умеет обращаться со всем простым и особым оружием, использовать легкие и средние доспехи, а также щиты (кроме башенных).</p>",
+          "source": "Core Rulebook",
+          "type": "section",
+          "name": "Ношение брони и обращение с оружием"
+        },
+        {
+          "body": "<p id=\"fast-movement\">Базовая скорость варвара увеличивается по сравнению с обычной для его народа на 10 футов. Это преимущество теряется, если на варваре тяжелый доспех или персонаж тяжело нагружен. Этот модификатор применяется до того, как скорость варвара модифицируется доспехом или нагрузкой. Он складывается с любыми другими модификаторами скорости.</p>",
+          "name": "Быстрое перемещение",
+          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Fast Movement",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p id=\"rage\">Варвар может пробуждать в себе мощь и свирепость, дающие ему преимущество в бою. Начиная с 1 уровня варвар каждый день может пребывать в ярости количество раундов, равное 4 + модификатор Выносливости. За каждый уровень после первого он может проводить в ярости на 2 раунда в день больше. Временные увеличения Выносливости (например, полученные от приступа ярости или заклинаний вроде медвежьей стойкости) не увеличивают это значение. Впадение в ярость — свободное действие. Количество доступных варвару раундов ярости возвращается к максимуму после 8 часов отдыха, но этот отдых необязательно должен быть непрерывным.</p><p>Пока варвар в ярости, он получает +4 (боевой дух) к Силе и Выносливости, а также +2 (боевой дух) к испытаниям Воли. Кроме того, он получает -2 к КБ. Увеличение Выносливости дает ему +2 ПЗ за каждую КЗ, но эти ПЗ пропадают, когда кончается ярость. Они не теряются первыми, как временные ПЗ. Варвар в ярости неспособен применять навыки, зависящие от Харизмы, Ловкости или Интеллекта (кроме Акробатики, Полета, Запугивания и Верховой езды), а также любые способности, требующие терпения или концентрации. Варвар может в любой момент прервать приступ ярости (свободное действие); по его окончании он считается утомленным в течение вдвое большего количества раундов, чем провел в ярости. Варвар не может впасть в ярость снова, пока он утомлен или обессилен, но других ограничений на повторное впадение в ярость в течение одного боя или иной ситуации у него нет. Если варвар оказывается без сознания, его ярость мгновенно проходит, что нередко грозит смертью.</p>",
+          "name": "Ярость",
+          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p id=\"rage-powers\">По мере роста в уровне варвар находит для своей ярости новые применения. На 2 уровне он получает дар ярости и далее приобретает по дару ярости за каждые последующие два уровня. Все преимущества даров работают только во время приступа ярости, а для некоторых из них требуются еще и определенные действия самого варвара. Если не сказано иное, варвар может выбрать любой дар ярости только один раз.</p>",
+          "name": "Дары ярости",
+          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers",
+          "sections": [
+            {
+              "body": "<p id=\"rage-powers-animal-fury\">Звериная ярость (Экс): Находясь в ярости, варвар может атаковать укусом. Если он наносит укус как часть полной атаки, то проверка попадания делается с БМА варвара -5. При попадании варвар среднего размера наносит 1d4 урона, небольшого размера - 1d3 урона, плюс половина модификатора Силы в обоих случаях. Варвар также может укусить в качестве части действия по удержанию захвата или выходу из него. Укус при этом наносится до того, как варвар производит проверку маневра. В случае попадания персонаж получает до конца раунда +2 ко всем таким проверкам.</p>",
+              "name": "Звериная ярость",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Animal Fury",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-clear-mind\">Ясный разум (Экс): Варвар может пройти заново одно испытание Воли. Это требует прерывающего действия, которое совершается сразу после первой попытки пройти испытание, но до того, как ведущий объявит результаты. Варвар должен принять результат второго броска, даже если он окажется хуже. Выбрать этот дар ярости варвар может не раньше 8 уровня. Этот дар применяется только один раз за приступ ярости.</p>",
+              "name": "Ясный разум",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Clear Mind",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-fearless-rage\">Безоглядная ярость (Экс): В ярости варвар невосприимчив к состояниям потрясения и испуга. Выбрать этот дар ярости можно не раньше 12 уровня.</p>",
+              "name": "Безоглядная ярость",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Fearless Rage",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-guarded-stance-copy-346\">Оборонительная стойка (Экс): Варвар получает +1 (уклонение) к КБ против атак в ближнем бою на количество раундов, равное его текущему модификатору Выносливости (минимум +1). Этот бонус возрастает на 1 за каждые шесть уровней варвара. Применение этой способности требует сопутствующего действия и не провоцирует внеочередные атаки.</p>",
+              "name": "Оборонительная стойка",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Guarded Stance",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-increased-damage-reduction\">Снижение урона+ (Экс): Снижение урона варвара увеличивается на 1/-. Оно работает все время, пока варвар в ярости. Этот дар можно брать до трех раз, а его эффекты складываются. Варвар может выбрать этот дар ярости не раньше 8 уровня.</p>",
+              "name": "Снижение урона+",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Increased Damage Reduction",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-internal-fortitude\">Крепость тела (Экс): В ярости варвар невосприимчив к дезориентации и тошноте. Выбрать этот дар ярости варвар может не раньше 8 уровня.</p>",
+              "name": "Крепость тела",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Internal Fortitude",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-intimidating-glare\">Устрашающий взгляд (Экс): В качестве сопутствующего действия варвар может совершить проверку Запугивания против врага на соседней клетке. Если он успешно деморализует противника, тот оказывается потрясен на 1d4 раунда + 1 раунд за каждые 5 пунктов, на которые результат проверки Запугивания превысил СЛ.</p>",
+              "name": "Устрашающий взгляд",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Intimidating Glare",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-knockback\">Отбрасывание (Экс): Один раз в раунд варвар вместо атаки в ближнем бою может попытаться протаранить одного противника. При успехе его жертва получает урон, равный модификатору Силы варвара, и ее отбрасывает прочь по обычным правилам. Варвар не обязан двигаться вслед за противником. Это действие не провоцирует внеочередные атаки.</p>",
+              "name": "Отбрасывание",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Knockback",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-low-light-vision\">Сумеречное зрение (Экс): Когда варвар находится в ярости, его чувства обостряются и он обретает сумеречное зрение.</p>",
+              "name": "Сумеречное зрение",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Low-Light Vision",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-mighty-swing\">Могучий замах (Экс): Варвар автоматически подтверждает критический удар. Этот дар используется в качестве прерывающего действия в тот момент, когда возникает шанс нанести критический удар. Выбрать этот дар ярости варвар может не раньше 12 уровня. Могучий замах применяется только раз за приступ ярости.</p>",
+              "name": "Могучий замах",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Mighty Swing",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-moment-of-clarity\">Мгновение ясности (Экс): Варвар в течение одного раунда не получает ни преимуществ, ни штрафов за ярость (включая штраф к КБ и ограничения на действия). Активация этой способности требует быстрого действия. Раунд мгновенной ясности вычитается из общего числа доступных раундов ярости в день. Этот дар можно применять только один раз за приступ ярости.</p>",
+              "name": "Мгновение ясности",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Moment of Clarity",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-night-vision\">Ночное зрение (Экс): В ярости варвар обретает небывалую зоркость, получая ночное зрение 60 футов. Варвар может выбрать этот дар, только если у него уже есть дар ярости - сумеречное зрение или одноименная особенность народа.</p>",
+              "name": "Ночное зрение",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Night Vision",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-no-escape\">Враг не уйдет (Экс): В качестве прерывающего действия варвар может переместиться на расстояние вплоть до его удвоенной скорости, но только в случае, когда стоящий рядом с ним противник предпринимает отступление. Варвар должен закончить свое перемещение рядом с этим противником. Варвар при этом провоцирует внеочередные атаки по обычным правилам. Этот дар можно использовать только один раз за приступ ярости.</p>",
+              "name": "Враг не уйдет",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/No Escape",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-powerful-blow\">Могучий удар (Экс): Варвар получает +1 к одной проверке урона и еще +1 за каждые четыре уровня. Этот дар требует быстрого действия и применяется перед проверкой попадания. Его можно использовать только один раз за приступ ярости.</p>",
+              "name": "Могучий удар",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Powerful Blow",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-quick-reflexes\">Быстрая реакция (Экс): В ярости варвар может совершать одну дополнительную внеочередную атаку в раунд.</p>",
+              "name": "Быстрая реакция",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Quick Reflexes",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-raging-climber\">Бешеный верхолаз (Экс): В ярости варвар добавляет свой уровень в качестве бонуса (усиление) ко всем проверкам Лазания.</p>",
+              "name": "Бешеный верхолаз",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Raging Climber",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-raging-leaper\">Бешеный прыгун (Экс): В ярости варвар добавляет свой уровень в качестве бонуса (усиление) ко всем проверкам Акробатики при прыжках. При этом варвар всегда считается прыгающим с разбега.</p>",
+              "name": "Бешеный прыгун",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Raging Leaper",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-raging-swimmer\">Бешеный пловец (Экс): В ярости варвар добавляет свой уровень в качестве бонуса (усиление) ко всем проверкам Плавания.</p>",
+              "name": "Бешеный пловец",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Raging Swimmer",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-renewed-vigor\">Восстановление сил (Экс): В качестве основного действия варвар может восстановить себе 1d8 + модификатор Выносливости потерянных ПЗ. За каждые четыре уровня варвара выше 4 он восстанавливает еще +1d8 ПЗ до максимума в 5d8 ПЗ на 20 уровне. Выбрать этот дар ярости варвар может не раньше 4 уровня. Применяется он только раз в день и только когда варвар в ярости.</p>",
+              "name": "Восстановление сил",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Renewed Vigor",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-rolling-dodge\">Уклонение от выстрелов (Экс): Варвар получает +1 (уклонение) к своему КБ против дистанционных атак на количество раундов, равное его текущему модификатору Выносливости (минимум 1). Этот бонус увеличивается на 1 за каждые шесть уровней варвара. Применение этой способности является сопутствующим действием, не провоцирующим внеочередных атак.</p>",
+              "name": "Уклонение от выстрелов",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Rolling Dodge",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-roused-anger\">Ярость с недосыпа (Экс): Варвар может впадать в ярость, даже если он утомлен. После применения этой способности персонаж становится невосприимчив к эффектам утомления, пока пребывает в ярости. По окончании приступа ярости он обессилен на 10 минут за каждый раунд, который провел в ярости.</p>",
+              "name": "Ярость с недосыпа",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Roused Anger",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-scent\">Нюх (Экс): Варвар в ярости обретает способность нюх и может с ее помощью находить невидимых врагов.</p>",
+              "name": "Нюх",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Scent",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-strength-surge\">Прилив сил (Экс): Один раз за приступ ярости варвар может в качестве прерывающего действия добавить свой уровень варвара к проверке Силы, боевому маневру или ЗБМ.</p>",
+              "name": "Прилив сил",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Strength Surge",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-superstition\">Суеверие (Экс): Варвар получает +2 (боевой дух) ко всем испытаниям против заклинаний, сверхъестественных способностей и псевдозаклинаний. Этот бонус возрастает на 1 за каждые четыре уровня варвара. Пока варвар с этим даром находится в ярости, он не может стать добровольной целью любого заклинания и должен проходить испытания, сопротивляясь любым чарам, в том числе заклинаниям союзников.</p>",
+              "name": "Суеверие",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Superstition",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-surprise-accuracy\">Внезапная точность (Экс): Варвар получает +1 (боевой дух) к одной атаке. Этот бонус увеличивается на 1 за каждые четыре уровня варвара. Этот дар применяется в качестве быстрого действия непосредственно перед атакой. Его можно применять только один раз за приступ ярости.</p>",
+              "name": "Внезапная точность",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Surprise Accuracy",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-swift-foot\">Резвый (Экс): Варвар получает бонус (усиление) +5 футов к своей базовой скорости, пока находится в ярости. Этот дар можно брать до трех раз, а его эффекты складываются.</p>",
+              "name": "Резвый",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Swift Foot",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-terrifying-howl\">Ужасный вой (Экс): В качестве основного действия варвар может испустить ужасный вой. Все потрясенные противники в радиусе 30 футов от него должны пройти испытание Воли (СЛ равна 10 + 1/2 уровня варвара + модификатор Силы варвара) и в случае провала впасть в панику на 1d4+1 раунда. Существо, уже прошедшее такое испытание (вне зависимости от результата), становится невосприимчивым к ужасному вою на 24 часа. Выбрать этот дар ярости варвар может не раньше 8 уровня и только если у него уже есть дар ярости устрашающий взгляд.</p>",
+              "name": "Ужасный вой",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Terrifying Howl",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"rage-powers-unexpected-strike\">Неожиданный удар (Экс): Варвар может совершить внеочередную атаку по противнику, вошедшему на контролируемую варваром клетку, независимо от того, дают ли правила возможность совершить такую атаку в обычном случае. Этот дар применяется только один раз за приступ ярости. Выбрать этот дар ярости варвар может не раньше 8 уровня.</p>",
+              "name": "Неожиданный удар",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Unexpected Strike",
+              "ability_types": {
+                "ability_type": "Extraordinary"
+              },
+              "subtype": "barbarian_rage_power",
+              "type": "ability"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "source": "Advanced Player's Guide",
+          "type": "link",
+          "name": "Дары ярости: Advanced Player's Guide"
+        },
+        {
+          "source": "Ultimate Combat",
+          "type": "link",
+          "name": "Дары ярости: Ultimate Combat"
+        },
+        {
+          "body": "<p id=\"uncanny-dodge-barbarian\">На 2 уровне варвар обретает способность реагировать на опасность быстрее мысли. Его нельзя застать врасплох и он не теряет бонус Ловкости к КБ, если противник невидим. Но он все же теряет этот бонус, если не может двигаться, а также если противник успешно применит против него финт. Если варвар уже получил эту особенность от другого класса, он автоматически приобретает вместо нее особенность невероятное уклонение+ (см. ниже).</p>",
+          "name": "Невероятное уклонение",
+          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Uncanny Dodge",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p id=\"trap-sense-barbarian\">На 3 уровне варвар получает +1 к испытаниям Реакции против ловушек и бонус +1 (уклонение) к КБ от атак ловушек. Эти бонусы увеличиваются на 1 за каждые три уровня варвара после 3 (на уровнях 6, 9, 12, 15 и 18). Преимущества чутья на ловушки, полученные от разных классов, складываются.</p>",
+          "name": "Чутье на ловушки",
+          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Trap Sense",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p id=\"improved-uncanny-dodge-barbarian\">С 5 уровня варвара нельзя взять в тиски. Плут при этом не может атаковать варвара исподтишка, взяв его в тиски, если только его уровень плута не превышает уровень варвара на 4. Если у персонажа уже есть полученная от другого класса особенность невероятное уклонение (см. выше), уровни в этих классах складываются для определения того, какой минимальный уровень плута нужен для взятия персонажа в тиски.</p>",
+          "name": "Невероятное уклонение+",
+          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Improved Uncanny Dodge",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p id=\"damage-reduction-barbarian\">На 7 уровне у варвара появляется способность снижать полученный урон. Из любого урона, нанесенного ему естественным или рукотворным оружием, вычитается 1. На 10 уровне - и каждом третьем уровне варвара после этого (уровни 13, 16 и 19) - это снижение урона возрастает еще на 1. Снижение урона может уменьшить урон до нуля, но не до отрицательных величин.</p>",
+          "name": "Снижение урона",
+          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Damage Reduction",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p id=\"greater-rage\">Начиная с 11 уровня варвар, впадая в ярость, получает бонус +6 (боевой дух) к Силе и Выносливости и +3 (боевой дух) к испытаниям Воли. Эти числа заменяют прежние соответствующие модификаторы.</p>",
+          "name": "Бешеная ярость",
+          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Greater Rage",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p id=\"indomitable-will\">Варвар 14 уровня и выше, пребывая в ярости, получает +4 к испытаниям Воли против заклинаний школы очарования. Этот модификатор суммируется со всеми прочими, включая полученные от ярости.</p>",
+          "name": "Несокрушимая воля",
+          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Indomitable Will",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p id=\"tireless-rage\">Начиная с 17 уровня варвар не утомляется после приступа ярости.</p>",
+          "name": "Безмерная ярость",
+          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Tireless Rage",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p id=\"mighty-rage\">Начиная с 20 уровня варвар, впадая в ярость, получает бонус +8 (боевой дух) к Силе и Выносливости, и +4 (боевой дух) к испытаниям Воли. Эти числа заменяют прежние соответствующие модификаторы.</p>",
+          "name": "Сокрушительная ярость",
+          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Mighty Rage",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        }
+      ],
+      "name": "Классовые особенности",
+      "source": "Core Rulebook"
+    },
+    {
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Barbarian Archetypes",
+      "type": "section",
+      "sections": [
+        {
+          "source": "Advanced Player's Guide",
+          "type": "link",
+          "name": "Архетипы варвара: Advanced Player's Guide"
+        },
+        {
+          "source": "Ultimate Combat",
+          "type": "link",
+          "name": "Архетипы варвара: Ultimate Combat"
+        }
+      ],
+      "name": "Архетипы варвара",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>Варвар, ставший принципиальным, теряет способность приходить в ярость и получать новые уровни варвара. Он сохраняет все прочие способности класса.</p>",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Ex-Barbarians",
+      "type": "section",
+      "name": "Бывшие варвары",
+      "source": "Core Rulebook"
+    }
+  ],
+  "alignment": "Любое не принципиальное."
 }

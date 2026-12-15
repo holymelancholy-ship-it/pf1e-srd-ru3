@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../../../../layouts/Layout.astro';
+import AppLink from '../../../../components/AppLink.astro';
 
 export async function getStaticPaths() {
   const classes = await getCollection('class');
@@ -41,7 +42,7 @@ const SUBTYPE_LABELS: Record<string, string> = {
 
 <Layout title={`Классы — ${book} (${lang})`}>
   <div class="card">
-    <a href={`/${lang}`}>← К списку книг ({lang})</a>
+    <AppLink href={`/${lang}`}>← К списку книг ({lang})</AppLink>
     <h1 style="margin: 0.5rem 0;">Классы: {book.replace(/_/g, ' ')} ({lang})</h1>
     <p>Всего классов в книге: <strong>{sortedClasses.length}</strong></p>
 
@@ -76,9 +77,9 @@ const SUBTYPE_LABELS: Record<string, string> = {
           return (
             <tr data-search={`${ruTitle} ${engTitle} ${subtypeLabel}`.toLowerCase()}>
               <td>
-                <a href={`/${lang}/${book}/class/${slug}`} style="font-weight: 600; color: var(--accent);">
+                <AppLink href={`/${lang}/${book}/class/${slug}`} style="font-weight: 600; color: var(--accent);">
                   {ruTitle}
-                </a>
+                </AppLink>
                 {ruTitle !== engTitle && (
                   <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
                 )}

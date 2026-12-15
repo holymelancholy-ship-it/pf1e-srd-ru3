@@ -1,6 +1,7 @@
 ---
 import { getCollection, getEntry } from 'astro:content';
 import Layout from '../../../../layouts/Layout.astro';
+import AppLink from '../../../../components/AppLink.astro';
 import PsrdSections from '../../../../components/PsrdSections.astro';
 
 export async function getStaticPaths() {
@@ -38,9 +39,9 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
 
 <Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
-    <a href="/">Главная</a> /
-    <a href={`/${lang}`}>{lang}</a> /
-    <a href={`/${lang}/${book}/class`}>Классы ({book.replace(/_/g, ' ')})</a>
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/class`}>Классы ({book.replace(/_/g, ' ')})</AppLink>
   </div>
 
   <article class="card class-card" data-view={initialMode}>

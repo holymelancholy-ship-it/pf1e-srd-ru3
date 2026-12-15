@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../../../../layouts/Layout.astro';
+import AppLink from '../../../components/AppLink.astro';
 
 export async function getStaticPaths() {
   const feats = await getCollection('feat');
@@ -41,7 +42,7 @@ const uniqueTypes = Array.from(allTypes).sort((a, b) => a.localeCompare(b, 'ru')
 
 <Layout title={`Черты — ${book} (${lang})`}>
   <div class="card">
-    <a href={`/${lang}`}>← К списку книг ({lang})</a>
+    <AppLink href={`/${lang}`}>← К списку книг ({lang})</AppLink>
     <h1 style="margin: 0.5rem 0;">Черты: {book.replace(/_/g, ' ')} ({lang})</h1>
     <p>Всего черт в книге: <strong>{sortedFeats.length}</strong></p>
 
@@ -89,9 +90,9 @@ const uniqueTypes = Array.from(allTypes).sort((a, b) => a.localeCompare(b, 'ru')
               data-types={types.map((t: string) => t.toLowerCase()).join('|')}
             >
               <td>
-                <a href={`/${lang}/${book}/feat/${slug}`} style="font-weight: 600; color: var(--accent);">
+                <AppLink href={`/${lang}/${book}/feat/${slug}`} style="font-weight: 600; color: var(--accent);">
                   {ruTitle}
-                </a>
+                </AppLink>
                 {ruTitle !== engTitle && (
                   <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
                 )}

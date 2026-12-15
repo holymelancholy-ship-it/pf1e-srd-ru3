@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
+import AppLink from '../../components/AppLink.astro';
 
 export function getStaticPaths() {
   return [
@@ -47,7 +48,7 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
 
 <Layout title={`Раздел ${lang}`}>
   <div class="card">
-    <a href="/">← На главную</a>
+    <AppLink href="/">← На главную</AppLink>
     <h1 style="margin: 0.5rem 0;">
       {lang === 'RU' ? 'Русская версия справочника (RU)' : 'English SRD (ENG)'}
     </h1>
@@ -60,19 +61,19 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
         <h3 style="margin: 0 0 0.75rem;">{book.replace(/_/g, ' ')}</h3>
         <div style="display: flex; flex-direction: column; gap: 0.4rem;">
           {counts.classes > 0 && (
-            <a href={`/${lang}/${book}/class`} style="font-weight: 600; color: #1c5c1c;">
+            <AppLink href={`/${lang}/${book}/class`} style="font-weight: 600; color: #1c5c1c;">
               Классы ({counts.classes}) →
-            </a>
+            </AppLink>
           )}
           {counts.spells > 0 && (
-            <a href={`/${lang}/${book}/spell`} style="font-weight: 600; color: var(--accent);">
+            <AppLink href={`/${lang}/${book}/spell`} style="font-weight: 600; color: var(--accent);">
               Заклинания ({counts.spells}) →
-            </a>
+            </AppLink>
           )}
           {counts.feats > 0 && (
-            <a href={`/${lang}/${book}/feat`} style="font-weight: 600; color: #1c497a;">
+            <AppLink href={`/${lang}/${book}/feat`} style="font-weight: 600; color: #1c497a;">
               Черты ({counts.feats}) →
-            </a>
+            </AppLink>
           )}
         </div>
       </div>

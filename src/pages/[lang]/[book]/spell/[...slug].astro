@@ -2,6 +2,7 @@
 import { getCollection, getEntry } from 'astro:content';
 import Layout from '../../../../layouts/Layout.astro';
 import PsrdSections from '../../../../components/PsrdSections.astro';
+import AppLink from '../../../../components/AppLink.astro';
 
 export async function getStaticPaths() {
   const spells = await getCollection('spell');
@@ -56,9 +57,9 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
 
 <Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
-    <a href="/">Главная</a> /
-    <a href={`/${lang}`}>{lang}</a> /
-    <a href={`/${lang}/${book}/spell`}>{book.replace(/_/g, ' ')}</a>
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/spell`}>{book.replace(/_/g, ' ')}</AppLink>
   </div>
 
   <article class="card spell-card" data-view={initialMode}>
