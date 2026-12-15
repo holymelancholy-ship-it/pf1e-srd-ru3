@@ -1,20 +1,22 @@
 {
-    "name": "Void Death", 
-    "source": "Bestiary 2", 
-    "url": "pfsrd://Bestiary 2/Monsters/Akata/Special Abilities/Disease/Void Death", 
-    "type": "affliction", 
-    "contracted": "injury", 
-    "effect": "1d2 Dexterity damage and 1d2 Constitution damage", 
-    "onset": "1 hour", 
-    "subtype": "disease", 
-    "cure": "2 consecutive saves", 
-    "frequency": "1/day", 
-    "save": "Fortitude DC 12", 
-    "sections": [
-        {
-            "body": "an infected creature who dies rises as a void zombie 2d4 hours later", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ]
+  "name": "Пустотная смерть",
+  "source": "Bestiary 2",
+  "url": "pfsrd://Bestiary 2/Monsters/Akata/Special Abilities/Disease/Void Death",
+  "type": "affliction",
+  "contracted": "ранение",
+  "effect": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> и <a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/constitution\" class=\"link\">Вын</a>; заражённое существо через <a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> часа после смерти превращается в <a href=\"/bestiary/beast/voidZombie\" class=\"link\">пустотного зомби</a>",
+  "onset": "1 час",
+  "subtype": "болезнь",
+  "cure": "2 испытания подряд",
+  "frequency": "1/день",
+  "save": "Стойкости СЛ 12",
+  "sections": [
+    {
+      "body": "an infected creature who dies rises as a void zombie 2d4 hours later",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "engName": "Void Death",
+  "translator": null
 }

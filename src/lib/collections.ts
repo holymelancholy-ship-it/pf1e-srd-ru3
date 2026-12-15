@@ -5,7 +5,7 @@ export const collectionNamesRu: Record<string, string> = {
   race: 'Расы',
   item: 'Предметы',
   rules: 'Правила',
-  affliction: 'Состояния и болезни',
+ // affliction: 'Состояния и болезни',
   animal_companion: 'Звери-компаньоны',
   class_archetype: 'Архетипы классов',
   creature: 'Существа',

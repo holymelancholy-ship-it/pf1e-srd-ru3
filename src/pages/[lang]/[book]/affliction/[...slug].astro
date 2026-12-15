@@ -1,0 +1,340 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import Layout from '@layouts/Layout.astro'
+import AppLink from '@components/AppLink.astro';
+import PsrdSections from '../../../../components/PsrdSections.astro';
+
+export async function getStaticPaths() {
+  const items = await getCollection('affliction');
+
+  return items.map((item) => {
+    const parts = item.id.split('/');
+    const [lang, book, , ...slugParts] = parts;
+    return {
+      params: {
+        lang,
+        book,
+        slug: slugParts.join('/'),
+      },
+      props: { item },
+    };
+  });
+}
+
+const { lang, book, slug } = Astro.params;
+const { item } = Astro.props;
+
+const ruPeer = lang === 'RU' ? item : await getEntry('affliction', `RU/${book}/affliction/${slug}`);
+const engPeer = lang === 'ENG' ? item : await getEntry('affliction', `ENG/${book}/affliction/${slug}`);
+
+const ruData = ruPeer?.data || item.data;
+const engData = engPeer?.data || item.data;
+
+const ruTitle = ruData.name_ru || ruData.name;
+const engTitle = engData.name || ruData.engName || ruData.name;
+const translator = ruData.translator || ruData.translator_ru;
+
+const SUBTYPE_LABELS: Record<string, string> = {
+  disease: 'Болезнь',
+  poison: 'Яд',
+  curse: 'Проклятие',
+  madness: 'Безумие',
+  infestation: 'Заражение',
+  drug: 'Наркотик',
+};
+
+const rawSubRu = (ruData.subtype || '').toString().toLowerCase();
+const ruSubtypeLabel = SUBTYPE_LABELS[rawSubRu] || ruData.subtype;
+const initialMode = lang === 'ENG' ? 'eng' : 'ru';
+---
+
+<Layout title={`${ruTitle} (${engTitle})`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/affliction`}>Недуги ({book.replace(/_/g, ' ')})</AppLink>
+  </div>
+
+  <article class="card aff-card" data-view={initialMode}>
+    <header class="aff-header">
+      <div class="title-block">
+        <h1>{ruTitle}</h1>
+        {engTitle && engTitle !== ruTitle && (
+          <div class="eng-subtitle">{engTitle}</div>
+        )}
+        <div class="meta-badges">
+          <span class="badge">Источник: {ruData.source || book}</span>
+          {ruSubtypeLabel && (
+            <span class="badge badge-type">{ruSubtypeLabel}</span>
+          )}
+          {translator && (
+            <span class="badge badge-translator">Перевод: {translator}</span>
+          )}
+        </div>
+      </div>
+
+      <div class="lang-switcher" role="group" aria-label="Переключатель языка">
+        <button type="button" data-mode="ru" class={initialMode === 'ru' ? 'active' : ''}>RU</button>
+        <button type="button" data-mode="eng" class={initialMode === 'eng' ? 'active' : ''}>ENG</button>
+        <button type="button" data-mode="both">RU + ENG</button>
+      </div>
+    </header>
+
+    <div class="bilingual-grid">
+      <div class="col-ru">
+        <dl class="stats-grid">
+          {ruSubtypeLabel && (
+            <>
+              <dt>Тип</dt>
+              <dd>{ruSubtypeLabel}</dd>
+            </>
+          )}
+          {ruData.contracted && (
+            <>
+              <dt>Заражение</dt>
+              <dd>{ruData.contracted}</dd>
+            </>
+          )}
+          {ruData.save && (
+            <>
+              <dt>Испытание</dt>
+              <dd>{ruData.save}</dd>
+            </>
+          )}
+          {ruData.onset && (
+            <>
+              <dt>Инкубационный период</dt>
+              <dd>{ruData.onset}</dd>
+            </>
+          )}
+          {ruData.frequency && (
+            <>
+              <dt>Частота</dt>
+              <dd>{ruData.frequency}</dd>
+            </>
+          )}
+          {ruData.effect && (
+            <>
+              <dt>Эффект</dt>
+              <dd>{ruData.effect}</dd>
+            </>
+          )}
+          {ruData.cure && (
+            <>
+              <dt>Лечение</dt>
+              <dd>{ruData.cure}</dd>
+            </>
+          )}
+        </dl>
+
+        <div class="aff-body">
+          {(ruData.body_ru || ruData.body) && <div set:html={ruData.body_ru || ruData.body} />}
+          {(ruData.description_ru || ruData.description) && !(ruData.body_ru || ruData.body) && (
+            <div set:html={ruData.description_ru || ruData.description} />
+          )}
+          {Array.isArray(ruData.sections) && <PsrdSections sections={ruData.sections} />}
+        </div>
+      </div>
+
+      <div class="col-eng">
+        <dl class="stats-grid">
+          {engData.subtype && (
+            <>
+              <dt>Type</dt>
+              <dd>{engData.subtype}</dd>
+            </>
+          )}
+          {engData.contracted && (
+            <>
+              <dt>Contracted</dt>
+              <dd>{engData.contracted}</dd>
+            </>
+          )}
+          {engData.save && (
+            <>
+              <dt>Save</dt>
+              <dd>{engData.save}</dd>
+            </>
+          )}
+          {engData.onset && (
+            <>
+              <dt>Onset</dt>
+              <dd>{engData.onset}</dd>
+            </>
+          )}
+          {engData.frequency && (
+            <>
+              <dt>Frequency</dt>
+              <dd>{engData.frequency}</dd>
+            </>
+          )}
+          {engData.effect && (
+            <>
+              <dt>Effect</dt>
+              <dd>{engData.effect}</dd>
+            </>
+          )}
+          {engData.cure && (
+            <>
+              <dt>Cure</dt>
+              <dd>{engData.cure}</dd>
+            </>
+          )}
+        </dl>
+
+        <div class="aff-body">
+          {engData.body && <div set:html={engData.body} />}
+          {engData.description && !engData.body && <div set:html={engData.description} />}
+          {Array.isArray(engData.sections) && (
+            <PsrdSections
+              sections={engData.sections.map((s: any) => ({
+                ...s,
+                name_ru: '',
+                text_ru: '',
+                body_ru: '',
+                description_ru: '',
+              }))}
+            />
+          )}
+        </div>
+      </div>
+    </div>
+  </article>
+  <style>
+    .breadcrumbs {
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .breadcrumbs a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .aff-header {
+      background: transparent;
+      color: var(--text);
+      padding: 0 0 1rem 0;
+      margin-bottom: 1.25rem;
+      border-bottom: 2px solid var(--accent);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .title-block h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      color: var(--accent);
+    }
+    .eng-subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 0.15rem;
+    }
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.6rem;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      background: #efeae1;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .badge-type {
+      background: #f3ece8;
+      border-color: #d8c4bc;
+      color: #6b2d14;
+      font-weight: 600;
+    }
+    .badge-translator {
+      background: #f3e8e8;
+      border-color: #d8bcbc;
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .lang-switcher {
+      display: inline-flex;
+      border: 1px solid var(--accent);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .lang-switcher button {
+      background: transparent;
+      color: var(--accent);
+      border: none;
+      padding: 0.45rem 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switcher button.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 0.4rem 1rem;
+      margin: 0 0 1.25rem 0;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .stats-grid dt {
+      font-weight: 700;
+      color: var(--text);
+    }
+    .stats-grid dd {
+      margin: 0;
+    }
+    .aff-body {
+      line-height: 1.65;
+    }
+    .aff-card[data-view="ru"] .col-eng {
+      display: none;
+    }
+    .aff-card[data-view="eng"] .col-ru {
+      display: none;
+    }
+    .aff-card[data-view="both"] .bilingual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+    .aff-card[data-view="both"] .col-eng {
+      border-left: 1px dashed var(--border);
+      padding-left: 1.5rem;
+    }
+    @media (max-width: 768px) {
+      .aff-card[data-view="both"] .bilingual-grid {
+        grid-template-columns: 1fr;
+      }
+      .aff-card[data-view="both"] .col-eng {
+        border-left: none;
+        border-top: 1px dashed var(--border);
+        padding-left: 0;
+        padding-top: 1.5rem;
+      }
+    }
+  </style>
+
+  <script>
+    const card = document.querySelector('.aff-card');
+    const buttons = document.querySelectorAll('.lang-switcher button');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-mode') || 'ru';
+        card?.setAttribute('data-view', mode);
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+</Layout>

@@ -11,16 +11,26 @@ export function getStaticPaths() {
 }
 
 const { lang } = Astro.params;
+const allAfflictions = await getCollection('affliction');
 const allSpells = await getCollection('spell');
 const allFeats = await getCollection('feat');
 const allClasses = await getCollection('class');
 
-const booksMap = new Map<string, { spells: number; feats: number; classes: number }>();
+const booksMap = new Map<string, { afflictions: number; spells: number; feats: number; classes: number }>();
 
 const ensureBook = (book: string) => {
-  if (!booksMap.has(book)) booksMap.set(book, { spells: 0, feats: 0, classes: 0 });
+  if (!booksMap.has(book)) {
+    booksMap.set(book, { afflictions: 0, spells: 0, feats: 0, classes: 0 });
+  }
   return booksMap.get(book)!;
 };
+
+for (const entry of allAfflictions) {
+  if (entry.id.toLowerCase().startsWith(`${lang.toLowerCase()}/`)) {
+    const book = entry.id.split('/')[1];
+    if (book) ensureBook(book).afflictions++;
+  }
+}
 
 for (const entry of allSpells) {
   if (entry.id.toLowerCase().startsWith(`${lang.toLowerCase()}/`)) {
@@ -47,36 +57,135 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
 ---
 
 <Layout title={`Раздел ${lang}`}>
-  <div class="card">
-    <AppLink href="/">← На главную</AppLink>
-    <h1 style="margin: 0.5rem 0;">
-      {lang === 'RU' ? 'Русская версия справочника (RU)' : 'English SRD (ENG)'}
-    </h1>
-    <p>Выберите книгу и раздел:</p>
+  <div class="card compact-header">
+    <div>
+      <AppLink href="/" style="font-size: 0.85rem;">← На главную</AppLink>
+      <h1 style="margin: 0.2rem 0 0; font-size: 1.4rem;">
+        {lang === 'RU' ? 'Русская версия справочника (RU)' : 'English SRD (ENG)'}
+      </h1>
+    </div>
+    <input type="search" id="lang-book-search" placeholder="Найти книгу..." class="search-input" />
   </div>
 
-  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1rem;">
+  <div class="books-grid">
     {books.map(([book, counts]) => (
-      <div class="card" style="margin-bottom: 0; display: flex; flex-direction: column; justify-content: space-between;">
-        <h3 style="margin: 0 0 0.75rem;">{book.replace(/_/g, ' ')}</h3>
-        <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+      <div class="book-card" data-book={book.replace(/_/g, ' ').toLowerCase()}>
+        <h3 class="book-title">{book.replace(/_/g, ' ')}</h3>
+        <div class="cat-pills">
           {counts.classes > 0 && (
-            <AppLink href={`/${lang}/${book}/class`} style="font-weight: 600; color: #1c5c1c;">
-              Классы ({counts.classes}) →
+            <AppLink href={`/${lang}/${book}/class`} class="pill pill-class">
+              Классы <span>{counts.classes}</span>
             </AppLink>
           )}
           {counts.spells > 0 && (
-            <AppLink href={`/${lang}/${book}/spell`} style="font-weight: 600; color: var(--accent);">
-              Заклинания ({counts.spells}) →
+            <AppLink href={`/${lang}/${book}/spell`} class="pill pill-spell">
+              Заклинания <span>{counts.spells}</span>
             </AppLink>
           )}
           {counts.feats > 0 && (
-            <AppLink href={`/${lang}/${book}/feat`} style="font-weight: 600; color: #1c497a;">
-              Черты ({counts.feats}) →
+            <AppLink href={`/${lang}/${book}/feat`} class="pill pill-feat">
+              Черты <span>{counts.feats}</span>
+            </AppLink>
+          )}
+          {counts.afflictions > 0 && (
+            <AppLink href={`/${lang}/${book}/affliction`} class="pill pill-aff">
+              Недуги <span>{counts.afflictions}</span>
             </AppLink>
           )}
         </div>
       </div>
     ))}
   </div>
+
+  <style>
+    .compact-header {
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .search-input {
+      padding: 0.45rem 0.7rem;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: #fff;
+    }
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+      gap: 0.75rem;
+    }
+    .book-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.75rem 0.9rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+    .book-title {
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.25;
+      text-transform: capitalize;
+    }
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+    .cat-pills :global(.pill) {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      text-decoration: none;
+      border: 1px solid transparent;
+    }
+    .cat-pills :global(.pill span) {
+      font-weight: 700;
+      opacity: 0.85;
+    }
+    .cat-pills :global(.pill-class) {
+      background: #e9f3e8;
+      border-color: #c5dec5;
+      color: #1c5c1c;
+    }
+    .cat-pills :global(.pill-spell) {
+      background: #f5eaea;
+      border-color: #e0c3c3;
+      color: var(--accent);
+    }
+    .cat-pills :global(.pill-feat) {
+      background: #e8eef3;
+      border-color: #c2d1de;
+      color: #1c497a;
+    }
+    .cat-pills :global(.pill-aff) {
+      background: #f3ece8;
+      border-color: #dec9c2;
+      color: #6b2d14;
+    }
+  </style>
+
+  <script>
+    const input = document.getElementById('lang-book-search') as HTMLInputElement;
+    const cards = document.querySelectorAll('.book-card');
+
+    input?.addEventListener('input', () => {
+      const q = (input.value || '').trim().toLowerCase();
+      cards.forEach((card) => {
+        const name = card.getAttribute('data-book') || '';
+        (card as HTMLElement).style.display = name.includes(q) ? '' : 'none';
+      });
+    });
+  </script>
 </Layout>

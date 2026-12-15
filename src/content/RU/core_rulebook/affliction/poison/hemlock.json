@@ -1,13 +1,14 @@
 {
-    "name": "Hemlock", 
-    "source": "Core Rulebook", 
-    "url": "pfsrd://Core Rulebook/Rules/Glossary/Special Abilities/Poison/Hemlock", 
-    "contracted": "ingested", 
-    "effect": "1d6 Dex damage, creatures reduced to 0 Dexterity suffocate", 
-    "onset": "10 minutes", 
-    "subtype": "poison", 
-    "cure": "2 consecutive saves", 
-    "frequency": "1/minute for 6 minutes", 
-    "save": "Fortitude DC 18", 
-    "type": "affliction"
+  "name": "Омела",
+  "engName": "Hemlock",
+  "source": "Core Rulebook",
+  "url": "pfsrd://Core Rulebook/Afflictions/Hemlock",
+  "subtype": "яд",
+  "type": "affliction",
+  "effect": "1d6 урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>; если <a href=\"/ability/dexterity\" class=\"link\">Ловкость</a> падает до нуля, существо задыхается",
+  "onset": "10 минут",
+  "cure": "2 испытания подряд",
+  "frequency": "1/минута до 6 минут",
+  "save": "Стойкости со СЛ 18",
+  "translator": null
 }

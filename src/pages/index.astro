@@ -6,13 +6,14 @@ import AppLink from '@components/AppLink.astro';
 const spells = await getCollection('spell');
 const feats = await getCollection('feat');
 const classes = await getCollection('class');
+const afflictions = await getCollection('affliction');
 
-const booksMap = new Map<string, { lang: string; book: string; spells: number; feats: number; classes: number }>();
+const booksMap = new Map<string, { lang: string; book: string; spells: number; feats: number; classes: number; afflictions: number }>();
 
 const ensureBook = (lang: string, book: string) => {
   const key = `${lang}/${book}`;
   if (!booksMap.has(key)) {
-    booksMap.set(key, { lang, book, spells: 0, feats: 0, classes: 0 });
+    booksMap.set(key, { lang, book, spells: 0, feats: 0, classes: 0, afflictions: 0 });
   }
   return booksMap.get(key)!;
 };
@@ -32,43 +33,193 @@ for (const entry of classes) {
   if (lang && book) ensureBook(lang, book).classes++;
 }
 
+for (const entry of afflictions) {
+  const [lang, book] = entry.id.split('/');
+  if (lang && book) ensureBook(lang, book).afflictions++;
+}
+
 const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(b.book));
 ---
 
 <Layout title="Главная">
-  <div class="card">
-    <h1>Справочник Pathfinder 1e</h1>
-    <p>
-      Загружено в индекс: <strong>{classes.length}</strong> классов, <strong>{spells.length}</strong> заклинаний и <strong>{feats.length}</strong> черт.
-    </p>
+  <div class="card compact-header">
+    <div>
+      <h1 style="margin: 0 0 0.25rem; font-size: 1.5rem;">Справочник Pathfinder 1e</h1>
+      <p style="margin: 0; font-size: 0.9rem; color: var(--muted);">
+        Классов: <strong>{classes.length}</strong> · Заклинаний: <strong>{spells.length}</strong> · Черт: <strong>{feats.length}</strong> · Недугов: <strong>{afflictions.length}</strong>
+      </p>
+    </div>
+
+    <div class="filter-bar">
+      <input type="search" id="book-search" placeholder="Найти книгу..." />
+      <select id="lang-filter">
+        <option value="">Все языки</option>
+        <option value="RU">Только RU</option>
+        <option value="ENG">Только ENG</option>
+      </select>
+    </div>
   </div>
 
-  <h2>Книги в базе</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem;">
-    {books.map(({ lang, book, spells: spellsCount, feats: featsCount, classes: classesCount }) => (
-      <div class="card" style="margin-bottom: 0; display: flex; flex-direction: column; justify-content: space-between;">
-        <div>
-          <span style="font-size: 0.8rem; color: var(--muted); text-transform: uppercase;">{lang}</span>
-          <h3 style="margin: 0.25rem 0 0.75rem;">{book.replace(/_/g, ' ')}</h3>
+  <div class="books-grid" id="books-grid">
+    {books.map(({ lang, book, spells: spellsCount, feats: featsCount, classes: classesCount, afflictions: afflictionsCount }) => (
+      <div class="book-card" data-book={book.replace(/_/g, ' ').toLowerCase()} data-lang={lang}>
+        <div class="book-top">
+          <h3 class="book-title">{book.replace(/_/g, ' ')}</h3>
+          <span class={`lang-tag lang-${lang.toLowerCase()}`}>{lang}</span>
         </div>
-        <div style="display: flex; flex-direction: column; gap: 0.35rem;">
+
+        <div class="cat-pills">
           {classesCount > 0 && (
-            <AppLink href={`/${lang}/${book}/class`} style="font-weight: 600; color: #1c5c1c;">
-              Классы ({classesCount}) →
+            <AppLink href={`/${lang}/${book}/class`} class="pill pill-class">
+              Классы <span>{classesCount}</span>
             </AppLink>
           )}
           {spellsCount > 0 && (
-            <AppLink href={`/${lang}/${book}/spell`} style="font-weight: 600; color: var(--accent);">
-              Заклинания ({spellsCount}) →
+            <AppLink href={`/${lang}/${book}/spell`} class="pill pill-spell">
+              Заклинания <span>{spellsCount}</span>
             </AppLink>
           )}
           {featsCount > 0 && (
-            <AppLink href={`/${lang}/${book}/feat`} style="font-weight: 600; color: #1c497a;">
-              Черты ({featsCount}) →
+            <AppLink href={`/${lang}/${book}/feat`} class="pill pill-feat">
+              Черты <span>{featsCount}</span>
+            </AppLink>
+          )}
+          {afflictionsCount > 0 && (
+            <AppLink href={`/${lang}/${book}/affliction`} class="pill pill-aff">
+              Недуги <span>{afflictionsCount}</span>
             </AppLink>
           )}
         </div>
       </div>
     ))}
   </div>
+
+  <style>
+    .compact-header {
+      padding: 1rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .filter-bar {
+      display: flex;
+      gap: 0.5rem;
+    }
+    .filter-bar input,
+    .filter-bar select {
+      padding: 0.45rem 0.7rem;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: #fff;
+    }
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+      gap: 0.75rem;
+    }
+    .book-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.75rem 0.9rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+    .book-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+    .book-title {
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.25;
+      text-transform: capitalize;
+    }
+    .lang-tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.1rem 0.35rem;
+      border-radius: 3px;
+      background: #efeae1;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .lang-ru {
+      background: #f3e8e8;
+      color: var(--accent);
+    }
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+    .cat-pills :global(.pill) {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: filter 0.15s;
+    }
+    .cat-pills :global(.pill:hover) {
+      filter: brightness(0.95);
+    }
+    .cat-pills :global(.pill span) {
+      font-weight: 700;
+      opacity: 0.85;
+    }
+    .cat-pills :global(.pill-class) {
+      background: #e9f3e8;
+      border-color: #c5dec5;
+      color: #1c5c1c;
+    }
+    .cat-pills :global(.pill-spell) {
+      background: #f5eaea;
+      border-color: #e0c3c3;
+      color: var(--accent);
+    }
+    .cat-pills :global(.pill-feat) {
+      background: #e8eef3;
+      border-color: #c2d1de;
+      color: #1c497a;
+    }
+    .cat-pills :global(.pill-aff) {
+      background: #f3ece8;
+      border-color: #dec9c2;
+      color: #6b2d14;
+    }
+  </style>
+
+  <script>
+    const searchInput = document.getElementById('book-search') as HTMLInputElement;
+    const langSelect = document.getElementById('lang-filter') as HTMLSelectElement;
+    const cards = document.querySelectorAll('.book-card');
+
+    function filterBooks() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      const lang = langSelect?.value || '';
+
+      cards.forEach((card) => {
+        const bookName = card.getAttribute('data-book') || '';
+        const cardLang = card.getAttribute('data-lang') || '';
+        const matchName = bookName.includes(q);
+        const matchLang = !lang || cardLang === lang;
+        (card as HTMLElement).style.display = matchName && matchLang ? '' : 'none';
+      });
+    }
+
+    searchInput?.addEventListener('input', filterBooks);
+    langSelect?.addEventListener('change', filterBooks);
+  </script>
 </Layout>

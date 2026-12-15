@@ -1,20 +1,22 @@
 {
-    "name": "Ghoul Fever", 
-    "source": "Bestiary", 
-    "url": "pfsrd://Bestiary/Monsters/Ghoul/Special Abilities/Disease/Ghoul Fever", 
-    "type": "affliction", 
-    "contracted": "injury", 
-    "effect": "1d3 Constitution and 1d3 Dexterity damage", 
-    "onset": "1 day", 
-    "subtype": "disease", 
-    "cure": "2 consecutive saves", 
-    "frequency": "1/day", 
-    "save": "Fortitude DC 13", 
-    "sections": [
-        {
-            "body": "A humanoid who dies of ghoul fever rises as a ghoul at the next midnight. A humanoid who becomes a ghoul in this way retains none of the abilities it possessed in life. It is not under the control of any other ghouls, but it hungers for the flesh of the living and behaves like a normal ghoul in all respects. A humanoid of 4 Hit Dice or more rises as a ghast.", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ]
+  "name": "Упырья хворь",
+  "source": "Bestiary",
+  "url": "pfsrd://Bestiary/Monsters/Ghoul/Special Abilities/Disease/Ghoul Fever",
+  "type": "affliction",
+  "contracted": "ранение",
+  "effect": "1d3 урона <a href=\"/ability/constitution\" class=\"link\">Вын</a> и 1d3 урона <a href=\"/ability/dexterity\" class=\"link\">Лвк</a>. Гуманоид, умерший от упырьей хвори, в следующую полночь поднимается из мёртвых в виде <a href=\"/bestiary/beast/ghoul\" class=\"link\">упыря</a>. Гуманоид, превратившийся в <a href=\"/bestiary/beast/ghoul\" class=\"link\">упыря</a>, не сохраняет способностей, которыми владел при жизни, и не находится под контролем других <a href=\"/bestiary/beast/ghoul\" class=\"link\">упырей</a>, но жаждет плоти живых существ и ведёт себя как обычный <a href=\"/bestiary/beast/ghoul\" class=\"link\">упырь</a>. Гуманоид с 4 и более КЗ оживает в виде <a href=\"/bestiary/beast/ghast\" class=\"link\">вурдалака</a>",
+  "onset": "1 день",
+  "subtype": "болезнь",
+  "cure": "2 испытания подряд",
+  "frequency": "1/день",
+  "save": "Стойкости со СЛ 13",
+  "sections": [
+    {
+      "body": "A humanoid who dies of ghoul fever rises as a ghoul at the next midnight. A humanoid who becomes a ghoul in this way retains none of the abilities it possessed in life. It is not under the control of any other ghouls, but it hungers for the flesh of the living and behaves like a normal ghoul in all respects. A humanoid of 4 Hit Dice or more rises as a ghast.",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "engName": "Ghoul Fever",
+  "translator": null
 }
