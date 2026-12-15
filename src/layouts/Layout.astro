@@ -1,16 +1,20 @@
 ---
 import AppLink from '@components/AppLink.astro';
-// ... остальные импорты
 
 interface Props {
   title: string;
 }
 
 const { title } = Astro.props;
+
+// Определяем активный язык по текущему пути URL (учитывая базовый префикс /pf1e-srd-ru3)
+const pathname = Astro.url.pathname.toUpperCase();
+const isRu = pathname.includes('/RU/') || pathname.endsWith('/RU');
+const isEng = pathname.includes('/ENG/') || pathname.endsWith('/ENG');
 ---
 
 <!doctype html>
-<html lang="ru">
+<html lang={isEng ? 'en' : 'ru'}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -31,22 +35,49 @@ const { title } = Astro.props;
         line-height: 1.6;
         margin: 0;
       }
-      header {
+      .site-header {
         background: var(--accent);
         color: #fff;
-        padding: 1rem 2rem;
+        padding: 0.75rem 2rem;
         display: flex;
         justify-content: space-between;
         align-items: center;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
       }
-      header a {
+      .site-logo {
         color: #fff;
         text-decoration: none;
+        font-weight: 700;
+        font-size: 1.1rem;
+      }
+      .header-nav {
+        display: inline-flex;
+        gap: 0.35rem;
+        background: rgba(0, 0, 0, 0.2);
+        padding: 0.25rem;
+        border-radius: 6px;
+      }
+      .header-nav a {
+        color: rgba(255, 255, 255, 0.85);
+        text-decoration: none;
         font-weight: 600;
+        font-size: 0.9rem;
+        padding: 0.35rem 0.85rem;
+        border-radius: 4px;
+        transition: all 0.15s ease;
+      }
+      .header-nav a:hover {
+        color: #fff;
+        background: rgba(255, 255, 255, 0.12);
+      }
+      .header-nav a.active {
+        background: #ffffff;
+        color: var(--accent);
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
       }
       main {
         max-width: 1100px;
-        margin: 2rem auto;
+        margin: 1.75rem auto;
         padding: 0 1.5rem;
       }
       .card {
@@ -73,11 +104,12 @@ const { title } = Astro.props;
     </style>
   </head>
   <body>
-    <header>
-      <AppLink href="/">Pathfinder 1e SRD (RU / ENG)</AppLink>
-      <nav>
-    <AppLink href="/RU">Русский (RU) </AppLink>
-    <AppLink href="/ENG">English (ENG)</AppLink>
+    <header class="site-header">
+      <AppLink href="/" class="site-logo">Pathfinder 1e SRD</AppLink>
+      <nav class="header-nav" aria-label="Выбор раздела языка">
+        <AppLink href="/RU" class={isRu ? 'active' : ''}>Русский (RU)</AppLink>
+        <AppLink href="/ENG" class={isEng ? 'active' : ''}>English (ENG)</AppLink>
+        <AppLink href="/status" class={pathname.endsWith('/STATUS') ? 'active' : ''}>Статус</AppLink>
       </nav>
     </header>
     <main>

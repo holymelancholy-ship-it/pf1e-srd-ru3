@@ -1,0 +1,301 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+
+const CATEGORIES = [
+  { key: 'class', label: 'Классы' },
+  { key: 'spell', label: 'Заклинания' },
+  { key: 'feat', label: 'Черты' },
+  { key: 'affliction', label: 'Недуги' },
+] as const;
+
+type FileStatus = 'translated' | 'untranslated' | 'missing_ru' | 'missing_eng';
+
+interface AuditRow {
+  book: string;
+  category: string;
+  categoryLabel: string;
+  slug: string;
+  title: string;
+  status: FileStatus;
+  link: string;
+}
+
+const rows: AuditRow[] = [];
+
+// Убираем служебные поля перед сравнением контента RU и ENG
+const getComparableSignature = (data: Record<string, any>) => {
+  const { translator, translator_ru, engName, ...rest } = data;
+  return JSON.stringify(rest);
+};
+
+for (const cat of CATEGORIES) {
+  const entries = await getCollection(cat.key);
+  const ruMap = new Map<string, any>();
+  const engMap = new Map<string, any>();
+
+  for (const entry of entries) {
+    const parts = entry.id.split('/');
+    const lang = parts[0]?.toUpperCase();
+    const relPath = parts.slice(1).join('/'); // book/category/.../slug
+    if (!relPath) continue;
+
+    if (lang === 'RU') ruMap.set(relPath, entry);
+    if (lang === 'ENG') engMap.set(relPath, entry);
+  }
+
+  const allPaths = new Set([...ruMap.keys(), ...engMap.keys()]);
+
+  for (const relPath of allPaths) {
+    const ruEntry = ruMap.get(relPath);
+    const engEntry = engMap.get(relPath);
+
+    const parts = relPath.split('/');
+    const book = parts[0];
+    const slug = parts.slice(2).join('/');
+
+    let status: FileStatus = 'translated';
+    let title = '';
+    let link = `/RU/${book}/${cat.key}/${slug}`;
+
+    if (ruEntry && !engEntry) {
+      status = 'missing_eng';
+      title = ruEntry.data.name_ru || ruEntry.data.name || slug;
+    } else if (!ruEntry && engEntry) {
+      status = 'missing_ru';
+      title = engEntry.data.name || slug;
+      link = `/ENG/${book}/${cat.key}/${slug}`;
+    } else if (ruEntry && engEntry) {
+      title = ruEntry.data.name_ru || ruEntry.data.name || engEntry.data.name || slug;
+      const ruSig = getComparableSignature(ruEntry.data);
+      const engSig = getComparableSignature(engEntry.data);
+      status = ruSig === engSig ? 'untranslated' : 'translated';
+    }
+
+    rows.push({
+      book,
+      category: cat.key,
+      categoryLabel: cat.label,
+      slug,
+      title,
+      status,
+      link,
+    });
+  }
+}
+
+// Сортируем: сначала проблемные (не переведено / отсутствует), затем по книге и названию
+const STATUS_ORDER: Record<FileStatus, number> = {
+  untranslated: 1,
+  missing_ru: 2,
+  missing_eng: 3,
+  translated: 4,
+};
+
+rows.sort((a, b) => {
+  if (STATUS_ORDER[a.status] !== STATUS_ORDER[b.status]) {
+    return STATUS_ORDER[a.status] - STATUS_ORDER[b.status];
+  }
+  return a.book.localeCompare(b.book) || a.title.localeCompare(b.title, 'ru');
+});
+
+const stats = {
+  total: rows.length,
+  translated: rows.filter((r) => r.status === 'translated').length,
+  untranslated: rows.filter((r) => r.status === 'untranslated').length,
+  missing_ru: rows.filter((r) => r.status === 'missing_ru').length,
+  missing_eng: rows.filter((r) => r.status === 'missing_eng').length,
+};
+
+const uniqueBooks = Array.from(new Set(rows.map((r) => r.book))).sort();
+---
+
+<Layout title="Статус переводов">
+  <div class="card">
+    <h1 style="margin: 0 0 0.75rem;">Контроль переводов и синхронизации (RU / ENG)</h1>
+
+    <div class="summary-grid">
+      <div class="stat-box stat-ok">
+        <span class="stat-num">{stats.translated}</span>
+        <span class="stat-label">Переведено</span>
+      </div>
+      <div class="stat-box stat-warn">
+        <span class="stat-num">{stats.untranslated}</span>
+        <span class="stat-label">Не переведено (идентичен ENG)</span>
+      </div>
+      <div class="stat-box stat-err">
+        <span class="stat-num">{stats.missing_ru}</span>
+        <span class="stat-label">Отсутствует русский</span>
+      </div>
+      <div class="stat-box stat-info">
+        <span class="stat-num">{stats.missing_eng}</span>
+        <span class="stat-label">Отсутствует английский</span>
+      </div>
+    </div>
+
+    <div class="filters-row">
+      <input type="search" id="audit-search" placeholder="Поиск по названию..." />
+
+      <select id="audit-status">
+        <option value="all_issues" selected>Все проблемы (кроме переведённых)</option>
+        <option value="">Все статусы ({stats.total})</option>
+        <option value="untranslated">Не переведено ({stats.untranslated})</option>
+        <option value="missing_ru">Отсутствует русский ({stats.missing_ru})</option>
+        <option value="missing_eng">Отсутствует английский ({stats.missing_eng})</option>
+        <option value="translated">Переведено ({stats.translated})</option>
+      </select>
+
+      <select id="audit-category">
+        <option value="">Все категории</option>
+        {CATEGORIES.map((c) => (
+          <option value={c.key}>{c.label}</option>
+        ))}
+      </select>
+
+      <select id="audit-book">
+        <option value="">Все книги ({uniqueBooks.length})</option>
+        {uniqueBooks.map((b) => (
+          <option value={b}>{b.replace(/_/g, ' ')}</option>
+        ))}
+      </select>
+    </div>
+  </div>
+
+  <div class="card" style="padding: 0;">
+    <table style="margin: 0;">
+      <thead>
+        <tr>
+          <th>Статус</th>
+          <th>Название</th>
+          <th>Категория</th>
+          <th>Книга</th>
+        </tr>
+      </thead>
+      <tbody id="audit-tbody">
+        {rows.map((row) => (
+          <tr
+            data-status={row.status}
+            data-category={row.category}
+            data-book={row.book}
+            data-search={`${row.title} ${row.slug}`.toLowerCase()}
+          >
+            <td>
+              {row.status === 'translated' && <span class="badge st-ok">Переведено</span>}
+              {row.status === 'untranslated' && <span class="badge st-warn">Не переведено</span>}
+              {row.status === 'missing_ru' && <span class="badge st-err">Отсутствует русский</span>}
+              {row.status === 'missing_eng' && <span class="badge st-info">Отсутствует английский</span>}
+            </td>
+            <td>
+              <AppLink href={row.link} style="font-weight: 600; color: var(--accent);">
+                {row.title}
+              </AppLink>
+              <div style="font-size: 0.8rem; color: var(--muted);">{row.slug}</div>
+            </td>
+            <td>{row.categoryLabel}</td>
+            <td>{row.book.replace(/_/g, ' ')}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <style>
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .stat-box {
+      padding: 0.85rem 1rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+    }
+    .stat-num {
+      font-size: 1.6rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .stat-label {
+      font-size: 0.85rem;
+      margin-top: 0.2rem;
+    }
+    .stat-ok { background: #e9f3e8; border-color: #c5dec5; color: #1c5c1c; }
+    .stat-warn { background: #fdf6e7; border-color: #ebd6a7; color: #8a5a00; }
+    .stat-err { background: #f8e8e8; border-color: #e3bcbc; color: #8a1c1c; }
+    .stat-info { background: #e8eef3; border-color: #c2d1de; color: #1c497a; }
+
+    .filters-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .filters-row input,
+    .filters-row select {
+      padding: 0.5rem 0.75rem;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: #fff;
+    }
+    .filters-row input {
+      flex: 1;
+      min-width: 200px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .st-ok { background: #e9f3e8; color: #1c5c1c; }
+    .st-warn { background: #fdf6e7; color: #8a5a00; }
+    .st-err { background: #f8e8e8; color: #8a1c1c; }
+    .st-info { background: #e8eef3; color: #1c497a; }
+  </style>
+
+  <script>
+    const searchInput = document.getElementById('audit-search') as HTMLInputElement;
+    const statusSelect = document.getElementById('audit-status') as HTMLSelectElement;
+    const catSelect = document.getElementById('audit-category') as HTMLSelectElement;
+    const bookSelect = document.getElementById('audit-book') as HTMLSelectElement;
+    const rows = document.querySelectorAll('#audit-tbody tr');
+
+    function applyFilters() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      const st = statusSelect?.value || '';
+      const cat = catSelect?.value || '';
+      const book = bookSelect?.value || '';
+
+      rows.forEach((row) => {
+        const rStatus = row.getAttribute('data-status') || '';
+        const rCat = row.getAttribute('data-category') || '';
+        const rBook = row.getAttribute('data-book') || '';
+        const rText = row.getAttribute('data-search') || '';
+
+        const matchQuery = !q || rText.includes(q);
+        const matchCat = !cat || rCat === cat;
+        const matchBook = !book || rBook === book;
+        const matchStatus =
+          !st ||
+          (st === 'all_issues' && rStatus !== 'translated') ||
+          rStatus === st;
+
+        (row as HTMLElement).style.display =
+          matchQuery && matchCat && matchBook && matchStatus ? '' : 'none';
+      });
+    }
+
+    searchInput?.addEventListener('input', applyFilters);
+    statusSelect?.addEventListener('change', applyFilters);
+    catSelect?.addEventListener('change', applyFilters);
+    bookSelect?.addEventListener('change', applyFilters);
+
+    // Запускаем фильтр сразу при загрузке (по умолчанию скрывает уже переведённые)
+    applyFilters();
+  </script>
+</Layout>
