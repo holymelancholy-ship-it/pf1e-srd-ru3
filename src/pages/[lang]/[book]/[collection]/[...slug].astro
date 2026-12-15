@@ -1,23 +1,9 @@
 ---
 import { getCollection } from 'astro:content';
-import Layout from '../../../../layouts/Layout.astro';
+import Layout from '@layouts/Layout.astro'
 import AppLink from '@components/AppLink.astro';
 import PsrdSections from '../../../../components/PsrdSections.astro';
-
-const collectionNamesRu: Record<string, string> = {
-  class: 'Классы',
-  feat: 'Черты',
-  spell: 'Заклинания',
-  race: 'Расы',
-  item: 'Предметы',
-  rules: 'Правила',
-  affliction: 'Состояния и болезни',
-  animal_companion: 'Звери-компаньоны',
-  class_archetype: 'Архетипы классов',
-  creature: 'Существа',
-  skill: 'Навыки',
-  trait: 'Черты характера',
-};
+import { collectionNamesRu } from '../../../../lib/collections';
 
 export async function getStaticPaths() {
   const collectionsToBuild = Object.keys(collectionNamesRu);
@@ -28,7 +14,6 @@ export async function getStaticPaths() {
       const entries = await getCollection(col);
       for (const entry of entries) {
         const parts = entry.id.split('/');
-        // Ожидаемый формат ID: "RU/book_name/collection/item_name"
         if (parts.length >= 4) {
           const [lang, book, collection, ...slugParts] = parts;
           allPaths.push({
@@ -38,7 +23,7 @@ export async function getStaticPaths() {
         }
       }
     } catch (e) {
-      // Игнорируем пустые или некорректные коллекции
+      // Игнорируем пустые коллекции
     }
   }
   return allPaths;
@@ -48,8 +33,7 @@ const { lang, book, collection, slug } = Astro.params;
 const { entry, collectionName } = Astro.props;
 const data = entry.data;
 
-// Просто берем поля напрямую. Если файл в папке RU, там будет русский текст.
-const title = data.name || 'Без названия';
+const title = data.name_ru || data.name || 'Без названия';
 const body = data.body || '';
 const description = data.description || '';
 const sections = data.sections || [];
