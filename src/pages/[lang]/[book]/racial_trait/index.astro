@@ -1,0 +1,169 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+
+export async function getStaticPaths() {
+  const items = await getCollection('racial_trait');
+  const seen = new Set<string>();
+  const paths = [];
+
+  for (const item of items) {
+    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
+    const idx = parts.findIndex((p) => p.toLowerCase() === 'racial_trait');
+    if (idx < 2) continue;
+
+    const lang = parts[0];
+    const book = parts[1];
+    if (!lang || !book) continue;
+
+    const key = `${lang.toLowerCase()}/${book.toLowerCase()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+
+    paths.push({ params: { lang, book } });
+  }
+
+  return paths;
+}
+
+const { lang, book } = Astro.params;
+
+const rawItems = await getCollection('racial_trait');
+const seenSlugs = new Set<string>();
+const uniqueItems: { slug: string; raceFolder: string; data: Record<string, any> }[] = [];
+
+for (const item of rawItems) {
+  const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
+  const idx = parts.findIndex((p) => p.toLowerCase() === 'racial_trait');
+  if (idx < 2) continue;
+  if (parts[0] !== lang || parts[1] !== book) continue;
+
+  const slug = parts.slice(idx + 1).join('/');
+  if (!slug || seenSlugs.has(slug.toLowerCase())) continue;
+
+  seenSlugs.add(slug.toLowerCase());
+  const raceFolder = (item.data.subtype || parts[idx + 1] || '—').toString();
+  uniqueItems.push({ slug, raceFolder, data: item.data });
+}
+
+uniqueItems.sort((a, b) => {
+  const raceCmp = a.raceFolder.localeCompare(b.raceFolder, 'ru');
+  if (raceCmp !== 0) return raceCmp;
+  const nameA = (a.data.name_ru || a.data.name || a.slug).toString();
+  const nameB = (b.data.name_ru || b.data.name || b.slug).toString();
+  return nameA.localeCompare(nameB, 'ru');
+});
+
+const uniqueRaces = Array.from(
+  new Set(uniqueItems.map((i) => i.raceFolder).filter((r) => r && r !== '—'))
+).sort((a, b) => a.localeCompare(b, 'ru'));
+---
+
+<Layout title={`Особенности народов — ${book} (${lang})`}>
+  <div class="card">
+    <AppLink href={`/${lang}/${book}`}>← К книге {book.replace(/_/g, ' ')} ({lang})</AppLink>
+    <h1 style="margin: 0.5rem 0;">Особенности народов: {book.replace(/_/g, ' ')} ({lang})</h1>
+    <p>Всего в разделе: <strong>{uniqueItems.length}</strong></p>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.75rem;">
+      <input
+        type="search"
+        id="rt-search"
+        placeholder="Поиск по названию или описанию..."
+        style="flex: 1; min-width: 240px; padding: 0.6rem 0.8rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 4px;"
+      />
+      <select
+        id="rt-kind-filter"
+        style="padding: 0.6rem 0.8rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 4px; background: #fff;"
+      >
+        <option value="">Базовые и альтернативные</option>
+        <option value="base">Только базовые</option>
+        <option value="alt">Только альтернативные</option>
+      </select>
+      {uniqueRaces.length > 0 && (
+        <select
+          id="rt-race-filter"
+          style="padding: 0.6rem 0.8rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 4px; background: #fff;"
+        >
+          <option value="">Все народы</option>
+          {uniqueRaces.map((r) => (
+            <option value={r.toLowerCase()}>{r.replace(/[_-]/g, ' ')}</option>
+          ))}
+        </select>
+      )}
+    </div>
+  </div>
+
+  <div class="card" style="padding: 0;">
+    <table style="margin: 0;">
+      <thead>
+        <tr>
+          <th>Название</th>
+          <th>Вид</th>
+          <th>Народ</th>
+          <th>Описание</th>
+        </tr>
+      </thead>
+      <tbody id="rt-tbody">
+        {uniqueItems.map(({ slug, raceFolder, data: d }) => {
+          const ruTitle = d.name_ru || d.name || slug;
+          const engTitle = d.engName || d.name || slug;
+          const isBase = d.is_base === true;
+          const bodyHtml = d.body_ru || d.body || d.description_ru || d.description || '—';
+
+          return (
+            <tr
+              data-search={`${ruTitle} ${engTitle} ${raceFolder} ${bodyHtml}`.toLowerCase()}
+              data-race={raceFolder.toLowerCase()}
+              data-kind={isBase ? 'base' : 'alt'}
+            >
+              <td>
+                <AppLink
+                  href={`/${lang}/${book}/racial_trait/${slug}`}
+                  style="font-weight: 600; color: var(--accent);"
+                >
+                  {ruTitle}
+                </AppLink>
+                {ruTitle !== engTitle && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                )}
+              </td>
+              <td>{isBase ? 'Базовая' : 'Альтернативная'}</td>
+              <td style="text-transform: capitalize;">{raceFolder.replace(/[_-]/g, ' ')}</td>
+              <td><span set:html={bodyHtml} /></td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    const input = document.getElementById('rt-search') as HTMLInputElement;
+    const kindSelect = document.getElementById('rt-kind-filter') as HTMLSelectElement;
+    const raceSelect = document.getElementById('rt-race-filter') as HTMLSelectElement;
+    const rows = document.querySelectorAll('#rt-tbody tr');
+
+    function filterRows() {
+      const q = (input?.value || '').trim().toLowerCase();
+      const selectedKind = kindSelect?.value || '';
+      const selectedRace = (raceSelect?.value || '').toLowerCase();
+
+      rows.forEach((row) => {
+        const text = row.getAttribute('data-search') || '';
+        const rowKind = row.getAttribute('data-kind') || '';
+        const rowRace = row.getAttribute('data-race') || '';
+        const ok =
+          text.includes(q) &&
+          (!selectedKind || rowKind === selectedKind) &&
+          (!selectedRace || rowRace === selectedRace);
+        (row as HTMLElement).style.display = ok ? '' : 'none';
+      });
+    }
+
+    input?.addEventListener('input', filterRows);
+    kindSelect?.addEventListener('change', filterRows);
+    raceSelect?.addEventListener('change', filterRows);
+  </script>
+</Layout>

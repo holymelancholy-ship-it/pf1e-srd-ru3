@@ -35,6 +35,7 @@ const getComparableSignature = (data: Record<string, any>) => {
     companion_category,
     trait_type,
     trait_parent_type,
+    is_base,
     ...rest
   } = data;
   return JSON.stringify(rest);
