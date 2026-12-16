@@ -1,28 +1,30 @@
 {
-    "ac": "+1 natural armor", 
-    "name": "Orca", 
-    "source": "Bestiary", 
-    "url": "pfsrd://Bestiary/Monsters/Dolphin/Orca/Orca", 
-    "speed": "swim 80 ft.", 
-    "subtype": "base", 
-    "attack": "bite (1d6)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 11, Dex 19, Con 10, Int 2, Wis 14, Cha 6", 
-    "sections": [
-        {
-            "ac": "+2 natural armor", 
-            "name": "7th-Level Advancement", 
-            "level": "7th", 
-            "url": "pfsrd://Bestiary/Monsters/Dolphin/Orca/Orca/7th-Level Advancement", 
-            "subtype": "advancement", 
-            "attack": "bite (1d8)", 
-            "source": "Bestiary", 
-            "ability_scores": "Str +8, Dex -2, Con +4", 
-            "type": "animal_companion", 
-            "special_qualities": "blindsight 120 ft.", 
-            "size": "Large"
-        }
-    ], 
-    "special_qualities": "low-light vision, hold breath.", 
-    "size": "Medium"
+  "ac": "+1 естественная броня",
+  "name": "Косатка",
+  "source": "Bestiary",
+  "url": "pfsrd://Bestiary/Monsters/Dolphin/Orca/Orca",
+  "speed": "Плавание 80 футов",
+  "subtype": "base",
+  "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 11, Лвк 19, Вын 10, Инт 2, Мдр 14, Хар 6",
+  "sections": [
+    {
+      "ac": "+2 естественная броня",
+      "name": "Косатка",
+      "level": "7-й",
+      "url": "pfsrd://Bestiary/Monsters/Dolphin/Orca/Orca/7th-Level Advancement",
+      "subtype": "advancement",
+      "attack": "Укус (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
+      "source": "Bestiary",
+      "ability_scores": "Сил +8, Лвк -2, Вын +4",
+      "type": "animal_companion",
+      "special_qualities": "Слепозрение 120 футов",
+      "size": "Крупный"
+    }
+  ],
+  "special_qualities": "Сумеречное зрение, задержка дыхания",
+  "size": "Средний",
+  "engName": "Orca",
+  "companion_category": "animalCompanion"
 }

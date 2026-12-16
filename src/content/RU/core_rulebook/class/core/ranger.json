@@ -1,316 +1,316 @@
 {
-    "body": "<p>For those who relish the thrill of the hunt, there are only predators and prey. Be they scouts, trackers, or bounty hunters, rangers share much in common: unique mastery of specialized weapons, skill at stalking even the most elusive game, and the expertise to defeat a wide range of quarries. Knowledgeable, patient, and skilled hunters, these rangers hound man, beast, and monster alike, gaining insight into the way of the predator, skill in varied environments, and ever more lethal martial prowess. While some track man-eating creatures to protect the frontier, others pursue more cunning game&mdash;even fugitives among their own people.</p>", 
-    "name": "Ranger", 
-    "source": "Core Rulebook", 
-    "url": "pfsrd://Core Rulebook/Classes/Ranger", 
-    "type": "class", 
-    "image": "Ranger.png", 
-    "subtype": "core", 
-    "hit_die": "d10", 
-    "alt": "Harsk", 
-    "sections": [
+  "body": "<p>Для тех, кто живет охотой, на свете есть только хищник и добыча. Следопыты — будь то разведчики, охотники за зверями или за головами — имеют много общего: выдающееся умение пользоваться оружием, навыки выслеживания даже самой хитрой добычи, а также способность, выследив, одолеть ее. Терпеливые, знающие и искусные, следопыты умеют охотиться на гуманоидов, зверей и чудовищ, пользуясь особенностями местности и специальными приемами. Одни могут заниматься выслеживанием тварей-людоедов и защитой поселений, другие же преследуют гораздо более хитрую дичь — людей.</p>",
+  "name": "Следопыт",
+  "source": "Core Rulebook",
+  "url": "pfsrd://Core Rulebook/Classes/Ranger",
+  "type": "class",
+  "image": "Ranger.png",
+  "subtype": "core",
+  "hit_die": "d10",
+  "alt": "Harsk",
+  "sections": [
+    {
+      "body": "<p>Следопыты — подвижные бойцы, способные атаковать с дистанции или в ближнем бою, быстро нападать и быстро отступать. Их способности позволяют им наносить особенно много урона определенным типам врагов, но основная масса умений следопыта применима в бою с самыми разнообразными противниками.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Роль"
+    },
+    {
+      "body": "<p>В таблице ниже указано стартовое богатство персонажей-следопытов. Кроме того, каждый персонаж начинает игру с экипировкой на сумму 10 зм или меньше.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p>Rangers are deft skirmishers, either in melee or at range, capable of skillfully dancing in and out of battle. Their abilities allow them to deal significant harm to specific types of foes, but their skills are valuable against all manner of enemies.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Role"
-        }, 
-        {
-            "body": "<p>The following table lists the starting gold piece value for ranger characters. In addition, each character begins play with an outfit worth 10 gp or less.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<table><caption>Table: Starting Wealth</caption><thead><tr><th>Class</th><th>Starting Wealth</th><th>Average</th></tr></thead><tr class=\"even\"><td>Ranger</td><td>5d6 &times; 10 gp</td><td>175 gp</td></tr></table>", 
-                    "source": "Core Rulebook", 
-                    "type": "table"
-                }
-            ], 
-            "name": "Starting Wealth", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>The ranger's class skills are Climb (Str), Craft (Int), Handle Animal (Cha), Heal (Wis), Intimidate (Cha), Knowledge (dungeoneering) (Int), Knowledge (geography) (Int), Knowledge (nature) (Int), Perception (Wis), Profession (Wis), Ride (Dex), Spellcraft (Int), Stealth (Dex), Survival (Wis), and Swim (Str).</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p>6 + Int modifier.</p>", 
-                    "type": "section", 
-                    "sections": [
-                        {
-                            "body": "<table id=\"table-3-12-ranger\"><caption>Table: Ranger</caption><thead><tr><th rowspan=\"2\">Level</th><th rowspan=\"2\">Base Attack Bonus</th><th rowspan=\"2\">Fort Save</th><th rowspan=\"2\">Ref Save</th><th rowspan=\"2\">Will Save</th><th rowspan=\"2\">Special</th><th colspan=\"4\">Spells per Day</th></tr><tr><th>1st</th><th>2nd</th><th>3rd</th><th>4th</th></tr></thead><tr class=\"odd\"><td>1st</td><td>+1</td><td>+2</td><td>+2</td><td>+0</td><td style=\"white-space: normal;\">1st favored enemy, track, wild empathy</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>2nd</td><td>+2</td><td>+3</td><td>+3</td><td>+0</td><td style=\"white-space: normal;\">Combat style feat</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>3rd</td><td>+3</td><td>+3</td><td>+3</td><td>+1</td><td style=\"white-space: normal;\">Endurance, 1st favored terrain</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>4th</td><td>+4</td><td>+4</td><td>+4</td><td>+1</td><td style=\"white-space: normal;\">Hunter's bond</td><td>0</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>5th</td><td>+5</td><td>+4</td><td>+4</td><td>+1</td><td style=\"white-space: normal;\">2nd favored enemy</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>6th</td><td>+6/+1</td><td>+5</td><td>+5</td><td>+2</td><td style=\"white-space: normal;\">Combat style feat</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>7th</td><td>+7/+2</td><td>+5</td><td>+5</td><td>+2</td><td style=\"white-space: normal;\">Woodland stride</td><td>1</td><td>0</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>8th</td><td>+8/+3</td><td>+6</td><td>+6</td><td>+2</td><td style=\"white-space: normal;\">Swift tracker, 2nd favored terrain</td><td>1</td><td>1</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>9th</td><td>+9/+4</td><td>+6</td><td>+6</td><td>+3</td><td style=\"white-space: normal;\">Evasion</td><td>2</td><td>1</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>10th</td><td>+10/+5</td><td>+7</td><td>+7</td><td>+3</td><td style=\"white-space: normal;\">3rd favored enemy, combat style feat</td><td>2</td><td>1</td><td>0</td><td>&mdash;</td></tr><tr class=\"odd\"><td>11th</td><td>+11/+6/+1</td><td>+7</td><td>+7</td><td>+3</td><td style=\"white-space: normal;\">Quarry</td><td>2</td><td>1</td><td>1</td><td>&mdash;</td></tr><tr class=\"even\"><td>12th</td><td>+12/+7/+2</td><td>+8</td><td>+8</td><td>+4</td><td style=\"white-space: normal;\">Camouflage</td><td>2</td><td>2</td><td>1</td><td>&mdash;</td></tr><tr class=\"odd\"><td>13th</td><td>+13/+8/+3</td><td>+8</td><td>+8</td><td>+4</td><td style=\"white-space: normal;\">3rd favored terrain</td><td>3</td><td>2</td><td>1</td><td>0</td></tr><tr class=\"even\"><td>14th</td><td>+14/+9/+4</td><td>+9</td><td>+9</td><td>+4</td><td style=\"white-space: normal;\">Combat style feat</td><td>3</td><td>2</td><td>1</td><td>1</td></tr><tr class=\"odd\"><td>15th</td><td>+15/+10/+5</td><td>+9</td><td>+9</td><td>+5</td><td style=\"white-space: normal;\">4th favored enemy</td><td>3</td><td>2</td><td>2</td><td>1</td></tr><tr class=\"even\"><td>16th</td><td>+16/+11/+6/+1</td><td>+10</td><td>+10</td><td>+5</td><td style=\"white-space: normal;\">Improved evasion</td><td>3</td><td>3</td><td>2</td><td>1</td></tr><tr class=\"odd\"><td>17th</td><td>+17/+12/+7/+2</td><td>+10</td><td>+10</td><td>+5</td><td style=\"white-space: normal;\">Hide in plain sight</td><td>4</td><td>3</td><td>2</td><td>1</td></tr><tr class=\"even\"><td>18th</td><td>+18/+13/+8/+3</td><td>+11</td><td>+11</td><td>+6</td><td style=\"white-space: normal;\">4th favored terrain, combat style feat</td><td>4</td><td>3</td><td>2</td><td>2</td></tr><tr class=\"odd\"><td>19th</td><td>+19/+14/+9/+4</td><td>+11</td><td>+11</td><td>+6</td><td style=\"white-space: normal;\">Improved quarry</td><td>4</td><td>3</td><td>3</td><td>2</td></tr><tr class=\"even\"><td>20th</td><td>+20/+15/+10/+5</td><td>+12</td><td>+12</td><td>+6</td><td style=\"white-space: normal;\">5th favored enemy, master hunter</td><td>4</td><td>4</td><td>3</td><td>3</td></tr></table>", 
-                            "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Skills/Skill Ranks per Level/Table Ranger", 
-                            "type": "table", 
-                            "name": "Table: Ranger", 
-                            "source": "Core Rulebook"
-                        }
-                    ], 
-                    "name": "Skill Ranks per Level", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Class Skills", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>All of the following are class features of the ranger.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p>A ranger is proficient with all simple and martial weapons and with light armor, medium armor, and shields (except tower shields).</p>", 
-                    "type": "section", 
-                    "sections": [
-                        {
-                            "body": "<table id=\"ranger-favored-enemies-table\"><caption>Ranger Favored Enemies</caption><thead><tr><th>Type (Subtype)</th></tr></thead><tbody><tr class=\"odd\"><td>Aberration</td></tr><tr class=\"even\"><td>Animal</td></tr><tr class=\"odd\"><td>Construct</td></tr><tr class=\"even\"><td>Dragon</td></tr><tr class=\"odd\"><td>Fey</td></tr><tr class=\"even\"><td>Humanoid (aquatic)</td></tr><tr class=\"odd\"><td>Humanoid (dwarf)</td></tr><tr class=\"even\"><td>Humanoid (elf)</td></tr><tr class=\"odd\"><td>Humanoid (giant)</td></tr><tr class=\"even\"><td>Humanoid (goblinoid)</td></tr><tr class=\"odd\"><td>Humanoid (gnoll)</td></tr><tr class=\"even\"><td>Humanoid (gnome)</td></tr><tr class=\"odd\"><td>Humanoid (halfling)</td></tr><tr class=\"even\"><td>Humanoid (human)</td></tr><tr class=\"odd\"><td>Humanoid (orc)</td></tr><tr class=\"even\"><td>Humanoid (reptilian)</td></tr><tr class=\"odd\"><td>Humanoid (other subtype)</td></tr><tr class=\"even\"><td>Magical beast</td></tr><tr class=\"odd\"><td>Monstrous humanoid</td></tr><tr class=\"even\"><td>Ooze</td></tr><tr class=\"odd\"><td>Outsider (air)</td></tr><tr class=\"even\"><td>Outsider (chaotic)</td></tr><tr class=\"odd\"><td>Outsider (earth)</td></tr><tr class=\"even\"><td>Outsider (evil)</td></tr><tr class=\"odd\"><td>Outsider (fire)</td></tr><tr class=\"even\"><td>Outsider (good)</td></tr><tr class=\"odd\"><td>Outsider (lawful)</td></tr><tr class=\"even\"><td>Outsider (native)</td></tr><tr class=\"odd\"><td>Outsider (water)</td></tr><tr class=\"even\"><td>Plant</td></tr><tr class=\"odd\"><td>Undead</td></tr><tr class=\"even\"><td>Vermin</td></tr></tbody></table>", 
-                            "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Weapon and Armor Proficiency/Ranger Favored Enemies", 
-                            "type": "table", 
-                            "name": "Ranger Favored Enemies", 
-                            "source": "Core Rulebook"
-                        }
-                    ], 
-                    "name": "Weapon and Armor Proficiency", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p id=\"favored-enemy\">At 1st level, a ranger selects a creature type from the ranger favored enemies table. He gains a +2 bonus on Bluff, Knowledge, Perception, Sense Motive, and Survival checks against creatures of his selected type. Likewise, he gets a +2 bonus on weapon attack and damage rolls against them. A ranger may make Knowledge skill checks untrained when attempting to identify these creatures.</p><p>At 5th level and every five levels thereafter (10th, 15th, and 20th level), the ranger may select an additional favored enemy. In addition, at each such interval, the bonus against any one favored enemy (including the one just selected, if so desired) increases by +2. </p><p>If the ranger chooses humanoids or outsiders as a favored enemy, he must also choose an associated subtype, as indicated on the table below. (Note that there are other types of humanoid to choose from&mdash;those called out specifically on the table below are merely the most common.) If a specific creature falls into more than one category of favored enemy, the ranger's bonuses do not stack; he simply uses whichever bonus is higher.</p>", 
-                    "name": "Favored Enemy", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Favored Enemy", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"track\">A ranger adds half his level (minimum 1) to Survival skill checks made to follow tracks.</p>", 
-                    "name": "Track", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Track", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"wild-empathy-ranger\">A ranger can improve the initial attitude of an animal. This ability functions just like a Diplomacy check to improve the attitude of a person (see Using Skills). The ranger rolls 1d20 and adds his ranger level and his Charisma bonus to determine the wild empathy check result. The typical domestic animal has a starting attitude of indifferent, while wild animals are usually unfriendly.</p><p>To use wild empathy, the ranger and the animal must be within 30 feet of one another under normal visibility conditions. Generally, influencing an animal in this way takes 1 minute, but, as with influencing people, it might take more or less time.</p><p>The ranger can also use this ability to influence a magical beast with an Intelligence score of 1 or 2, but he takes a &ndash;4 penalty on the check.</p>", 
-                    "name": "Wild Empathy", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Wild Empathy", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"combat-style-feat\">At 2nd level, a ranger must select one of two combat styles to pursue: archery or two-weapon combat. The ranger's expertise manifests in the form of bonus feats at 2nd, 6th, 10th, 14th, and 18th level. He can choose feats from his selected combat style, even if he does not have the normal prerequisites.</p>", 
-                    "name": "Combat Style Feat", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Combat Style Feat", 
-                    "sections": [
-                        {
-                            "body": "<p>If the ranger selects archery, he can choose from the following list whenever he gains a combat style feat: Far Shot, Point Blank Shot, Precise Shot, and Rapid Shot. At 6th level, he adds Improved Precise Shot and Manyshot to the list. At 10th level, he adds Pinpoint Targeting and Shot on the Run to the list.</p>", 
-                            "name": "Archery", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Combat Style Feat/Archery", 
-                            "subtype": "ranger_combat_style", 
-                            "type": "section"
-                        }, 
-                        {
-                            "body": "<p>If the ranger selects two-weapon combat, he can choose from the following list whenever he gains a combat style feat: Double Slice, Improved Shield Bash, Quick Draw, and Two-Weapon Fighting. At 6th level, he adds Improved Two-Weapon Fighting and Two-Weapon Defense to the list. At 10th level, he adds Greater Two-Weapon Fighting and Two-Weapon Rend to the list.</p>", 
-                            "name": "Two-Weapon", 
-                            "source": "Core Rulebook", 
-                            "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Combat Style Feat/Two-Weapon", 
-                            "subtype": "ranger_combat_style", 
-                            "type": "section"
-                        }, 
-                        {
-                            "body": "<p>The benefits of the ranger's chosen style feats apply only when he wears light, medium, or no armor. He loses all benefits of his combat style feats when wearing heavy armor. Once a ranger selects a combat style, it cannot be changed.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "source": "Advanced Player's Guide", 
-                    "type": "link", 
-                    "name": "New Combat Styles: Advanced Player's Guide"
-                }, 
-                {
-                    "body": "<p id=\"endurance\">A ranger gains Endurance as a bonus feat at 3rd level.</p>", 
-                    "name": "Endurance", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Endurance", 
-                    "type": "section", 
-                    "source": "Core Rulebook", 
-                    "sections": [
-                        {
-                            "body": "<table id=\"favored-terrains-tables\"><caption>Favored Terrains</caption><tr class=\"odd\"><td>Cold (ice, glaciers, snow, and tundra)</td></tr><tr class=\"even\"><td>Desert (sand and wastelands)</td></tr><tr class=\"odd\"><td>Forest (coniferous and deciduous)</td></tr><tr class=\"even\"><td>Jungle</td></tr><tr class=\"odd\"><td>Mountain (including hills)</td></tr><tr class=\"even\"><td>Plains</td></tr><tr class=\"odd\"><td>Planes (pick one, other than Material Plane)</td></tr><tr class=\"even\"><td>Swamp</td></tr><tr class=\"odd\"><td>Underground (caves and dungeons)</td></tr><tr class=\"even\"><td>Urban (buildings, streets, and sewers)</td></tr><tr class=\"odd\"><td>Water (above and below the surface)</td></tr></table>", 
-                            "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Endurance/Favored Terrains", 
-                            "type": "table", 
-                            "name": "Favored Terrains", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p id=\"favored-terrain\">At 3rd level, a ranger may select a type of terrain from the Favored Terrains table. The ranger gains a +2 bonus on initiative checks and Knowledge (geography), Perception, Stealth, and Survival skill checks when he is in this terrain. A ranger traveling through his favored terrain normally leaves no trail and cannot be tracked (though he may leave a trail if he so chooses).</p><p>At 8th level and every five levels thereafter, the ranger may select an additional favored terrain. In addition, at each such interval, the skill bonus and initiative bonus in any one favored terrain (including the one just selected, if so desired), increases by +2. </p><p>If a specific terrain falls into more than one category of favored terrain, the ranger's bonuses do not stack; he simply uses whichever bonus is higher.</p>", 
-                    "name": "Favored Terrain", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Favored Terrain", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"hunter-s-bond\">At 4th level, a ranger forms a bond with his hunting companions. This bond can take one of two forms. Once the form is chosen, it cannot be changed. The first is a bond to his companions. This bond allows him to spend a move action to grant half his favored enemy bonus against a single target of the appropriate type to all allies within 30 feet who can see or hear him. This bonus lasts for a number of rounds equal to the ranger's Wisdom modifier (minimum 1). This bonus does not stack with any favored enemy bonuses possessed by his allies; they use whichever bonus is higher.</p><p>The second option is to form a close bond with an animal companion. A ranger who selects an animal companion can choose from the following list: badger, bird, camel, cat (small), dire rat, dog, horse, pony, snake (viper or constrictor), or wolf. If the campaign takes place wholly or partly in an aquatic environment, the ranger may choose a shark instead. This animal is a loyal companion that accompanies the ranger on his adventures as appropriate for its kind. A ranger's animal companion shares his favored enemy and favored terrain bonuses.</p><p>This ability functions like the druid animal companion ability (which is part of the Nature Bond class feature), except that the ranger's effective druid level is equal to his ranger level &ndash; 3.</p>", 
-                    "name": "Hunter's Bond", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Hunters Bond", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"spells-ranger\">Beginning at 4th level, a ranger gains the ability to cast a small number of divine spells, which are drawn from the ranger spell list presented in Spell Lists. A ranger must choose and prepare his spells in advance.</p><p>To prepare or cast a spell, a ranger must have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against a ranger's spell is 10 + the spell level + the ranger's Wisdom modifier.</p><p>Like other spellcasters, a ranger can cast only a certain number of spells of each spell level per day. His base daily spell allotment is given on Table: Ranger. In addition, he receives bonus spells per day if he has a high Wisdom score (see Table: Ability Modifiers and Bonus Spells). When Table: Ranger indicates that the ranger gets 0 spells per day of a given spell level, he gains only the bonus spells he would be entitled to based on his Wisdom score for that spell level.</p><p>A ranger must spend 1 hour per day in quiet meditation to regain his daily allotment of spells. A ranger may prepare and cast any spell on the ranger spell list, provided that he can cast spells of that level, but he must choose which spells to prepare during his daily meditation.</p><p>Through 3rd level, a ranger has no caster level. At 4th level and higher, his caster level is equal to his ranger level &ndash; 3.</p>", 
-                    "source": "Core Rulebook", 
-                    "type": "section", 
-                    "name": "Spells"
-                }, 
-                {
-                    "body": "<p id=\"woodland-stride-ranger\">Starting at 7th level, a ranger may move through any sort of undergrowth (such as natural thorns, briars, overgrown areas, and similar terrain) at his normal speed and without taking damage or suffering any other impairment.</p><p>Thorns, briars, and overgrown areas that are enchanted or magically manipulated to impede motion, however, still affect him.</p>", 
-                    "name": "Woodland Stride", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Woodland Stride", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"swift-tracker\">Beginning at 8th level, a ranger can move at his normal speed while using Survival to follow tracks without taking the normal &ndash;5 penalty. He takes only a &ndash;10 penalty (instead of the normal &ndash;20) when moving at up to twice normal speed while tracking.</p>", 
-                    "name": "Swift Tracker", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Swift Tracker", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"evasion-ranger\">When he reaches 9th level, a ranger can avoid even magical and unusual attacks with great agility. If he makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, he instead takes no damage. Evasion can be used only if the ranger is wearing light armor, medium armor, or no armor. A helpless ranger does not gain the benefit of evasion.</p>", 
-                    "name": "Evasion", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Evasion", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"quarry\">At 11th level, a ranger can, as a standard action, denote one target within his line of sight as his quarry. Whenever he is following the tracks of his quarry, a ranger can take 10 on his Survival skill checks while moving at normal speed, without penalty. In addition, he receives a +2 insight bonus on attack rolls made against his quarry, and all critical threats are automatically confirmed. A ranger can have no more than one quarry at a time and the creature's type must correspond to one of his favored enemy types. He can dismiss this effect at any time as a free action, but he cannot select a new quarry for 24 hours. If the ranger sees proof that his quarry is dead, he can select a new quarry after waiting 1 hour.</p>", 
-                    "name": "Quarry", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Quarry", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"camouflage\">A ranger of 12th level or higher can use the Stealth skill to hide in any of his favored terrains, even if the terrain doesn't grant cover or concealment.</p>", 
-                    "name": "Camouflage", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Camouflage", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"improved-evasion-ranger\">At 16th level, a ranger's evasion improves. This ability works like evasion, except that while the ranger still takes no damage on a successful Reflex saving throw against attacks, he henceforth takes only half damage on a failed save. A helpless ranger does not gain the benefit of improved evasion.</p>", 
-                    "name": "Improved Evasion", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Improved Evasion", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"hide-in-plain-sight-ranger\">While in any of his favored terrains, a ranger of 17th level or higher can use the Stealth skill even while being observed.</p>", 
-                    "name": "Hide in Plain Sight", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Hide in Plain Sight", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"improved-quarry\">At 19th level, the ranger's ability to hunt his quarry improves. He can now select a quarry as a free action, and can now take 20 while using Survival to track his quarry, while moving at normal speed without penalty. His insight bonus to attack his quarry increases to +4. If his quarry is killed or dismissed, he can select a new one after 10 minutes have passed.</p>", 
-                    "name": "Improved Quarry", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Improved Quarry", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"master-hunter\">A ranger of 20th level becomes a master hunter. He can always move at full speed while using Survival to follow tracks without penalty. He can, as a standard action, make a single attack against a favored enemy at his full attack bonus. If the attack hits, the target takes damage normally and must make a Fortitude save or die. The DC of this save is equal to 10 + 1/2 the ranger's level + the ranger's Wisdom modifier. A ranger can choose instead to deal an amount of nonlethal damage equal to the creature's current hit points. A successful save negates this damage. A ranger can use this ability once per day against each favored enemy type he possesses, but not against the same creature more than once in a 24-hour period.</p>", 
-                    "name": "Master Hunter", 
-                    "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Master Hunter", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }
-            ], 
-            "name": "Class Features", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>Rangers gain access to the following spells.</p>", 
-            "name": "Ranger Spells", 
-            "source": "Core Rulebook", 
-            "url": "pfsrd://Core Rulebook/Classes/Ranger/Ranger Spells", 
-            "subtype": "spell_list", 
-            "type": "embed", 
-            "description": "ranger"
-        }, 
-        {
-            "url": "pfsrd://Core Rulebook/Classes/Ranger/Ranger Archetypes", 
-            "type": "section", 
-            "sections": [
-                {
-                    "source": "Advanced Player's Guide", 
-                    "type": "link", 
-                    "name": "Ranger Archetypes: Advanced Player's Guide"
-                }, 
-                {
-                    "source": "Ultimate Magic", 
-                    "type": "link", 
-                    "name": "Ranger Archetypes: Ultimate Magic"
-                }, 
-                {
-                    "source": "Ultimate Magic", 
-                    "type": "link", 
-                    "name": "Ranger Traps: Ultimate Magic"
-                }, 
-                {
-                    "source": "Ultimate Combat", 
-                    "type": "link", 
-                    "name": "Ranger Archetypes: Ultimate Combat"
-                }
-            ], 
-            "name": "Ranger Archetypes", 
-            "source": "Core Rulebook"
+          "body": "<table><caption>Таблица: Стартовое богатство</caption><thead><tr><th>Класс</th><th>Стартовое богатство</th><th>Среднее</th></tr></thead><tr class=\"even\"><td>Следопыт</td><td>5d6 × 10 зм</td><td>175 зм</td></tr></table>",
+          "source": "Core Rulebook",
+          "type": "table"
         }
-    ], 
-    "alignment": "Any."
+      ],
+      "name": "Стартовое богатство",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>Классовыми навыками следопыта являются: Верховая езда (Лвк), Внимание (Мдр), Выживание (Мдр), Дрессировка (Хар), Запугивание (Хар), Знание (география) (Инт), Знание (подземелья) (Инт), Знание (природа) (Инт), Колдовство (Инт), Лазание (Сил), Лечение (Мдр), Плавание (Сил), Профессия (Мдр), Ремесло (Инт), Скрытность (Лвк).</p>",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p>6 + модификатор Интеллекта.</p>",
+          "type": "section",
+          "sections": [
+            {
+              "body": "<table id=\"table-3-12-ranger\"><caption>Таблица: Следопыт</caption><thead><tr><th rowspan=\"2\">Уровень</th><th rowspan=\"2\">БМА</th><th rowspan=\"2\">Стойкость</th><th rowspan=\"2\">Реакция</th><th rowspan=\"2\">Воля</th><th rowspan=\"2\">Прочее</th><th colspan=\"4\">Заклинания в день</th></tr><tr><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead><tr class=\"odd\"><td>1</td><td>+1</td><td>+2</td><td>+2</td><td>+0</td><td>Заклятый враг, выслеживание, понимание животных</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr class=\"even\"><td>2</td><td>+2</td><td>+3</td><td>+3</td><td>+0</td><td>Черта боевого стиля</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr class=\"odd\"><td>3</td><td>+3</td><td>+3</td><td>+3</td><td>+1</td><td>Двужильный, излюбленная местность</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr class=\"even\"><td>4</td><td>+4</td><td>+4</td><td>+4</td><td>+1</td><td>Совместная охота</td><td>0</td><td>—</td><td>—</td><td>—</td></tr><tr class=\"odd\"><td>5</td><td>+5</td><td>+4</td><td>+4</td><td>+1</td><td>Второй заклятый враг</td><td>1</td><td>—</td><td>—</td><td>—</td></tr><tr class=\"even\"><td>6</td><td>+6/+1</td><td>+5</td><td>+5</td><td>+2</td><td>Черта боевого стиля</td><td>1</td><td>—</td><td>—</td><td>—</td></tr><tr class=\"odd\"><td>7</td><td>+7/+2</td><td>+5</td><td>+5</td><td>+2</td><td>В лесу как дома</td><td>1</td><td>0</td><td>—</td><td>—</td></tr><tr class=\"even\"><td>8</td><td>+8/+3</td><td>+6</td><td>+6</td><td>+2</td><td>Ищейка, вторая излюбленная местность</td><td>1</td><td>1</td><td>—</td><td>—</td></tr><tr class=\"odd\"><td>9</td><td>+9/+4</td><td>+6</td><td>+6</td><td>+3</td><td>Уклонение</td><td>2</td><td>1</td><td>—</td><td>—</td></tr><tr class=\"even\"><td>10</td><td>+10/+5</td><td>+7</td><td>+7</td><td>+3</td><td>Третий заклятый враг, черта боевого стиля</td><td>2</td><td>1</td><td>0</td><td>—</td></tr><tr class=\"odd\"><td>11</td><td>+11/+6/+1</td><td>+7</td><td>+7</td><td>+3</td><td>Добыча</td><td>2</td><td>1</td><td>1</td><td>—</td></tr><tr class=\"even\"><td>12</td><td>+12/+7/+2</td><td>+8</td><td>+8</td><td>+4</td><td>Камуфляж</td><td>2</td><td>2</td><td>1</td><td>—</td></tr><tr class=\"odd\"><td>13</td><td>+13/+8/+3</td><td>+8</td><td>+8</td><td>+4</td><td>Третья излюбленная местность</td><td>3</td><td>2</td><td>1</td><td>0</td></tr><tr class=\"even\"><td>14</td><td>+14/+9/+4</td><td>+9</td><td>+9</td><td>+4</td><td>Черта боевого стиля</td><td>3</td><td>2</td><td>1</td><td>1</td></tr><tr class=\"odd\"><td>15</td><td>+15/+10/+5</td><td>+9</td><td>+9</td><td>+5</td><td>Четвертый заклятый враг</td><td>3</td><td>2</td><td>2</td><td>1</td></tr><tr class=\"even\"><td>16</td><td>+16/+11/+6/+1</td><td>+10</td><td>+10</td><td>+5</td><td>Уклонение+</td><td>3</td><td>3</td><td>2</td><td>1</td></tr><tr class=\"odd\"><td>17</td><td>+17/+12/+7/+2</td><td>+10</td><td>+10</td><td>+5</td><td>Мастер незаметности</td><td>4</td><td>3</td><td>2</td><td>1</td></tr><tr class=\"even\"><td>18</td><td>+18/+13/+8/+3</td><td>+11</td><td>+11</td><td>+6</td><td>Четвертая излюбленная местность, черта боевого стиля</td><td>4</td><td>3</td><td>2</td><td>2</td></tr><tr class=\"odd\"><td>19</td><td>+19/+14/+9/+4</td><td>+11</td><td>+11</td><td>+6</td><td>Добыча+</td><td>4</td><td>3</td><td>3</td><td>2</td></tr><tr class=\"even\"><td>20</td><td>+20/+15/+10/+5</td><td>+12</td><td>+12</td><td>+6</td><td>Пятый заклятый враг, великий охотник</td><td>4</td><td>4</td><td>3</td><td>3</td></tr></table>",
+              "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Skills/Skill Ranks per Level/Table Ranger",
+              "type": "table",
+              "name": "Таблица: Следопыт",
+              "source": "Core Rulebook"
+            }
+          ],
+          "name": "Пункты навыков за уровень",
+          "source": "Core Rulebook"
+        }
+      ],
+      "name": "Классовые навыки",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>У класса Следопыт есть следующие особенности.</p>",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p>Следопыт умеет обращаться со всем простым и особым оружием, использовать легкие и средние доспехи, а также щиты (кроме башенных).</p>",
+          "type": "section",
+          "sections": [
+            {
+              "body": "<table id=\"ranger-favored-enemies-table\"><caption>Заклятые враги следопыта</caption><thead><tr><th>Тип (подтип)</th></tr></thead><tbody><tr class=\"odd\"><td>Аберрация</td></tr><tr class=\"even\"><td>Животное</td></tr><tr class=\"odd\"><td>Конструкция</td></tr><tr class=\"even\"><td>Дракон</td></tr><tr class=\"odd\"><td>Фея</td></tr><tr class=\"even\"><td>Гуманоид (подводный)</td></tr><tr class=\"odd\"><td>Гуманоид (дварф)</td></tr><tr class=\"even\"><td>Гуманоид (эльф)</td></tr><tr class=\"odd\"><td>Гуманоид (великан)</td></tr><tr class=\"even\"><td>Гуманоид (гоблиноид)</td></tr><tr class=\"odd\"><td>Гуманоид (гнолл)</td></tr><tr class=\"even\"><td>Гуманоид (гном)</td></tr><tr class=\"odd\"><td>Гуманоид (полурослик)</td></tr><tr class=\"even\"><td>Гуманоид (человек)</td></tr><tr class=\"odd\"><td>Гуманоид (орк)</td></tr><tr class=\"even\"><td>Гуманоид (рептилоид)</td></tr><tr class=\"odd\"><td>Гуманоид (иной подтип)</td></tr><tr class=\"even\"><td>Волшебный зверь</td></tr><tr class=\"odd\"><td>Гуманоидное чудовище</td></tr><tr class=\"even\"><td>Жижа</td></tr><tr class=\"odd\"><td>Потустороннее существо (воздушное)</td></tr><tr class=\"even\"><td>Потустороннее существо (хаотичное)</td></tr><tr class=\"odd\"><td>Потустороннее существо (земляное)</td></tr><tr class=\"even\"><td>Потустороннее существо (злое)</td></tr><tr class=\"odd\"><td>Потустороннее существо (огненное)</td></tr><tr class=\"even\"><td>Потустороннее существо (доброе)</td></tr><tr class=\"odd\"><td>Потустороннее существо (принципиальное)</td></tr><tr class=\"even\"><td>Потустороннее существо (местное)</td></tr><tr class=\"odd\"><td>Потустороннее существо (водяное)</td></tr><tr class=\"even\"><td>Растение</td></tr><tr class=\"odd\"><td>Нежить</td></tr><tr class=\"even\"><td>Вредитель</td></tr></tbody></table>",
+              "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Weapon and Armor Proficiency/Ranger Favored Enemies",
+              "type": "table",
+              "name": "Заклятые враги следопыта",
+              "source": "Core Rulebook"
+            }
+          ],
+          "name": "Ношение брони и обращение с оружием",
+          "source": "Core Rulebook"
+        },
+        {
+          "body": "<p>На 1 уровне следопыт выбирает тип существ из таблицы заклятых врагов. Против таких существ он получает бонус +2 к проверкам Блефа, Внимания, Выживания, Знаний и Проницательности. Он также получает против них бонус +2 к атакам и урону от оружия. Следопыт имеет право применять Знания, в которых у него нет пунктов, когда пытается опознать таких существ.</p><p>На 5 уровне и каждые пять уровней после этого (на уровнях 10, 15 и 20) следопыт может выбрать еще одного заклятого врага. При этом следопыт всякий раз выделяет одного заклятого врага из имеющихся (включая только что выбранного): все бонусы против этого врага для него увеличиваются еще на +2.</p><p>Если следопыт выбирает в качестве заклятых врагов гуманоидов или потусторонних существ, он также должен выбрать подтип для них, как указано в таблице ниже. Список возможных типов гуманоидов не является исчерпывающим. В этой таблице перечислены лишь самые распространенные. Если некое существо попадает в более чем одну категорию заклятых врагов, то бонусы следопыта против него не суммируются: он просто выбирает то, что выгоднее.</p>",
+          "name": "Заклятый враг",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Favored Enemy",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Следопыт добавляет половину своего уровня (минимум 1) к проверкам Выживания при выслеживании.</p>",
+          "name": "Выслеживание",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Track",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Следопыт может улучшить отношение животного к себе. Эта способность работает как проверка Дипломатии для улучшения отношения гуманоида. Следопыт для получения результата проверки понимания животных бросает 1d20, добавляя уровень следопыта и модификатор Харизмы. Домашнее животное изначально обычно безразлично, а дикое — недружелюбно.</p><p>Следопыт при этом должен быть не дальше чем в 30 футах от животного. Обычно изменение отношений с животным занимает 1 минуту, но, как и с людьми, это может получиться и быстрее, и медленнее.</p><p>Следопыт также вправе применить эту способность, чтобы улучшить отношение волшебного зверя с Интеллектом 1 или 2, но на такие проверки налагается штраф -4.</p>",
+          "name": "Понимание животных",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Wild Empathy",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>На 2 уровне следопыт должен выбрать себе один из боевых стилей. Освоение боевого стиля дает ему дополнительные черты на уровнях 2, 6, 10, 14 и 18. Он может выбирать черты боевого стиля, даже если не соответствует их требованиям.</p>",
+          "name": "Черта боевого стиля",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Combat Style Feat",
+          "sections": [
+            {
+              "body": "<p>Если следопыт выбирает стрельбу, то черты боевого стиля он выбирает из следующего списка: Быстрый выстрел, Дальний выстрел, Прицельная стрельба, Сфокусированный Выстрел и Стрельба вблизи. На 6 уровне он добавляет к этому списку следующие черты: Залп, Мастер Арбалета, Мастер Стрельбы В Упор, Прощальный Выстрел и Прицельная стрельба+. На 10 уровне он добавляет к списку следующие черты: Выстрел на бегу и Тщательное прицеливание.</p>",
+              "name": "Стрельба",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Combat Style Feat/Archery",
+              "subtype": "ranger_combat_style",
+              "type": "section"
+            },
+            {
+              "body": "<p>Если следопыт выбирает бой парным оружием, то черты боевого стиля он берет из следующего списка: Быстрое выхватывание, Парное оружие, Сила двух рук и Удар щитом+. На 6 уровне он добавляет к этому списку следующие черты: Парное оружие+ и Парное парирование. На 10 уровне он добавляет к списку следующие черты: Двойной удар и Парное оружие++.</p>",
+              "name": "Бой парным оружием",
+              "source": "Core Rulebook",
+              "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Combat Style Feat/Two-Weapon",
+              "subtype": "ranger_combat_style",
+              "type": "section"
+            },
+            {
+              "body": "<p>Следопыт не может пользоваться преимуществами своего боевого стиля, пока облачен в тяжелый доспех. Поменять единожды выбранный стиль невозможно.</p>",
+              "source": "Core Rulebook",
+              "type": "section"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "source": "Advanced Player's Guide",
+          "type": "link",
+          "name": "Новые боевые стили: Advanced Player's Guide"
+        },
+        {
+          "body": "<p>На 3 уровне следопыт получает черту Двужильный в качестве дополнительной.</p>",
+          "name": "Двужильный",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Endurance",
+          "type": "section",
+          "source": "Core Rulebook",
+          "sections": [
+            {
+              "body": "<table id=\"favored-terrains-tables\"><caption>Излюбленная местность</caption><tr class=\"odd\"><td>Холодные края (ледники, снега, тундра)</td></tr><tr class=\"even\"><td>Пустыня (песчаная и каменистая)</td></tr><tr class=\"odd\"><td>Лес (лиственный и хвойный)</td></tr><tr class=\"even\"><td>Джунгли</td></tr><tr class=\"odd\"><td>Горы (включая холмы)</td></tr><tr class=\"even\"><td>Равнины</td></tr><tr class=\"odd\"><td>Другой план (выберите любой, кроме Материального)</td></tr><tr class=\"even\"><td>Болото</td></tr><tr class=\"odd\"><td>Подземелья (пещеры и подземные постройки)</td></tr><tr class=\"even\"><td>Города (здания, улицы, канализации)</td></tr><tr class=\"odd\"><td>Вода (как на поверхности, так и на глубине)</td></tr></table>",
+              "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Endurance/Favored Terrains",
+              "type": "table",
+              "name": "Излюбленная местность",
+              "source": "Core Rulebook"
+            }
+          ]
+        },
+        {
+          "body": "<p>На 3 уровне следопыт выбирает вид местности из таблицы ниже. Он получает +2 к инициативе и проверкам Внимания, Выживания, Знания (география) и Скрытности, пока находится в такой местности. Путешествующий по излюбленной местности следопыт не оставляет следов, и выследить его нельзя. Однако он может оставить след нарочно, если пожелает.</p><p>На 8 уровне и каждые пять уровней спустя следопыт выбирает еще одну излюбленную местность. При этом каждый раз следопыт выделяет одну излюбленную местность из имеющихся (включая только что выбранную): все бонусы для этой местности увеличиваются еще на +2. Если некая территория попадает в более чем одну категорию излюбленной местности, то бонусы следопыта на ней не складываются: он просто выбирает то, что выгоднее.</p>",
+          "name": "Излюбленная местность",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Favored Terrain",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>На 4 уровне следопыт получает способность эффективно заниматься охотой вместе с кем-то еще. Совместная охота бывает двух видов, по выбору следопыта. Выбор этот нельзя изменить впоследствии.</p><p>Первый вид — совместная охота с товарищами. Сделавший такой выбор следопыт может в качестве сопутствующего действия дать всем союзникам в радиусе 30 футов, которые видят или слышат его, половину своих бонусов для заклятого врага против одного существа соответствующего типа. Это преимущество работает количество раундов, равное модификатору Мудрости следопыта (минимум 1). Оно не складывается с бонусами для заклятых врагов у этих союзников — они выбирают то, что выгоднее.</p><p>Второй вид — совместная охота с верным зверем. При этом следопыт заводит себе верного зверя, выбирая его из следующего списка: барсук, верблюд, волк, змея (гадюка, удав, рифовая или плюющаяся кобра), лошадь, некрупная кошка, пони, птица, свирепая крыса, собака, дрофа, капибара, сокол, сумчатый дьявол, северный олень, волкособ, як или зебра. Если приключения происходят полностью или частично в водной местности, следопыт также может выбрать акулу, панцирную рыбу или рифовую змею. Это животное становится ему надежным спутником в приключениях. Верный зверь имеет те же преимущества против заклятых врагов и на излюбленной местности, что и его хозяин. Эта классовая способность работает так же, как способность друида «верный зверь» (один из вариантов классовой особенности Связь с природой). Для расчета параметров зверя в качестве уровня друида используется уровень следопыта -3.</p>",
+          "name": "Совместная охота",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Hunters Bond",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 4 уровня следопыт обретает способность творить сакральные заклинания из списка. Следопыт выбирает и готовит заклинания к применению заранее. Чтобы подготовить и сотворить заклинание, он должен иметь значение Мудрости не менее 10 + круг заклинания. СЛ испытания против эффекта заклинания следопыта равна 10 + круг заклинания + модификатор его Мудрости.</p><p>Подобно другим заклинателям, следопыт может применять ограниченное количество заклинаний каждого круга в день. Его базовый дневной запас заклинаний приведен в таблице «Следопыт». Кроме того, он получает дополнительные заклинания в день, если у него достаточно высокая Мудрость (см. таблицу «Модификаторы характеристики и дополнительные заклинания»).</p><p>Если в таблице «Следопыт» указано, что у следопыта в каком-то круге заклинаний 0 заклинаний в день, то он получает только дополнительные заклинания этого круга, если у него для этого достаточно высокая Мудрость.</p><p>Следопыт должен каждый день тратить 1 час на медитацию, чтобы восстановить свой запас заклинаний. Он может подготавливать и применять любые заклинания из списка следопыта, если они относятся к доступному ему кругу, но он должен выбрать заклинания при подготовке во время ежедневной медитации.</p><p>До 3 уровня у следопыта нет УЗ. Начиная с 4 уровня у него появляется УЗ, равный его уровню следопыта -3.</p>",
+          "source": "Core Rulebook",
+          "type": "section",
+          "name": "Заклинания"
+        },
+        {
+          "body": "<p>Начиная с 7 уровня следопыт может беспрепятственно двигаться по любому подлеску (включая колючие кустарники, заросли и иную подобную местность) со своей обычной скоростью, не получая урона. Магически созданные или заколдованные заросли и колючки действуют на него по обычным правилам.</p>",
+          "name": "В лесу как дома",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Woodland Stride",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 8 уровня следопыт не получает -5 к проверкам Выживания, когда идет по следу с обычной скоростью. Идя по следу с двойной скоростью, он получает всего -10 вместо -20.</p>",
+          "name": "Ищейка",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Swift Tracker",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 9 уровня следопыт имеет шанс увернуться даже от самых необычных и магических воздействий. Если следопыт подвергается воздействию, позволяющему пройти испытание Реакции для уменьшения урона вдвое, то в случае успеха он не получает урона вовсе. Если следопыт беспомощен, уклонение не работает. Следопыт в тяжелых доспехах не может применять эту способность.</p>",
+          "name": "Уклонение",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Evasion",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>На 11 уровне следопыт может в качестве основного действия объявить своей добычей одно существо в пределах видимости. Выслеживая такую добычу, следопыт может при проверке Выживания без броска кости взять результат 10, двигаясь с обычной скоростью без штрафов. Кроме того, он получает бонус +2 (интуитивный) к проверкам атаки, атакуя добычу, а все критические удары автоматически подтверждаются. Следопыт может гнаться одновременно только за одной добычей, и она должна принадлежать к одному из видов его заклятых врагов. Следопыт способен отменить эффекты этой способности в любой момент (свободное действие), но после этого не сможет выбрать новую добычу в течение 24 часов. Если следопыт получил доказательство, что его добыча мертва, он может выбрать новую через час.</p>",
+          "name": "Добыча",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Quarry",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Следопыт 12 уровня или выше может применять Скрытность, чтобы прятаться в любой своей излюбленной местности, даже если она не дает ему укрытия и нет оснований считать видимость плохой.</p>",
+          "name": "Камуфляж",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Camouflage",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 16 уровня способность следопыта уклоняться от опасностей совершенствуется. Следопыт по-прежнему не получает урона в случае успешного испытания Реакции и к тому же получает всего половину урона в случае провала. Если следопыт беспомощен, способность не работает.</p>",
+          "name": "Уклонение+",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Improved Evasion",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Находясь в любой своей излюбленной местности, следопыт 17 уровня и выше может применять Скрытность, даже когда на него смотрят.</p>",
+          "name": "Мастер незаметности",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Hide in Plain Sight",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>На 19 уровне способность следопыта преследовать добычу совершенствуется. Теперь для выбора добычи ему требуется свободное действие, и он может, выслеживая ее, при проверке Выживания без броска кости взять результат 20, двигаясь с обычной скоростью без штрафов. Его интуитивный бонус для атак, направленных на добычу, увеличивается до +4. Если добыча мертва или следопыт отменил охоту, он может назначить новую всего через 10 минут.</p>",
+          "name": "Добыча+",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Improved Quarry",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>На 20 уровне следопыт становится великим охотником. Применяя Выживание для выслеживания, он всегда двигается с полной скоростью и без штрафов. Он также может в качестве основного действия провести одиночную атаку с полным БМА по заклятому врагу. При попадании его цель получает обычный урон, а также должна пройти проверку Стойкости: в случае провала она умирает. СЛ такой проверки равна 10 + 1/2 уровня следопыта + модификатор его Мудрости. Следопыт может вместо этого выбрать нанести несмертельный урон, равный текущим ПЗ существа. Успешное прохождение испытания предотвращает получение этого урона. Следопыт может применять эту способность раз в день против каждого имеющегося у него типа заклятых врагов, но не более одного раза против конкретного существа в течение 24 часов.</p>",
+          "name": "Великий охотник",
+          "url": "pfsrd://Core Rulebook/Classes/Ranger/Class Features/Master Hunter",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        }
+      ],
+      "name": "Классовые особенности",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>Следопыты получают доступ к следующим заклинаниям.</p>",
+      "name": "Заклинания следопыта",
+      "source": "Core Rulebook",
+      "url": "pfsrd://Core Rulebook/Classes/Ranger/Ranger Spells",
+      "subtype": "spell_list",
+      "type": "embed",
+      "description": "ranger"
+    },
+    {
+      "url": "pfsrd://Core Rulebook/Classes/Ranger/Ranger Archetypes",
+      "type": "section",
+      "sections": [
+        {
+          "source": "Advanced Player's Guide",
+          "type": "link",
+          "name": "Архетипы следопыта: Advanced Player's Guide"
+        },
+        {
+          "source": "Ultimate Magic",
+          "type": "link",
+          "name": "Архетипы следопыта: Ultimate Magic"
+        },
+        {
+          "source": "Ultimate Magic",
+          "type": "link",
+          "name": "Ловушки следопыта: Ultimate Magic"
+        },
+        {
+          "source": "Ultimate Combat",
+          "type": "link",
+          "name": "Архетипы следопыта: Ultimate Combat"
+        }
+      ],
+      "name": "Архетипы следопыта",
+      "source": "Core Rulebook"
+    }
+  ],
+  "alignment": "Любое."
 }

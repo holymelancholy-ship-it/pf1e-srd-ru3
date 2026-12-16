@@ -1,28 +1,30 @@
 {
-    "ac": "+6 natural armor", 
-    "name": "Beetle, Giant", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Beetle/Giant", 
-    "sections": [
-        {
-            "special_attacks": "trample (1d4).", 
-            "name": "4th-Level Advancement", 
-            "level": "4th", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Beetle/Giant/4th-Level Advancement", 
-            "subtype": "advancement", 
-            "attack": "bite (1d6)", 
-            "source": "Ultimate Magic", 
-            "ability_scores": "Str +4, Dex -2, Con +2", 
-            "type": "animal_companion", 
-            "size": "Medium"
-        }
-    ], 
-    "cmd": "trip +8.", 
-    "subtype": "base", 
-    "attack": "bite (1d8)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 13, Dex 12, Con 13, Int -, Wis 11, Cha 4", 
-    "speed": "20 ft., fly 20 ft. (poor)", 
-    "special_qualities": "darkvision", 
-    "size": "Small"
+  "ac": "+6 естественная броня",
+  "name": "Гигантский Жук",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Beetle/Giant",
+  "sections": [
+    {
+      "special_attacks": "Затаптывание (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>)",
+      "name": "Гигантский Жук",
+      "level": "4-й",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Beetle/Giant/4th-Level Advancement",
+      "subtype": "advancement",
+      "attack": "Укус (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
+      "source": "Ultimate Magic",
+      "ability_scores": "Сил +4, Лвк -2, Вын +2",
+      "type": "animal_companion",
+      "size": "Средний"
+    }
+  ],
+  "cmd": "+8 против <a href=\"/specialAttacks?scroll=trip\" class=\"link\">сбивания с ног</a>",
+  "subtype": "base",
+  "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 13, Лвк 12, Вын 13, Мдр 11, Хар 4",
+  "speed": "20 футов, полет 20 футов (плохая)",
+  "special_qualities": "Ночное зрение",
+  "size": "Небольшой",
+  "engName": "Beetle, Giant",
+  "companion_category": "verminCompanion"
 }

@@ -1,29 +1,31 @@
 {
-    "ac": "+5 natural armor", 
-    "special_attacks": "constrict (1d3)", 
-    "name": "Crab, Giant", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Crab/Giant", 
-    "sections": [
-        {
-            "special_attacks": "constrict (1d4).", 
-            "name": "4th-Level Advancement", 
-            "level": "4th", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Crab/Giant/4th-Level Advancement", 
-            "subtype": "advancement", 
-            "attack": "2 claws (1d4 plus grab)", 
-            "source": "Ultimate Magic", 
-            "ability_scores": "Str +2, Dex -2, Con +2", 
-            "type": "animal_companion", 
-            "size": "Medium"
-        }
-    ], 
-    "cmd": "trip +12.", 
-    "subtype": "base", 
-    "attack": "2 claws (1d3 plus grab)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 13, Dex 14, Con 13, Int -, Wis 11, Cha 4", 
-    "speed": "30 ft., swim 20 ft.", 
-    "special_qualities": "aquatic, darkvision, water dependency (survive out of water for 1 hour per point of Con, after which it begins to suffocate as if it were drowning)", 
-    "size": "Small"
+  "ac": "+5 естественная броня",
+  "special_attacks": "Сжатие (<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>)",
+  "name": "Гигантский Краб",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Crab/Giant",
+  "sections": [
+    {
+      "special_attacks": "Сжатие (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>)",
+      "name": "Гигантский Краб",
+      "level": "4-й",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Crab/Giant/4th-Level Advancement",
+      "subtype": "advancement",
+      "attack": "2 удара когтями (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> плюс захват)",
+      "source": "Ultimate Magic",
+      "ability_scores": "Сил +2, Лвк -2, Вын +2",
+      "type": "animal_companion",
+      "size": "Средний"
+    }
+  ],
+  "cmd": "+12 против <a href=\"/specialAttacks?scroll=trip\" class=\"link\">сбивания с ног</a>",
+  "subtype": "base",
+  "attack": "2 удара когтями (<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> плюс захват)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 13, Лвк 14, Вын 13, Мдр 11, Хар 4",
+  "speed": "30 футов, плавание 20 футов",
+  "special_qualities": "Водный, ночное зрение, зависимость от воды (может жить без воды в течение 1 часа на очко Вын, после чего он начинает задыхаться, как будто тонет)",
+  "size": "Небольшой",
+  "engName": "Crab, Giant",
+  "companion_category": "verminCompanion"
 }

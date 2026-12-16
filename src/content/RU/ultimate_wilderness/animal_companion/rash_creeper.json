@@ -1,0 +1,33 @@
+{
+  "name": "Стремительное ползучее растение",
+  "engName": "Rash Creeper",
+  "source": "Ultimate Wilderness",
+  "url": "pfsrd://Ultimate Wilderness/Classes/Druid/Animal Choices/Rash Creeper",
+  "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "plantCompanion",
+  "description": "Эта масса ползучих лиан и листьев скользит почти как змея. Контакт с этим хищным растением вызывает тошнотворную, а иногда и изнурительную сыпь.",
+  "size": "Небольшой",
+  "speed": "20 футов, лазание 20 футов",
+  "ac": "+1 естественная броня",
+  "attack": "крушащий удар (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> и яд)",
+  "special_attacks": "яд (Частота: 1/раунд до 4 раундов, Действие: 1 урон <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> и <a href=\"/conditions?scroll=sickened\" class=\"link\">дезориентация</a> на 1 раунд, Лечение: 1 испытание, СЛ основана на <a href=\"/ability/constitution\" class=\"link\">Вын</a>)",
+  "special_qualities": "<a href=\"/bestiary/appendix/universalMonsterRules?scroll=lowLightVision\" class=\"link\">сумеречное зрение</a>",
+  "cmd": "Не может быть <a href=\"/specialAttacks?scroll=trip\" class=\"link\">сбит с ног</a>",
+  "ability_scores": "Сил 10, Лвк 15, Вын 13, Инт 1, Мдр 11, Хар 2",
+  "sections": [
+    {
+      "name": "Стремительное ползучее растение",
+      "source": "Ultimate Wilderness",
+      "url": "pfsrd://Ultimate Wilderness/Classes/Druid/Animal Choices/Rash Creeper/Rash Creeper",
+      "type": "animal_companion",
+      "subtype": "advancement",
+      "level": "4-й",
+      "size": "Средний",
+      "ac": "+2 естественная броня",
+      "attack": "крушащий удар (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> и яд)",
+      "special_attacks": "яд (Частота: 1/раунд до 4 раундов, Действие: <a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> и <a href=\"/conditions?scroll=sickened\" class=\"link\">дезориентация</a> на 1 раунд, Лечение: 2 испытания подряд, СЛ основана на <a href=\"/ability/constitution\" class=\"link\">Вын</a>)",
+      "ability_scores": "Сил +4, Лвк -2, Вын +2"
+    }
+  ]
+}

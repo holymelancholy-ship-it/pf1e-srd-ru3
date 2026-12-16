@@ -1,28 +1,31 @@
 {
-    "ac": "+5 natural armor", 
-    "name": "Moray Eel", 
-    "source": "Bestiary", 
-    "url": "pfsrd://Bestiary/Monsters/Eel/Giant Moray/Moray Eel", 
-    "speed": "swim 30 ft.", 
-    "subtype": "base", 
-    "attack": "bite (1d8)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 14, Dex 16, Con 12, Int 1, Wis 12, Cha 8", 
-    "sections": [
-        {
-            "ac": "+3 natural armor", 
-            "name": "7th-Level Advancement", 
-            "level": "7th", 
-            "url": "pfsrd://Bestiary/Monsters/Eel/Giant Moray/Moray Eel/7th-Level Advancement", 
-            "subtype": "advancement", 
-            "attack": "bite (2d6)", 
-            "source": "Bestiary", 
-            "ability_scores": "Str +8, Dex -2, Con +4", 
-            "type": "animal_companion", 
-            "special_qualities": "gnaw.", 
-            "size": "Large"
-        }
-    ], 
-    "special_qualities": "low-light vision, grab.", 
-    "size": "Medium"
+  "ac": "+5 естественная броня",
+  "name": "Гигантская мурена",
+  "source": "Bestiary",
+  "url": "pfsrd://Bestiary/Monsters/Eel/Giant Moray/Moray Eel",
+  "speed": "Плавание 30 футов",
+  "subtype": "base",
+  "attack": "Укус (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 14, Лвк 16, Вын 12, Инт 1, Мдр 12, Хар 8",
+  "sections": [
+    {
+      "ac": "+3 естественная броня",
+      "name": "Гигантская мурена",
+      "level": "7-й",
+      "url": "pfsrd://Bestiary/Monsters/Eel/Giant Moray/Moray Eel/7th-Level Advancement",
+      "subtype": "advancement",
+      "attack": "Укус (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>)",
+      "source": "Bestiary",
+      "ability_scores": "Сил +8, Лвк -2, Вын +4",
+      "type": "animal_companion",
+      "special_qualities": "gnaw.",
+      "size": "Крупный",
+      "special_attacks": "Обгладывание"
+    }
+  ],
+  "special_qualities": "Сумеречное зрение, захват",
+  "size": "Средний",
+  "engName": "Moray Eel",
+  "companion_category": "animalCompanion"
 }

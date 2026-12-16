@@ -1,23 +1,25 @@
 {
-    "name": "Baboon", 
-    "source": "Bestiary 2", 
-    "url": "pfsrd://Bestiary 2/Monsters/Primate/Baboon/Baboon", 
-    "speed": "30 ft.", 
-    "subtype": "base", 
-    "attack": "bite (1d4)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 12, Dex 15, Con 12, Int 2, Wis 12, Cha 5", 
-    "sections": [
-        {
-            "name": "4th-Level Advancement", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Primate/Baboon/Baboon/4th-Level Advancement", 
-            "level": "4th", 
-            "subtype": "advancement", 
-            "ability_scores": "Str +2, Con +2.", 
-            "type": "animal_companion"
-        }
-    ], 
-    "special_qualities": "low-light vision.", 
-    "size": "Small"
+  "name": "Бабуин",
+  "source": "Bestiary 2",
+  "url": "pfsrd://Bestiary 2/Monsters/Primate/Baboon/Baboon",
+  "speed": "30 футов",
+  "subtype": "base",
+  "attack": "укус (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 12, Лвк 15, Вын 12, Инт 2, Мдр 12, Хар 5",
+  "sections": [
+    {
+      "name": "Бабуин",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Primate/Baboon/Baboon/4th-Level Advancement",
+      "level": "4-й",
+      "subtype": "advancement",
+      "ability_scores": "Сил +2, Вын +2",
+      "type": "animal_companion"
+    }
+  ],
+  "special_qualities": "<a href=\"/bestiary/appendix/universalMonsterRules?scroll=lowLightVision\" class=\"link\">сумеречное зрение</a>",
+  "size": "Небольшой",
+  "engName": "Baboon",
+  "companion_category": "animalCompanion"
 }

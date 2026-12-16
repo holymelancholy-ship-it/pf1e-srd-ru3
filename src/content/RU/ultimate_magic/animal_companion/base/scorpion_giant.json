@@ -1,31 +1,33 @@
 {
-    "ac": "+1 natural armor", 
-    "special_attacks": "poison (frequency 1 round (6), effect 1 Str damage, cure 1 save, Con-based DC)", 
-    "name": "Scorpion, Giant", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Scorpion/Giant", 
-    "sections": [
-        {
-            "ac": "+3 natural armor", 
-            "special_attacks": "poison (frequency 1 round [6], effect 1d2 Str damage, cure 1 save, Con-based DC)", 
-            "name": "7th-Level Advancement", 
-            "level": "7th", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Scorpion/Giant/7th-Level Advancement", 
-            "subtype": "advancement", 
-            "attack": "2 claws (1d6 plus grab) and sting (1d6 plus poison)", 
-            "source": "Ultimate Magic", 
-            "ability_scores": "Str +8, Dex -2, Con +4", 
-            "type": "animal_companion", 
-            "special_qualities": "tremorsense 60 ft.", 
-            "size": "Large"
-        }
-    ], 
-    "cmd": "trip +12.", 
-    "subtype": "base", 
-    "attack": "2 claws (1d4 plus grab) and sting (1d4 plus poison)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 11, Dex 12, Con 12, Int -, Wis 10, Cha 2", 
-    "speed": "40 ft.", 
-    "special_qualities": "darkvision, tremorsense 30 ft", 
-    "size": "Medium"
+  "ac": "+1 естественная броня",
+  "special_attacks": "Яд (Частота: 1 раунд (6), эффект 1 пункт урона <a href=\"/ability/strength\" class=\"link\">Сил</a>, Лечение: 1 испытание, СЛ зависит от <a href=\"/ability/constitution\" class=\"link\">Вын</a>)",
+  "name": "Гигантский Скорпион",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Scorpion/Giant",
+  "sections": [
+    {
+      "ac": "+3 естественная броня",
+      "special_attacks": "Яд (Частота: 1 раунд (6), эффект <a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> пункта урона <a href=\"/ability/strength\" class=\"link\">Сил</a>, Лечение: 1 испытание, СЛ зависит от <a href=\"/ability/constitution\" class=\"link\">Вын</a>)",
+      "name": "Гигантский Скорпион",
+      "level": "7-й",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Scorpion/Giant/7th-Level Advancement",
+      "subtype": "advancement",
+      "attack": "2 удара когтями (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> плюс захват) и жало (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> плюс яд)",
+      "source": "Ultimate Magic",
+      "ability_scores": "Сил +8, Лвк -2, Вын +4",
+      "type": "animal_companion",
+      "special_qualities": "Виброчувствительность 60 футов",
+      "size": "Крупный"
+    }
+  ],
+  "cmd": "+12 против <a href=\"/specialAttacks?scroll=trip\" class=\"link\">сбивания с ног</a>",
+  "subtype": "base",
+  "attack": "2 удара когтями (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> плюс захват) и жало (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> плюс яд)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 11, Лвк 12, Вын 12, Мдр 10, Хар 2",
+  "speed": "40 футов",
+  "special_qualities": "Ночное зрение, виброчувствительность 30 футов",
+  "size": "Средний",
+  "engName": "Scorpion, Giant",
+  "companion_category": "verminCompanion"
 }

@@ -1,25 +1,28 @@
 {
-    "name": "Electric Eel", 
-    "source": "Bestiary", 
-    "url": "pfsrd://Bestiary/Monsters/Eel/Electric/Electric Eel", 
-    "speed": "5 ft., swim 30 ft.", 
-    "subtype": "base", 
-    "attack": "bite (1d6)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 12, Dex 14, Con 18, Int 1, Wis 10, Cha 6", 
-    "sections": [
-        {
-            "ac": "+2 natural armor", 
-            "name": "4th-Level Advancement", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Eel/Electric/Electric Eel/4th-Level Advancement", 
-            "level": "4th", 
-            "subtype": "advancement", 
-            "ability_scores": "Dex +2, Con +2", 
-            "type": "animal_companion", 
-            "special_qualities": "electricity (1d6), electricity resistance 10."
-        }
-    ], 
-    "special_qualities": "amphibious, low-light vision, electricity resistance 5.", 
-    "size": "Small"
+  "name": "Электрический угорь",
+  "source": "Bestiary",
+  "url": "pfsrd://Bestiary/Monsters/Eel/Electric/Electric Eel",
+  "speed": "5 футов, плавание 30 футов",
+  "subtype": "base",
+  "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 12, Лвк 14, Вын 18, Инт 1, Мдр 10, Хар 6",
+  "sections": [
+    {
+      "ac": "+2 естественная броня",
+      "name": "Электрический угорь",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Eel/Electric/Electric Eel/4th-Level Advancement",
+      "level": "4-й",
+      "subtype": "advancement",
+      "ability_scores": "Лвк +2, Вын +2",
+      "type": "animal_companion",
+      "special_qualities": "Устойчивость к электричеству 10",
+      "special_attacks": "Урон электричеством (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)"
+    }
+  ],
+  "special_qualities": "Амфибия, сумеречное зрение, устойчивость к электричеству 5",
+  "size": "Небольшой",
+  "engName": "Electric Eel",
+  "companion_category": "animalCompanion"
 }

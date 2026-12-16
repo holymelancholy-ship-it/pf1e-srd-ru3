@@ -1,335 +1,335 @@
 {
-    "body": "<p>For the truly exemplary, martial skill transcends the battlefield&mdash;it is a lifestyle, a doctrine, a state of mind. These warrior-artists search out methods of battle beyond swords and shields, finding weapons within themselves just as capable of crippling or killing as any blade. These monks (so called since they adhere to ancient philosophies and strict martial disciplines) elevate their bodies to become weapons of war, from battle-minded ascetics to self-taught brawlers. Monks tread the path of discipline, and those with the will to endure that path discover within themselves not what they are, but what they are meant to be.</p>", 
-    "name": "Monk", 
-    "source": "Core Rulebook", 
-    "url": "pfsrd://Core Rulebook/Classes/Monk", 
-    "type": "class", 
-    "image": "Monk.png", 
-    "subtype": "core", 
-    "hit_die": "d8", 
-    "alt": "Sajan", 
-    "sections": [
+  "body": "<p>Для некоторых боевые искусства важны не только на поле боя — это их стиль жизни, философия, состояние души. Они совершенствуются в этих искусствах, не увлекаясь мечами и щитами: их тела сами являются оружием, способным калечить и убивать не хуже любого меча. Из-за приверженности древним учениям и строгой дисциплине таких персонажей называют монахами. Они могут быть как сосредоточенными аскетами из монастырей, так и вдохновенными бродягами-самоучками. Путь монаха — дисциплина, и только следующие этим путем достигают гармонии с собой.</p>",
+  "name": "Монах",
+  "source": "Core Rulebook",
+  "url": "pfsrd://Core Rulebook/Classes/Monk",
+  "type": "class",
+  "image": "Monk.png",
+  "subtype": "core",
+  "hit_die": "d8",
+  "alt": "Sajan",
+  "sections": [
+    {
+      "body": "<p>Монахи прекрасно преодолевают даже самые неожиданные опасности и наносят сокрушительные удары, пользуясь уязвимостями противника. Они очень быстры и легко перемещаются по полю боя, помогая союзникам там, где особенно нужны.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Роль"
+    },
+    {
+      "body": "<p>В таблице ниже указано стартовое богатство персонажей-монахов. Кроме того, каждый персонаж начинает игру с экипировкой на сумму 10 зм или меньше.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p>Monks excel at overcoming even the most daunting perils, striking where it's least expected, and taking advantage of enemy vulnerabilities. Fleet of foot and skilled in combat, monks can navigate any battlefield with ease, aiding allies wherever they are needed most.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Role"
-        }, 
-        {
-            "body": "<p>The following table lists the starting gold piece value for monk characters. In addition, each character begins play with an outfit worth 10 gp or less.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<table><caption>Table: Starting Wealth</caption><thead><tr><th>Class</th><th>Starting Wealth</th><th>Average</th></tr></thead><tr class=\"even\"><td>Monk</td><td>1d6 &times; 10 gp</td><td>35 gp</td></tr></table>", 
-                    "source": "Core Rulebook", 
-                    "type": "table"
-                }
-            ], 
-            "name": "Starting Wealth", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>The monk's class skills are Acrobatics (Dex), Climb (Str), Craft (Int), Escape Artist (Dex), Intimidate (Cha), Knowledge (history) (Int), Knowledge (religion) (Int), Perception (Wis), Perform (Cha), Profession (Wis), Ride (Dex), Sense Motive (Wis), Stealth (Dex), and Swim (Str).</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p>4 + Int modifier.</p>", 
-                    "type": "section", 
-                    "sections": [
-                        {
-                            "body": "<table id=\"table-3-10-monk\"><caption>Table: Monk</caption><thead><tr><th>Level</th><th>Base Attack Bonus</th><th>Fort Save</th><th>Ref Save</th><th>Will Save</th><th>Special</th><th>Flurry of Blows Attack Bonus</th><th>Unarmed Damage</th><th>AC Bonus</th><th>Fast Movement</th></tr></thead><tr class=\"odd\"><td>1st</td><td>+0</td><td>+2</td><td>+2</td><td>+2</td><td style=\"white-space: normal;\">Bonus feat, flurry of blows, stunning fist, unarmed strike</td><td style=\"white-space: normal;word-wrap: break-word;\">&ndash;1/<wbr>&ndash;1</wbr></td><td>1d6</td><td>+0</td><td>+0 ft.</td></tr><tr class=\"even\"><td>2nd</td><td>+1</td><td>+3</td><td>+3</td><td>+3</td><td style=\"white-space: normal;\">Bonus feat, evasion</td><td style=\"white-space: normal;word-wrap: break-word;\">+0/<wbr>+0</wbr></td><td>1d6</td><td>+0</td><td>+0 ft.</td></tr><tr class=\"odd\"><td>3rd</td><td>+2</td><td>+3</td><td>+3</td><td>+3</td><td style=\"white-space: normal;\">Fast movement, maneuver training, still mind</td><td style=\"white-space: normal;word-wrap: break-word;\">+1/<wbr>+1</wbr></td><td>1d6</td><td>+0</td><td>+10 ft.</td></tr><tr class=\"even\"><td>4th</td><td>+3</td><td>+4</td><td>+4</td><td>+4</td><td style=\"white-space: normal;\"><i>Ki</i> pool (magic), slow fall 20 ft.</td><td style=\"white-space: normal;word-wrap: break-word;\">+2/<wbr>+2</wbr></td><td>1d8</td><td>+1</td><td>+10 ft.</td></tr><tr class=\"odd\"><td>5th</td><td>+3</td><td>+4</td><td>+4</td><td>+4</td><td style=\"white-space: normal;\">High jump, purity of body</td><td style=\"white-space: normal;\">+3/<wbr>+3</wbr></td><td>1d8</td><td>+1</td><td>+10 ft.</td></tr><tr class=\"even\"><td>6th</td><td>+4</td><td>+5</td><td>+5</td><td>+5</td><td style=\"white-space: normal;\">Bonus feat, slow fall 30 ft.</td><td style=\"white-space: normal;word-wrap: break-word;\">+4/<wbr>+4/</wbr><wbr>&ndash;1</wbr></td><td>1d8</td><td>+1</td><td>+20 ft.</td></tr><tr class=\"odd\"><td>7th</td><td>+5</td><td>+5</td><td>+5</td><td>+5</td><td style=\"white-space: normal;\">Ki pool (cold iron/silver), wholeness of body</td><td style=\"white-space: normal;word-wrap: break-word;\">+5/+5/+0</td><td>1d8</td><td>+1</td><td>+20 ft.</td></tr><tr class=\"even\"><td>8th</td><td>+6/+1</td><td>+6</td><td>+6</td><td>+6</td><td style=\"white-space: normal;\">Slow fall 40 ft.</td><td style=\"white-space: normal;word-wrap: break-word;\">+6/<wbr>+6/</wbr><wbr>+1/</wbr><wbr>+1</wbr></td><td>1d10</td><td>+2</td><td>+20 ft.</td></tr><tr class=\"odd\"><td>9th</td><td>+6/+1</td><td>+6</td><td>+6</td><td>+6</td><td style=\"white-space: normal;\">Improved evasion</td><td style=\"white-space: normal;word-wrap: break-word;\">+7/<wbr>+7/</wbr><wbr>+2/</wbr><wbr>+2</wbr></td><td>1d10</td><td>+2</td><td>+30 ft.</td></tr><tr class=\"even\"><td>10th</td><td>+7/+2</td><td>+7</td><td>+7</td><td>+7</td><td style=\"white-space: normal;\">Bonus feat, <i>ki</i> pool (lawful), slow fall 50 ft.</td><td style=\"white-space: normal;word-wrap: break-word;\">+8/<wbr>+8/</wbr><wbr>+3/</wbr><wbr>+3</wbr></td><td>1d10</td><td>+2</td><td>+30 ft.</td></tr><tr class=\"odd\"><td>11th</td><td>+8/+3</td><td>+7</td><td>+7</td><td>+7</td><td style=\"white-space: normal;\">Diamond body</td><td style=\"white-space: normal;word-wrap: break-word;\">+9/+9/+4/+4/&ndash;1</td><td>1d10</td><td>+2</td><td>+30 ft.</td></tr><tr class=\"even\"><td>12th</td><td>+9/+4</td><td>+8</td><td>+8</td><td>+8</td><td style=\"white-space: normal;\">Abundant step, slow fall 60 ft.</td><td style=\"white-space: normal;word-wrap: break-word;\">+10/<wbr>+10/</wbr><wbr>+5/</wbr><wbr>+5/</wbr><wbr>+0</wbr></td><td>2d6</td><td>+3</td><td>+40 ft.</td></tr><tr class=\"odd\"><td>13th</td><td>+9/+4</td><td>+8</td><td>+8</td><td>+8</td><td style=\"white-space: normal;\">Diamond soul</td><td style=\"white-space: normal;word-wrap: break-word;\">+11/<wbr>+11/</wbr><wbr>+6/</wbr><wbr>+6/</wbr><wbr>+1</wbr></td><td>2d6</td><td>+3</td><td>+40 ft.</td></tr><tr class=\"even\"><td>14th</td><td>+10/+5</td><td>+9</td><td>+9</td><td>+9</td><td style=\"white-space: normal;\">Bonus feat, slow fall 70 ft.</td><td style=\"white-space: normal;word-wrap: break-word;\">+12/<wbr>+12/</wbr><wbr>+7/</wbr><wbr>+7/</wbr><wbr>+2</wbr></td><td>2d6</td><td>+3</td><td>+40 ft.</td></tr><tr class=\"odd\"><td>15th</td><td>+11/+6/+1</td><td>+9</td><td>+9</td><td>+9</td><td style=\"white-space: normal;\">Quivering palm</td><td style=\"white-space: normal;word-wrap: break-word;\">+13/<wbr>+13/</wbr><wbr>+8/</wbr><wbr>+8/</wbr><wbr>+3/</wbr><wbr>+3</wbr></td><td>2d6</td><td>+3</td><td>+50 ft.</td></tr><tr class=\"even\"><td>16th</td><td>+12/+7/+2</td><td>+10</td><td>+10</td><td>+10</td><td style=\"white-space: normal;\"><i>Ki</i> pool (adamantine), slow fall 80 ft.</td><td style=\"white-space: normal;word-wrap: break-word;\">+14/<wbr>+14/</wbr><wbr>+9/</wbr><wbr>+9/</wbr><wbr>+4/</wbr><wbr>+4/</wbr><wbr>&ndash;1</wbr></td><td>2d8</td><td>+4</td><td>+50 ft.</td></tr><tr class=\"odd\"><td>17th</td><td>+12/+7/+2</td><td>+10</td><td>+10</td><td>+10</td><td style=\"white-space: normal;\">Timeless body, tongue of the sun and moon</td><td style=\"white-space: normal;word-wrap: break-word;\">+15/<wbr>+15/</wbr><wbr>+10/</wbr><wbr>+10/</wbr><wbr>+5/</wbr><wbr>+5/</wbr><wbr>+0</wbr></td><td>2d8</td><td>+4</td><td>+50 ft.</td></tr><tr class=\"even\"><td>18th</td><td>+13/+8/+3</td><td>+11</td><td>+11</td><td>+11</td><td style=\"white-space: normal;\">Bonus feat, slow fall 90 ft.</td><td style=\"white-space: normal;word-wrap: break-word;\">+16/<wbr>+16/</wbr><wbr>+11/</wbr><wbr>+11/</wbr><wbr>+6/</wbr><wbr>+6/</wbr><wbr>+1</wbr></td><td>2d8</td><td>+4</td><td>+60 ft.</td></tr><tr class=\"odd\"><td>19th</td><td>+14/+9/+4</td><td>+11</td><td>+11</td><td>+11</td><td style=\"white-space: normal;\">Empty body</td><td style=\"white-space: normal;word-wrap: break-word;\">+17/<wbr>+17/</wbr><wbr>+12/</wbr><wbr>+12/</wbr><wbr>+7/</wbr><wbr>+7/</wbr><wbr>+2</wbr></td><td>2d8</td><td>+4</td><td>+60 ft.</td></tr><tr class=\"even\"><td>20th</td><td>+15/+10/+5</td><td>+12</td><td>+12</td><td>+12</td><td style=\"white-space: normal;\">Perfect self, slow fall any distance</td><td style=\"white-space: normal;word-wrap: break-word;\">+18/<wbr>+18/</wbr><wbr>+13/</wbr><wbr>+13/</wbr><wbr>+8/</wbr><wbr>+8/</wbr><wbr>+3</wbr></td><td>2d10</td><td>+5</td><td>+60 ft.</td></tr></table>", 
-                            "url": "pfsrd://Core Rulebook/Classes/Monk/Class Skills/Skill Ranks per Level/Table Monk", 
-                            "type": "table", 
-                            "name": "Table: Monk", 
-                            "source": "Core Rulebook"
-                        }
-                    ], 
-                    "name": "Skill Ranks per Level", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Class Skills", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>All of the following are class features of the monk.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p id=\"monk-weapon-proficiency\">Monks are proficient with the club, crossbow (light or heavy), dagger, handaxe, javelin, kama, nunchaku, quarterstaff, sai, shortspear, short sword, shuriken, siangham, sling, and spear.</p><p>Monks are not proficient with any armor or shields.</p><p>When wearing armor, using a shield, or carrying a medium or heavy load, a monk loses his AC bonus, as well as his fast movement and flurry of blows abilities.</p>", 
-                    "source": "Core Rulebook", 
-                    "type": "section", 
-                    "name": "Weapon and Armor Proficiency"
-                }, 
-                {
-                    "body": "<p id=\"ac-bonus-monk\">When unarmored and unencumbered, the monk adds his Wisdom bonus (if any) to his AC and his CMD. In addition, a monk gains a +1 bonus to AC and CMD at 4th level. This bonus increases by 1 for every four monk levels thereafter, up to a maximum of +5 at 20th level.</p><p>These bonuses to AC apply even against touch attacks or when the monk is flat-footed. He loses these bonuses when he is immobilized or helpless, when he wears any armor, when he carries a shield, or when he carries a medium or heavy load.</p>", 
-                    "name": "AC Bonus", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/AC Bonus", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"flurry-of-blows\">Starting at 1st level, a monk can make a flurry of blows as a full-attack action. When doing so, he may make on additional attack, taking a -2 penalty on all of his attack rolls, as if using the Two-Weapon Fighting feat. These attacks can be any combination of unarmed strikes and attacks with a monk special weapon (he does not need to use two weapons to use this ability). For the purpose of these attacks, the monk's base attack bonus from his monk class levels is equal to his monk level. For all other purposes, such as qualifying for a feat or a prestige class, the monk uses his normal base attack bonus. </p><p>At 8th level, the monk can make two additional attacks when he uses flurry of blows, as if using Improved Two-Weapon Fighting (even if the monk does not meet the prerequisites for the feat).</p><p>At 15th level, the monk can make three additional attacks using flurry of blows, as if using Greater Two-Weapon Fighting (even if the monk does not meet the prerequisites for the feat). </p><p>A monk applies his full Strength bonus to his damage rolls for all successful attacks made with flurry of blows, whether the attacks are made with an off-hand or with a weapon wielded in both hands. A monk may substitute disarm, sunder, and trip combat maneuvers for unarmed attacks as part of a flurry of blows. A monk cannot use any weapon other than an unarmed strike or a special monk weapon as part of a flurry of blows. A monk with natural weapons cannot use such weapons as part of a flurry of blows, nor can he make natural attacks in addition to his flurry of blows attacks.</p>", 
-                    "name": "Flurry of Blows", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Flurry of Blows", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"unarmed-strike\">At 1st level, a monk gains Improved Unarmed Strike as a bonus feat. A monk's attacks may be with fist, elbows, knees, and feet. This means that a monk may make unarmed strikes with his hands full. There is no such thing as an off-hand attack for a monk striking unarmed. A monk may thus apply his full Strength bonus on damage rolls for all his unarmed strikes.</p><p>Usually a monk's unarmed strikes deal lethal damage, but he can choose to deal nonlethal damage instead with no penalty on his attack roll. He has the same choice to deal lethal or nonlethal damage while grappling.</p><p>A monk's unarmed strike is treated as both a manufactured weapon and a natural weapon for the purpose of spells and effects that enhance or improve either manufactured weapons or natural weapons.</p><p>A monk also deals more damage with his unarmed strikes than a normal person would, as shown above on Table: Monk. The unarmed damage values listed on Table: Monk is for Medium monks. A Small monk deals less damage than the amount given there with his unarmed attacks, while a Large monk deals more damage; see Small or Large Monk Unarmed Damage on the table given below.</p>", 
-                    "name": "Unarmed Strike", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Unarmed Strike", 
-                    "type": "section", 
-                    "source": "Core Rulebook", 
-                    "sections": [
-                        {
-                            "body": "<table id=\"small-or-large-monk-unarmed-damage\"><caption>Small or Large Monk Unarmed Damage</caption><thead><tr><th>Level</th><th>Damage (Small Monk)</th><th>Damage (Large Monk)</th></tr></thead><tbody><tr class=\"odd\"><td>1st&ndash;3rd</td><td>1d4</td><td>1d8</td></tr><tr class=\"even\"><td>4th&ndash;7th</td><td>1d6</td><td>2d6</td></tr><tr class=\"odd\"><td>8th&ndash;11th</td><td>1d8</td><td>2d8</td></tr><tr class=\"even\"><td>12th&ndash;15th</td><td>1d10</td><td>3d6</td></tr><tr class=\"odd\"><td>16th&ndash;19th</td><td>2d6</td><td>3d8</td></tr><tr class=\"even\"><td>20th</td><td>2d8</td><td>4d8</td></tr></tbody></table>", 
-                            "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Unarmed Strike/Small or Large Monk Unarmed Damage", 
-                            "type": "table", 
-                            "name": "Small or Large Monk Unarmed Damage", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p id=\"bonus-feat-monk\"> At 1st level, 2nd level, and every 4 levels thereafter, a monk may select a bonus feat. These feats must be taken from the following list: Catch Off-Guard, Combat Reflexes, Deflect Arrows, Dodge, Improved Grapple, Scorpion Style, and Throw Anything. At 6th level, the following feats are added to the list: Gorgon's Fist, Improved Bull Rush, Improved Disarm, Improved Feint, Improved Trip, and Mobility. At 10th level, the following feats are added to the list: Improved Critical, Medusa's Wrath, Snatch Arrows, and Spring Attack. A monk need not have any of the prerequisites normally required for these feats to select them.</p>", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Bonus Feat", 
-                    "type": "section", 
-                    "name": "Bonus Feat", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p id=\"stunning-fist\">At 1st level, the monk gains Stunning Fist as a bonus feat, even if he does not meet the prerequisites. At 4th level, and every 4 levels thereafter, the monk gains the ability to apply a new condition to the target of his Stunning Fist. This condition replaces stunning the target for 1 round, and a successful saving throw still negates the effect. At 4th level, he can choose to make the target fatigued. At 8th level, he can make the target sickened for 1 minute. At 12th level, he can make the target staggered for 1d6+1 rounds. At 16th level, he can permanently blind or deafen the target. At 20th level, he can paralyze the target for 1d6+1 rounds. The monk must choose which condition will apply before the attack roll is made. These effects do not stack with themselves (a creature sickened by Stunning Fist cannot become nauseated if hit by Stunning Fist again), but additional hits do increase the duration.</p>", 
-                    "name": "Stunning Fist", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Stunning Fist", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"evasion-monk\">At 2nd level or higher, a monk can avoid damage from many area-effect attacks. If a monk makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, he instead takes no damage. Evasion can be used only if a monk is wearing light armor or no armor. A helpless monk does not gain the benefit of evasion.</p>", 
-                    "name": "Evasion", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Evasion", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"fast-movement-monk\">At 3rd level, a monk gains an enhancement bonus to his land speed, as shown on Table: Monk. A monk in armor or carrying a medium or heavy load loses this extra speed.</p>", 
-                    "name": "Fast Movement", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Fast Movement", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"maneuver-training\">At 3rd level, a monk uses his monk level in place of his base attack bonus when calculating his Combat Maneuver Bonus. Base attack bonuses granted from other classes are unaffected and are added normally.</p>", 
-                    "name": "Maneuver Training", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Maneuver Training", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"still-mind\">A monk of 3rd level or higher gains a +2 bonus on saving throws against enchantment spells and effects.</p>", 
-                    "name": "Still Mind", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Still Mind", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"ki-pool\">At 4th level, a monk gains a pool of <i>ki </i>points, supernatural energy he can use to accomplish amazing feats. The number of points in a monk's ki pool is equal to 1/2 his monk level + his Wisdom modifier. As long as he has at least 1 point in his ki pool, he can make a ki strike. At 4th level, ki strike allows his unarmed attacks to be treated as magic weapons for the purpose of overcoming damage reduction. At 7th level, his unarmed attacks are also treated as cold iron and silver for the purpose of overcoming damage reduction. At 10th level, his unarmed attacks are also treated as lawful weapons for the purpose of overcoming damage reduction. At 16th level, his unarmed attacks are treated as adamantine weapons for the purpose of overcoming damage reduction and bypassing hardness.</p><p>By spending 1 point from his ki pool, a monk can make one additional attack at his highest attack bonus when making a flurry of blows attack. In addition, he can spend 1 point to increase his speed by 20 feet for 1 round. Finally, a monk can spend 1 point from his ki pool to give himself a +4 dodge bonus to AC for 1 round. Each of these powers is activated as a swift action. A monk gains additional powers that consume points from his ki pool as he gains levels.</p><p>The ki pool is replenished each morning after 8 hours of rest or meditation; these hours do not need to be consecutive.</p>", 
-                    "name": "Ki Pool", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Ki Pool", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"slow-fall\">At 4th level or higher, a monk within arm's reach of a wall can use it to slow his descent. When first gaining this ability, he takes damage as if the fall were 20 feet shorter than it actually is. The monk's ability to slow his fall (that is, to reduce the effective distance of the fall when next to a wall) improves with his monk level until at 20th level he can use a nearby wall to slow his descent and fall any distance without harm.</p>", 
-                    "name": "Slow Fall", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Slow Fall", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"high-jump\">At 5th level, a monk adds his level to all Acrobatics checks made to jump, both for vertical jumps and horizontal jumps. In addition, he always counts as having a running start when making jump checks using Acrobatics. By spending 1 point from his ki pool as a swift action, a monk gains a +20 bonus on Acrobatics checks made to jump for 1 round.</p>", 
-                    "name": "High Jump", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/High Jump", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"purity-of-body\">At 5th level, a monk gains immunity to all diseases, including supernatural and magical diseases.</p>", 
-                    "name": "Purity of Body", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Purity of Body", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"wholeness-of-body\">At 7th level or higher, a monk can heal his own wounds as a standard action. He can heal a number of hit points of damage equal to his monk level by using 2 points from his ki pool.</p>", 
-                    "name": "Wholeness of Body", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Wholeness of Body", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"improved-evasion-monk\">At 9th level, a monk's evasion ability improves. He still takes no damage on a successful Reflex saving throw against attacks, but henceforth he takes only half damage on a failed save. A helpless monk does not gain the benefit of improved evasion.</p>", 
-                    "name": "Improved Evasion", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Improved Evasion", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"diamond-body\">At 11th level, a monk gains immunity to poisons of all kinds.</p>", 
-                    "name": "Diamond Body", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Diamond Body", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"abundant-step\">At 12th level or higher, a monk can slip magically between spaces, as if using the spell <i>dimension door</i>. Using this ability is a move action that consumes 2 points from his ki pool. His caster level for this effect is equal to his monk level. He cannot take other creatures with him when he uses this ability.</p>", 
-                    "name": "Abundant Step", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Abundant Step", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"diamond-soul\">At 13th level, a monk gains spell resistance equal to his current monk level + 10. In order to affect the monk with a spell, a spellcaster must get a result on a caster level check (1d20 + caster level) that equals or exceeds the monk's spell resistance.</p>", 
-                    "name": "Diamond Soul", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Diamond Soul", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"quivering-palm\">Starting at 15th level, a monk can set up vibrations within the body of another creature that can thereafter be fatal if the monk so desires. He can use this quivering palm attack once per day, and he must announce his intent before making his attack roll. Creatures immune to critical hits cannot be affected. Otherwise, if the monk strikes successfully and the target takes damage from the blow, the quivering palm attack succeeds. Thereafter, the monk can try to slay the victim at any later time, as long as the attempt is made within a number of days equal to his monk level. To make such an attempt, the monk merely wills the target to die (a free action), and unless the target makes a Fortitude saving throw (DC 10 + 1/2 the monk's level + the monk's Wis modifier), it dies. If the saving throw is successful, the target is no longer in danger from that particular quivering palm attack, but it may still be affected by another one at a later time. A monk can have no more than 1 quivering palm in effect at one time. If a monk uses quivering palm while another is still in effect, the previous effect is negated.</p>", 
-                    "name": "Quivering Palm", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Quivering Palm", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"timeless-body-monk\">At 17th level, a monk no longer takes penalties to his ability scores for aging and cannot be magically aged. Any such penalties that he has already taken, however, remain in place. Age bonuses still accrue, and the monk still dies of old age when his time is up.</p>", 
-                    "name": "Timeless Body", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Timeless Body", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"tongue-of-the-sun-and-moon\">A monk of 17th level or higher can speak with any living creature.</p>", 
-                    "name": "Tongue of the Sun and Moon", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Tongue of the Sun and Moon", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"empty-body\">At 19th level, a monk gains the ability to assume an ethereal state for 1 minute as though using the spell <i>etherealness</i>. Using this ability is a move action that consumes 3 points from his ki pool. This ability only affects the monk and cannot be used to make other creatures ethereal.</p>", 
-                    "name": "Empty Body", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Empty Body", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Core Rulebook", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"perfect-self\">At 20th level, a monk becomes a magical creature. He is forevermore treated as an outsider rather than as a humanoid (or whatever the monk's creature type was) for the purpose of spells and magical effects. Additionally, the monk gains damage reduction 10/chaotic, which allows him to ignore the first 10 points of damage from any attack made by a nonchaotic weapon or by any natural attack made by a creature that doesn't have similar damage reduction. Unlike other outsiders, the monk can still be brought back from the dead as if he were a member of his previous creature type.</p>", 
-                    "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Perfect Self", 
-                    "type": "section", 
-                    "name": "Perfect Self", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Class Features", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "source": "Ultimate Magic", 
-            "type": "link", 
-            "name": "Monk Vows: Ultimate Magic"
-        }, 
-        {
-            "url": "pfsrd://Core Rulebook/Classes/Monk/Monk Archetypes", 
-            "type": "section", 
-            "sections": [
-                {
-                    "source": "Advanced Player's Guide", 
-                    "type": "link", 
-                    "name": "Monk Archetypes: Advanced Player's Guide"
-                }, 
-                {
-                    "source": "Ultimate Magic", 
-                    "type": "link", 
-                    "name": "Monk Archetypes: Ultimate Magic"
-                }, 
-                {
-                    "source": "Ultimate Combat", 
-                    "type": "link", 
-                    "name": "Monk Archetypes: Ultimate Combat"
-                }
-            ], 
-            "name": "Monk Archetypes", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>A monk who becomes nonlawful cannot gain new levels as a monk but retains all monk abilities.</p>", 
-            "url": "pfsrd://Core Rulebook/Classes/Monk/Ex-Monks", 
-            "type": "section", 
-            "name": "Ex-Monks", 
-            "source": "Core Rulebook"
+          "body": "<table><caption>Таблица: Стартовое богатство</caption><thead><tr><th>Класс</th><th>Стартовое богатство</th><th>Среднее</th></tr></thead><tr class=\"even\"><td>Монах</td><td>1d6 × 10 зм</td><td>35 зм</td></tr></table>",
+          "source": "Core Rulebook",
+          "type": "table"
         }
-    ], 
-    "alignment": "Any lawful."
+      ],
+      "name": "Стартовое богатство",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>Классовыми навыками монаха являются: Акробатика (Лвк), Верховая езда (Лвк), Внимание (Мдр), Запугивание (Хар), Знание (история) (Инт), Знание (религия) (Инт), Изворотливость (Лвк), Исполнение (Хар), Лазание (Сил), Плавание (Сил), Проницательность (Мдр), Профессия (Мдр), Ремесло (Инт), Скрытность (Лвк).</p>",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p>4 + модификатор Интеллекта.</p>",
+          "type": "section",
+          "sections": [
+            {
+              "body": "<table id=\"table-3-10-monk\"><caption>Таблица: Монах</caption><thead><tr><th>Уровень</th><th>БМА</th><th>Стойкость</th><th>Реакция</th><th>Воля</th><th>Прочее</th><th>Град ударов</th><th>Урон без оружия*</th><th>Бонус к КБ</th><th>Быстрое перемещение</th></tr></thead><tr class=\"odd\"><td>1</td><td>+0</td><td>+2</td><td>+2</td><td>+2</td><td>Дополнительная черта, град ударов, шокирующий кулак, мастер кулачного боя</td><td>-1/-1</td><td>1d6</td><td>+0</td><td>+0 футов</td></tr><tr class=\"even\"><td>2</td><td>+1</td><td>+3</td><td>+3</td><td>+3</td><td>Дополнительная черта, уклонение</td><td>+0/+0</td><td>1d6</td><td>+0</td><td>+0 футов</td></tr><tr class=\"odd\"><td>3</td><td>+2</td><td>+3</td><td>+3</td><td>+3</td><td>Быстрое перемещение, отточенные маневры, непоколебимый разум</td><td>+1/+1</td><td>1d6</td><td>+0</td><td>+10 футов</td></tr><tr class=\"even\"><td>4</td><td>+3</td><td>+4</td><td>+4</td><td>+4</td><td>Запас энергии ци (магия), замедление падения 20 футов</td><td>+2/+2</td><td>1d8</td><td>+1</td><td>+10 футов</td></tr><tr class=\"odd\"><td>5</td><td>+3</td><td>+4</td><td>+4</td><td>+4</td><td>Высокий прыжок, чистота тела</td><td>+3/+3</td><td>1d8</td><td>+1</td><td>+10 футов</td></tr><tr class=\"even\"><td>6</td><td>+4</td><td>+5</td><td>+5</td><td>+5</td><td>Дополнительная черта, замедление падения 30 футов</td><td>+4/+4/-1</td><td>1d8</td><td>+1</td><td>+20 футов</td></tr><tr class=\"odd\"><td>7</td><td>+5</td><td>+5</td><td>+5</td><td>+5</td><td>Запас энергии ци (холодное железо/серебро), целостность тела</td><td>+5/+5/+0</td><td>1d8</td><td>+1</td><td>+20 футов</td></tr><tr class=\"even\"><td>8</td><td>+6/+1</td><td>+6</td><td>+6</td><td>+6</td><td>Замедление падения 40 футов</td><td>+6/+6/+1/+1</td><td>1d10</td><td>+2</td><td>+20 футов</td></tr><tr class=\"odd\"><td>9</td><td>+6/+1</td><td>+6</td><td>+6</td><td>+6</td><td>Уклонение+</td><td>+7/+7/+2/+2</td><td>1d10</td><td>+2</td><td>+30 футов</td></tr><tr class=\"even\"><td>10</td><td>+7/+2</td><td>+7</td><td>+7</td><td>+7</td><td>Дополнительная черта, запас энергии ци (принципиальность), замедление падения 50 футов</td><td>+8/+8/+3/+3</td><td>1d10</td><td>+2</td><td>+30 футов</td></tr><tr class=\"odd\"><td>11</td><td>+8/+3</td><td>+7</td><td>+7</td><td>+7</td><td>Алмазное тело</td><td>+9/+9/+4/+4/-1</td><td>1d10</td><td>+2</td><td>+30 футов</td></tr><tr class=\"even\"><td>12</td><td>+9/+4</td><td>+8</td><td>+8</td><td>+8</td><td>Беспрепятственный шаг, замедление падения 60 футов</td><td>+10/+10/+5/+5/+0</td><td>2d6</td><td>+3</td><td>+40 футов</td></tr><tr class=\"odd\"><td>13</td><td>+9/+4</td><td>+8</td><td>+8</td><td>+8</td><td>Алмазная душа</td><td>+11/+11/+6/+6/+1</td><td>2d6</td><td>+3</td><td>+40 футов</td></tr><tr class=\"even\"><td>14</td><td>+10/+5</td><td>+9</td><td>+9</td><td>+9</td><td>Дополнительная черта, замедление падения 70 футов</td><td>+12/+12/+7/+7/+2</td><td>2d6</td><td>+3</td><td>+40 футов</td></tr><tr class=\"odd\"><td>15</td><td>+11/+6/+1</td><td>+9</td><td>+9</td><td>+9</td><td>Дрожащая ладонь</td><td>+13/+13/+8/+8/+3/+3</td><td>2d6</td><td>+3</td><td>+50 футов</td></tr><tr class=\"even\"><td>16</td><td>+12/+7/+2</td><td>+10</td><td>+10</td><td>+10</td><td>Запас энергии ци (адамантит), замедление падения 80 футов</td><td>+14/+14/+9/+9/+4/+4/-1</td><td>2d8</td><td>+4</td><td>+50 футов</td></tr><tr class=\"odd\"><td>17</td><td>+12/+7/+2</td><td>+10</td><td>+10</td><td>+10</td><td>Нестареющее тело, язык луны и солнца</td><td>+15/+15/+10/+10/+5/+5/+0</td><td>2d8</td><td>+4</td><td>+50 футов</td></tr><tr class=\"even\"><td>18</td><td>+13/+8/+3</td><td>+11</td><td>+11</td><td>+11</td><td>Дополнительная черта, замедление падения 90 футов</td><td>+16/+16/+11/+11/+6/+6/+1</td><td>2d8</td><td>+4</td><td>+60 футов</td></tr><tr class=\"odd\"><td>19</td><td>+14/+9/+4</td><td>+11</td><td>+11</td><td>+11</td><td>Пустое тело</td><td>+17/+17/+12/+12/+7/+7/+2</td><td>2d8</td><td>+4</td><td>+60 футов</td></tr><tr class=\"even\"><td>20</td><td>+15/+10/+5</td><td>+12</td><td>+12</td><td>+12</td><td>Совершенство, замедление падения с любой высоты</td><td>+18/+18/+13/+13/+8/+8/+3</td><td>2d10</td><td>+5</td><td>+60 футов</td></tr></table>",
+              "url": "pfsrd://Core Rulebook/Classes/Monk/Class Skills/Skill Ranks per Level/Table Monk",
+              "type": "table",
+              "name": "Таблица: Монах",
+              "source": "Core Rulebook"
+            }
+          ],
+          "name": "Пункты навыков за уровень",
+          "source": "Core Rulebook"
+        }
+      ],
+      "name": "Классовые навыки",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>У класса Монах есть следующие особенности.</p>",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p>Монах умеет обращаться со следующим оружием: арбалет (легкий и тяжелый), боевой посох, дубинка, кама, кинжал, копье, короткий меч, короткое копье, нунчаки, пилум, праща, сай, сьянгам, сюрикен и топорик. Монахи не могут использовать доспехи и щиты. Если монах тяжело или средне нагружен, облачен в доспехи или вооружен щитом, он не может применять свои классовые модификаторы к КБ, а также способности быстрого перемещения и града ударов.</p>",
+          "source": "Core Rulebook",
+          "type": "section",
+          "name": "Ношение брони и обращение с оружием"
+        },
+        {
+          "body": "<p>Без доспеха и без нагрузки монах добавляет свой положительный модификатор Мудрости (если у него он есть) к КБ и ЗБМ. Кроме того, на 4 уровне он получает еще +1 к КБ и ЗБМ. Этот бонус увеличивается за каждые четыре уровня монаха после 4 до максимума в +5 на 20 уровне. Эти модификаторы к КБ работают в том числе против атак касанием, а также когда монах застигнут врасплох, но не работают, если монах не может двигаться, беспомощен, облачен в доспехи, вооружен щитом, тяжело или средне нагружен.</p>",
+          "name": "Бонус к КБ",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/AC Bonus",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 1 уровня монах может в качестве полной атаки обрушить на врагов град ударов. В этом случае он может совершить на одну атаку больше, получая при этом штраф -2 ко всем атакам. Эти атаки могут представлять собой любую комбинацию из ударов без оружия и специальным монашеским оружием (для применения этой способности монаху необязательно иметь оружие в обеих руках). При граде ударов БМА, получаемый от уровней монаха, считается равным его уровню монаха. Это не влияет на БМА монаха в остальных случаях, например когда речь идет о требованиях к чертам или престиж-классам.</p><p>Начиная с 8 уровня монах проводит две дополнительных атаки, нанося град ударов, как если бы использовал черту Парное оружие+ (неважно, соответствует он требованиям этой черты или нет).</p><p>Начиная с 15 уровня монах проводит три дополнительных атаки, нанося град ударов, как если бы использовал черту Парное оружие++ (неважно, соответствует он требованиям этой черты или нет).</p><p>Монах прибавляет полный модификатор Силы к урону от града ударов, даже если наносит их неведущей рукой или оружием, которое держит в обеих руках. Он может заменять часть атак града ударов или их все боевыми маневрами разоружения, разрушения и сбивания с ног. Для нанесения града ударов он обязан или драться без оружия, или использовать оружие только из списка специального монашеского оружия. Если у монаха есть естественное оружие, он не может применять его для града ударов или атаковать им вместе с градом ударов в том же раунде.</p>",
+          "name": "Град ударов",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Flurry of Blows",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 1 уровня монах получает черту Мастер кулачного боя в качестве дополнительной. Он может атаковать кулаками, коленями, локтями и ногами и способен наносить удары без оружия, даже если его руки заняты. У монаха, дерущегося без оружия, не бывает неведущей руки, и он применяет свой полный модификатор Силы ко всему урону от атак без оружия. Монах может наносить несмертельный урон без штрафов к попаданию, хотя обычно его атаки наносят смертельный урон. Во время захвата он также может выбрать, будет ли наносить смертельный или несмертельный урон.</p><p>Для расчета действия заклинаний и иных эффектов, усиливающих естественное и рукотворное оружие, удар монаха без оружия считается одновременно и естественным, и рукотворным оружием. Кроме того, монах также наносит больший урон своими атаками без оружия, чем другие гуманоиды — см. таблицу «Монах». В этой таблице указан урон для монахов среднего размера; монахи небольшого размера наносят меньше урона, а крупного — больше. Урон от их атак указан в таблице ниже.</p>",
+          "name": "Мастер кулачного боя",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Unarmed Strike",
+          "type": "section",
+          "source": "Core Rulebook",
+          "sections": [
+            {
+              "body": "<table id=\"small-or-large-monk-unarmed-damage\"><caption>Размер монаха и урон</caption><thead><tr><th>Уровень</th><th>Урон (небольшой размер)</th><th>Урон (крупный размер)</th></tr></thead><tbody><tr class=\"odd\"><td>1-3</td><td>1d4</td><td>1d8</td></tr><tr class=\"even\"><td>4-7</td><td>1d6</td><td>2d6</td></tr><tr class=\"odd\"><td>8-11</td><td>1d8</td><td>2d8</td></tr><tr class=\"even\"><td>12-15</td><td>1d10</td><td>3d6</td></tr><tr class=\"odd\"><td>16-19</td><td>2d6</td><td>3d8</td></tr><tr class=\"even\"><td>20</td><td>2d8</td><td>4d8</td></tr></tbody></table>",
+              "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Unarmed Strike/Small or Large Monk Unarmed Damage",
+              "type": "table",
+              "name": "Размер монаха и урон",
+              "source": "Core Rulebook"
+            }
+          ]
+        },
+        {
+          "body": "<p>На 1 и 2 уровнях, а также каждые четыре уровня после этого монах получает дополнительную черту. Эти черты он выбирает из следующего списка: Боевые рефлексы, Захват+, Мастер импровизации, Отбивание стрел, Стиль скорпиона, Уворот и Универсальный метатель. На 6 уровне к этому списку добавляются черты Хаматулацу, Кулак горгоны, Подвижность, Разоружение+, Сбивание с ног+, Таран+ и Финт+. На 10 уровне к этому списку добавляются черты Гнев медузы, Ловля стрел, Удар на проходе, Улучшенный критический удар, Бросок Ци. На 14 уровне к этому списку добавляются черты Бросок Ци+. Монах может выбрать любую из этих черт, даже если не соответствует ее обычным требованиям.</p>",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Bonus Feat",
+          "type": "section",
+          "name": "Дополнительная черта",
+          "source": "Core Rulebook"
+        },
+        {
+          "body": "<p>На 1 уровне монах получает Шокирующий кулак в качестве дополнительной черты, даже если он не соответствует ее требованиям. На 4 уровне — и каждые четыре уровня после — монах обретает возможность ударом Шокирующего кулака повергать жертву не только в шок, но и в другие состояния. Любое такое состояние заменяет эффект шока на 1 раунд, а успешное прохождение испытания по-прежнему его отменяет. Начиная с 4 уровня удар Шокирующего кулака утомляет жертву; с 8 — дезориентирует на 1 минуту; с 12 — ошеломляет на 1d6+1 раундов; с 16 — делает навсегда слепой или глухой; с 20 — парализует на 1d6+1 раундов. Монах выбирает, в какое именно состояние повергнет жертву, до атаки. Эти эффекты не складываются (существо, ставшее дезориентированным от удара Шокирующего кулака, не начинает тошнить от повторного удара), но при повторном наложении состояния его длительность увеличивается.</p>",
+          "name": "Шокирующий кулак",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Stunning Fist",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная со 2 уровня монах может с легкостью уклоняться даже от самых необычных атак и магических воздействий. Если монах подвергается воздействию, позволяющему пройти испытание Реакции для уменьшения урона вдвое, то в случае успеха он не получает урона совсем. Если монах беспомощен, уклонение не работает. Эту способность можно использовать, только если монах облачен в легкие доспехи или не носит доспехов.</p>",
+          "name": "Уклонение",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Evasion",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 3 уровня базовая скорость монаха увеличивается, как показано в таблице «Монах». Это увеличение является бонусом (усиление). Если монах тяжело или средне нагружен либо облачен в доспехи, этот бонус не действует.</p>",
+          "name": "Быстрое перемещение",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Fast Movement",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 3 уровня при расчете МБМ монаха используется его уровень в этом классе, а не БМА. На БМА, полученный от других классов, это не влияет, и он учитывается по обычным правилам.</p>",
+          "name": "Отточенные маневры",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Maneuver Training",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Монах 3 уровня и выше получает +2 к испытаниям против заклинаний и иных эффектов школы очарования.</p>",
+          "name": "Непоколебимый разум",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Still Mind",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>На 4 уровне монах получает запас ци — особой энергии, которую он использует, чтобы творить поразительные вещи.</p><p>Максимальное количество ци у монаха равно 1/2 его уровня + модификатор его Мудрости. Пока у монаха есть хотя бы 1 ци, он может наносить удар ци.</p><p>На 4 уровне удар ци считается эквивалентом магического оружия, если речь идет о преодолении СУ. На 7 уровне его атаки без оружия также считаются эквивалентом серебра и холодного железа, если речь идет о преодолении СУ. На 10 уровне его атаки без оружия также считаются эквивалентом оружия с принципиальным мировоззрением, если речь идет о преодолении СУ. На 16 уровне его атаки без оружия считаются эквивалентом адамантина, если речь идет о преодолении СУ и твердости предметов.</p><p>Потратив 1 ци, монах может произвести одну дополнительную атаку со своим максимальным модификатором атаки, когда наносит град ударов. Кроме того, он может потратить 1 ци, чтобы на 1 раунд увеличить свою скорость на 20 футов. Наконец, он вправе потратить 1 ци, чтобы получить бонус (уклонение) +4 к КБ на 1 раунд. Любая из вышеперечисленных способностей применяется в качестве быстрого действия. В дальнейшем у монаха появляются дополнительные способности, расходующие его ци. Запас энергии ци возобновляется каждое утро после 8 часов сна или медитации; эти часы необязательно должны идти подряд.</p>",
+          "name": "Запас энергии ци",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Ki Pool",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 4 уровня монах может замедлять свое падение, если рядом с ним есть стена. Когда он обретает эту способность, урон от падения для него считается, как если бы высота была на 20 футов меньше. На более высоких уровнях это число увеличивается (т. е. из общей высоты падения вычитается все больше футов), а на 20 уровне монах при наличии рядом с ним стены способен падать с любой высоты, не получая урона.</p>",
+          "name": "Замедление падения",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Slow Fall",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 5 уровня монах прибавляет свой уровень ко всем проверкам Акробатики для прыжков как в высоту, так и в длину. Даже когда он прыгает с места, длина и высота прыжка считаются так, как если бы он прыгал с разбега. Потратив 1 ци (быстрое действие), монах получает на 1 раунд бонус +20 к проверкам Акробатики при прыжках.</p>",
+          "name": "Высокий прыжок",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/High Jump",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 5 уровня монах становится невосприимчивым ко всем болезням, включая магические и сверхъестественные.</p>",
+          "name": "Чистота тела",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Purity of Body",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 7 уровня монах может в качестве основного действия исцелять свои ранения. Потратив 2 ци, он восстанавливает количество ПЗ, равное его уровню монаха.</p>",
+          "name": "Целостность тела",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Wholeness of Body",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 9 уровня способность монаха уклоняться от опасностей улучшается. Монах по-прежнему не получает урона в случае успешного испытания Реакции, а при провале получает лишь половину урона. Если монах беспомощен, уклонение+ не работает.</p>",
+          "name": "Уклонение+",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Improved Evasion",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 11 уровня монах становится невосприимчивым к любым ядам.</p>",
+          "name": "Алмазное тело",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Diamond Body",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 12 уровня монах обретает способность волшебным образом мгновенно перемещаться на значительные расстояния, как если бы он применял заклинание дверь в пространстве. Такое перемещение является сопутствующим действием, расходующим 2 ци. УЗ монаха для этой способности равен его уровню в классе. Брать с собой других существ нельзя.</p>",
+          "name": "Беспрепятственный шаг",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Abundant Step",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>С 13 уровня у монаха появляется УкМ, равная его текущему уровню монаха + 10. Любой заклинатель должен пройти проверку УЗ (1d20+УЗ) для преодоления УкМ монаха, чтобы воздействовать на него магией.</p>",
+          "name": "Алмазная душа",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Diamond Soul",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 15 уровня монах может вызвать вибрации в теле другого существа, которые впоследствии способны убить его в выбранный монахом момент. Эту способность он может применить только раз в день и должен объявить об ее использовании заранее. На существ, невосприимчивых к критическим ударам, применение дрожащей ладони не действует.</p><p>Если монах попадает по существу и наносит ему урон, дрожащая ладонь начинает действовать. После этого монах может попытаться убить свою жертву в любой момент, пока не прошло количество дней, равное его уровню монаха. При этом монах просто в качестве свободного действия выражает пожелание, чтобы его жертва умерла, и если та проваливает испытание Стойкости (СЛ 10 + 1/2 уровня монаха + модификатор его Мудрости), то умирает. Если испытание пройдено успешно, то от этого применения дрожащей ладони жертва уже не умрет, хотя от нового она ничем не защищена. Единовременно дрожащая ладонь может действовать только на одно существо. Если монах использует дрожащую ладонь еще раз, пока первая жертва жива, эффект предыдущего применения отменяется.</p>",
+          "name": "Дрожащая ладонь",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Quivering Palm",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Начиная с 17 уровня монах не получает штрафов к характеристикам за возраст и становится невосприимчивым к магическому старению. Любые штрафы, появившиеся у него до этого момента, остаются. Бонусы за возраст применяются по обычным правилам. Хоть монах и не подвержен эффектам старения, он все равно умирает от старости, когда проживает весь свой срок.</p>",
+          "name": "Нестареющее тело",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Timeless Body",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>Монах 17 уровня или выше может говорить с любым живым существом.</p>",
+          "name": "Язык луны и солнца",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Tongue of the Sun and Moon",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>На 19 уровне монах обретает способность становиться эфирным на 1 минуту, как если бы он использовал заклинание выход в эфир. Такой выход является сопутствующим действием, расходующим 3 ци. Эта способность действует только на монаха — других существ он с собой брать не может.</p>",
+          "name": "Пустое тело",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Empty Body",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Core Rulebook",
+          "type": "ability"
+        },
+        {
+          "body": "<p>На 20 уровне монах становится волшебным существом. Для заклинаний и магических эффектов он считается потусторонним существом, а не гуманоидом. Монах также получает СУ 10/хаос, что позволяет ему игнорировать первые 10 пунктов урона от любой атаки, кроме атак хаотичным оружием или естественным оружием существа, у которого есть аналогичное СУ. В отличие от прочих потусторонних существ, монаха можно воскресить, как если бы он принадлежал к своему изначальному типу существ.</p>",
+          "url": "pfsrd://Core Rulebook/Classes/Monk/Class Features/Perfect Self",
+          "type": "section",
+          "name": "Совершенство",
+          "source": "Core Rulebook"
+        }
+      ],
+      "name": "Классовые особенности",
+      "source": "Core Rulebook"
+    },
+    {
+      "source": "Ultimate Magic",
+      "type": "link",
+      "name": "Монашеские Обеты: Ultimate Magic"
+    },
+    {
+      "url": "pfsrd://Core Rulebook/Classes/Monk/Monk Archetypes",
+      "type": "section",
+      "sections": [
+        {
+          "source": "Advanced Player's Guide",
+          "type": "link",
+          "name": "Архетипы монаха: Advanced Player's Guide"
+        },
+        {
+          "source": "Ultimate Magic",
+          "type": "link",
+          "name": "Архетипы монаха: Ultimate Magic"
+        },
+        {
+          "source": "Ultimate Combat",
+          "type": "link",
+          "name": "Архетипы монаха: Ultimate Combat"
+        }
+      ],
+      "name": "Архетипы монаха",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>Монах, переставший быть принципиальным, не может больше получать уровни монаха, но сохраняет все способности класса.</p>",
+      "url": "pfsrd://Core Rulebook/Classes/Monk/Ex-Monks",
+      "type": "section",
+      "name": "Бывшие монахи",
+      "source": "Core Rulebook"
+    }
+  ],
+  "alignment": "Любое принципиальное."
 }

@@ -1,6 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import Layout from '../layouts/Layout.astro';
+import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 
 const CATEGORIES = [
@@ -8,6 +8,8 @@ const CATEGORIES = [
   { key: 'spell', label: 'Заклинания' },
   { key: 'feat', label: 'Черты' },
   { key: 'affliction', label: 'Недуги' },
+  { key: 'animal_companion', label: 'Верные звери' },
+  { key: 'trait', label: 'Штрихи' },
 ] as const;
 
 type FileStatus = 'translated' | 'untranslated' | 'missing_ru' | 'missing_eng';
@@ -24,9 +26,8 @@ interface AuditRow {
 
 const rows: AuditRow[] = [];
 
-// Убираем служебные поля перед сравнением контента RU и ENG
 const getComparableSignature = (data: Record<string, any>) => {
-  const { translator, translator_ru, engName, ...rest } = data;
+  const { translator, translator_ru, engName, companion_category, ...rest } = data;
   return JSON.stringify(rest);
 };
 
@@ -36,24 +37,33 @@ for (const cat of CATEGORIES) {
   const engMap = new Map<string, any>();
 
   for (const entry of entries) {
-    const parts = entry.id.split('/');
+    const parts = entry.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
     const lang = parts[0]?.toUpperCase();
-    const relPath = parts.slice(1).join('/'); // book/category/.../slug
-    if (!relPath) continue;
+    if (!lang || parts.length < 4) continue;
 
-    if (lang === 'RU') ruMap.set(relPath, entry);
-    if (lang === 'ENG') engMap.set(relPath, entry);
+    const book = parts[1];
+    const matchKey =
+      cat.key === 'animal_companion' || cat.key === 'class'
+        ? `${book.toLowerCase()}/${parts[parts.length - 1].toLowerCase()}`
+        : parts.slice(1).join('/').toLowerCase();
+
+    if (lang === 'RU' && !ruMap.has(matchKey)) ruMap.set(matchKey, entry);
+    if (lang === 'ENG' && !engMap.has(matchKey)) engMap.set(matchKey, entry);
   }
 
-  const allPaths = new Set([...ruMap.keys(), ...engMap.keys()]);
+  const allKeys = new Set([...ruMap.keys(), ...engMap.keys()]);
 
-  for (const relPath of allPaths) {
-    const ruEntry = ruMap.get(relPath);
-    const engEntry = engMap.get(relPath);
+  for (const matchKey of allKeys) {
+    const ruEntry = ruMap.get(matchKey);
+    const engEntry = engMap.get(matchKey);
+    const sample = ruEntry || engEntry;
+    const parts = sample.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
 
-    const parts = relPath.split('/');
-    const book = parts[0];
-    const slug = parts.slice(2).join('/');
+    const book = parts[1];
+    const slug =
+      cat.key === 'animal_companion'
+        ? parts[parts.length - 1]
+        : parts.slice(3).join('/');
 
     let status: FileStatus = 'translated';
     let title = '';
@@ -85,7 +95,7 @@ for (const cat of CATEGORIES) {
   }
 }
 
-// Сортируем: сначала проблемные (не переведено / отсутствует), затем по книге и названию
+
 const STATUS_ORDER: Record<FileStatus, number> = {
   untranslated: 1,
   missing_ru: 2,
@@ -107,6 +117,10 @@ const stats = {
   missing_ru: rows.filter((r) => r.status === 'missing_ru').length,
   missing_eng: rows.filter((r) => r.status === 'missing_eng').length,
 };
+
+const categoryCounts = Object.fromEntries(
+  CATEGORIES.map((c) => [c.key, rows.filter((r) => r.category === c.key).length])
+);
 
 const uniqueBooks = Array.from(new Set(rows.map((r) => r.book))).sort();
 ---
@@ -149,7 +163,7 @@ const uniqueBooks = Array.from(new Set(rows.map((r) => r.book))).sort();
       <select id="audit-category">
         <option value="">Все категории</option>
         {CATEGORIES.map((c) => (
-          <option value={c.key}>{c.label}</option>
+          <option value={c.key}>{c.label} ({categoryCounts[c.key] || 0})</option>
         ))}
       </select>
 
@@ -295,7 +309,6 @@ const uniqueBooks = Array.from(new Set(rows.map((r) => r.book))).sort();
     catSelect?.addEventListener('change', applyFilters);
     bookSelect?.addEventListener('change', applyFilters);
 
-    // Запускаем фильтр сразу при загрузке (по умолчанию скрывает уже переведённые)
     applyFilters();
   </script>
 </Layout>

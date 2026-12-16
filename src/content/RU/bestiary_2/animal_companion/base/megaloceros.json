@@ -1,28 +1,32 @@
 {
-    "ac": "+3 natural armor", 
-    "name": "Megaloceros", 
-    "source": "Bestiary 2", 
-    "url": "pfsrd://Bestiary 2/Monsters/Megafauna/Megaloceros/Megaloceros", 
-    "speed": "50 ft.", 
-    "subtype": "base", 
-    "attack": "gore (1d8)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 12, Dex 17, Con 14, Int 2, Wis 15, Cha 5", 
-    "special_abilities": "low-light vision, scent.", 
-    "sections": [
-        {
-            "ac": "+2 natural armor", 
-            "name": "7th-Level Advancement", 
-            "level": "7th", 
-            "url": "pfsrd://Bestiary 2/Monsters/Megafauna/Megaloceros/Megaloceros/7th-Level Advancement", 
-            "subtype": "advancement", 
-            "attack": "gore (2d6), 2 hooves (1d4)", 
-            "source": "Bestiary 2", 
-            "ability_scores": "Str +8, Dex -2, Con +4", 
-            "type": "animal_companion", 
-            "special_qualities": "powerful charge (2d6).", 
-            "size": "Large"
-        }
-    ], 
-    "size": "Medium"
+  "ac": "+3 естественная броня",
+  "name": "Мегалоцерос",
+  "source": "Bestiary 2",
+  "url": "pfsrd://Bestiary 2/Monsters/Megafauna/Megaloceros/Megaloceros",
+  "speed": "50 футов",
+  "subtype": "base",
+  "attack": "Рога (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 12, Лвк 17, Вын 14, Инт 2, Мдр 15, Хар 5",
+  "special_abilities": "low-light vision, scent.",
+  "sections": [
+    {
+      "ac": "+2 естественная броня",
+      "name": "Мегалоцерос",
+      "level": "7-й",
+      "url": "pfsrd://Bestiary 2/Monsters/Megafauna/Megaloceros/Megaloceros/7th-Level Advancement",
+      "subtype": "advancement",
+      "attack": "Рога (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>), 2 копыта <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+      "source": "Bestiary 2",
+      "ability_scores": "Сил +8, Лвк -2, Вын +4",
+      "type": "animal_companion",
+      "special_qualities": "powerful charge (2d6).",
+      "size": "Крупный",
+      "special_attacks": "Сокрушительная атака с разбега (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>)"
+    }
+  ],
+  "size": "Средний",
+  "engName": "Megaloceros",
+  "special_qualities": "Сумеречное зрение, нюх",
+  "companion_category": "animalCompanion"
 }

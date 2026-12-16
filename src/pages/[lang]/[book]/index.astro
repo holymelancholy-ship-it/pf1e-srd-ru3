@@ -1,0 +1,137 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+
+const SECTIONS = [
+  { key: 'class', label: 'Классы', pillClass: 'pill-class' },
+  { key: 'spell', label: 'Заклинания', pillClass: 'pill-spell' },
+  { key: 'feat', label: 'Черты', pillClass: 'pill-feat' },
+  { key: 'affliction', label: 'Недуги', pillClass: 'pill-aff' },
+  { key: 'animal_companion', label: 'Верные звери', pillClass: 'pill-ac' },
+] as const;
+
+export async function getStaticPaths() {
+  const sectionKeys = ['class', 'spell', 'feat', 'affliction', 'animal_companion'] as const;
+  const pairs = new Map<string, { lang: string; book: string }>();
+
+  for (const key of sectionKeys) {
+    const entries = await getCollection(key);
+    for (const entry of entries) {
+      const parts = entry.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
+      const lang = parts[0];
+      const book = parts[1];
+      if (!lang || !book) continue;
+      pairs.set(`${lang.toLowerCase()}/${book.toLowerCase()}`, { lang, book });
+    }
+  }
+
+  return Array.from(pairs.values()).map(({ lang, book }) => ({
+    params: { lang, book },
+  }));
+}
+
+const { lang, book } = Astro.params;
+
+const counts = await Promise.all(
+  SECTIONS.map(async (sec) => {
+    const entries = await getCollection(sec.key, ({ id }) => {
+      const parts = id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
+      return (
+        parts[0]?.toLowerCase() === lang?.toLowerCase() &&
+        parts[1]?.toLowerCase() === book?.toLowerCase()
+      );
+    });
+    return { ...sec, count: entries.length };
+  })
+);
+
+const availableSections = counts.filter((item) => item.count > 0);
+const bookTitle = (book || '').replace(/_/g, ' ');
+---
+
+<Layout title={`${bookTitle} (${lang})`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <span>{bookTitle}</span>
+  </div>
+
+  <div class="card">
+    <h1 class="book-heading">{bookTitle}</h1>
+    <p style="margin: 0.25rem 0 1rem; color: var(--muted);">
+      Раздел языка: <strong>{lang}</strong>
+    </p>
+
+    <div class="section-grid">
+      {availableSections.map((sec) => (
+        <AppLink href={`/${lang}/${book}/${sec.key}`} class={`sec-card ${sec.pillClass}`}>
+          <span class="sec-label">{sec.label}</span>
+          <span class="sec-count">{sec.count}</span>
+        </AppLink>
+      ))}
+    </div>
+  </div>
+
+  <style>
+    .breadcrumbs {
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .breadcrumbs a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .book-heading {
+      margin: 0;
+      font-size: 1.75rem;
+      color: var(--accent);
+      text-transform: capitalize;
+    }
+    .section-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 0.75rem;
+    }
+    .section-grid :global(.sec-card) {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.9rem 1.1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      border: 1px solid transparent;
+      font-weight: 600;
+    }
+    .sec-count {
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+    .section-grid :global(.pill-class) {
+      background: #e9f3e8;
+      border-color: #c5dec5;
+      color: #1c5c1c;
+    }
+    .section-grid :global(.pill-spell) {
+      background: #f5eaea;
+      border-color: #e0c3c3;
+      color: var(--accent);
+    }
+    .section-grid :global(.pill-feat) {
+      background: #e8eef3;
+      border-color: #c2d1de;
+      color: #1c497a;
+    }
+    .section-grid :global(.pill-aff) {
+      background: #f3ece8;
+      border-color: #dec9c2;
+      color: #6b2d14;
+    }
+    .section-grid :global(.pill-ac) {
+      background: #eef3e6;
+      border-color: #c8d8b4;
+      color: #355914;
+    }
+  </style>
+</Layout>

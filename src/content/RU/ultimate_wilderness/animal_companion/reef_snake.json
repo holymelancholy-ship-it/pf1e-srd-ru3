@@ -1,0 +1,29 @@
+{
+  "name": "Рифовая змея",
+  "engName": "Reef Snake",
+  "source": "Ultimate Wilderness",
+  "url": "pfsrd://Ultimate Wilderness/Classes/Druid/Animal Choices/Reef Snake",
+  "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "animalCompanion",
+  "description": "Очень ядовитая и отлично плавающая, ярко окрашенная рифовая змея чувствует себя как дома в приливных водах, но при необходимости может скользить по суше.",
+  "size": "Средний",
+  "speed": "10 футов, плавание 40 футов",
+  "ac": "+2 естественная броня",
+  "attack": "укус (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> и яд)",
+  "special_attacks": "яд (Частота: 1/раунд до 6 раундов, Действие: 1 урон <a href=\"/ability/strength\" class=\"link\">Сил</a>, Лечение: 1 испытание, СЛ основана на <a href=\"/ability/constitution\" class=\"link\">Вын</a>)",
+  "special_qualities": "<a href=\"/bestiary/appendix/universalMonsterRules?scroll=lowLightVision\" class=\"link\">сумеречное зрение</a>, <a href=\"/bestiary/appendix/universalMonsterRules?scroll=holdBreath\" class=\"link\">задержка дыхания</a>, <a href=\"/bestiary/appendix/universalMonsterRules?scroll=scent\" class=\"link\">нюх</a>",
+  "ability_scores": "Сил 10, Лвк 15, Вын 12, Инт 1, Мдр 13, Хар 2",
+  "sections": [
+    {
+      "name": "Рифовая змея",
+      "source": "Ultimate Wilderness",
+      "url": "pfsrd://Ultimate Wilderness/Classes/Druid/Animal Choices/Reef Snake/Reef Snake",
+      "type": "animal_companion",
+      "subtype": "advancement",
+      "level": "7-й",
+      "special_attacks": "яд (Частота: 1/раунд до 6 раундов, Действие: <a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урон <a href=\"/ability/strength\" class=\"link\">Сил</a>, Лечение: 2 испытания подряд, СЛ основана на <a href=\"/ability/constitution\" class=\"link\">Вын</a>)",
+      "ability_scores": "Сил +2, Лвк +2"
+    }
+  ]
+}

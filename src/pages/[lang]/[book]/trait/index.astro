@@ -1,0 +1,171 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+
+export async function getStaticPaths() {
+  const items = await getCollection('trait');
+  const seen = new Set<string>();
+  const paths = [];
+
+  for (const item of items) {
+    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
+    const idx = parts.findIndex((p) => p.toLowerCase() === 'trait');
+    if (idx < 2) continue;
+
+    const lang = parts[0];
+    const book = parts[1];
+    if (!lang || !book) continue;
+
+    const key = `${lang.toLowerCase()}/${book.toLowerCase()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+
+    paths.push({ params: { lang, book } });
+  }
+
+  return paths;
+}
+
+const { lang, book } = Astro.params;
+
+const TRAIT_TYPE_LABELS: Record<string, string> = {
+  basic: 'Базовый',
+  combat: 'Боевой',
+  faith: 'Веры',
+  magic: 'Магический',
+  social: 'Социальный',
+  race: 'Народа',
+  racial: 'Народа',
+  regional: 'Региональный',
+  religion: 'Религиозный',
+  campaign: 'Кампании',
+  equipment: 'Снаряжения',
+  faction: 'Фракции',
+  family: 'Семейный',
+  exemplar: 'Образцовый',
+};
+
+const rawItems = await getCollection('trait');
+const seenSlugs = new Set<string>();
+const uniqueItems: { slug: string; data: Record<string, any> }[] = [];
+
+for (const item of rawItems) {
+  const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
+  const idx = parts.findIndex((p) => p.toLowerCase() === 'trait');
+  if (idx < 2) continue;
+  if (parts[0] !== lang || parts[1] !== book) continue;
+
+  const slug = parts.slice(idx + 1).join('/');
+  if (!slug || seenSlugs.has(slug.toLowerCase())) continue;
+
+  seenSlugs.add(slug.toLowerCase());
+  uniqueItems.push({ slug, data: item.data });
+}
+
+uniqueItems.sort((a, b) => {
+  const nameA = (a.data.name_ru || a.data.name || a.slug).toString();
+  const nameB = (b.data.name_ru || b.data.name || b.slug).toString();
+  return nameA.localeCompare(nameB, 'ru');
+});
+
+const getTraitTypeLabel = (d: Record<string, any>) => {
+  const raw = (d.subtype || d.trait_type || '').toString().trim();
+  if (!raw) return '—';
+  return TRAIT_TYPE_LABELS[raw.toLowerCase()] || raw;
+};
+
+const uniqueTypes = Array.from(
+  new Set(uniqueItems.map((i) => getTraitTypeLabel(i.data)).filter((t) => t !== '—'))
+).sort((a, b) => a.localeCompare(b, 'ru'));
+---
+
+<Layout title={`Штрихи — ${book} (${lang})`}>
+  <div class="card">
+    <AppLink href={`/${lang}`}>← К списку книг ({lang})</AppLink>
+    <h1 style="margin: 0.5rem 0;">Штрихи: {book.replace(/_/g, ' ')} ({lang})</h1>
+    <p>Всего в разделе: <strong>{uniqueItems.length}</strong></p>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.75rem;">
+      <input
+        type="search"
+        id="trait-search"
+        placeholder="Поиск по названию или описанию..."
+        style="flex: 1; min-width: 240px; padding: 0.6rem 0.8rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 4px;"
+      />
+      {uniqueTypes.length > 0 && (
+        <select
+          id="trait-type-filter"
+          style="padding: 0.6rem 0.8rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 4px; background: #fff;"
+        >
+          <option value="">Все типы штрихов</option>
+          {uniqueTypes.map((t) => (
+            <option value={t.toLowerCase()}>{t}</option>
+          ))}
+        </select>
+      )}
+    </div>
+  </div>
+
+  <div class="card" style="padding: 0;">
+    <table style="margin: 0;">
+      <thead>
+        <tr>
+          <th>Название</th>
+          <th>Тип</th>
+          <th>Краткое описание</th>
+        </tr>
+      </thead>
+      <tbody id="trait-tbody">
+        {uniqueItems.map(({ slug, data: d }) => {
+          const ruTitle = d.name_ru || d.name || slug;
+          const engTitle = d.engName || d.name || slug;
+          const typeLabel = getTraitTypeLabel(d);
+          const desc = d.description_ru || d.description || '—';
+
+          return (
+            <tr
+              data-search={`${ruTitle} ${engTitle} ${desc}`.toLowerCase()}
+              data-type={typeLabel.toLowerCase()}
+            >
+              <td>
+                <AppLink
+                  href={`/${lang}/${book}/trait/${slug}`}
+                  style="font-weight: 600; color: var(--accent);"
+                >
+                  {ruTitle}
+                </AppLink>
+                {ruTitle !== engTitle && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                )}
+              </td>
+              <td>{typeLabel}</td>
+              <td><span set:html={desc} /></td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    const input = document.getElementById('trait-search') as HTMLInputElement;
+    const typeSelect = document.getElementById('trait-type-filter') as HTMLSelectElement;
+    const rows = document.querySelectorAll('#trait-tbody tr');
+
+    function filterRows() {
+      const q = (input?.value || '').trim().toLowerCase();
+      const selectedType = (typeSelect?.value || '').toLowerCase();
+
+      rows.forEach((row) => {
+        const text = row.getAttribute('data-search') || '';
+        const rowType = row.getAttribute('data-type') || '';
+        const ok = text.includes(q) && (!selectedType || rowType === selectedType);
+        (row as HTMLElement).style.display = ok ? '' : 'none';
+      });
+    }
+
+    input?.addEventListener('input', filterRows);
+    typeSelect?.addEventListener('change', filterRows);
+  </script>
+</Layout>

@@ -1,0 +1,33 @@
+{
+  "name": "Гигантский термит",
+  "engName": "Giant Termite",
+  "source": "Ultimate Wilderness",
+  "url": "pfsrd://Ultimate Wilderness/Classes/Druid/Animal Choices/Giant Termite",
+  "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "verminCompanion",
+  "description": "У гигантского термита есть набор больших мощных челюстей, и он особенно эффективен, когда сражается вместе с другими товарищами-термитами.",
+  "size": "Небольшой",
+  "speed": "30 футов, лазание 30 футов",
+  "ac": "+2 естественная броня",
+  "attack": "укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "special_attacks": "роение (два гигантских термита могут находиться в одном и том же пространстве, и если они оба атакуют одну и ту же цель, считается, что они фланкируют ее)",
+  "special_qualities": "ночное зрение 60 футов",
+  "cmd": "+8 против <a href=\"/specialAttacks?scroll=trip\" class=\"link\">сбивания с ног</a>",
+  "ability_scores": "Сил 12, Лвк 11, Вын 12, Мдр 12, Хар 7",
+  "sections": [
+    {
+      "name": "Гигантский термит",
+      "source": "Ultimate Wilderness",
+      "url": "pfsrd://Ultimate Wilderness/Classes/Druid/Animal Choices/Giant Termite/Giant Termite",
+      "type": "animal_companion",
+      "subtype": "advancement",
+      "level": "4-й",
+      "size": "Средний",
+      "ac": "+3 естественная броня",
+      "attack": "укус (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> и <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона кислотой)",
+      "special_attacks": "грызть (атака укусом игнорирует твердость 5 или меньше)",
+      "ability_scores": "Сил +4, Лвк -2, Вын +2"
+    }
+  ]
+}

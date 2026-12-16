@@ -1,29 +1,32 @@
 {
-    "ac": "+3 natural armor", 
-    "special_attacks": "lunge", 
-    "name": "Mantis, Giant", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Mantis/Giant", 
-    "type": "animal_companion", 
-    "cmd": "trip +8.", 
-    "subtype": "base", 
-    "attack": "2 claws (1d4 plus grab)", 
-    "ability_scores": "Str 10, Dex 15, Con 10, Int -, Wis 12, Cha 7", 
-    "sections": [
-        {
-            "ac": "+2 natural armor", 
-            "special_attacks": "mandibles (1d6 secondary attack against a grabbed target), sudden strike (may take a full attack in the surprise round).", 
-            "name": "7th-Level Advancement", 
-            "level": "7th", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Mantis/Giant/7th-Level Advancement", 
-            "subtype": "advancement", 
-            "attack": "2 claws (1d6)", 
-            "source": "Ultimate Magic", 
-            "ability_scores": "Str +8, Dex -2, Con +4", 
-            "type": "animal_companion", 
-            "size": "Large"
-        }
-    ], 
-    "special_qualities": "darkvision", 
-    "size": "Medium; Speed 30 ft., climb 30 ft., fly 40 ft. (average)"
+  "ac": "+3 естественная броня",
+  "special_attacks": "Выпад",
+  "name": "Гигантский Богомол",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Mantis/Giant",
+  "type": "animal_companion",
+  "cmd": "+8 против <a href=\"/specialAttacks?scroll=trip\" class=\"link\">сбивания с ног</a>",
+  "subtype": "base",
+  "attack": "2 удара когтями (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> плюс захват)",
+  "ability_scores": "Сил 10, Лвк 15, Вын 10, Мдр 12, Хар 7",
+  "sections": [
+    {
+      "ac": "+2 естественная броня",
+      "special_attacks": "Мандибулы (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> вторичная атака против захваченной цели), внезапный удар (может сделать полную атаку в предбоевом раунде)",
+      "name": "Гигантский Богомол",
+      "level": "7-й",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Mantis/Giant/7th-Level Advancement",
+      "subtype": "advancement",
+      "attack": "2 удара когтями (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+      "source": "Ultimate Magic",
+      "ability_scores": "Сил +8, Лвк -2, Вын +4",
+      "type": "animal_companion",
+      "size": "Крупный"
+    }
+  ],
+  "special_qualities": "Ночное зрение",
+  "size": "Средний",
+  "engName": "Mantis, Giant",
+  "speed": "30 футов, лазание 30 футов, полет 40 футов (средняя)",
+  "companion_category": "verminCompanion"
 }

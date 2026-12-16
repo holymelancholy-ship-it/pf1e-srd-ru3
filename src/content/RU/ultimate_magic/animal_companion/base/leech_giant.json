@@ -1,30 +1,32 @@
 {
-    "ac": "+0 natural armor", 
-    "special_attacks": "attach, blood drain (1 Str)", 
-    "name": "Leech, Giant", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Leech/Giant", 
-    "sections": [
-        {
-            "special_attacks": "blood drain (1 Str and 1 Con damage)", 
-            "name": "7th-Level Advancement", 
-            "level": "7th", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Leech/Giant/7th-Level Advancement", 
-            "subtype": "advancement", 
-            "attack": "bite (1d6 plus attach)", 
-            "source": "Ultimate Magic", 
-            "ability_scores": "Str +2, Dex -2, Con +2", 
-            "type": "animal_companion", 
-            "special_qualities": "blindsight 30 ft.", 
-            "size": "Medium"
-        }
-    ], 
-    "cmd": "can't be tripped.", 
-    "subtype": "base", 
-    "attack": "bite (1d4 plus attach)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 9, Dex 14, Con 12, Int -, Wis 10, Cha 1", 
-    "speed": "5 ft., swim 20 ft.", 
-    "special_qualities": "amphibious, blindsense 30 ft., scent, susceptible to salt", 
-    "size": "Small"
+  "ac": "+0 natural armor",
+  "special_attacks": "Присасывание, кровопийца (1 <a href=\"/ability/strength\" class=\"link\">Сил</a>)",
+  "name": "Гигантская Пиявка",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Leech/Giant",
+  "sections": [
+    {
+      "special_attacks": "Кровопийца (урон 1 <a href=\"/ability/strength\" class=\"link\">Сил</a> и 1 <a href=\"/ability/constitution\" class=\"link\">Вын</a>)",
+      "name": "Гигантская Пиявка",
+      "level": "7-й",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Leech/Giant/7th-Level Advancement",
+      "subtype": "advancement",
+      "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> плюс присасывание)",
+      "source": "Ultimate Magic",
+      "ability_scores": "Сил +2, Лвк -2, Вын +2",
+      "type": "animal_companion",
+      "special_qualities": "Слепое зрение 30 футов",
+      "size": "Средний"
+    }
+  ],
+  "cmd": "Не может быть <a href=\"/specialAttacks?scroll=trip\" class=\"link\">сбит с ног</a>",
+  "subtype": "base",
+  "attack": "Укус (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> плюс присасывание)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 9, Лвк 14, Вын 12, Мдр 10, Хар 1",
+  "speed": "5 футов, плавание 20 футов",
+  "special_qualities": "Амфибия, слепое чувство 30 футов, нюх, Уязвимость к соли",
+  "size": "Небольшой",
+  "engName": "Leech, Giant",
+  "companion_category": "verminCompanion"
 }

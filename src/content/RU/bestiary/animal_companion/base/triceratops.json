@@ -1,27 +1,31 @@
 {
-    "ac": "+6 natural armor", 
-    "name": "Triceratops", 
-    "source": "Bestiary", 
-    "url": "pfsrd://Bestiary/Monsters/Dinosaur/Triceratops/Triceratops", 
-    "speed": "30 ft.", 
-    "subtype": "base", 
-    "attack": "gore (1d8)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 10, Dex 13, Con 11, Int 2, Wis 12, Cha 7.", 
-    "sections": [
-        {
-            "ac": "+3 natural armor", 
-            "name": "7th-Level Advancement", 
-            "level": "7th", 
-            "url": "pfsrd://Bestiary/Monsters/Dinosaur/Triceratops/Triceratops/7th-Level Advancement", 
-            "subtype": "advancement", 
-            "attack": "gore (2d6)", 
-            "source": "Bestiary", 
-            "ability_scores": "Str +8, Dex -2, Con +4", 
-            "type": "animal_companion", 
-            "special_qualities": "powerful charge.", 
-            "size": "Large"
-        }
-    ], 
-    "size": "Medium"
+  "ac": "+6 естественная броня",
+  "name": "Трицератопс",
+  "source": "Bestiary",
+  "url": "pfsrd://Bestiary/Monsters/Dinosaur/Triceratops/Triceratops",
+  "speed": "30 футов",
+  "subtype": "base",
+  "attack": "Рога (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 10, Лвк 13, Вын 11, Инт 2, Мдр 12, Хар 7",
+  "sections": [
+    {
+      "ac": "+3 естественная броня",
+      "name": "Трицератопс",
+      "level": "7-й",
+      "url": "pfsrd://Bestiary/Monsters/Dinosaur/Triceratops/Triceratops/7th-Level Advancement",
+      "subtype": "advancement",
+      "attack": "Рога (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>)",
+      "source": "Bestiary",
+      "ability_scores": "Сил +8, Лвк -2, Вын +4",
+      "type": "animal_companion",
+      "special_qualities": "powerful charge.",
+      "size": "Крупный",
+      "special_attacks": "Сокрушительная атака с разбега"
+    }
+  ],
+  "size": "Средний",
+  "engName": "Triceratops",
+  "special_qualities": "Сумеречное зрение, нюх",
+  "companion_category": "animalCompanion"
 }

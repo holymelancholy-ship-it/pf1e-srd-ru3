@@ -1,24 +1,26 @@
 {
-    "ac": "+1 natural", 
-    "name": "Squid", 
-    "source": "Bestiary", 
-    "url": "pfsrd://Bestiary/Monsters/Squid/Squid/Squid", 
-    "speed": "swim 60 ft., jet 240 ft.", 
-    "subtype": "base", 
-    "attack": "tentacles (1d4 plus grab), bite (1d3)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 14, Dex 15, Con 11, Int 2, Wis 12, Cha 2", 
-    "sections": [
-        {
-            "name": "4th-Level Advancement", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Squid/Squid/Squid/4th-Level Advancement", 
-            "level": "4th", 
-            "subtype": "advancement", 
-            "ability_scores": "Str +2, Con +2.", 
-            "type": "animal_companion"
-        }
-    ], 
-    "special_qualities": "low-light vision, ink cloud.", 
-    "size": "Medium"
+  "ac": "+1 естественная броня",
+  "name": "Кальмар",
+  "source": "Bestiary",
+  "url": "pfsrd://Bestiary/Monsters/Squid/Squid/Squid",
+  "speed": "Плавание 60 футов, реактивное движение 240 футов",
+  "subtype": "base",
+  "attack": "Щупальца (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> и захват), укус (<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 14, Лвк 15, Вын 11, Инт 2, Мдр 12, Хар 2",
+  "sections": [
+    {
+      "name": "Кальмар",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Squid/Squid/Squid/4th-Level Advancement",
+      "level": "4-й",
+      "subtype": "advancement",
+      "ability_scores": "Сил +2, Вын +2",
+      "type": "animal_companion"
+    }
+  ],
+  "special_qualities": "Сумеречное зрение, чернильное облако",
+  "size": "Средний",
+  "engName": "Squid",
+  "companion_category": "animalCompanion"
 }

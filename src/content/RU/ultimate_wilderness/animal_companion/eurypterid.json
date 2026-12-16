@@ -1,0 +1,33 @@
+{
+  "name": "Эвриптерид",
+  "engName": "Eurypterid",
+  "source": "Ultimate Wilderness",
+  "url": "pfsrd://Ultimate Wilderness/Classes/Druid/Animal Choices/Eurypterid",
+  "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "verminCompanion",
+  "description": "Эти водные насекомые, также известные как морские скорпионы, имеют клешни и длинное жало.",
+  "size": "Средний",
+  "speed": "20 футов, плавание 40 футов",
+  "ac": "+2 естественная броня",
+  "attack": "2 удара когтями (<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>), жало (<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> и яд)",
+  "special_attacks": "яд (Частота: 1/раунд до 4 раундов, Действие: 1 урон <a href=\"/ability/constitution\" class=\"link\">Вын</a>, Лечение: 1 испытание, СЛ основана на <a href=\"/ability/constitution\" class=\"link\">Вын</a>)",
+  "special_qualities": "ночное зрение 60 футов",
+  "cmd": "+8 против <a href=\"/specialAttacks?scroll=trip\" class=\"link\">сбивания с ног</a>",
+  "ability_scores": "Сил 10, Лвк 11, Вын 12, Мдр 13, Хар 2",
+  "sections": [
+    {
+      "name": "Эвриптерид",
+      "source": "Ultimate Wilderness",
+      "url": "pfsrd://Ultimate Wilderness/Classes/Druid/Animal Choices/Eurypterid/Eurypterid",
+      "type": "animal_companion",
+      "subtype": "advancement",
+      "level": "7-й",
+      "size": "Крупный",
+      "ac": "+3 естественная броня",
+      "attack": "2 удара когтями (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>), жало (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> и яд)",
+      "special_attacks": "яд (Частота: 1/раунд до 6 раундов, Действие: <a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/constitution\" class=\"link\">Вын</a>, Лечение: 1 испытание, СЛ основана на <a href=\"/ability/constitution\" class=\"link\">Вын</a>)",
+      "ability_scores": "Сил +8, Лвк -2, Вын +4"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Ползучий дожденик",
+  "engName": "Creeping Puffball",
+  "source": "Ultimate Wilderness",
+  "url": "pfsrd://Ultimate Wilderness/Classes/Druid/Animal Choices/Creeping Puffball",
+  "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "plantCompanion",
+  "description": "Этот удивительно подвижный разноцветный шар гриба ползает на гнезде из десятков маленьких нитевидных «ножек». Его ядовитые споры заставляют пораженных переносить яркие, ослепительные, цветные пятна.",
+  "size": "Небольшой",
+  "speed": "30 футов",
+  "ac": "+1 естественная броня",
+  "attack": "крушащий удар (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> и яд)",
+  "special_attacks": "яд (Частота: 1/раунд до 4 раундов, Действие: <a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> и <a href=\"/conditions?scroll=dazzled\" class=\"link\">растерянность</a>, Лечение: 1 испытание, СЛ основана на <a href=\"/ability/constitution\" class=\"link\">Вын</a>)",
+  "special_qualities": "ночное зрение 60 футов, защитный дымок (1 раз/минуту как прерывающее действие при попадании по грибу, он может подвергнуть одно соседнее существо воздействию своего яда)",
+  "cmd": "Не может быть <a href=\"/specialAttacks?scroll=trip\" class=\"link\">сбит с ног</a>",
+  "ability_scores": "Сил 12, Лвк 15, Вын 14, Инт 1, Мдр 12, Хар 9",
+  "sections": [
+    {
+      "name": "Ползучий дожденик",
+      "source": "Ultimate Wilderness",
+      "url": "pfsrd://Ultimate Wilderness/Classes/Druid/Animal Choices/Creeping Puffball/Creeping Puffball",
+      "type": "animal_companion",
+      "subtype": "advancement",
+      "level": "4-й",
+      "size": "Средний",
+      "ac": "+1 естественная броня",
+      "attack": "крушащий удар (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> и яд)",
+      "ability_scores": "Сил +4, Лвк -2, Вын +2"
+    }
+  ]
+}

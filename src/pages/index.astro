@@ -7,13 +7,33 @@ const spells = await getCollection('spell');
 const feats = await getCollection('feat');
 const classes = await getCollection('class');
 const afflictions = await getCollection('affliction');
+const animalCompanions = await getCollection('animal_companion');
 
-const booksMap = new Map<string, { lang: string; book: string; spells: number; feats: number; classes: number; afflictions: number }>();
+const booksMap = new Map<
+  string,
+  {
+    lang: string;
+    book: string;
+    spells: number;
+    feats: number;
+    classes: number;
+    afflictions: number;
+    animalCompanions: number;
+  }
+>();
 
 const ensureBook = (lang: string, book: string) => {
   const key = `${lang}/${book}`;
   if (!booksMap.has(key)) {
-    booksMap.set(key, { lang, book, spells: 0, feats: 0, classes: 0, afflictions: 0 });
+    booksMap.set(key, {
+      lang,
+      book,
+      spells: 0,
+      feats: 0,
+      classes: 0,
+      afflictions: 0,
+      animalCompanions: 0,
+    });
   }
   return booksMap.get(key)!;
 };
@@ -38,6 +58,11 @@ for (const entry of afflictions) {
   if (lang && book) ensureBook(lang, book).afflictions++;
 }
 
+for (const entry of animalCompanions) {
+  const [lang, book] = entry.id.split('/');
+  if (lang && book) ensureBook(lang, book).animalCompanions++;
+}
+
 const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(b.book));
 ---
 
@@ -46,7 +71,7 @@ const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(
     <div>
       <h1 style="margin: 0 0 0.25rem; font-size: 1.5rem;">Справочник Pathfinder 1e</h1>
       <p style="margin: 0; font-size: 0.9rem; color: var(--muted);">
-        Классов: <strong>{classes.length}</strong> · Заклинаний: <strong>{spells.length}</strong> · Черт: <strong>{feats.length}</strong> · Недугов: <strong>{afflictions.length}</strong>
+        Классов: <strong>{classes.length}</strong> · Заклинаний: <strong>{spells.length}</strong> · Черт: <strong>{feats.length}</strong> · Недугов: <strong>{afflictions.length}</strong> · Верных зверей: <strong>{animalCompanions.length}</strong>
       </p>
     </div>
 
@@ -61,10 +86,12 @@ const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(
   </div>
 
   <div class="books-grid" id="books-grid">
-    {books.map(({ lang, book, spells: spellsCount, feats: featsCount, classes: classesCount, afflictions: afflictionsCount }) => (
+    {books.map(({ lang, book, spells: spellsCount, feats: featsCount, classes: classesCount, afflictions: afflictionsCount, animalCompanions: acCount }) => (
       <div class="book-card" data-book={book.replace(/_/g, ' ').toLowerCase()} data-lang={lang}>
         <div class="book-top">
-          <h3 class="book-title">{book.replace(/_/g, ' ')}</h3>
+          <h3 class="book-title">
+            <AppLink href={`/${lang}/${book}`}>{book.replace(/_/g, ' ')}</AppLink>
+          </h3>
           <span class={`lang-tag lang-${lang.toLowerCase()}`}>{lang}</span>
         </div>
 
@@ -87,6 +114,11 @@ const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(
           {afflictionsCount > 0 && (
             <AppLink href={`/${lang}/${book}/affliction`} class="pill pill-aff">
               Недуги <span>{afflictionsCount}</span>
+            </AppLink>
+          )}
+          {acCount > 0 && (
+            <AppLink href={`/${lang}/${book}/animal_companion`} class="pill pill-ac">
+              Верные звери <span>{acCount}</span>
             </AppLink>
           )}
         </div>
@@ -142,6 +174,13 @@ const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(
       line-height: 1.25;
       text-transform: capitalize;
     }
+    .book-title :global(a) {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .book-title :global(a:hover) {
+      color: var(--accent);
+    }
     .lang-tag {
       font-size: 0.7rem;
       font-weight: 700;
@@ -170,10 +209,6 @@ const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(
       border-radius: 4px;
       text-decoration: none;
       border: 1px solid transparent;
-      transition: filter 0.15s;
-    }
-    .cat-pills :global(.pill:hover) {
-      filter: brightness(0.95);
     }
     .cat-pills :global(.pill span) {
       font-weight: 700;
@@ -198,6 +233,11 @@ const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(
       background: #f3ece8;
       border-color: #dec9c2;
       color: #6b2d14;
+    }
+    .cat-pills :global(.pill-ac) {
+      background: #eef3e6;
+      border-color: #c8d8b4;
+      color: #355914;
     }
   </style>
 

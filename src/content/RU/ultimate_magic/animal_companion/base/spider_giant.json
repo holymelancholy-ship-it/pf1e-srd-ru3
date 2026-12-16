@@ -1,29 +1,31 @@
 {
-    "ac": "+0 natural armor", 
-    "special_attacks": "poison (frequency 1 round [4], effect 1 Str damage, cure 1 save, Con-based DC)", 
-    "name": "Spider, Giant", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Spider/Giant", 
-    "sections": [
-        {
-            "ac": "+1 natural armor", 
-            "name": "4th-Level Advancement", 
-            "level": "4th", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Spider/Giant/4th-Level Advancement", 
-            "subtype": "advancement", 
-            "attack": "bite (1d6 plus poison)", 
-            "source": "Ultimate Magic", 
-            "ability_scores": "Str +4, Dex -2, Con +2.", 
-            "type": "animal_companion", 
-            "size": "Medium"
-        }
-    ], 
-    "cmd": "trip +12.", 
-    "subtype": "base", 
-    "attack": "bite (1d4 plus poison)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 6, Dex 17, Con 10, Int -, Wis 10, Cha 2", 
-    "speed": "30 ft., climb 30 ft.", 
-    "special_qualities": "darkvision, tremorsense 30 feet", 
-    "size": "Small"
+  "ac": "+0 natural armor",
+  "special_attacks": "Яд (Частота: 1 раунд (4), эффект 1 пункт урона <a href=\"/ability/strength\" class=\"link\">Сил</a>, Лечение: 1 испытание, СЛ зависит от <a href=\"/ability/constitution\" class=\"link\">Вын</a>)",
+  "name": "Гигантский Паук",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Spider/Giant",
+  "sections": [
+    {
+      "ac": "+1 естественная броня",
+      "name": "Гигантский Паук",
+      "level": "4-й",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Vermin Companions/Spider/Giant/4th-Level Advancement",
+      "subtype": "advancement",
+      "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> плюс яд)",
+      "source": "Ultimate Magic",
+      "ability_scores": "Сил +4, Лвк -2, Вын +2",
+      "type": "animal_companion",
+      "size": "Средний"
+    }
+  ],
+  "cmd": "+12 против <a href=\"/specialAttacks?scroll=trip\" class=\"link\">сбивания с ног</a>",
+  "subtype": "base",
+  "attack": "Укус (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> плюс яд)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 6, Лвк 17, Вын 10, Мдр 10, Хар 2",
+  "speed": "30 футов, лазание 30 футов",
+  "special_qualities": "Ночное зрение, виброчувствительность 30 футов",
+  "size": "Небольшой",
+  "engName": "Spider, Giant",
+  "companion_category": "verminCompanion"
 }

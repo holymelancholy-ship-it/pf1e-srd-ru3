@@ -1,27 +1,29 @@
 {
-    "ac": "+1 natural armor", 
-    "name": "Monitor Lizard", 
-    "source": "Bestiary", 
-    "url": "pfsrd://Bestiary/Monsters/Lizard/Monitor/Monitor Lizard", 
-    "speed": "30 ft., swim 30 ft.", 
-    "subtype": "base", 
-    "attack": "bite (1d6 plus grab)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 13, Dex 17, Con 12, Int 2, Wis 12, Cha 6", 
-    "sections": [
-        {
-            "ac": "+2 natural armor", 
-            "name": "7th-Level Advancement", 
-            "level": "7th", 
-            "url": "pfsrd://Bestiary/Monsters/Lizard/Monitor/Monitor Lizard/7th-Level Advancement", 
-            "subtype": "advancement", 
-            "attack": "bite (1d8 plus grab and poison)", 
-            "source": "Bestiary", 
-            "ability_scores": "Str +4, Dex -2, Con +4.", 
-            "type": "animal_companion", 
-            "size": "Medium"
-        }
-    ], 
-    "special_qualities": "low-light vision, scent.", 
-    "size": "Small"
+  "ac": "+1 естественная броня",
+  "name": "Варан",
+  "source": "Bestiary",
+  "url": "pfsrd://Bestiary/Monsters/Lizard/Monitor/Monitor Lizard",
+  "speed": "30 футов, плавание 30 футов",
+  "subtype": "base",
+  "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> и захват)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 13, Лвк 17, Вын 12, Инт 2, Мдр 12, Хар 6",
+  "sections": [
+    {
+      "ac": "+2 естественная броня",
+      "name": "Варан",
+      "level": "7-й",
+      "url": "pfsrd://Bestiary/Monsters/Lizard/Monitor/Monitor Lizard/7th-Level Advancement",
+      "subtype": "advancement",
+      "attack": "Укус (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>, захват и яд)",
+      "source": "Bestiary",
+      "ability_scores": "Сил +4, Лвк -2, Вын +4",
+      "type": "animal_companion",
+      "size": "Средний"
+    }
+  ],
+  "special_qualities": "Сумеречное зрение, нюх",
+  "size": "Небольшой",
+  "engName": "Monitor Lizard",
+  "companion_category": "animalCompanion"
 }

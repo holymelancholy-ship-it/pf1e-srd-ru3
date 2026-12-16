@@ -1,27 +1,29 @@
 {
-    "ac": "+4 natural armor", 
-    "name": "Shark", 
-    "source": "Core Rulebook", 
-    "url": "pfsrd://Core Rulebook/Classes/Druid/Animal Choices/Shark", 
-    "speed": "swim 60 ft.", 
-    "subtype": "base", 
-    "attack": "bite (1d4)", 
-    "type": "animal_companion", 
-    "ability_scores": "Str 13, Dex 15, Con 15, Int 1, Wis 12, Cha 2", 
-    "sections": [
-        {
-            "name": "Shark", 
-            "level": "4th", 
-            "url": "pfsrd://Core Rulebook/Classes/Druid/Animal Choices/Shark/Shark", 
-            "subtype": "advancement", 
-            "attack": "bite (1d6)", 
-            "source": "Core Rulebook", 
-            "ability_scores": "Str +4, Dex -2, Con +2", 
-            "type": "animal_companion", 
-            "special_qualities": "blindsense.", 
-            "size": "Medium"
-        }
-    ], 
-    "special_qualities": "low-light vision, scent.", 
-    "size": "Small"
+  "ac": "+4 естественная броня",
+  "name": "Акула",
+  "source": "Core Rulebook",
+  "url": "pfsrd://Core Rulebook/Classes/Druid/Animal Choices/Shark",
+  "speed": "Плавание 20 футов",
+  "subtype": "base",
+  "attack": "Укус (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>)",
+  "type": "animal_companion",
+  "ability_scores": "Сил 13, Лвк 15, Вын 15, Инт 1, Мдр 12, Хар 2",
+  "sections": [
+    {
+      "name": "Акула",
+      "level": "4-й",
+      "url": "pfsrd://Core Rulebook/Classes/Druid/Animal Choices/Shark/Shark",
+      "subtype": "advancement",
+      "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+      "source": "Core Rulebook",
+      "ability_scores": "Str +4, Dex -2, Con +2",
+      "type": "animal_companion",
+      "special_qualities": "blindsense.",
+      "size": "Средний"
+    }
+  ],
+  "special_qualities": "Сумеречное зрение, нюх",
+  "size": "Небольшой",
+  "engName": "Shark",
+  "companion_category": "animalCompanion"
 }
