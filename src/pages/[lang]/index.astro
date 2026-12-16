@@ -16,23 +16,37 @@ const allSpells = await getCollection('spell');
 const allFeats = await getCollection('feat');
 const allClasses = await getCollection('class');
 const allAnimalCompanions = await getCollection('animal_companion');
+const allTraits = await getCollection('trait');
+const allRacialTraits = await getCollection('racial_trait');
 
-const booksMap = new Map<
-  string,
-  { afflictions: number; spells: number; feats: number; classes: number; animalCompanions: number }
->();
+type LangBookCounts = {
+  afflictions: number;
+  spells: number;
+  feats: number;
+  classes: number;
+  animalCompanions: number;
+  traits: number;
+  racialTraits: number;
+};
+
+const booksMap = new Map<string, LangBookCounts>();
 
 const ensureBook = (book: string) => {
   if (!booksMap.has(book)) {
-    booksMap.set(book, { afflictions: 0, spells: 0, feats: 0, classes: 0, animalCompanions: 0 });
+    booksMap.set(book, {
+      afflictions: 0,
+      spells: 0,
+      feats: 0,
+      classes: 0,
+      animalCompanions: 0,
+      traits: 0,
+      racialTraits: 0,
+    });
   }
   return booksMap.get(book)!;
 };
 
-const addToMap = (
-  entries: { id: string }[],
-  field: 'afflictions' | 'spells' | 'feats' | 'classes' | 'animalCompanions'
-) => {
+const addToMap = (entries: { id: string }[], field: keyof LangBookCounts) => {
   for (const entry of entries) {
     const parts = entry.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
     if (parts[0]?.toUpperCase() === lang.toUpperCase() && parts[1]) {
@@ -46,6 +60,8 @@ addToMap(allSpells, 'spells');
 addToMap(allFeats, 'feats');
 addToMap(allClasses, 'classes');
 addToMap(allAnimalCompanions, 'animalCompanions');
+addToMap(allTraits, 'traits');
+addToMap(allRacialTraits, 'racialTraits');
 
 const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b[0]));
 ---
@@ -91,6 +107,16 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
           {counts.animalCompanions > 0 && (
             <AppLink href={`/${lang}/${book}/animal_companion`} class="pill pill-ac">
               Верные звери <span>{counts.animalCompanions}</span>
+            </AppLink>
+          )}
+          {counts.traits > 0 && (
+            <AppLink href={`/${lang}/${book}/trait`} class="pill pill-trait">
+              Штрихи <span>{counts.traits}</span>
+            </AppLink>
+          )}
+          {counts.racialTraits > 0 && (
+            <AppLink href={`/${lang}/${book}/racial_trait`} class="pill pill-rt">
+              Особенности народов <span>{counts.racialTraits}</span>
             </AppLink>
           )}
         </div>
@@ -186,6 +212,16 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
       background: #eef3e6;
       border-color: #c8d8b4;
       color: #355914;
+    }
+    .cat-pills :global(.pill-trait) {
+      background: #efe8f3;
+      border-color: #d2c0de;
+      color: #4f266e;
+    }
+    .cat-pills :global(.pill-rt) {
+      background: #e6f2f1;
+      border-color: #b7dad6;
+      color: #185752;
     }
   </style>
 

@@ -9,10 +9,20 @@ const SECTIONS = [
   { key: 'feat', label: 'Черты', pillClass: 'pill-feat' },
   { key: 'affliction', label: 'Недуги', pillClass: 'pill-aff' },
   { key: 'animal_companion', label: 'Верные звери', pillClass: 'pill-ac' },
+  { key: 'trait', label: 'Штрихи', pillClass: 'pill-trait' },
+  { key: 'racial_trait', label: 'Особенности народов', pillClass: 'pill-rt' },
 ] as const;
 
 export async function getStaticPaths() {
-  const sectionKeys = ['class', 'spell', 'feat', 'affliction', 'animal_companion'] as const;
+  const sectionKeys = [
+    'class',
+    'spell',
+    'feat',
+    'affliction',
+    'animal_companion',
+    'trait',
+    'racial_trait',
+  ] as const;
   const pairs = new Map<string, { lang: string; book: string }>();
 
   for (const key of sectionKeys) {
@@ -132,6 +142,16 @@ const bookTitle = (book || '').replace(/_/g, ' ');
       background: #eef3e6;
       border-color: #c8d8b4;
       color: #355914;
+    }
+    .section-grid :global(.pill-trait) {
+      background: #efe8f3;
+      border-color: #d2c0de;
+      color: #4f266e;
+    }
+    .section-grid :global(.pill-rt) {
+      background: #e6f2f1;
+      border-color: #b7dad6;
+      color: #185752;
     }
   </style>
 </Layout>

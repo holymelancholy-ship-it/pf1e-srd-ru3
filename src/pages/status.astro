@@ -10,6 +10,7 @@ const CATEGORIES = [
   { key: 'affliction', label: 'Недуги' },
   { key: 'animal_companion', label: 'Верные звери' },
   { key: 'trait', label: 'Штрихи' },
+  { key: 'racial_trait', label: 'Особенности народов' },
 ] as const;
 
 type FileStatus = 'translated' | 'untranslated' | 'missing_ru' | 'missing_eng';
@@ -27,9 +28,18 @@ interface AuditRow {
 const rows: AuditRow[] = [];
 
 const getComparableSignature = (data: Record<string, any>) => {
-  const { translator, translator_ru, engName, companion_category, ...rest } = data;
+  const {
+    translator,
+    translator_ru,
+    engName,
+    companion_category,
+    trait_type,
+    trait_parent_type,
+    ...rest
+  } = data;
   return JSON.stringify(rest);
 };
+
 
 for (const cat of CATEGORIES) {
   const entries = await getCollection(cat.key);
@@ -43,9 +53,13 @@ for (const cat of CATEGORIES) {
 
     const book = parts[1];
     const matchKey =
-      cat.key === 'animal_companion' || cat.key === 'class'
+      cat.key === 'animal_companion' ||
+      cat.key === 'class' ||
+      cat.key === 'trait' ||
+      cat.key === 'racial_trait'
         ? `${book.toLowerCase()}/${parts[parts.length - 1].toLowerCase()}`
         : parts.slice(1).join('/').toLowerCase();
+
 
     if (lang === 'RU' && !ruMap.has(matchKey)) ruMap.set(matchKey, entry);
     if (lang === 'ENG' && !engMap.has(matchKey)) engMap.set(matchKey, entry);
