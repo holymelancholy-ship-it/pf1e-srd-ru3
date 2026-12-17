@@ -1,4 +1,6 @@
 ﻿---
+import fs from 'node:fs/promises';
+import path from 'node:path';
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
@@ -6,6 +8,12 @@ import {
   detectClassOrCreatureBucket,
   parseEntryPath,
 } from '../../lib/entryBuckets.ts';
+import { CONTENT_CATEGORIES } from '../../lib/contentSchema.ts';
+import {
+  BOOK_GROUP_LABELS,
+  getBookMeta,
+  type BookGroup,
+} from '../../lib/booksCatalog.ts';
 
 export function getStaticPaths() {
   return [
@@ -15,160 +23,212 @@ export function getStaticPaths() {
 }
 
 const { lang } = Astro.params;
-const allAfflictions = await getCollection('affliction');
-const allSpells = await getCollection('spell');
-const allFeats = await getCollection('feat');
-const allClasses = await getCollection('class');
-const allCreatures = await getCollection('creature');
-const allAnimalCompanions = await getCollection('animal_companion');
-const allTraits = await getCollection('trait');
-const allRacialTraits = await getCollection('racial_trait');
-const allSkills = await getCollection('skill');
+const isRu = lang.toUpperCase() === 'RU';
 
-type LangBookCounts = {
-  classes: number;
-  prestige: number;
-  spells: number;
-  feats: number;
-  afflictions: number;
-  animalCompanions: number;
-  traits: number;
-  racialTraits: number;
-  skills: number;
-  creatures: number;
-  npc: number;
+const GROUP_ORDER: BookGroup[] = [
+  'rulebook',
+  'campaign_setting',
+  'player_companion',
+  'adventure_path',
+  'module',
+  'society',
+  'other',
+];
+
+const SECTION_LABELS: Record<string, string> = {
+  ...Object.fromEntries(
+    Object.entries(CONTENT_CATEGORIES).map(([key, meta]) => [
+      key,
+      meta.label.replace(/\s*\([^)]+\)\s*$/, ''),
+    ])
+  ),
+  prestige: 'Престиж-классы',
+  npc: 'Персонажи ведущего',
 };
 
-const booksMap = new Map<string, LangBookCounts>();
+const PILL_CLASSES: Record<string, string> = {
+  class: 'pill-class',
+  prestige: 'pill-prestige',
+  spell: 'pill-spell',
+  feat: 'pill-feat',
+  affliction: 'pill-aff',
+  animal_companion: 'pill-ac',
+  trait: 'pill-trait',
+  racial_trait: 'pill-rt',
+  skill: 'pill-skill',
+  creature: 'pill-creature',
+  npc: 'pill-npc',
+};
 
-const ensureBook = (book: string) => {
-  if (!booksMap.has(book)) {
-    booksMap.set(book, {
-      classes: 0,
-      prestige: 0,
-      spells: 0,
-      feats: 0,
-      afflictions: 0,
-      animalCompanions: 0,
-      traits: 0,
-      racialTraits: 0,
-      skills: 0,
-      creatures: 0,
-      npc: 0,
-    });
+const SECTION_ORDER = [
+  'class',
+  'prestige',
+  ...Object.keys(CONTENT_CATEGORIES).filter((k) => k !== 'class' && k !== 'creature'),
+  'creature',
+  'npc',
+];
+
+const safeGetCollection = async (name: string): Promise<any[]> => {
+  try {
+    return await getCollection(name as any);
+  } catch {
+    return [];
   }
-  return booksMap.get(book)!;
 };
+
+const booksMap = new Map<string, Record<string, number>>();
+const inc = (book: string, section: string) => {
+  if (!booksMap.has(book)) booksMap.set(book, {});
+  const row = booksMap.get(book)!;
+  row[section] = (row[section] || 0) + 1;
+};
+
+const [allClasses, allCreatures] = await Promise.all([
+  safeGetCollection('class'),
+  safeGetCollection('creature'),
+]);
 
 for (const entry of [...allClasses, ...allCreatures]) {
   const parsed = parseEntryPath(entry.id);
   if (parsed.lang.toUpperCase() !== lang.toUpperCase() || !parsed.book) continue;
   const bucket = detectClassOrCreatureBucket(entry);
-  if (!bucket) continue;
-  const row = ensureBook(parsed.book);
-  if (bucket === 'class') row.classes++;
-  else if (bucket === 'prestige') row.prestige++;
-  else if (bucket === 'creature') row.creatures++;
-  else if (bucket === 'npc') row.npc++;
+  if (bucket) inc(parsed.book, bucket);
 }
 
-const addToMap = (entries: { id: string }[], field: keyof LangBookCounts) => {
+const directKeys = Object.keys(CONTENT_CATEGORIES).filter(
+  (k) => k !== 'class' && k !== 'creature'
+);
+
+for (const key of directKeys) {
+  const entries = await safeGetCollection(key);
   for (const entry of entries) {
     const parsed = parseEntryPath(entry.id);
     if (parsed.lang.toUpperCase() === lang.toUpperCase() && parsed.book) {
-      ensureBook(parsed.book)[field]++;
+      inc(parsed.book, key);
     }
   }
+}
+
+const langDir = path.resolve(process.cwd(), 'src', 'content', lang.toUpperCase());
+try {
+  const diskBooks = await fs.readdir(langDir, { withFileTypes: true });
+  for (const dir of diskBooks) {
+    if (dir.isDirectory() && !booksMap.has(dir.name)) {
+      booksMap.set(dir.name, {});
+    }
+  }
+} catch {
+  // Папка языка отсутствует
+}
+
+type BookMetaView = ReturnType<typeof getBookMeta>;
+
+type BookEntryView = {
+  slug: string;
+  meta: BookMetaView;
+  total: number;
+  items: { key: string; label: string; count: number; pillClass: string }[];
 };
 
-addToMap(allAfflictions, 'afflictions');
-addToMap(allSpells, 'spells');
-addToMap(allFeats, 'feats');
-addToMap(allAnimalCompanions, 'animalCompanions');
-addToMap(allTraits, 'traits');
-addToMap(allRacialTraits, 'racialTraits');
-addToMap(allSkills, 'skills');
+const grouped = new Map<BookGroup, BookEntryView[]>();
+for (const g of GROUP_ORDER) grouped.set(g, []);
 
-const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b[0]));
+for (const [slug, counts] of booksMap.entries()) {
+  const items = SECTION_ORDER
+    .filter((key) => (counts[key] || 0) > 0)
+    .map((key) => ({
+      key,
+      label: SECTION_LABELS[key] || key,
+      count: counts[key],
+      pillClass: PILL_CLASSES[key] || 'pill-default',
+    }));
+
+  const total = items.reduce((sum, item) => sum + item.count, 0);
+  const meta = getBookMeta(slug);
+  grouped.get(meta.group)!.push({ slug, meta, total, items });
+}
+
+const sections = GROUP_ORDER
+  .map((group) => {
+    const list = (grouped.get(group) || []).sort((a, b) => {
+      const ya = a.meta.year ?? 9999;
+      const yb = b.meta.year ?? 9999;
+      if (ya !== yb) return ya - yb;
+      const ta = isRu ? a.meta.ruTitle : a.meta.engTitle;
+      const tb = isRu ? b.meta.ruTitle : b.meta.engTitle;
+      return ta.localeCompare(tb, isRu ? 'ru' : 'en');
+    });
+    return {
+      group,
+      label: BOOK_GROUP_LABELS[group],
+      books: list,
+    };
+  })
+  .filter((sec) => sec.books.length > 0);
 ---
-
 <Layout title={`Раздел ${lang}`}>
   <div class="card compact-header">
     <div>
       <AppLink href="/" style="font-size: 0.85rem;">← На главную</AppLink>
       <h1 style="margin: 0.2rem 0 0; font-size: 1.4rem;">
-        {lang === 'RU' ? 'Русская версия справочника (RU)' : 'English SRD (ENG)'}
+        {isRu ? 'Русская версия справочника (RU)' : 'English SRD (ENG)'}
       </h1>
     </div>
-    <input type="search" id="lang-book-search" placeholder="Найти книгу..." class="search-input" />
-  </div>
-  <div class="books-grid">
-    {books.map(([book, counts]) => (
-      <div class="book-card" data-book={book.replace(/_/g, ' ').toLowerCase()}>
-        <h3 class="book-title">
-          <AppLink href={`/${lang}/${book}`}>{book.replace(/_/g, ' ')}</AppLink>
-        </h3>
-        <div class="cat-pills">
-          {counts.classes > 0 && (
-            <AppLink href={`/${lang}/${book}/class`} class="pill pill-class">
-              Классы <span>{counts.classes}</span>
-            </AppLink>
-          )}
-          {counts.prestige > 0 && (
-            <AppLink href={`/${lang}/${book}/prestige`} class="pill pill-prestige">
-              Престиж-классы <span>{counts.prestige}</span>
-            </AppLink>
-          )}
-          {counts.spells > 0 && (
-            <AppLink href={`/${lang}/${book}/spell`} class="pill pill-spell">
-              Заклинания <span>{counts.spells}</span>
-            </AppLink>
-          )}
-          {counts.feats > 0 && (
-            <AppLink href={`/${lang}/${book}/feat`} class="pill pill-feat">
-              Черты <span>{counts.feats}</span>
-            </AppLink>
-          )}
-          {counts.afflictions > 0 && (
-            <AppLink href={`/${lang}/${book}/affliction`} class="pill pill-aff">
-              Недуги <span>{counts.afflictions}</span>
-            </AppLink>
-          )}
-          {counts.animalCompanions > 0 && (
-            <AppLink href={`/${lang}/${book}/animal_companion`} class="pill pill-ac">
-              Верные звери <span>{counts.animalCompanions}</span>
-            </AppLink>
-          )}
-          {counts.traits > 0 && (
-            <AppLink href={`/${lang}/${book}/trait`} class="pill pill-trait">
-              Штрихи <span>{counts.traits}</span>
-            </AppLink>
-          )}
-          {counts.racialTraits > 0 && (
-            <AppLink href={`/${lang}/${book}/racial_trait`} class="pill pill-rt">
-              Особенности народов <span>{counts.racialTraits}</span>
-            </AppLink>
-          )}
-          {counts.skills > 0 && (
-            <AppLink href={`/${lang}/${book}/skill`} class="pill pill-skill">
-              Навыки <span>{counts.skills}</span>
-            </AppLink>
-          )}
-          {counts.creatures > 0 && (
-            <AppLink href={`/${lang}/${book}/creature`} class="pill pill-creature">
-              Существа <span>{counts.creatures}</span>
-            </AppLink>
-          )}
-          {counts.npc > 0 && (
-            <AppLink href={`/${lang}/${book}/npc`} class="pill pill-npc">
-              Персонажи ведущего <span>{counts.npc}</span>
-            </AppLink>
-          )}
-        </div>
-      </div>
-    ))}
+    <div class="header-tools">
+      <button type="button" id="groups-toggle" class="toggle-btn">Свернуть все</button>
+      <input
+        type="search"
+        id="lang-book-search"
+        placeholder="Найти книгу или аббревиатуру..."
+        class="search-input"
+      />
+    </div>
   </div>
 
+  <div class="groups-stack">
+    {sections.map((sec) => (
+      <details class="group-section" open>
+        <summary class="group-summary">
+          <span class="group-title">{sec.label}</span>
+          <span class="group-count">{sec.books.length}</span>
+        </summary>
+
+        <div class="books-list">
+          {sec.books.map(({ slug, meta, items }) => {
+            const mainTitle = isRu ? meta.ruTitle : meta.engTitle;
+            const subTitle = isRu && meta.engTitle !== meta.ruTitle ? meta.engTitle : '';
+            const queryText = `${slug} ${slug.replace(/_/g, ' ')} ${meta.abbr} ${meta.ruTitle} ${meta.engTitle}`.toLowerCase();
+
+            return (
+              <div class="book-card" data-book={queryText}>
+                <div class="book-info">
+                  <div class="book-title-row">
+                    <span class="abbr-badge">{meta.abbr}</span>
+                    <h3 class="book-title">
+                      <AppLink href={`/${lang}/${slug}`}>{mainTitle}</AppLink>
+                    </h3>
+                    {meta.year && <span class="year-badge">{meta.year}</span>}
+                    {meta.isUnclassified && (
+                      <span class="unclassified-badge">не в каталоге</span>
+                    )}
+                  </div>
+                  {subTitle && <div class="book-subtitle">{subTitle}</div>}
+                </div>
+
+                <div class="cat-pills">
+                  {items.map((item) => (
+                    <AppLink href={`/${lang}/${slug}/${item.key}`} class={`pill ${item.pillClass}`}>
+                      {item.label} <span>{item.count}</span>
+                    </AppLink>
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </details>
+    ))}
+  </div>
   <style>
     .compact-header {
       padding: 0.9rem 1.25rem;
@@ -178,38 +238,145 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
       align-items: center;
       gap: 1rem;
     }
+    .header-tools {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .toggle-btn {
+      padding: 0.45rem 0.75rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: #faf6ef;
+      color: var(--accent);
+      cursor: pointer;
+    }
+    .toggle-btn:hover { background: #f1e9dc; }
     .search-input {
+      min-width: 230px;
       padding: 0.45rem 0.7rem;
       font-size: 0.9rem;
       border: 1px solid var(--border);
       border-radius: 4px;
       background: #fff;
     }
-    .books-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
-      gap: 0.75rem;
+    .groups-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
     }
-    .book-card {
+    .group-section {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 6px;
-      padding: 0.75rem 0.9rem;
+      overflow: hidden;
+    }
+    .group-summary {
+      list-style: none;
+      cursor: pointer;
+      user-select: none;
+      padding: 0.75rem 1rem;
+      background: #f4efe6;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .group-summary::-webkit-details-marker { display: none; }
+    .group-title::before {
+      content: '▾';
+      display: inline-block;
+      margin-right: 0.5rem;
+      transition: transform 0.15s ease;
+    }
+    .group-section:not([open]) .group-summary { border-bottom: none; }
+    .group-section:not([open]) .group-title::before { transform: rotate(-90deg); }
+    .group-count {
+      font-size: 0.82rem;
+      padding: 0.12rem 0.5rem;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .books-list {
+      padding: 0.65rem;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 0.6rem;
+      gap: 0.5rem;
     }
-    .book-title { margin: 0; font-size: 0.98rem; line-height: 1.25; text-transform: capitalize; }
+    .book-card {
+      width: 100%;
+      box-sizing: border-box;
+      background: #fffdf9;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.65rem 1rem;
+      display: grid;
+      grid-template-columns: minmax(250px, 330px) minmax(0, 1fr);
+      align-items: center;
+      gap: 0.5rem 1.25rem;
+    }
+    .book-title-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .abbr-badge {
+      font-family: monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.1rem 0.38rem;
+      border-radius: 3px;
+      background: #efe6d8;
+      border: 1px solid #d7c9b4;
+      color: var(--accent);
+    }
+    .year-badge {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    .unclassified-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.08rem 0.4rem;
+      border-radius: 3px;
+      background: #fff1d6;
+      border: 1px solid #e6c37a;
+      color: #8a5300;
+    }
+    .book-title {
+      margin: 0;
+      font-size: 0.96rem;
+      line-height: 1.3;
+    }
     .book-title :global(a) { color: var(--text); text-decoration: none; }
     .book-title :global(a:hover) { color: var(--accent); }
-    .cat-pills { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    .book-subtitle {
+      margin-top: 0.15rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem;
+    }
     .cat-pills :global(.pill) {
       display: inline-flex; align-items: center; gap: 0.3rem;
       font-size: 0.8rem; font-weight: 500; padding: 0.2rem 0.5rem;
       border-radius: 4px; text-decoration: none; border: 1px solid transparent;
     }
     .cat-pills :global(.pill span) { font-weight: 700; opacity: 0.85; }
+    .cat-pills :global(.pill-default) { background: #f2ede4; border-color: #d7cfc2; color: #4a4036; }
     .cat-pills :global(.pill-class) { background: #e9f3e8; border-color: #c5dec5; color: #1c5c1c; }
     .cat-pills :global(.pill-prestige) { background: #f4eef7; border-color: #d6c3e0; color: #5b2b73; }
     .cat-pills :global(.pill-spell) { background: #f5eaea; border-color: #e0c3c3; color: var(--accent); }
@@ -221,18 +388,51 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
     .cat-pills :global(.pill-skill) { background: #f5f0dc; border-color: #dfd2a4; color: #6b5308; }
     .cat-pills :global(.pill-creature) { background: #f6e7e4; border-color: #dfb9b1; color: #7d2415; }
     .cat-pills :global(.pill-npc) { background: #e9edf5; border-color: #c0cbe0; color: #263f70; }
+    @media (max-width: 720px) {
+      .book-card {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 
   <script>
     const input = document.getElementById('lang-book-search') as HTMLInputElement;
-    const cards = document.querySelectorAll('.book-card');
+    const toggleBtn = document.getElementById('groups-toggle') as HTMLButtonElement;
+    const sections = Array.from(document.querySelectorAll<HTMLDetailsElement>('.group-section'));
+
+    const syncToggleLabel = () => {
+      if (!toggleBtn) return;
+      const anyOpen = sections.some((sec) => sec.style.display !== 'none' && sec.open);
+      toggleBtn.textContent = anyOpen ? 'Свернуть все' : 'Развернуть все';
+    };
+
+    toggleBtn?.addEventListener('click', () => {
+      const shouldOpen = sections.some((sec) => sec.style.display !== 'none' && !sec.open);
+      sections.forEach((sec) => {
+        if (sec.style.display !== 'none') sec.open = shouldOpen;
+      });
+      syncToggleLabel();
+    });
+
+    sections.forEach((sec) => sec.addEventListener('toggle', syncToggleLabel));
 
     input?.addEventListener('input', () => {
       const q = (input.value || '').trim().toLowerCase();
-      cards.forEach((card) => {
-        const name = card.getAttribute('data-book') || '';
-        (card as HTMLElement).style.display = name.includes(q) ? '' : 'none';
+      sections.forEach((sec) => {
+        const cards = Array.from(sec.querySelectorAll<HTMLElement>('.book-card'));
+        let visible = 0;
+        cards.forEach((card) => {
+          const hay = card.getAttribute('data-book') || '';
+          const match = !q || hay.includes(q);
+          card.style.display = match ? '' : 'none';
+          if (match) visible += 1;
+        });
+        sec.style.display = visible > 0 ? '' : 'none';
+        const badge = sec.querySelector('.group-count');
+        if (badge) badge.textContent = String(visible);
+        if (q && visible > 0) sec.open = true;
       });
+      syncToggleLabel();
     });
   </script>
 </Layout>

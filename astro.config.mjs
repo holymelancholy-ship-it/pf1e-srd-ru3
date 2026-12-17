@@ -94,7 +94,118 @@ function schemaSignature(node) {
   }
   return typeof node;
 }
+async function listBooksAndCategories() {
+  const books = new Set();
+  const categories = new Set();
+  const subDirsMap = new Map();
 
+  for (const langDir of ['ENG', 'RU']) {
+    const langRoot = path.resolve(CONTENT_ROOT, langDir);
+    let bookEntries = [];
+    try {
+      bookEntries = await fs.readdir(toSafeFsPath(langRoot), { withFileTypes: true });
+    } catch {
+      continue;
+    }
+    for (const b of bookEntries) {
+      if (!b.isDirectory()) continue;
+      books.add(b.name);
+      let catEntries = [];
+      try {
+        catEntries = await fs.readdir(toSafeFsPath(path.join(langRoot, b.name)), {
+          withFileTypes: true,
+        });
+      } catch {
+        continue;
+      }
+      for (const c of catEntries) {
+        if (!c.isDirectory()) continue;
+        categories.add(c.name);
+        if (!subDirsMap.has(c.name)) subDirsMap.set(c.name, new Set());
+        let subEntries = [];
+        try {
+          subEntries = await fs.readdir(toSafeFsPath(path.join(langRoot, b.name, c.name)), {
+            withFileTypes: true,
+          });
+        } catch {
+          continue;
+        }
+        for (const s of subEntries) {
+          if (s.isDirectory()) subDirsMap.get(c.name).add(s.name);
+        }
+      }
+    }
+  }
+
+  const subDirsByCategory = {};
+  for (const [cat, set] of subDirsMap.entries()) {
+    subDirsByCategory[cat] = Array.from(set).sort();
+  }
+
+  return {
+    books: Array.from(books).sort(),
+    categories: Array.from(categories).sort(),
+    subDirsByCategory,
+  };
+}
+
+function emptyLike(node) {
+  if (Array.isArray(node)) return [];
+  if (node && typeof node === 'object') {
+    const out = {};
+    for (const [k, v] of Object.entries(node)) {
+      out[k] = emptyLike(v);
+    }
+    return out;
+  }
+  if (typeof node === 'number') return 0;
+  if (typeof node === 'boolean') return false;
+  return '';
+}
+
+async function findSampleTemplate(category, preferredBook, subDir) {
+  const roots = [path.resolve(CONTENT_ROOT, 'ENG'), RU_ROOT];
+  const findFirstJson = async (dir) => {
+    let entries;
+    try {
+      entries = await fs.readdir(toSafeFsPath(dir), { withFileTypes: true });
+    } catch {
+      return null;
+    }
+    for (const entry of entries) {
+      const full = path.join(dir, entry.name);
+      if (entry.isFile() && entry.name.endsWith('.json')) return full;
+      if (entry.isDirectory()) {
+        const nested = await findFirstJson(full);
+        if (nested) return nested;
+      }
+    }
+    return null;
+  };
+
+  const relCandidates = subDir ? [path.join(category, subDir), category] : [category];
+
+  for (const relTarget of relCandidates) {
+    for (const root of roots) {
+      if (preferredBook) {
+        const direct = await findFirstJson(path.join(root, preferredBook, relTarget));
+        if (direct) return JSON.parse(await fs.readFile(toSafeFsPath(direct), 'utf-8'));
+      }
+      let books = [];
+      try {
+        books = await fs.readdir(toSafeFsPath(root), { withFileTypes: true });
+      } catch {
+        continue;
+      }
+      for (const b of books) {
+        if (!b.isDirectory()) continue;
+        const hit = await findFirstJson(path.join(root, b.name, relTarget));
+        if (hit) return JSON.parse(await fs.readFile(toSafeFsPath(hit), 'utf-8'));
+      }
+    }
+  }
+  return { name: '', engName: '', type: category, source: '', description: '', body: '', sections: [] };
+}
 function localJsonEditorPlugin() {
   return {
     name: 'local-json-editor-api',
@@ -110,6 +221,80 @@ function localJsonEditorPlugin() {
 
         res.setHeader('Content-Type', 'application/json; charset=utf-8');
         try {
+          if (req.method === 'GET' && parsed.searchParams.get('meta') === '1') {
+            const meta = await listBooksAndCategories();
+            res.statusCode = 200;
+            res.end(JSON.stringify(meta));
+            return;
+          }
+
+          if (req.method === 'PUT') {
+            const chunks = [];
+            for await (const chunk of req) chunks.push(chunk);
+            const body = JSON.parse(Buffer.concat(chunks).toString('utf-8'));
+
+            const cleanSlug = (v) =>
+              String(v || '')
+                .trim()
+                .toLowerCase()
+                .replace(/['’]/g, '')
+                .replace(/[^a-z0-9а-яё]+/gi, '_')
+                .replace(/_+/g, '_')
+                .replace(/^_|_$/g, '');
+
+            const book = cleanSlug(body?.book);
+            const category = cleanSlug(body?.category);
+            const subDir = String(body?.subDir || '')
+              .split('/')
+              .map(cleanSlug)
+              .filter(Boolean)
+              .join('/');
+            const nameRu = String(body?.name || '').trim();
+            const engName = String(body?.engName || '').trim();
+            const stem = cleanSlug(body?.slug || engName || nameRu);
+            const source = String(body?.source || book.replace(/_/g, ' ')).trim();
+            const translator = String(body?.translator || '').trim();
+
+            if (!book || !category || !stem) {
+              res.statusCode = 400;
+              res.end(JSON.stringify({ error: 'Заполни книгу, тип и имя файла (slug)' }));
+              return;
+            }
+
+            const relUnderRu = [book, category, subDir, `${stem}.json`].filter(Boolean).join('/');
+            const ruAbs = path.resolve(RU_ROOT, relUnderRu);
+            if (!ruAbs.startsWith(RU_ROOT + path.sep)) {
+              res.statusCode = 400;
+              res.end(JSON.stringify({ error: 'Недопустимый путь' }));
+              return;
+            }
+
+            try {
+              await fs.access(toSafeFsPath(ruAbs));
+              res.statusCode = 409;
+              res.end(JSON.stringify({ error: `Файл уже существует: RU/${relUnderRu}` }));
+              return;
+            } catch {
+              // Файла нет — создаём
+            }
+
+            const sample = await findSampleTemplate(category, book, subDir);
+            const doc = emptyLike(sample);
+            doc.name = nameRu || engName;
+            if ('engName' in doc || engName) doc.engName = engName;
+            doc.type = typeof sample?.type === 'string' && sample.type ? sample.type : category;
+            if (subDir && 'subtype' in doc) doc.subtype = subDir;
+            doc.source = source;
+            if (translator) doc.translator = translator;
+
+            await fs.mkdir(toSafeFsPath(path.dirname(ruAbs)), { recursive: true });
+            await fs.writeFile(toSafeFsPath(ruAbs), `${JSON.stringify(doc, null, 2)}\n`, 'utf-8');
+
+            res.statusCode = 201;
+            res.end(JSON.stringify({ ok: true, path: `RU/${relUnderRu}` }));
+            return;
+          }
+
           if (req.method === 'GET') {
             const raw = parsed.searchParams.get('path') || '';
             const { relUnderRu, ruAbs, engAbs } = await resolveRuRelPath(raw);

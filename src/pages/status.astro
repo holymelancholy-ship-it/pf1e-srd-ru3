@@ -2,34 +2,18 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import Layout from '@layouts/Layout.astro';
+import { CONTENT_CATEGORIES } from '../lib/contentSchema.ts';
 
 const CONTENT_ROOT = path.resolve(process.cwd(), 'src', 'content');
 const ENG_ROOT = path.resolve(CONTENT_ROOT, 'ENG');
 const RU_ROOT = path.resolve(CONTENT_ROOT, 'RU');
 
-const CAT_LABELS: Record<string, string> = {
-  class: 'Классы',
-  prestige: 'Престиж-классы',
-  npc: 'Персонажи ведущего',
-  spell: 'Заклинания',
-  feat: 'Черты',
-  affliction: 'Недуги',
-  animal_companion: 'Верные звери',
-  trait: 'Штрихи',
-  racial_trait: 'Особенности народов',
-  skill: 'Навыки',
-  class_archetype: 'Архетипы',
-  creature: 'Существа',
-  drawback: 'Недостатки',
-  haunt: 'Видения',
-  item: 'Предметы',
-  mythic_spell: 'Мифические заклинания',
-  race: 'Народы',
-  rules: 'Правила',
-  settlement: 'Поселения',
-  trap: 'Ловушки',
-  vehicle: 'Транспорт',
-};
+const CAT_LABELS: Record<string, string> = Object.fromEntries(
+  Object.entries(CONTENT_CATEGORIES).map(([key, meta]) => [
+    key,
+    meta.label.replace(/\s*\([^)]+\)\s*$/, ''),
+  ])
+);
 
 const SKIP_KEYS = new Set([
   'type',
@@ -184,6 +168,7 @@ for (const rel of allFiles) {
   const parts = rel.split('/');
   if (parts.length < 3) continue;
   const [book, category] = parts;
+
   const groupKey = `${book}::${category}`;
   categoriesSet.add(category);
 

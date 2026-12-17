@@ -1,5 +1,6 @@
 ---
 import AppLink from '@components/AppLink.astro';
+import { CONTENT_CATEGORIES } from '../lib/contentSchema.ts';
 
 interface Props {
   title: string;
@@ -28,6 +29,13 @@ if (langIdx !== -1 && segs.length - langIdx >= 4) {
   const jsonRel = `RU/${rest.endsWith('.json') ? rest : `${rest}.json`}`;
   editorHref = `${activePrefix}/editor?path=${encodeURIComponent(jsonRel)}`;
 }
+
+const catLabels: Record<string, string> = Object.fromEntries(
+  Object.entries(CONTENT_CATEGORIES).map(([key, meta]) => [
+    key,
+    meta.label.replace(/\s*\([^)]+\)\s*$/, ''),
+  ])
+);
 ---
 
 <!doctype html>
@@ -220,6 +228,7 @@ if (langIdx !== -1 && segs.length - langIdx >= 4) {
         <AppLink href="/RU" class={isRu ? 'active' : ''}>Русский (RU)</AppLink>
         <AppLink href="/ENG" class={isEng ? 'active' : ''}>English (ENG)</AppLink>
         <AppLink href="/status" class={pathname.endsWith('/STATUS') ? 'active' : ''}>Статус</AppLink>
+        <AppLink href="/new" class={pathname.endsWith('/NEW') ? 'active' : ''}>+ JSON</AppLink>
         {editorHref && (
           <a href={editorHref} class="editor-nav-btn">Редактировать JSON</a>
         )}
@@ -229,31 +238,7 @@ if (langIdx !== -1 && segs.length - langIdx >= 4) {
       <slot />
     </main>
 
-    <script is:inline define:vars={{ baseUrl: import.meta.env.BASE_URL, defaultLang }}>
-      const CAT_LABELS = {
-        class: 'Классы',
-        prestige: 'Престиж-классы',
-        npc: 'Персонажи ведущего',
-        spell: 'Заклинания',
-        feat: 'Черты',
-        affliction: 'Недуги',
-        animal_companion: 'Верные звери',
-        trait: 'Штрихи',
-        racial_trait: 'Особенности народов',
-        skill: 'Навыки',
-        class_archetype: 'Архетипы',
-        creature: 'Существа',
-        drawback: 'Недостатки',
-        haunt: 'Видения',
-        item: 'Предметы',
-        mythic_spell: 'Мифические заклинания',
-        race: 'Народы',
-        rules: 'Правила',
-        settlement: 'Поселения',
-        trap: 'Ловушки',
-        vehicle: 'Транспорт',
-      };
-
+    <script is:inline define:vars={{ baseUrl: import.meta.env.BASE_URL, defaultLang, catLabels }}>
       const prefix = baseUrl.replace(/\/+$/, '');
       const form = document.getElementById('header-search-form');
       const input = document.getElementById('header-search-input');
@@ -320,7 +305,7 @@ if (langIdx !== -1 && segs.length - langIdx >= 4) {
             (d) => `
             <a href="${prefix}${d.u}">
               <div class="hd-title">${escapeHtml(d.t)}${d.e ? ` (${escapeHtml(d.e)})` : ''}</div>
-              <div class="hd-meta">${escapeHtml(d.l)} · ${escapeHtml(d.b.replace(/_/g, ' '))} · ${escapeHtml(CAT_LABELS[d.c] || d.c)}</div>
+              <div class="hd-meta">${escapeHtml(d.l)} · ${escapeHtml(d.b.replace(/_/g, ' '))} · ${escapeHtml(catLabels[d.c] || d.c)}</div>
             </a>`
           )
           .join('');

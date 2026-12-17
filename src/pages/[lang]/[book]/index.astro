@@ -6,33 +6,59 @@ import {
   detectClassOrCreatureBucket,
   parseEntryPath,
 } from '../../../lib/entryBuckets.ts';
+import { CONTENT_CATEGORIES } from '../../../lib/contentSchema.ts';
 
-const DIRECT_SECTIONS = [
-  { key: 'spell', label: 'Заклинания', pillClass: 'pill-spell' },
-  { key: 'feat', label: 'Черты', pillClass: 'pill-feat' },
-  { key: 'affliction', label: 'Недуги', pillClass: 'pill-aff' },
-  { key: 'animal_companion', label: 'Верные звери', pillClass: 'pill-ac' },
-  { key: 'trait', label: 'Штрихи', pillClass: 'pill-trait' },
-  { key: 'racial_trait', label: 'Особенности народов', pillClass: 'pill-rt' },
-  { key: 'skill', label: 'Навыки', pillClass: 'pill-skill' },
-] as const;
+const SECTION_LABELS: Record<string, string> = {
+  ...Object.fromEntries(
+    Object.entries(CONTENT_CATEGORIES).map(([key, meta]) => [
+      key,
+      meta.label.replace(/\s*\([^)]+\)\s*$/, ''),
+    ])
+  ),
+  prestige: 'Престиж-классы',
+  npc: 'Персонажи ведущего',
+};
+
+const PILL_CLASSES: Record<string, string> = {
+  class: 'pill-class',
+  prestige: 'pill-prestige',
+  spell: 'pill-spell',
+  feat: 'pill-feat',
+  affliction: 'pill-aff',
+  animal_companion: 'pill-ac',
+  trait: 'pill-trait',
+  racial_trait: 'pill-rt',
+  skill: 'pill-skill',
+  creature: 'pill-creature',
+  npc: 'pill-npc',
+};
+
+const DIRECT_KEYS = Object.keys(CONTENT_CATEGORIES).filter(
+  (k) => k !== 'class' && k !== 'creature'
+);
+
+const safeGetCollection = async (
+  name: string,
+  filter?: (entry: any) => boolean
+): Promise<any[]> => {
+  try {
+    return filter ? await getCollection(name as any, filter) : await getCollection(name as any);
+  } catch {
+    return [];
+  }
+};
 
 export async function getStaticPaths() {
-  const allKeys = [
-    'class',
-    'creature',
-    'spell',
-    'feat',
-    'affliction',
-    'animal_companion',
-    'trait',
-    'racial_trait',
-    'skill',
-  ] as const;
+  const allKeys = Object.keys(CONTENT_CATEGORIES);
   const pairs = new Map<string, { lang: string; book: string }>();
 
   for (const key of allKeys) {
-    const entries = await getCollection(key);
+    let entries: any[] = [];
+    try {
+      entries = await getCollection(key as any);
+    } catch {
+      continue;
+    }
     for (const entry of entries) {
       const { lang, book } = parseEntryPath(entry.id);
       if (!lang || !book) continue;
@@ -56,8 +82,8 @@ const matchesBook = (id: string) => {
 
 const bucketCounts = { class: 0, prestige: 0, creature: 0, npc: 0 };
 const rawClassAndCreature = [
-  ...(await getCollection('class', ({ id }) => matchesBook(id))),
-  ...(await getCollection('creature', ({ id }) => matchesBook(id))),
+  ...(await safeGetCollection('class', ({ id }) => matchesBook(id))),
+  ...(await safeGetCollection('creature', ({ id }) => matchesBook(id))),
 ];
 
 for (const entry of rawClassAndCreature) {
@@ -66,18 +92,23 @@ for (const entry of rawClassAndCreature) {
 }
 
 const directCounts = await Promise.all(
-  DIRECT_SECTIONS.map(async (sec) => {
-    const entries = await getCollection(sec.key, ({ id }) => matchesBook(id));
-    return { ...sec, count: entries.length };
+  DIRECT_KEYS.map(async (key) => {
+    const entries = await safeGetCollection(key, ({ id }) => matchesBook(id));
+    return {
+      key,
+      label: SECTION_LABELS[key] || key,
+      pillClass: PILL_CLASSES[key] || 'pill-default',
+      count: entries.length,
+    };
   })
 );
 
 const availableSections = [
-  { key: 'class', label: 'Классы', pillClass: 'pill-class', count: bucketCounts.class },
-  { key: 'prestige', label: 'Престиж-классы', pillClass: 'pill-prestige', count: bucketCounts.prestige },
+  { key: 'class', label: SECTION_LABELS.class, pillClass: 'pill-class', count: bucketCounts.class },
+  { key: 'prestige', label: SECTION_LABELS.prestige, pillClass: 'pill-prestige', count: bucketCounts.prestige },
   ...directCounts,
-  { key: 'creature', label: 'Существа', pillClass: 'pill-creature', count: bucketCounts.creature },
-  { key: 'npc', label: 'Персонажи ведущего', pillClass: 'pill-npc', count: bucketCounts.npc },
+  { key: 'creature', label: SECTION_LABELS.creature, pillClass: 'pill-creature', count: bucketCounts.creature },
+  { key: 'npc', label: SECTION_LABELS.npc, pillClass: 'pill-npc', count: bucketCounts.npc },
 ].filter((item) => item.count > 0);
 
 const bookTitle = (book || '').replace(/_/g, ' ');
@@ -125,6 +156,7 @@ const bookTitle = (book || '').replace(/_/g, ' ');
       font-weight: 600;
     }
     .sec-count { font-size: 1.1rem; font-weight: 700; }
+    .section-grid :global(.pill-default) { background: #f2ede4; border-color: #d7cfc2; color: #4a4036; }
     .section-grid :global(.pill-class) { background: #e9f3e8; border-color: #c5dec5; color: #1c5c1c; }
     .section-grid :global(.pill-prestige) { background: #f4eef7; border-color: #d6c3e0; color: #5b2b73; }
     .section-grid :global(.pill-spell) { background: #f5eaea; border-color: #e0c3c3; color: var(--accent); }
