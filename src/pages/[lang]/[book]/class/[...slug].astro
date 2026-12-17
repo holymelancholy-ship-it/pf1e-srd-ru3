@@ -1,23 +1,28 @@
----
+﻿---
 import { getCollection, getEntry } from 'astro:content';
-import Layout from '@layouts/Layout.astro'
+import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import PsrdSections from '../../../../components/PsrdSections.astro';
+import {
+  detectClassOrCreatureBucket,
+  parseEntryPath,
+} from '../../../../lib/entryBuckets.ts';
 
 export async function getStaticPaths() {
   const classes = await getCollection('class');
 
-  return classes.map((cls) => {
-    const parts = cls.id.split('/');
-    const [lang, book, , ...slugParts] = parts;
-    return {
-      params: {
-        lang,
-        book,
-        slug: slugParts.join('/'),
+  return classes.flatMap((cls) => {
+    if (detectClassOrCreatureBucket(cls) !== 'class') return [];
+    const { lang, book, tail } = parseEntryPath(cls.id);
+    const slug = tail.join('/');
+    if (!lang || !book || !slug) return [];
+
+    return [
+      {
+        params: { lang, book, slug },
+        props: { cls },
       },
-      props: { cls },
-    };
+    ];
   });
 }
 
@@ -73,7 +78,6 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
     </header>
 
     <div class="bilingual-grid">
-      <!-- РУССКАЯ ВЕРСИЯ -->
       <div class="col-ru">
         {(ruData.description_ru || ruData.description) && (
           <div class="short-summary">{ruData.description_ru || ruData.description}</div>
@@ -84,7 +88,6 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
         </div>
       </div>
 
-      <!-- АНГЛИЙСКИЙ ОРИГИНАЛ -->
       <div class="col-eng">
         {engData.description && (
           <div class="short-summary">{engData.description}</div>
@@ -107,7 +110,7 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
     </div>
   </article>
 
-    <style>
+  <style>
     .breadcrumbs {
       margin-bottom: 1rem;
       font-size: 0.9rem;

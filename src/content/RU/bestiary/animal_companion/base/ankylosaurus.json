@@ -1,31 +1,30 @@
 {
-  "ac": "+9 естественная броня",
   "name": "Анкилозавр",
-  "source": "Bestiary",
-  "url": "pfsrd://Bestiary/Monsters/Dinosaur/Ankylosaurus/Ankylosaurus",
-  "speed": "30 футов",
-  "subtype": "base",
-  "attack": "Удар хвостом (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "engName": "Ankylosaurus",
+  "source": "Bestiary 1",
+  "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Ankylosaurus",
   "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "animalCompanion",
+  "size": "Средний",
+  "speed": "30 футов",
+  "ac": "+9 естественная броня",
+  "attack": "Удар хвостом (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "special_qualities": "Сумеречное зрение, нюх",
   "ability_scores": "Сил 10, Лвк 14, Вын 9, Инт 2, Мдр 12, Хар 8",
   "sections": [
     {
-      "ac": "+2 естественная броня",
       "name": "Анкилозавр",
-      "level": "7-й",
-      "url": "pfsrd://Bestiary/Monsters/Dinosaur/Ankylosaurus/Ankylosaurus/7th-Level Advancement",
-      "subtype": "advancement",
-      "attack": "Удар хвостом (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>)",
-      "source": "Bestiary",
-      "ability_scores": "Сил +8, Лвк -2, Вын +4",
+      "source": "Bestiary 1",
+      "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Ankylosaurus/Ankylosaurus",
       "type": "animal_companion",
-      "special_qualities": "stun.",
+      "subtype": "advancement",
+      "level": "7-й",
       "size": "Крупный",
-      "special_attacks": "Шок"
+      "ac": "+2 естественная броня",
+      "attack": "Удар хвостом (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>)",
+      "special_attacks": "Шок",
+      "ability_scores": "Сил +8, Лвк -2, Вын +4"
     }
-  ],
-  "special_qualities": "Сумеречное зрение, нюх",
-  "size": "Средний",
-  "engName": "Ankylosaurus",
-  "companion_category": "animalCompanion"
+  ]
 }

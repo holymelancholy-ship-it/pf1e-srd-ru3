@@ -1,31 +1,30 @@
 {
-  "ac": "+4 естественная броня",
   "name": "Тираннозавр",
-  "source": "Bestiary",
-  "url": "pfsrd://Bestiary/Monsters/Dinosaur/Tyrannosaurus/Tyrannosaurus",
-  "speed": "30 футов",
-  "subtype": "base",
-  "attack": "Укус (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
+  "engName": "Tyrannosaurus",
+  "source": "Bestiary 1",
+  "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Tyrannosaurus",
   "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "animalCompanion",
+  "size": "Средний",
+  "speed": "30 футов",
+  "ac": "+4 естественная броня",
+  "attack": "Укус (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
+  "special_qualities": "Сумеречное зрение, нюх",
   "ability_scores": "Сил 14, Лвк 16, Вын 10, Инт 2, Мдр 15, Хар 10",
   "sections": [
     {
-      "ac": "+3 естественная броня",
       "name": "Тираннозавр",
-      "level": "7-й",
-      "url": "pfsrd://Bestiary/Monsters/Dinosaur/Tyrannosaurus/Tyrannosaurus/7th-Level Advancement",
-      "subtype": "advancement",
-      "attack": "Укус (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>)",
-      "source": "Bestiary",
-      "ability_scores": "Сил +8, Лвк -2, Вын +4",
+      "source": "Bestiary 1",
+      "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Tyrannosaurus/Tyrannosaurus",
       "type": "animal_companion",
-      "special_qualities": "grab, powerful bite.",
+      "subtype": "advancement",
+      "level": "7-й",
       "size": "Крупный",
-      "special_attacks": "Захват, мощный укус"
+      "ac": "+3 естественная броня",
+      "attack": "Укус (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>)",
+      "special_attacks": "Захват, мощный укус",
+      "ability_scores": "Сил +8, Лвк -2, Вын +4"
     }
-  ],
-  "special_qualities": "Сумеречное зрение, нюх",
-  "size": "Средний",
-  "engName": "Tyrannosaurus",
-  "companion_category": "animalCompanion"
+  ]
 }

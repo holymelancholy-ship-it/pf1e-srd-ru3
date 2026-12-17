@@ -1,28 +1,28 @@
 {
   "name": "Электрический угорь",
-  "source": "Bestiary",
-  "url": "pfsrd://Bestiary/Monsters/Eel/Electric/Electric Eel",
-  "speed": "5 футов, плавание 30 футов",
-  "subtype": "base",
-  "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "engName": "Electric Eel",
+  "source": "Bestiary 1",
+  "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Electric Eel",
   "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "animalCompanion",
+  "size": "Небольшой",
+  "speed": "5 футов, плавание 30 футов",
+  "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "special_qualities": "Амфибия, сумеречное зрение, устойчивость к электричеству 5",
   "ability_scores": "Сил 12, Лвк 14, Вын 18, Инт 1, Мдр 10, Хар 6",
   "sections": [
     {
-      "ac": "+2 естественная броня",
       "name": "Электрический угорь",
-      "source": "Bestiary",
-      "url": "pfsrd://Bestiary/Monsters/Eel/Electric/Electric Eel/4th-Level Advancement",
-      "level": "4-й",
-      "subtype": "advancement",
-      "ability_scores": "Лвк +2, Вын +2",
+      "source": "Bestiary 1",
+      "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Electric Eel/Electric Eel",
       "type": "animal_companion",
+      "subtype": "advancement",
+      "level": "4-й",
+      "ac": "+2 естественная броня",
+      "special_attacks": "Урон электричеством (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
       "special_qualities": "Устойчивость к электричеству 10",
-      "special_attacks": "Урон электричеством (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)"
+      "ability_scores": "Лвк +2, Вын +2"
     }
-  ],
-  "special_qualities": "Амфибия, сумеречное зрение, устойчивость к электричеству 5",
-  "size": "Небольшой",
-  "engName": "Electric Eel",
-  "companion_category": "animalCompanion"
+  ]
 }

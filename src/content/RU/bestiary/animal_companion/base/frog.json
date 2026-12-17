@@ -1,29 +1,28 @@
 {
-  "ac": "+1 естественная броня",
   "name": "Лягушка",
-  "source": "Bestiary",
-  "url": "pfsrd://Bestiary/Monsters/Frog/Giant/Frog",
-  "speed": "30 футов, плавание 30 футов",
-  "subtype": "base",
-  "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "engName": "Frog",
+  "source": "Bestiary 1",
+  "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Frog",
   "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "animalCompanion",
+  "size": "Средний",
+  "speed": "30 футов, плавание 30 футов",
+  "ac": "+1 естественная броня",
+  "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "special_attacks": "Язык",
+  "special_qualities": "Сумеречное зрение, нюх, притягивание",
   "ability_scores": "Сил 15, Лвк 13, Вын 16, Инт 1, Мдр 9, Хар 6",
   "sections": [
     {
       "name": "Лягушка",
-      "source": "Bestiary",
-      "url": "pfsrd://Bestiary/Monsters/Frog/Giant/Frog/4th-Level Advancement",
-      "level": "4-й",
-      "subtype": "advancement",
-      "ability_scores": "Сил +2, Лвк +2",
+      "source": "Bestiary 1",
+      "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Frog/Frog",
       "type": "animal_companion",
-      "special_qualities": "swallow whole.",
-      "special_attacks": "Проглатывание"
+      "subtype": "advancement",
+      "level": "4-й",
+      "special_attacks": "Проглатывание",
+      "ability_scores": "Сил +2, Лвк +2"
     }
-  ],
-  "special_qualities": "Сумеречное зрение, нюх, притягивание",
-  "size": "Средний",
-  "engName": "Frog",
-  "special_attacks": "Язык",
-  "companion_category": "animalCompanion"
+  ]
 }

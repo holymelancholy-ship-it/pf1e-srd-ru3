@@ -1,28 +1,28 @@
 {
-  "ac": "+2 естественная броня",
   "name": "Гиена",
-  "source": "Bestiary",
-  "url": "pfsrd://Bestiary/Monsters/Hyena/Hyena/Hyena",
-  "speed": "50 футов",
-  "subtype": "base",
-  "attack": "Укус (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> и сбивание с ног)",
+  "engName": "Hyena",
+  "source": "Bestiary 1",
+  "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Hyena",
   "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "animalCompanion",
+  "size": "Небольшой",
+  "speed": "50 футов",
+  "ac": "+2 естественная броня",
+  "attack": "Укус (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> и сбивание с ног)",
+  "special_qualities": "Сумеречное зрение, нюх",
   "ability_scores": "Сил 10, Лвк 17, Вын 13, Инт 2, Мдр 13, Хар 6",
   "sections": [
     {
       "name": "Гиена",
-      "level": "4-й",
-      "url": "pfsrd://Bestiary/Monsters/Hyena/Hyena/Hyena/4th-Level Advancement",
-      "subtype": "advancement",
-      "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> и сбивание с ног)",
-      "source": "Bestiary",
-      "ability_scores": "Сил +4, Лвк -2, Вын +2",
+      "source": "Bestiary 1",
+      "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Hyena/Hyena",
       "type": "animal_companion",
-      "size": "Средний"
+      "subtype": "advancement",
+      "level": "4-й",
+      "size": "Средний",
+      "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> и сбивание с ног)",
+      "ability_scores": "Сил +4, Лвк -2, Вын +2"
     }
-  ],
-  "special_qualities": "Сумеречное зрение, нюх",
-  "size": "Небольшой",
-  "engName": "Hyena",
-  "companion_category": "animalCompanion"
+  ]
 }

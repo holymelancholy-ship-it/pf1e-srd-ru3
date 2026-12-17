@@ -1,0 +1,110 @@
+﻿---
+import { getCollection } from 'astro:content';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import {
+  detectClassOrCreatureBucket,
+  getBucketSlug,
+  parseEntryPath,
+} from '../../../../lib/entryBuckets.ts';
+
+export async function getStaticPaths() {
+  const all = await getCollection('class');
+  const seen = new Set<string>();
+  const paths = [];
+
+  for (const entry of all) {
+    if (detectClassOrCreatureBucket(entry) !== 'prestige') continue;
+    const { lang, book } = parseEntryPath(entry.id);
+    if (!lang || !book) continue;
+    const key = `${lang.toLowerCase()}/${book.toLowerCase()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({ params: { lang, book } });
+  }
+
+  return paths;
+}
+
+const { lang, book } = Astro.params;
+const all = await getCollection('class');
+const seen = new Set<string>();
+const items: { slug: string; data: Record<string, any> }[] = [];
+
+for (const entry of all) {
+  if (detectClassOrCreatureBucket(entry) !== 'prestige') continue;
+  const parsed = parseEntryPath(entry.id);
+  if (parsed.lang !== lang || parsed.book !== book) continue;
+  const slug = getBucketSlug(entry, 'prestige');
+  if (!slug || seen.has(slug.toLowerCase())) continue;
+  seen.add(slug.toLowerCase());
+  items.push({ slug, data: entry.data });
+}
+
+items.sort((a, b) =>
+  String(a.data.name_ru || a.data.name || a.slug).localeCompare(
+    String(b.data.name_ru || b.data.name || b.slug),
+    'ru'
+  )
+);
+---
+
+<Layout title={`Престиж-классы — ${book} (${lang})`}>
+  <div class="card">
+    <AppLink href={`/${lang}/${book}`}>← К книге {book.replace(/_/g, ' ')} ({lang})</AppLink>
+    <h1 style="margin: 0.5rem 0;">Престиж-классы: {book.replace(/_/g, ' ')} ({lang})</h1>
+    <p>Всего в разделе: <strong>{items.length}</strong></p>
+    <input
+      type="search"
+      id="prestige-search"
+      placeholder="Поиск по названию..."
+      style="width: 100%; max-width: 360px; padding: 0.55rem 0.8rem; border: 1px solid var(--border); border-radius: 4px;"
+    />
+  </div>
+
+  <div class="card" style="padding: 0;">
+    <table style="margin: 0;">
+      <thead>
+        <tr>
+          <th>Название</th>
+          <th>КЗ</th>
+        </tr>
+      </thead>
+      <tbody id="prestige-tbody">
+        {items.map(({ slug, data: d }) => {
+          const ruTitle = d.name_ru || d.name || slug;
+          const engTitle = d.engName || d.name || slug;
+          return (
+            <tr data-search={`${ruTitle} ${engTitle}`.toLowerCase()}>
+              <td>
+                <AppLink
+                  href={`/${lang}/${book}/prestige/${slug}`}
+                  style="font-weight: 600; color: var(--accent);"
+                >
+                  {ruTitle}
+                </AppLink>
+                {ruTitle !== engTitle && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                )}
+              </td>
+              <td>{d.hit_die || '—'}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    const input = document.getElementById('prestige-search') as HTMLInputElement;
+    const rows = document.querySelectorAll('#prestige-tbody tr');
+    input?.addEventListener('input', () => {
+      const q = (input.value || '').trim().toLowerCase();
+      rows.forEach((r) => {
+        (r as HTMLElement).style.display = (r.getAttribute('data-search') || '').includes(q)
+          ? ''
+          : 'none';
+      });
+    });
+  </script>
+</Layout>

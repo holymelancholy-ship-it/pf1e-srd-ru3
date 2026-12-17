@@ -1,0 +1,168 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+
+export async function getStaticPaths() {
+  const items = await getCollection('creature');
+  const seen = new Set<string>();
+  const paths = [];
+
+  for (const item of items) {
+    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
+    const idx = parts.findIndex((p) => p.toLowerCase() === 'creature');
+    if (idx < 2) continue;
+
+    const lang = parts[0];
+    const book = parts[1];
+    if (!lang || !book) continue;
+
+    const key = `${lang.toLowerCase()}/${book.toLowerCase()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+
+    paths.push({ params: { lang, book } });
+  }
+
+  return paths;
+}
+
+const { lang, book } = Astro.params;
+
+const GROUP_LABELS: Record<string, string> = {
+  base: 'Бестиарий',
+  npc: 'Персонажи ведущего (NPC)',
+  mythic: 'Мифические',
+  familiar: 'Фамильяры',
+};
+
+const detectGroup = (slug: string, d: Record<string, any>) => {
+  const first = slug.split('/')[0]?.toLowerCase() || '';
+  const sub = String(d.subtype || '').toLowerCase();
+  if (first === 'npc' || sub === 'npc') return 'npc';
+  if (first === 'mythic' || sub === 'mythic') return 'mythic';
+  if (first === 'familiar' || sub === 'familiar') return 'familiar';
+  return 'base';
+};
+
+const rawItems = await getCollection('creature');
+const seenSlugs = new Set<string>();
+const uniqueItems: { slug: string; group: string; data: Record<string, any> }[] = [];
+
+for (const item of rawItems) {
+  const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
+  const idx = parts.findIndex((p) => p.toLowerCase() === 'creature');
+  if (idx < 2) continue;
+  if (parts[0] !== lang || parts[1] !== book) continue;
+
+  const slug = parts.slice(idx + 1).join('/');
+  if (!slug || seenSlugs.has(slug.toLowerCase())) continue;
+
+  seenSlugs.add(slug.toLowerCase());
+  uniqueItems.push({
+    slug,
+    group: detectGroup(slug, item.data as Record<string, any>),
+    data: item.data as Record<string, any>,
+  });
+}
+
+uniqueItems.sort((a, b) => {
+  const nameA = String(a.data.name_ru || a.data.name || a.slug);
+  const nameB = String(b.data.name_ru || b.data.name || b.slug);
+  return nameA.localeCompare(nameB, 'ru');
+});
+
+const presentGroups = Array.from(new Set(uniqueItems.map((i) => i.group)));
+---
+
+<Layout title={`Существа — ${book} (${lang})`}>
+  <div class="card">
+    <AppLink href={`/${lang}/${book}`}>← К книге {book.replace(/_/g, ' ')} ({lang})</AppLink>
+    <h1 style="margin: 0.5rem 0;">Существа: {book.replace(/_/g, ' ')} ({lang})</h1>
+    <p>Всего в разделе: <strong>{uniqueItems.length}</strong></p>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.75rem;">
+      <input
+        type="search"
+        id="cr-search"
+        placeholder="Поиск по названию, типу или ОУ..."
+        style="flex: 1; min-width: 240px; padding: 0.6rem 0.8rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 4px;"
+      />
+      {presentGroups.length > 1 && (
+        <select
+          id="cr-group-filter"
+          style="padding: 0.6rem 0.8rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 4px; background: #fff;"
+        >
+          <option value="">Все разделы</option>
+          {presentGroups.map((g) => (
+            <option value={g}>{GROUP_LABELS[g] || g}</option>
+          ))}
+        </select>
+      )}
+    </div>
+  </div>
+
+  <div class="card" style="padding: 0;">
+    <table style="margin: 0;">
+      <thead>
+        <tr>
+          <th>Название</th>
+          <th>ОУ</th>
+          <th>Тип</th>
+          <th>Раздел</th>
+        </tr>
+      </thead>
+      <tbody id="cr-tbody">
+        {uniqueItems.map(({ slug, group, data: d }) => {
+          const ruTitle = d.name_ru || d.name || slug;
+          const engTitle = d.engName || d.name || slug;
+          const cr = d.cr ?? '—';
+          const cType = d.creature_type_ru || d.creature_type || '—';
+
+          return (
+            <tr
+              data-search={`${ruTitle} ${engTitle} ${cr} ${cType}`.toLowerCase()}
+              data-group={group}
+            >
+              <td>
+                <AppLink
+                  href={`/${lang}/${book}/creature/${slug}`}
+                  style="font-weight: 600; color: var(--accent);"
+                >
+                  {ruTitle}
+                </AppLink>
+                {ruTitle !== engTitle && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                )}
+              </td>
+              <td>{cr}</td>
+              <td>{cType}</td>
+              <td>{GROUP_LABELS[group] || group}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    const input = document.getElementById('cr-search') as HTMLInputElement;
+    const groupSelect = document.getElementById('cr-group-filter') as HTMLSelectElement;
+    const rows = document.querySelectorAll('#cr-tbody tr');
+
+    function filterRows() {
+      const q = (input?.value || '').trim().toLowerCase();
+      const grp = groupSelect?.value || '';
+
+      rows.forEach((row) => {
+        const text = row.getAttribute('data-search') || '';
+        const rowGrp = row.getAttribute('data-group') || '';
+        const ok = text.includes(q) && (!grp || rowGrp === grp);
+        (row as HTMLElement).style.display = ok ? '' : 'none';
+      });
+    }
+
+    input?.addEventListener('input', filterRows);
+    groupSelect?.addEventListener('change', filterRows);
+  </script>
+</Layout>

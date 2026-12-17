@@ -1,0 +1,134 @@
+﻿---
+import { getCollection } from 'astro:content';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import PsrdSections from '../../../../components/PsrdSections.astro';
+import {
+  detectClassOrCreatureBucket,
+  getBucketSlug,
+  parseEntryPath,
+} from '../../../../lib/entryBuckets.ts';
+
+export async function getStaticPaths() {
+  const combined = [...(await getCollection('class')), ...(await getCollection('creature'))];
+  const seen = new Set<string>();
+  const paths = [];
+
+  for (const item of combined) {
+    if (detectClassOrCreatureBucket(item) !== 'npc') continue;
+    const { lang, book } = parseEntryPath(item.id);
+    const slug = getBucketSlug(item, 'npc');
+    if (!lang || !book || !slug) continue;
+    const key = `${lang.toLowerCase()}/${book.toLowerCase()}/${slug.toLowerCase()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({ params: { lang, book, slug }, props: { item } });
+  }
+
+  return paths;
+}
+
+const { lang, book, slug } = Astro.params;
+const { item } = Astro.props;
+
+const combined = [...(await getCollection('class')), ...(await getCollection('creature'))];
+const findPeer = (targetLang: string) =>
+  combined.find((entry) => {
+    if (detectClassOrCreatureBucket(entry) !== 'npc') return false;
+    const parsed = parseEntryPath(entry.id);
+    return (
+      parsed.lang.toUpperCase() === targetLang &&
+      parsed.book.toLowerCase() === book?.toLowerCase() &&
+      getBucketSlug(entry, 'npc').toLowerCase() === slug?.toLowerCase()
+    );
+  });
+
+const ruPeer = lang?.toUpperCase() === 'RU' ? item : findPeer('RU');
+const engPeer = lang?.toUpperCase() === 'ENG' ? item : findPeer('ENG');
+const ruData: Record<string, any> = ruPeer?.data || item.data;
+const engData: Record<string, any> = engPeer?.data || item.data;
+
+const ruTitle = ruData.name_ru || ruData.name || slug;
+const engTitle = engData.name || ruData.engName || ruData.name || slug;
+const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
+---
+
+<Layout title={`${ruTitle} (${engTitle})`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/npc`}>
+      Персонажи ведущего ({book.replace(/_/g, ' ')})
+    </AppLink>
+  </div>
+
+  <article class="card npc-card" data-view={initialMode}>
+    <header class="npc-header">
+      <div>
+        <h1 style="margin: 0; color: var(--accent);">{ruTitle}</h1>
+        {engTitle && engTitle !== ruTitle && (
+          <div style="color: var(--muted); font-style: italic;">{engTitle}</div>
+        )}
+      </div>
+      <div class="lang-switcher">
+        <button type="button" data-mode="ru" class={initialMode === 'ru' ? 'active' : ''}>RU</button>
+        <button type="button" data-mode="eng" class={initialMode === 'eng' ? 'active' : ''}>ENG</button>
+        <button type="button" data-mode="both">RU + ENG</button>
+      </div>
+    </header>
+
+    <div class="bilingual-grid">
+      <div class="col-ru">
+        {(ruData.description_ru || ruData.description) && (
+          <div style="font-style: italic; margin-bottom: 0.75rem;" set:html={ruData.description_ru || ruData.description} />
+        )}
+        {(ruData.body_ru || ruData.body) && <div set:html={ruData.body_ru || ruData.body} />}
+        {Array.isArray(ruData.sections) && <PsrdSections sections={ruData.sections} />}
+      </div>
+      <div class="col-eng">
+        {engData.description && (
+          <div style="font-style: italic; margin-bottom: 0.75rem;" set:html={engData.description} />
+        )}
+        {engData.body && <div set:html={engData.body} />}
+        {Array.isArray(engData.sections) && (
+          <PsrdSections
+            sections={engData.sections.map((s: any) => ({
+              ...s,
+              name_ru: '',
+              text_ru: '',
+              body_ru: '',
+              description_ru: '',
+            }))}
+          />
+        )}
+      </div>
+    </div>
+  </article>
+
+  <style>
+    .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
+    .breadcrumbs a { color: var(--accent); text-decoration: none; }
+    .npc-header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
+      gap: 1rem; padding-bottom: 1rem; margin-bottom: 1.25rem; border-bottom: 2px solid var(--accent);
+    }
+    .lang-switcher { display: inline-flex; border: 1px solid var(--accent); border-radius: 4px; overflow: hidden; }
+    .lang-switcher button { background: transparent; color: var(--accent); border: none; padding: 0.45rem 0.9rem; font-weight: 600; cursor: pointer; }
+    .lang-switcher button.active { background: var(--accent); color: #fff; }
+    .npc-card[data-view="ru"] .col-eng,
+    .npc-card[data-view="eng"] .col-ru { display: none; }
+    .npc-card[data-view="both"] .bilingual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+  </style>
+
+  <script>
+    const card = document.querySelector('.npc-card');
+    const buttons = document.querySelectorAll('.lang-switcher button');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        card?.setAttribute('data-view', btn.getAttribute('data-mode') || 'ru');
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+</Layout>

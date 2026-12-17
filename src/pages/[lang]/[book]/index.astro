@@ -2,9 +2,12 @@
 import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import {
+  detectClassOrCreatureBucket,
+  parseEntryPath,
+} from '../../../lib/entryBuckets.ts';
 
-const SECTIONS = [
-  { key: 'class', label: 'Классы', pillClass: 'pill-class' },
+const DIRECT_SECTIONS = [
   { key: 'spell', label: 'Заклинания', pillClass: 'pill-spell' },
   { key: 'feat', label: 'Черты', pillClass: 'pill-feat' },
   { key: 'affliction', label: 'Недуги', pillClass: 'pill-aff' },
@@ -15,8 +18,9 @@ const SECTIONS = [
 ] as const;
 
 export async function getStaticPaths() {
-  const sectionKeys = [
+  const allKeys = [
     'class',
+    'creature',
     'spell',
     'feat',
     'affliction',
@@ -27,12 +31,10 @@ export async function getStaticPaths() {
   ] as const;
   const pairs = new Map<string, { lang: string; book: string }>();
 
-  for (const key of sectionKeys) {
+  for (const key of allKeys) {
     const entries = await getCollection(key);
     for (const entry of entries) {
-      const parts = entry.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-      const lang = parts[0];
-      const book = parts[1];
+      const { lang, book } = parseEntryPath(entry.id);
       if (!lang || !book) continue;
       pairs.set(`${lang.toLowerCase()}/${book.toLowerCase()}`, { lang, book });
     }
@@ -44,24 +46,42 @@ export async function getStaticPaths() {
 }
 
 const { lang, book } = Astro.params;
+const matchesBook = (id: string) => {
+  const parsed = parseEntryPath(id);
+  return (
+    parsed.lang.toLowerCase() === lang?.toLowerCase() &&
+    parsed.book.toLowerCase() === book?.toLowerCase()
+  );
+};
 
-const counts = await Promise.all(
-  SECTIONS.map(async (sec) => {
-    const entries = await getCollection(sec.key, ({ id }) => {
-      const parts = id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-      return (
-        parts[0]?.toLowerCase() === lang?.toLowerCase() &&
-        parts[1]?.toLowerCase() === book?.toLowerCase()
-      );
-    });
+const bucketCounts = { class: 0, prestige: 0, creature: 0, npc: 0 };
+const rawClassAndCreature = [
+  ...(await getCollection('class', ({ id }) => matchesBook(id))),
+  ...(await getCollection('creature', ({ id }) => matchesBook(id))),
+];
+
+for (const entry of rawClassAndCreature) {
+  const bucket = detectClassOrCreatureBucket(entry);
+  if (bucket) bucketCounts[bucket]++;
+}
+
+const directCounts = await Promise.all(
+  DIRECT_SECTIONS.map(async (sec) => {
+    const entries = await getCollection(sec.key, ({ id }) => matchesBook(id));
     return { ...sec, count: entries.length };
   })
 );
 
-const availableSections = counts.filter((item) => item.count > 0);
+const availableSections = [
+  { key: 'class', label: 'Классы', pillClass: 'pill-class', count: bucketCounts.class },
+  { key: 'prestige', label: 'Престиж-классы', pillClass: 'pill-prestige', count: bucketCounts.prestige },
+  ...directCounts,
+  { key: 'creature', label: 'Существа', pillClass: 'pill-creature', count: bucketCounts.creature },
+  { key: 'npc', label: 'Персонажи ведущего', pillClass: 'pill-npc', count: bucketCounts.npc },
+].filter((item) => item.count > 0);
+
 const bookTitle = (book || '').replace(/_/g, ' ');
 ---
-
 <Layout title={`${bookTitle} (${lang})`}>
   <div class="breadcrumbs">
     <AppLink href="/">Главная</AppLink> /
@@ -86,21 +106,9 @@ const bookTitle = (book || '').replace(/_/g, ' ');
   </div>
 
   <style>
-    .breadcrumbs {
-      margin-bottom: 1rem;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-    .breadcrumbs a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    .book-heading {
-      margin: 0;
-      font-size: 1.75rem;
-      color: var(--accent);
-      text-transform: capitalize;
-    }
+    .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
+    .breadcrumbs a { color: var(--accent); text-decoration: none; }
+    .book-heading { margin: 0; font-size: 1.75rem; color: var(--accent); text-transform: capitalize; }
     .section-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
@@ -116,49 +124,17 @@ const bookTitle = (book || '').replace(/_/g, ' ');
       border: 1px solid transparent;
       font-weight: 600;
     }
-    .sec-count {
-      font-size: 1.1rem;
-      font-weight: 700;
-    }
-    .section-grid :global(.pill-class) {
-      background: #e9f3e8;
-      border-color: #c5dec5;
-      color: #1c5c1c;
-    }
-    .section-grid :global(.pill-spell) {
-      background: #f5eaea;
-      border-color: #e0c3c3;
-      color: var(--accent);
-    }
-    .section-grid :global(.pill-feat) {
-      background: #e8eef3;
-      border-color: #c2d1de;
-      color: #1c497a;
-    }
-    .section-grid :global(.pill-aff) {
-      background: #f3ece8;
-      border-color: #dec9c2;
-      color: #6b2d14;
-    }
-    .section-grid :global(.pill-ac) {
-      background: #eef3e6;
-      border-color: #c8d8b4;
-      color: #355914;
-    }
-    .section-grid :global(.pill-trait) {
-      background: #efe8f3;
-      border-color: #d2c0de;
-      color: #4f266e;
-    }
-    .section-grid :global(.pill-rt) {
-      background: #e6f2f1;
-      border-color: #b7dad6;
-      color: #185752;
-    }
-    .section-grid :global(.pill-skill) {
-      background: #f5f0dc;
-      border-color: #dfd2a4;
-      color: #6b5308;
-    }
+    .sec-count { font-size: 1.1rem; font-weight: 700; }
+    .section-grid :global(.pill-class) { background: #e9f3e8; border-color: #c5dec5; color: #1c5c1c; }
+    .section-grid :global(.pill-prestige) { background: #f4eef7; border-color: #d6c3e0; color: #5b2b73; }
+    .section-grid :global(.pill-spell) { background: #f5eaea; border-color: #e0c3c3; color: var(--accent); }
+    .section-grid :global(.pill-feat) { background: #e8eef3; border-color: #c2d1de; color: #1c497a; }
+    .section-grid :global(.pill-aff) { background: #f3ece8; border-color: #dec9c2; color: #6b2d14; }
+    .section-grid :global(.pill-ac) { background: #eef3e6; border-color: #c8d8b4; color: #355914; }
+    .section-grid :global(.pill-trait) { background: #efe8f3; border-color: #d2c0de; color: #4f266e; }
+    .section-grid :global(.pill-rt) { background: #e6f2f1; border-color: #b7dad6; color: #185752; }
+    .section-grid :global(.pill-skill) { background: #f5f0dc; border-color: #dfd2a4; color: #6b5308; }
+    .section-grid :global(.pill-creature) { background: #f6e7e4; border-color: #dfb9b1; color: #7d2415; }
+    .section-grid :global(.pill-npc) { background: #e9edf5; border-color: #c0cbe0; color: #263f70; }
   </style>
 </Layout>

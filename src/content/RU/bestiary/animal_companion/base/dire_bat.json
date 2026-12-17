@@ -1,29 +1,28 @@
 {
-  "ac": "+0 natural armor",
   "name": "Свирепая летучая мышь",
-  "source": "Bestiary",
-  "url": "pfsrd://Bestiary/Monsters/Bat/Dire/Dire Bat",
-  "speed": "20 футов, полёт 40 футов (хорошая маневренность)",
-  "subtype": "base",
-  "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "engName": "Dire Bat",
+  "source": "Bestiary 1",
+  "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Dire Bat",
   "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "animalCompanion",
+  "size": "Средний",
+  "speed": "20 футов, полёт 40 футов (хорошая маневренность)",
+  "attack": "Укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "special_qualities": "Слепое чутьё 40 футов",
   "ability_scores": "Сил 9, Лвк 17, Вын 9, Инт 2, Мдр 14, Хар 6",
   "sections": [
     {
-      "ac": "+3 естественная броня",
       "name": "Свирепая летучая мышь",
-      "level": "7-й",
-      "url": "pfsrd://Bestiary/Monsters/Bat/Dire/Dire Bat/7th-Level Advancement",
-      "subtype": "advancement",
-      "attack": "Укус (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
-      "source": "Bestiary",
-      "ability_scores": "Сил +8, Лвк -2, Вын +4",
+      "source": "Bestiary 1",
+      "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Dire Bat/Dire Bat",
       "type": "animal_companion",
-      "size": "Крупный"
+      "subtype": "advancement",
+      "level": "7-й",
+      "size": "Крупный",
+      "ac": "+3 естественная броня",
+      "attack": "Укус (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
+      "ability_scores": "Сил +8, Лвк -2, Вын +4"
     }
-  ],
-  "special_qualities": "Слепое чутьё 40 футов",
-  "size": "Средний",
-  "engName": "Dire Bat",
-  "companion_category": "animalCompanion"
+  ]
 }

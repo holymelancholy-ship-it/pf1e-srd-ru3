@@ -1,29 +1,28 @@
 {
-  "ac": "+0 natural armor",
   "name": "Птеранодон (динозавр)",
-  "source": "Bestiary",
-  "url": "pfsrd://Bestiary/Monsters/Dinosaur/Pteranodon/Pteranodon",
-  "speed": "10 футов, полёт 50 футов (скверная маневренность)",
-  "subtype": "base",
-  "attack": "Укус (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
+  "engName": "Pteranodon",
+  "source": "Bestiary 1",
+  "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Pteranodon",
   "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "animalCompanion",
+  "size": "Средний",
+  "speed": "10 футов, полёт 50 футов (скверная маневренность)",
+  "attack": "Укус (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
+  "special_qualities": "Сумеречное зрение, нюх",
   "ability_scores": "Сил 8, Лвк 21, Вын 10, Инт 2, Мдр 14, Хар 12",
   "sections": [
     {
-      "ac": "+2 естественная броня",
       "name": "Птеранодон (динозавр)",
-      "level": "7-й",
-      "url": "pfsrd://Bestiary/Monsters/Dinosaur/Pteranodon/Pteranodon/7th-Level Advancement",
-      "subtype": "advancement",
-      "attack": "Укус (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>)",
-      "source": "Bestiary",
-      "ability_scores": "Сил +8, Лвк -2, Вын +4",
+      "source": "Bestiary 1",
+      "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Pteranodon/Pteranodon",
       "type": "animal_companion",
-      "size": "Крупный"
+      "subtype": "advancement",
+      "level": "7-й",
+      "size": "Крупный",
+      "ac": "+2 естественная броня",
+      "attack": "Укус (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>)",
+      "ability_scores": "Сил +8, Лвк -2, Вын +4"
     }
-  ],
-  "special_qualities": "Сумеречное зрение, нюх",
-  "size": "Средний",
-  "engName": "Pteranodon",
-  "companion_category": "animalCompanion"
+  ]
 }

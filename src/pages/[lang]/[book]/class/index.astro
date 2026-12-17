@@ -1,14 +1,19 @@
----
+﻿---
 import { getCollection } from 'astro:content';
-import Layout from '@layouts/Layout.astro'
+import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import {
+  detectClassOrCreatureBucket,
+  parseEntryPath,
+} from '../../../../lib/entryBuckets.ts';
 
 export async function getStaticPaths() {
   const classes = await getCollection('class');
   const pairs = new Set<string>();
 
   for (const entry of classes) {
-    const [lang, book] = entry.id.split('/');
+    if (detectClassOrCreatureBucket(entry) !== 'class') continue;
+    const { lang, book } = parseEntryPath(entry.id);
     if (lang && book) pairs.add(`${lang}/${book}`);
   }
 
@@ -20,9 +25,11 @@ export async function getStaticPaths() {
 
 const { lang, book } = Astro.params;
 
-const classes = await getCollection('class', ({ id }) =>
-  id.startsWith(`${lang}/${book}/class/`)
-);
+const classes = await getCollection('class', (entry) => {
+  if (detectClassOrCreatureBucket(entry) !== 'class') return false;
+  const parsed = parseEntryPath(entry.id);
+  return parsed.lang === lang && parsed.book === book;
+});
 
 const sortedClasses = classes.sort((a, b) => {
   const nameA = (a.data.name_ru || a.data.name || '').toString();
@@ -35,8 +42,6 @@ const SUBTYPE_LABELS: Record<string, string> = {
   base: 'Базовые классы',
   hybrid: 'Гибридные классы',
   unchained: 'Освобождённые классы',
-  prestige: 'Престиж-классы',
-  npc: 'Классы персонажей ведущего (NPC)',
 };
 ---
 
@@ -66,7 +71,7 @@ const SUBTYPE_LABELS: Record<string, string> = {
       </thead>
       <tbody id="classes-tbody">
         {sortedClasses.map((cls) => {
-          const slug = cls.id.replace(`${lang}/${book}/class/`, '');
+          const slug = parseEntryPath(cls.id).tail.join('/');
           const ruTitle = cls.data.name_ru || cls.data.name;
           const engTitle = cls.data.engName || cls.data.name;
           const rawSubtype = (cls.data.subtype || slug.split('/')[0] || '').toLowerCase();

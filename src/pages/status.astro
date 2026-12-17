@@ -1,31 +1,49 @@
----
+﻿---
 import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import {
+  detectClassOrCreatureBucket,
+  getBucketSlug,
+  parseEntryPath,
+  type BucketKey,
+} from '../lib/entryBuckets.ts';
 
-const CATEGORIES = [
+type AuditCategory =
+  | BucketKey
+  | 'spell'
+  | 'feat'
+  | 'affliction'
+  | 'animal_companion'
+  | 'trait'
+  | 'racial_trait'
+  | 'skill';
+
+const CATEGORIES: { key: AuditCategory; label: string }[] = [
   { key: 'class', label: 'Классы' },
+  { key: 'prestige', label: 'Престиж-классы' },
   { key: 'spell', label: 'Заклинания' },
   { key: 'feat', label: 'Черты' },
   { key: 'affliction', label: 'Недуги' },
   { key: 'animal_companion', label: 'Верные звери' },
   { key: 'trait', label: 'Штрихи' },
   { key: 'racial_trait', label: 'Особенности народов' },
-] as const;
+  { key: 'skill', label: 'Навыки' },
+  { key: 'creature', label: 'Существа' },
+  { key: 'npc', label: 'Персонажи ведущего' },
+];
 
 type FileStatus = 'translated' | 'untranslated' | 'missing_ru' | 'missing_eng';
 
 interface AuditRow {
   book: string;
-  category: string;
+  category: AuditCategory;
   categoryLabel: string;
   slug: string;
   title: string;
   status: FileStatus;
   link: string;
 }
-
-const rows: AuditRow[] = [];
 
 const getComparableSignature = (data: Record<string, any>) => {
   const {
@@ -36,80 +54,98 @@ const getComparableSignature = (data: Record<string, any>) => {
     trait_type,
     trait_parent_type,
     is_base,
+    attribute_ru,
     ...rest
   } = data;
   return JSON.stringify(rest);
 };
 
+const grouped = new Map<AuditCategory, any[]>();
+for (const cat of CATEGORIES) grouped.set(cat.key, []);
+
+for (const entry of [...(await getCollection('class')), ...(await getCollection('creature'))]) {
+  const bucket = detectClassOrCreatureBucket(entry);
+  if (bucket) grouped.get(bucket)!.push(entry);
+}
+
+for (const directKey of [
+  'spell',
+  'feat',
+  'affliction',
+  'animal_companion',
+  'trait',
+  'racial_trait',
+  'skill',
+] as const) {
+  grouped.set(directKey, await getCollection(directKey));
+}
+const rows: AuditRow[] = [];
 
 for (const cat of CATEGORIES) {
-  const entries = await getCollection(cat.key);
+  const entries = grouped.get(cat.key) || [];
   const ruMap = new Map<string, any>();
   const engMap = new Map<string, any>();
 
   for (const entry of entries) {
-    const parts = entry.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const lang = parts[0]?.toUpperCase();
-    if (!lang || parts.length < 4) continue;
+    const parsed = parseEntryPath(entry.id);
+    const lang = parsed.lang.toUpperCase();
+    if (!lang || !parsed.book || parsed.tail.length === 0) continue;
 
-    const book = parts[1];
-    const matchKey =
-      cat.key === 'animal_companion' ||
+    const slug =
       cat.key === 'class' ||
-      cat.key === 'trait' ||
-      cat.key === 'racial_trait'
-        ? `${book.toLowerCase()}/${parts[parts.length - 1].toLowerCase()}`
-        : parts.slice(1).join('/').toLowerCase();
+      cat.key === 'prestige' ||
+      cat.key === 'creature' ||
+      cat.key === 'npc'
+        ? getBucketSlug(entry, cat.key)
+        : cat.key === 'animal_companion'
+          ? parsed.tail[parsed.tail.length - 1]
+          : parsed.tail.join('/');
 
-
-    if (lang === 'RU' && !ruMap.has(matchKey)) ruMap.set(matchKey, entry);
-    if (lang === 'ENG' && !engMap.has(matchKey)) engMap.set(matchKey, entry);
+    const matchKey = `${parsed.book.toLowerCase()}/${slug.toLowerCase()}`;
+    if (lang === 'RU' && !ruMap.has(matchKey)) ruMap.set(matchKey, { entry, slug, book: parsed.book });
+    if (lang === 'ENG' && !engMap.has(matchKey)) engMap.set(matchKey, { entry, slug, book: parsed.book });
   }
 
   const allKeys = new Set([...ruMap.keys(), ...engMap.keys()]);
 
   for (const matchKey of allKeys) {
-    const ruEntry = ruMap.get(matchKey);
-    const engEntry = engMap.get(matchKey);
-    const sample = ruEntry || engEntry;
-    const parts = sample.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-
-    const book = parts[1];
-    const slug =
-      cat.key === 'animal_companion'
-        ? parts[parts.length - 1]
-        : parts.slice(3).join('/');
+    const ruItem = ruMap.get(matchKey);
+    const engItem = engMap.get(matchKey);
+    const sample = ruItem || engItem;
 
     let status: FileStatus = 'translated';
     let title = '';
-    let link = `/RU/${book}/${cat.key}/${slug}`;
+    let link = `/RU/${sample.book}/${cat.key}/${sample.slug}`;
 
-    if (ruEntry && !engEntry) {
+    if (ruItem && !engItem) {
       status = 'missing_eng';
-      title = ruEntry.data.name_ru || ruEntry.data.name || slug;
-    } else if (!ruEntry && engEntry) {
+      title = ruItem.entry.data.name_ru || ruItem.entry.data.name || sample.slug;
+    } else if (!ruItem && engItem) {
       status = 'missing_ru';
-      title = engEntry.data.name || slug;
-      link = `/ENG/${book}/${cat.key}/${slug}`;
-    } else if (ruEntry && engEntry) {
-      title = ruEntry.data.name_ru || ruEntry.data.name || engEntry.data.name || slug;
-      const ruSig = getComparableSignature(ruEntry.data);
-      const engSig = getComparableSignature(engEntry.data);
+      title = engItem.entry.data.name || sample.slug;
+      link = `/ENG/${sample.book}/${cat.key}/${sample.slug}`;
+    } else if (ruItem && engItem) {
+      title =
+        ruItem.entry.data.name_ru ||
+        ruItem.entry.data.name ||
+        engItem.entry.data.name ||
+        sample.slug;
+      const ruSig = getComparableSignature(ruItem.entry.data);
+      const engSig = getComparableSignature(engItem.entry.data);
       status = ruSig === engSig ? 'untranslated' : 'translated';
     }
 
     rows.push({
-      book,
+      book: sample.book,
       category: cat.key,
       categoryLabel: cat.label,
-      slug,
+      slug: sample.slug,
       title,
       status,
       link,
     });
   }
 }
-
 
 const STATUS_ORDER: Record<FileStatus, number> = {
   untranslated: 1,
@@ -139,7 +175,6 @@ const categoryCounts = Object.fromEntries(
 
 const uniqueBooks = Array.from(new Set(rows.map((r) => r.book))).sort();
 ---
-
 <Layout title="Статус переводов">
   <div class="card">
     <h1 style="margin: 0 0 0.75rem;">Контроль переводов и синхронизации (RU / ENG)</h1>
@@ -228,6 +263,7 @@ const uniqueBooks = Array.from(new Set(rows.map((r) => r.book))).sort();
       </tbody>
     </table>
   </div>
+
   <style>
     .summary-grid {
       display: grid;
@@ -242,25 +278,13 @@ const uniqueBooks = Array.from(new Set(rows.map((r) => r.book))).sort();
       display: flex;
       flex-direction: column;
     }
-    .stat-num {
-      font-size: 1.6rem;
-      font-weight: 700;
-      line-height: 1.2;
-    }
-    .stat-label {
-      font-size: 0.85rem;
-      margin-top: 0.2rem;
-    }
+    .stat-num { font-size: 1.6rem; font-weight: 700; line-height: 1.2; }
+    .stat-label { font-size: 0.85rem; margin-top: 0.2rem; }
     .stat-ok { background: #e9f3e8; border-color: #c5dec5; color: #1c5c1c; }
     .stat-warn { background: #fdf6e7; border-color: #ebd6a7; color: #8a5a00; }
     .stat-err { background: #f8e8e8; border-color: #e3bcbc; color: #8a1c1c; }
     .stat-info { background: #e8eef3; border-color: #c2d1de; color: #1c497a; }
-
-    .filters-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-    }
+    .filters-row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
     .filters-row input,
     .filters-row select {
       padding: 0.5rem 0.75rem;
@@ -269,10 +293,7 @@ const uniqueBooks = Array.from(new Set(rows.map((r) => r.book))).sort();
       border-radius: 4px;
       background: #fff;
     }
-    .filters-row input {
-      flex: 1;
-      min-width: 200px;
-    }
+    .filters-row input { flex: 1; min-width: 200px; }
     .badge {
       display: inline-block;
       font-size: 0.78rem;

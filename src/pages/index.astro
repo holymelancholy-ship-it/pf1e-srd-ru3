@@ -1,11 +1,16 @@
----
+﻿---
 import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import {
+  detectClassOrCreatureBucket,
+  parseEntryPath,
+} from '../lib/entryBuckets.ts';
 
 const spells = await getCollection('spell');
 const feats = await getCollection('feat');
-const classes = await getCollection('class');
+const rawClasses = await getCollection('class');
+const rawCreatures = await getCollection('creature');
 const afflictions = await getCollection('affliction');
 const animalCompanions = await getCollection('animal_companion');
 const traits = await getCollection('trait');
@@ -15,14 +20,17 @@ const skills = await getCollection('skill');
 type BookCounts = {
   lang: string;
   book: string;
+  classes: number;
+  prestige: number;
   spells: number;
   feats: number;
-  classes: number;
   afflictions: number;
   animalCompanions: number;
   traits: number;
   racialTraits: number;
   skills: number;
+  creatures: number;
+  npc: number;
 };
 
 const booksMap = new Map<string, BookCounts>();
@@ -33,33 +41,61 @@ const ensureBook = (lang: string, book: string) => {
     booksMap.set(key, {
       lang,
       book,
+      classes: 0,
+      prestige: 0,
       spells: 0,
       feats: 0,
-      classes: 0,
       afflictions: 0,
       animalCompanions: 0,
       traits: 0,
       racialTraits: 0,
       skills: 0,
+      creatures: 0,
+      npc: 0,
     });
   }
   return booksMap.get(key)!;
 };
+
+const totals = {
+  classes: 0,
+  prestige: 0,
+  creatures: 0,
+  npc: 0,
+};
+
+for (const entry of [...rawClasses, ...rawCreatures]) {
+  const bucket = detectClassOrCreatureBucket(entry);
+  const { lang, book } = parseEntryPath(entry.id);
+  if (!bucket || !lang || !book) continue;
+  const row = ensureBook(lang, book);
+  if (bucket === 'class') {
+    row.classes++;
+    totals.classes++;
+  } else if (bucket === 'prestige') {
+    row.prestige++;
+    totals.prestige++;
+  } else if (bucket === 'creature') {
+    row.creatures++;
+    totals.creatures++;
+  } else if (bucket === 'npc') {
+    row.npc++;
+    totals.npc++;
+  }
+}
 
 const addEntries = (
   entries: { id: string }[],
   field: Exclude<keyof BookCounts, 'lang' | 'book'>
 ) => {
   for (const entry of entries) {
-    const parts = entry.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const [lang, book] = parts;
+    const { lang, book } = parseEntryPath(entry.id);
     if (lang && book) ensureBook(lang, book)[field]++;
   }
 };
 
 addEntries(spells, 'spells');
 addEntries(feats, 'feats');
-addEntries(classes, 'classes');
 addEntries(afflictions, 'afflictions');
 addEntries(animalCompanions, 'animalCompanions');
 addEntries(traits, 'traits');
@@ -68,13 +104,12 @@ addEntries(skills, 'skills');
 
 const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(b.book));
 ---
-
 <Layout title="Главная">
   <div class="card compact-header">
     <div>
       <h1 style="margin: 0 0 0.25rem; font-size: 1.5rem;">Справочник Pathfinder 1e</h1>
       <p style="margin: 0; font-size: 0.9rem; color: var(--muted);">
-        Классов: <strong>{classes.length}</strong> · Заклинаний: <strong>{spells.length}</strong> · Черт: <strong>{feats.length}</strong> · Недугов: <strong>{afflictions.length}</strong> · Верных зверей: <strong>{animalCompanions.length}</strong> · Штрихов: <strong>{traits.length}</strong> · Особенностей народов: <strong>{racialTraits.length}</strong> · Навыков: <strong>{skills.length}</strong>
+        Классов: <strong>{totals.classes}</strong> · Престиж-классов: <strong>{totals.prestige}</strong> · Заклинаний: <strong>{spells.length}</strong> · Черт: <strong>{feats.length}</strong> · Недугов: <strong>{afflictions.length}</strong> · Верных зверей: <strong>{animalCompanions.length}</strong> · Штрихов: <strong>{traits.length}</strong> · Особенностей народов: <strong>{racialTraits.length}</strong> · Навыков: <strong>{skills.length}</strong> · Существ: <strong>{totals.creatures}</strong> · Персонажей ведущего: <strong>{totals.npc}</strong>
       </p>
     </div>
 
@@ -89,7 +124,7 @@ const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(
   </div>
 
   <div class="books-grid" id="books-grid">
-    {books.map(({ lang, book, spells: spellsCount, feats: featsCount, classes: classesCount, afflictions: afflictionsCount, animalCompanions: acCount, traits: traitsCount, racialTraits: rtCount, skills: skillsCount }) => (
+    {books.map(({ lang, book, classes: classesCount, prestige: prestigeCount, spells: spellsCount, feats: featsCount, afflictions: afflictionsCount, animalCompanions: acCount, traits: traitsCount, racialTraits: rtCount, skills: skillsCount, creatures: creaturesCount, npc: npcCount }) => (
       <div class="book-card" data-book={book.replace(/_/g, ' ').toLowerCase()} data-lang={lang}>
         <div class="book-top">
           <h3 class="book-title">
@@ -102,6 +137,11 @@ const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(
           {classesCount > 0 && (
             <AppLink href={`/${lang}/${book}/class`} class="pill pill-class">
               Классы <span>{classesCount}</span>
+            </AppLink>
+          )}
+          {prestigeCount > 0 && (
+            <AppLink href={`/${lang}/${book}/prestige`} class="pill pill-prestige">
+              Престиж-классы <span>{prestigeCount}</span>
             </AppLink>
           )}
           {spellsCount > 0 && (
@@ -139,11 +179,20 @@ const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(
               Навыки <span>{skillsCount}</span>
             </AppLink>
           )}
+          {creaturesCount > 0 && (
+            <AppLink href={`/${lang}/${book}/creature`} class="pill pill-creature">
+              Существа <span>{creaturesCount}</span>
+            </AppLink>
+          )}
+          {npcCount > 0 && (
+            <AppLink href={`/${lang}/${book}/npc`} class="pill pill-npc">
+              Персонажи ведущего <span>{npcCount}</span>
+            </AppLink>
+          )}
         </div>
       </div>
     ))}
   </div>
-
   <style>
     .compact-header {
       padding: 1rem 1.25rem;
@@ -153,10 +202,7 @@ const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(
       align-items: center;
       gap: 1rem;
     }
-    .filter-bar {
-      display: flex;
-      gap: 0.5rem;
-    }
+    .filter-bar { display: flex; gap: 0.5rem; }
     .filter-bar input,
     .filter-bar select {
       padding: 0.45rem 0.7rem;
@@ -180,98 +226,33 @@ const books = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(
       justify-content: space-between;
       gap: 0.6rem;
     }
-    .book-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 0.5rem;
-    }
-    .book-title {
-      margin: 0;
-      font-size: 0.98rem;
-      line-height: 1.25;
-      text-transform: capitalize;
-    }
-    .book-title :global(a) {
-      color: var(--text);
-      text-decoration: none;
-    }
-    .book-title :global(a:hover) {
-      color: var(--accent);
-    }
+    .book-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; }
+    .book-title { margin: 0; font-size: 0.98rem; line-height: 1.25; text-transform: capitalize; }
+    .book-title :global(a) { color: var(--text); text-decoration: none; }
+    .book-title :global(a:hover) { color: var(--accent); }
     .lang-tag {
-      font-size: 0.7rem;
-      font-weight: 700;
-      padding: 0.1rem 0.35rem;
-      border-radius: 3px;
-      background: #efeae1;
-      color: var(--muted);
-      flex-shrink: 0;
+      font-size: 0.7rem; font-weight: 700; padding: 0.1rem 0.35rem;
+      border-radius: 3px; background: #efeae1; color: var(--muted); flex-shrink: 0;
     }
-    .lang-ru {
-      background: #f3e8e8;
-      color: var(--accent);
-    }
-    .cat-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem;
-    }
+    .lang-ru { background: #f3e8e8; color: var(--accent); }
+    .cat-pills { display: flex; flex-wrap: wrap; gap: 0.35rem; }
     .cat-pills :global(.pill) {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
-      font-size: 0.8rem;
-      font-weight: 500;
-      padding: 0.2rem 0.5rem;
-      border-radius: 4px;
-      text-decoration: none;
-      border: 1px solid transparent;
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      font-size: 0.8rem; font-weight: 500; padding: 0.2rem 0.5rem;
+      border-radius: 4px; text-decoration: none; border: 1px solid transparent;
     }
-    .cat-pills :global(.pill span) {
-      font-weight: 700;
-      opacity: 0.85;
-    }
-    .cat-pills :global(.pill-class) {
-      background: #e9f3e8;
-      border-color: #c5dec5;
-      color: #1c5c1c;
-    }
-    .cat-pills :global(.pill-spell) {
-      background: #f5eaea;
-      border-color: #e0c3c3;
-      color: var(--accent);
-    }
-    .cat-pills :global(.pill-feat) {
-      background: #e8eef3;
-      border-color: #c2d1de;
-      color: #1c497a;
-    }
-    .cat-pills :global(.pill-aff) {
-      background: #f3ece8;
-      border-color: #dec9c2;
-      color: #6b2d14;
-    }
-    .cat-pills :global(.pill-ac) {
-      background: #eef3e6;
-      border-color: #c8d8b4;
-      color: #355914;
-    }
-    .cat-pills :global(.pill-trait) {
-      background: #efe8f3;
-      border-color: #d2c0de;
-      color: #4f266e;
-    }
-    .cat-pills :global(.pill-rt) {
-      background: #e6f2f1;
-      border-color: #b7dad6;
-      color: #185752;
-    }
-    .cat-pills :global(.pill-skill) {
-      background: #f5f0dc;
-      border-color: #dfd2a4;
-      color: #6b5308;
-    }
+    .cat-pills :global(.pill span) { font-weight: 700; opacity: 0.85; }
+    .cat-pills :global(.pill-class) { background: #e9f3e8; border-color: #c5dec5; color: #1c5c1c; }
+    .cat-pills :global(.pill-prestige) { background: #f4eef7; border-color: #d6c3e0; color: #5b2b73; }
+    .cat-pills :global(.pill-spell) { background: #f5eaea; border-color: #e0c3c3; color: var(--accent); }
+    .cat-pills :global(.pill-feat) { background: #e8eef3; border-color: #c2d1de; color: #1c497a; }
+    .cat-pills :global(.pill-aff) { background: #f3ece8; border-color: #dec9c2; color: #6b2d14; }
+    .cat-pills :global(.pill-ac) { background: #eef3e6; border-color: #c8d8b4; color: #355914; }
+    .cat-pills :global(.pill-trait) { background: #efe8f3; border-color: #d2c0de; color: #4f266e; }
+    .cat-pills :global(.pill-rt) { background: #e6f2f1; border-color: #b7dad6; color: #185752; }
+    .cat-pills :global(.pill-skill) { background: #f5f0dc; border-color: #dfd2a4; color: #6b5308; }
+    .cat-pills :global(.pill-creature) { background: #f6e7e4; border-color: #dfb9b1; color: #7d2415; }
+    .cat-pills :global(.pill-npc) { background: #e9edf5; border-color: #c0cbe0; color: #263f70; }
   </style>
 
   <script>

@@ -1,7 +1,11 @@
----
+﻿---
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import {
+  detectClassOrCreatureBucket,
+  parseEntryPath,
+} from '../../lib/entryBuckets.ts';
 
 export function getStaticPaths() {
   return [
@@ -15,20 +19,24 @@ const allAfflictions = await getCollection('affliction');
 const allSpells = await getCollection('spell');
 const allFeats = await getCollection('feat');
 const allClasses = await getCollection('class');
+const allCreatures = await getCollection('creature');
 const allAnimalCompanions = await getCollection('animal_companion');
 const allTraits = await getCollection('trait');
 const allRacialTraits = await getCollection('racial_trait');
 const allSkills = await getCollection('skill');
 
 type LangBookCounts = {
-  afflictions: number;
+  classes: number;
+  prestige: number;
   spells: number;
   feats: number;
-  classes: number;
+  afflictions: number;
   animalCompanions: number;
   traits: number;
   racialTraits: number;
   skills: number;
+  creatures: number;
+  npc: number;
 };
 
 const booksMap = new Map<string, LangBookCounts>();
@@ -36,24 +44,39 @@ const booksMap = new Map<string, LangBookCounts>();
 const ensureBook = (book: string) => {
   if (!booksMap.has(book)) {
     booksMap.set(book, {
-      afflictions: 0,
+      classes: 0,
+      prestige: 0,
       spells: 0,
       feats: 0,
-      classes: 0,
+      afflictions: 0,
       animalCompanions: 0,
       traits: 0,
       racialTraits: 0,
       skills: 0,
+      creatures: 0,
+      npc: 0,
     });
   }
   return booksMap.get(book)!;
 };
 
+for (const entry of [...allClasses, ...allCreatures]) {
+  const parsed = parseEntryPath(entry.id);
+  if (parsed.lang.toUpperCase() !== lang.toUpperCase() || !parsed.book) continue;
+  const bucket = detectClassOrCreatureBucket(entry);
+  if (!bucket) continue;
+  const row = ensureBook(parsed.book);
+  if (bucket === 'class') row.classes++;
+  else if (bucket === 'prestige') row.prestige++;
+  else if (bucket === 'creature') row.creatures++;
+  else if (bucket === 'npc') row.npc++;
+}
+
 const addToMap = (entries: { id: string }[], field: keyof LangBookCounts) => {
   for (const entry of entries) {
-    const parts = entry.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    if (parts[0]?.toUpperCase() === lang.toUpperCase() && parts[1]) {
-      ensureBook(parts[1])[field]++;
+    const parsed = parseEntryPath(entry.id);
+    if (parsed.lang.toUpperCase() === lang.toUpperCase() && parsed.book) {
+      ensureBook(parsed.book)[field]++;
     }
   }
 };
@@ -61,7 +84,6 @@ const addToMap = (entries: { id: string }[], field: keyof LangBookCounts) => {
 addToMap(allAfflictions, 'afflictions');
 addToMap(allSpells, 'spells');
 addToMap(allFeats, 'feats');
-addToMap(allClasses, 'classes');
 addToMap(allAnimalCompanions, 'animalCompanions');
 addToMap(allTraits, 'traits');
 addToMap(allRacialTraits, 'racialTraits');
@@ -80,7 +102,6 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
     </div>
     <input type="search" id="lang-book-search" placeholder="Найти книгу..." class="search-input" />
   </div>
-
   <div class="books-grid">
     {books.map(([book, counts]) => (
       <div class="book-card" data-book={book.replace(/_/g, ' ').toLowerCase()}>
@@ -91,6 +112,11 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
           {counts.classes > 0 && (
             <AppLink href={`/${lang}/${book}/class`} class="pill pill-class">
               Классы <span>{counts.classes}</span>
+            </AppLink>
+          )}
+          {counts.prestige > 0 && (
+            <AppLink href={`/${lang}/${book}/prestige`} class="pill pill-prestige">
+              Престиж-классы <span>{counts.prestige}</span>
             </AppLink>
           )}
           {counts.spells > 0 && (
@@ -126,6 +152,16 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
           {counts.skills > 0 && (
             <AppLink href={`/${lang}/${book}/skill`} class="pill pill-skill">
               Навыки <span>{counts.skills}</span>
+            </AppLink>
+          )}
+          {counts.creatures > 0 && (
+            <AppLink href={`/${lang}/${book}/creature`} class="pill pill-creature">
+              Существа <span>{counts.creatures}</span>
+            </AppLink>
+          )}
+          {counts.npc > 0 && (
+            <AppLink href={`/${lang}/${book}/npc`} class="pill pill-npc">
+              Персонажи ведущего <span>{counts.npc}</span>
             </AppLink>
           )}
         </div>
@@ -164,79 +200,27 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
       justify-content: space-between;
       gap: 0.6rem;
     }
-    .book-title {
-      margin: 0;
-      font-size: 0.98rem;
-      line-height: 1.25;
-      text-transform: capitalize;
-    }
-    .book-title :global(a) {
-      color: var(--text);
-      text-decoration: none;
-    }
-    .book-title :global(a:hover) {
-      color: var(--accent);
-    }
-    .cat-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem;
-    }
+    .book-title { margin: 0; font-size: 0.98rem; line-height: 1.25; text-transform: capitalize; }
+    .book-title :global(a) { color: var(--text); text-decoration: none; }
+    .book-title :global(a:hover) { color: var(--accent); }
+    .cat-pills { display: flex; flex-wrap: wrap; gap: 0.35rem; }
     .cat-pills :global(.pill) {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
-      font-size: 0.8rem;
-      font-weight: 500;
-      padding: 0.2rem 0.5rem;
-      border-radius: 4px;
-      text-decoration: none;
-      border: 1px solid transparent;
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      font-size: 0.8rem; font-weight: 500; padding: 0.2rem 0.5rem;
+      border-radius: 4px; text-decoration: none; border: 1px solid transparent;
     }
-    .cat-pills :global(.pill span) {
-      font-weight: 700;
-      opacity: 0.85;
-    }
-    .cat-pills :global(.pill-class) {
-      background: #e9f3e8;
-      border-color: #c5dec5;
-      color: #1c5c1c;
-    }
-    .cat-pills :global(.pill-spell) {
-      background: #f5eaea;
-      border-color: #e0c3c3;
-      color: var(--accent);
-    }
-    .cat-pills :global(.pill-feat) {
-      background: #e8eef3;
-      border-color: #c2d1de;
-      color: #1c497a;
-    }
-    .cat-pills :global(.pill-aff) {
-      background: #f3ece8;
-      border-color: #dec9c2;
-      color: #6b2d14;
-    }
-    .cat-pills :global(.pill-ac) {
-      background: #eef3e6;
-      border-color: #c8d8b4;
-      color: #355914;
-    }
-    .cat-pills :global(.pill-trait) {
-      background: #efe8f3;
-      border-color: #d2c0de;
-      color: #4f266e;
-    }
-    .cat-pills :global(.pill-rt) {
-      background: #e6f2f1;
-      border-color: #b7dad6;
-      color: #185752;
-    }
-    .cat-pills :global(.pill-skill) {
-      background: #f5f0dc;
-      border-color: #dfd2a4;
-      color: #6b5308;
-    }
+    .cat-pills :global(.pill span) { font-weight: 700; opacity: 0.85; }
+    .cat-pills :global(.pill-class) { background: #e9f3e8; border-color: #c5dec5; color: #1c5c1c; }
+    .cat-pills :global(.pill-prestige) { background: #f4eef7; border-color: #d6c3e0; color: #5b2b73; }
+    .cat-pills :global(.pill-spell) { background: #f5eaea; border-color: #e0c3c3; color: var(--accent); }
+    .cat-pills :global(.pill-feat) { background: #e8eef3; border-color: #c2d1de; color: #1c497a; }
+    .cat-pills :global(.pill-aff) { background: #f3ece8; border-color: #dec9c2; color: #6b2d14; }
+    .cat-pills :global(.pill-ac) { background: #eef3e6; border-color: #c8d8b4; color: #355914; }
+    .cat-pills :global(.pill-trait) { background: #efe8f3; border-color: #d2c0de; color: #4f266e; }
+    .cat-pills :global(.pill-rt) { background: #e6f2f1; border-color: #b7dad6; color: #185752; }
+    .cat-pills :global(.pill-skill) { background: #f5f0dc; border-color: #dfd2a4; color: #6b5308; }
+    .cat-pills :global(.pill-creature) { background: #f6e7e4; border-color: #dfb9b1; color: #7d2415; }
+    .cat-pills :global(.pill-npc) { background: #e9edf5; border-color: #c0cbe0; color: #263f70; }
   </style>
 
   <script>

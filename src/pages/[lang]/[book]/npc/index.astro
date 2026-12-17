@@ -1,0 +1,134 @@
+﻿---
+import { getCollection } from 'astro:content';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import {
+  detectClassOrCreatureBucket,
+  getBucketSlug,
+  parseEntryPath,
+} from '../../../../lib/entryBuckets.ts';
+
+export async function getStaticPaths() {
+  const combined = [...(await getCollection('class')), ...(await getCollection('creature'))];
+  const seen = new Set<string>();
+  const paths = [];
+
+  for (const entry of combined) {
+    if (detectClassOrCreatureBucket(entry) !== 'npc') continue;
+    const { lang, book } = parseEntryPath(entry.id);
+    if (!lang || !book) continue;
+    const key = `${lang.toLowerCase()}/${book.toLowerCase()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({ params: { lang, book } });
+  }
+
+  return paths;
+}
+
+const { lang, book } = Astro.params;
+const combined = [...(await getCollection('class')), ...(await getCollection('creature'))];
+const seen = new Set<string>();
+const items: { slug: string; kind: 'class' | 'creature'; data: Record<string, any> }[] = [];
+
+for (const entry of combined) {
+  if (detectClassOrCreatureBucket(entry) !== 'npc') continue;
+  const parsed = parseEntryPath(entry.id);
+  if (parsed.lang !== lang || parsed.book !== book) continue;
+  const slug = getBucketSlug(entry, 'npc');
+  if (!slug || seen.has(slug.toLowerCase())) continue;
+  seen.add(slug.toLowerCase());
+  items.push({
+    slug,
+    kind: parsed.folder === 'class' ? 'class' : 'creature',
+    data: entry.data,
+  });
+}
+
+items.sort((a, b) =>
+  String(a.data.name_ru || a.data.name || a.slug).localeCompare(
+    String(b.data.name_ru || b.data.name || b.slug),
+    'ru'
+  )
+);
+---
+
+<Layout title={`Персонажи ведущего — ${book} (${lang})`}>
+  <div class="card">
+    <AppLink href={`/${lang}/${book}`}>← К книге {book.replace(/_/g, ' ')} ({lang})</AppLink>
+    <h1 style="margin: 0.5rem 0;">Персонажи ведущего: {book.replace(/_/g, ' ')} ({lang})</h1>
+    <p>Всего в разделе: <strong>{items.length}</strong></p>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+      <input
+        type="search"
+        id="npc-search"
+        placeholder="Поиск по названию или ОУ..."
+        style="flex: 1; min-width: 240px; padding: 0.55rem 0.8rem; border: 1px solid var(--border); border-radius: 4px;"
+      />
+      <select
+        id="npc-kind"
+        style="padding: 0.55rem 0.8rem; border: 1px solid var(--border); border-radius: 4px; background: #fff;"
+      >
+        <option value="">Классы и персонажи</option>
+        <option value="class">Классы ПВ</option>
+        <option value="creature">Статблоки ПВ</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="card" style="padding: 0;">
+    <table style="margin: 0;">
+      <thead>
+        <tr>
+          <th>Название</th>
+          <th>Вид</th>
+          <th>ОУ / КЗ</th>
+        </tr>
+      </thead>
+      <tbody id="npc-tbody">
+        {items.map(({ slug, kind, data: d }) => {
+          const ruTitle = d.name_ru || d.name || slug;
+          const engTitle = d.engName || d.name || slug;
+          return (
+            <tr data-search={`${ruTitle} ${engTitle} ${d.cr ?? ''}`.toLowerCase()} data-kind={kind}>
+              <td>
+                <AppLink
+                  href={`/${lang}/${book}/npc/${slug}`}
+                  style="font-weight: 600; color: var(--accent);"
+                >
+                  {ruTitle}
+                </AppLink>
+                {ruTitle !== engTitle && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                )}
+              </td>
+              <td>{kind === 'class' ? 'Класс ПВ' : 'Статблок ПВ'}</td>
+              <td>{kind === 'class' ? d.hit_die || '—' : d.cr ?? '—'}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    const input = document.getElementById('npc-search') as HTMLInputElement;
+    const kindSelect = document.getElementById('npc-kind') as HTMLSelectElement;
+    const rows = document.querySelectorAll('#npc-tbody tr');
+
+    const apply = () => {
+      const q = (input?.value || '').trim().toLowerCase();
+      const k = kindSelect?.value || '';
+      rows.forEach((r) => {
+        const ok =
+          (r.getAttribute('data-search') || '').includes(q) &&
+          (!k || r.getAttribute('data-kind') === k);
+        (r as HTMLElement).style.display = ok ? '' : 'none';
+      });
+    };
+
+    input?.addEventListener('input', apply);
+    kindSelect?.addEventListener('change', apply);
+  </script>
+</Layout>

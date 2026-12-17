@@ -1,31 +1,30 @@
 {
-  "ac": "+1 естественная броня",
   "name": "Тур",
-  "source": "Bestiary",
-  "url": "pfsrd://Bestiary/Monsters/Herd Animal/Aurochs/Aurochs",
-  "speed": "40 футов",
-  "subtype": "base",
-  "attack": "Рога (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "engName": "Aurochs",
+  "source": "Bestiary 1",
+  "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Aurochs",
   "type": "animal_companion",
+  "subtype": "base",
+  "companion_category": "animalCompanion",
+  "size": "Средний",
+  "speed": "40 футов",
+  "ac": "+1 естественная броня",
+  "attack": "Рога (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>)",
+  "special_qualities": "Сумеречное зрение, нюх",
   "ability_scores": "Сил 14, Лвк 12, Вын 12, Инт 2, Мдр 11, Хар 4",
   "sections": [
     {
-      "ac": "+3 естественная броня",
       "name": "Тур",
-      "level": "7-й",
-      "url": "pfsrd://Bestiary/Monsters/Herd Animal/Aurochs/Aurochs/7th-Level Advancement",
-      "subtype": "advancement",
-      "attack": "Рога (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
-      "source": "Bestiary",
-      "ability_scores": "Сил +8, Лвк -2, Вын +4",
+      "source": "Bestiary 1",
+      "url": "pfsrd://Bestiary 1/Classes/Druid/Animal Choices/Aurochs/Aurochs",
       "type": "animal_companion",
-      "special_qualities": "stampede, trample.",
+      "subtype": "advancement",
+      "level": "7-й",
       "size": "Крупный",
-      "special_attacks": "Затаптывание, стадный бег"
+      "ac": "+3 естественная броня",
+      "attack": "Рога (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>)",
+      "special_attacks": "Затаптывание, стадный бег",
+      "ability_scores": "Сил +8, Лвк -2, Вын +4"
     }
-  ],
-  "special_qualities": "Сумеречное зрение, нюх",
-  "size": "Средний",
-  "engName": "Aurochs",
-  "companion_category": "animalCompanion"
+  ]
 }
