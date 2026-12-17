@@ -13,11 +13,13 @@ DRY_RUN = True  # True — только отчёт без изменения ф�
 PREVIEW_FILE = "creatures_preview.txt"
 NOT_FOUND_FILE = "not_found_creatures.txt"
 STRIP_LINKS = True
+REQUEST_TIMEOUT = 8
+REQUEST_DELAY = 0.03
 
 
 def fetch_json(url: str):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
+    with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
@@ -43,18 +45,64 @@ def fmt_signed(val) -> str:
         return s
 
 
+def _add_variants(candidates: list[str], phrase: str) -> None:
+    words = re.findall(r"[A-Za-z0-9]+", phrase or "")
+    if not words:
+        return
+    camel = words[0].lower() + "".join(w.capitalize() for w in words[1:])
+    lower_joined = "".join(w.lower() for w in words)
+    snake = "_".join(w.lower() for w in words)
+    for item in (camel, lower_joined, snake):
+        if item and item not in candidates:
+            candidates.append(item)
+
+
 def build_aliases(eng_title: str, stem: str) -> list[str]:
-    candidates = []
-    for source in (eng_title, stem.replace("_", " ").replace("-", " ")):
-        words = re.findall(r"[A-Za-z0-9]+", source or "")
-        if not words:
-            continue
-        camel = words[0].lower() + "".join(w.capitalize() for w in words[1:])
-        lower_joined = "".join(w.lower() for w in words)
-        snake = "_".join(w.lower() for w in words)
-        for c in (camel, lower_joined, snake):
-            if c and c not in candidates:
-                candidates.append(c)
+    candidates: list[str] = []
+    title = (eng_title or "").strip()
+    title_no_parens = re.sub(r"\([^)]*\)", "", title).strip()
+    stem_clean = stem.replace("_", " ").replace("-", " ").strip()
+
+    # 1. Прямые ссылки (исходное название и имя файла)
+    _add_variants(candidates, title_no_parens)
+    _add_variants(candidates, stem_clean)
+
+    # 2. Альтернативные перестановки для любых составных названий через запятую
+    if "," in title_no_parens:
+        parts = [p.strip() for p in title_no_parens.split(",") if p.strip()]
+        n = len(parts)
+
+        if n == 2:
+            a, b = parts
+            _add_variants(candidates, b)
+            _add_variants(candidates, f"{b} {a}")
+        elif n == 3:
+            a, b, c = parts
+            _add_variants(candidates, f"{b} {a} {c}")
+            _add_variants(candidates, f"{c} {b} {a}")
+            _add_variants(candidates, f"{c} {a}")
+            _add_variants(candidates, f"{b} {a}")
+            _add_variants(candidates, c)
+            _add_variants(candidates, f"{b} {c}")
+        elif n >= 4:
+            a, _, c = parts[0], parts[1], parts[2]
+            rest = " ".join(parts[3:])
+            _add_variants(candidates, f"{c} {a} {rest}")
+            _add_variants(candidates, f"{rest} {c} {a}")
+            _add_variants(candidates, f"{c} {a}")
+            _add_variants(candidates, parts[-1])
+            _add_variants(candidates, " ".join(parts[1:]))
+
+    # 3. Запасной вариант по имени файла без первого слова-группы
+    stem_parts = stem_clean.split()
+    if len(stem_parts) >= 2:
+        _add_variants(candidates, " ".join(stem_parts[1:]))
+    if len(stem_parts) >= 3:
+        _add_variants(candidates, f"{stem_parts[1]} {stem_parts[0]} {' '.join(stem_parts[2:])}")
+    if len(stem_parts) >= 4:
+        _add_variants(candidates, f"{stem_parts[2]} {stem_parts[0]} {' '.join(stem_parts[3:])}")
+        _add_variants(candidates, f"{stem_parts[2]} {stem_parts[0]}")
+
     return candidates
 
 
@@ -112,14 +160,16 @@ def apply_api_data(data: dict, api: dict) -> None:
     if api.get("description"):
         data["description"] = clean_html(api["description"])
     if api.get("cr") is not None:
-        data["cr"] = "1/2" if api["cr"] == 0.5 else ("1/3" if api["cr"] == 0.33 else ("1/4" if api["cr"] == 0.25 else str(api["cr"])))
+        data["cr"] = (
+            "1/2" if api["cr"] == 0.5
+            else ("1/3" if api["cr"] == 0.33
+            else ("1/4" if api["cr"] == 0.25 else str(api["cr"])))
+        )
     if api.get("exp") is not None:
         data["xp"] = str(api["exp"])
 
     if api.get("fullCreatureType"):
         data["super_race"] = clean_html(api["fullCreatureType"])
-        data["alignment"] = ""
-        data["creature_subtype"] = ""
     if isinstance(api.get("creatureType"), dict) and api["creatureType"].get("name"):
         data["creature_type_ru"] = str(api["creatureType"]["name"]).strip()
     if isinstance(api.get("sizeType"), dict) and api["sizeType"].get("name"):
@@ -220,79 +270,105 @@ def apply_api_data(data: dict, api: dict) -> None:
     body_chunks = []
     if api.get("fullDescription"):
         body_chunks.append(clean_html(api["fullDescription"]))
+    elif api.get("rootPageDescription"):
+        body_chunks.append(clean_html(api["rootPageDescription"]))
     if api.get("specialAbilities"):
         body_chunks.append(clean_html(api["specialAbilities"]))
     if body_chunks:
         data["body"] = "\n".join(body_chunks)
-        data["sections"] = []
 
     helpers = [h.get("name").strip() for h in (api.get("helpers") or []) if isinstance(h, dict) and h.get("name")]
     if helpers:
         data["translator"] = ", ".join(helpers)
 
 
-def main():
-    files_list = []
-    for root, _, files in os.walk(TARGET_DIR):
-        parts = [p.lower() for p in os.path.normpath(root).split(os.sep)]
-        if "creature" not in parts:
-            continue
-        cr_idx = parts.index("creature")
-        tail = parts[cr_idx + 1 :]
-        if "npc" in tail:
-            continue
-        for fname in sorted(files):
-            if fname.endswith(".json"):
-                files_list.append(os.path.join(root, fname))
-
-    cache: dict[str, dict | None] = {}
-    preview = [f"Режим: {'DRY_RUN (без записи)' if DRY_RUN else 'ЗАПИСЬ В ФАЙЛЫ'}", ""]
-    not_found = []
-    ok = 0
-
-    for fpath in files_list:
-        with open(fpath, "r", encoding="utf-8") as f:
-            data = json.load(f)
-
-        eng_title = str(data.get("engName") or data.get("name") or "").strip()
-        stem = os.path.splitext(os.path.basename(fpath))[0]
-        rel = os.path.relpath(fpath, TARGET_DIR)
-
-        matched_api = None
-        used_alias = ""
-        for alias in build_aliases(eng_title, stem):
-            if alias not in cache:
-                try:
-                    res = fetch_json(BEAST_INFO_URL + urllib.parse.quote(alias))
-                    cache[alias] = res if isinstance(res, dict) and res.get("id") else None
-                except Exception:
-                    cache[alias] = None
-                time.sleep(0.08)
-            if cache[alias]:
-                matched_api = cache[alias]
-                used_alias = alias
-                break
-
-        if not matched_api:
-            not_found.append(f"{rel} ({eng_title})")
-            continue
-
-        ok += 1
-        preview.append(f"[OK] {rel} -> {matched_api.get('name')} (alias={used_alias})")
-
-        if not DRY_RUN:
-            apply_api_data(data, matched_api)
-            with open(fpath, "w", encoding="utf-8") as f:
-                json.dump(data, f, ensure_ascii=False, indent=2)
-
-    summary = f"Итого: найдено={ok}, не найдено={len(not_found)}, всего={len(files_list)}"
-    preview.append("")
-    preview.append(summary)
+def save_reports(preview: list[str], not_found: list[str]) -> None:
     with open(PREVIEW_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(preview))
     with open(NOT_FOUND_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(not_found))
-    print(summary)
+
+
+def main():
+    by_book: dict[str, list[str]] = {}
+    for root, _, files in os.walk(TARGET_DIR):
+        parts = os.path.normpath(root).split(os.sep)
+        lower_parts = [p.lower() for p in parts]
+        if "creature" not in lower_parts:
+            continue
+        cr_idx = lower_parts.index("creature")
+        if cr_idx < 1 or "npc" in lower_parts[cr_idx + 1 :]:
+            continue
+        book = parts[cr_idx - 1]
+        for fname in sorted(files):
+            if fname.endswith(".json"):
+                by_book.setdefault(book, []).append(os.path.join(root, fname))
+
+    total_files = sum(len(v) for v in by_book.values())
+    print(f"Книг: {len(by_book)}, всего файлов creature: {total_files}", flush=True)
+
+    cache: dict[str, dict | None] = {}
+    preview = [f"Режим: {'DRY_RUN (без записи)' if DRY_RUN else 'ЗАПИСЬ В ФАЙЛЫ'}", ""]
+    not_found: list[str] = []
+    total_ok = 0
+    total_miss = 0
+
+    for book_idx, (book, files_list) in enumerate(sorted(by_book.items()), 1):
+        started = time.time()
+        book_ok = 0
+        book_miss = 0
+
+        for fpath in files_list:
+            with open(fpath, "r", encoding="utf-8") as f:
+                data = json.load(f)
+
+            eng_title = str(data.get("engName") or data.get("name") or "").strip()
+            stem = os.path.splitext(os.path.basename(fpath))[0]
+            rel = os.path.relpath(fpath, TARGET_DIR)
+
+            matched_api = None
+            used_alias = ""
+            for alias in build_aliases(eng_title, stem):
+                if alias not in cache:
+                    try:
+                        res = fetch_json(BEAST_INFO_URL + urllib.parse.quote(alias))
+                        cache[alias] = res if isinstance(res, dict) and res.get("id") else None
+                    except Exception:
+                        cache[alias] = None
+                    time.sleep(REQUEST_DELAY)
+                if cache[alias]:
+                    matched_api = cache[alias]
+                    used_alias = alias
+                    break
+
+            if not matched_api:
+                book_miss += 1
+                total_miss += 1
+                not_found.append(f"{rel} ({eng_title})")
+                continue
+
+            book_ok += 1
+            total_ok += 1
+            preview.append(f"[OK] {rel} -> {matched_api.get('name')} (alias={used_alias})")
+
+            if not DRY_RUN:
+                apply_api_data(data, matched_api)
+                with open(fpath, "w", encoding="utf-8") as f:
+                    json.dump(data, f, ensure_ascii=False, indent=2)
+
+        elapsed = time.time() - started
+        print(
+            f"[{book_idx}/{len(by_book)}] Обработал книгу {book}: "
+            f"найдено={book_ok}, не найдено={book_miss} ({elapsed:.1f} с)",
+            flush=True,
+        )
+        save_reports(preview, not_found)
+
+    summary = f"Итого: найдено={total_ok}, не найдено={total_miss}, всего={total_files}"
+    preview.append("")
+    preview.append(summary)
+    save_reports(preview, not_found)
+    print(summary, flush=True)
 
 
 if __name__ == "__main__":
