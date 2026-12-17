@@ -1,0 +1,289 @@
+---
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+
+function toSafeFsPath(absPath: string): string {
+  if (process.platform === 'win32' && !absPath.startsWith('\\\\?\\')) {
+    return `\\\\?\\${absPath}`;
+  }
+  return absPath;
+}
+
+export async function getStaticPaths() {
+  const safeFs = (absPath: string) =>
+    process.platform === 'win32' && !absPath.startsWith('\\\\?\\')
+      ? `\\\\?\\${absPath}`
+      : absPath;
+
+  const contentRoot = path.resolve(process.cwd(), 'src', 'content');
+
+  const paths: {
+    params: { lang: string; book: string; slug: string };
+    props: { filePath: string };
+  }[] = [];
+
+  for (const lang of ['RU', 'ENG']) {
+    const langRoot = path.join(contentRoot, lang);
+    const bookDirs = await fs
+      .readdir(safeFs(langRoot), { withFileTypes: true })
+      .catch((err) => {
+        console.error('[trap readdir err]', langRoot, err);
+        return [];
+      });
+
+    for (const b of bookDirs) {
+      if (!b.isDirectory()) continue;
+      const trapRoot = path.join(langRoot, b.name, 'trap');
+
+      const walk = async (dir: string) => {
+        const entries = await fs
+          .readdir(safeFs(dir), { withFileTypes: true })
+          .catch(() => []);
+        for (const entry of entries) {
+          const full = path.join(dir, entry.name);
+          if (entry.isDirectory()) {
+            await walk(full);
+          } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.json')) {
+            const slug = path
+              .relative(trapRoot, full)
+              .replace(/\\/g, '/')
+              .replace(/\.json$/i, '');
+            paths.push({
+              params: { lang, book: b.name, slug },
+              props: { filePath: full },
+            });
+          }
+        }
+      };
+
+      await walk(trapRoot);
+    }
+  }
+
+  return paths;
+}
+
+const { lang = 'RU', book = '', slug = '' } = Astro.params;
+const { filePath } = Astro.props as { filePath: string };
+const isRu = lang.toUpperCase() === 'RU';
+
+const FIELD_LABELS_RU: Record<string, string> = {
+  contracted: 'Тип',
+  cure: 'Лечение',
+  effect: 'Действие',
+  frequency: 'Частота',
+  onset: 'Скрытый период',
+  save: 'Испытание',
+  initial_effect: 'Первичное действие',
+  secondary_effect: 'Вторичное действие',
+  Construction: 'Создание',
+  trap_type: 'Тип ловушки',
+  trigger: 'Активация',
+  reset: 'Перезарядка',
+  disable_device: 'Механика',
+  perception: 'Внимание',
+  duration: 'Длительность',
+};
+
+const RU_TRAP_TERMS: Record<string, string> = {
+  trap: 'ловушка',
+  mechanical: 'механическая',
+  magic: 'магическая',
+  magical: 'магическая',
+  'mechanical or magical': 'механическая или магическая',
+  location: 'местоположение',
+  proximity: 'приближение',
+  sound: 'звук',
+  visual: 'зрительное',
+  touch: 'касание',
+  timed: 'по таймеру',
+  spell: 'заклинание',
+  none: 'нет',
+  repair: 'починка',
+  manual: 'ручная',
+  automatic: 'автоматическая',
+  ranger_trap: 'ловушка следопыта',
+};
+
+const formatTrapTerm = (val: unknown): string => {
+  const s = String(val ?? '').trim();
+  if (!isRu || !s) return s;
+  return RU_TRAP_TERMS[s.toLowerCase()] || s;
+};
+
+const raw = await fs.readFile(toSafeFsPath(filePath), 'utf-8');
+const doc: Record<string, any> = JSON.parse(raw);
+
+const bookMeta = getBookMeta(book);
+const bookTitle = isRu ? bookMeta.ruTitle : bookMeta.engTitle;
+
+const title = String(doc.name || slug.split('/').pop() || 'Ловушка');
+const cr =
+  doc.cr !== undefined && doc.cr !== null && String(doc.cr).trim() !== ''
+    ? String(doc.cr).trim()
+    : '';
+const source = String(doc.source || bookMeta.engTitle || '');
+const categoryType = doc.type ? formatTrapTerm(doc.type) : '';
+const subtype = String(
+  doc.subtype || (slug.includes('/') ? slug.split('/')[0] : '')
+);
+const subtypeLabel = subtype
+  ? (isRu && RU_TRAP_TERMS[subtype.toLowerCase()]) || subtype.replace(/_/g, ' ')
+  : '';
+const translator = String(doc.translator || doc.translator_ru || '').trim();
+
+const statRows = [
+  { label: isRu ? FIELD_LABELS_RU.trap_type : 'Type', value: formatTrapTerm(doc.trap_type) },
+  { label: isRu ? FIELD_LABELS_RU.perception : 'Perception', value: doc.perception },
+  { label: isRu ? FIELD_LABELS_RU.disable_device : 'Disable Device', value: doc.disable_device },
+  { label: isRu ? FIELD_LABELS_RU.trigger : 'Trigger', value: formatTrapTerm(doc.trigger) },
+  { label: isRu ? FIELD_LABELS_RU.duration : 'Duration', value: doc.duration },
+  { label: isRu ? FIELD_LABELS_RU.reset : 'Reset', value: formatTrapTerm(doc.reset) },
+].filter(
+  (row) => row.value !== undefined && row.value !== null && String(row.value).trim() !== ''
+);
+
+const effectText =
+  typeof doc.effect === 'string' && doc.effect.trim() ? doc.effect.trim() : '';
+
+const otherLang = isRu ? 'ENG' : 'RU';
+const otherLangHref = `/${otherLang}/${book}/trap/${slug}`;
+---
+<Layout title={`${title} — Ловушки (${bookTitle})`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}`}>{bookTitle}</AppLink> /
+    <AppLink href={`/${lang}/${book}/trap`}>Ловушки</AppLink> /
+    <span>{title}</span>
+  </div>
+
+  <article class="card trap-card">
+    <header class="trap-banner">
+      <h1 class="trap-title">{title}</h1>
+      {cr && <div class="trap-cr">CR {cr}</div>}
+    </header>
+
+    <div class="trap-meta">
+      {source && <span><strong>Источник:</strong> {source}</span>}
+      {categoryType && <span><strong>Раздел:</strong> {categoryType}</span>}
+      {subtypeLabel && <span><strong>Подтип:</strong> {subtypeLabel}</span>}
+      <AppLink href={otherLangHref} class="trap-lang-switch">
+        Версия {otherLang} →
+      </AppLink>
+    </div>
+
+    {statRows.length > 0 && (
+      <dl class="trap-stats">
+        {statRows.map((row) => (
+          <div class="trap-stat-row">
+            <dt>{row.label}</dt>
+            <dd set:html={String(row.value)} />
+          </div>
+        ))}
+      </dl>
+    )}
+
+    {effectText && (
+      <section class="trap-effect-box">
+        <h2>{isRu ? FIELD_LABELS_RU.effect : 'Effect'}</h2>
+        <div set:html={effectText} />
+      </section>
+    )}
+
+    {translator && (
+      <footer class="trap-footer">
+        {isRu ? 'Перевод' : 'Translator'}: <strong>{translator}</strong>
+      </footer>
+    )}
+  </article>
+
+  <style>
+    .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
+    .breadcrumbs a { color: var(--accent); text-decoration: none; }
+    .trap-card { padding: 1.35rem 1.5rem; }
+    .trap-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 0.6rem;
+    }
+    .trap-title {
+      margin: 0;
+      font-size: 1.55rem;
+      line-height: 1.25;
+      color: var(--accent);
+    }
+    .trap-cr {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #fff;
+      background: var(--accent);
+      padding: 0.25rem 0.7rem;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .trap-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 1.15rem;
+      margin: 0.65rem 0 1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .trap-meta :global(.trap-lang-switch) {
+      margin-left: auto;
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .trap-meta :global(.trap-lang-switch:hover) { text-decoration: underline; }
+    .trap-stats {
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.45rem 1rem;
+      padding: 0.8rem 1rem;
+      background: #faf6ef;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    .trap-stat-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      font-size: 0.92rem;
+    }
+    .trap-stat-row dt {
+      font-weight: 700;
+      color: var(--text);
+    }
+    .trap-stat-row dt::after { content: ':'; }
+    .trap-stat-row dd { margin: 0; }
+    .trap-effect-box {
+      margin: 0.9rem 0 0;
+      padding: 0.8rem 1rem;
+      border-left: 4px solid var(--accent);
+      background: #fcf9f4;
+      border-radius: 0 6px 6px 0;
+    }
+    .trap-effect-box h2 {
+      margin: 0 0 0.35rem;
+      font-size: 1rem;
+      color: var(--accent);
+    }
+    .trap-footer {
+      margin-top: 1.1rem;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+  </style>
+</Layout>

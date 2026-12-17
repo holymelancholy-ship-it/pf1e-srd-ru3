@@ -1,0 +1,271 @@
+---
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { getCollection } from 'astro:content';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { parseEntryPath } from '../../../../lib/entryBuckets.ts';
+import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+
+type TrapRow = {
+  slug: string;
+  name: string;
+  engName: string;
+  subtype: string;
+  cr: string;
+  trapType: string;
+  perception: string;
+  disableDevice: string;
+  trigger: string;
+  reset: string;
+};
+
+function toSafeFsPath(absPath: string): string {
+  if (process.platform === 'win32' && !absPath.startsWith('\\\\?\\')) {
+    return `\\\\?\\${absPath}`;
+  }
+  return absPath;
+}
+
+async function readTrapsFromDisk(lang: string, book: string): Promise<TrapRow[]> {
+  const trapRoot = path.resolve(process.cwd(), 'src', 'content', lang, book, 'trap');
+  const out: TrapRow[] = [];
+
+  async function walk(dir: string) {
+    let entries;
+    try {
+      entries = await fs.readdir(toSafeFsPath(dir), { withFileTypes: true });
+    } catch {
+      return;
+    }
+    for (const entry of entries) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        await walk(full);
+      } else if (entry.isFile() && entry.name.endsWith('.json')) {
+        try {
+          const raw = await fs.readFile(toSafeFsPath(full), 'utf-8');
+          const d = JSON.parse(raw);
+          const rel = path
+            .relative(trapRoot, full)
+            .replace(/\\/g, '/')
+            .replace(/\.json$/i, '');
+          const parts = rel.split('/');
+          const folderSubtype = parts.length > 1 ? parts[0] : '';
+          out.push({
+            slug: rel,
+            name: String(d.name || parts[parts.length - 1]),
+            engName: String(d.engName || d.eng_name || ''),
+            subtype: String(d.subtype || folderSubtype || ''),
+            cr: String(d.cr ?? ''),
+            trapType: String(d.trap_type || ''),
+            perception: String(d.perception ?? ''),
+            disableDevice: String(d.disable_device ?? ''),
+            trigger: String(d.trigger || ''),
+            reset: String(d.reset || ''),
+          });
+        } catch {
+          // Пропускаем битый JSON
+        }
+      }
+    }
+  }
+
+  await walk(trapRoot);
+  return out;
+}
+
+export async function getStaticPaths() {
+  const pairs = new Map<string, { lang: string; book: string }>();
+
+  try {
+    const entries = await getCollection('trap' as any);
+    for (const entry of entries) {
+      const { lang, book } = parseEntryPath(entry.id);
+      if (lang && book) {
+        pairs.set(`${lang.toUpperCase()}/${book.toLowerCase()}`, {
+          lang: lang.toUpperCase(),
+          book,
+        });
+      }
+    }
+  } catch {
+    // Fallback на прямой обход папок src/content
+  }
+
+  for (const lang of ['RU', 'ENG']) {
+    const langRoot = path.resolve(process.cwd(), 'src', 'content', lang);
+    let bookDirs = [];
+    try {
+      bookDirs = await fs.readdir(toSafeFsPath(langRoot), { withFileTypes: true });
+    } catch {
+      continue;
+    }
+    for (const b of bookDirs) {
+      if (!b.isDirectory()) continue;
+      try {
+        await fs.access(toSafeFsPath(path.join(langRoot, b.name, 'trap')));
+        pairs.set(`${lang}/${b.name.toLowerCase()}`, { lang, book: b.name });
+      } catch {
+        // В книге нет раздела trap
+      }
+    }
+  }
+
+  return Array.from(pairs.values()).map(({ lang, book }) => ({
+    params: { lang, book },
+  }));
+}
+
+const { lang = 'RU', book = '' } = Astro.params;
+const isRu = lang.toUpperCase() === 'RU';
+const bookMeta = getBookMeta(book);
+const bookTitle = isRu ? bookMeta.ruTitle : bookMeta.engTitle;
+
+const parseCrNum = (raw: string): number => {
+  const s = raw.trim();
+  if (!s) return 999;
+  if (s.includes('/')) {
+    const [a, b] = s.split('/').map(Number);
+    return b ? a / b : 999;
+  }
+  const n = Number(s);
+  return Number.isFinite(n) ? n : 999;
+};
+
+const traps = (await readTrapsFromDisk(lang, book)).sort(
+  (a, b) =>
+    parseCrNum(a.cr) - parseCrNum(b.cr) ||
+    a.name.localeCompare(b.name, isRu ? 'ru' : 'en')
+);
+
+const subtypes = Array.from(
+  new Set(traps.map((t) => t.subtype).filter(Boolean))
+).sort();
+---
+
+<Layout title={`Ловушки — ${bookTitle} (${lang})`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}`}>{bookTitle}</AppLink> /
+    <span>Ловушки</span>
+  </div>
+
+  <div class="card">
+    <div class="trap-head">
+      <div>
+        <h1>Ловушки</h1>
+        <p class="trap-sub">
+          {bookTitle} · найдено: <strong id="trap-count">{traps.length}</strong>
+        </p>
+      </div>
+
+      <div class="trap-filters">
+        {subtypes.length > 0 && (
+          <select id="trap-subtype">
+            <option value="">Все подтипы</option>
+            {subtypes.map((sub) => (
+              <option value={sub}>{sub.replace(/_/g, ' ')}</option>
+            ))}
+          </select>
+        )}
+        <input
+          type="search"
+          id="trap-search"
+          placeholder="Поиск по названию, срабатыванию..."
+        />
+      </div>
+    </div>
+
+    <table id="trap-table">
+      <thead>
+        <tr>
+          <th>Название</th>
+          <th>CR</th>
+          <th>Тип</th>
+          <th>Внимание</th>
+          <th>Обезвреживание</th>
+          <th>Срабатывание</th>
+        </tr>
+      </thead>
+      <tbody>
+        {traps.map((t) => (
+          <tr
+            data-subtype={t.subtype}
+            data-q={`${t.name} ${t.engName} ${t.trapType} ${t.trigger} ${t.reset}`.toLowerCase()}
+          >
+            <td>
+              <AppLink href={`/${lang}/${book}/trap/${t.slug}`} class="trap-link">
+                {t.name}
+              </AppLink>
+              {isRu && t.engName && t.engName !== t.name && (
+                <div class="trap-eng">{t.engName}</div>
+              )}
+            </td>
+            <td class="mono">{t.cr || '—'}</td>
+            <td>{t.trapType || t.subtype.replace(/_/g, ' ') || '—'}</td>
+            <td class="mono">{t.perception || '—'}</td>
+            <td class="mono">{t.disableDevice || '—'}</td>
+            <td>{t.trigger || '—'}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <style>
+    .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
+    .breadcrumbs a { color: var(--accent); text-decoration: none; }
+    .trap-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      margin-bottom: 0.75rem;
+    }
+    .trap-head h1 { margin: 0; color: var(--accent); }
+    .trap-sub { margin: 0.2rem 0 0; font-size: 0.9rem; color: var(--muted); }
+    .trap-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .trap-filters input,
+    .trap-filters select {
+      padding: 0.42rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: #fff;
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+    .trap-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .trap-link:hover { text-decoration: underline; }
+    .trap-eng { font-size: 0.78rem; color: var(--muted); }
+    .mono { font-family: monospace; white-space: nowrap; }
+  </style>
+
+  <script is:inline>
+    const searchEl = document.getElementById('trap-search');
+    const subtypeEl = document.getElementById('trap-subtype');
+    const countEl = document.getElementById('trap-count');
+    const rows = Array.from(document.querySelectorAll('#trap-table tbody tr'));
+
+    function applyTrapFilter() {
+      const q = searchEl ? searchEl.value.trim().toLowerCase() : '';
+      const sub = subtypeEl ? subtypeEl.value : '';
+      let visible = 0;
+
+      rows.forEach((tr) => {
+        const matchSub = !sub || tr.getAttribute('data-subtype') === sub;
+        const matchQ = !q || (tr.getAttribute('data-q') || '').includes(q);
+        const show = matchSub && matchQ;
+        tr.style.display = show ? '' : 'none';
+        if (show) visible += 1;
+      });
+
+      if (countEl) countEl.textContent = String(visible);
+    }
+
+    if (searchEl) searchEl.addEventListener('input', applyTrapFilter);
+    if (subtypeEl) subtypeEl.addEventListener('change', applyTrapFilter);
+  </script>
+</Layout>

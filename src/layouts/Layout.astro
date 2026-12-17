@@ -15,10 +15,12 @@ const isEng = pathname.includes('/ENG/') || pathname.endsWith('/ENG');
 const defaultLang = isEng ? 'ENG' : 'RU';
 
 const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
-const activePrefix = basePrefix && rawPathname.startsWith(basePrefix) ? basePrefix : '';
-const relPath = rawPathname.slice(activePrefix.length).replace(/^\/+|\/+$/g, '');
-const segs = relPath.split('/').filter(Boolean);
-const langIdx = segs.findIndex((s) => s.toUpperCase() === 'RU' || s.toUpperCase() === 'ENG');
+const allSegs = rawPathname.replace(/^\/+|\/+$/g, '').split('/').filter(Boolean);
+const langIdx = allSegs.findIndex(
+  (s) => s.toUpperCase() === 'RU' || s.toUpperCase() === 'ENG'
+);
+const activePrefix =
+  langIdx > 0 ? `/${allSegs.slice(0, langIdx).join('/')}` : basePrefix;
 
 const safeDecode = (seg: string) => {
   try {
@@ -29,15 +31,14 @@ const safeDecode = (seg: string) => {
 };
 
 let editorHref = '';
-if (langIdx !== -1 && segs.length - langIdx >= 4) {
-  const rest = segs
+if (langIdx !== -1 && allSegs.length - langIdx >= 4) {
+  const rest = allSegs
     .slice(langIdx + 1)
     .map(safeDecode)
     .join('/');
   const jsonRel = `RU/${rest.endsWith('.json') ? rest : `${rest}.json`}`;
   editorHref = `${activePrefix}/editor?path=${encodeURIComponent(jsonRel)}`;
 }
-
 
 const catLabels: Record<string, string> = Object.fromEntries(
   Object.entries(CONTENT_CATEGORIES).map(([key, meta]) => [
