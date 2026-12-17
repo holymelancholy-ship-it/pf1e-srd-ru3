@@ -20,15 +20,24 @@ const relPath = rawPathname.slice(activePrefix.length).replace(/^\/+|\/+$/g, '')
 const segs = relPath.split('/').filter(Boolean);
 const langIdx = segs.findIndex((s) => s.toUpperCase() === 'RU' || s.toUpperCase() === 'ENG');
 
+const safeDecode = (seg: string) => {
+  try {
+    return decodeURIComponent(seg);
+  } catch {
+    return seg;
+  }
+};
+
 let editorHref = '';
 if (langIdx !== -1 && segs.length - langIdx >= 4) {
   const rest = segs
     .slice(langIdx + 1)
-    .map((s) => decodeURIComponent(s))
+    .map(safeDecode)
     .join('/');
   const jsonRel = `RU/${rest.endsWith('.json') ? rest : `${rest}.json`}`;
   editorHref = `${activePrefix}/editor?path=${encodeURIComponent(jsonRel)}`;
 }
+
 
 const catLabels: Record<string, string> = Object.fromEntries(
   Object.entries(CONTENT_CATEGORIES).map(([key, meta]) => [
