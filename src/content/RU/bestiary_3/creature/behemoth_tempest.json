@@ -1,108 +1,108 @@
 {
-    "dexterity": "21", 
-    "ac": "40, touch 8, flat-footed 34 (+5 Dex, +1 dodge, +32 natural, -8 size)", 
-    "special_attacks": "bleed (2d6), gale, ruinous, thunderbolt", 
-    "intelligence": "3", 
-    "racial_modifiers": "+20 Fly, +10 Perception", 
-    "melee": "bite +41 (4d6+16/19-20 plus bleed), 2 talons +41 (2d8+16 plus bleed), wings +36 (8d8+8)", 
-    "cr": "22", 
-    "xp": "614,400", 
-    "speed": "40 ft., fly 200 ft. (good)", 
-    "alignment": "N", 
-    "size": "Colossal", 
-    "languages": "Aklo (cannot speak)", 
-    "strength": "43", 
-    "constitution": "26", 
-    "space": "30 ft.", 
-    "treasure": "none", 
-    "init": "+9", 
-    "environment": "any air", 
-    "source": "Bestiary 3", 
-    "charisma": "14", 
-    "immune": "ability damage, aging, bleed, disease, electricity, energy drain, fire, mind-affecting effects, negative levels, paralysis, permanent wounds, petrification, poison, polymorph", 
-    "fortitude": "+26", 
-    "spells": [
+  "dexterity": "21",
+  "ac": "48, касание 16, врасплох 42 (+5 Лвк, +32 естественная, +1 уклонение)",
+  "special_attacks": "кровотечение (2d6), штормовой ветер, разрушительный, удар молнии",
+  "intelligence": "3",
+  "racial_modifiers": "+20 к Полету, +10 к Вниманию",
+  "melee": "укус +41 (4d6+16/19-20 и кровотечение), 2 удара когтями +41 (2d8+16 и кровотечение), удар крыльями +36 (8d8+8)",
+  "cr": "22",
+  "xp": "614400",
+  "speed": "40 футов, полет 200 футов (хорошая маневренность)",
+  "alignment": "Н",
+  "size": "Колоссальный (высокий)",
+  "languages": "Aklo (cannot speak)",
+  "strength": "43",
+  "constitution": "26",
+  "space": "30 футов",
+  "treasure": "нет",
+  "init": "+9",
+  "environment": "любой воздух",
+  "source": "Bestiary 3",
+  "charisma": "14",
+  "immune": "вытягивание жизни, старение, кровотечение, болезни, электричество, урон характеристик, огонь, воздействующие на разум эффекты, отрицательные уровни, паралич, необратимые раны, окаменение, яд, полиморф",
+  "fortitude": "+26",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 20; концентрация +22):</b></p>\n<ul>\n    <li>3/день - буря возмездия (СЛ 21).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Уворот, Атака в полете, Жестокий удар++, Парение, Улучшенный критический удар (чешуйки), Улучшенный критический удар (укус), Улучшенная инициатива, Жестокий удар+, Стальная воля, Стремительность+, Подвижность, Сокрушительный удар, Сильная хватка, Жестокий удар, Уверенное владение оружием (чешуйки), Стремительность",
+  "senses": "слепое чутьё 60 футов, ночное зрение 60 футов; Внимание +31",
+  "description": "Три пары крыльев ритмично взмахивают, взбивая ураганный ветер вокруг этого огромного птицеподобного чудовища.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Behemoth/Tempest/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 20th; concentration +22)<p class=\"stat-block-2\">3/day-<i>storm of vengeance</i> (DC 21)</p>"
+          "body": "в качестве быстрого действия раз в 1d4 раунда бегемот может выстрелить молнией, которая наносит 15d6 единиц электрического урона и 15d6 единиц звукового урона и вызывает постоянную глухоту по линии 200 футов. Испытание Реакции со СЛ 34 уменьшает урон вдвое и отменяет глухоту). СЛ испытания основана на Выносливости.",
+          "name": "Удар молнии (Thunderbolt) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Behemoth/Tempest/Special Abilities/Gale",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "буреносный бегемот может сбросить со своих крыльев до шести чешуек (приращение дальности 100 футов) в качестве основного действия.",
+          "name": "Чешуя (Scales) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Behemoth/Tempest/Special Abilities/Scales",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "буреносный бегемот может создавать ветра силой до урагана в качестве свободного действия, дуя одновременно в трёх разных направлениях. Ветра дуют либо от бегемота, либо прямо к нему по пути шириной 30 футов, простирающемуся на 1000 футов.",
+          "name": "Штормовой ветер (Gale) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Behemoth/Tempest/Special Abilities/Thunderbolt",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Dodge, Flyby Attack, Greater Vital Strike, Hover, Improved Critical (feathers), Improved Critical (bite), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Stance, Mobility, Power Attack, Snatch, Vital Strike, Weapon Focus (feathers), Wind Stance", 
-    "senses": "blindsense 60 ft., darkvision 60 ft.; Perception +31", 
-    "description": "Three pairs of wings beat rhythmically, churning up hurricane-force winds around this vast, birdlike monstrosity.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Behemoth/Tempest/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A tempest behemoth can generate winds of up to hurricane force as a free action, blowing in as many as three different directions at once. The winds blow either away from or directly toward the behemoth in a 30-foot-wide path that extends for 1,000 feet.", 
-                    "name": "Gale", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Behemoth/Tempest/Special Abilities/Gale", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A tempest behemoth can hurl up to six scales from its wings (range increment 100 feet) as a standard action.", 
-                    "name": "Scales", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Behemoth/Tempest/Special Abilities/Scales", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a swift action once every 1d4 rounds, a behemoth can shoot a bolt of lightning that deals 15d6 points of electricity damage and 15d6 points of sonic damage, and that causes permanent deafness in a 200-foot line (DC 34 Reflex save halves damage and negates deafness). The save DC is Constitution-based.", 
-                    "name": "Thunderbolt", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Behemoth/Tempest/Special Abilities/Thunderbolt", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Riding the winds on a triple set of wings, tempest behemoths fly above all, death riding in their shadows. In battle, they snatch up foes only to cast them away from great heights, smash enemies with their wings, or hurl razor-edged scales at distant targets. A tempest behemoth's divine heritage wards its body, mind, and soul against harm. Only the most powerful magic or attack can pierce its defenses. Serene in their immortality, tempest behemoths fear no other being.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>As living forces of divine retribution, tempest behemoths are sent forth into the world to raze far-flung cities, ravage towns with mighty storms, level remote mountain temples, and tear apart siege fortresses impregnable from the ground.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The advent of a tempest behemoth is generally presaged by foul weather and terrific storms that drive flocks of birds before their headwinds. The day before the behemoth arrives, the storms suddenly abate&mdash;ironically encouraging victims to emerge into the open just as the behemoth strikes.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "445 (33d10+264); regeneration 20", 
-    "weaknesses": "vulnerable to miracles and wishes", 
-    "reach": "30 ft.", 
-    "wisdom": "16", 
-    "defensive_abilities": "unstoppable", 
-    "creature_type": "Magical Beast", 
-    "dr": "15/epic", 
-    "ranged": "6 scales +31 (1d10+16/19-20 plus bleed)", 
-    "name": "Behemoth, Tempest", 
-    "base_attack": "+33", 
-    "skills": "Fly +29, Perception +31, Stealth -7, Survival +15", 
-    "reflex": "+23", 
-    "cmd": "73", 
-    "cmb": "+57", 
-    "will": "+16", 
-    "url": "pfsrd://Bestiary 3/Monsters/Behemoth/Tempest", 
-    "sr": "33", 
-    "organization": "solitary or pair", 
-    "creature_subtype": "air, behemoth"
+      ]
+    },
+    {
+      "body": "<p>Оседлав ветра тремя парами крыльев, буреносные бегемоты парят над всеми, а смерть летит в их тенях. В бою они набрасываются на врагов только для того, чтобы отбросить их с большой высоты, сокрушают врагов крыльями или швыряют острые, как бритва, чешуйки в далекие цели. Божественное наследие буреносного бегемота оберегает его тело, разум и душу от вреда. Только самая мощная магия или атака могут пробить его защиту. Безмятежные в своём бессмертии, буреносные бегемоты не боятся никого другого.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Как живые силы божественного возмездия, буреносные бегемоты посылаются в мир, чтобы разрушить отдалённые города, опустошить посёлки могучими бурями, сровнять с землёй отдалённые горные храмы и искромсать недоступные с земли осадные крепости.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Приход буреносного бегемота обычно предвещается ненастной погодой и ужасными бурями, которые гонят стаи птиц перед встречным ветром. За день до прибытия бегемота бури внезапно утихают, что по иронии судьбы побуждает жертв выходить на открытое пространство как раз в тот момент, когда бегемот наносит удар.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "445 (33d10+264); регенерация 20",
+  "weaknesses": "уязвимость к чуду и желанию",
+  "reach": "30 футов",
+  "wisdom": "16",
+  "defensive_abilities": "неудержимый",
+  "creature_type": "Волшебный зверь",
+  "dr": "15/эпический",
+  "ranged": "6 чешуек +31 (1d10+16/19-20 и кровотечение)",
+  "name": "Буреносный бегемот",
+  "base_attack": "+33",
+  "skills": "Полет +29, Внимание +31, Скрытность -7, Выживание +15",
+  "reflex": "+23",
+  "cmd": "73",
+  "cmb": "+57",
+  "will": "+16",
+  "url": "pfsrd://Bestiary 3/Monsters/Behemoth/Tempest",
+  "sr": "33",
+  "organization": "одиночка или пара",
+  "creature_subtype": "воздушный, behemoth"
 }

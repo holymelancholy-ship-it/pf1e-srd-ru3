@@ -1,95 +1,95 @@
 {
-    "dexterity": "21", 
-    "ac": "23, touch 13, flat-footed 20 (+6 armor, +3 Dex, +4 natural)", 
-    "special_attacks": "healing arrow, holy weapons", 
-    "intelligence": "11", 
-    "resist": "acid 10, electricity 10, fire 10", 
-    "melee": "+1 holy halberd +18/+13/+8 (1d10+7/&times;3)", 
-    "cr": "10", 
-    "xp": "9,600", 
-    "speed": "fly 30 ft. (perfect, 40 ft. without armor)", 
-    "alignment": "LG", 
-    "size": "Medium", 
-    "languages": "Common; telepathy 100 ft.", 
-    "strength": "18", 
-    "constitution": "18", 
-    "immune": "bleed, mind-affecting effects, petrification, polymorph", 
-    "treasure": "double (+1 composite longbow [+4 Str], +1 halberd, masterwork breastplate, other treasure)", 
-    "init": "+9", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "21", 
-    "fortitude": "+8", 
-    "spells": [
+  "dexterity": "21",
+  "ac": "25, касание 15, врасплох 20 (+5 Лвк, +6 броня, +4 естественная)",
+  "special_attacks": "исцеляющая стрела, священное оружие",
+  "intelligence": "11",
+  "resist": "кислота 10, огонь 10, электричество 10",
+  "melee": "<i>+1 священная алебарда</i> +18/+13/+8 (1d10+7/×3)",
+  "cr": "10",
+  "xp": "9600",
+  "speed": "полёт 30 футов (безупречная маневренность, 40 бутов без доспехов)",
+  "alignment": "ПД",
+  "size": "Средний",
+  "languages": "всеобщий; телепатия 100 футов",
+  "strength": "18",
+  "constitution": "18",
+  "immune": "кровотечение, окаменение, эффекты, воздействующие на разум, эффекты полиморфизма",
+  "treasure": "удвоенные (<i>+1 священная алебарда</i>, <i>+1 священный композитный длинный лук</i> [+4 Сила], искусно сделанный нагрудник, другие сокровища)",
+  "init": "+9",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "21",
+  "fortitude": "+8",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 13; концентрация +18):</p>\n<ul>\n<li>Постоянные — <i>определение мировоззрения (зло)</i>, <i>увидеть невидимое</i>.</li>\n<li>Неограниченно — <i>дверь в пространстве</i>, <i>исцеление лёгких ранений</i>.</li>\n<li>3/день — <i>восстановление</i>, <i>дыхание жизни</i>, <i>исцеление от болезней</i>, <i>нейтрализация яда</i>, <i>рассеивание магии</i>, <i>сигнал тревоги</i>, <i>снятие проклятия</i>.</li>\n<li>1/день — <i>излечение</i>, <i>истинное зрение</i>, <i>рассеивание зла</i> (СЛ 20).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Быстрый выстрел, Прицельная стрельба, Прицельная стрельба+, Стальная воля, Стрельба вблизи, Уверенное владение оружием (длинный лук), Улучшенная инициатива",
+  "senses": "<i>определение мировоззрения (зло)</i>, ночное зрение 60 футов, <i>увидеть невидимое</i>; Внимание +20",
+  "description": "В этом тщательно продуманном доспехе можно разглядеть частичные очертания решительного воина.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Kami/Zuishin/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 13th; concentration +18)<p class=\"stat-block-2\">Constant-<i>detect evil</i>, <i>see invisibility</i></p><p class=\"stat-block-2\">At will-<i>cure light wounds</i>, <i>dimension door</i></p><p class=\"stat-block-2\">3/day-<i>alarm</i>, <i>breath of life</i>, <i>dispel magic</i>, <i>neutralize poison</i>, <i>remove curse, remove disease, restoration</i></p><p class=\"stat-block-2\">1/day-<i>dispel evil</i> (DC 20), <i>heal, true seeing</i></p>"
+          "body": "в качестве быстрого действия дзуйсин может наделить выпущенную им стрелу любым из следующих эффектов: <i>восстановление</i>, <i>дыхание жизни</i>, <i>излечение</i>, <i>исцеление лёгких ранений</i>, <i>исцеление от болезней</i>, <i>нейтрализация яда</i> или <i>снятие проклятия</i>. Использование одного из этих эффектов требует траты одного применения одноимённого псевдозаклинания. Дзуйсин должен совершить атаку касанием, чтобы доставить эффект до цели — цель не получает урона от стрелы.",
+          "name": "Исцеляющая стрела (Healing Arrow) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Kami/Zuishin/Special Abilities/Healing Arrow",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "любое оружие в руках дзуйсина считается обладающим особым свойством священное. Дзуйсин создаёт стрелы из ничего во время атак из любого лука.",
+          "name": "Священное оружие (Holy Weapons) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Kami/Zuishin/Special Abilities/Holy Weapons",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Improved Initiative, Improved Precise Shot, Iron Will, Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (longbow)", 
-    "senses": "darkvision 60 ft., detect evil, see invisibility; Perception +20", 
-    "description": "Within this elaborate suit of armor can be seen the partial form of a determined warrior.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Kami/Zuishin/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a swift action, a zuishin can infuse an arrow it fires to carry any of the following effects: breath of life, cure light wounds, heal, neutralize poison, remove curse, remove disease, or restoration. Using one of these effects consumes a use of the same spell-like ability. The zuishin must make a touch attack to deliver the effect to the target&mdash;the target takes no damage from the arrow.", 
-                    "name": "Healing Arrow", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Kami/Zuishin/Special Abilities/Healing Arrow", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Any weapon wielded by a zuishin is treated as if it had the holy special ability. A zuishin creates arrows out of nothing as part of its attacks with any bow it wields.", 
-                    "name": "Holy Weapons", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Kami/Zuishin/Special Abilities/Holy Weapons", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>While all kami are enemies of oni, none are so fervent as the zuishin. Known also as shrine kami, zuishin take as their wards gates, doorways, religious places, and the spiritual archways known as torii, ensuring that the gates are respected. Zuishin can use many weapons, but tend to favor the bow. A zuishin treats its equipment with utmost care, viewing weapons as extensions of itself. It never discards its bow voluntarily; if the weapon is ever lost or destroyed, a zuishin can craft a new one in a month.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Zuishin treat other kami with respect, and are always willing to lend a helping hand. Creatures other than kami must earn a zuishin's trust before receiving its aid, and do so by honoring the gate it guards or providing an offering to the kami, such as a tree branch or other small piece of nature.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Zuishin manifest as suits of armor with a partly manifest warrior within, and wield glowing weapons. They stand 5 feet tall and weigh 120 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "123 (13d10+52); fast healing 5", 
-    "wisdom": "18", 
-    "creature_type": "Outsider", 
-    "special_qualities": "merge with ward, ward (gate, doorway, or shrine)", 
-    "dr": "10/cold iron", 
-    "ranged": "+1 holy composite longbow +20/+15/+10 (1d8+5/&times;3)", 
-    "name": "Kami, Zuishin", 
-    "base_attack": "+13", 
-    "skills": "Fly +10, Heal +20, Intimidate +18, Knowledge (nature) +16, Perception +20, Sense Motive +20, Stealth +18", 
-    "reflex": "+13", 
-    "cmd": "32 (can't be tripped)", 
-    "cmb": "+17", 
-    "will": "+14", 
-    "url": "pfsrd://Bestiary 3/Monsters/Kami/Zuishin", 
-    "sr": "21", 
-    "organization": "solitary, pair, or warband (3-8)", 
-    "creature_subtype": "kami, native"
+      ]
+    },
+    {
+      "body": "<p>Хотя все ками являются врагами о́ни, никто из них не является столь ярым, как дзуйсин. Известные также как храмовые ками, дзуйсины защищают ворота, дверные проёмы, религиозные места и духовные арки, известные как тории, обеспечивая уважение к вратам. Дзуйсин может использовать множество видов оружия, но предпочитает лук. Дзуйсин обращается со своим снаряжением с предельной осторожностью, рассматривая оружие как продолжение самого себя. Он никогда добровольно не откажется от своего лука; если оружие потеряно или уничтожено, дзуйсин сможет изготовить новое за месяц.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Дзуйсины относятся к другим ками с уважением и всегда готовы протянуть руку помощи. Существа, кроме ками, должны заслужить доверие дзуйсина, прежде чем получить его помощь, и сделать это, почитая ворота, которые он охраняет, или предлагая ками подношение, например, ветку дерева или другой небольшой кусочек природы.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Дзуйсины проявляются в виде доспехов с частично видимым воином внутри, держащим светящееся оружие. Их рост 5 футов, а вес 120 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "123 (13d10+52); быстрое исцеление 5",
+  "wisdom": "18",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "подопечный (врата, дверной проём или святилище), слияние с подопечным",
+  "dr": "10/холодное железо",
+  "ranged": "<i>+1 священный композитный длинный лук</i> +20/+15/+10 (1d8+5/×3)",
+  "name": "Дзуйсин",
+  "base_attack": "+13",
+  "skills": "Внимание +20, Запугивание +18, Знание (природа) +16, Лечение +20, Полёт +10, Проницательность +20, Скрытность +18",
+  "reflex": "+13",
+  "cmd": "32 (нельзя сбить с ног)",
+  "cmb": "+17",
+  "will": "+14",
+  "url": "pfsrd://Bestiary 3/Monsters/Kami/Zuishin",
+  "sr": "21",
+  "organization": "одиночка, пара или отряд (3-8)",
+  "creature_subtype": "kami, местный"
 }

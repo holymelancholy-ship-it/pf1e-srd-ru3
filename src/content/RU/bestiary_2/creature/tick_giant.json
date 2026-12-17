@@ -1,88 +1,88 @@
 {
-    "dexterity": "10", 
-    "ac": "16, touch 11, flat-footed 16 (+5 natural, +1 size)", 
-    "special_attacks": "blood drain (1 Constitution)", 
-    "intelligence": "-", 
-    "racial_modifiers": "+4 Stealth", 
-    "melee": "bite +2 (1d4 plus grab, attach, and disease)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "20 ft., climb 20 ft.", 
-    "alignment": "N", 
-    "size": "Small", 
-    "strength": "11", 
-    "constitution": "15", 
-    "immune": "mind-affecting effects", 
-    "treasure": "none", 
-    "init": "+0", 
-    "environment": "temperate forests", 
-    "source": "Bestiary 2", 
-    "charisma": "2", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "senses": "darkvision 60 ft., scent; Perception +0", 
-    "description": "This dog-sized tick has a grotesquely bulbous body and a thin head equipped with hooked mandibles. ", 
-    "sections": [
+  "dexterity": "10",
+  "ac": "15, касание 10, врасплох 15 (+5 естественная)",
+  "special_attacks": "кровопийца (1 Вын)",
+  "intelligence": "-",
+  "racial_modifiers": "+4 к Скрытности",
+  "melee": "укус +2 (1d4 и захват, присасывание, болезнь)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "20 футов, лазание 20 футов",
+  "alignment": "Н",
+  "size": "Небольшой",
+  "strength": "11",
+  "constitution": "15",
+  "immune": "воздействующие на разум эффекты",
+  "treasure": "нет",
+  "init": "+0",
+  "environment": "леса умеренного климата",
+  "source": "Bestiary 2",
+  "charisma": "2",
+  "fortitude": "+5",
+  "type": "creature",
+  "senses": "ночное зрение 60 футов; Внимание +0",
+  "description": "У этого клеща размером с собаку гротескно выпуклое тело и тонкая голова с крючковатыми челюстями.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Tick/Giant/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Tick/Giant/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A giant tick can grab targets of any size, and has a +8 racial bonus on grapple checks rather than the normal +4 bonus most creatures with grab possess.", 
-                    "name": "Grab", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Tick/Giant/Special Abilities/Grab", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The DC is Constitution-based. Bite:", 
-                    "name": "Disease", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Tick/Giant/Special Abilities/Disease", 
-                    "sections": [
-                        {
-                            "name": "Red ache", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Tick/Giant/Special Abilities/Disease/Red ache", 
-                            "contracted": "injury", 
-                            "effect": "1d6 Strength damage", 
-                            "onset": "1d3 days", 
-                            "subtype": "disease", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/day", 
-                            "save": "Fortitude DC 13", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "гигантский клещ может захватывать цели любого размера и имеет бонус +8 (народ) на проверки захвата вместо обычного бонуса +4, который есть у большинства существ с захватом.",
+          "name": "Захват (Grab) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Tick/Giant/Special Abilities/Grab",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>In areas where large creatures like megafauna or dinosaurs dwell, the giant tick behaves much like its smaller kin&mdash;it lies in wait in the undergrowth, and when a suitable host passes by, it drops onto the body to feed. In other areas, these vermin are much more aggressive, and actively hunt smaller prey like dogs, livestock, or even humanoids. A giant tick drains blood quickly, but once it has caused 6 points of Constitution damage, it drops off, sated, to crawl away to digest. A giant tick is 3 feet long and weighs 50 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "Красная ломота: укус - ранение; Испытание: Стойкости со СЛ 15; Скрытый период: 1d3 дня; Частота: 1/день; Действие: 1d6 урона Силе; Лечение: 2 испытания подряд. СЛ испытания зависит от Выносливости.",
+          "name": "Болезнь (Disease) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Tick/Giant/Special Abilities/Disease",
+          "sections": [
+            {
+              "name": "Красная ломота",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Tick/Giant/Special Abilities/Disease/Red ache",
+              "contracted": "ранение",
+              "effect": "1d6 урона Силе",
+              "onset": "1d3 дня",
+              "subtype": "disease",
+              "cure": "2 испытания подряд",
+              "frequency": "1/день",
+              "save": "Стойкости со СЛ 15",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "13 (2d8+4)", 
-    "wisdom": "11", 
-    "creature_type": "Vermin", 
-    "name": "Tick, Giant", 
-    "base_attack": "+1", 
-    "skills": "Climb +8, Stealth +8", 
-    "reflex": "+0", 
-    "cmd": "10 (22 vs. trip)", 
-    "cmb": "+0 (+8 grapple)", 
-    "will": "+0", 
-    "url": "pfsrd://Bestiary 2/Monsters/Tick/Giant", 
-    "organization": "solitary, pair, cluster (3-6), or nest (7-12)"
+      ]
+    },
+    {
+      "body": "<p>В районах, где обитают крупные существа, такие как мегафауна или динозавры, гигантский клещ ведёт себя так же, как и его более мелкие сородичи - он подстерегает в зарослях, и когда подходящий хозяин проходит мимо, он падает на тело, чтобы поесть. В других областях эти паразиты гораздо более агрессивны и активно охотятся на более мелкую добычу, такую ​​как собаки, домашний скот или даже гуманоидов. Гигантский клещ быстро пьёт кровь, но как только наносит 6 единиц урона Выносливости, он отваливается, насытившийся, и уползает, чтобы переварить её. Гигантский клещ достигает 3 фута в длину и весит 50 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "13 (2d8+4)",
+  "wisdom": "11",
+  "creature_type": "Вредитель",
+  "name": "Гигантский клещ",
+  "base_attack": "+1",
+  "skills": "Лазание +8, Скрытность +8",
+  "reflex": "+0",
+  "cmd": "10 (22 против сбивания с ног)",
+  "cmb": "+0 (+8 к захвату)",
+  "will": "+0",
+  "url": "pfsrd://Bestiary 2/Monsters/Tick/Giant",
+  "organization": "одиночка, пара, группа (3-6) или гнездо (7-12)"
 }

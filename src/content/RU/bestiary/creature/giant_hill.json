@@ -1,64 +1,64 @@
 {
-    "dexterity": "8", 
-    "ac": "21, touch 8, flat-footed 21 (+4 armor, -1 Dex, +9 natural, -1 size)", 
-    "special_attacks": "rock throwing (120 ft.)", 
-    "intelligence": "6", 
-    "melee": "greatclub +14/+9 (2d8+10) or 2 slams +13 (1d8+7)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "40 ft. (30 ft. in armor)", 
-    "alignment": "CE", 
-    "size": "Large", 
-    "languages": "Giant", 
-    "strength": "25", 
-    "constitution": "19", 
-    "space": "10 ft.", 
-    "treasure": "standard (hide armor, greatclub, other treasure)", 
-    "init": "-1", 
-    "environment": "temperate hills", 
-    "source": "Bestiary", 
-    "charisma": "7", 
-    "fortitude": "+11", 
-    "type": "creature", 
-    "feats": "Cleave, Intimidating Prowess, Martial Weapon Proficiency (greatclub), Power Attack, Weapon Focus (greatclub)", 
-    "senses": "low-light vision; Perception +6", 
-    "description": "This hunched giant exudes power and a crude, stupid anger, its filthy fur clothing bespeaking a brutish and backwoods lifestyle.", 
-    "sections": [
-        {
-            "body": "<p>Skin color among hill giants ranges from light tan to deep, ruddy brown. Their hair is brown or black, with eyes the same color. Hill giants wear layers of crudely prepared hides with the fur left on. They seldom wash or repair their garments, preferring simply to add more hides as their old ones wear out. Adults are around 10 feet tall and weigh about 1,100 pounds. Hill giants can live to be 200 years old, but almost never do.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Hill giants prefer to fight from high, rocky outcroppings, where they can pelt opponents with rocks and boulders while limiting the risk to themselves. Hill giants love to make overrun attacks against smaller creatures when they first join battle. Thereafter, they stand fast and swing away with their massive clubs. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Hill giants are the most nomadic of all the humanoid giant species, preferring to travel from one settlement to the next in order to raid and pillage. While they prefer temperate climates, they'll travel far from their preferred environment so long as the raiding is plentiful and successful. They are, as a whole, incredibly selfish creatures and rarely engage in battles they don't automatically know they'll win. Hill giants are known for shoving one another at terrifying foes and won't hesitate to sacrifice a clanmate to save their own skins. Roving bands of hill giants are common in temperate hills, and their constant aggression makes them one of the more feared dangers in this climate.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Solitary, non-evil hill giants are very rare but can sometimes be found in other humanoid societies, though they are almost never accepted in central cities or population centers. They do best as laborers and soldiers in outlying frontier towns, and often serve as rudimentary diplomats to negotiate with marauding hill giant bands. Unfortunately, hill giants who shed their racial lifestyle for civilization are mocked and often killed on sight by their nomadic brethren. Still, these &ldquo;civilized&rdquo; hill giants can find their place within society and many have managed to live peaceful, uneventful lives.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "85 (10d8+40)", 
-    "reach": "10 ft.", 
-    "wisdom": "10", 
-    "defensive_abilities": "rock catching", 
-    "creature_type": "Humanoid", 
-    "ranged": "rock +6 (1d8+10)", 
-    "name": "Giant, Hill", 
-    "base_attack": "+7", 
-    "skills": "Climb +10, Intimidate +12, Perception +6", 
-    "reflex": "+2", 
-    "cmd": "24", 
-    "cmb": "+15", 
-    "will": "+3", 
-    "url": "pfsrd://Bestiary/Monsters/Giant/Hill", 
-    "organization": "solitary, gang (2-5), band (6-8), raiding party (9-12 plus 1d4 dire wolves), or tribe (13-30 plus 35% noncombatants plus 1 barbarian or fighter chief of 4th-6th level, 11-16 dire wolves, 1-4 ogres, and 13-20 orc slaves)", 
-    "creature_subtype": "giant"
+  "dexterity": "8",
+  "ac": "22, касание 9, врасплох 22 (-1 Лвк, +4 броня, +9 естественная)",
+  "special_attacks": "камнемёт (120 футов)",
+  "intelligence": "6",
+  "melee": "дубина +14/+9 (2d8+10) или 2 крушащих удара +13 (1d8+7)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "40 футов (30 футов в доспехах)",
+  "alignment": "ХЗ",
+  "size": "Крупный (высокий)",
+  "languages": "великаний",
+  "strength": "25",
+  "constitution": "19",
+  "space": "10 футов",
+  "treasure": "обычные (сыромятный доспех, дубина, другие сокровища)",
+  "init": "-1",
+  "environment": "холмы с умеренным климатом",
+  "source": "Bestiary",
+  "charisma": "7",
+  "fortitude": "+11",
+  "type": "creature",
+  "feats": "Бойня, Внушительный вид, Обращение с особым оружием (дубина), Сокрушительный удар, Уверенное владение оружием (дубина)",
+  "senses": "сумеречное зрение; Внимание +6",
+  "description": "Этот сутулый великан источает силу и грубую, примитивную ярость. Грязные шкуры, используемые им в качестве одежды, говорят об отсталости и неотёсанности.",
+  "sections": [
+    {
+      "body": "<p>Цвет кожи холмовых великанов варьируется от светлобежевого до тёмно-коричневого с красноватым отливом. Их волосы обычно чёрные или коричневые, а цвет глаз соответствует цвету волос. В качестве одежды холмовые великаны используют грубо выделанные шкуры с мехом. Они редко стирают или чинят свои вещи, добавляя новые шкуры поверх износившихся старых. Взрослые великаны имеют рост около 10 футов, вес - 1 100 фунтов и могут дожить до 200 лет, но практически всегда умирают раньше.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Холмовые великаны предпочитают сражаться, заняв позицию на каменистых возвышенностях, откуда они могут осыпать противника градом камней и булыжников, находясь в относительной безопасности. Вступая в ближний бой, они пытаются сбить с ног противника, если тот меньше них, после чего пускают в ход дубины.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Эти великаны редко селятся на одном месте, предпочитая кочевать от одного поселения до другого, грабя и разоряя их. Хоть эти существа и предпочитают умеренный климат, жажда наживы способна завести их куда угодно. Холмовые великаны - крайне самолюбивые существа и потому редко вступают в бой, если не уверены в победе. Они трусливы и перед лицом сильного противника прячутся за спинами друг друга, без малейшего промедления жертвуя соплеменником, чтобы спасти свою шкуру. Блуждающие банды великанов часто встречаются в холмистых местностях регионов с умеренным климатом и из-за агрессивного поведения считаются там одной из главных напастей.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Одинокие незлые холмовые великаны пусть и редко, но живут в поселениях других гуманоидов, но почти никогда - в крупных городах и населённых пунктах. В отдалённых приграничных посёлках они трудятся чёрнорабочими или несут солдатскую службу, а также часто выполняют роль посредников в переговорах с мародёрствующими собратьями. К несчастью, холмовые великаны, променявшие жизнь кочевника на блага цивилизации, - изгои, которых кочевые великаны обычно без лишних раздумий убивают. Тем не менее эти «культурные» холмовые великаны могут найти своё место в обществе, и многим из них удалось прожить тихую, мирную, небогатую событиями жизнь.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "85 (10d8+40)",
+  "reach": "10 футов",
+  "wisdom": "10",
+  "defensive_abilities": "камнелов",
+  "creature_type": "Гуманоид",
+  "ranged": "камень +6 (1d8+10)",
+  "name": "Холмовой великан",
+  "base_attack": "+7",
+  "skills": "Внимание +6, Запугивание +12, Лазание +10",
+  "reflex": "+2",
+  "cmd": "24",
+  "cmb": "+15",
+  "will": "+3",
+  "url": "pfsrd://Bestiary/Monsters/Giant/Hill",
+  "organization": "одиночка, банда (2-5), группа (6-8), рейдовая группа (9-12 и 1d4 свирепых волка) или племя (13-30 плюс 35% не участвующих в бою, 1 вождь [варвар или воин 4-6 уровня], 11-16 свирепых волков, 1-4 огра и 13-20 орков-рабов)",
+  "creature_subtype": "великан"
 }

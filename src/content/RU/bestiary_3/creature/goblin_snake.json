@@ -1,94 +1,94 @@
 {
-    "dexterity": "15", 
-    "ac": "14, touch 13, flat-footed 12 (+2 Dex, +1 natural, +1 size)", 
-    "special_attacks": "goblin breath", 
-    "intelligence": "9", 
-    "melee": "bite +4 (1d4+3)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "30 ft., burrow 5 ft., swim 20 ft.", 
-    "alignment": "CE", 
-    "size": "Small", 
-    "languages": "Common, Goblin", 
-    "strength": "14", 
-    "constitution": "14", 
-    "treasure": "standard", 
-    "init": "+2", 
-    "environment": "any underground or swamps", 
-    "source": "Bestiary 3", 
-    "charisma": "13", 
-    "fortitude": "+2", 
-    "type": "creature", 
-    "feats": "LungeB, Skill Focus (Bluff)", 
-    "senses": "darkvision 60 ft., scent; Perception +5", 
-    "description": "A gray, lipless goblin head with serpent's fangs sits atop the sinuous black body of this greasy-scaled snake.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "13, касание 12, врасплох 11 (+2 Лвк, +1 естественная)",
+  "special_attacks": "гоблиново дыхание",
+  "intelligence": "9",
+  "melee": "укус +4 (1d4+3)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "30 футов, плавание 20 футов, рытьё 5 футов",
+  "alignment": "ХЗ",
+  "size": "Небольшой",
+  "languages": "всеобщий, гоблинский",
+  "strength": "14",
+  "constitution": "14",
+  "treasure": "обычные",
+  "init": "+2",
+  "environment": "любые подземелья и трясины",
+  "source": "Bestiary 3",
+  "charisma": "13",
+  "fortitude": "+2",
+  "type": "creature",
+  "feats": "Выпад<sup>Д</sup>, Эксперт (Блеф)",
+  "senses": "ночное зрение 60 футов, нюх; Внимание +5",
+  "description": "Туловище чёрной змеи со скользкой чешуёй увенчано гоблинской головой без губ, щеголяющей змеиными клыками.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Goblin Snake/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Goblin Snake/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once every 1d4 rounds, a goblin snake can release a disgusting belch as a standard action. Any creature within 5 feet of the goblin snake must succeed at a DC 13 Fortitude save or be sickened for 1d6 rounds by the stench. Creatures that successfully save cannot be affected by the same goblin snake's goblin breath for 24 hours. Goblin snakes and goblins are immune to this effect. This is a poison effect. The save DC is Constitution-based.", 
-                    "name": "Goblin Breath", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Goblin Snake/Special Abilities/Goblin Breath", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This ability functions similarly to a druid's wild empathy ability, but allows a goblin snake to verbally communicate with and be understood by snakes and similar serpentine reptiles. The bonus equals the goblin snake's racial Hit Dice plus its Charisma modifier and a +4 racial bonus.", 
-                    "name": "Snake Empathy", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Goblin Snake/Special Abilities/Snake Empathy", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "раз в 1d4 раунда гоблинова змея может в качестве основного действия отвратительно рыгнуть, испуская волну отвратительного смрада. Все существа в пределах 5 футов от гоблиновой змеи должны пройти испытание Стойкости со СЛ 13 или окажутся дезориентированы на 1d6 раундов из-за вони. Существа, которые успешно прошли испытание, на следующие 24 часа становятся невосприимчивы к гоблинову дыханию этой гоблиновой змеи. Гоблиновы змеи и гоблины невосприимчивы к этому эффекту. Это эффект яда. СЛ испытания зависит от Выносливости гоблиновой змеи.",
+          "name": "Гоблиново дыхание (Goblin Breath) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Goblin Snake/Special Abilities/Goblin Breath",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Tenacious predators and bullies, goblin snakes are shrill, impulsive, and endlessly hungry. When their instinctual cunning takes hold, however, these maniacal creatures exhibit all the stealth and deadly cunning of serpents coupled with the capricious destructiveness of goblins. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Cruel and selfish, goblin snakes care for little more than their next meals and indulging their unfounded arrogance. Like goblins, they can easily eat their body weight in food daily, but goblin snakes are also lazy, and are more likely to settle for easy meals rather than ones they must work to find. As a result, goblins snakes eat almost anything within reach and readily available, from carrion to rubbish (the source of their horrendous and nauseating breath). Goblin snakes delight in fresh meat, but strongly prefer having others bring it to them over hunting and killing it themselves.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Enjoying the company of snakes, goblin snakes are often accompanied by several smaller venomous serpents, which the goblin snakes use to protect their lairs and supplement their food supply. Goblin snakes are exceedingly jealous of nagas, however, envying their serpentine majesty and mastery of magic. Enterprising and cunning goblin snakes have been known to impersonate nagas, demanding tribute and food from gullible creatures in awe of the &ldquo;naga's&rdquo; supposed magical abilities. Some scholars have noted the superficial similarities between goblin snakes and nagas, and have gone as far as to theorize that the goblin snake might be a particularly weak breed of naga&mdash;a theory that most nagas do not appreciate at all.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although goblin snakes are not as smart as goblins, their terrifying shape allows them to take positions of inflated prominence within goblin society. Fearful goblins typically defer to the beasts, which well suits the goblin snakes' innate arrogance and sense of superiority. Goblin snakes affiliated with goblin tribes usually treat their goblin associates as servants at best and slaves at worst.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Goblin snakes share goblins' fear of horses (who could easily step on and crush an unwary goblin snake) and love of fire (though their lack of arms gives them little opportunity to indulge in arson), but they are not as superstitious as goblins. Goblin snakes eagerly embrace magic if given the opportunity, and it is not uncommon for a goblin snake with adept, cleric, oracle, or sorcerer class levels to serve as a goblin tribe's shaman or high priest. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "эта способность работает подобно способности друида понимание животных, но она позволяет гоблинов ой змее разговаривать со змеями и другими змеевидными рептилиями. Бонус равен сумме КЗ народа гоблиновой змеи, её модификатора Харизмы и модификатора +4 (народ).",
+          "name": "Понимание змей (Snake Empathy) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Goblin Snake/Special Abilities/Snake Empathy",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "13 (2d8+4)", 
-    "wisdom": "12", 
-    "creature_type": "Aberration", 
-    "special_qualities": "snake empathy +7", 
-    "name": "Goblin Snake", 
-    "base_attack": "+1", 
-    "skills": "Bluff +6, Intimidate +5, Knowledge (local) +3, Perception +5, Stealth +10", 
-    "reflex": "+2", 
-    "cmd": "14 (can't be tripped)", 
-    "cmb": "+2", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 3/Monsters/Goblin Snake", 
-    "organization": "solitary, pair, or nest (3-12 plus 1-6 venomous snakes)"
+      ]
+    },
+    {
+      "body": "<p>Упорные хищники и хулиганы, гоблиновы змеи визгливы, импульсивны и бесконечно голодны. Однако, когда их инстинктивная хитрость берёт верх, эти маниакальные существа демонстрируют всю скрытность и смертельную хитрость змей в сочетании с капризной разрушительностью гоблинов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Жестокие и эгоистичные гоблиновы змеи заботятся лишь о следующей трапезе и потакают своему необоснованному высокомерию. Подобно гоблинам, они могут легко съедать еду сравнимую с массой своего тела ежедневно, но гоблиновы змеи также ленивы и с большей вероятностью согласятся на легкую пищу, а не на ту, которую они должны искать. В результате гоблиновы змеи едят почти всё, что находится в пределах досягаемости и легкодоступности, от падали до мусора (источника их ужасного и тошнотворного дыхания). Гоблиновы змеи обожают свежее мясо, но предпочитают, чтобы другие приносили его им, а не охотились и убивали его сами.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Наслаждаясь компанией змей, гоблиновы змеи часто сопровождаются несколькими ядовитыми змеями меньшего размера, которых гоблиновы змеи используют для защиты своих логовищ и пополнения запасов пищи. Гоблиновы змеи чрезвычайно ревностно относятся к нагам, впрочем, это больше выражается в зависти к их змеиному величию и мастерству магии. Предприимчивые и хитрые гоблиновы змеи, как известно, выдавали себя за наг, требуя дани и еды от доверчивых существ в страхе перед предполагаемыми магическими способностями этих «наг». Некоторые ученые отметили внешнее сходство между гоблиновыми змеями и нагами и зашли так далеко, что предположили, что гоблинова змея может быть особенно слабой породой наг - теория, которую большинство наг совершенно не понимают.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя гоблиновы змеи не так умны, как гоблины, их устрашающая форма позволяет им занимать видное положение в обществе гоблинов. Боязливые гоблины обычно подчиняются этим тварям, что хорошо соответствует врожденному высокомерию и чувству превосходства гоблиновых змей. Гоблиновы змеи, связанные с племенами гоблинов, обычно обращаются со своими партнерами-гоблинами в лучшем случае как со слугами, а в худшем - как с рабами.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Гоблиновы змеи разделяют страх гоблинов перед лошадьми (которые могут легко наступить и раздавить неосторожных гоблиновых змей) и любовь к огню (хотя отсутствие оружия даёт им мало возможностей для поджога), но они не так суеверны, как гоблины. Гоблиновы змеи охотно используют магию, если предоставляется возможность, и нередко гоблинова змея с уровнями адепта, жреца, оракула или чародея служит шаманом или верховным жрецом гоблинского племени.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "13 (2d8+4)",
+  "wisdom": "12",
+  "creature_type": "Аберрация",
+  "special_qualities": "понимание змей +7",
+  "name": "Гоблинова змея",
+  "base_attack": "+1",
+  "skills": "Блеф +6, Внимание +5, Запугивание +5, Знание (краеведение) +3, Скрытность +10",
+  "reflex": "+2",
+  "cmd": "14 (нельзя сбить с ног)",
+  "cmb": "+2",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 3/Monsters/Goblin Snake",
+  "organization": "одиночка, пара или гнездо (3-12 и 1-6 ядовитых змей)"
 }

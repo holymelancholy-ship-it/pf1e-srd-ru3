@@ -1,0 +1,86 @@
+{
+  "name": "Горный тур",
+  "engName": "Mountain aurochs",
+  "type": "creature",
+  "source": "Rise of the Runelords",
+  "url": "https://pathfinder.family/bestiary/beast/mountainAurochs",
+  "cr": "4",
+  "xp": "1200",
+  "alignment": "",
+  "size": "Огромный (длинный)",
+  "creature_type": "Животное",
+  "creature_subtype": "",
+  "super_race": "Усиленный великанский тур. Нейтральное огромный животное.",
+  "init": "+1",
+  "senses": "нюх, сумеречное зрение; Внимание +11",
+  "aura": "",
+  "ac": "20, касание 11, врасплох 19 (+1 Лвк, +9 естественная)",
+  "hp": "34 (3d8+21)",
+  "fortitude": "+8",
+  "reflex": "+5",
+  "will": "+3",
+  "defensive_abilities": "",
+  "dr": "",
+  "immune": "",
+  "resist": "",
+  "sr": "",
+  "weaknesses": "",
+  "speed": "40 футов",
+  "melee": "рога +10 (2d6+13)",
+  "ranged": "",
+  "space": "15 футов",
+  "reach": "10 футов",
+  "special_attacks": "затаптывание (2d6+13, СЛ 17), стадный бег",
+  "spells": [],
+  "base_attack": "+2",
+  "cmb": "+14",
+  "cmd": "25 (29 против сбивания с ног)",
+  "strength": "31",
+  "dexterity": "12",
+  "constitution": "25",
+  "intelligence": "2",
+  "wisdom": "15",
+  "charisma": "8",
+  "feats": "Двужильный, Эксперт (Внимание)",
+  "skills": "Внимание +11",
+  "racial_modifiers": "",
+  "languages": "",
+  "special_qualities": "",
+  "gear": "",
+  "combat_gear": "",
+  "other_gear": "",
+  "environment": "равнины с умеренным климатом",
+  "organization": "одиночка, пара или стадо (3-30)",
+  "treasure": "нет",
+  "description": "",
+  "body": "<p class=\"indent\">Туры - крупные стадные животные, аналогичные одомашненному крупному рогатому скоту. Дикие быки, зубры, обладают такими же параметрами. </p>",
+  "sections": [
+    {
+      "type": "section",
+      "name": "Особые способности",
+      "sections": [
+        {
+          "type": "ability",
+          "name": "Стадный бег (Экс)",
+          "body": "стадный бег происходит, когда три или более существа, обладающих этой способностью, проводят атаку затаптыванием, находясь рядом друг с другом. Во время стадного бега существа могут затоптать противника равного или меньшего размера, а СЛ испытания против затаптывания увеличивается на 2."
+        }
+      ]
+    }
+  ],
+  "api_extra": {
+    "isUnique": false,
+    "names": "Горный тур",
+    "climate": {
+      "name": "Умеренный",
+      "alias": "temperate"
+    },
+    "terrain": {
+      "name": "Горы",
+      "alias": "mountain"
+    },
+    "parent": {
+      "name": "Тур",
+      "alias": "aurochs"
+    }
+  }
+}

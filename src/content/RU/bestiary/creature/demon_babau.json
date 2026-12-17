@@ -1,87 +1,87 @@
 {
-    "dexterity": "13", 
-    "ac": "19, touch 11, flat-footed 18 (+1 Dex, +8 natural)", 
-    "special_attacks": "sneak attack +2d6", 
-    "intelligence": "14", 
-    "racial_modifiers": "+8 Perception, +8 Stealth", 
-    "resist": "acid 10, cold 10, fire 10", 
-    "melee": "2 claws +12 (1d6+5), bite +12 (1d6+5) or longspear +12/+7 (1d8+7/x3), bite +7 (1d6+2)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "30 ft.", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "languages": "Abyssal, Celestial, Draconic; telepathy 100 ft.", 
-    "strength": "21", 
-    "constitution": "20", 
-    "space": "5 ft.", 
-    "treasure": "standard (longspear, other treasure)", 
-    "init": "+5", 
-    "environment": "any (Abyss)", 
-    "source": "Bestiary", 
-    "charisma": "16", 
-    "immune": "electricity, poison", 
-    "fortitude": "+10", 
-    "spells": [
+  "dexterity": "13",
+  "ac": "19, касание 11, врасплох 18 (+1 Лвк, +8 естественная)",
+  "special_attacks": "атака исподтишка +2d6",
+  "intelligence": "14",
+  "racial_modifiers": "+8 к Вниманию, +8 к Скрытности",
+  "resist": "кислота 10, огонь 10, холод 10",
+  "melee": "2 удара когтями +12 (1d6+5), укус +12 (1d6+5) или длинное копьё +12/+7 (1d8+7/x3), укус +7 (1d6+2)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "30 футов",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "languages": "демонический, драконий, небесный; телепатия 100 футов",
+  "strength": "21",
+  "constitution": "20",
+  "space": "5 футов",
+  "treasure": "обычные (длинное копьё, другие сокровища)",
+  "init": "+5",
+  "environment": "любая (Бездна)",
+  "source": "Bestiary",
+  "charisma": "16",
+  "immune": "электричество, яд",
+  "fortitude": "+10",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 7):</b></p>\n<ul>\n    <li>Постоянные - увидеть невидимое.</li>\n    <li>Неограниченно - высшая телепортация (только сам заклинатель и 50 фунтов предметов), рассеивание магии, тьма.</li>\n    <li>1/день - призыв (3 круг, 1 бабау с шансом 40%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Стальная воля, Улучшенная инициатива, Эксперт (Скрытность)",
+  "senses": "ночное зрение 60 футов, увидеть невидимое; Внимание +19",
+  "description": "Это истощённое существо выглядит как рогатый человеческий скелет, плотно обтянутый сочащейся слизью кожей.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Demon/Babau/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 7th)<p class=\"stat-block-2\">Constant-<i>see invisibility</i></p><p class=\"stat-block-2\">At will-<i>darkness, dispel magic, greater teleport</i> (self plus 50 lbs. of objects only)</p><p class=\"stat-block-2\">1/day-summon (level 3, 1 babau at 40%)</p>"
+          "body": "кожа бабау покрыта слоем едкой слизи. Любое существо, попавшее по этому демону естественным оружием или безоружным ударом, получает 1d8 урона кислотой, если не пройдёт испытание Реакции со СЛ 18. Оружие ближнего боя, которым атакован бабау, при попадании получает 1d8 урона кислотой, если его носитель не пройдёт испытание Реакции со СЛ 18. Если этот урон превышает твёрдость предмета, оружие становится сломанным. Боеприпасы, попавшие в бабау, автоматически разрушаются после нанесения демону урона.",
+          "name": "Защитная слизь (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Demon/Babau/Special Abilities/Protective Slime",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Improved Initiative, Iron Will, Skill Focus (Stealth)", 
-    "senses": "darkvision 60 ft., see invisibility; Perception +19", 
-    "description": "This emaciated figure looks like a horned human skeleton smothered within a bone-tight hide of slimy leather.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Demon/Babau/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A layer of acidic slime coats a babau's skin. Any creature that strikes a babau with a natural attack or unarmed strike takes 1d8 points of acid damage from this slime if it fails a DC 18 Reflex save. A creature that strikes a babau with a melee weapon must make a DC 18 Reflex save or the weapon takes 1d8 points of acid damage; if this damage penetrates the weapon's hardness, the weapon gains the broken condition. Ammunition that strikes a babau is automatically destroyed after it inflicts its damage.", 
-                    "name": "Protective Slime", 
-                    "url": "pfsrd://Bestiary/Monsters/Demon/Babau/Special Abilities/Protective Slime", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The babau is an assassin, a murderer, and a sadist&mdash;certainly not traits unusual in the demons, yet the babau's penchant for stealth and surprise sets it apart from its generally less-subtle kin. With no need to eat (although most babaus relish the flavor of mortal meat on their thin, raspy tongues), a babau can wait in ambush for years or decades&mdash;their inhuman patience in anticipating a well-conceived murder also setting them apart from the other denizens of the Abyss. Babaus obsess over the act of killing and take great pride in their grisly art, often leaving behind some form of grim marker or obscure signature, whether it be a distinctive modus operandi, an unnerving token, or other profane evidence. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A babau typically carries a longspear or other weapon with which it can strike at foes beyond its normal reach, but given the opportunity, a babau prefers to fight with its teeth or claws. The foul, caustic sludge that constantly seeps from their flesh prevents them from wearing armor unless it is specially treated or resistant to acid.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A babau is 6 feet tall but weighs only 140 pounds. They form from mortal souls of lone killers&mdash;those who, in life, took pleasure in more personal and intimate murders. Loosed upon the Material Plane, a babau often finds itself in the same role, haunting the shadowy corners of the world as remorseless assassins.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "73 (7d10+35)", 
-    "reach": "5 ft. (10 ft. with longspear)", 
-    "wisdom": "13", 
-    "defensive_abilities": "protective slime", 
-    "creature_type": "Outsider", 
-    "dr": "10/cold iron or good", 
-    "name": "Demon, Babau", 
-    "base_attack": "+7", 
-    "skills": "Acrobatics +11, Climb +12, Disable Device +11, Escape Artist +11, Perception +19, Sense Motive +11, Sleight of Hand +11, Stealth +22", 
-    "reflex": "+6", 
-    "cmd": "23", 
-    "cmb": "+12", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary/Monsters/Demon/Babau", 
-    "sr": "17", 
-    "organization": "solitary, pair, or gang (3-8)", 
-    "creature_subtype": "chaotic, demon, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Бабау - убийца, мясник и садист, что, в общем, характерно для многих обитателей Бездны, но пристрастие к скрытности и внезапности выделяет его среди прочих демонов, которые обычно прут напролом. Бабау не нуждается в еде (хоть и обожает вкус смертной плоти), поэтому может находиться в засаде годами и даже десятилетиями, с поистине нечеловеческим терпением выжидая наилучшего момента для удара, чем также отличается от прочих обитателей Бездны. Бабау одержимы убийствами и считают совершённые злодеяния поводом для гордости, поэтому часто оставляют своеобразный «автограф», убивая определённым способом или оставляя на месте содеянного какой-нибудь жуткий опознавательный знак.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Бабау обычно вооружён длинным копьём или схожим оружием, позволяющим поражать врагов вне зоны обычной досягаемости, но, несмотря на это, предпочитает сражаться при помощи зубов и когтей. Густая едкая жижа, постоянно сочащаяся из пор их кожи, не даёт им носить доспех, если он не обработан особым образом или не сделан из материала, устойчивого к кислоте.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рост бабау - 6 футов, а вес - всего 140 фунтов. Эти демоны рождаются из душ маньяков-одиночек, которые при жизни считали убийство привычным и любимым делом. Появившись на Материальном плане, бабау зачастую оказывается в уже знакомой роли безжалостного убийцы, поджидающего очередную жертву во тьме.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "73 (7d10+35)",
+  "reach": "5 футов (10 футов для длинного копья)",
+  "wisdom": "13",
+  "defensive_abilities": "защитная слизь",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/добро или холодное железо",
+  "name": "Бабау",
+  "base_attack": "+7",
+  "skills": "Акробатика +11, Внимание +19, Изворотливость +11, Лазание +12, Ловкость рук +11, Механика +11, Проницательность +11, Скрытность +22",
+  "reflex": "+6",
+  "cmd": "23",
+  "cmb": "+12",
+  "will": "+5",
+  "url": "pfsrd://Bestiary/Monsters/Demon/Babau",
+  "sr": "17",
+  "organization": "одиночка, пара или банда (3-8)",
+  "creature_subtype": "хаотичный, демон, злой, экстрапланарный"
 }

@@ -1,128 +1,128 @@
 {
-    "dexterity": "18", 
-    "ac": "27, touch 13, flat-footed 23 (+4 Dex, +14 natural, -1 size)", 
-    "special_attacks": "horrific appearance (DC 20)", 
-    "intelligence": "13", 
-    "resist": "acid 10, electricity 10, fire 10", 
-    "melee": "2 slams +19 (1d6+8/19-20 plus 1 Con damage), bite +19 (2d6+8 plus poison), 2 tentacles +14 (1d6+4)", 
-    "cr": "12", 
-    "xp": "19,200", 
-    "speed": "40 ft.", 
-    "alignment": "CE", 
-    "size": "Large", 
-    "languages": "Abyssal; telepathy 100 ft.", 
-    "strength": "26", 
-    "constitution": "24", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+4", 
-    "environment": "any (the Abyss)", 
-    "source": "Bestiary 2", 
-    "charisma": "19", 
-    "immune": "cold, poison, mind-affecting effects", 
-    "fortitude": "+15", 
-    "spells": [
+  "dexterity": "18",
+  "ac": "28, касание 14, врасплох 24 (+4 Лвк, +14 естественная)",
+  "special_attacks": "жуткий облик (СЛ 20)",
+  "intelligence": "13",
+  "resist": "кислота 10, огонь 10, электричество 10",
+  "melee": "2 крушащих удара +19 (1d6+8/19-20 и 1 урон Вын), укус +19 (2d6+8 и яд), 2 щупальца +14 (1d6+4)",
+  "cr": "12",
+  "xp": "19200",
+  "speed": "40 футов",
+  "alignment": "ХЗ",
+  "size": "Крупный (длинный)",
+  "languages": "демонический; телепатия 100 футов",
+  "strength": "26",
+  "constitution": "24",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+4",
+  "environment": "любая (Бездна)",
+  "source": "Bestiary 2",
+  "charisma": "19",
+  "immune": "холод, яд, воздействующие на разум эффекты",
+  "fortitude": "+15",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 12; концентрация +16):</b></p>\n<ul>\n    <li>Постоянные - мистическое зрение, хождение по воздуху.</li>\n    <li>Неограниченно - молот хаоса (СЛ 18), тьма.</li>\n    <li>З/день - быстрая тьма, замешательство (СЛ 18), защита от принципиальности, рассеивание магии.</li>\n    <li>1/день - планарный переход (СЛ 21).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бой вслепую, Быстрое псевдозаклинание (тьма), Жестокий удар, Молниеносная реакция, Улучшенный критический удар (крушащий удар), Сокрушительный удар",
+  "senses": "ночное зрение 60 футов, нюх; Внимание +18",
+  "description": "У этой скользкой извивающейся массы щупалец и стебельчатых ртов один огромный отвратительный глаз и клыкастая пасть вместо живота.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th; concentration +16)<p class=\"stat-block-2\">Constant-<i>air walk, arcane sight</i></p><p class=\"stat-block-2\">At will-<i>chaos hammer</i> (DC 18), <i>darkness</i></p><p class=\"stat-block-2\">3/day-<i>confusion</i> (DC 18), quickened <i>darkness</i>, <i>dispel magic</i>, <i>protection from law</i></p><p class=\"stat-block-2\">1/day-<i>plane shift</i> (DC 21)</p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Blind-Fight, Improved Critical (slam), Lightning Reflexes, Power Attack, Quicken Spell-Like Ability (darkness), Vital Strike", 
-    "senses": "darkvision 60 ft., scent; Perception +18", 
-    "description": "This slippery, writhing mass of tentacles and stalked mouths has one huge hideous eye and a fanged maw for a belly.", 
-    "sections": [
+          "body": "чернобуй источает ауру злой тревоги в радиусе 30 футов. Любое принципиальное или доброе существо в области действия ауры получает штраф -1 ко всем проверкам атаки и урона оружием. Принципиальные добрые существа получают штраф -3 и, впервые войдя в область действия ауры, должны пройти испытание Стойкости со СЛ 20 или же становятся дезориентированными пока находятся в области действия ауры. СЛ испытания зависит от Харизмы чернобуя.",
+          "name": "Аура неудачи (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue/Special Abilities/Aura of Misfortune",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
+          "body": "в качестве основного действия клипот может заставить всех живых существ в пределах 30 футов осознать его жуткий облик. Успешное испытание воли со СЛ 20 отменяет эффект. Это взгляд, воздействующий на разум. Существа, подпавшие под действие жуткого облика чернобуя, парализованы от отвращения на 2d6 раундов. Парализованное существо может проходить новое испытание каждый раунд, чтобы отменить эффект, при условии, что существо не знает, что чернобуй рядом, и не находится в 30 футах от него.",
+          "name": "Жуткий облик (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue/Special Abilities/Horrific Appearance",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "чернобуй в области яркого света получает 1 урон Вын в минуту, пока остаётся в ней.",
+          "name": "Уязвимость к свету (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue/Special Abilities/Light Vulnerability",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "укус - ранение; Испытание: Стойкости со СЛ 23; Частота: 1/раунд до 6 раундов; Действие: потеря 1d2 Вын; Лечение: 1 испытание. Густой оранжевый яд чернобуя частично живой. Как только жертва излечена от яда (после прохождения испытания или применения эффекта вроде нейтрализации яда или же по окончании длительности), оранжевая жидкость вырывается из тела жертвы, нанося ив урона Харизме, после чего жертва без сознания на 2d6 раундов, если только она не пройдёт последнее испытание Стойкости со СЛ 23. СЛ испытания зависит от Харизмы чернобуя.",
+          "name": "Яд (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Chernobue Venom",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue/Special Abilities/Poison/Chernobue Venom",
+              "type": "affliction",
+              "contracted": "ранение",
+              "effect": "1d2 Constitution drain",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 23",
+              "sections": [
                 {
-                    "body": "A chernobue radiates an aura of evil malaise to a radius of 30 feet. All lawful or good creatures in this area take a &ndash;1 penalty on attack rolls and weapon damage rolls. Lawful good creatures take a &ndash;3 penalty and upon first entering the aura must make a DC 20 Fortitude save or be sickened for as long as they remain in the area. This ability is Charisma-based.", 
-                    "name": "Aura of Misfortune", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue/Special Abilities/Aura of Misfortune", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Creatures that succumb to a chernobue's horrific appearance become paralyzed with disgust for 2d6 rounds; a paralyzed creature gets a new save each round to recover from the effect, provided he is no longer aware of the chernobue or within 30 feet of it.", 
-                    "name": "Horrific Appearance", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue/Special Abilities/Horrific Appearance", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A chernobue within an area of bright light takes 1 point of Constitution damage per minute it remains in the area.", 
-                    "name": "Light Vulnerability", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue/Special Abilities/Light Vulnerability", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The save DC is Constitution-based. Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Chernobue Venom", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue/Special Abilities/Poison/Chernobue Venom", 
-                            "type": "affliction", 
-                            "contracted": "injury", 
-                            "effect": "1d2 Constitution drain", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 23", 
-                            "sections": [
-                                {
-                                    "body": "The thick, orange poison injected by a chernobue is semi-alive. As soon as the poisoned victim is cured of the poison (by making a save, being targeted with an effect like neutralize poison, or enduring the full duration of the poison), the orange fluid bursts from the victim's body, causing 1d6 Charisma damage and rendering the victim unconscious for 2d6 rounds unless he makes a final DC 23 Fortitude save.", 
-                                    "source": "Bestiary 2", 
-                                    "type": "section"
-                                }
-                            ]
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
+                  "body": "<p>Чернобуй - это живое проявление мерзкой плодовитости Бездны - чудовищная инопланетная беременность, ставшая плотью. Заражая существ заразой Бездны, которую несут, они распространяют боль и несчастья везде, где шлепают шупальцами и корчатся телами - а благодаря своей способности смены плана они готовы распространить свою грязь по всей мультивселенной. Чернобуй достигает в длину 13 футов и весит 500 фунтов.</p>",
+                  "source": "Bestiary 2",
+                  "type": "section"
                 }
-            ]
-        }, 
-        {
-            "body": "<p>The chernobue is a living manifestation of the vile fecundity of the Abyss&mdash;a monstrous, alien pregnancy made flesh. By infecting creatures with the Abyssal taint they carry, they spread pain and misfortune wherever they flop and writhe&mdash;and with their <i>plane shift</i> ability, they are ready to spread their filth throughout the multiverse. A chernobue is 13 feet long and weighs 500 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+              ]
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "150 (12d10+84)", 
-    "weaknesses": "light vulnerability", 
-    "reach": "5 ft. (10 ft. with slams and tentacles)", 
-    "wisdom": "17", 
-    "creature_type": "Outsider", 
-    "dr": "10/lawful", 
-    "name": "Qlippoth, Chernobue", 
-    "base_attack": "+12", 
-    "skills": "Acrobatics +19 (+23 jump), Escape Artist +19, Intimidate +19, Knowledge (planes) +16, Perception +18, Sense Motive +18, Stealth +15", 
-    "reflex": "+10", 
-    "cmd": "35 (39 vs. trip)", 
-    "cmb": "+21", 
-    "will": "+11", 
-    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue", 
-    "aura": "misfortune (30 ft.)", 
-    "sr": "23", 
-    "organization": "solitary, pair, or gang (3-6)", 
-    "creature_subtype": "chaotic, evil, extraplanar, qlippoth"
+      ]
+    },
+    {
+      "body": "<p>The chernobue is a living manifestation of the vile fecundity of the Abyss&mdash;a monstrous, alien pregnancy made flesh. By infecting creatures with the Abyssal taint they carry, they spread pain and misfortune wherever they flop and writhe&mdash;and with their <i>plane shift</i> ability, they are ready to spread their filth throughout the multiverse. A chernobue is 13 feet long and weighs 500 pounds.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "150 (12d10+84)",
+  "weaknesses": "уязвимость к свету",
+  "reach": "5 футов (10 футов для крушащих ударов и щупалец)",
+  "wisdom": "17",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/принципиальность",
+  "name": "Чернобуй",
+  "base_attack": "+12",
+  "skills": "Акробатика +19 (+23 при прыжках), Внимание +18, Запугивание +19, Знание (планы) +16, Изворотливость +19, Проницательность +18, Скрытность +15",
+  "reflex": "+10",
+  "cmd": "35 (39 против сбивания с ног)",
+  "cmb": "+21",
+  "will": "+11",
+  "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Chernobue",
+  "aura": "неудача (30 футов)",
+  "sr": "23",
+  "organization": "одиночка, пара или группа (3-6)",
+  "creature_subtype": "хаотичный, злой, экстрапланарный, qlippoth"
 }

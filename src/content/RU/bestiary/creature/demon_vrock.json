@@ -1,101 +1,101 @@
 {
-    "dexterity": "15", 
-    "ac": "22, touch 11, flat-footed 20 (+2 Dex, +11 natural, -1 size)", 
-    "special_attacks": "dance of ruin, spores, stunning screech", 
-    "intelligence": "14", 
-    "racial_modifiers": "+8 Perception", 
-    "resist": "acid 10, cold 10, fire 10", 
-    "melee": "2 claws +13 (2d6+5), bite +13 (1d8+5), 2 talons +13 (1d6+5)", 
-    "cr": "9", 
-    "xp": "6,400", 
-    "speed": "30 ft., fly 50 ft. (average)", 
-    "alignment": "CE", 
-    "size": "Large", 
-    "languages": "Abyssal, Celestial, Common; telepathy 100 ft.", 
-    "strength": "21", 
-    "constitution": "25", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+6", 
-    "environment": "any (Abyss)", 
-    "source": "Bestiary", 
-    "charisma": "16", 
-    "immune": "electricity, poison", 
-    "fortitude": "+13", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "23, касание 12, врасплох 21 (+2 Лвк, +11 естественная)",
+  "special_attacks": "пляска разрушения, споры, шокирующий крик",
+  "intelligence": "14",
+  "racial_modifiers": "+8 к Вниманию",
+  "resist": "кислота 10, огонь 10, холод 10",
+  "melee": "2 удара когтями +13 (2d6+5), укус +13 (1d8+5), 2 лапы +13 (1d6+5)",
+  "cr": "9",
+  "xp": "6400",
+  "speed": "30 футов, полёт 50 футов (средняя маневренность)",
+  "alignment": "ХЗ",
+  "size": "Крупный (высокий)",
+  "languages": "всеобщий, демонический, небесный; телепатия 100 футов",
+  "strength": "21",
+  "constitution": "25",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+6",
+  "environment": "любая (Бездна)",
+  "source": "Bestiary",
+  "charisma": "16",
+  "immune": "электричество, яд",
+  "fortitude": "+13",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 12):</b></p>\n<ul>\n    <li>Неограниченно - высшая телепортация (только сам заклинатель и 50 фунтов предметов), телекинез (СЛ 18).</li>\n    <li>1/день - героизм, зеркальное отражение, призыв (3 круг, 1 врак с шансом 35%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Бойня, Молниеносная реакция, Сокрушительный удар, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов; Внимание +23",
+  "description": "Эта демоническая помесь человека и огромного грифа окружена облаком спор и перьев.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Demon/Vrock/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th)<p class=\"stat-block-2\">At will-<i>greater teleport</i> (self plus 50 lbs. of objects only), <i>telekinesis</i> (DC 18)</p><p class=\"stat-block-2\">1/day-<i>heroism</i>, <i>mirror image</i>, summon (level 3, 1 vrock 35%)</p>"
+          "body": "врак может плясать и петь в качестве действия полного хода. По прошествии 3 раундов пляски вокруг него происходит взрыв энергии, наносящий всем существам в пределах 100 футов 5d6 урона электричеством (испытание Реакции со СЛ 17 уменьшает этот урон вдвое). Если к танцу присоединяются другие враки, то за каждого нового демона урон увеличивается на 5d6, а СЛ испытания - на 1, урон достигает максимального значения 20d6, когда пляшут четыре и более враков (при дальнейшем увеличении количества враков СЛ испытания продолжает расти, а урон - нет). Пляска немедленно прекращается и должна быть начата сначала, если любой из пляшущих враков убит, в шоке или по любой другой причине не в состоянии плясать. СЛ испытания зависит от Харизмы врака.",
+          "name": "Пляска разрушения (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Demon/Vrock/Special Abilities/Dance of Ruin",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "один раз в три раунда в качестве свободного действия врак может выпустить облако спор. Соседние существа получают 1d8 урона от спор и 1d4 урона за раунд на протяжении 10 раундов, когда споры прорастают, превращаясь в толстые зелёные лианы, которые хоть и уродливы, но сами по себе не опасны и засыхают через 1d4 дней, если не будут срублены ранее. Споры можно уничтожить, сотворив на поражённое существо заклинание благословение или окропив его святой водой. От этой способности также спасают эффекты, дающие невосприимчивость к болезням или исцеляющие их.",
+          "name": "Споры (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Demon/Vrock/Special Abilities/Spores",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "раз в час врак может издать пронзительный крик. Все существа в облаке радиусом 30 футов (кроме демонов) должны пройти испытание Стойкости со СЛ 21 или оказаться в шоке на 1 раунд. СЛ испытания зависит от Выносливости врака.",
+          "name": "Шокирующий крик (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Demon/Vrock/Special Abilities/Stunning Screech",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Cleave, Combat Reflexes, Improved Initiative, Lightning Reflexes, Power Attack", 
-    "senses": "darkvision 60 ft.; Perception +23", 
-    "description": "A cloud of spores and a trail of feathers surrounds this twisted cross between a man and a gigantic vulture.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Demon/Vrock/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A vrock can dance and chant as a full-round action&mdash;at the end of 3 rounds, a crackling wave of energy explodes from the vrock, dealing 5d6 points of electricity damage to all creatures within 100 feet. A DC 17 Reflex save halves this damage. For each additional vrock that joins in the dance, the damage increases by 5d6 and the DC to avoid the effect increases by +1, to a maximum of 20d6 when four or more vrocks are dancing (the DC continues to increase with additional vrocks, but the damage does not). The dance immediately ends and must be started anew if any of the participating vrocks is slain, stunned, or otherwise prevented from dancing. The save DC is Charisma-based.", 
-                    "name": "Dance of Ruin", 
-                    "url": "pfsrd://Bestiary/Monsters/Demon/Vrock/Special Abilities/Dance of Ruin", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A vrock can release a cloud of spores from its body once every 3 rounds as a free action. Adjacent creatures take 1d8 points of damage from the spores, plus 1d4 points of damage per round for 10 rounds as the spores grow into thick green vines. Although ugly, the vines are harmless and wither away in 1d4 days if not shaved off before then. The spores can be destroyed by casting bless on the affected creatures or by sprinkling them with holy water. This attack can also be halted by effects that remove or provide immunity to disease.", 
-                    "name": "Spores", 
-                    "url": "pfsrd://Bestiary/Monsters/Demon/Vrock/Special Abilities/Spores", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per hour, a vrock can emit a shrill screech. All creatures except demons within a 30-foot-radius spread must succeed on a DC 21 Fortitude save or be stunned for 1 round. The save DC is Constitution-based.", 
-                    "name": "Stunning Screech", 
-                    "url": "pfsrd://Bestiary/Monsters/Demon/Vrock/Special Abilities/Stunning Screech", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Profane champions of the Abyss, vrocks embody all the rage, hatred, and violence of that despicable realm. As ravenous and grotesquely opportunistic as the scavengers they resemble, vrocks delight in bloodshed, relishing the sounds and sensations of ripping the still-pulsing entrails from a living husk. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical vrock stands 8 feet tall and weighs 400 pounds. Vrocks generally form from the evil souls of hateful and wrathful mortals, particularly those who were career criminals, mercenaries, or assassins.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "112 (9d10+63)", 
-    "reach": "10 ft.", 
-    "wisdom": "16", 
-    "creature_type": "Outsider", 
-    "dr": "10/good", 
-    "name": "Demon, Vrock", 
-    "base_attack": "+9", 
-    "skills": "Fly +12, Intimidate +15, Knowledge (planes) +14, Perception +23, Sense Motive +15, Spellcraft +14, Stealth +10, Survival +15", 
-    "reflex": "+10", 
-    "cmd": "27", 
-    "cmb": "+15", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary/Monsters/Demon/Vrock", 
-    "sr": "20", 
-    "organization": "solitary, pair, or gang (3-10)", 
-    "creature_subtype": "chaotic, demon, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Враки - нечестивые воители Бездны, воплощающие её гнев, жестокость и ненависть. Ненасытные, словно стервятники, они наслаждаются резнёй и кровопролитием, ибо ничто не приносит им большего удовольствия, чем ощущение подрагивающих внутренностей, вырванных из ещё живой жертвы.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Обычно рост врака составляет 8 футов, а вес - 400 фунтов. Враки рождаются из душ гневливых и полных ненависти смертных: наёмных убийц, профессиональных преступников и наймитов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "112 (9d10+63)",
+  "reach": "10 футов",
+  "wisdom": "16",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/добро",
+  "name": "Врак",
+  "base_attack": "+9",
+  "skills": "Внимание +23, Выживание +15, Запугивание +15, Знание (планы) +14, Колдовство +14, Полёт +12, Проницательность +15, Скрытность +10",
+  "reflex": "+10",
+  "cmd": "27",
+  "cmb": "+15",
+  "will": "+6",
+  "url": "pfsrd://Bestiary/Monsters/Demon/Vrock",
+  "sr": "20",
+  "organization": "одиночка, пара или группа (3-10)",
+  "creature_subtype": "хаотичный, демон, злой, экстрапланарный"
 }

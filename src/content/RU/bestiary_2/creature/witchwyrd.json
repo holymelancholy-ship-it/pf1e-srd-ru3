@@ -1,82 +1,82 @@
 {
-    "dexterity": "15", 
-    "ac": "19, touch 12, flat-footed 17 (+4 armor, +2 Dex, +3 natural)", 
-    "special_attacks": "force bolt", 
-    "intelligence": "18", 
-    "melee": "ranseur +11/+6 (2d4+4/&times;3), 2 slams +6 (1d4+1 plus grab) or<p class=\"stat-block-2\">4 slams +11 (1d4+3 plus grab)</p>", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "30 ft.", 
-    "alignment": "LN", 
-    "size": "Medium", 
-    "languages": "Common, Draconic, one or more planar languages; tongues", 
-    "strength": "16", 
-    "constitution": "17", 
-    "space": "5 ft.", 
-    "treasure": "double", 
-    "init": "+6", 
-    "environment": "any land", 
-    "source": "Bestiary 2", 
-    "charisma": "20", 
-    "fortitude": "+7", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "19, касание 12, врасплох 17 (+2 Лвк, +4 броня, +3 естественная)",
+  "special_attacks": "силовой разряд",
+  "intelligence": "18",
+  "melee": "рунка +11/+6 (2d4+4/x3), 2 крушащий удара +6 (1d4+1 и захват) или 4 крушащий удара +11 (1d4+3 и захват)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "30 футов",
+  "alignment": "ПН",
+  "size": "Средний",
+  "languages": "всеобщий, драконий, один или больше планарных языков; <i>полиглот</i>",
+  "strength": "16",
+  "constitution": "17",
+  "space": "5 футов",
+  "treasure": "удвоенные",
+  "init": "+6",
+  "environment": "любая земля",
+  "source": "Bestiary 2",
+  "charisma": "20",
+  "fortitude": "+7",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 8; концентрация +13):</b></p>\n<ul>\n    <li>Постоянно — <i>обнаружение магии</i>, <i>парящий диск</i>, <i>магический доспех</i>, <i>устойчивость к стихии</i> (одна за раз), <i>невидимый слуга</i>.</li>\n    <li>3/день — <i>рассеивание магии</i>, <i>марево</i>, <i>внушение</i> (СЛ 18).</li>\n    <li>1/день — <i>дверь в пространстве</i>, <i>силовая сфера</i> (СЛ 19).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Отбивание стрел<sup>Д</sup>, Внушительная стойкость, Улучшенная инициатива, Стальная воля, Убедительность",
+  "senses": "ночное зрение 60 футов, <i>обнаружение магии</i>; Внимание +8",
+  "description": "Этот серокожий гуманоид носит прекрасные красные одежды. У существа четыре руки, каждая из которых заканчивается трёхпалой ладонью.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Witchwyrd/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 8th; concentration +13)<p class=\"stat-block-2\">Constant-<i>detect magic</i>, <i>floating disk</i>, <i>mage armor</i>, <i>resist energy</i> (one at a time), <i>unseen servant</i></p><p class=\"stat-block-2\">3/day-<i>dispel magic</i>, <i>displacement</i>, <i>suggestion</i> (DC 18)</p><p class=\"stat-block-2\">1/day-<i>dimension door</i>, <i>resilient sphere</i> (DC 19)</p>"
+          "body": "один раз в раунд ведьмовской удел может использовать свободную руку, чтобы «поймать» выпущенную в него <i>волшебную стрелу</i>. Это поглощает стрелу и вокруг этой руки (которая больше не считается свободной) появляется светящийся нимб. Энергия длится 6 раундов или до тех пор, пока не будет использована для создания силового разряда. Чтобы использовать эту способность, ведьмовской удел должен знать о приближающейся <i>волшебной стреле</i> и не должен быть застигнутым врасплох.",
+          "name": "Поглощение Силы (Absorb Force) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Witchwyrd/Special Abilities/Absorb Force",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "ведьмовской удел может «бросить» <i>волшебную стрелу</i> (1d4+1 урона) из каждой свободной руки свободным действием (максимум два за раунд). Если он поглотил <i>волшебную стрелу</i>, он может бросить дополнительный силовой разряд в этом раунде, расходуя поглощенную энергию (максимум два дополнительных разряда за раунд).",
+          "name": "Силовой разряд (Force Bolt) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Witchwyrd/Special Abilities/Force Bolt",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Deflect ArrowsB, Great Fortitude, Improved Initiative, Iron Will, Persuasive", 
-    "senses": "darkvision 60 ft., detect magic; Perception +8", 
-    "description": "This gray-skinned humanoid wears fine red robes. The being has four arms, each ending in a three-fingered hand. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Witchwyrd/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per round, a witchwyrd can use a free hand to &ldquo;catch&rdquo; a magic missile fired at it. This absorbs the missile and manifests as a glowing nimbus around that hand (which is no longer considered free). The energy lasts 6 rounds or until it is used to create a force bolt. To use this ability, the witchwyrd must be aware of the incoming magic missile and cannot be flat-footed.", 
-                    "name": "Absorb Force", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Witchwyrd/Special Abilities/Absorb Force", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A witchwyrd can &ldquo;throw&rdquo; a magic missile (1d4+1 damage) from each free hand as a free action (maximum of two per round). If it has absorbed a magic missile, it can throw an additional force bolt that round, expending the absorbed energy (maximum of two additional bolts per round).", 
-                    "name": "Force Bolt", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Witchwyrd/Special Abilities/Force Bolt", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Alien merchants that travel between planets and planes, witchwyrds stand 7 feet tall, weigh 300 pounds, and are covered in hairless blue-gray skin. Witchwyrds new to a market or eager to avoid identification during an important business deal fold their second sets of flexible arms behind their backs and dress in robes, the better to pass as a less-infamous humanoid race. Witchwyrds tend to prefer the driest, warmest regions of the areas they visit&mdash;perhaps an indicator of their mysterious home world.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "68 (8d10+24)", 
-    "reach": "5 ft. (10 ft. with ranseur)", 
-    "wisdom": "13", 
-    "defensive_abilities": "absorb force", 
-    "creature_type": "Monstrous Humanoid", 
-    "dr": "5/magic", 
-    "name": "Witchwyrd", 
-    "base_attack": "+8", 
-    "skills": "Appraise +12, Bluff +13, Diplomacy +11, Intimidate +18, Knowledge (arcana) +12, Knowledge (geography) +12, Knowledge (planes) +12, Perception +8, Sense Motive +5, Use Magic Device +9", 
-    "reflex": "+8", 
-    "cmd": "23", 
-    "cmb": "+11 (+15 grapple)", 
-    "will": "+9", 
-    "url": "pfsrd://Bestiary 2/Monsters/Witchwyrd", 
-    "organization": "solitary, entourage (1 witchwyrd and 2-5 humanoid guards), or enclave (2-5 witchwyrds and 11-20 humanoid guards)"
+      ]
+    },
+    {
+      "body": "<p>Инопланетные торговцы, путешествующие между планетами и планами, ведьмовские уделы ростом 7 футов, весят 300 фунтов и покрыты безволосой серо-голубой кожей. Ведьмовские уделы, которые приходят на новый рынок или стремятся избежать идентификации во время важной деловой сделки, складывают нижние гибкие руки за спину и одеваются в мантии, чтобы лучше сойти за менее печально известный гуманоидный народ. Ведьмовские уделы склонны предпочитать самые сухие, самые тёплые регионы мест, которые они посещают - возможно, это указывает на их таинственный родной мир.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "68 (8d10+24)",
+  "reach": "5 футов (10 футов с рункой)",
+  "wisdom": "13",
+  "defensive_abilities": "поглощение силы",
+  "creature_type": "Гуманоидное чудовище",
+  "dr": "5/магия",
+  "name": "Ведьмовской удел",
+  "base_attack": "+8",
+  "skills": "Оценка +12, Блеф +13, Дипломатия +11, Запугивание +18, Знание (магия) +12, Знание (география) +12, Знание (планы) +12, Внимание +8, Проницательность +5, Использование магических устройств +9",
+  "reflex": "+8",
+  "cmd": "23",
+  "cmb": "+11 (+15 к захвату)",
+  "will": "+9",
+  "url": "pfsrd://Bestiary 2/Monsters/Witchwyrd",
+  "organization": "одиночка, свита (1 ведьмовской удел и 2-5 гуманоидных стража) или анклав (2-5 ведьмовских удела и 11-20 гуманоидных стража)"
 }

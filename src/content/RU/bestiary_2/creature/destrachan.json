@@ -1,94 +1,94 @@
 {
-    "dexterity": "13", 
-    "ac": "19, touch 11, flat-footed 17 (+1 Dex, +1 dodge, +8 natural, -1 size)", 
-    "special_attacks": "destructive harmonics", 
-    "intelligence": "13", 
-    "racial_modifiers": "+8 Perception (hearing only)", 
-    "resist": "sonic 30", 
-    "melee": "bite +12 (2d6+4), 2 claws +12 (1d8+4)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "30 ft.", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Common (cannot speak)", 
-    "strength": "18", 
-    "constitution": "16", 
-    "space": "10 ft.", 
-    "treasure": "incidental", 
-    "init": "+5", 
-    "environment": "underground", 
-    "source": "Bestiary 2", 
-    "charisma": "13", 
-    "immune": "gaze attacks, visual effects, illusions, and attacks relying on sight", 
-    "fortitude": "+9", 
-    "type": "creature", 
-    "feats": "Dodge, Great Fortitude, Improved Initiative, Lightning Reflexes, Mobility, Vital Strike", 
-    "senses": "blindsight 100 ft.; Perception +27", 
-    "description": "The hunched, reptilian beast lopes on two clawed feet, its eyeless head dominated by a huge circular maw filled with jagged teeth.", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "20, касание 12, врасплох 18 (+1 Лвк, +8 естественная, +1 уклонение)",
+  "special_attacks": "разрушительная гармония",
+  "intelligence": "13",
+  "racial_modifiers": "+8 к Вниманию (только слух)",
+  "resist": "звук 30",
+  "melee": "укус +12 (2d6+4), 2 удара когтями +12 (1d8+4)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "30 футов",
+  "alignment": "НЗ",
+  "size": "Крупный (длинный)",
+  "languages": "всеобщий (не может говорить)",
+  "strength": "18",
+  "constitution": "16",
+  "space": "10 футов",
+  "treasure": "скудные",
+  "init": "+5",
+  "environment": "подземелье",
+  "source": "Bestiary 2",
+  "charisma": "13",
+  "immune": "атака взглядом, визуальные эффекты, иллюзии и атаки, основанные на зрении",
+  "fortitude": "+9",
+  "type": "creature",
+  "feats": "Внушительная стойкость, Жестокий удар, Молниеносная реакция, Подвижность, Уворот, Улучшенная инициатива",
+  "senses": "слепозрение 100 футов; Внимание +27",
+  "description": "Сгорбленный рептилоидный зверь передвигается на двух когтистых лапах, над его безглазой головой возвышается огромная круглая пасть с зазубренными зубами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Destrachan/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Destrachan/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A destrachan can project a blast of sonic energy in a cone up to 80 feet long or in a 30-foot-radius burst centered on itself as a standard action. It can adjust the harmonics of its sonic cry to generate one of two different effects on targets within the area of effect, but can only create one of these effects with each use of this ability. The save DCs are Constitution-based.", 
-                    "name": "Destructive Harmonics", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Destrachan/Special Abilities/Destructive Harmonics", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p class=\"stat-block-indent\"><i>Destruction</i>: All creatures within the area of effect of the destructive harmonics take 8d6 points of sonic damage&mdash;a DC 19 Reflex save halves this damage. If the destrachan wishes, this damage can instead deal nonlethal damage rather than sonic damage. Alternatively, the destrachan can target a single crystal, metal, stone, or wooden object within 80 feet with this attack&mdash;that object takes 8d6 points of damage. This damage is not halved when applied to the object's hit points, but is reduced by the object's hardness. A magical or attended object can attempt a DC 19 Reflex save to halve the damage. </p>", 
-                    "source": "Bestiary 2", 
-                    "type": "section"
-                }, 
-                {
-                    "body": "<p class=\"stat-block-indent\"><i>Pain:</i> Rather than deal damage, the destrachan can cause intense pain and overwhelming sound to affect all creatures within the area. Targets in the area must succeed on a DC 19 Fortitude save to avoid being stunned for 1 round and deafened for 1d6 rounds.</p>", 
-                    "source": "Bestiary 2", 
-                    "type": "section"
-                }, 
-                {
-                    "body": "<p class=\"stat-block-1\">A destrachan gains a +4 racial bonus on all saves against sonic attacks. It is immune to the effects of its own destructive harmonics. A destrachan whose sense of hearing is impaired is effectively blinded, treating all targets as if they had total concealment.</p>", 
-                    "name": "Protection from Sonics", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Destrachan/Special Abilities/Protection from Sonics", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "дестрахан получает бонус +4 (народ) ко всем испытаниям против атак звуком. Он невосприимчив к воздействию собственной разрушительной гармонии. Дестрахан, чей слух нарушен, фактически слепнет - считается, что все цели для него находятся в условиях плохой видимости.",
+          "name": "Защита от звуков (Protection from Sonics) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Destrachan/Special Abilities/Destructive Harmonics",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Despite its bestial appearance, the destrachan is in fact a creature of cunning and cruel intellect that enjoys inflicting pain and viciously toying with its prey. It has no eyes, and is completely blind, but possesses a pair of complex, tripartite ears it can adjust to different levels of sensitivity to sound, allowing the destrachan to hunt in absolute darkness as if it were able to see.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "<p>Несмотря на свой звериный вид, дестрахан на самом деле является существом хитрого и жестокого интеллекта, которому нравится причинять боль и злобно играть со своей добычей. У него нет глаз, и он полностью слеп, но обладает парой сложных тройных ушей, которые могут приспосабливаться к разным уровням чувствительности к звуку, позволяя дестрахану охотиться в абсолютной темноте, как если бы он мог видеть.</p>",
+          "source": "Bestiary 2",
+          "type": "section"
+        },
         {
-            "body": "<p>Destrachans are carnivores, preferring to stalk and kill live prey, although they also feast on carrion. This habit serves them well, since they often kill more than they can immediately consume. They often hunt in packs, using a complex series of clicks, shrieks, and whistles to communicate with each other. While destrachans cannot speak, they are capable of understanding spoken languages like the common tongue, and often take pleasure in their victims' cries and pleas for mercy.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "<p>Дестраханы - плотоядные животные, предпочитающие выслеживать и убивать живую добычу, хотя они также питаются падалью. Эта привычка служит им хорошо, так как они часто убивают больше, чем могут сразу съесть. Они часто охотятся стаями, используя сложную серию щелчков, криков и свистов для общения друг с другом. Хотя дестраханы не могут говорить, они способны понимать разговорные языки, такие как обычный язык, и часто получают удовольствие от криков и мольб своих жертв о пощаде.</p>",
+          "source": "Bestiary 2",
+          "type": "section"
+        },
+        {
+          "body": "в качестве основного действия дестрахан может выпустить заряд звуковой энергии в конусе длиной до 80 футов или во взрыве радиусом 30 футов с центром на себе. Он может изменить разрушительную гармонию своего крика так, чтобы создать один из двух различных эффектов на цели в области. Каждое использование этой способности может создать только один из эффектов. СЛ испытаний зависят от Выносливости дестрахана. <p><dfn>Боль (Pain):</dfn> вместо урона дестрахан может вызвать сильную боль, создав подавляющий звук, влияющий на всех существ в области. Цели в области должны пройти испытание Стойкости со СЛ 19, при провале они окажутся в шоке на 1 раунд и оглохнут на 1d6 раундов.</p> <p><dfn>Разрушение (Destruction):</dfn> все существа в области получают 8d6 урона звуком (испытание Реакции со СЛ 19 уменьшает урон вдвое). Если дестрахан пожелает, этот урон может стать несмертельным вместо урона звуком. Как вариант, дестрахан может выбрать целью этой атаки один кристаллический, металлический, каменный или деревянный объект в пределах 80 футов - этот объект получит 8d6 урона. Этот урон не уменьшается вдвое при применении к прочности предмета, но снижается из-за твёрдости. Волшебные предметы или предметы в распоряжении существ могут пройти испытание Реакции со СЛ 19, чтобы уменьшить урон вдвое.</p>",
+          "name": "Разрушительная гармония (Destructive Harmonics) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Destrachan/Special Abilities/Protection from Sonics",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "90 (12d8+36)", 
-    "reach": "5 ft.", 
-    "wisdom": "18", 
-    "defensive_abilities": "protection from sonics", 
-    "creature_type": "Aberration", 
-    "name": "Destrachan", 
-    "base_attack": "+9", 
-    "skills": "Climb +19, Perception +27, Sense Motive +16, Stealth +12, Survival +19", 
-    "reflex": "+7", 
-    "cmd": "26", 
-    "cmb": "+14", 
-    "will": "+12", 
-    "url": "pfsrd://Bestiary 2/Monsters/Destrachan", 
-    "organization": "solitary, pair, or pack (3-5)"
+      ]
+    },
+    {
+      "body": "<p>Despite its bestial appearance, the destrachan is in fact a creature of cunning and cruel intellect that enjoys inflicting pain and viciously toying with its prey. It has no eyes, and is completely blind, but possesses a pair of complex, tripartite ears it can adjust to different levels of sensitivity to sound, allowing the destrachan to hunt in absolute darkness as if it were able to see.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Destrachans are carnivores, preferring to stalk and kill live prey, although they also feast on carrion. This habit serves them well, since they often kill more than they can immediately consume. They often hunt in packs, using a complex series of clicks, shrieks, and whistles to communicate with each other. While destrachans cannot speak, they are capable of understanding spoken languages like the common tongue, and often take pleasure in their victims' cries and pleas for mercy.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "90 (12d8+36)",
+  "reach": "5 футов",
+  "wisdom": "18",
+  "defensive_abilities": "защита от звуков",
+  "creature_type": "Аберрация",
+  "name": "Дестрахан",
+  "base_attack": "+9",
+  "skills": "Внимание +27, Выживание +19, Лазание +19, Проницательность +16, Скрытность +12",
+  "reflex": "+7",
+  "cmd": "26",
+  "cmb": "+14",
+  "will": "+12",
+  "url": "pfsrd://Bestiary 2/Monsters/Destrachan",
+  "organization": "одиночка, пара или стая (3-5)"
 }

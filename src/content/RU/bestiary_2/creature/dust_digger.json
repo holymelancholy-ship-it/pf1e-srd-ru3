@@ -1,75 +1,75 @@
 {
-    "dexterity": "11", 
-    "ac": "16, touch 9, flat-footed 16 (+7 natural, -1 size)", 
-    "special_attacks": "sinkhole, swallow whole (2d8+4 bludgeoning, AC 13, 4 hp)", 
-    "intelligence": "2", 
-    "racial_modifiers": "+8 Stealth in ambush", 
-    "melee": "bite +5 (1d8+3 plus grab), 5 tentacles +3 (1d4+1 plus grab)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "10 ft., burrow 20 ft.", 
-    "alignment": "N", 
-    "size": "Large", 
-    "strength": "17", 
-    "constitution": "18", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+4", 
-    "environment": "warm deserts", 
-    "source": "Bestiary 2", 
-    "charisma": "10", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Multiattack, Skill Focus (Stealth)", 
-    "senses": "darkvision 60 ft., tremorsense 60 ft.; Perception +5", 
-    "description": "A tremendous starfish-like creature emerges from the sand, its five long arms surrounding a circular toothy maw.", 
-    "sections": [
+  "dexterity": "11",
+  "ac": "17, касание 10, врасплох 17 (+7 естественная)",
+  "special_attacks": "воронка, проглатывание (2d8+4 дробящее, КБ 13, 4 ПЗ)",
+  "intelligence": "2",
+  "racial_modifiers": "+8 к Скрытности в засаде",
+  "melee": "укус +5 (1d8+3 и захват), 5 щупалец +3 (1d4+1 и захват)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "10 футов, рытье 20 футов",
+  "alignment": "Н",
+  "size": "Крупный (высокий)",
+  "strength": "17",
+  "constitution": "18",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "+4",
+  "environment": "теплые пустыни",
+  "source": "Bestiary 2",
+  "charisma": "10",
+  "fortitude": "+5",
+  "type": "creature",
+  "feats": "Улучшенная инициатива, Мультиатака, Эксперт (Скрытность)",
+  "senses": "ночное зрение 60 футов, виброчувствительность 60 футов; Внимание +5",
+  "description": "Из песка появляется огромное существо, похожее на морскую звезду, его пять длинных лап окружают круглую зубастую пасть.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Dust Digger/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Dust Digger/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A dust digger can burrow into sand, loose soil, or dirt to lie in ambush just under the surface. When it feels (via tremorsense) prey walk into a square it threatens, it can deflate its body as an immediate action, causing the sand and other loose soil above to shift and slide. All creatures who were standing in the dust digger's reach must make a DC 15 Reflex save or become entangled as long as they remain in the dust digger's reach. All creatures who were standing at least partially in the dust digger's actual space must make a DC 15 Reflex save or become entangled and fall prone&mdash;if such a creature makes this save, it immediately moves to the closest adjacent unoccupied square. If this results in more than a 5-foot move, the creature moves that distance and then falls prone. The save DC is Strength-based.", 
-                    "name": "Sinkhole", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Dust Digger/Special Abilities/Sinkhole", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Dust diggers most resemble mammoth starfish, with thick sandy-colored exoskeletons covered with rough, burr-like spines. Its five arms are long and thin, and covered with hundreds of barbed, tubular cilia that the creature uses to move as well at grab and grapple prey. At the fleshy center of the creature's body gapes a circular maw lined with large sharp teeth.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>As ambush predators, dust diggers spend the majority of their lives buried beneath the sand, waiting patiently for prey to stumble over their ambush site. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Dust diggers are asexual. They reproduce by budding, splitting off young three to four times over the course of their 10-year lives&mdash;smaller versions of themselves that must immediately move away from the parent to avoid being snatched up and eaten. Dust digger young are just over 4 feet across, and can move relatively quickly through sand (their burrow speed is 40 feet). Usually, a young dust digger travels at least a mile from its parent before it settles down to create its first ambush&mdash;the amount of life in the region it has chosen as its new lair often determines whether the new dust digger thrives or starves to death, for once it digs its first ambush, it rarely moves more than a few hundred feet away over the course of its life.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "пылекопатель может зарыться в песок, рыхлую почву или грязь, чтобы устроить засаду прямо под поверхностью. Когда он чувствует (посредством виброчувствительности), что добыча входит в квадрат, которому он угрожает, он может немедленно выкинуть своё тело, заставляя песок и другую рыхлую почву наверху смещаться и скользить. Все существа, стоявшие в пределах досягаемости пылекопателя, должны пройти испытания Реакции со СЛ 15, иначе они оказываются опутанными, пока остаются в пределах досягаемости пылекопателя. Все существа, которые хотя бы частично стояли в пространстве пылекопателя, должны пройти испытание Реакции со СЛ 15, иначе они оказываются опутанными и распластанными - если такое существо успешно проходит испытание, оно немедленно перемещается в ближайшую соседнюю свободную клетку. Если это приводит к перемещению более чем на 5 футов, существо перемещается на это расстояние и затем распластывается. СЛ испытания зависит от Силы.",
+          "name": "Воронка (Sinkhole) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Dust Digger/Special Abilities/Sinkhole",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "42 (5d8+20)", 
-    "reach": "10 ft.", 
-    "wisdom": "11", 
-    "creature_type": "Aberration", 
-    "name": "Dust Digger", 
-    "base_attack": "+3", 
-    "skills": "Perception +5, Stealth +5 (+13 in ambush)", 
-    "reflex": "+1", 
-    "cmd": "17", 
-    "cmb": "+7", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 2/Monsters/Dust Digger", 
-    "organization": "solitary, pair, or colony (3-10)"
+      ]
+    },
+    {
+      "body": "<p>Пылекопатели больше всего напоминают громадных морских звезд с толстым экзоскелетом песочного цвета, покрытым грубыми, похожими на заусенцы шипами. Его пять длинных и тонких лап покрыты сотнями зазубренных трубчатых ресничек, которые существо использует для движения, а также для захвата добычи. В мясистом центре тела существа зияет круглая пасть с большими острыми зубами.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Как и прочие устраивающие засады хищники пылекопатели проводят большую часть своей жизни зарывшись в песок, терпеливо ожидая, когда добыча наткнется на место их засады.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Пылекопатели бесполы. Они размножаются почкованием, три-четыре раза в течение своей 10-летней жизни отщепляя детёнышей - меньшие версии самих себя, которые должны немедленно удаляться от родителей, чтобы их не схватили и не съели. Молодые пылекопатели чуть более 4 футов в поперечнике и могут относительно быстро передвигаться по песку (их скорость рытья составляет 40 футов). Обычно молодой пылекопатель проходит не менее мили от своего родителя, прежде чем обустраивается, чтобы устроить свою первую засаду - количество жизни в регионе, который он выбрал в качестве своего нового логова, часто определяет, будет ли новый пылекопатель процветать или умрет от голода: после того, как устроят свою первую засаду, они редко удаляются дальше, чем на несколько сотен футов в течение всей жизни.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "42 (5d8+20)",
+  "reach": "10 футов",
+  "wisdom": "11",
+  "creature_type": "Аберрация",
+  "name": "Пылекопатель",
+  "base_attack": "+3",
+  "skills": "Внимание +5, Скрытность +5 (+13 в засаде)",
+  "reflex": "+1",
+  "cmd": "17",
+  "cmb": "+7",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 2/Monsters/Dust Digger",
+  "organization": "одиночка, пара или колония (3-10)"
 }

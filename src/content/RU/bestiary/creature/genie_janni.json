@@ -1,100 +1,100 @@
 {
-    "dexterity": "15", 
-    "ac": "20, touch 13, flat-footed 17 (+6 armor, +2 Dex, +1 dodge, +1 natural)", 
-    "intelligence": "14", 
-    "resist": "fire 10", 
-    "melee": "scimitar +9/+4 (1d6+4/18-20)<p class=\"stat-block-2\"><b>Ranged</b> composite longbow +8/+3 (1d8+3/&times;3)</p><p class=\"stat-block-2\"><b>Special Attacks</b> change size</p>", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "30 ft., fly 20 ft. (perfect); 20 ft., fly 15 ft. (perfect) in chainmail", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "languages": "Common, one elemental language (Aquan, Auran, Ignan, or Terran), one planar language (Abyssal, Celestial, or Infernal); telepathy 100 ft.", 
-    "strength": "16", 
-    "constitution": "12", 
-    "treasure": "standard (chainmail, composite longbow [+3 Str], scimitar, other gear)", 
-    "init": "+6", 
-    "environment": "warm deserts", 
-    "source": "Bestiary", 
-    "charisma": "13", 
-    "fortitude": "+6", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "20, касание 13, врасплох 17 (+2 Лвк, +6 броня, +1 естественная, +1 уклонение)",
+  "intelligence": "14",
+  "resist": "огонь 10",
+  "melee": "скимитар +9/+4 (1d6+4/18-20)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "30 футов, полёт 20 футов (безупречная маневренность); 20 футов, полёт 15 футов (безупречная маневренность) в кольчуге",
+  "alignment": "Н",
+  "size": "Средний",
+  "languages": "всеобщий, один планарный язык (демонический, дьявольский или небесный), один стихийный язык (акван, ауран, игнан или терран); телепатия 100 футов",
+  "strength": "16",
+  "constitution": "12",
+  "treasure": "обычные (кольчуга, композитный длинный лук [рейтинг силы +3], скимитар, другое снаряжение)",
+  "init": "+6",
+  "environment": "тёплые пустыни",
+  "source": "Bestiary",
+  "charisma": "13",
+  "fortitude": "+6",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 8):</b></p>\n<ul>\n    <li>3/день - невидимость (только на себя), планарный переход (только существа-добровольцы и только на стихийные, Астральный или Материальный планы), разговор с животными.</li>\n    <li>1/день - создание еды и питья, эфирная прогулка (на 1 час).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Подвижность, Уворот, Улучшенная инициатива<sup>Д</sup>",
+  "senses": "ночное зрение 60 футов; Внимание +11",
+  "description": "Эта величественная фигура выглядит совсем как высокий, хорошо сложенный человек, но её глаза странно светятся.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Genie/Janni/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 8th)<p class=\"stat-block-2\">3/day-<i>invisibility</i> (self only)<i></i>, <i>plane shift</i> (willing targets to elemental planes, Astral Plane, or Material Plane only), <i>speak with animals</i></p><p class=\"stat-block-2\">1/day-<i>create food and water</i>, <i>ethereal jaunt</i> (for 1 hour)</p>"
+          "body": "дважды в день джанн может магическим образом изменить размер существа. Эта способность работает аналогично заклинаниям увеличение гуманоида или уменьшение гуманоида (по выбору джанна) и может изменять размер самого джанна. Успешно пройденное испытание Стойкости со СЛ 13 отменяет этот эффект. СЛ испытания зависит от Харизмы джанна. Эта способность эквивалентна заклинанию 2 круга.",
+          "name": "Изменение размера (Пс)",
+          "url": "pfsrd://Bestiary/Monsters/Genie/Janni/Special Abilities/Change Size",
+          "ability_types": {
+            "ability_type": "Пс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "джанн может до 48 часов находиться на планах Воздуха, Земли, Огня или Воды. Если по истечении этого времени джанн не возвратился на Материальный план, он получает 1 урон за каждый дополнительный час, проведённый на стихийном плане, вплоть до тех пор, пока он не возвратится на Материальный план или не умрёт.",
+          "name": "Сопротивление стихиям (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Genie/Janni/Special Abilities/Elemental Endurance",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Dodge, Improved InitiativeB, Mobility", 
-    "senses": "darkvision 60 ft.; Perception +11", 
-    "description": "This regal figure looks like a tall, well-proportioned human, save that its eyes sparkle with strange light.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Genie/Janni/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Twice per day, a janni can magically change a creature's size. This works just like an enlarge person or reduce person spell (the janni chooses when using the ability), except that the ability can work on the janni. A DC 13 Fortitude save negates the effect. The save DC is Charisma-based. This is the equivalent of a 2nd-level spell.", 
-                    "name": "Change Size", 
-                    "url": "pfsrd://Bestiary/Monsters/Genie/Janni/Special Abilities/Change Size", 
-                    "ability_types": {
-                        "ability_type": "Spell-Like"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Jann can remain on the Planes of Air, Earth, Fire, or Water for up to 48 hours at a time. Failure to return to the Material Plane before that time expires causes a janni to take 1 point of damage per additional hour spent on the elemental plane, until it dies or returns to the Material Plane.", 
-                    "name": "Elemental Endurance", 
-                    "url": "pfsrd://Bestiary/Monsters/Genie/Janni/Special Abilities/Elemental Endurance", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The jann (singular janni) are the weakest of the genies. Jann are formed out of all four elements and must therefore spend most of their time on the Material Plane. Some lore even casts the janni as the most &ldquo;human&rdquo; of the genie races, although most jann are quick to correct this insult, usually with the edge of a sword. A janni is human-sized, standing about 6 feet tall and weighing about 180 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Jann are physically strong and courageous, and do not take kindly to insult or injury. Most are quite prone to seeing insult even when none is intended by the speaker. If overwhelmed in battle, they escape using flight and <i>invisibility</i>, returning later with reinforcements.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Jann enjoy their privacy, preferring the solitude of the deep desert and isolated oases. They are usually suspicious of humans, but are often willing to give them the benefit of the doubt. Jann have a strong cultural tradition of hospitality, and will never turn away someone in need of food, water, or shelter, though they might expect payment in the form of a favor at some later date. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Among the other genie races, jann generally have good relations with both djinn and shaitans. While not actively enemies, jann dislike the proud and aloof marids. Jann have a distinct aversion to the efreet, who often try to enslave them or conscript them into their armies.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A small percentage of jann are noble. Noble jann, often called sheikhs or amirs, have 9 Hit Dice, Strength 19, and Intelligence 18, and gain the following spell-like abilities: 3/day&mdash;<i>augury</i>, <i>detect magic</i>, and <i>divination</i>. A noble janni's caster level for its spell-like abilities is 12th. Noble jann are CR 7.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "39 (6d10+6)", 
-    "wisdom": "15", 
-    "creature_type": "Outsider", 
-    "special_qualities": "elemental endurance", 
-    "name": "Genie, Janni", 
-    "base_attack": "+6", 
-    "skills": "Appraise +11, Craft (any one-usually weaponsmith) +11, Fly +14, Perception +11, Ride +6, Sense Motive +11, Spellcraft +11, Stealth +6", 
-    "reflex": "+7", 
-    "cmd": "22", 
-    "cmb": "+9", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary/Monsters/Genie/Janni", 
-    "organization": "solitary, pair, company (3-6), or band (7-12)", 
-    "creature_subtype": "native"
+      ]
+    },
+    {
+      "body": "<p>Джанны - слабейшие из гениев. Они созданы из всех четырёх стихий и потому должны большую часть своего времени проводить на Материальном плане. В некоторых преданиях джанны называются самыми «человечными» из гениев, но для большинства это оскорбление, которое должно быть смыто кровью. Обычный джанн ростом примерно с человека (6 футов) и весит около 180 фунтов. Джанны сильны и храбры и не терпят оскорблений или посягательств на жизнь. Большинство также склонны видеть оскорбление даже там, где его не подразумевалось. Если противник превосходит джаннов числом, они улетают прочь под прикрытием невидимости и возвращаются с подкреплением. Джанны наслаждаются своим уединением, предпочитая жить в сердце пустыни или в далёких оазисах. Они с подозрением относятся к людям, но не склонны делать в их отношении поспешных выводов. Джанны известны своим гостеприимством и никогда не откажут в еде, воде или убежище тем, кто в них действительно нуждается, хотя и могут впоследствии попросить об ответном одолжении.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Из всех прочих гениев джанны легко находят общий язык с джиннами и шайтанами. Они недолюбливают горделивых и надменных маридов, но не считают их врагами. Джанны питают неприкрытую неприязнь к ифритам, которые часто пытаются поработить джаннов или призвать их в свои армии.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Jann enjoy their privacy, preferring the solitude of the deep desert and isolated oases. They are usually suspicious of humans, but are often willing to give them the benefit of the doubt. Jann have a strong cultural tradition of hospitality, and will never turn away someone in need of food, water, or shelter, though they might expect payment in the form of a favor at some later date. </p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Among the other genie races, jann generally have good relations with both djinn and shaitans. While not actively enemies, jann dislike the proud and aloof marids. Jann have a distinct aversion to the efreet, who often try to enslave them or conscript them into their armies.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>A small percentage of jann are noble. Noble jann, often called sheikhs or amirs, have 9 Hit Dice, Strength 19, and Intelligence 18, and gain the following spell-like abilities: 3/day&mdash;<i>augury</i>, <i>detect magic</i>, and <i>divination</i>. A noble janni's caster level for its spell-like abilities is 12th. Noble jann are CR 7.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "39 (6d10+6)",
+  "wisdom": "15",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "сопротивление стихиям",
+  "name": "Джанн",
+  "base_attack": "+6",
+  "skills": "Верховая езда +6, Внимание +11, Колдовство +11, Оценка +11, Полёт +14, Проницательность +11, Ремесло (одно любое - обычно оружейник) +11, Скрытность +6",
+  "reflex": "+7",
+  "cmd": "22",
+  "cmb": "+9",
+  "will": "+4",
+  "url": "pfsrd://Bestiary/Monsters/Genie/Janni",
+  "organization": "одиночка, пара, компания (3-6) или группа (7-12)",
+  "creature_subtype": "местный"
 }

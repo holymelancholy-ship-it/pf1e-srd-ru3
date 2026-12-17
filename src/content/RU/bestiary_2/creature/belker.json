@@ -1,84 +1,84 @@
 {
-    "dexterity": "21", 
-    "ac": "20, touch 14, flat-footed 15 (+5 Dex, +6 natural, -1 size)", 
-    "special_attacks": "smoke claws", 
-    "intelligence": "6", 
-    "racial_modifiers": "+4 Stealth", 
-    "melee": "bite +12 (1d6+2), 2 claws +12 (1d6+2), 2 wings +10 (1d6+1)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "30 ft., fly 50 ft. (perfect)", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Auran", 
-    "strength": "14", 
-    "constitution": "17", 
-    "space": "10 ft.", 
-    "treasure": "incidental", 
-    "init": "+5", 
-    "environment": "any (Plane of Air)", 
-    "source": "Bestiary 2", 
-    "charisma": "10", 
-    "fortitude": "+9", 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Flyby Attack, Multiattack, Weapon Finesse", 
-    "senses": "darkvision 60 ft.; Perception +11", 
-    "description": "Dull, red eyes, grasping claws, and leathery wings give a demonic aspect to this creature's smoky form.", 
-    "sections": [
+  "dexterity": "21",
+  "ac": "21, касание 15, врасплох 16 (+5 Лвк, +6 естественная)",
+  "special_attacks": "когти дыма",
+  "intelligence": "6",
+  "racial_modifiers": "+4 к Скрытности",
+  "melee": "укус +12 (1d6+2), 2 удара когтями +12 (1d6+2), 2 удара крыльями +10 (1d6+1)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "30 футов, полёт 50 футов (безупречная манёвренность)",
+  "alignment": "НЗ",
+  "size": "Крупный (высокий)",
+  "languages": "ауран",
+  "strength": "14",
+  "constitution": "17",
+  "space": "10 футов",
+  "treasure": "случайные",
+  "init": "+5",
+  "environment": "любая (План Воздуха)",
+  "source": "Bestiary 2",
+  "charisma": "10",
+  "fortitude": "+9",
+  "type": "creature",
+  "feats": "Атака в полёте, Боевые рефлексы, Мультиатака, Фехтование",
+  "senses": "ночное зрение 60 футов; Внимание +11",
+  "description": "Тусклые красные глаза, цепкие когти и кожистые крылья придают дымчатой ​​форме этого существа демонический вид.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Belker/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Belker/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A belker using its smoke form ability can enter a target's square as a standard action that does not provoke attacks of opportunity. The target must make a DC 17 Fortitude save or inhale part of the creature. Smoke inside the victim solidifies into a claw and attacks the target from within, dealing 3d4 points of damage per round as a swift action. If the target moves, the belker may automatically move with the target (this movement does not count toward the belker's movement and does not provoke attacks of opportunity against the belker). Each round, the target can attempt another DC 17 Fortitude to cough out the belker's smoke, which ends the smoke claws attack and forces the belker into an adjacent square. Creatures that do not need to breathe are immune to this attack. The save DC is Constitution-based.", 
-                    "name": "Smoke Claws", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Belker/Special Abilities/Smoke Claws", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A belker can switch from its normal form to one of pure smoke or back again a swift action. It can spend up to 20 rounds per day in smoke form. In smoke form, the belker acts as if under the effects of a gaseous form spell, except that it retains its natural fly speed of 50 feet (perfect).", 
-                    "name": "Smoke Form", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Belker/Special Abilities/Smoke Form", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "используя форму дыма, белкер может в качестве основного действия войти в клетку, занимаемую врагом. Это действие не провоцирует внеочередные атаки. Противник должен пройти испытание Стойкости со СЛ 17 и при провале вдохнуть часть существа. Внутри противника дым застывает, принимая форму когтей, и атакует жертву изнутри, нанося 3d4 урона каждый раунд в качестве быстрого действия. Если жертва перемещается, белкер может автоматически двигаться вместе с ней (это движение не идёт в учёт перемещения белкера и не провоцирует внеочередную атаку по нему). Каждый раунд жертва может вновь попытаться пройти испытание Стойкости со СЛ 17, чтобы избавиться от дыма, - это прекратит действие когтей и заставит белкера переместиться в соседнюю клетку. Существа, которые не дышат, невосприимчивы к этой атаке. СЛ испытания зависит от Выносливости белкера.",
+          "name": "Когти дыма (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Belker/Special Abilities/Smoke Claws",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Belkers are hateful elemental air creatures resembling fiends made of smoke. Xenophobic in the extreme, they see most non-elemental creatures as threats, and stalk and kill any such intruders in their territory. Among their elemental kin, they especially hate djinn and jann. They tolerate air mephits, dust mephits, steam mephits, air elementals, and fire elementals, but given the choice, prefer the company of their own kind.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Belkers create no permanent lairs, but do claim and defend large territories from other living things, particularly areas ravaged by frequent storms, volcanic eruptions, hot springs, or forest fires. Some sages believe the belkers worship these dangerous natural phenomena; others speculate the elementals somehow feed on the unusual air from these sites. Still other scholars theorize that the reclusive beasts require the energy from these phenomena to feed or reproduce.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "в качестве быстрого действия белкер может сменить свою обычную форму на форму чистого дыма или вернуться обратно. За день он может провести до 20 раундов в форме дыма. В этом состоянии белкер действует так, будто находится под воздействием заклинания газообразность, но при этом сохраняет свою естественную скорость полёта в 50 футов (безупречная манёвренность).",
+          "name": "Форма дыма (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Belker/Special Abilities/Smoke Form",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "68 (8d10+24)", 
-    "reach": "10 ft.", 
-    "wisdom": "11", 
-    "creature_type": "Outsider", 
-    "special_qualities": "smoke form", 
-    "dr": "5/&mdash", 
-    "name": "Belker", 
-    "base_attack": "+8", 
-    "skills": "Acrobatics +16, Fly +22, Perception +11, Stealth +16", 
-    "reflex": "+11", 
-    "cmd": "26 (can't be tripped)", 
-    "cmb": "+11", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary 2/Monsters/Belker", 
-    "organization": "solitary, pair, or clutch (3-4)", 
-    "creature_subtype": "air, elemental, evil"
+      ]
+    },
+    {
+      "body": "<p>Белкеры - ненавистные элементальные воздушные существа, похожие на бестий, созданных из дыма. Ксенофобные в высшей степени, они видят в большинстве неэлементальных существ угрозу, преследуют и убивают любых таких злоумышленников на своей территории. Среди элементального рода они особенно ненавидят джиннов и джаннов. Они терпят воздушных мефитов, пылевых мефитов, паровых мефитов, воздушных элементалей и элементалей огня, но, имея возможность выбора, предпочитают компанию себе подобных.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Белкеры не создают постоянных логовищ, но захватывают и защищают большие территории от других живых существ, особенно области, разоренные частыми штормами, извержениями вулканов, горячими источниками или лесными пожарами. Некоторые мудрецы верят, что белкеры поклоняются этим опасным природным явлениям; другие предполагают, что элементали каким-то образом питаются необычным воздухом этих мест. Третьи ученые предполагают, что затворнические твари нуждаются в энергии этих явлений, чтобы питаться или воспроизводиться.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "68 (8d10+24)",
+  "reach": "10 футов",
+  "wisdom": "11",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "форма дыма",
+  "dr": "5/-",
+  "name": "Белкер",
+  "base_attack": "+8",
+  "skills": "Акробатика +16, Внимание +11, Полёт +22, Скрытность +16",
+  "reflex": "+11",
+  "cmd": "26 (нельзя сбить с ног)",
+  "cmb": "+11",
+  "will": "+2",
+  "url": "pfsrd://Bestiary 2/Monsters/Belker",
+  "organization": "одиночка, пара или скопление (3-4)",
+  "creature_subtype": "воздушный, элементаль, злой"
 }

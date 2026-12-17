@@ -1,93 +1,93 @@
 {
-    "dexterity": "32", 
-    "ac": "28, touch 28, flat-footed 17 (+7 deflection, +11 Dex)", 
-    "special_attacks": "malevolence", 
-    "intelligence": "15", 
-    "melee": "pain touch +25 touch (7d6)", 
-    "cr": "15", 
-    "xp": "51,200", 
-    "speed": "fly 60 ft. (perfect)", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Abyssal, Celestial, Common", 
-    "strength": "-", 
-    "constitution": "-", 
-    "immune": "undead traits", 
-    "treasure": "none", 
-    "init": "+15", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "25", 
-    "fortitude": "+13", 
-    "spells": [
+  "dexterity": "32",
+  "ac": "28, касание 28, врасплох 17 (+11 Лвк, +7 отклонение)",
+  "special_attacks": "злоба",
+  "intelligence": "15",
+  "melee": "болезненное касание +25 (касание, 7d6)",
+  "cr": "15",
+  "xp": "51200",
+  "speed": "полёт 60 футов (безупречная маневренность)",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "всеобщий, демонический, небесный",
+  "strength": "-",
+  "constitution": "-",
+  "immune": "особенности нежити",
+  "treasure": "отсутствуют",
+  "init": "+15",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "25",
+  "fortitude": "+13",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 18; концентрация +25):</p>\n<ul>\n<li>Неограниченно — <i>телекинез</i> (СЛ 22), <i>чтение мыслей</i> (СЛ 19).</li>\n<li>3/день — <i>нанесение тяжелых ранений</i> (СЛ 20), <i>подчинение чудовища</i> (СЛ 26), <i>слабоумие</i> (СЛ 22).</li>\n<li>1/день — <i>высший героизм</i>, <i>манипуляция памятью</i> (СЛ 21), <i>полиглот</i>.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Атака в полете, Бдительность, Боевые рефлексы, Бой вслепую, Выпад, Преграда, Стальная воля, Уверенное владение оружием (болезненное касание), Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов; Внимание +29",
+  "description": "У этого ухмыляющегося призрака безумные глаза и кроваво-красные руки, подёргивающиеся и двигающиеся, как у кукловода.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Dybbuk/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 18th; concentration +25)<p class=\"stat-block-2\">At will-<i>detect thoughts</i> (DC 19), <i>telekinesis</i> (DC 22)</p><p class=\"stat-block-2\">3/day-<i>dominate monster</i> (DC 26), <i>feeblemind</i> (DC 22), <i>inflict serious wounds</i> (DC 20)</p><p class=\"stat-block-2\">1/day-<i>greater heroism</i>, <i>modify memory</i> (DC 21), <i>tongues</i></p>"
+          "body": "при успешной атаке касанием диббук вызывает болезненные спазмы по всему телу цели, нанося 7d6 урона. Невосприимчивые к боли существа не получают урона от этого прикосновения.",
+          "name": "Болезненное касание (Pain Touch) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Dybbuk/Special Abilities/Malevolence",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "диббук может использовать свою способность злоба, чтобы веселиться в оставленный без присмотра предмет большого размера или меньше, оживляя его, как если бы он использовал <i>оживить предметы</i>, за исключением того, что диббук сливается с предметом и контролирует его, как если бы тот был живым существом. Диббук не может говорить или использовать другие особые способности, пока населяет предмет.",
+          "name": "Вселение в предмет (Possess Object) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Dybbuk/Special Abilities/Pain Touch",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "один раз в раунд диббук может слиться с существом на Материальном Плане. Эта способность аналогична заклинанию <i>колдовской сосуд</i> (уровень заклинателя 18), за исключением того, что для неё не требуется сосуд. Чтобы использовать эту способность, диббук должен находиться рядом с целью. Цель может противостоять атаке, пройдя испытание Воли со СЛ 26. При успехе существо становится невосприимчивым к злобе конкретного диббука на 24 часа. СЛ испытания основана на Харизме.",
+          "name": "Злоба (Malevolence) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Dybbuk/Special Abilities/Possess Object",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Blind-Fight, Combat Reflexes, Flyby Attack, Improved Initiative, Iron Will, Lunge, Step Up, Weapon Focus (pain touch)", 
-    "senses": "darkvision 60 ft.; Perception +29", 
-    "description": "This grinning spectre has mad eyes and blood-red hands that twitch and jerk like a puppeteer's.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Dybbuk/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per round, a dybbuk can merge itself with a creature on the Material Plane. This ability is similar to a magic jar spell (caster level 18th), except that it does not require a receptacle. To use this ability, the dybbuk must be adjacent to the target. The target can resist the attack with a successful DC 26 Will save. A creature that successfully saves is immune to that same dybbuk's malevolence for 24 hours. The save DC is Charisma-based.", 
-                    "name": "Malevolence", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Dybbuk/Special Abilities/Malevolence", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "With a successful touch attack, a dybbuk causes painful spasms throughout the target's body, dealing 7d6 points of damage. Creatures that are immune to pain take no damage from this touch.", 
-                    "name": "Pain Touch", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Dybbuk/Special Abilities/Pain Touch", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A dybbuk can use its malevolence ability to possess a Large or smaller unattended object, animating it as if using animate objects, except the dybbuk merges with and controls the object as if it were a living creature. The dybbuk cannot speak or use its other special abilities while possessing the object.", 
-                    "name": "Possess Object", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Dybbuk/Special Abilities/Possess Object", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>A dybbuk is a misplaced soul who has eluded judgment because of a some great transgression or a pitiful suicide. Like a ghost, it lingers on in the mortal world, either trying to fulfill an insane need to right some great failure that has marked its soul for eternity or merely to spread the torment it is condemned to face for eternity. Bodiless and left to wander, dybbuks grow increasingly bitter and resentful over the loss of their bodies and endlessly seek mortal or even inanimate forms to steal and use to sow suffering. Vile manipulators, they seek bodies that have the greatest potential to cause pain in those closest to their victims, taking pleasure in shifting a leader's agenda toward the destruction of her followers or torturing an innocent from within. Dybbuks also often animate unliving things to spread fear, reveling in the chaos resulting from manipulating corpses to confuse and terrify. Most also realize they have all of eternity to torment their chosen victims, and might lurk quietly near a living target for weeks or months, waiting for the right moment to act and begin their terrors anew.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "207 (18d8+126)", 
-    "wisdom": "18", 
-    "defensive_abilities": "incorporeal, channel resistance +4", 
-    "creature_type": "Undead", 
-    "dr": "10/good", 
-    "name": "Dybbuk", 
-    "base_attack": "+13", 
-    "skills": "Bluff +25, Diplomacy +25, Fly +19, Intimidate +28, Perception +29, Sense Motive +29, Stealth +32", 
-    "reflex": "+17", 
-    "cmd": "41", 
-    "cmb": "+24", 
-    "will": "+17", 
-    "url": "pfsrd://Bestiary 3/Monsters/Dybbuk", 
-    "sr": "26", 
-    "organization": "solitary", 
-    "creature_subtype": "incorporeal"
+      ]
+    },
+    {
+      "body": "<p>Диббук — это заблудшая душа, избежавшая суда из-за какого-то великого прегрешения или жалкого самоубийства. Подобно привидению, он задерживается в мире смертных, пытаясь либо удовлетворить безумную потребность исправить какую-то великую неудачу, которая навсегда запятнала его душу, либо просто распространять мучения, с которыми он обречён навечно существовать. Бестелесные и вынужденные скитаться диббуки становятся всё более ожесточёнными и расстроенными из-за потери тел и бесконечно ищут смертных или даже неодушевленные предметы, которые они могут украсть и использовать, чтобы сеять страдания. Эти подлые манипуляторы ищут тела, обладающие наибольшим потенциалом причинять боль тем, кто находится ближе всего к их жертвам, получая удовольствие от смещения планов лидера в сторону уничтожения собственных последователей или пытая невиновных изнутри. Диббуки также часто оживляют неживые вещи, чтобы сеять страх и сбивать с толку, упиваясь хаосом, возникающим в результате управления трупами. Большинство из их числа также понимают, что у них есть целая вечность, чтобы мучить выбранных ими жертв, и они могут скрываться возле живой цели неделями или месяцами, ожидая подходящего момента, чтобы начать действовать и возобновить свой террор.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "207 (18d8+126)",
+  "wisdom": "18",
+  "defensive_abilities": "бестелесность, сопротивление проводимой энергии +4",
+  "creature_type": "Нежить",
+  "dr": "10/добро",
+  "name": "Диббук",
+  "base_attack": "+13",
+  "skills": "Блеф +25, Внимание +29, Дипломатия +25, Запугивание +28, Полёт +19, Проницательность +29, Скрытность +32",
+  "reflex": "+17",
+  "cmd": "41",
+  "cmb": "+24",
+  "will": "+17",
+  "url": "pfsrd://Bestiary 3/Monsters/Dybbuk",
+  "sr": "26",
+  "organization": "одиночка",
+  "creature_subtype": "бесплотный"
 }

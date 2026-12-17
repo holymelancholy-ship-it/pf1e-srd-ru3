@@ -1,54 +1,54 @@
 {
-    "dexterity": "15", 
-    "ac": "13, touch 13, flat-footed 11 (+2 Dex, +1 size)", 
-    "intelligence": "-", 
-    "racial_modifiers": "+4 Perception, +4 Swim", 
-    "melee": "2 claw \u20131 (1d3\u20132), bite \u20131 (1d2\u20132)", 
-    "cr": "1/4", 
-    "xp": "100", 
-    "speed": "30 ft., fly 20 ft. (poor)", 
-    "alignment": "N", 
-    "size": "Small", 
-    "strength": "7", 
-    "constitution": "10", 
-    "immune": "mind-affecting effects", 
-    "treasure": "incidental", 
-    "init": "+2", 
-    "environment": "any water", 
-    "source": "Bestiary 4", 
-    "charisma": "2", 
-    "fortitude": "+2", 
-    "type": "creature", 
-    "senses": "darkvision 60 ft., tremorsense 60 ft. (see giant water strider); Perception +4", 
-    "description": "These small, immature water insects are easily supported by the water's surface tension.", 
-    "sections": [
-        {
-            "body": "<p>A nymph water strider is an immature specimen of the giant water strider&mdash;more mature than a caterpillar but not yet an adult. Over the next several months it eats and molts, increasing in size with each molt until it becomes Large and is fully adult. These creatures are shy and more skittish than adults.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Lizardfolk hunt wild nymph water striders, and consider them a wonderful delicacy. Boggards and gripplis raise them as food animals, but something about the domestication process makes such nymphs unappealing to lizardfolk. In the wild they frantically flee other creatures that approach them, making them difficult to hunt or corral. Many boggard, lizardfolk, and grippli tribes consider capturing a live nymph a rite of passage to adulthood.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A nymph water strider isn't suitable as a mount for any Large or smaller creature.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }
-    ], 
-    "hp": "4 (1d8)", 
-    "wisdom": "10", 
-    "creature_type": "Vermin", 
-    "special_qualities": "water skating (see giant water strider)", 
-    "name": "Water Strider, Nymph", 
-    "base_attack": "+0", 
-    "skills": "Fly +0, Perception +4, Swim +2", 
-    "reflex": "+2", 
-    "cmd": "9 (17 vs. trip)", 
-    "cmb": "\u20133", 
-    "will": "+0", 
-    "url": "pfsrd://Bestiary 4/Monsters/Water Strider/Nymph", 
-    "organization": "solitary or colony (2\u20139)"
+  "dexterity": "15",
+  "ac": "23, касание 23, врасплох 17 (+5 Лвк, +1 уклонение, +7 отклонение)",
+  "intelligence": "-",
+  "racial_modifiers": "+4 Perception, +4 Swim",
+  "melee": "искусно сделанный кинжал +10 (1d4/19-20)",
+  "cr": "1/4",
+  "xp": "3200",
+  "speed": "30 футов, плавание 20 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "7",
+  "constitution": "10",
+  "immune": "mind-affecting effects",
+  "treasure": "обычные (искусно сделанный кинжал, другие сокровища)",
+  "init": "+5",
+  "environment": "умеренные леса",
+  "source": "Bestiary 4",
+  "charisma": "2",
+  "fortitude": "+13",
+  "type": "creature",
+  "senses": "сумеречное зрение; Внимание +14",
+  "description": "Из  воды медленно поднимается изящная женщина. Кончики её длинных ушей возвышаются над головой, а сама она настолько красива, что даже больно смотреть.",
+  "sections": [
+    {
+      "body": "<p>Многие расстались с жизнью, отправившись на поиски нимф, но ещё больше тех, кто пал жертвами безумия и одержимости, узрев их красоту. Нимфы ни в коем случае не жестоки - будучи хранителями чистейших природных уголков и прекраснейших миров, они гостеприимны ко всякому, кто относится к ним и их дому с уважением, а если гостю удалось заинтересовать нимфу, он может даже заслужить магический дар. Те же, чьи помыслы темны, а намерения - жестоки, быстро обнаружат, что за красотой скрывается сила, которой вполне хватит, чтобы дать достойный отпор.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Lizardfolk hunt wild nymph water striders, and consider them a wonderful delicacy. Boggards and gripplis raise them as food animals, but something about the domestication process makes such nymphs unappealing to lizardfolk. In the wild they frantically flee other creatures that approach them, making them difficult to hunt or corral. Many boggard, lizardfolk, and grippli tribes consider capturing a live nymph a rite of passage to adulthood.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>A nymph water strider isn't suitable as a mount for any Large or smaller creature.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "60 (8d6+32)",
+  "wisdom": "10",
+  "creature_type": "Фея",
+  "special_qualities": "вдохновение, неземная грация, понимание животных +21",
+  "name": "Нимфа",
+  "base_attack": "+4",
+  "skills": "Внимание +14, Дипломатия +18, Дрессировка +15, Знание (природа) +14, Изворотливость +16, Лечение +11, Плавание +19, Проницательность +14, Скрытность +16",
+  "reflex": "+18",
+  "cmd": "27",
+  "cmb": "+9",
+  "will": "+16",
+  "url": "pfsrd://Bestiary 4/Monsters/Water Strider/Nymph",
+  "organization": "одиночка"
 }

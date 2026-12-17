@@ -1,84 +1,84 @@
 {
-    "dexterity": "10", 
-    "ac": "15, touch 10, flat-footed 15 (+5 natural)", 
-    "intelligence": "2", 
-    "racial_modifiers": "+4 Stealth", 
-    "melee": "bite +5 (2d6+3)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "20 ft., climb 20 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "15", 
-    "constitution": "16", 
-    "immune": "plant traits", 
-    "treasure": "incidental", 
-    "init": "+0", 
-    "environment": "any underground", 
-    "source": "Bestiary 3", 
-    "charisma": "9", 
-    "fortitude": "+7", 
-    "type": "creature", 
-    "feats": "Skill Focus (Perception), Skill Focus (Stealth)", 
-    "senses": "blindsight 30 ft., low-light vision, tremorsense 60 ft.; Perception +10", 
-    "description": "Portions of this three-stalked fungoid monster's body seem to fade in and out of sight. A large maw gapes along its entire front.", 
-    "sections": [
+  "dexterity": "10",
+  "ac": "15, касание 10, врасплох 15 (+5 естественная)",
+  "intelligence": "2",
+  "racial_modifiers": "+4 к Скрытности",
+  "melee": "укус +5 (2d6+3)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "20 футов, лазание 20 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "15",
+  "constitution": "16",
+  "immune": "особенности растений",
+  "treasure": "скудные",
+  "init": "+0",
+  "environment": "любое подземелье",
+  "source": "Bestiary 3",
+  "charisma": "9",
+  "fortitude": "+7",
+  "type": "creature",
+  "feats": "Эксперт (Внимание), Эксперт (Скрытность)",
+  "senses": "виброчувствительность 60 футов, слепозрение 30 футов, сумеречное зрение; Внимание +10",
+  "description": "Части тела этого трехстебельного грибовидного монстра, кажется, тускнеют и исчезают из поля зрения. Большая пасть зияет через всю переднюю часть.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Phantom Fungus/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Phantom Fungus/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a move action, a phantom fungus can turn invisible as if using greater invisibility (caster level 4th). A moment after it attacks with invisibility, the creature appears briefly as a semi-transparent version of its normal self. This allows any viewer with line of sight to the phantom fungus to pinpoint its location at the time of the attack (though if the creature moves after it attacks, opponents have to pinpoint it again). An opponent can ready an action to strike at the fungus when it momentarily appears, in which case the creature only has concealment instead of invisibility (20% miss chance). The fungus can turn completely visible as a move action, though it normally remains invisible all the time. If killed while invisible, it becomes visible 1d4 minutes later.", 
-                    "name": "Phantom Flesh", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Phantom Fungus/Special Abilities/Phantom Flesh", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>A phantom fungus is a tripedal carnivorous plant that roams the vast and deep underground caverns of the world. It wanders in search of food, using its rootlike feet to detect movement along the cavern floors and the sensitive tendrils surrounding its mouth to pinpoint prey.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A phantom fungus's primary advantage as a predator is its ability to vanish from sight. Stealthily patrolling the perimeters of caverns, a phantom fungus remains invisible until it is behind its prey, at which point it snaps at its victim with its vicious maw.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A phantom fungus prefers to ambush lone creatures. When it encounters a larger group, a phantom fungus often stalks prey for hours, waiting for the targets to spread out or make camp so that it may attack a single foe at its leisure. Though phantom fungi are not normally pack hunters, there are reports of groves working together to bring down larger foes. When faced with no other option than to attack multiple foes, a group of phantom fungi focuses its attacks on single targets. They prefer to attack noisier foes if possible&mdash;characters wearing heavy armor or those that make heavy use of loud attacks (such as bards or spellcasters) are preferred over quieter creatures.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The maw with which a phantom fungus attacks prey is lined with row upon row of sharp, jagged teeth that resemble pointed rocks more than actual fangs. This &ldquo;mouth&rdquo; is not used to feed, however, and does not attach to a digestive tract&mdash;it is nothing more than a gaping natural weapon. When a phantom fungus feeds, it does so by squatting down on its prey and infesting the corpse with thousands of feeding filaments that burrow through dead flesh to siphon away nutrients. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical phantom fungus is 6 feet tall and weighs 200 pounds. Although they prefer dwelling underground, they have been encountered above ground as well.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "в качестве сопутствующего действия фантомный гриб может стать невидимым аналогично заклинанию <i>высшая невидимость</i> (УЗ 4). Спустя мгновение после того, как это существо атакует, оно ненадолго проявляется в виде полупрозрачного фантома. Это позволяет любому, у кого есть линия видимости до фантомного гриба, обнаружить, где он находился в момент атаки (если гриб двигался после атаки, его придётся обнаруживать снова). Противник может подготовить действие, чтобы атаковать гриб, когда он на мгновение проявится. В этом случае у гриба нет невидимости, но он находится в условиях плохой видимости (вероятность промаха 20%). В качестве сопутствующего действия гриб может стать полностью видимым, хотя обычно он постоянно невидим. Если убить гриб, пока он невидим, через 1d4 минуты он станет видимым.",
+          "name": "Фантомная субстанция (Phantom Flesh) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Phantom Fungus/Special Abilities/Phantom Flesh",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "30 (4d8+12)", 
-    "wisdom": "11", 
-    "defensive_abilities": "phantom flesh", 
-    "creature_type": "Plant", 
-    "name": "Phantom Fungus", 
-    "base_attack": "+3", 
-    "skills": "Climb +10, Perception +10, Stealth +7", 
-    "reflex": "+1", 
-    "cmd": "15 (17 vs. trip)", 
-    "cmb": "+5", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary 3/Monsters/Phantom Fungus", 
-    "organization": "solitary or grove (2-5)"
+      ]
+    },
+    {
+      "body": "<p>Фантомный гриб — это трехногое хищное растение, которое бродит по обширным и глубоким подземным пещерам мира. Он блуждает в поисках пищи, используя свои корнеподобные ноги, чтобы обнаруживать движение по дну пещеры, и чувствительные усики, окружающие рот, чтобы точно определить добычу.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Основное преимущество фантомного гриба как хищника — это его способность исчезать из поля зрения. Скрытно патрулируя периметры пещер фантомный гриб остаётся невидимым, пока не окажется позади своей жертвы, после чего он хватает жертву злобной пастью.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Фантомный гриб предпочитает устраивать засады на одиноких существ. Когда он сталкивается с большой группой, фантомный гриб часто преследует добычу часами, ожидая, пока цели разойдутся или разобьют лагерь, чтобы он мог атаковать одного врага на отдыхе. Хотя фантомные грибы обычно не охотятся в стаях, есть сообщения о том, что рощи работают вместе, чтобы уничтожить более крупных врагов. Когда нет другого выбора, кроме как атаковать нескольких противников, группа фантомных грибов сосредотачивает свои атаки на отдельных целях. Они предпочитают атаковать более шумных противников, если это возможно — персонажи в тяжёлой броне или те, кто интенсивно использует громкие атаки (такие как барды или заклинатели), предпочтительнее более тихих существ.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Пасть, которой фантомный гриб атакует добычу, усеяна рядами острых зазубренных зубов, которые больше напоминают заостренные камни, чем настоящие клыки. Однако этот «рот» не используется для кормления и не прикрепляется к пищеварительному тракту — это не более чем открытое естественное оружие. Когда фантомный гриб питается, он делает это, садясь на корточки на свою добычу и заражая труп тысячами питающих нитей, которые проникают сквозь мёртвую плоть, чтобы выкачивать питательные вещества.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Типичный фантомный гриб составляет 6 футов в высоту и весит 200 фунтов. Хотя они предпочитают жить под землей, их встречали и на земле.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "30 (4d8+12)",
+  "wisdom": "11",
+  "defensive_abilities": "фантомная субстанция",
+  "creature_type": "Растение",
+  "name": "Фантомный гриб",
+  "base_attack": "+3",
+  "skills": "Внимание +10, Лазание +10, Скрытность +7",
+  "reflex": "+1",
+  "cmd": "15 (17 против сбивания с ног)",
+  "cmb": "+5",
+  "will": "+1",
+  "url": "pfsrd://Bestiary 3/Monsters/Phantom Fungus",
+  "organization": "одиночка или гнездо (2-5)"
 }

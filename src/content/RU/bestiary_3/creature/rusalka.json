@@ -1,95 +1,95 @@
 {
-    "dexterity": "23", 
-    "ac": "25, touch 17, flat-footed 18 (+6 Dex, +1 dodge, +8 natural)", 
-    "special_attacks": "beckoning call, constrict (2d6+7), tresses", 
-    "intelligence": "12", 
-    "melee": "staggering touch +16 (stagger), 4 tresses +16 (2d6+5 plus grab)", 
-    "cr": "12", 
-    "xp": "19,200", 
-    "speed": "30 ft., swim 60 ft.", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Common, Sylvan", 
-    "strength": "20", 
-    "constitution": "19", 
-    "space": "5 ft.", 
-    "treasure": "standard", 
-    "init": "+10", 
-    "environment": "any water", 
-    "source": "Bestiary 3", 
-    "charisma": "24", 
-    "immune": "fire", 
-    "fortitude": "+12", 
-    "spells": [
+  "dexterity": "23",
+  "ac": "25, касание 17, врасплох 18 (+6 Лвк, +8 естественная, +1 уклонение)",
+  "special_attacks": "локоны, манящий зов, сдавливание (2d6+7)",
+  "intelligence": "12",
+  "melee": "ошеломляющее касание +16 (ошеломление), 4 удара локонами +16 (2d6+5 и захват)",
+  "cr": "12",
+  "xp": "19200",
+  "speed": "30 футов, плавание 60 футов",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "всеобщий, сильван",
+  "strength": "20",
+  "constitution": "19",
+  "space": "5 футов",
+  "treasure": "обычные",
+  "init": "+10",
+  "environment": "любая водная",
+  "source": "Bestiary 3",
+  "charisma": "24",
+  "immune": "огонь",
+  "fortitude": "+12",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 20; концентрация +27):</b></p>\n<ul>\n    <li>Постоянные - расплывчатость, хождение по воде.</li>\n    <li>Неограниченно - невидимость, облако тумана, опутывание (СЛ 18).</li>\n    <li>3/день - быстрый приворот (чудовище) (СЛ 21), власть над водой.</li>\n    <li>1/день - призыв природного союзника VI (только элементали воды).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Быстрое псевдозаклинание (приворот (чудовище)), Внушительная стойкость, Ловкий маневр, Стальная воля, Уворот, Улучшенная инициатива, Фехтование, Эксперт (Внимание), Эксперт (Скрытность)",
+  "senses": "сумеречное зрение; Внимание +22",
+  "description": "Притягательная женская фигурка частично сокрыта локонами длинных волос, что плавают вокруг, как если бы эта женщина была в воде.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Rusalka/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 20th; concentration +27)<p class=\"stat-block-2\">Constant-<i>blur</i>, <i>water walk</i></p><p class=\"stat-block-2\">At will-<i>entangle</i> (DC 18), <i>fog cloud, invisibility</i></p><p class=\"stat-block-2\">3/day-quickened <i>charm monster</i> (DC 21), <i>control water</i></p><p class=\"stat-block-2\">1/day-<i>summon nature's ally VI</i> (water elementals only)</p>"
+          "body": "у русалки очень длинные и крепкие волосы, которыми она может осуществлять основные естественные атаки. Когда русалка локонами берёт противника в захват, она сама не оказывается в состоянии захвата. Также русалка использует свой модификатор Харизмы в добавление к модификатору Силы для всех проверок боевых маневров, совершённых с помощью локонов.",
+          "name": "Локоны (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Rusalka/Special Abilities/Beckoning Call",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве основного действия русалка может запеть или заговорить, заставляя всех существ кроме фей в 300-футовом облаке подойти к ней, как в случае эффекта заклинания внушение (испытание Воли со СЛ 27 отменяет эффект). Существо, успешно прошедшее испытание, не может подпасть под манящий зов той же русалки в течение 24 часов. Если существо, подпавшее под действие эффекта, начинает свой ход рядом с русалкой, оно в ступоре в этот раунд. Эти эффекты продолжают действовать, пока русалка тратит основное действие на их поддержание и 1 раунд после этого. Это звуковой эффект, воздействующий на разум. СЛ испытания зависит от Харизмы русалки.",
+          "name": "Манящий зов (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Rusalka/Special Abilities/Staggering Touch",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "существо, которого коснулась русалка, должно пройти испытание Стойкости со СЛ 27 или будет ошеломлено желанием и стыдом на 1 раунд. Это эффект, воздействующий на разум. СЛ испытания зависит от Харизмы русалки.",
+          "name": "Ошеломляющее касание (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Rusalka/Special Abilities/Tresses",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Agile Maneuvers, Combat Reflexes, Dodge, Great Fortitude, Improved Initiative, Iron Will, Quicken Spell-Like Ability (charm monster), Skill Focus (Perception), Skill Focus (Stealth), Weapon Finesse", 
-    "senses": "low-light vision; Perception +22", 
-    "description": "This beguiling female figure is partly obscured by long flowing hair that dances and flows around her as if she were underwater.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Rusalka/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a standard action, a rusalka can sing or speak, causing all non-fey creatures within a 300-foot spread to approach its position as if compelled to do so via a suggestion spell (DC 27 Will negates). A creature that successfully saves is not subject to the same rusalka's beckoning call for 24 hours. When an affected creature begins its turn adjacent to the rusalka, it is dazed for that round. These effects continue as long as the rusalka takes a standard action to maintain the effect, plus 1 additional round. This is a sonic mind-affecting effect. The save DC is Charisma-based.", 
-                    "name": "Beckoning Call", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Rusalka/Special Abilities/Beckoning Call", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A creature touched by a rusalka must make a DC 27 Fortitude save or be staggered for 1 round by overwhelming feelings of desire and shame. This is a mind-affecting effect. The save DC is Charisma-based.", 
-                    "name": "Staggering Touch", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Rusalka/Special Abilities/Staggering Touch", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A rusalka's long hair is strong and capable of making powerful primary natural attacks. When it uses its tresses to grapple an opponent, a rusalka does not gain the grappled condition itself. In addition, a rusalka uses its Charisma modifier in addition to its Strength modifier for all combat maneuver checks made with its tresses.", 
-                    "name": "Tresses", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Rusalka/Special Abilities/Tresses", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Rusalkas are cruel and bitter fey who inhabit waterways near humanoid settlements. Although rusalkas are not undead, some persist in believing that these fey form from the spirits of those who met a sinister end in the water. Rusalkas do little to dissuade such rumors. Rusalkas are fond of keeping a few charmed monsters or powerful humanoids nearby to aid in their defense or for other forms of cruel and humiliating entertainment, but quickly grow bored with such pets. When this occurs, rusalkas generally murder the creatures and seek more interesting replacement pets.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "150 (20d6+80)", 
-    "reach": "5 ft. (15 ft. with tresses)", 
-    "wisdom": "13", 
-    "creature_type": "Fey", 
-    "special_qualities": "amphibious", 
-    "dr": "15/cold iron", 
-    "name": "Rusalka", 
-    "base_attack": "+10", 
-    "skills": "Acrobatics +14, Bluff +24, Diplomacy +15, Escape Artist +18, Knowledge (arcana) +6, Knowledge (nature) +18, Perception +22, Perform (dance) +14, Perform (sing) +27, Sense Motive +15, Spellcraft +18, Stealth +27, Swim +31", 
-    "reflex": "+18", 
-    "cmd": "32", 
-    "cmb": "+16 (+23 when using tresses, +27 grapple with tresses)", 
-    "will": "+15", 
-    "url": "pfsrd://Bestiary 3/Monsters/Rusalka", 
-    "sr": "23", 
-    "organization": "solitary, pair, or eddy (3-6)", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Русалки - жестокие и озлобленные феи, населяющие водные пути возле поселений гуманоидов. Хотя русалки не являются нежитью, некоторые упорно верят, что эти феи созданы духами тех, кто встретил зловещий конец в воде. Русалки мало что делают, чтобы развеять подобные слухи. Русалки любят держать поблизости нескольких очарованных чудовищ или могущественных гуманоидов, чтобы те помогли им в защите или для других форм жестоких и унизительных развлечений, но такие питомцы быстро наскучивают. Когда это происходит, русалки обычно убивают существ и ищут более интересных питомцев на замену.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "150 (20d6+80)",
+  "reach": "5 футов (15 футов для локонов)",
+  "wisdom": "13",
+  "creature_type": "Фея",
+  "special_qualities": "амфибия",
+  "dr": "15/холодное железо",
+  "name": "Русалка",
+  "base_attack": "+10",
+  "skills": "Акробатика +14, Блеф +24, Внимание +22, Дипломатия +15, Знание (магия) +6, Знание (природа) +18, Изворотливость +18, Исполнение (пение) +27, Исполнение (танец) +14, Плавание +31, Проницательность +15, Скрытность +27",
+  "reflex": "+18",
+  "cmd": "32",
+  "cmb": "+16 (+23 для локонов, +27 при захвате локонами)",
+  "will": "+15",
+  "url": "pfsrd://Bestiary 3/Monsters/Rusalka",
+  "sr": "23",
+  "organization": "одиночка, пара или водоворот (3-6)",
+  "creature_subtype": "подводный"
 }

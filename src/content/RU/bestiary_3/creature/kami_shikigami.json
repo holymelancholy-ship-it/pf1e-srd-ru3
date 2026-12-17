@@ -1,90 +1,90 @@
 {
-    "dexterity": "13", 
-    "ac": "15, touch 13, flat-footed 14 (+1 Dex, +2 natural, +2 size)", 
-    "intelligence": "11", 
-    "resist": "acid 10, electricity 10, fire 10", 
-    "melee": "improvised weapon +4 (1d4+2/&times;3)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "30 ft.", 
-    "alignment": "LN", 
-    "size": "Tiny", 
-    "languages": "Common", 
-    "strength": "8", 
-    "constitution": "12", 
-    "space": "2-1/2 ft.", 
-    "treasure": "standard", 
-    "init": "+1", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "14", 
-    "immune": "bleed, mind-affecting effects, petrification, polymorph", 
-    "fortitude": "+4", 
-    "spells": [
+  "dexterity": "13",
+  "ac": "13, касание 11, врасплох 12 (+1 Лвк, +2 естественная)",
+  "intelligence": "11",
+  "resist": "кислота 10, огонь 10, электричество 10",
+  "melee": "импровизированное оружие +4 (1d4+2/×3)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "30 футов",
+  "alignment": "ПН",
+  "size": "Маленький",
+  "languages": "всеобщий",
+  "strength": "8",
+  "constitution": "12",
+  "space": "2,5 фута",
+  "treasure": "обычные",
+  "init": "+1",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "14",
+  "immune": "кровотечение, окаменение, эффекты, воздействующие на разум, эффекты полиморфизма",
+  "fortitude": "+4",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 6; концентрация +8):</p>\n<ul>\n<li>Неограниченно — <i>невидимость</i> (только сам заклинатель), <i>статуя</i> (только сам заклинатель).</li>\n<li>3/день — <i>невидимость для животных</i>, <i>очищение еды и питья</i>.</li>\n<li>1/неделю — <i>единение с природой</i> (УЗ 12).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Мастер импровизации<sup>Д</sup>, Стальная воля, Универсальный метатель<sup>Д</sup>",
+  "senses": "ночное зрение 60 футов; Внимание +11",
+  "description": "Эта маленькая, грубо вырезанная статуя человека в мантии украшена светящимися рунами, пересекающими её поверхность.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Kami/Shikigami/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th; concentration +8)<p class=\"stat-block-2\">At will-<i>invisibility</i> (self only), <i>statue</i> (self only)</p><p class=\"stat-block-2\">3/day-<i>hide from animals</i>, <i>purify food and drink</i></p><p class=\"stat-block-2\">1/week-<i>commune with nature (</i>CL 12th)</p>"
+          "body": "шикигами получает дополнительные черты Мастер импровизации и Универсальный метатель и добавляет свой модификатор Харизмы вместо модификатора Силы к урону, нанесённому любым импровизированным оружием, поскольку атаки, которые он совершает с помощью такого оружия, кажутся сверхъестественно удачными при нанесении разрушительных ударов. Хотя шикигами и маленький, он никогда не провоцирует внеочередные атаки, когда атакует соседнего противника оружием в ближнем бою. При критическом ударе импровизированным оружием шикигами наносит тройной урон. Шикигами умеют обращаться с импровизированным оружием.",
+          "name": "Смертоносная импровизация (Improvised Weapon Master) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Kami/Shikigami/Special Abilities/Improvised Weapon Mastery",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Catch Off-GuardB, Iron Will, Throw AnythingB", 
-    "senses": "darkvision 60 ft.; Perception +11", 
-    "description": "This tiny, crudely carved statue of a robed man has glowing runes running across its surface.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Kami/Shikigami/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A shikigami gains Catch Off-Guard and Throw Anything as bonus feats, and adds its Charisma modifier instead of its Strength modifier to damage done with any improvised weapon, as attacks it makes with such weapons seem supernaturally lucky in landing damaging blows. Although a shikigami is Tiny, it never provokes attacks of opportunity when it attacks an adjacent foe with a melee weapon. If a shikigami critically hits an opponent with an improvised weapon, it deals &times;3 damage. A shikigami is proficient with improvised weapons.", 
-                    "name": "Improvised Weapon Mastery", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Kami/Shikigami/Special Abilities/Improvised Weapon Mastery", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Shikigami are the least of the kami, yet they make up for their lowly status with their loyalty and bravery. Unlike most other well-known types of kami, shikigami are more often associated with rural and urban regions than with natural settings. These kami are the protectors of the minor works of civilization&mdash;things like milestones, waymarkers, tiny garden statues, and other relatively mundane works of art crafted by humanoid hands.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>No two shikigami look exactly alike, as befits a race of kami that associates with such a wide range of wards. While all shikigami have the ability to merge with their wards, these kami are also fond of spending time in their physical forms, watching over their wards either invisibly or in the form of a tiny statue. In combat, a shikigami fights with whatever objects it finds at hand. Although relatively weak, these improvised weapons have an uncanny knack for hitting harder than they should.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Shikigami are as friendly and curious as other kami, but they are quick to leave an area they see as being polluted by ideals that disrupt the virtues of nature. When they do, they generally take their wards with them. They do not engage humanoids who desecrate the environment, but their absence leaves a profound mark on the morale of perceptive villagers. Should the shikigami leave, town officials who know the function of the miniature kami are quick to change policies in their community to reflect a more naturalistic approach, hoping to rekindle the relationship between shikigami and people, lest the community fall into the disfavor of more powerful and less passive kami.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Shikigami typically stand 2 feet tall and weigh 30 pounds, or 50 pounds when taking their statue forms. A spellcaster must have the Improved Familiar feat, an alignment of lawful neutral, and an arcane caster level of 7th or higher to gain a shikigami familiar. Whenever a shikigami becomes a familiar, it treats its master as its ward.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "19 (3d10+3); fast healing 2", 
-    "reach": "0 ft.", 
-    "wisdom": "17", 
-    "creature_type": "Outsider", 
-    "special_qualities": "improvised weapon mastery, merge with ward, ward (minor works of civilization)", 
-    "dr": "5/cold iron", 
-    "ranged": "improvised weapon +6 (1d3+2/&times;3)", 
-    "name": "Kami, Shikigami", 
-    "base_attack": "+3", 
-    "skills": "Heal +9, Knowledge (nature) +6, Perception +11, Sense Motive +11, Stealth +15, Survival +9", 
-    "reflex": "+2", 
-    "cmd": "11", 
-    "cmb": "+2", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 3/Monsters/Kami/Shikigami", 
-    "organization": "solitary, pair, or gang (3-8)", 
-    "creature_subtype": "kami, native"
+      ]
+    },
+    {
+      "body": "<p>Шикигами — наименьшие из ками, но они компенсируют скромный статус преданностью и храбростью. В отличие от большинства других известных типов ками, шикигами чаще ассоциируются с сельскими и городскими регионами, чем с природными. Эти ками являются защитниками незначительных произведений цивилизации — таких вещей, как вехи, указатели, крошечные садовые статуи и другие относительно обыденные произведения искусства, созданные руками гуманоидов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Нет двух совершенно одинаково выглядящих шикигами, как и подобает виду ками, который общается с таким широким спектром подопечных. Хотя все шикигами обладают способностью сливаться со своими подопечными, эти ками также любят проводить время в своей физической форме, наблюдая за подопечными либо невидимо, либо в виде маленькой статуи. В бою шикигами сражается любыми предметами, которые находит под рукой. Хотя это импровизированное оружие относительно слабое, оно обладает сверхъестественной способностью наносить удары сильнее, чем следовало бы.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Шикигами так же дружелюбны и любопытны, как и другие ками, но они быстро покидают территорию, которая, по их мнению, загрязнена идеалами, подрывающими достоинства природы. Когда они так делают, то обычно берут с собой своих подопечных. Они не нападают на гуманоидов, оскверняющих окружающую среду, но их отсутствие оставляет глубокий след на моральном духе проницательных жителей деревни. Если шикигами уйдут, городские власти, знающие функции миниатюрных ками, быстро изменят политику в своём сообществе, чтобы отразить более натуралистический подход, надеясь возродить отношения между шикигами и людьми, чтобы сообщество не впало в немилость более могущественных и менее пассивных ками.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Обычно, шикигами ростом 2 фута и весят 30 фунтов или 50 фунтов, когда принимают форму статуи. Принципиальный нейтральный мистический заклинатель 7 уровня или выше с чертой Улучшенный фамильяр может получить шикигами в качестве фамильяра. Когда шикигами становится фамильяром, он относится к своему хозяину как к подопечному.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "19 (3d10+3); быстрое исцеление 2",
+  "reach": "0 футов",
+  "wisdom": "17",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "подопечный (незначительные достижения цивилизации), слияние с подопечным, смертоносная импровизация",
+  "dr": "5/холодное железо",
+  "ranged": "импровизированное оружие +6 (1d3+2/×3)",
+  "name": "Шикигами",
+  "base_attack": "+3",
+  "skills": "Внимание +11, Выживание +9, Знание (природа) +6, Лечение +9, Проницательность +11, Скрытность +15",
+  "reflex": "+2",
+  "cmd": "11",
+  "cmb": "+2",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 3/Monsters/Kami/Shikigami",
+  "organization": "одиночка, пара или банда (3-8)",
+  "creature_subtype": "kami, местный"
 }

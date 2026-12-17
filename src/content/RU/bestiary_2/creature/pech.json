@@ -1,104 +1,104 @@
 {
-    "dexterity": "12", 
-    "ac": "16, touch 12, flat-footed 15 (+1 Dex, +4 natural, +1 size)", 
-    "special_attacks": "earth mastery, pech magic, stone knowledge", 
-    "intelligence": "12", 
-    "racial_modifiers": "+4 Craft (stonemasonry), +4 Profession (miner)", 
-    "melee": "mwk heavy pick +9 (1d4+6/&times;4)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "20 ft.", 
-    "alignment": "N", 
-    "size": "Small", 
-    "languages": "Terran, Undercommon", 
-    "strength": "19", 
-    "constitution": "13", 
-    "immune": "petrification", 
-    "treasure": "standard (masterwork heavy pick, other treasure)", 
-    "init": "+1", 
-    "environment": "any underground (Plane of Earth)", 
-    "source": "Bestiary 2", 
-    "charisma": "12", 
-    "fortitude": "+5", 
-    "spells": [
+  "dexterity": "12",
+  "ac": "15, касание 11, врасплох 14 (+1 Лвк, +4 естественная)",
+  "special_attacks": "повелитель земли, магия печа, знание камня",
+  "intelligence": "12",
+  "racial_modifiers": "+4 к Ремеслу (каменная кладка), +4 к Профессии (шахтер)",
+  "melee": "искусно сделанный тяжелый клевец +9 (1d4+6/x4)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "20 футов",
+  "alignment": "Н",
+  "size": "Небольшой",
+  "languages": "терран, подземный",
+  "strength": "19",
+  "constitution": "13",
+  "immune": "окаменение",
+  "treasure": "обычные (искусно сделанный тяжелый клевец, другие сокровища)",
+  "init": "+1",
+  "environment": "любое подземелье (План Земли)",
+  "source": "Bestiary 2",
+  "charisma": "12",
+  "fortitude": "+5",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 10; концентрация +11):</b></p>\n<ul>\n    <li>3/день - преображение камня, разговор с камнями.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бойня, Внушительная стойкость, Сокрушительный удар",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +10",
+  "description": "У этого бледно-жёлтого гуманоида пустые, выпуклые белые глаза и непропорционально длинные руки и ноги. В узловатых руках он сжимает кирку.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Pech/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 10th; concentration +11)<p class=\"stat-block-2\">3/day-<i>stone shape</i>, <i>stone tell</i></p>"
+          "body": "знание печа о земле и камне даёт бонус народа +1 к броскам атаки и урона, а также преимущества черты Улучшенный критический удар против существ и предметов, сделанных из камня или земли или имеющих земляной подтип. Знание (подземелья), Знание (инженерное дело) и Профессия (шахтер) всегда являются классовыми навыками для печа.",
+          "name": "Знание камня (Stone Knowledge) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Pech/Special Abilities/Earth Mastery",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "работая вместе четыре печа могут раз в день сотворить каменную стену. Восемь печей, работающих вместе, могут один раз в день наложить заклинание превращение камня в плоть (СЛ 17). УЗ этих псевдозаклинаний - 10. Каждый печ должен использовать действие полного хода, чтобы принять участие в сотворении заклинания. СЛ испытания основывается на самом высоком модификаторе Харизмы в группе.",
+          "name": "Магия печа (Pech Magic) (Пс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Pech/Special Abilities/Pech Magic",
+          "ability_types": {
+            "ability_type": "Пс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "печ получает бонус +1 к броскам атаки и урона, если и он, и его противники касаются земли. Если противник находится в воздухе или на воде, печ получает штраф -4 к броскам атаки и урона. Эти модификаторы не учитываются в его параметрах.",
+          "name": "Повелитель земли (Earth Mastery) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Pech/Special Abilities/Stone Knowledge",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Cleave, Great Fortitude, Power Attack", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +10", 
-    "description": "This pale yellow humanoid has blank, bulging white eyes and gangly arms and legs. It clutches a pickaxe in its knobby hands.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Pech/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A pech gains a +1 bonus on attack and damage rolls if both it and its foes are touching the ground. If an opponent is airborne or waterborne, the pech takes a &ndash;4 penalty on attack and damage rolls. These modifiers are not precalculated into the statistics here.", 
-                    "name": "Earth Mastery", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Pech/Special Abilities/Earth Mastery", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Four pechs working together can cast wall of stone once per day. Eight pechs working together can cast stone to flesh (DC 17) once per day. These spell-like abilities function at CL 10th. Each pech must use a full-round action to take part in the casting. The save DCs are modified by the highest Charisma modifier in the group.", 
-                    "name": "Pech Magic", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Pech/Special Abilities/Pech Magic", 
-                    "ability_types": {
-                        "ability_type": "Spell-Like"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A pech's knowledge of earth and stone grants a +1 racial bonus on attack and damage rolls and the benefits of the Improved Critical feat against creatures and objects made of stone or earth or with the earth subtype. Knowledge (dungeoneering), Knowledge (engineering) and Profession (miner) are always class skills for a pech.", 
-                    "name": "Stone Knowledge", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Pech/Special Abilities/Stone Knowledge", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Untold ages ago, the pechs served forgotten masters in the deepest caverns of the world. In time, their masters moved on, leaving the pechs bereft of guidance. Some sought refuge in seemingly safer tunnels nearer the surface. The unspeakable horrors they encountered there transformed them into derros over the course of several generations. Those pechs that stayed close to their ancestral caverns survive to this day, though in such small numbers and in such isolation that few of the surface world know of their existence.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Pechs are skilled miners and stonemasons, and are at times employed or enslaved as such by other subterranean races. They have learned to hide the entrances to their lairs most carefully, blending their narrow entranceways into the living rock such that they can only be seen from exactly the right angle. When interlopers do find a pech's lair, they are met with open arms, friendly advice, and a firm insistence that the pech is to be left alone. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The typical pech stands only 3-1/2 feet tall, but its dense flesh gives it a weight of 100 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "27 (6d6+6)", 
-    "weaknesses": "light blindness", 
-    "wisdom": "13", 
-    "creature_type": "Fey", 
-    "dr": "5/cold iron", 
-    "name": "Pech", 
-    "base_attack": "+3", 
-    "skills": "Climb +13, Craft (stonemasonry) +14, Knowledge (dungeoneering) +10, Knowledge (engineering) +10, Perception +10, Profession (miner) +14, Stealth +14", 
-    "reflex": "+6", 
-    "cmd": "17", 
-    "cmb": "+6", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary 2/Monsters/Pech", 
-    "sr": "14", 
-    "organization": "solitary, pair, gang (3-4), pack (5-10), or tribe (11-40 plus 50% noncombatants, 1-4 fighters of 2nd-4th level, and 1-2 druids of 2nd-4th level)", 
-    "creature_subtype": "earth"
+      ]
+    },
+    {
+      "body": "<p>Неисчислимые века назад печи служили забытым хозяевам в самых глубоких пещерах мира. Со временем их хозяева ушли, оставив печей без руководства. Некоторые искали убежища в, казалось бы, более безопасных туннелях ближе к поверхности. Неописуемые ужасы, с которыми они там столкнулись, превратили их в дерро на протяжении нескольких поколений. Те печи, которые оставались рядом с пещерами своих предков, выживают и по сей день, хотя в таком малом количестве и в такой изоляции, что лишь немногие в поверхностном мире знают об их существовании.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Печи - опытные горняки и каменщики, и время от времени их нанимают или порабощают другие подземные народы. Они научились тщательно прятать входы в свои логова, сливая узкие проходы с необработанной скальной породой так, что их можно увидеть только под определённым углом. Когда незваные гости находят логово печа, их встречают с распростертыми объятиями, дружеским советом и твёрдым требованием оставить печа в покое.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Типичный печ ростом всего 3,5 фута, но его плотная плоть даёт ему вес в 100 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "26 (6d6+6)",
+  "weaknesses": "световая слепота",
+  "wisdom": "13",
+  "creature_type": "Фея",
+  "dr": "5/холодное железо",
+  "name": "Печ",
+  "base_attack": "+3",
+  "skills": "Лазание +13, Ремесло (каменная кладка) +14, Знание (подземелья) +10, Знание (инженерное дело) +10, Внимание +10, Профессия (шахтер) +14, Скрытность +14",
+  "reflex": "+6",
+  "cmd": "17",
+  "cmb": "+6",
+  "will": "+6",
+  "url": "pfsrd://Bestiary 2/Monsters/Pech",
+  "sr": "14",
+  "organization": "одиночка, пара, банда (3-4), группа (5-10) или племя (11-40 и 50% не участвующих в бою, 1-4 воина 2-4 уровня и 1-2 друида 2-4 уровня)",
+  "creature_subtype": "земляной"
 }

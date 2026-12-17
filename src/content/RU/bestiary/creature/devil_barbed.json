@@ -1,109 +1,109 @@
 {
-    "dexterity": "23", 
-    "ac": "26, touch 16, flat-footed 20 (+6 Dex, +10 natural)", 
-    "special_attacks": "fear, impale 3d8+9", 
-    "intelligence": "12", 
-    "resist": "acid 10, cold 10", 
-    "melee": "2 claws +18 (2d8+6/19-20 plus fear and grab)", 
-    "cr": "11", 
-    "xp": "12,800", 
-    "speed": "30 ft.", 
-    "alignment": "LE", 
-    "size": "Medium", 
-    "languages": "Celestial, Common, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "23", 
-    "constitution": "22", 
-    "immune": "fire, poison", 
-    "treasure": "standard", 
-    "init": "+6", 
-    "environment": "any (Hell)", 
-    "source": "Bestiary", 
-    "charisma": "18", 
-    "fortitude": "+14", 
-    "spells": [
+  "dexterity": "23",
+  "ac": "26, касание 16, врасплох 20 (+6 Лвк, +10 естественная)",
+  "special_attacks": "ужас, прокол 3d8+9",
+  "intelligence": "12",
+  "resist": "кислота 10, холод 10",
+  "melee": "2 удара когтями +18 (2d8+6/19-20, ужас и захват)",
+  "cr": "11",
+  "xp": "12800",
+  "speed": "30 футов",
+  "alignment": "ПЗ",
+  "size": "Средний",
+  "languages": "всеобщий, драконий, дьявольский, небесный; телепатия 100 футов",
+  "strength": "23",
+  "constitution": "22",
+  "immune": "огонь, яд",
+  "treasure": "обычные",
+  "init": "+6",
+  "environment": "любая (Преисподняя)",
+  "source": "Bestiary",
+  "charisma": "18",
+  "fortitude": "+14",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 12):</b></p>\n<ul>\n    <li>Неограниченно - высшая телепортация (только сам заклинатель и 50 фунтов предметов), опаляющий луч (только 2 луча), паралич (гуманоид) (СЛ 17), пиротехника (СЛ 16), полноценный образ (СЛ 17), сотворить пламя.</li>\n    <li>1/день - десница закона (СЛ 18), нечестивая погибель (СЛ 18), призыв (4 круг, 1 шипастый дьявол с шансом 35%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Боевые рефлексы, Бойня, Сокрушительный удар, Стальная воля, Улучшенный критический удар (удар когтями)",
+  "senses": "ночное зрение 60 футов, темновидение; Внимание +21",
+  "description": "Острые и длинные шипы покрывают всё тело этого дьявола, начиная от длинного хвоста и заканчивая клыкастой мордой, на которой особенно выделяются два горящих глаза.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Devil/Barbed/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th)<p class=\"stat-block-2\">At will-<i>greater teleport</i> (self plus 50 lbs. of objects only), <i>hold person</i> (DC 17), <i>major image</i> (DC 17), <i>produce flame, pyrotechnics</i> (DC 16), <i>scorching ray</i> (2 rays only)</p><p class=\"stat-block-2\">1/day-<i>order's wrath</i> (DC 18), summon (level 4, 1 barbed devil 35%), <i>unholy blight</i> (DC 18)</p>"
+          "body": "при успешном ударе когтями хаматула может брать в захват существ среднего или меньшего размера.",
+          "name": "Захват (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Devil/Barbed/Special Abilities/Barbed Defense",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "шипы дьявола наносят 3d8+9 колющего урона схваченному противнику при успешной проверке захвата.",
+          "name": "Прокол (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Devil/Barbed/Special Abilities/Fear",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "когда хаматула наносит цели урон своими когтями, она подвергается действию ужаса и должна пройти испытание Воли со СЛ 20 или стать напуганной на 1d4 раунда. Это эффект ужаса, воздействующий на разум. СЛ испытания зависит от Харизмы шипастого дьявола.",
+          "name": "Ужас (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Devil/Barbed/Special Abilities/Grab",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "любое существо, успешно атаковавшее этого дьявола естественным оружием, безоружным ударом или оружием ближнего боя (кроме длинного), получает 1d8+6 колющего урона, поранившись о шипы.",
+          "name": "Шипастая шкура (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Devil/Barbed/Special Abilities/Impale",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Cleave, Combat Reflexes, Improved Critical (claws), Iron Will, Power Attack", 
-    "senses": "darkvision 60 ft., see in darkness; Perception +21", 
-    "description": "From the tip of its lashing tail to the serrated features of its fang-filled visage, this fiery-eyed sentinel bristles with barbs.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Devil/Barbed/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A creature that strikes a hamatula with a melee weapon, an unarmed strike, or a natural weapon takes 1d8+6 points of piercing damage from the devil's barbs. Melee weapons with reach do not endanger a user in this way.", 
-                    "name": "Barbed Defense", 
-                    "url": "pfsrd://Bestiary/Monsters/Devil/Barbed/Special Abilities/Barbed Defense", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A barbed devil's fear attack affects any creature it damages with its claws. A DC 20 Will save resists this effect, otherwise the victim becomes frightened for 1d4 rounds. This is a mind-affecting fear effect. The save DC is Charisma-based.", 
-                    "name": "Fear", 
-                    "url": "pfsrd://Bestiary/Monsters/Devil/Barbed/Special Abilities/Fear", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A barbed devil can use its grab attack against a foe of up to Medium size.", 
-                    "name": "Grab", 
-                    "url": "pfsrd://Bestiary/Monsters/Devil/Barbed/Special Abilities/Grab", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A barbed devil deals 3d8+9 points of piercing damage to a grabbed opponent with a successful grapple check.", 
-                    "name": "Impale", 
-                    "url": "pfsrd://Bestiary/Monsters/Devil/Barbed/Special Abilities/Impale", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Sentinels of the vaults of Hell, jailers of the darkest souls, and living weapons of the infernal forges, barbed devils&mdash;known as hamatulas to diabolists&mdash;enforce the strictures of the damned and safeguard the nefarious works of greater devils. A hamatula enjoys the feel of warm blood on its spines, and prefers to leap into melee when presented with an opportunity for battle.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Hamatulas are collectors and organizers, and are favorite allies of greedy summoners as they often bring with them tempting treasures from Hell's vaults or know the paths to deadly riches. Left to their own devices, the lairs of these devils often bear the pierced trophies of their past victims, hung like perverse bug collections on bloodied walls. Most barbed devils stand upward of 7 feet tall and weigh 300 pounds, though their leanly muscled bodies appear much larger due to the constantly growing and adjusting spines that protrude from their razor-sharp bodies.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "138 (12d10+72)", 
-    "wisdom": "15", 
-    "defensive_abilities": "barbed defense", 
-    "creature_type": "Outsider", 
-    "dr": "10/good", 
-    "name": "Devil, Barbed", 
-    "base_attack": "+12", 
-    "skills": "Acrobatics +15, Diplomacy +13, Intimidate +19, Knowledge (planes) +16, Perception +21, Sense Motive +21,Spellcraft +12, Stealth +13, Survival +14", 
-    "reflex": "+14", 
-    "cmd": "34", 
-    "cmb": "+18 (+22 grapple)", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary/Monsters/Devil/Barbed", 
-    "sr": "22", 
-    "organization": "solitary, pair, team (3-5), or squad (6-11)", 
-    "creature_subtype": "devil, evil, extraplanar, lawful"
+      ]
+    },
+    {
+      "body": "<p>Шипастые дьяволы, которых дьяволопоклонники называют хаматýлами, служат хранителями сокровищниц Преисподней, тюремщиками, надзирающими над темнейшими душами и пытками проклятых, и стражами, следящими, чтобы планы высших дьяволов воплощались в жизнь. Хаматула - настоящее ходячее оружие, порождённое пламенем Преисподней, и для него нет ничего прекрасней, чем ощущать тёплую кровь врагов на шипах, поэтому он бросается в бой при любой возможности.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хаматулы любят всё собирать и систематизировать. Они зачастую призываются жадными магами: эти дьяволы часто знают, где сокрыты богатства, а иногда даже имеют при себе сокровища из хранилищ Преисподней. Когда хаматулы предоставлены сами себе, они часто украшают свои жилища телами жертв, прикалывая их к окровавленным стенам, как бабочек. Большинство шипастых дьяволов имеют рост от 7 футов и весят 300 фунтов, хотя и кажутся гораздо больше из-за постоянно растущих и изменяющихся шипов, которыми усеяны их худые мускулистые тела.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "138 (12d10+72)",
+  "wisdom": "15",
+  "defensive_abilities": "шипастая шкура",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/добро",
+  "name": "Шипастый дьявол",
+  "base_attack": "+12",
+  "skills": "Акробатика +15, Внимание +21, Выживание +14, Дипломатия +13, Запугивание +19, Знание (планы) +16, Колдовство +12, Проницательность +21, Скрытность +13",
+  "reflex": "+14",
+  "cmd": "34",
+  "cmb": "+18 (+22 при захвате)",
+  "will": "+8",
+  "url": "pfsrd://Bestiary/Monsters/Devil/Barbed",
+  "sr": "22",
+  "organization": "одиночка, пара, команда (3-5) или отряд (6-11)",
+  "creature_subtype": "дьявол, злой, экстрапланарный, принципиальный"
 }

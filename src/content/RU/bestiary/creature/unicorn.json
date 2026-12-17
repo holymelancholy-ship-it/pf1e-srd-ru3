@@ -1,104 +1,104 @@
 {
-    "dexterity": "17", 
-    "ac": "15, touch 12, flat-footed 12 (+3 Dex, +3 natural, -1 size; +2 deflection vs. evil)", 
-    "special_attacks": "powerful charge (gore, 2d8+8)", 
-    "intelligence": "11", 
-    "racial_modifiers": "+3 Survival in forests, +4 Stealth", 
-    "melee": "gore +8 (1d8+4), 2 hooves +5 (1d3+2)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "60 ft.", 
-    "alignment": "CG", 
-    "size": "Large", 
-    "languages": "Common, Sylvan", 
-    "strength": "18", 
-    "constitution": "16", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+3", 
-    "environment": "temperate forests", 
-    "source": "Bestiary", 
-    "charisma": "24", 
-    "immune": "charm, compulsion, poison", 
-    "fortitude": "+7", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "16, касание 13, врасплох 13 (+3 Лвк, +3 естественная); +2 (отражение) против зла",
+  "special_attacks": "сокрушительная атака с разбега (рог, 2d8+8)",
+  "intelligence": "11",
+  "racial_modifiers": "+3 к Выживанию в лесах, +4 к Скрытности",
+  "melee": "рог +8 (1d8+4), 2 копыта +5 (1d3+2)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "60 футов",
+  "alignment": "ХД",
+  "size": "Крупный (длинный)",
+  "languages": "всеобщий, сильван",
+  "strength": "18",
+  "constitution": "16",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "+3",
+  "environment": "леса с умеренным климатом",
+  "source": "Bestiary",
+  "charisma": "24",
+  "immune": "обольщение, принуждение, яд",
+  "fortitude": "+7",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 9):</b></p>\n<ul>\n    <li>Неограниченно - определение мировоззрения (зло) (в качестве свободного действия), свет.</li>\n    <li>3/день - исцеление лёгких ранений.</li>\n    <li>1/день - высшая телепортация (в пределах своей лесной территории), исцеление серьёзных ранений, нейтрализация яда (СЛ 21).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Мультиатака, Уверенное владение оружием (рог)",
+  "senses": "ночное зрение 60 футов, нюх, сумеречное зрение; Внимание +10",
+  "description": "Это великолепное создание выглядит как белоснежная лошадь с козлиной бородкой и длинным рогом цвета слоновой кости, растущим изо лба.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Unicorn/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 9th)<p class=\"stat-block-2\">At will-<i>detect evil</i> (as free action), <i>light</i></p><p class=\"stat-block-2\">3/day-<i>cure light wounds</i></p><p class=\"stat-block-2\">1/day-<i>cure moderate wounds, greater teleport</i> (within its forest territory), <i>neutralize poison</i> (DC 21)</p>"
+          "body": "эта способность постоянно воспроизводит эффект одноимённого заклинания. Единорог не может приостановить её действие.",
+          "name": "Магический круг против зла (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Unicorn/Special Abilities/Magic Circle against Evil",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "рог единорога считается добрым и волшебным оружием при преодолении СУ.",
+          "name": "Магический удар (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Unicorn/Special Abilities/Magical Strike",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "способность работает аналогично классовой особенности друидов, но единорог получает бонус +6 (народ) к этим проверкам. Единороги, имеющие уровни в классе друида, добавляют этот бонус народа к своим проверкам понимания животных.",
+          "name": "Понимание животных (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Unicorn/Special Abilities/Wild Empathy",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Multiattack, Weapon Focus (horn)", 
-    "senses": "darkvision 60 ft., low-light vision, scent; Perception +10", 
-    "description": "This magnificent beast looks like a white horse, but with a goat's beard and a single long ivory horn on its brow.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Unicorn/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "This ability continually duplicates the effect of the spell. The unicorn cannot suppress this ability.", 
-                    "name": "Magic Circle against Evil", 
-                    "url": "pfsrd://Bestiary/Monsters/Unicorn/Special Abilities/Magic Circle against Evil", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A unicorn's gore attack is treated as a magic good weapon for the purposes of damage reduction.", 
-                    "name": "Magical Strike", 
-                    "url": "pfsrd://Bestiary/Monsters/Unicorn/Special Abilities/Magical Strike", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This works like the druid's wild empathy class feature, except the unicorn has a +6 racial bonus on the check. Unicorns with druid levels add this racial modifier to their wild empathy checks.", 
-                    "name": "Wild Empathy", 
-                    "url": "pfsrd://Bestiary/Monsters/Unicorn/Special Abilities/Wild Empathy", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Unicorns are fierce, intelligent creatures of the forest, noble beasts who keep their own counsel and typically appear only to defend their homes against evil. They universally shun all creatures except for good-aligned fey, good-aligned humanoid women, and the woodlands' native animals, though they may fight alongside other good creatures against common enemies. A typical unicorn is 8 feet long and 5 feet tall at the shoulder, weighing 1,200 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Unicorns mate for life, and the pairs generally make their homes in specific glades or dells within the vast forests they protect (these regions can cover anywhere from a few dozen square miles to hundreds). They allow good and neutral creatures to pass through, hunt for food, or reside in their woods unharmed, but evil creatures and those who damage the local ecosystem more than necessary through sport hunting or commercial logging are swiftly driven out or killed. On rare occasions, lone unicorns without mates or whose partners have been slain have been known to adopt young women of exceptionally pure virtue as surrogates, allowing the women to ride on their backs and becoming their guardians and protectors for life. This bond generally ends amiably if the woman becomes more committed to someone else&mdash;such as a lover or child&mdash;giving rise to the myth that unicorns only befriend virgins.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A unicorn's horn is the focus for its powers, and in order to use its spell-like abilities on other creatures the unicorn must touch them with it. Evil creatures greatly value unicorn horns as reagents for healing potions and other dark rites, and a single powdered unicorn horn counts as 1,600 gp when used as a component for crafting healing magic.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "34 (4d10+12)", 
-    "reach": "5 ft.", 
-    "wisdom": "21", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "magical strike, wild empathy +17", 
-    "name": "Unicorn", 
-    "base_attack": "+4", 
-    "skills": "Acrobatics +8, Perception +10, Stealth +8, Survival +7 (+10 in forests)", 
-    "reflex": "+7", 
-    "cmd": "22 (26 vs. trip)", 
-    "cmb": "+9", 
-    "will": "+6; +2 resistance vs. evil", 
-    "url": "pfsrd://Bestiary/Monsters/Unicorn", 
-    "aura": "magic circle against evil", 
-    "organization": "solitary, mated pair, or blessing (3-6)"
+      ]
+    },
+    {
+      "body": "<p>Единороги - разумные лесные обитатели, отличающиеся благородством и смелостью, но вместе с тем ведущие скрытный и замкнутый образ жизни, появляясь лишь для защиты своего обиталища от зла. Они избегают контакта с кем бы то ни было, кроме добрых фей, добрых гуманоидных женщин и лесных жителей, хотя могут присоединиться к другим добрым существам в сражении против общего врага. Обычный единорог достигает 5 футов в холке, 8 футов в длину и весит 1 200 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Семейные пары единорогов образуются на всю жизнь и в качестве места обитания выбирают лощину или опушку леса, который они защищают (причём площадь леса может быть любой - от пары десятков до нескольких сотен квадратных миль). Добрые и нейтральные существа могут беспрепятственно проходить через лес, охотиться и жить в нём, но если существа злые или наносят природе больше вреда, чем могли бы, - например, охотясь для забавы или вырубая лес на продажу, единорог прогоняет или убивает их. В редких случаях одинокий или потерявший пару единорог может удочерить непорочную и добродетельную девушку, становясь ей опекуном и защитником и позволяя ездить верхом. Эта связь обычно мирно заканчивается, если женщина решит посвятить себя кому-то другому - например, ребёнку или возлюбленному, что и породило миф о том, что единороги любят исключительно девственниц. Рог единорога является средоточием его сил, поэтому для сотворения псевдозаклинания на другое существо единорог должен коснуться его рогом. Злые существа ценят рог как компонент целительных зелий и тёмных обрядов: при создании целебного волшебного предмета толчёный рог единорога считается материалами стоимостью 1 600 зм.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>A unicorn's horn is the focus for its powers, and in order to use its spell-like abilities on other creatures the unicorn must touch them with it. Evil creatures greatly value unicorn horns as reagents for healing potions and other dark rites, and a single powdered unicorn horn counts as 1,600 gp when used as a component for crafting healing magic.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "34 (4d10+12)",
+  "reach": "5 футов",
+  "wisdom": "21",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "магический удар, понимание животных +17",
+  "name": "Единорог",
+  "base_attack": "+4",
+  "skills": "Акробатика +8, Внимание +10, Выживание +7 (+10 в лесах), Скрытность +8",
+  "reflex": "+7",
+  "cmd": "22 (26 против сбивания с ног)",
+  "cmb": "+9",
+  "will": "+6 (+2 (сопротивляемость) против зла)",
+  "url": "pfsrd://Bestiary/Monsters/Unicorn",
+  "aura": "магический круг против зла",
+  "organization": "одиночка, семейная пара или табун (3-6)"
 }

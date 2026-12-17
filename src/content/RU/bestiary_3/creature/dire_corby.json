@@ -1,99 +1,99 @@
 {
-    "dexterity": "12", 
-    "ac": "13, touch 11, flat-footed 12 (+1 Dex, +2 natural)", 
-    "special_attacks": "leap, rend (2 claws, 1d4+1)", 
-    "intelligence": "7", 
-    "racial_modifiers": "+8 Acrobatics, +2 Perception", 
-    "melee": "2 claws +3 (1d4+1)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "30 ft., climb 30 ft.", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Undercommon", 
-    "strength": "13", 
-    "constitution": "15", 
-    "treasure": "standard", 
-    "init": "+1", 
-    "environment": "any underground", 
-    "source": "Bestiary 3", 
-    "charisma": "8", 
-    "fortitude": "+2", 
-    "type": "creature", 
-    "feats": "Blind-Fight, Skill Focus (Stealth)B", 
-    "senses": "darkvision 60 ft.; Perception +6", 
-    "description": "This creature looks like a humanoid crow with oily black feathers, glittering eyes, and a sharp beak.", 
-    "sections": [
+  "dexterity": "12",
+  "ac": "13, касание 11, врасплох 12 (+1 Лвк, +2 естественная)",
+  "special_attacks": "прыжок, раздирание (2 удара когтями, 1d4+1)",
+  "intelligence": "7",
+  "racial_modifiers": "+8 к Акробатике, +2 к Вниманию",
+  "melee": "2 удара когтями +3 (1d4+1)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "30 футов, лазание 30 футов",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "подземный",
+  "strength": "13",
+  "constitution": "15",
+  "treasure": "обычные",
+  "init": "+1",
+  "environment": "любое подземелье",
+  "source": "Bestiary 3",
+  "charisma": "8",
+  "fortitude": "+2",
+  "type": "creature",
+  "feats": "Бой вслепую, Эксперт (Скрытность)",
+  "senses": "ночное зрение 60 футов; Внимание +6",
+  "description": "Это существо похоже на гуманоидную ворону с маслянистыми чёрными перьями, блестящими глазами и острым клювом.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Dire Corby/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Dire Corby/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A dire corby can perform a special kind of pounce attack by jumping into combat. When a dire corby charges, it can make a DC 20 Acrobatics check to jump into the air and land next to its enemies. If it succeeds at this Acrobatics check, it can make a full attack (two claw attacks, plus a rend attack if both claws hit) against foes in reach. If it fails, it can still make its one attack as normal for a charge.", 
-                    "name": "Leap", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Dire Corby/Special Abilities/Leap", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Dire corbies are subterranean predators that resemble humanoid crows with muscular arms and fearsome claws. Though they make their cliff-side homes on the walls of underground chasms, where they climb and leap with death-defying agility, they are most frequently encountered in the tunnels where they wait to ambush prey, leaping down from the ceiling to rend and tear.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Dire corbies are intelligent, but have little use for society outside of the rough, squabbling pecking order of their rookeries, where their social order is little better than that of the mundane birds they resemble. Along with the near-suicidal savagery with which they launch themselves into combat, dire corbies are known for their terrifying screeches, songs of doom capable of unsettling even experienced explorers.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>In addition to being savage predators, dire corbies are also notorious cannibals when it comes to their young, and a mother dire corby must carefully defend her eggs lest a flock of males from the same rookery descend on her nest and devour the unborn children in a flurry of yolk and blood. This ultimately counterproductive tendency only further supports the impression most races have of dire corbies as dangerously unbalanced beings, and may explain why the creatures remain relatively rare.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical dire corby stands 5 feet tall and weighs between 125 and 150 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>These powerful dire corbies are the offspring of dire corbies and harpies. They have the advanced template and gain the following special attack.</p>", 
-            "name": "Dread Corby", 
-            "url": "pfsrd://Bestiary 3/Monsters/Dire Corby/Dread Corby", 
-            "type": "section", 
-            "source": "Bestiary 3", 
-            "sections": [
-                {
-                    "body": "<p>Once per day, a dread corby can shriek at a target within 30 feet. The target must make a DC 12 Will save or become frightened for 1d4 rounds. This is a sonic, mind-affecting fear effect. The save DC is Charisma-based.</p>", 
-                    "name": "Screech of Doom", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Dire Corby/Dread Corby/Screech of Doom", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
+          "body": "свирепый корби может выполнить особый вид наскока, прыгнув в бой. Когда свирепый корби атакует с разбега, он может пройти проверку Акробатики со СЛ 20, чтобы подпрыгнуть в воздух и приземлиться рядом со своими врагами. При успехе он может совершить полную атаку (две атаки когтями плюс раздирание, если обе атаки когтями попадают) по врагам в пределах досягаемости. При провале он всё равно может совершить одну атаку как обычно при атаке с разбега.",
+          "name": "Прыжок (Leap) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Dire Corby/Special Abilities/Leap",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "15 (2d10+4)", 
-    "wisdom": "10", 
-    "defensive_abilities": "ferocity", 
-    "creature_type": "Monstrous Humanoid", 
-    "name": "Dire Corby", 
-    "base_attack": "+2", 
-    "skills": "Acrobatics +10, Climb +13, Perception +6, Stealth +8", 
-    "reflex": "+4", 
-    "cmd": "14", 
-    "cmb": "+3", 
-    "will": "+3", 
-    "url": "pfsrd://Bestiary 3/Monsters/Dire Corby", 
-    "organization": "gang (2-5), hunting flock (1-3 dread corbies and 5-10 dire corbies), or rookery (1-10 dread corbies and 10-50 dire corbies plus 1 barbarian or fighter of 3rd-5th level per 10 adults)"
+      ]
+    },
+    {
+      "body": "<p>Свирепые корби - подземные хищники, напоминающие гуманоидных ворон с мускулистыми руками и устрашающими когтями. Хотя они строят свои жилища на склонах утёсов на стенах подземных ущелий, где карабкаются и прыгают со смертельной ловкостью, их чаще всего можно встретить в туннелях, где они ждут в засаде, прыгая с потолка, чтобы полосовать и рвать добычу.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Свирепые корби умны, но малопригодны для общества, за исключением грубой, ссорящейся иерархии их гнездовий, где социальный порядок немногим лучше, чем у обычных птиц, на которых они похожи. Наряду с почти самоубийственной жестокостью, с которой они бросаются в бой, свирепые корби известны ужасающими визгами - песнями погибели, способными выбить из колеи даже опытных исследователей.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Свирепые корби не только дикие хищники, но также и печально известные каннибалы, когда дело доходит до детёнышей, и мать должна тщательно защищать свои яйца, чтобы стая самцов с того же гнездовья не спустилась на её гнездо и не сожрала ещё не рождённых детей, оставив после себя поток из желтка и крови. Эта, в конечном счёте, контрпродуктивная тенденция только ещё больше поддерживает впечатление большинства народов о свирепых корби как об опасно неуравновешенных существах и может объяснить, почему эти существа остаются относительно редкими.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рост типичного свирепого корби 5 футов, а вес - от 125 до 150 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>These powerful dire corbies are the offspring of dire corbies and harpies. They have the advanced template and gain the following special attack.</p>",
+      "name": "Dread Corby",
+      "url": "pfsrd://Bestiary 3/Monsters/Dire Corby/Dread Corby",
+      "type": "section",
+      "source": "Bestiary 3",
+      "sections": [
+        {
+          "body": "<p>Once per day, a dread corby can shriek at a target within 30 feet. The target must make a DC 12 Will save or become frightened for 1d4 rounds. This is a sonic, mind-affecting fear effect. The save DC is Charisma-based.</p>",
+          "name": "Screech of Doom",
+          "url": "pfsrd://Bestiary 3/Monsters/Dire Corby/Dread Corby/Screech of Doom",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        }
+      ]
+    }
+  ],
+  "hp": "15 (2d10+4)",
+  "wisdom": "10",
+  "defensive_abilities": "свирепость",
+  "creature_type": "Гуманоидное чудовище",
+  "name": "Свирепый Корби",
+  "base_attack": "+2",
+  "skills": "Акробатика +10, Лазание +13, Внимание +6, Скрытность +8",
+  "reflex": "+4",
+  "cmd": "14",
+  "cmb": "+3",
+  "will": "+3",
+  "url": "pfsrd://Bestiary 3/Monsters/Dire Corby",
+  "organization": "банда (2-5), охотничья стая (1-3 ужасных корби и 5-10 свирепых корби) или гнездовье (1-10 ужасных корби, 10-50 свирепых корби, 1 варвар или воин 3-5 уровня на каждых 10 взрослых)"
 }

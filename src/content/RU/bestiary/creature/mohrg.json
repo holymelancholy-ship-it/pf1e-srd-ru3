@@ -1,83 +1,83 @@
 {
-    "dexterity": "19", 
-    "ac": "23, touch 15, flat-footed 18 (+4 Dex, +1 dodge, +8 natural)", 
-    "special_attacks": "create spawn, paralysis (1d4 minutes, DC 21)", 
-    "intelligence": "11", 
-    "melee": "2 slams +15 (2d8+5 plus grab), tongue +10 melee touch (paralysis)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "30 ft.", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "strength": "21", 
-    "constitution": "-", 
-    "immune": "undead traits", 
-    "treasure": "standard", 
-    "init": "+8", 
-    "environment": "any", 
-    "source": "Bestiary", 
-    "charisma": "14", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "feats": "Ability Focus (paralysis), Dodge, Improved Initiative, Lightning Reflexes, Mobility, Skill Focus (Perception), Spring Attack", 
-    "senses": "darkvision 60 ft.; Perception +20", 
-    "description": "A thick tangle of discolored entrails clings to this lurching skeleton's torso and winds upward to loll from its jaw like a clawed tongue.", 
-    "sections": [
+  "dexterity": "19",
+  "ac": "23, касание 15, врасплох 18 (+4 Лвк, +8 естественная, +1 уклонение)",
+  "special_attacks": "паралич (Св) (1d4 минуты, СЛ 21), создание отродья",
+  "intelligence": "11",
+  "melee": "2 крушащих удара +15 (2d8+5 и захват), язык +10 (атака касанием, паралич)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "30 футов",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "strength": "21",
+  "constitution": "-",
+  "immune": "особенности нежити",
+  "treasure": "обычные",
+  "init": "+8",
+  "environment": "любая",
+  "source": "Bestiary",
+  "charisma": "14",
+  "fortitude": "+6",
+  "type": "creature",
+  "feats": "Молниеносная реакция, Подвижность, Уворот, Удар на проходе, Улучшенная инициатива, Усиленная способность (паралич), Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов; Внимание +23",
+  "description": "Большой комок спутавшихся кишок обвивается вокруг позвоночника этого скелета, одним концом свисая изо рта подобно цепкому языку.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Mohrg/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Mohrg/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Humanoid creatures killed by a mohrg rise immediately as fast zombies under the mohrg's control. The sudden bloom of unlife when a mohrg's victim dies and becomes a zombie causes a surge of negative energy to flow through the mohrg. Whenever a mohrg creates a zombie in this manner, it is healed 1d6 hit points per HD possessed by the slain creature and acts as if hasted for the round immediately following the spawn's creation.", 
-                    "name": "Create Spawn", 
-                    "url": "pfsrd://Bestiary/Monsters/Mohrg/Special Abilities/Create Spawn", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Those who slay many over the course of their lifetimes, be they serial killers, mass-murderers, warmongering soldiers, or battle-driven berserkers, become marked and tainted by the sheer weight of their murderous deeds. When such killers are brought to justice and publicly executed for their heinous crimes before they have a chance to atone, the remains sometimes return to unlife to continue their dark work as a mohrg.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Undead things caring less for life than they did before their own deaths, mohrgs exist solely to wreak havoc on the living. Sometimes mistaken for skeletons or zombies, they are far more dangerous than those mindless abominations, retaining some semblance of their own memories&mdash;and the delight they once took in hearing the screams of the dying.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>When possible, mohrgs gather in small groups, seeking out lone targets much as they did in life. If faced with capable foes, a mohrg attempts to incapacitate them one by one, starting with divinely empowered characters first, both to protect itself from holy wrath, and to make the task of paralyzing and devouring the others that much easier.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Some mohrgs retain enough of their former memories that they return to the favored locations of their pasts, &ldquo;haunting&rdquo; old hideouts and sometimes even resuming the depredations of murderers long dead, falling back on means of death and mayhem that were more comfortable in their breathing days. Such mohrgs are even more insane than most undead beings, and can sometimes be found wandering the streets of a city or town in cowls and cloaks, carrying on their old life's work of slaughter and murder as best they can.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Of course, since those slain by a mohrg rise soon thereafter as undead themselves, the murders of a mohrg do not go unnoticed for long, even when they take extra care to prey only upon society's dregs. A sudden uprising of undead in the streets is the inevitable result of a mohrg's attentions. Since these zombies remain under the mohrg's control, and since the mohrg itself possesses a hateful and cruel intelligence, it often holds its undead army in reserve, even commanding it to lie motionless until several weeks or months have passed and the local graveyard is filled with the sleeping dead. Then, when the time is right, the mohrg calls upon its army to rise and aid it in finishing the slaughter.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "гуманоидные существа, убитые моргом, немедленно восстают в виде быстрых зомби под его контролем. В результате смерти и зомбификации существа этим способом образуется всплеск негативной энергии, исцеляющий морга на 1d6 ПЗ за каждую КЗ убитого существа и ускоряющий его (аналогично заклинанию ускорение) на следующий за созданием отродья раунд.",
+          "name": "Создание отродья (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Mohrg/Special Abilities/Create Spawn",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "91 (14d8+28)", 
-    "wisdom": "10", 
-    "creature_type": "Undead", 
-    "name": "Mohrg", 
-    "base_attack": "+10", 
-    "skills": "Climb +22, Perception +23, Stealth +21, Swim +19", 
-    "reflex": "+10", 
-    "cmd": "30", 
-    "cmb": "+15 (+19 grapple)", 
-    "will": "+9", 
-    "url": "pfsrd://Bestiary/Monsters/Mohrg", 
-    "organization": "solitary, gang (2-4), or mob (2-4 plus 4-12 zombies)"
+      ]
+    },
+    {
+      "body": "<p>Те, кто за свою жизнь стал причиной множества смертей, - серийные убийцы, наёмники или берсерки, не мыслящие себя без битвы, неизбежно несут на себе отягощающее клеймо за свои деяния. Когда над подобными убийцами вершится правосудие и их казнят, не давая возможности искупить грехи, их останки могут обратиться в нежить, называемую моргом.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Эти мертвецы ценят жизнь ещё меньше, чем до превращения в нежить, и всё своё существование посвящают убийству живого. Их иногда путают со скелетами или зомби, но в отличие от неразумной нежити эти существа сохраняют часть своих воспоминаний и подобие эмоций - стоны и крики умирающих доставляют им удовольствие.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>По возможности морги держатся небольшими группами, выискивая одиноких жертв. При встрече с умелыми противниками морг постарается избавиться от них по очереди, начиная с обладателей сакральных сил: это и защитит его от священного гнева, и сильно облегчит убийство остальных.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Памяти некоторых хватает на то, чтобы вспомнить какие-то места из своей прошлой жизни, поэтому они возвращаются в старые убежища и порой даже продолжают дело давно умерших убийц, используя те же методы и орудия. Такие морги считаются безумцами даже по меркам нежити и иногда могут встретиться прямо на улице города, где они, укрывшись плащом, ищут новых жертв, продолжая убивать в память о былых временах.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Само собой, даже если морг старательно заметает следы, охотясь лишь на отбросы общества, убийства быстро обнаруживаются, ведь жертвы сами превращаются в зомби. Внезапное появление нежити на улицах - неизбежный результат деятельности морга. Не все зомби, находящиеся под контролем этих умных и жестоких существ, сразу же пополняют ряды их армий - часть может неподвижно лежать на кладбище среди обычных покойников неделями и даже месяцами. Когда морг сочтёт, что время пришло, все зомби, повинуясь его приказу, восстанут из могил и присоединятся к резне, начатой повелителем.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "91 (14d8+28)",
+  "wisdom": "10",
+  "creature_type": "Нежить",
+  "name": "Морг",
+  "base_attack": "+10",
+  "skills": "Внимание +23, Лазание +22, Плавание +19, Скрытность +21",
+  "reflex": "+10",
+  "cmd": "30",
+  "cmb": "+15 (+19 при захвате)",
+  "will": "+9",
+  "url": "pfsrd://Bestiary/Monsters/Mohrg",
+  "organization": "одиночка, группа (2-4) или толпа (2-4 и 4-12 зомби)"
 }

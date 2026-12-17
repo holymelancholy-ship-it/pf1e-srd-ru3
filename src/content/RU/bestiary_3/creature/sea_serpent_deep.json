@@ -1,98 +1,98 @@
 {
-    "dexterity": "20", 
-    "ac": "34, touch 12, flat-footed 28 (+5 Dex, +1 dodge, +22 natural, -4 size)", 
-    "special_attacks": "capsize, constrict (6d8+21), powerful tail, swallow whole (10d6+21 bludgeoning damage, AC 21, 33 hp)", 
-    "intelligence": "2", 
-    "resist": "fire 30", 
-    "melee": "bite +33 (6d10+14/19-20 plus grab), tail slap +33 (6d8+14/19-20 plus grab)", 
-    "cr": "19", 
-    "xp": "204,800", 
-    "speed": "10 ft., swim 50 ft.; surge 400 ft.", 
-    "alignment": "N", 
-    "size": "Gargantuan", 
-    "strength": "39", 
-    "constitution": "28", 
-    "space": "20 ft.", 
-    "treasure": "triple", 
-    "init": "+9", 
-    "environment": "any oceans", 
-    "source": "Bestiary 3", 
-    "charisma": "11", 
-    "immune": "cold", 
-    "fortitude": "+22", 
-    "type": "creature", 
-    "feats": "Critical Focus, Dodge, Improved Critical (bite), Improved Critical (tail slap), Improved Initiative, Improved Iron Will, Improved Vital Strike, Iron Will, Lightning Reflexes, Power Attack, Skill Focus (Perception), Vital Strike", 
-    "senses": "darkvision 120 ft., low-light vision; Perception +23", 
-    "description": "This enormous, water-dwelling serpent has bright, bulging eyes and rounded jaws filled with long, jagged teeth.", 
-    "sections": [
+  "dexterity": "20",
+  "ac": "38, касание 16, врасплох 32 (+5 Лвк, +22 естественная, +1 уклонение)",
+  "special_attacks": "мощный хвост, опрокидывание, проглатывание (10d6+21 дробящего урона, КБ 21, 33 ПЗ), сдавливание (6d8+21)",
+  "intelligence": "2",
+  "resist": "огонь 30",
+  "melee": "укус +33 (6d10+14/19-20 и захват), удар хвостом +33 (6d8+14/19-20 и захват)",
+  "cr": "19",
+  "xp": "204800",
+  "speed": "10 футов, плавание 50 футов; surge 400 футов",
+  "alignment": "Н",
+  "size": "Гигантский (высокий)",
+  "strength": "39",
+  "constitution": "28",
+  "space": "20 футов",
+  "treasure": "утроенные",
+  "init": "+9",
+  "environment": "любые океаны",
+  "source": "Bestiary 3",
+  "charisma": "11",
+  "immune": "холод",
+  "fortitude": "+22",
+  "type": "creature",
+  "feats": "Жестокий удар, Жестокий удар&#43;, Критическая точность, Молниеносная реакция, Сокрушительный удар, Стальная воля, Стальная воля&#43;, Уворот, Улучшенная инициатива, Улучшенный критический удар  (удар хвостом), Улучшенный критический удар (укус), Эксперт (Внимание)",
+  "senses": "ночное зрение 120 футов, сумеречное зрение; Внимание +23",
+  "description": "У этого огромного, обитающего в воде змея яркие, выпуклые глаза и округлые челюсти, усеянные длинными, зазубренными зубами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Sea Serpent/Deep/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Sea Serpent/Deep/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a full-round action while in water, a deep sea serpent can move up to its run speed (200 feet) without leaving any trace of its passing (identical in effect to pass without trace). An elusive deep sea serpent gains a +40 circumstance bonus on its Stealth check. In addition, except when in combat, a sea serpent is considered to be under the effects of a nondetection spell. Both of these effects function at caster level 20th and cannot be dispelled.", 
-                    "name": "Elusive", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Sea Serpent/Deep/Special Abilities/Elusive", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A deep sea serpent's tail slap is always a primary attack. When a deep sea serpent deals damage to an object with its tail slap or via constrict damage, it ignores the first 10 points of hardness that object possesses.", 
-                    "name": "Powerful Tail", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Sea Serpent/Deep/Special Abilities/Powerful Tail", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A deep sea serpent can surge forward as a full-round action at a speed of 400 feet. It must move in a straight line, but does not provoke attacks of opportunity while surging.", 
-                    "name": "Surge", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Sea Serpent/Deep/Special Abilities/Surge", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "глубоководный морской змей может в качестве действия полного хода устремиться вперёд со скоростью 400 футов. Он должен двигаться по прямой линии, но не провоцирует внеочередные атаки.",
+          "name": "Всплеск скорости (Surge) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Sea Serpent/Deep/Special Abilities/Elusive",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>An enormous monstrosity that makes its home in the darkest depths of the ocean's trenches, the deep sea serpent is as elusive as it is terrifying, the nightmare of sailors making their ways over the vast and seemingly bottomless waters. A deep sea serpent is rarely seen unless it wishes to be seen, and the beast usually has its own mysterious reasons for occasionally coming to the surface. At other times, those reasons are gruesomely obvious&mdash;the deep sea serpent rises to the surface to crush ships and devour sailors who tumble from the freshly shattered hulls.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "для глубоководного морского змея удар хвостом всегда является основной атакой. Когда глубоководный морской змей наносит урон предмету ударом хвоста или сдавливанием, он игнорирует первые 10 пунктов твёрдости этого предмета.",
+          "name": "Мощный хвост (Powerful Tail) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Sea Serpent/Deep/Special Abilities/Powerful Tail",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>It is thought that in incredibly remote parts of the underwater world, even more powerful deep sea serpents exist, beasts with supernatural luminous lures that can be used to blind foes, or with the ability to create overwhelming blasts of electricity that stun or even outright slay prey with a single stroke. Yet perhaps the most unnerving are the rumors of deep sea serpents that possess a remarkable intelligence. Such creatures, if they even exist, are rarely if ever seen near the surface&mdash;both their naturally elusive natures and the remote reality of their habitats mean that ensuring the veracity of these claims requires truly extraordinary efforts.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical deep sea serpent measures 50 feet long and weighs 35,000 pounds. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "находясь в воде, глубоководный морской змей в качестве действия полного хода может переместиться на расстояние, равное скорости его «бега» (200 футов), не оставив за собой и следа (эффект аналогичен заклинанию <i>бесследный шаг</i>). Неуловимый глубоководный морской змей получает ситуативный бонус +40 к проверкам Скрытности. Кроме этого, если змей не находится в бою, считается, что он под действием заклинания <i>необнаружимость</i>. Оба этих эффекта заклинаний имеют УЗ 20 и не могут быть рассеяны.",
+          "name": "Неуловимый (Elusive) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Sea Serpent/Deep/Special Abilities/Surge",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "333 (23d10+207)", 
-    "reach": "20 ft.", 
-    "wisdom": "17", 
-    "defensive_abilities": "elusive", 
-    "creature_type": "Magical Beast", 
-    "name": "Sea Serpent, Deep", 
-    "base_attack": "+23", 
-    "skills": "Perception +23, Stealth +8, Swim +22", 
-    "reflex": "+20", 
-    "cmd": "57 (can't be tripped)", 
-    "cmb": "+41 (+45 grapple)", 
-    "will": "+12", 
-    "url": "pfsrd://Bestiary 3/Monsters/Sea Serpent/Deep", 
-    "organization": "solitary", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Глубоководный морской змей — огромное чудовище, обитающее в самых тёмных глубинах океанских впадин. Он столь же неуловим, сколь и ужасающ; кошмар моряков, прокладывающих себе путь по бескрайним и, казалось бы, бездонным водам. Глубоководного морского змея редко можно увидеть, если он сам этого не хочет, и у этого зверя обычно есть свои таинственные причины для того, чтобы время от времени всплывать на поверхность. В других случаях эти причины ужасающе очевидны — глубоководный морской змей поднимается на поверхность, чтобы раздавить корабли и поглотить моряков, вывалившихся из свежеразбитых корпусов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Считается, что в невероятно отдалённых уголках подводного мира существуют ещё более могущественные глубоководные змеи: чудовища со сверхъестественными светящимися приманками, которые можно использовать для ослепления врагов, или со способностью создавать сокрушительные электрические разряды, оглушающие или даже убивающие добычу одним ударом. Однако, пожалуй, наиболее пугающими являются слухи о глубоководных морских змеях, обладающих удивительным интеллектом. Подобные существа, если они вообще существуют, редко, если вообще когда-либо, встречаются у поверхности — как их неуловимая природа, так и удалённость их среды обитания означают, что для подтверждения достоверности этих утверждений требуются поистине чрезвычайные усилия.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Типичный глубоководный морской змей в длину 50 футов и весит 35 000 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "333 (23d10+207)",
+  "reach": "20 футов",
+  "wisdom": "17",
+  "defensive_abilities": "неуловимый",
+  "creature_type": "Волшебный зверь",
+  "name": "Глубоководный морской змей",
+  "base_attack": "+23",
+  "skills": "Внимание +23, Плавание +22, Скрытность +8",
+  "reflex": "+20",
+  "cmd": "57 (нельзя сбить с ног)",
+  "cmb": "+41 (+45 при захвате)",
+  "will": "+12",
+  "url": "pfsrd://Bestiary 3/Monsters/Sea Serpent/Deep",
+  "organization": "одиночка",
+  "creature_subtype": "подводный"
 }

@@ -1,64 +1,64 @@
 {
-    "dexterity": "15", 
-    "ac": "15, touch 13, flat-footed 13 (+2 Dex, +2 natural, +1 size)", 
-    "special_attacks": "constrict (1d4+4), grab (any size)", 
-    "intelligence": "2", 
-    "racial_modifiers": "+4 Perception, +4 Stealth", 
-    "melee": "slam +3 (1d4 plus grab)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "20 ft., fly 30 ft. (poor)", 
-    "alignment": "N", 
-    "size": "Small", 
-    "strength": "11", 
-    "constitution": "14", 
-    "treasure": "none", 
-    "init": "+6", 
-    "environment": "any underground", 
-    "source": "Bestiary", 
-    "charisma": "10", 
-    "fortitude": "+5", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 5th)<p class=\"stat-block-2\">1/day-<i>darkness</i></p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Improved Initiative", 
-    "senses": "blindsight 90 ft., darkvision 60 ft., low-light vision; Perception +4", 
-    "description": "As this creature falls from the cavern roof, it opens like a hideous octopus, its thin, hook-lined tentacles connected by a fleshy web.", 
-    "sections": [
-        {
-            "body": "<p>A darkmantle's tentacle-span measures just under 5 feet&mdash;when attached to a cave roof and disguised as a stalactite, its length varies from 2 to 3 feet. A typical darkmantle weighs 40 pounds. The creatures' heads and bodies are usually the color of basalt or dark granite, but their webbed tentacles can change color to match their surroundings.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The darkmantle isn't a particularly good climber, but it can cling to a cave roof like a bat, hanging by the hooks at the ends of its tentacles so that its dangling body looks nearly indistinguishable from a stalactite. In this hidden position, the darkmantle waits for prey to pass beneath, at which point it drops and swoops down to attack its victim, slamming its body against the foe and attempting to wrap its webbed tentacles around the target. If the darkmantle misses its prey, it swoops back up and drops again until its prey is vanquished or the darkmantle is grievously injured (in which case the creature flutters back up to the roof to hide and hope its &ldquo;prey&rdquo; leaves it alone). The darkmantle's inborn ability to cloak the area around it in magical darkness gives it an additional advantage over foes that rely upon light to see.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Darkmantles prefer to dwell and hunt in the caves and passageways that are closest to the surface, as these tend to possess more traffic for the monsters to feed upon. Yet they do not confine themselves to these dark caverns, and can sometimes be found dwelling in ruined fortresses or even in the sewers of bustling cities. Anywhere food is plentiful and there's a ceiling to cling to is a possible den for a darkmantle.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A darkmantle's life cycle is swift&mdash;young grow to maturity in a matter of months, and most die of old age after only a few years. As a result, generations of darkmantles quickly accrue, and over the years the evolution of these creatures is similarly swift. In this manner, a cavern's ecosystem can have a significant effect on a group of darkmantles' appearance, abilities, and tactics. Aquatic caverns might develop darkmantles that can swim, while those beset with volcanism might generate darkmantles with a resistance to fire. Other darkmantle variants might develop much stonier hides, and instead of swooping down to crush prey might simply drop and pierce them through with their stalactite-like lengths. The deepest, darkest caverns are rumored to host darkmantles of incredible size, capable of smothering multiple human-sized foes at once in their leathery folds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "15 (2d10+4)", 
-    "wisdom": "11", 
-    "creature_type": "Magical Beast", 
-    "name": "Darkmantle", 
-    "base_attack": "+2", 
-    "skills": "Fly +5, Perception +4, Stealth +10", 
-    "reflex": "+3", 
-    "cmd": "13 (can't be tripped)", 
-    "cmb": "+1 (+5 grapple)", 
-    "will": "+0", 
-    "url": "pfsrd://Bestiary/Monsters/Darkmantle", 
-    "organization": "solitary, pair, or clutch (3-12)"
+  "dexterity": "15",
+  "ac": "14, касание 12, врасплох 12 (+2 Лвк, +2 естественная)",
+  "special_attacks": "захват (любой размер), сдавливание (1d4)",
+  "intelligence": "2",
+  "racial_modifiers": "+4 к Вниманию, +4 к Скрытности",
+  "melee": "крушащий удар +3 (1d4 и захват)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "20 футов, полёт 30 футов (плохая маневренность)",
+  "alignment": "Н",
+  "size": "Небольшой",
+  "strength": "11",
+  "constitution": "14",
+  "treasure": "нет",
+  "init": "+6",
+  "environment": "любые подземелья (пещеры)",
+  "source": "Bestiary",
+  "charisma": "10",
+  "fortitude": "+5",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 5):</b></p>\n<ul>\n    <li>1/день - тьма.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов, слепозрение 90 футов, сумеречное зрение; Внимание +4",
+  "description": "Это похожее на омерзительного осьминога существо падает с потолка пещеры, расправляя в стороны тонкие покрытые крючками щупальца, соединённые кожистой перепонкой.",
+  "sections": [
+    {
+      "body": "<p>Размах щупалец сумрачника чуть менее 5 футов, вес - порядка 40 фунтов, а длина этого существа, притворившегося сталактитом на своде пещеры, - 2-3 фута. Голова и тело существа обычно совпадают по цвету с базальтом или гранитом, а его перепончатые щупальца могут менять окраску, позволяя сливаться с окружением.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Сумрачники не очень хорошо лазают, но могут свисать со сводов пещеры, подобно летучим мышам, зацепившись за камень крюками на щупальцах. Из этой позиции они нападают на свою добычу: дождавшись, пока она окажется под ними, они обрушиваются на неё сверху и пытаются обвить щупальцами. В случае промаха сумрачник взмывает обратно и повторяет атаку снова до тех пор, пока противник не будет повержен или он сам не будет сильно ранен (в этом случае существо улетает как можно выше и прячется, чтобы «добыча» не добралась до него). Врождённая способность сумрачников позволяет им создавать вокруг себя зону тьмы, что даёт им преимущество над противником, неспособным видеть в темноте.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Эти существа обитают и охотятся в пещерах и подземных ходах, расположенных близко к поверхности, поскольку там появляется больше добычи. Тем не менее иногда их можно обнаружить в разрушенных крепостях и даже в канализации крупных городов. В общем и целом, этих существ можно найти везде, где есть достаточно пищи и потолок, за который можно зацепиться.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Живут сумрачники недолго: они достигают зрелости за пару месяцев и умирают от старости уже через несколько лет, но в результате такой быстрой смены поколений они быстро приспосабливаются к природным условиям. Сама экосистема пещеры может оказывать определяющее влияние на внешний вид, способности и повадки обитающих в ней сумрачников. В заполненных водой пещерах могут встретиться сумрачники, которые умеют плавать, а в вулканических пещерах водится разновидность этих существ с врождённой устойчивостью к огню. Шкура некоторых сумрачников может напоминать по твёрдости камень, так что вместо того, чтобы пытаться схватить добычу, они просто падают на неё, как сталактит, протыкая насквозь. В самых глубоких и тёмных пещерах обитают сумрачники невероятных размеров, способные задушить целые группы людей в складках кожистого тела.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "15 (2d10+4)",
+  "wisdom": "11",
+  "creature_type": "Волшебный зверь",
+  "name": "Сумрачник",
+  "base_attack": "+2",
+  "skills": "Внимание +4, Полёт +5, Скрытность +10",
+  "reflex": "+5",
+  "cmd": "13 (нельзя сбить с ног)",
+  "cmb": "+1 (+5 при захвате)",
+  "will": "+0",
+  "url": "pfsrd://Bestiary/Monsters/Darkmantle",
+  "organization": "одиночка, пара или выводок (3-12)"
 }

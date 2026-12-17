@@ -1,79 +1,79 @@
 {
-    "dexterity": "16", 
-    "ac": "34, touch 2, flat-footed 34 (+8 armor, +24 natural, -8 size)", 
-    "special_attacks": "breath weapon (60-ft. cone, 20d6 fire, DC 31, usable every 1d4 rounds), rock throwing (180 ft.)", 
-    "intelligence": "11", 
-    "melee": "longsword +29/+24/+19/+14 (6d6+22/17-20) or2 slams +29 (2d8+15)", 
-    "cr": "19", 
-    "xp": "204,800", 
-    "speed": "60 ft. (40 ft. in armor)", 
-    "alignment": "CN", 
-    "size": "Colossal", 
-    "languages": "Abyssal, Common, Giant", 
-    "strength": "41", 
-    "constitution": "30", 
-    "space": "30 ft.", 
-    "treasure": "standard (masterwork half-plate, longsword, other treasure)", 
-    "init": "+7", 
-    "environment": "any forests", 
-    "source": "Bestiary 3", 
-    "charisma": "21", 
-    "immune": "blindness, death effects, fire, sonic", 
-    "fortitude": "+17", 
-    "spells": [
+  "dexterity": "16",
+  "ac": "42, касание 10, врасплох 42 (+8 броня, +24 естественная)",
+  "special_attacks": "губительное дыхание (60-футовый конус, 20d6 урона огнём, СЛ 31, применяется каждые 1d4 раунда), камнемёт (180 футов)",
+  "intelligence": "11",
+  "melee": "длинный меч +29/+24/+19/+14 (6d6+22/17–20) или</p>\n<p class=\"indent\">2 крушащих удара +29 (2d8+15)",
+  "cr": "19",
+  "xp": "204800",
+  "speed": "60 футов (40 футов в доспехах)",
+  "alignment": "ХН",
+  "size": "Колоссальный (высокий)",
+  "languages": "великаний, всеобщий, демонический",
+  "strength": "41",
+  "constitution": "30",
+  "space": "30 футов",
+  "treasure": "обычные (искусно сделанный кольчужно-латный доспех, длинный меч, другие сокровища)",
+  "init": "+7",
+  "environment": "любые леса",
+  "source": "Bestiary 3",
+  "charisma": "21",
+  "immune": "звук, огонь, слепота, смертельные эффекты",
+  "fortitude": "+17",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 20; концентрация +25):</p>\n<ul>\n<li>Постоянные — <i>истинное зрение</i>.</li>\n<li>3/день — <i>высший вопль</i> (СЛ 23).</li>\n<li>1/день — <i>землетрясение</i> (СЛ 23), <i>слово силы: шок</i>, <i>уничтожение</i> (СЛ 22)\n.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бойня, Внушительный вид, Жестокий удар, Критическая точность, Критическое ошеломление, Сметающий удар, Сокрушительный удар, Стальная воля, Таран&#43;, Улучшенная инициатива, Улучшенный критический удар (длинный меч)",
+  "senses": "<i>истинное зрение</i>, ночное зрение 120 футов; Внимание +32",
+  "description": "Этот высокий рогатый великан с львиной мордой имеет длинные заплетённые в косы волосы и облачён в разномастные пластинчатые доспехи.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Humbaba/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 20th; concentration +25)<p class=\"stat-block-2\">Constant-<i>true seeing</i></p><p class=\"stat-block-2\">3/day-<i>greater shout</i> (DC 23)</p><p class=\"stat-block-2\">1/day-<i>destruction</i> (DC 22), <i>earthquake</i> (DC 23), <i>power word stun</i></p>"
+          "body": "раз в день в качестве быстрого действия хумбаба может активировать радужную ауру. При этом от хумбабы исходит яркий свет в радиусе 30 футов. Каждый раунд в начале хода хумбабы бросайте 1d8 и сверяйтесь с таблицей эффектов <i>радужных брызг</i>, чтобы определить цвет и эффект света (перебросьте результат 8). Если существо начинает свой ход в области действия радужной ауры, оно должно пройти соответствующее испытание (СЛ 26) против этого эффекта. После активации радужная аура хумбабы длится 7 раундов. СЛ испытания основана на Харизме.",
+          "name": "Радужная аура (Prismatic Aura) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Humbaba/Special Abilities/Prismatic Aura",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Awesome Blow, Cleave, Critical Focus, Improved Bull Rush, Improved Critical (longsword), Improved Initiative, Intimidating Prowess, Iron Will, Power Attack, Staggering Critical, Vital Strike", 
-    "senses": "darkvision 120 ft., true seeing; Perception +32", 
-    "description": "This towering, horned, lion-faced giant has long, braided hair and is outfitted in various pieces of plate armor. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Humbaba/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a swift action once per day, a humbaba can activate its prismatic aura. Doing so causes brilliant light to radiate from the humbaba to a radius of 30 feet. Each round at the start of the humbaba's turn, roll 1d8 and consult the table of prismatic spray effects to determine the color and effect of the light (reroll results of 8). If a creature begins its turn in the prismatic aura's area, it must make the appropriate saving throw (DC 26) against that effect. Once activated, a humbaba's prismatic aura lasts for 7 rounds. The save DC is Charisma-based.", 
-                    "name": "Prismatic Aura", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Humbaba/Special Abilities/Prismatic Aura", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Humbabas are monstrous humanoids of tremendous size and power that prowl the forgotten places of the world. Although a humbaba has the body of a powerful, muscular human, its face is a twisted mockery that seems more leonine than human. They often braid portions of their manes or otherwise decorate them with skulls and weapons, and prefer to wear half-plate armor and fight with longswords.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The first humbabas were once the favored minions of the demon lord Pazuzu. In those days, humbabas had magnificent birdlike wings. But when the mightiest of the humbabas dared to attack Pazuzu in an ill-conceived attempt to claim the demon lord's throne, Pazuzu punished the entire humbaba race by stripping them of their wings and casting them into the Material Plane. There they now dwell, forever denied the skies and cursed to live lonely lives, incapable of forming even the barest of friendships or alliances with others of their kind.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "341 (22d10+220); fast healing 10", 
-    "reach": "30 ft.", 
-    "wisdom": "24", 
-    "creature_type": "Monstrous Humanoid", 
-    "ranged": "rock +18 (2d8+22)", 
-    "name": "Humbaba", 
-    "base_attack": "+22", 
-    "skills": "Climb +34, Intimidate +45, Perception +32, Survival +32", 
-    "reflex": "+16", 
-    "cmd": "58", 
-    "cmb": "+45", 
-    "will": "+22", 
-    "url": "pfsrd://Bestiary 3/Monsters/Humbaba", 
-    "aura": "prismatic aura (30 ft., DC 26)", 
-    "sr": "30", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Хумбабы — это гуманоидные чудовища огромных размеров и силы, которые рыщут по забытым уголкам мира. Хотя тело хумбабы напоминает тело могучего, мускулистого человека, его лицо — это искажённая насмешка, больше похожая на львиную, чем на человеческую. Они часто заплетают части своей гривы в косы или украшают её черепами и оружием, предпочитают носить кольчужно-латные доспехи и сражаться длинными мечами.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Первые хумбабы когда-то были любимыми приспешниками демонического владыки Пазузу. В те времена хумбабы обладали великолепными птицеподобными крыльями. Но когда самые могущественные из хумбаб осмелились напасть на Пазузу в неудачной попытке захватить трон демонического владыки, Пазузу наказал весь род хумбаб, лишив их крыльев и низвергнув на Материальный План. Там они теперь обитают, навсегда лишённые небес и проклятые на одинокую жизнь, неспособные заводить даже самые простые дружеские отношения или союзы с другими себе подобными.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "341 (22d10+220); быстрое исцеление 10",
+  "reach": "30 футов",
+  "wisdom": "24",
+  "creature_type": "Гуманоидное чудовище",
+  "ranged": "камень +18 (2d8+22)",
+  "name": "Хумбаба",
+  "base_attack": "+22",
+  "skills": "Внимание +32, Выживание +32, Запугивание +45, Лазание +34",
+  "reflex": "+16",
+  "cmd": "58 (60 против тарана)",
+  "cmb": "+45 (+47 при таране)",
+  "will": "+22",
+  "url": "pfsrd://Bestiary 3/Monsters/Humbaba",
+  "aura": "радужная (30 футов, СЛ 26)",
+  "sr": "30",
+  "organization": "одиночка"
 }

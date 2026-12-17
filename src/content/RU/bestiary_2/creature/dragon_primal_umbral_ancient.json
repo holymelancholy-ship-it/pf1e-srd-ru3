@@ -1,56 +1,56 @@
 {
-    "dexterity": "8", 
-    "ac": "38, touch 5, flat-footed 38 (-1 Dex, +33 natural, -4 size)", 
-    "special_attacks": "breath weapon (60-ft. cone, 20d8 neg. energy, DC 29), create shadows, crush, shadow breath (10 Str), tail sweep", 
-    "intelligence": "24", 
-    "melee": "bite +33 (4d6+18/19-20), 2 claws +33 (2d8+12), tail slap +31 (2d8+18), 2 wings +31 (2d6+6)", 
-    "cr": "19", 
-    "xp": "204,800", 
-    "speed": "40 ft., fly 250 ft. (clumsy)", 
-    "alignment": "CE", 
-    "size": "Gargantuan", 
-    "strength": "35", 
-    "constitution": "25", 
-    "space": "20 ft.", 
-    "init": "+3", 
-    "languages": "Abyssal, Common, Draconic, Undercommon, 4 more", 
-    "source": "Bestiary 2", 
-    "charisma": "24", 
-    "immune": "death effects, energy drain, paralysis, sleep", 
-    "fortitude": "+21", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 25th; concentration +32)<p class=\"stat-block-2\">At will-<i>darkness, project image, shadow walk, vampiric touch</i></p><p class=\"stat-block-2\">3/day-<i>finger of death</i> (DC 24)</p>"
-        }, 
-        {
-            "spells known": "(CL 15th; concentration +22)<p class=\"stat-block-2\">7th (5/day)-<i>destruction</i> (DC 24), <i>limited wish</i></p><p class=\"stat-block-2\">6th (7/day)-<i>harm</i> (DC 23), <i>mislead</i>, <i>veil</i> (DC 23)</p><p class=\"stat-block-2\">5th (7/day)-<i>greater command</i> (DC 22), <i>slay living</i> (DC 22), <i>teleport</i>, <i>unhallow</i></p><p class=\"stat-block-2\">4th (7/day)-<i>enervation, inflict crit. wounds</i> (DC 21), <i>phantasmal killer</i> (DC 21), <i>unholy blight</i> (DC 21)</p><p class=\"stat-block-2\">3rd (8/day)-<i>dispel magic, haste, inflict serious wounds</i> (DC 20), <i>lightning bolt</i> (DC 20)</p><p class=\"stat-block-2\">2nd (8/day)-<i>alter self, blur, command undead</i> (DC 19), <i>invisibility, web</i> (DC 17)</p><p class=\"stat-block-2\">1st (8/day)-<i>inflict light wounds</i> (DC 18), <i>grease</i> (DC 18), <i>magic missile, reduce person</i> (DC 18), <i>shield</i></p><p class=\"stat-block-2\">0 (at will)-<i>acid splash, bleed</i> (DC 17), <i>detect magic, detect poison, disrupt undead</i> (DC 17), <i>ghost sound, mage hand, ray of frost, read magic</i></p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Bleeding Critical, Critical Focus, Flyby Attack, Greater Vital Strike, Hover, Imp. Critical (bite), Imp. Initiative, Imp. Vital Strike, Multiattack, Power Attack, Skill Focus (Stealth), Snatch, Vital Strike", 
-    "senses": "dragon senses; Perception +35", 
-    "sections": [
-        {
-            "body": "<p>Cruel and sadistic, umbral dragons prefer the taste of undead flesh or ghostly ectoplasm, yet never turn down opportunities to consume living flesh.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "337 (25d12+175)", 
-    "reach": "15 ft. (20 ft. with bite)", 
-    "wisdom": "25", 
-    "creature_type": "Dragon", 
-    "special_qualities": "ghost bane, umbral scion", 
-    "dr": "15/magic", 
-    "name": "Dragon, Primal, Umbral, Ancient", 
-    "base_attack": "+25", 
-    "skills": "Appraise +35, Bluff +35, Diplomacy +35, Fly +13, Knowledge (arcana, local, planes, religion) +35, Perception +35, Sense Motive +35, Spellcraft +35, Stealth +21, Survival +35", 
-    "reflex": "+13", 
-    "cmd": "50 (54 vs. trip)", 
-    "cmb": "+41", 
-    "will": "+21", 
-    "url": "pfsrd://Bestiary 2/Monsters/Dragon/Primal/Umbral/Ancient", 
-    "aura": "frightful presence (300 ft., DC 29)", 
-    "sr": "30", 
-    "creature_subtype": "extraplanar"
+  "dexterity": "8",
+  "ac": "42, касание 9, врасплох 42 (-1 Лвк, +33 естественная)",
+  "special_attacks": "губительное дыхание (60-футовый конус, 20d8 негативной энергией, СЛ 29), создание теней, сокрушение, дыхание тени (10 Сил), взмах хвостом",
+  "intelligence": "24",
+  "melee": "укус +33 (4d6+18/19-20), 2 удара когтями +33 (2d8+12), удар хвостом +31 (2d8+18), 2 удара крыльями +31 (2d6+6)",
+  "cr": "19",
+  "xp": "204800",
+  "speed": "40 футов, полет 250 футов (скверная маневренность)",
+  "alignment": "ХЗ",
+  "size": "Гигантский (длинный)",
+  "strength": "35",
+  "constitution": "25",
+  "space": "20 футов",
+  "init": "+3",
+  "languages": "демонический, всеобщий, драконий, подземный, еще 4",
+  "source": "Bestiary 2",
+  "charisma": "24",
+  "immune": "смертельные эффекты, вытягивание жизни, паралич, сон",
+  "fortitude": "+21",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 25; концентрация +32):</b></p>\n<ul>\n    <li>Неограниченно - тьма, собственный образ, путь в тенях, касание вампира.</li>\n    <li>3/день - палец смерти (СЛ 24).</li>\n</ul>"
+    },
+    {
+      "spells known": "<p class=\"indent\"><b>Известные заклинания (УЗ 15; концентрация +22):</b></p>\n<ul>\n    <li>7 (5/день) - уничтожение (СЛ 24), ограниченное желание.</li>\n    <li>6 (7/день) - повреждение (СЛ 23), обманка, вуаль (СЛ 23).</li>\n    <li>5 (7/день) - высший приказ (СЛ 22), сразить живого (СЛ 22), телепортация, посвящение злу.</li>\n    <li>4 (7/день) - истощение, нанесение критических ранений (СЛ 21), убийственный фантазм (СЛ 21), нечестивая погибель (СЛ 21).</li>\n    <li>3 (8/день) - рассеивание магии, ускорение, нанесение тяжелых ранений (СЛ 20), удар молнии (СЛ 20).</li>\n    <li>2 (8/день) - иной облик, расплывчатость, управление нежитью (СЛ 19), невидимость, паутина (СЛ 17).</li>\n    <li>1 (8/день) - нанесение легких ранений (СЛ 18), масло (СЛ 18), волшебная стрела, уменьшение гуманоида (СЛ 18), щит.</li>\n    <li>0 (неограничено) - всплеск кислоты, кровотечение (СЛ 17), обнаружение магии, обнаружение ядов, разрушение нежити (СЛ 17), призрачный звук, магическая рука, ледяной луч, чтение магических текстов.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Критическое кровотечение, Критическая точность, Атака в полете, Жестокий удар++, Парение, Улучшенный критический удар (укус), Улучшенная инициатива, Жестокий удар+, Мультиатака, Сокрушительный удар, Эксперт (Скрытность), Сильная хватка, Жестокий удар",
+  "senses": "драконье чутьё; Внимание +35",
+  "sections": [
+    {
+      "body": "<p>Жестокие и садистские, теневые драконы предпочитают вкусить плоть нежити или призрачной эктоплазмы, но никогда не отказываются от возможности съесть живую плоть.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "337 (25d12+175)",
+  "reach": "15 футов (20 футов с укусом)",
+  "wisdom": "25",
+  "creature_type": "Дракон",
+  "special_qualities": "убийца призраков, тёмный отпрыск",
+  "dr": "15/магия",
+  "name": "Древний Теневой дракон",
+  "base_attack": "+25",
+  "skills": "Оценка +35, Блеф +35, Дипломатия +35, Полет +13, Знание (магия, краеведение, планы, религия) +35, Внимание +35, Проницательность +35, Колдовство +35, Скрытность +21, Выживание +35",
+  "reflex": "+13",
+  "cmd": "50 (54 против сбивания с ног)",
+  "cmb": "+41",
+  "will": "+21",
+  "url": "pfsrd://Bestiary 2/Monsters/Dragon/Primal/Umbral/Ancient",
+  "aura": "пугающее присутствие (300 футов, СЛ 29)",
+  "sr": "30",
+  "creature_subtype": "экстрапланарный"
 }

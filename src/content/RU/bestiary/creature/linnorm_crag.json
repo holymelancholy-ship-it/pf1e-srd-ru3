@@ -1,123 +1,123 @@
 {
-    "dexterity": "18", 
-    "ac": "29, touch 10, flat-footed 25 (+4 Dex, +19 natural, -4 size)", 
-    "special_attacks": "breath weapon, constrict (tail, 2d6+18), death curse", 
-    "intelligence": "5", 
-    "melee": "bite +23 (2d8+12/19-20 plus poison), 2 claws +23 (1d8+12), tail +18 (2d6+6 plus grab)", 
-    "cr": "14", 
-    "xp": "38,400", 
-    "speed": "40 ft., fly 100 ft. (average), swim 60 ft.", 
-    "alignment": "CE", 
-    "size": "Gargantuan", 
-    "languages": "Aklo, Draconic, Sylvan", 
-    "strength": "34", 
-    "constitution": "25", 
-    "space": "20 ft.", 
-    "treasure": "triple", 
-    "init": "+8", 
-    "environment": "cold hills", 
-    "source": "Bestiary", 
-    "charisma": "21", 
-    "immune": "curse effects, fire, mind-affecting effects, paralysis, poison, sleep", 
-    "fortitude": "+16", 
-    "type": "creature", 
-    "feats": "Blind-Fight, Cleave, Combat Reflexes, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Power Attack", 
-    "senses": "darkvision 120 ft., low-light vision, scent, true seeing; Perception +22", 
-    "description": "This immense, wingless dragon rears up on a serpentine body. Its triple tail and powerful talons swipe at the air.", 
-    "sections": [
+  "dexterity": "18",
+  "ac": "33, касание 14, врасплох 29 (+4 Лвк, +19 естественная)",
+  "special_attacks": "губительное дыхание, сдавливание (удар хвостом, 2d6+18), смертельное проклятие",
+  "intelligence": "5",
+  "melee": "укус +23 (2d8+12/19-20 и яд), 2 удара когтями +23 (1d8+12), удар хвостом +18 (2d6+6 и захват)",
+  "cr": "14",
+  "xp": "38400",
+  "speed": "40 футов, плавание 60 футов, полёт 100 футов (средняя маневренность)",
+  "alignment": "ХЗ",
+  "size": "Гигантский (высокий)",
+  "languages": "акло, драконий, сильван",
+  "strength": "34",
+  "constitution": "25",
+  "space": "20 футов",
+  "treasure": "утроенные",
+  "init": "+8",
+  "environment": "холодные холмы",
+  "source": "Bestiary",
+  "charisma": "21",
+  "immune": "огонь, паралич, сон, эффекты, воздействующие на разум, эффекты проклятия, яд",
+  "fortitude": "+16",
+  "type": "creature",
+  "feats": "Боевые рефлексы, Бой вслепую, Бойня, Молниеносная реакция, Сокрушительный удар, Таран+, Улучшенная инициатива, Улучшенный критический удар (укус)",
+  "senses": "истинное зрение, ночное зрение 120 футов, нюх, сумеречное зрение; Внимание +22",
+  "description": "Этот огромный бескрылый дракон поднимает вверх змеиное тело, размахивая мощными лапами и тройным хвостом.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once every 1d4 rounds as a standard action, a crag linnorm can expel a 120-foot line of magma, dealing 15d8 points of fire damage to all creatures struck (Reflex DC 24 halves). This line of magma remains red-hot for 1 round after the linnorm creates it. Creatures that took damage on the first round take 6d6 fire damage the second round (Reflex DC 24 negates), as does any creature that walks across the line of magma. If the magma was expelled while the linnorm was airborne, it instead rains downward during the second round as a sheet of fire no more than 60 feet high that does 6d6 damage (Reflex DC 24 negates) to any creature that passes through it. On the third round, the line of magma cools to a thin layer of brittle stone that quickly degrades to powder and sand over the course of several hours; magma that's turned to a sheet of fire is consumed entirely during the second round, leaving behind only a stain of smoke in the air that swiftly disperses. The save DC is Constitution-based.", 
-                    "name": "Breath Weapon", 
-                    "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities/Breath Weapon", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When a creature slays a crag linnorm, the slayer is affected by the curse of fire.Curse of Fire: save Will DC 22; effect creature gains vulnerability to fire. The save DC is Charisma-based.", 
-                    "name": "Death Curse", 
-                    "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities/Death Curse", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A crag linnorm is under the constant effect of freedom of movement, as per the spell of the same name. This effect cannot be dispelled.", 
-                    "name": "Freedom of Movement", 
-                    "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities/Freedom of Movement", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The save DC is Constitution-based. Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Crag Linnorm Venom", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities/Poison/Crag Linnorm Venom", 
-                            "contracted": "injury", 
-                            "effect": "2d6 fire damage and 1d4 Constitution drain", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 10 rounds", 
-                            "save": "Fortitude DC 24, ", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A crag linnorm has constant true seeing, as per the spell of the same name.", 
-                    "name": "True Seeing", 
-                    "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities/True Seeing", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "в качестве основного действия один раз каждые 1d4 раунда скальный линнорм может исторгнуть 120-футовую линию магмы, наносящую 15d8 урона огнём всем существам в области действия (испытание Реакции со СЛ 24 уменьшает этот урон вдвое). После создания магма остаётся раскалённой на протяжении 1 раунда. Существа, получившие урон в первом раунде, во втором раунде получают 6d6 урона огнём (испытание Реакции со СЛ 24 уменьшает этот урон вдвое), как и прошедшие через линию магмы. Если линнорм исторгает магму, находясь в воздухе, она проливается огненным дождём во время второго раунда, образуя своего рода огненную стену не более 60 футов высотой, наносящую 6d6 урона (испытание Реакции со СЛ 24 уменьшает этот урон вдвое) любому существу, прошедшему сквозь неё. В третьем раунде линия магмы остывает, превращаясь в тонкий слой хрупкого камня, который в течение нескольких часов рассыпается в порошок. Магма, превращённая в огненную стену, полностью исчезает во время второго раунда, оставляя после себя лишь дым, который быстро рассеивается. СЛ испытания зависит от Выносливости линнорма.",
+          "name": "Губительное дыхание (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities/Breath Weapon",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Like all linnorms, the deadly crag linnorm is a powerful, primeval dragon, a denizen of the wild regions far north of where most civilizations dare to tread. The crag linnorm is among the weakest of its kind, yet still a devastating predator in its own right. Favored, if not by the gods, then by some primal intelligence of the mysterious world of the fey, the linnorm bestows a powerful curse on any who manage to slay it. A crag linnorm is 60 feet long and weighs 12,000 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "у скального линнорма постоянное истинное зрение, эффект аналогичен одноимённому заклинанию. Этот эффект нельзя рассеять.",
+          "name": "Истинное зрение (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities/Death Curse",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "у скального линнорма постоянная свобода движений, эффект аналогичен одноимённому заклинанию. Этот эффект нельзя рассеять.",
+          "name": "Свобода движений (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities/Freedom of Movement",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "когда существо убивает скального линнорма, на него накладывается огненное проклятие. Огненное проклятие: Испытание Воли со СЛ 22; Действие: существо получает уязвимость к огню. СЛ испытания зависит от Харизмы линнорма.",
+          "name": "Смертельное проклятие (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Crag Linnorm Venom",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities/Poison/Crag Linnorm Venom",
+              "contracted": "ранение",
+              "effect": "2d6 fire damage and 1d4 Constitution drain",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 10 rounds",
+              "save": "Fortitude DC 24, ",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "укус - ранение; Испытание: Стойкости со СЛ 24; Частота: 1/раунд до 10 раундов; Действие: 2d6 урона огнём и потеря 1d4 Вын; Лечение: 2 испытания подряд. СЛ испытания зависит от Выносливости линнорма.",
+          "name": "Яд (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag/Special Abilities/True Seeing",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "202 (15d12+105); regeneration 10 (cold iron)", 
-    "reach": "20 ft.", 
-    "wisdom": "18", 
-    "defensive_abilities": "freedom of movement", 
-    "creature_type": "Dragon", 
-    "dr": "15/cold iron", 
-    "name": "Linnorm, Crag", 
-    "base_attack": "+15", 
-    "skills": "Fly +16, Perception +22, Swim +38", 
-    "reflex": "+15", 
-    "cmd": "45 (can't be tripped)", 
-    "cmb": "+31 (+35 grapple)", 
-    "will": "+13", 
-    "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag", 
-    "sr": "25", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Как и прочие линнормы, смертоносный скальный линнорм - могущественный доисторический дракон, обитающий в диких краях далеко на севере, куда простые смертные не осмеливаются заходить. Скальный линнорм - слабейший представитель вида, но, несмотря на это, является крайне опасным хищником. Это существо оберегают либо боги, либо первобытный разум загадочного мира фей, поэтому линнорм накладывает сильное проклятие на любого, кто смог его одолеть. Длина скального линнорма - 60 футов, а вес - 12 000 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "202 (15d12+105); регенерация 10 (холодное железо)",
+  "reach": "20 футов",
+  "wisdom": "18",
+  "defensive_abilities": "свобода движений",
+  "creature_type": "Дракон",
+  "dr": "15/холодное железо",
+  "name": "Скальный линнорм",
+  "base_attack": "+15",
+  "skills": "Внимание +22, Плавание +38, Полёт +16",
+  "reflex": "+15",
+  "cmd": "45 (нельзя сбить с ног)",
+  "cmb": "+31 (+35 при захвате)",
+  "will": "+13",
+  "url": "pfsrd://Bestiary/Monsters/Linnorm/Crag",
+  "sr": "25",
+  "organization": "одиночка"
 }

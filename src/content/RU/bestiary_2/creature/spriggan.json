@@ -1,85 +1,85 @@
 {
-    "dexterity": "19", 
-    "ac": "17, touch 15, flat-footed 13 (+2 armor, +4 Dex, +1 size)", 
-    "special_attacks": "sneak attack +2d6", 
-    "intelligence": "10", 
-    "racial_modifiers": "+2 Climb, +2 Disable Device, +2 Perception, +2 Sleight of Hand, +2 Stealth", 
-    "melee": "mwk morningstar +5 (1d6-1)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "20 ft.", 
-    "alignment": "CE", 
-    "size": "Small", 
-    "languages": "Aklo, Gnome", 
-    "strength": "9", 
-    "constitution": "12", 
-    "treasure": "NPC Gear (leather armor, masterwork morningstar, light crossbow with 10 bolts, other treasure)", 
-    "init": "+4; Senses low-light vision; Perception +7", 
-    "environment": "any hills or forests", 
-    "source": "Bestiary 2", 
-    "charisma": "9", 
-    "fortitude": "+5", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "16, касание 14, врасплох 12 (+4 Лвк, +2 броня)",
+  "special_attacks": "атака исподтишка +2d6",
+  "intelligence": "10",
+  "racial_modifiers": "+2 к Вниманию, +2 к Лазанию, +2 к Ловкости рук, +2 к Механике, +2 к Скрытности",
+  "melee": "искусно сделанный моргенштерн +5 (1d6-1)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "20 футов",
+  "alignment": "ХЗ",
+  "size": "Небольшой",
+  "languages": "акло, гномий",
+  "strength": "9",
+  "constitution": "12",
+  "treasure": "снаряжение персонажа ведущего (кожаный доспех, искусно сделанный моргенштерн, лёгкий арбалет с 10 болтами и другие сокровища)",
+  "init": "+4",
+  "environment": "любые холмы и леса",
+  "source": "Bestiary 2",
+  "charisma": "9",
+  "fortitude": "+5",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания сферы (УЗ 4; концентрация +4):</b></p>\n<ul>\n    <li>неограниченно - вспышка (СЛ 10), разбивающий звук (СЛ 12), страх (СЛ 12).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Уверенное владение оружием (моргенштерн)",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Spriggan/Spriggan/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 4th; concentration +4)<p class=\"stat-block-2\">At will-<i>flare</i> (DC 10), <i>scare</i> (DC 12), <i>shatter</i> (DC 12)</p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Weapon Focus (morningstar)", 
-    "sections": [
+          "body": "спригган может неограниченное число раз в день в качестве основного действия менять свой размер с небольшого на крупный и обратно. При этом пропорционально увеличиваются все доспехи, оружие и предметы, которые спригган носит на себе (но через 1 раунд после того, как спригган выпустит их из рук, они возвращаются к прежнему размеру). Когда спригган увеличивается до крупного размера, его скорость возрастает до 30 футов и он получает +12 к Силе, -2 к Ловкости и +6 к Выносливости, а также -2 к КБ. Пока спригган крупный, он не может совершать атаки исподтишка и пользоваться псевдозаклинаниями народа (но если доступ к этим способностям получен благодаря уровням в классе или шаблонам, он может использовать их вне зависимости от своего размера).",
+          "name": "Изменение размера (Size Alteration) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Spriggan/Spriggan/Special Abilities/Size Alteration",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Spriggan/Spriggan/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "At will as a standard action, a spriggan can change his size between Small and Large. Weapons, armor, and other objects on the spriggan's person grow proportionally when he changes size (objects revert to normal size 1 round after a spriggan releases them). When a spriggan becomes Large, his speed increases to 30 feet, he gains +12 Strength, &ndash;2 Dexterity, and +6 Constitution, and he takes a &ndash;2 size penalty to his AC. While Large, a spriggan cannot use his sneak attack or his racial spell-like abilities (although if he possesses either from class levels or templates, he retains their use in both sizes).", 
-                    "name": "Size Alteration", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Spriggan/Spriggan/Special Abilities/Size Alteration", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A spriggan gains a +1 racial bonus on concentration checks and to save DCs for all of its racial spell-like abilities.", 
-                    "name": "Spriggan Magic", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Spriggan/Spriggan/Special Abilities/Spriggan Magic", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Climb, Disable Device, Perception, Sleight of Hand, and Stealth are class skills for spriggans.", 
-                    "name": "Spriggan Skills", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Spriggan/Spriggan/Special Abilities/Spriggan Skills", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
+          "body": "спригганы получают бонус народа +1 к проверкам концентрации, а также к СЛ всех своих псевдозаклинаний народа.",
+          "name": "Спригганская магия (Spriggan Magic) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Spriggan/Spriggan/Special Abilities/Spriggan Magic",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Внимание, Лазание, Ловкость рук, Механика и Скрытность считаются классовыми навыками спригганов.",
+          "name": "Спригганские навыки (Spriggan Skills) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Spriggan/Spriggan/Special Abilities/Spriggan Skills",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "22 (4d8+4)", 
-    "wisdom": "10", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "size alteration, spriggan magic, spriggan skills", 
-    "ranged": "light crossbow +8 (1d6/19-20)", 
-    "name": "Spriggan", 
-    "base_attack": "+3", 
-    "skills": "Climb +1, Disable Device +11, Perception +7, Sleight of Hand +11, Stealth +15", 
-    "reflex": "+5", 
-    "cmd": "15", 
-    "cmb": "+1", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary 2/Monsters/Spriggan/Spriggan", 
-    "organization": "solitary, pair, or mob (3-12)", 
-    "creature_subtype": "gnome"
+      ]
+    }
+  ],
+  "hp": "22 (4d8+4)",
+  "wisdom": "10",
+  "creature_type": "Гуманоид",
+  "special_qualities": "изменение размера, спригганская магия, спригганские навыки",
+  "ranged": "лёгкий арбалет +8 (1d6/19-20)",
+  "name": "Спригган",
+  "base_attack": "+3",
+  "skills": "Внимание +7, Лазание +1, Ловкость рук +11, Механика +11, Скрытность +15",
+  "reflex": "+5",
+  "cmd": "15",
+  "cmb": "+1",
+  "will": "+1",
+  "url": "pfsrd://Bestiary 2/Monsters/Spriggan/Spriggan",
+  "organization": "одиночка, пара или шайка (3-12)",
+  "creature_subtype": "гном"
 }

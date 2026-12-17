@@ -1,69 +1,69 @@
 {
-    "dexterity": "15", 
-    "ac": "14, touch 11, flat-footed 12 (+2 Dex, +3 natural, -1 size)", 
-    "special_attacks": "tearing bite", 
-    "intelligence": "1", 
-    "melee": "bite +8 (1d8+7/19-20)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "30 ft.", 
-    "alignment": "N", 
-    "size": "Large", 
-    "strength": "20", 
-    "constitution": "18", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+6", 
-    "environment": "warm forests", 
-    "source": "Bestiary 3", 
-    "charisma": "3", 
-    "fortitude": "+8", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Weapon Focus (bite)", 
-    "senses": "low-light vision, scent; Perception +6", 
-    "description": "The massive sail on the back of this squat reptilian creature flexes and twitches as the beast stalks forward.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "15, касание 12, врасплох 13 (+2 Лвк, +3 естественная)",
+  "special_attacks": "разрывающий укус",
+  "intelligence": "1",
+  "melee": "укус +8 (1d8+7/19-20)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "30 футов",
+  "alignment": "Н",
+  "size": "Крупный (длинный)",
+  "strength": "20",
+  "constitution": "18",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "+6",
+  "environment": "теплые леса",
+  "source": "Bestiary 3",
+  "charisma": "3",
+  "fortitude": "+8",
+  "type": "creature",
+  "feats": "Улучшенная инициатива, Уверенное владение оружием (укус)",
+  "senses": "сумеречное зрение, нюх; Внимание +6",
+  "description": "Массивный парус на спине этого приземистого рептильного существа изгибается и дергается, когда зверь идёт вперёд.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Dinosaur/Dimetrodon/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Dinosaur/Dimetrodon/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A dimetrodon's jaws are filled with razor-sharp teeth of two different sizes. This gives the creature a threat range of 19&ndash;20 with its bite attack.", 
-                    "name": "Tearing Bite", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Dinosaur/Dimetrodon/Special Abilities/Tearing Bite", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>A dimetrodon is a quadrupedal reptile similar in shape to a crocodile, but with a blunter snout filled with jagged, sharp teeth. Its most distinguishing feature is the massive sail that runs the length of its back. By extending or contracting the fin, the cold-blooded reptile can control its body temperature with ease. While they are not technically dinosaurs, dimetrodons are still often found dwelling in regions inhabited by such creatures.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A fully grown adult  dimetrodon can reach a length of up to 15 feet and weigh upward of 2,000 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "челюсти диметродона заполнены острыми как бритва зубами двух разных размеров. Это даёт существу диапазон критической угрозы атаки укусом 19-20.",
+          "name": "Разрывающий укус (Tearing Bite) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Dinosaur/Dimetrodon/Special Abilities/Tearing Bite",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "34 (4d8+16)", 
-    "reach": "5 ft.", 
-    "wisdom": "12", 
-    "creature_type": "Animal", 
-    "name": "Dinosaur, Dimetrodon", 
-    "base_attack": "+3", 
-    "skills": "Perception +6, Stealth +3", 
-    "reflex": "+6", 
-    "cmd": "21 (25 vs. trip)", 
-    "cmb": "+9", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary 3/Monsters/Dinosaur/Dimetrodon", 
-    "organization": "solitary, pair, or pack (3-12)"
+      ]
+    },
+    {
+      "body": "<p>Диметродон - четвероногое пресмыкающееся, похожее по форме на крокодила, но с более тупой мордой, полной зазубренных острых зубов. Его наиболее отличительной чертой является массивный парус, идущий по всей длине спины. Расширяя или сжимая плавник, хладнокровная рептилия может легко контролировать температуру тела. Хотя технически они не являются динозаврами, диметродон все же часто обитает в регионах, населённых такими существами.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Полностью взрослый диметродон может достигать в длину до 15 футов и весить более 2000 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "34 (4d8+16)",
+  "reach": "5 футов",
+  "wisdom": "12",
+  "creature_type": "Животное",
+  "name": "Диметродон",
+  "base_attack": "+3",
+  "skills": "Внимание +6, Скрытность +3",
+  "reflex": "+6",
+  "cmd": "21 (25 против сбивания с ног)",
+  "cmb": "+9",
+  "will": "+2",
+  "url": "pfsrd://Bestiary 3/Monsters/Dinosaur/Dimetrodon",
+  "organization": "одиночка, пара или стая (3-12)"
 }

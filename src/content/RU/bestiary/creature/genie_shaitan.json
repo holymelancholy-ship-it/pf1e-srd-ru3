@@ -1,108 +1,108 @@
 {
-    "dexterity": "13", 
-    "ac": "20, touch 10, flat-footed 19 (+1 Dex, +10 natural, -1 size)", 
-    "special_attacks": "earth mastery, metalmorph, stone curse", 
-    "intelligence": "14", 
-    "melee": "2 slams +13 (2d6+5) or mwk scimitar +14/+9 (1d8+7/18-20)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "20 ft., burrow 60 ft., climb 20 ft.", 
-    "alignment": "LN", 
-    "size": "Large", 
-    "languages": "Aquan, Auran, Common, Ignan, Terran; telepathy 100 ft.", 
-    "strength": "20", 
-    "constitution": "19", 
-    "space": "10 ft.", 
-    "treasure": "standard (masterwork scimitar, other treasure)", 
-    "init": "+5", 
-    "environment": "any (Plane of Earth)", 
-    "source": "Bestiary", 
-    "charisma": "15", 
-    "immune": "electricity", 
-    "fortitude": "+10", 
-    "spells": [
+  "dexterity": "13",
+  "ac": "21, касание 11, врасплох 20 (+1 Лвк, +10 естественная)",
+  "special_attacks": "изменение металла, каменное проклятие, повелитель земли",
+  "intelligence": "14",
+  "melee": "2 крушащих удара +13 (2d6+5) или искусно сделанный скимитар +14/+9 (1d8+7/18-20)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "20 футов, лазание 20 футов, рытьё 60 футов",
+  "alignment": "ПН",
+  "size": "Крупный (высокий)",
+  "languages": "акван, ауран, всеобщий, игнан, терран; телепатия 100 футов",
+  "strength": "20",
+  "constitution": "19",
+  "space": "10 футов",
+  "treasure": "обычные (искусно сделанный скимитар, другие сокровища)",
+  "init": "+5",
+  "environment": "любая (план Земли)",
+  "source": "Bestiary",
+  "charisma": "15",
+  "immune": "электричество",
+  "fortitude": "+10",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 9):</b></p>\n<ul>\n    <li>Неограниченно - вуаль (только на себя), планарный переход (только существа-добровольцы и только на стихийные, Астральный или Материальный планы), преображение камня, размягчение земли и камня, слияние с камнем.</li>\n    <li>3/день - быстрые блёстки (СЛ 14), каменная кожа, каменная стена, разговор с камнями, ржавящее прикосновение.</li>\n    <li>1/день - превращение грязи в камень, превращение камня в грязь.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевая магия, Быстрое псевдозаклинание (блёстки), Сокрушительный удар, Таран+, Таран++, Улучшенная инициатива<sup>Д</sup>",
+  "senses": "виброчувствительность 60 футов, ночное зрение 60 футов; Внимание +14",
+  "description": "Это создание похоже на исполинского человека с кожей из полированного камня и блестящими агатовыми глазами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Genie/Shaitan/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 9th)<p class=\"stat-block-2\">At will-<i>meld into stone, plane shift</i> (willing targets to elemental planes, Astral Plane, or Material Plane only), <i>soften earth and stone, stone shape, veil</i> (self only)</p><p class=\"stat-block-2\">3/day-quickened <i>glitterdust</i> (DC 14), <i>stoneskin</i>, <i>rusting grasp, stone tell, wall of stone</i></p><p class=\"stat-block-2\">1/day-<i>trans. mud to rock, trans. rock to mud</i></p>"
+          "body": "шайтан получает бонус +1 к проверкам атаки и урона и +2 к встречным проверкам, связанным с Силой, если и он, и его цель касаются земли. Если противник находится в воздухе или воде, шайтан получает штраф -4 к проверкам атаки и урона.",
+          "name": "Повелитель земли (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Genie/Shaitan/Special Abilities/Earth Mastery",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве основного действия шайтан может прикоснуться к одному металлическому предмету весом не более 10 фунтов, чтобы на 1 день превратить металл, из которого он состоит, в любой другой.",
+          "name": "Изменение металла (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Genie/Shaitan/Special Abilities/Metalmorph",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "если при проверке тарана шайтан превзошёл противника на 5 или более и втолкнул его в каменное препятствие, противник должен пройти испытание Реакции со СЛ 19 и при провале застревает в камне аналогично эффекту заклинания слияние с камнем до тех пор, пока в качестве действия полного хода не пройдёт испытание Стойкости со СЛ 19, чтобы выбраться из него. СЛ испытаний зависит от Силы шайтана.",
+          "name": "Каменное проклятие (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Genie/Shaitan/Special Abilities/Stone Curse",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "способность работает аналогично способности элементаля земли скольжение сквозь твердь, но шайтан может двигаться сквозь камень, землю, кристалл и металл.",
+          "name": "Скольжение сквозь камень (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Genie/Shaitan/Special Abilities/Stone Glide",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Casting, Greater Bull Rush, Improved Bull Rush, Improved InitiativeB, Power Attack, Quicken Spell-Like Ability (glitterdust)", 
-    "senses": "darkvision 60 ft., tremorsense 60 ft.; Perception +14", 
-    "description": "This being resembles a towering human with skin of polished stone and glittering agate eyes.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Genie/Shaitan/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A shaitan gains a +1 bonus on attack and damage rolls and a +2 bonus on opposed Strength-based checks if both it and its foe are touching the ground. It takes a &ndash;4 penalty on attack and damage rolls against airborne or waterborne opponents.", 
-                    "name": "Earth Mastery", 
-                    "url": "pfsrd://Bestiary/Monsters/Genie/Shaitan/Special Abilities/Earth Mastery", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a standard action, a shaitan may touch a single metal object of no more than 10 pounds and transform it into any other metal for 1 day.", 
-                    "name": "Metalmorph", 
-                    "url": "pfsrd://Bestiary/Monsters/Genie/Shaitan/Special Abilities/Metalmorph", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "If a shaitan wins a bull rush check by 5 or more and pushes its target into a stone barrier, the target must make a DC 19 Reflex save or be forced into the barrier as if the target had cast meld into stone until the victim makes a successful DC 19 Fortitude save as a full-round action to exit the stone. The save DCs are Strength-based.", 
-                    "name": "Stone Curse", 
-                    "url": "pfsrd://Bestiary/Monsters/Genie/Shaitan/Special Abilities/Stone Curse", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This functions as the earth elemental's earth glide ability, except the shaitan can move through stone, dirt, crystal, or metal.", 
-                    "name": "Stone Glide", 
-                    "url": "pfsrd://Bestiary/Monsters/Genie/Shaitan/Special Abilities/Stone Glide", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Shaitans are boastful and proud genies from the Plane of Earth with flesh of metal, gems, or stone. A shaitan stands about 11 feet tall and weighs roughly 5,000 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Some shaitans are noble. Often called pashas, they have 18 Hit Dice and gain the spell-like ability <i>earthquake</i>, usable once per day<i></i>, as well as the ability to grant up to three <i>wishes</i> per day (nongenies only). A noble shaitan's caster level for its spell-like abilities is 18th. Noble shaitans are CR 13.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "85 (9d10+36)", 
-    "reach": "10 ft.", 
-    "wisdom": "14", 
-    "creature_type": "Outsider", 
-    "special_qualities": "stone glide", 
-    "name": "Genie, Shaitan", 
-    "base_attack": "+9", 
-    "skills": "Appraise +14, Bluff +14, Climb +25, Craft (gemcutting) +14, Knowledge (engineering) +14, Perception +14, Sense Motive +14, Spellcraft +14", 
-    "reflex": "+4", 
-    "cmd": "26", 
-    "cmb": "+15", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary/Monsters/Genie/Shaitan", 
-    "organization": "solitary, pair, company (3-6), or band (7-12)", 
-    "creature_subtype": "earth, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Шайтаны - горделивые и хвастливые гении с плана Земли, состоящие из металлов, самоцветов или камня. Рост шайтана - порядка 11 футов, а вес - примерно 5 000 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Some shaitans are noble. Often called pashas, they have 18 Hit Dice and gain the spell-like ability <i>earthquake</i>, usable once per day<i></i>, as well as the ability to grant up to three <i>wishes</i> per day (nongenies only). A noble shaitan's caster level for its spell-like abilities is 18th. Noble shaitans are CR 13.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "85 (9d10+36)",
+  "reach": "10 футов",
+  "wisdom": "14",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "скольжение сквозь камень",
+  "name": "Шайтан",
+  "base_attack": "+9",
+  "skills": "Блеф +14, Внимание +14, Знание (инженерное дело) +14, Колдовство +14, Лазание +25, Оценка +14, Проницательность +14, Ремесло (огранщик) +14",
+  "reflex": "+4",
+  "cmd": "26",
+  "cmb": "+15",
+  "will": "+8",
+  "url": "pfsrd://Bestiary/Monsters/Genie/Shaitan",
+  "organization": "одиночка, пара, компания (3-6) или группа (7-12)",
+  "creature_subtype": "земляной, экстрапланарный"
 }

@@ -1,63 +1,63 @@
 {
-    "dexterity": "19", 
-    "ac": "26, touch 14, flat-footed 22 (+4 Dex, +12 natural)", 
-    "intelligence": "10", 
-    "racial_modifiers": "+4 Diplomacy, +4 Disguise", 
-    "melee": "+2 bastard sword +20/+15/+10 (1d10+8/19-20), slam +13 (2d6+3) or<p class=\"stat-block-2\">2 slams +18 (2d6+6)</p>", 
-    "cr": "12", 
-    "xp": "19,200", 
-    "speed": "30 ft.", 
-    "alignment": "LN", 
-    "size": "Medium", 
-    "languages": "truespeech", 
-    "strength": "22", 
-    "constitution": "23", 
-    "treasure": "standard (+2 bastard sword, other treasure)", 
-    "init": "+8", 
-    "environment": "any", 
-    "source": "Bestiary 2", 
-    "charisma": "16", 
-    "fortitude": "+14", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 12th; concentration +15)<p class=\"stat-block-2\">At will-<i>discern lies</i> (DC 17), <i>disguise self</i>, <i>enervation</i>, <i>fear</i> (DC 17), <i>hold person</i> (DC 16), <i>invisibility</i> (self only), <i>locate creature</i>, <i>suggestion</i> (DC 16), <i>vampiric touch</i></p><p class=\"stat-block-2\">3/day-<i>hold monster</i> (DC 18), <i>mark of justice</i>, quickened<i> suggestion</i> (DC 16)</p><p class=\"stat-block-2\">1/week-<i>geas/quest</i></p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Combat Casting, Combat Reflexes, Improved Initiative, Lightning Reflexes, Quicken Spell-Like Ability (suggestion)", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +22", 
-    "description": "Beneath its cloak, this man-shaped creature appears to be part statue and part metallic machine.", 
-    "sections": [
-        {
-            "body": "<p>Kolyaruts are enforcers of bargains, traveling to the very edges of the planes in order to punish oath-breakers and see that contracts are kept. They care little for the terms of the agreements in question, only that promises are fulfilled, debts are paid, and balance is maintained.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Least conspicuous of the inevitables, even in their natural form, kolyaruts are the size of tall humans, though they weigh far more because of their composition. Capable of using both <i>invisibility</i> and <i>disguise self</i> to pass completely unnoticed through humanoid lands, kolyaruts most frequently appear as cloaked warriors bearing finely crafted bastard swords, allowing others to chalk up any metallic noises to the clanking of hidden armor until the moment when they pull back their hoods and let their quarries look upon their mechanical faces, understanding only too late the nature of the mysterious strangers.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Perhaps because their missions can be the murkiest and most open to interpretation, kolyaruts are by far the most talkative of the inevitables, naturally possessing a courtly grace and an encyclopedic knowledge of social customs, which they use both to assist them in gathering information on their targets and in issuing challenges (or executing dignified sentences) on the battlefield. Though naturally as solitary as their kindred, kolyaruts are occasionally content to let members of other races tag along and assist them in achieving shared goals, though they have little problem abandoning or even exploiting these &ldquo;comrades&rdquo; if it brings them closer to fulfilling their mission.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "158 (12d10+92); regeneration 5 (chaotic)", 
-    "wisdom": "17", 
-    "defensive_abilities": "constructed", 
-    "creature_type": "Outsider", 
-    "dr": "10/chaotic", 
-    "name": "Inevitable, Kolyarut", 
-    "base_attack": "+12", 
-    "skills": "Diplomacy +22, Disguise +22, Knowledge (planes) +15, Perception +22, Sense Motive +22, Survival +18", 
-    "reflex": "+10", 
-    "cmd": "32", 
-    "cmb": "+18", 
-    "will": "+11", 
-    "url": "pfsrd://Bestiary 2/Monsters/Inevitable/Kolyarut", 
-    "sr": "23", 
-    "organization": "solitary, pair, or inquisition (3-6)", 
-    "creature_subtype": "extraplanar, inevitable, lawful"
+  "dexterity": "19",
+  "ac": "26, касание 14, врасплох 22 (+4 Лвк, +12 естественная)",
+  "intelligence": "10",
+  "racial_modifiers": "+4 к Дипломатии, +4 к Маскировке",
+  "melee": "+2 меч-бастард +20/+15/+10 (1d10+8/19-20), крушащий удар +13 (2d6+3) или 2 крушащих удара +18 (2d6+6)",
+  "cr": "12",
+  "xp": "19200",
+  "speed": "30 футов",
+  "alignment": "ПН",
+  "size": "Средний",
+  "languages": "истинная речь",
+  "strength": "22",
+  "constitution": "23",
+  "treasure": "обычные (+2 меч-бастард, другие сокровища)",
+  "init": "+8",
+  "environment": "любая",
+  "source": "Bestiary 2",
+  "charisma": "16",
+  "fortitude": "+14",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 12; концентрация +15):</b></p>\n<ul>\n    <li>Неограниченно - выявление лжи (СЛ 17), изменение облика, истощение, ужас (СЛ 17), паралич (гуманоид) (СЛ 16), невидимость (только себя), поиск существа, внушение (СЛ 16), касание вампира.</li>\n    <li>3/день - паралич (чудовище) (СЛ 18), метка справедливости, быстрое внушение (СЛ 16).</li>\n    <li>1/неделю - гейс/миссия.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Боевая магия, Боевые рефлексы, Улучшенная инициатива, Молниеносная реакция, Быстрое псевдозаклинание (внушение)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +22",
+  "description": "Это существо в плаще по форме напоминает человека, но выглядит наполовину статуей, а наполовину - металлической машиной.",
+  "sections": [
+    {
+      "body": "<p>Коляруты - проводники сделок, выезжающие на самый край планов, чтобы наказать нарушителей и проследить за соблюдением контрактов. Их мало заботят условия рассматриваемых соглашений, только то, что обещания выполняются, долги выплачиваются и баланс сохраняется.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Наименее заметные из неизбежных, даже в своей естественной форме, коляруты размером с высоких людей, хотя весят гораздо больше из-за своего состава. Способные использовать как невидимость, так и маскировку, чтобы пройти совершенно незамеченным через земли гуманоидов, коляруты чаще всего появляются как замаскированные воины с тонко обработанными полуторными мечами, позволяя другим списывать любые металлические звуки на лязг скрытых доспехов до того момента, когда они опустят капюшоны, и пусть их жертвы смотрят на механические лица, слишком поздно понимая природу таинственных незнакомцев.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Возможно, из-за того, что их миссии могут быть самыми туманными и наиболее открытыми для интерпретации, коляруты, безусловно, самые разговорчивые из неизбежных, естественно обладая изысканной грацией и энциклопедическими знаниями социальных обычаев, которые они используют, чтобы помочь себе в сборе информации о целях и предстоящих вызовах (или выполнении достойных приговоров) на поле боя. Хотя по своей природе такие же одинокие, как и их сородичи, коляруты иногда довольствуются тем, что позволяют представителям других народов следовать за ними и помогать в достижении общих целей, хотя у них нет особых проблем с тем, чтобы бросить или даже использовать этих «товарищей», если это приближает их к выполнению своей миссии.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "158 (12d10+92); регенерация 5 (хаос)",
+  "wisdom": "17",
+  "defensive_abilities": "сконструированные",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/хаос",
+  "name": "Колярут",
+  "base_attack": "+12",
+  "skills": "Дипломатия +22, Маскировка +22, Знание (планы) +15, Внимание +22, Проницательность +22, Выживание +18",
+  "reflex": "+10",
+  "cmd": "32",
+  "cmb": "+18",
+  "will": "+11",
+  "url": "pfsrd://Bestiary 2/Monsters/Inevitable/Kolyarut",
+  "sr": "23",
+  "organization": "одиночка, пара или отряд (3-6)",
+  "creature_subtype": "экстрапланарный, inevitable, принципиальный"
 }

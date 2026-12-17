@@ -1,78 +1,78 @@
 {
-    "dexterity": "22", 
-    "ac": "30, touch 20, flat-footed 22 (+6 Dex, +2 dodge, +2 insight, +10 natural)", 
-    "intelligence": "15", 
-    "resist": "acid 10, electricity 10, fire 10", 
-    "melee": "+2 quarterstaff +22/+22/+17/+12/+6 (1d6+4 plus touch of ages), +2 quarterstaff +22/+17/+12 (1d6+3 plus touch of ages) or touch +22 (touch of ages)", 
-    "cr": "15", 
-    "xp": "51,200", 
-    "speed": "60 ft. (30 ft. without haste), fly 90 ft. (good, 60 ft. without haste)", 
-    "alignment": "NG", 
-    "size": "Medium", 
-    "languages": "Common; speak with plants, telepathy 100 ft.", 
-    "strength": "15", 
-    "constitution": "20", 
-    "immune": "bleed, mind-affecting effects, petrification, polymorph", 
-    "treasure": "standard (+2 quarterstaff, other treasure)", 
-    "init": "+10", 
-    "environment": "any land", 
-    "source": "Bestiary 3", 
-    "charisma": "25", 
-    "fortitude": "+11", 
-    "spells": [
+  "dexterity": "22",
+  "ac": "30, касание 20, врасплох 22 (+6 Лвк, +10 естественная, +2 уклонение, +2 проницательность)",
+  "intelligence": "15",
+  "resist": "кислота 10, огонь 10, электричество 10",
+  "melee": "<i>+2 боевой посох</i> +24/+24/+19/+14/+9 (1d6+4 и прикосновение веков), <i>+2 боевой посох</i> +24/+19/+14 (1d6+3 и прикосновение веков) или</p>\n<p class=\"indent\">касание +23 (прикосновение веков)",
+  "cr": "15",
+  "xp": "51200",
+  "speed": "60 футов, полёт 90 футов (хорошая маневренность) (30 футов, полёт 60 футов [хорошая маневренность] без <i>ускорения</i>",
+  "alignment": "НД",
+  "size": "Средний",
+  "languages": "всеобщий; <i>разговор с растениями</i>, телепатия 100 футов",
+  "strength": "15",
+  "constitution": "20",
+  "immune": "bleed, mind-affecting effects, petrification, polymorph",
+  "treasure": "обычные (<i>+2 боевой посох</i>, другие сокровища)",
+  "init": "+10",
+  "environment": "любая суша",
+  "source": "Bestiary 3",
+  "charisma": "25",
+  "fortitude": "+11",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 20; концентрация +27):</p>\n<ul>\n<li>Постоянные — <i>видение будущего</i>, <i>зрение некроманта</i>, <i>истинное зрение</i>, <i>полёт</i>, <i>разговор с растениями</i>, <i>ускорение</i>.</li>\n<li>Неограниченно — <i>древесный путь</i> (только сам заклинатель и 50 фунтов предметов), <i>исцеление серьезных ранений</i>, <i>облик дерева</i> (только вишнёвое дерево).</li>\n<li>3/день — <i>высшее восстановление</i>, <i>замедление</i> (СЛ 20).</li>\n<li>1/день — <i>волна бессилия</i>, <i>остановка времени</i>, <i>палец смерти</i> (СЛ 24).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Ловкий манёвр, Молниеносная реакция, Парное оружие, Парное оружие&#43;, Парное оружие&#43;&#43;, Стальная воля, Уверенное владение оружием (боевой посох), Уворот, Улучшенная инициатива",
+  "senses": "<i>зрение некроманта</i>, <i>истинное зрение</i>, ночное зрение 60 футов; Внимание +25",
+  "description": "Эта необычайно красивая старуха полностью состоит из цветов, коры и ветвей, похожих на рога.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Kami/Toshigami/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 20th; concentration +27)<p class=\"stat-block-2\">Constant-<i>deathwatch</i>, <i>fly</i>, <i>foresight, haste, speak with plants, true seeing</i></p><p class=\"stat-block-2\">At will-<i>cure moderate wounds, tree shape</i> (cherry tree only)<i>, tree stride</i> (self plus 50 lbs. of objects only) </p><p class=\"stat-block-2\">3/day-<i>greater restoration</i>, <i>slow</i> (DC 20)</p><p class=\"stat-block-2\">1/day-<i>finger of death</i> (DC 24), <i>time stop</i>, <i>waves of exhaustion</i></p>"
+          "body": "когда тошигами попадает по цели атакой касанием или любым оружием ближнего боя, цель должна пройти испытание Стойкости со СЛ 27, чтобы избежать магического старения. Когда тошигами наносит удар по противнику, она должна решить, хочет ли увеличить физический возраст цели или уменьшить её психологический возраст. Если она увеличивает физический возраст, цель теряет 1 пункт Силы, Ловкости и Выносливости. Если она уменьшает психологический возраст, цель теряет 1 пункт Интеллекта, Мудрости и Харизмы. В сочетании с многочисленными атаками тошигами это может быстро опустошить цель, но как только цель успешно пройдёт испытание против прикосновения веков, эта способность больше не сможет воздействовать на неё в течение 1 раунда. Это магический эффект старения, но на самом деле он не меняет истинный возраст жертвы — он просто имитирует постепенное влияние возраста на плоть или возврат ко всё более инфантильному состоянию разума. СЛ испытания основана на Харизме.",
+          "name": "Прикосновение веков (Touch of Ages) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Kami/Toshigami/Special Abilities/Touch of Ages",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Agile Maneuvers, Combat Reflexes, Dodge, Greater Two-Weapon Fighting, Improved Initiative, Improved Two-Weapon Fighting, Iron Will, Lightning Reflexes, Two-Weapon Fighting, Weapon Focus (quarterstaff)", 
-    "senses": "darkvision 60 ft., deathwatch, true seeing; Perception +25", 
-    "description": "This strangely beautiful old woman is composed completely of blossoms, bark, and antlerlike branches.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Kami/Toshigami/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "When a toshigami hits a target with a touch attack or any melee weapon, the target must succeed at a DC 27 Fortitude save to avoid being magically aged. When a toshigami strikes a foe, it must decide whether it wishes to physically increase the target's age or mentally reduce the target's age. If it increases the target's physical age, the target takes 1 point of Strength, Dexterity, and Constitution drain. If it decreases the target's mental age, the target takes 1 point of Intelligence, Wisdom, and Charisma drain. Combined with the toshigami's numerous attacks, this can quickly devastate a target, but once a target succeeds at its saving throw against the touch of ages, it can no longer be affected by this ability for 1 round. This is a magical aging effect, but does not actually alter the victim's true age&mdash;it merely simulates the creeping effect of age on the flesh or the reversion to an increasingly infantile state of mind. The save DC is Charisma-based.", 
-                    "name": "Touch of Ages", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Kami/Toshigami/Special Abilities/Touch of Ages", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Toshigami, known also as blossom kami, are associated with cherry trees&mdash;particularly those that grow in inhabited areas. Often, long after a city has fallen to ruin, these kami guardians are all that remain to remember the lost city's glory. In this way, the toshigami are also associated with the passing of time. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Toshigami rarely show themselves except to those in dire need or who are harming their trees. Still, they have a fascination with mortals, and have even been known to form romantic relationships with them on occasion. A toshigami is 5 feet tall and weighs 100 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "210 (20d10+100); fast healing 10", 
-    "wisdom": "14", 
-    "creature_type": "Outsider", 
-    "special_qualities": "merge with ward, ward (cherry tree)", 
-    "dr": "10/cold iron and evil", 
-    "name": "Kami, Toshigami", 
-    "base_attack": "+20", 
-    "skills": "Bluff +30, Diplomacy +30, Fly +20, Heal +25, Knowledge (nature) +25, Perception +25, Sense Motive +25, Stealth +29, Survival +25", 
-    "reflex": "+23", 
-    "cmd": "39", 
-    "cmb": "+26", 
-    "will": "+16", 
-    "url": "pfsrd://Bestiary 3/Monsters/Kami/Toshigami", 
-    "sr": "26", 
-    "organization": "solitary", 
-    "creature_subtype": "kami, native"
+      ]
+    },
+    {
+      "body": "<p>Тошигами, известные также как цветочные ками, ассоциируются с вишнёвыми деревьями, особенно с теми, которые растут в обитаемых областях. Зачастую, спустя долгое время после того, как город пришёл в запустение, эти стражи-ками остаются единственным напоминанием о славе утраченного города. Таким образом, тошигами также связаны с течением времени.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Тошигами редко показываются чужакам, за исключением тех, кто испытывает острую нужду или причиняет вред их деревьям. Тем не менее, они очарованы смертными и, как известно, иногда даже вступают с ними в романтические отношения. Рост тошигами 5 футов, а вес — 100 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "210 (20d10+100); быстрое исцеление 10",
+  "wisdom": "14",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "подопечный (вишнёвое дерево), слияние с подопечным",
+  "dr": "10/холодное железо и зло",
+  "name": "Тошигами",
+  "base_attack": "+20",
+  "skills": "Блеф +30, Внимание +25, Выживание +25, Дипломатия +30, Знание (природа) +25, Лечение +25, Полёт +20, Проницательность +25, Скрытность +29",
+  "reflex": "+23",
+  "cmd": "42",
+  "cmb": "+26",
+  "will": "+16",
+  "url": "pfsrd://Bestiary 3/Monsters/Kami/Toshigami",
+  "sr": "26",
+  "organization": "одиночка",
+  "creature_subtype": "kami, местный"
 }

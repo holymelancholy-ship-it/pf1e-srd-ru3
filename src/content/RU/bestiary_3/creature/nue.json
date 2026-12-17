@@ -1,115 +1,115 @@
 {
-    "dexterity": "21", 
-    "ac": "24, touch 15, flat-footed 18 (+5 Dex, +1 dodge, +9 natural, -1 size)", 
-    "special_attacks": "energy drain (2 levels, DC 16), pounce", 
-    "intelligence": "7", 
-    "melee": "bite +17 (2d6+6 plus energy drain), bite +17 (1d4+6 plus poison), 2 claws +17 (1d6+6)", 
-    "cr": "10", 
-    "xp": "9,600", 
-    "speed": "30 ft.", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Common", 
-    "strength": "22", 
-    "constitution": "20", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+9", 
-    "environment": "warm forests or mountains", 
-    "source": "Bestiary 3", 
-    "charisma": "10", 
-    "fortitude": "+13", 
-    "spells": [
+  "dexterity": "21",
+  "ac": "25, касание 16, врасплох 19 (+5 Лвк, +9 естественная, +1 уклонение)",
+  "special_attacks": "вытягивание жизни (2 уровня, СЛ 16), наскок",
+  "intelligence": "7",
+  "melee": "укус +17 (2d6+6 и вытягивание жизни), укус +17 (1d4+6 и яд), 2 удара когтями +17 (1d6+6)",
+  "cr": "10",
+  "xp": "9600",
+  "speed": "30 футов",
+  "alignment": "НЗ",
+  "size": "Крупный (длинный)",
+  "languages": "всеобщий",
+  "strength": "22",
+  "constitution": "20",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+9",
+  "environment": "тёплые леса или горы",
+  "source": "Bestiary 3",
+  "charisma": "10",
+  "fortitude": "+13",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 12; концентрация +12):</p>\n<ul>\n<li>3/день — <i>болезнь</i> (СЛ 14), <i>паралич (гуманоид) (СЛ 13).</li>\n<li>1/день — <i>волна усталости</i>, <i>вопль</i> (СЛ 14), <i>кошмар</i> (СЛ 15).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевая магия, Боевые рефлексы, Подвижность, Уворот, Улучшенная инициатива, Эксперт (Скрытность)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +10",
+  "description": "У этого чудовища, материализовавшегося из пагубного чёрного облака, голова клыкастой обезьяны, тело тигра, хвостом выступает гадюка.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Nue/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th; concentration +12)<p class=\"stat-block-2\">3/day-<i>contagion</i> (DC 14), <i>hold person</i> (DC 13)</p><p class=\"stat-block-2\">1/day-<i>nightmare</i> (DC 15), <i>shout</i> (DC 14), <i>waves of fatigue</i></p>"
+          "body": "нуэ может предстать в виде 10-футового чёрного облака или вернуться в обычный облик в качестве основного действия. В виде облака нуэ считается находящимся под действием <i>газообразности</i>, и мешает видеть, как <i>облако тумана</i>.",
+          "name": "Облик облака (Cloud Form) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Nue/Special Abilities/Cloud Form",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "укус — ранение; <i>Испытание:</i> Стойкости со СЛ 21; <i>Частота:</i> 1/раунд до 6 раундов; <i>Действие:</i> 1d4 урона Силы; <i>Лечение:</i> 2 испытания подряд. СЛ испытания основана на \nВыносливости.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Nue/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Nue Venom",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Nue/Special Abilities/Poison/Nue Venom",
+              "contracted": "ранение",
+              "effect": "1d4 Strength damage",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 21",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Casting, Combat Reflexes, Dodge, Improved Initiative, Mobility, Skill Focus (Stealth)", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +10", 
-    "description": "Materializing out of a noxious black cloud, this beast has the head of a fanged monkey and the body of a tiger with a viper as a tail.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Nue/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A nue can change into the form of a 10-foot black cloud or back to its normal form as a standard action. A nue in cloud form is otherwise treated as if under the effects of gaseous form, except that it obscures vision like fog cloud.", 
-                    "name": "Cloud Form", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Nue/Special Abilities/Cloud Form", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The save DC is Constitution-based. Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Nue/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Nue Venom", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Nue/Special Abilities/Poison/Nue Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d4 Strength damage", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 21", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>This strange creature has the body of a tiger, the head of a fanged monkey, and a poisonous viper for a tail. Though some call it a chimera and treat it as an exotic specimen of that creature, it is a completely different breed of beast.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Intelligent enough to enjoy cruelty as well as inflicting terror upon its prey, a nue delights in toying with its victim before dealing the killing blow. Often, a nue will select a target and plague it with nightmares before it even attempts an act of violence, wearing down the victim with dreadful dreams and phantasmagoric terrors. Once its prey is thoroughly exhausted, the nue will finally steal into the victim's sleeping chambers and engage in combat, paralyzing its target with its magic and infecting its prey with both disease and poison, letting the victim writhe in pain before succumbing to death.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A nue's ghastly appearance in physical form is only made eerier by its ability to turn into an inky cloud of darkness. In this guise, a nue can hide amongst fog clouds or shadows before emerging as the destructive horror it is. By the time a nue crawls forth from the inscrutable black cloud, its prey is often too fatigued from its strange night terrors to defend itself. The dreams a nue impregnates creatures' minds with varies from victim to victim, but all share the trait of an ever-present, foreboding cloud that exudes a fierce and palpable sense of malice.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Some legends suggest that nues are the spirits of children warped into twisted forms to spread paranoia, exhaustion, and fear among former friends and family. According to these stories, such a cursed child wreaks terror upon its friends and relatives until they are all either dead or driven mad by fear. Then, the creature moves on, seeking more challenging kills to sate its vicious hunger. The greatest joy a nue can feel is snuffing the life of a once-strong and proud target that has been brought low by its debilitating attacks.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A nue is 9 feet long and weighs 600 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "126 (12d10+60)", 
-    "reach": "10 ft.", 
-    "wisdom": "17", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "cloud form", 
-    "name": "Nue", 
-    "base_attack": "+12", 
-    "skills": "Climb +13, Perception +10, Stealth +11", 
-    "reflex": "+13", 
-    "cmd": "35 (39 vs. trip)", 
-    "cmb": "+19", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 3/Monsters/Nue", 
-    "organization": "solitary, pair, or ambush (3-6)"
+      ]
+    },
+    {
+      "body": "<p>У этого странного существа тело тигра, голова клыкастой обезьяны и ядовитая гадюка вместо хвоста. Хотя некоторые называют его химерой и относятся к нему как к экзотической разновидности этого вида, это совершенно другая порода зверей.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Нуэ достаточно разумный, чтобы наслаждаться страданиями, а также наводить ужас на добычу. Он играет со своей жертвой, прежде чем нанести смертельный удар. Часто нуэ выбирает цель и мучает её кошмарами ещё до того, как предпримет акт насилия, изводя жертву ужасными снами и фантасмагорическими ужасами. Как только добыча будет полностью обессилена, нуэ, наконец, врывается в спальную комнату жертвы и вступает в бой, парализуя цель своей магией и заражая добычу как болезнью, так и ядом, позволяя ей корчиться от боли до самой смерти.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ужасающая внешность нуэ в физической форме становится только более жуткой из-за способности превращаться в чернильное облако тьмы. В этом обличии нуэ может скрываться среди туманных облаков или теней, прежде чем стать разрушительным ужасом. К тому времени, когда из непостижимого чёрного облака выползает нуэ, его добыча часто слишком утомлена от странных ночных ужасов, чтобы защищаться. Сны, которые нуэ внедряет в умы существ, варьируются от жертвы к жертве, но во всех фигурирует вездесущее, несущее предзнаменование облако, источающее яростное и ощутимое чувство злонамеренности.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Некоторые легенды предполагают, что нуэ — это духи детей, искажённые в извращённые формы, чтобы распространять паранойю, бессилие и страх среди бывших друзей и семьи. Согласно этим историям, такой проклятый ребенок наводит ужас на своих друзей и родственников, пока все они либо не умрут, либо не сойдут с ума от страха. Затем существо движется дальше, ища более сложные жертвы, чтобы утолить свой пагубный голод. Самая большая радость, которую может испытывать нуэ, — это своими изнуряющими атаками гасить жизнь некогда сильной и гордой цели.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>В длину нуэ 9 футов, а весит 600 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "126 (12d10+60)",
+  "reach": "10 футов",
+  "wisdom": "17",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "облик облака",
+  "name": "Нуэ",
+  "base_attack": "+12",
+  "skills": "Внимание +10, Лазание +13, Скрытность +11",
+  "reflex": "+13",
+  "cmd": "35 (39 против сбивания с ног)",
+  "cmb": "+19",
+  "will": "+17",
+  "url": "pfsrd://Bestiary 3/Monsters/Nue",
+  "organization": "одиночка, пара или засада (3-6)"
 }

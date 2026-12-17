@@ -1,109 +1,109 @@
 {
-    "dexterity": "15", 
-    "ac": "15, touch 11, flat-footed 13 (+2 Dex, +4 natural, -1 size)", 
-    "special_attacks": "howl", 
-    "intelligence": "6", 
-    "melee": "bite +8 (1d8+4), quills +3 (1d4+2 plus pain)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "60 ft.", 
-    "alignment": "CE", 
-    "size": "Large", 
-    "languages": "Abyssal (cannot speak)", 
-    "strength": "18", 
-    "constitution": "15", 
-    "space": "10 ft.", 
-    "treasure": "incidental", 
-    "init": "+6", 
-    "environment": "any land (Abyss)", 
-    "source": "Bestiary 2", 
-    "charisma": "11", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Improved Initiative, Skill Focus (Perception)", 
-    "senses": "darkvision 60 ft.; Perception +13", 
-    "description": "This vile predator has a hide as thick and tough as leather. Wicked ebony quills run from its head, tail, and back.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "16, касание 12, врасплох 14 (+2 Лвк, +4 естественная)",
+  "special_attacks": "вой",
+  "intelligence": "6",
+  "melee": "укус +8 (1d8+4), иглы +3 (1d4+2 и боль)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "60 футов",
+  "alignment": "ХЗ",
+  "size": "Крупный (длинный)",
+  "languages": "демонический (не может говорить)",
+  "strength": "18",
+  "constitution": "15",
+  "space": "10 футов",
+  "treasure": "скудные",
+  "init": "+6",
+  "environment": "любая земля (Бездна)",
+  "source": "Bestiary 2",
+  "charisma": "11",
+  "fortitude": "+6",
+  "type": "creature",
+  "feats": "Боевые рефлексы, Улучшенная инициатива, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов; Внимание +13",
+  "description": "У этого мерзкого хищника шкура толстая и прочная, как выделенная кожа. Опасные чёрные иглы спускаются от головы по спине к хвосту.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Howler/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Howler/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A howler's constant howling is a grating, exhausting baying that can drive listeners insane. All beings other than outsiders within 120 feet of a howling howler must succeed on a DC 12 Will save or become cursed by the creature's howl. Once a creature becomes cursed in this way, she takes no additional penalty for being exposed to additional howlers' howls until the current howler curse is lifted. This is a sonic mind-affecting effect. The save DC is Charisma-based.", 
-                    "name": "Howl", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Howler/Special Abilities/Howl", 
-                    "sections": [
-                        {
-                            "name": "Howler Howl", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Howler/Special Abilities/Howl/Howler Howl", 
-                            "contracted": "howl", 
-                            "effect": "1 Wisdom damage", 
-                            "subtype": "curse", 
-                            "cure": "1 save", 
-                            "frequency": "1/hour", 
-                            "save": "Fortitude DC 12 negates", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p class=\"stat-block-1\">Whenever a creature takes damage from a howler's quill attack or its quill defense, that creature must make a DC 14 Reflex save or a quill breaks off in its flesh, causing the target to become sickened until the quill is removed. Removing one quill requires a DC 15 Heal check made as a full-round action. For every 5 by which the check is exceeded, one additional quill can be removed. On a failed check, a quill is still removed, but the process deals 1d4+1 points of damage to the victim. The save DC is Dexterity-based.</p>", 
-                    "name": "Pain", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Howler/Special Abilities/Pain", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p class=\"stat-block-1\">Any creature that strikes a howler with a non-reach melee weapon, unarmed strike, or natural weapon takes 1d4+1 points of piercing damage from the howler's quills and suffers from the howler's pain attack.</p>", 
-                    "source": "Bestiary 2", 
-                    "type": "ability", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }
-                }
-            ]
-        }, 
+          "body": "Постоянный вой ревуна - это резкий, изнурительный лай, который сводит слышащих его с ума. Все существа, кроме потусторонних, в пределах 120 футов от воющего ревуна, должны преуспеть в испытании Воли со СЛ 12, иначе они станут проклятыми воем существа. Как только существо становится проклятым таким образом, оно не получает дополнительного штрафа за то, что подвергается дополнительным завываниям ревунов, пока текущее проклятие ревуна не будет снято. Это звуковой, воздействующий на разум эффект. СЛ испытания основана на Харизме. <p><dfn>Вой ревуна (Howler Howl):</dfn> проклятье - вой; Испытание: Воли со СЛ 12 отменяет; Частота: 1/час; Действие: 1 урон Мдр; Лечение: 1 испытание.</p>",
+          "name": "Вой (Howl) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Howler/Special Abilities/Howl",
+          "sections": [
+            {
+              "name": "Вой Ревуна",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Howler/Special Abilities/Howl/Howler Howl",
+              "contracted": "проклятие",
+              "effect": "1 урон Мдр",
+              "subtype": "curse",
+              "cure": "1 испытание",
+              "frequency": "1/час",
+              "save": "Воли со СЛ 12 отменяет",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>The howler is a native to the Abyss, an Outer Plane where madness is the norm and cruelty is expected and often rewarded. The howler prowls these Abyssal realms, serving the role of a hungry predator like a lion or tiger, save for the fact that the typical howler is much more intelligent than a big cat. Worse, howlers have little interest in eating their prey&mdash;they need not feed to live, but rather enjoy the process of stalking, mauling, and killing living creatures. In a way, the act of inflicting intense pain and madness upon mortal life is what fills a howler's life instead of the desire to feed.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "каждый раз, когда существо получает урон от атаки иглой ревуна или его защиты иглами, это существо должно совершить успешное испытание Реакции со СЛ 14, иначе одна игла обломится в его плоти, вызывая дезориентацию у цели до тех пор, пока все иглы не будут удалены. Чтобы удалить одну иглу, требуется проверка Лечения со СЛ 15 как действие полного хода. За каждые 5 пунктов выше СЛ проверки можно удалить одну дополнительную иглу. При неудачной проверке игла всё равно удаляется, но процесс наносит 1d4 + 1 пункт урона жертве. СЛ испытания основана на Ловкости.",
+          "name": "Боль (Pain) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Howler/Special Abilities/Pain",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>The howler's mane of razor-sharp quills makes it a poor choice of mount for most creatures, but it serves quite well as a guardian or sentinel&mdash;especially for outsiders, who may not enjoy the creature's constant howling, but aren't adversely affected by the supernatural sounds. When a howler sees prey, the tenor of its howls changes&mdash;howlers cannot speak, but they can use their howls to communicate quite a bit of information if required. They understand the Abyssal tongue, and when serving demons as guardians, their howls can not only alert their masters to the presence of intruders, but also to their number, appearance, and weaknesses.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A howler is about the size of a tiger&mdash;12 feet from snout to tail and weighing 6,000 pounds. They are normally pale in color, with darker quills and milky eyes.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "любое существо, которое поражает ревуна оружием ближнего боя без досягаемости, безоружным ударом или естественным оружием, получает 1d4 + 1 пункт колющего урона от игл ревуна и подвержено эффекту боли.",
+          "source": "Bestiary 2",
+          "type": "ability",
+          "ability_types": {
+            "ability_type": "Экс"
+          }
         }
-    ], 
-    "hp": "37 (5d10+10)", 
-    "reach": "5 ft.", 
-    "wisdom": "14", 
-    "defensive_abilities": "quill defense", 
-    "creature_type": "Outsider", 
-    "name": "Howler", 
-    "base_attack": "+5", 
-    "skills": "Acrobatics +10 (+22 jump), Climb +12, Perception +13, Stealth +6", 
-    "reflex": "+6", 
-    "cmd": "22", 
-    "cmb": "+10", 
-    "will": "+3", 
-    "url": "pfsrd://Bestiary 2/Monsters/Howler", 
-    "organization": "solitary or pack (2-4)", 
-    "creature_subtype": "chaotic, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Ревун - уроженец Бездны, Внешнего Плана, где безумие является нормой, а жестокость ожидаема и часто вознаграждается. Ревун бродит по этим Царствам Бездны, выступая в роли голодного хищника, такого как лев или тигр, за исключением того факта, что типичный ревун намного умнее большой кошки. Хуже того, ревуны мало заинтересованы в поедании своей добычи - им не нужно есть, чтобы жить, а скорее они получают удовольствие от процесса преследования, избиения и убийства живых существ. В некотором смысле, акт причинения сильной боли и безумия смертной жизни - это то, что наполняет жизнь ревуна, а не желание есть.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Грива ревуна из острых, как бритва, игл делает его плохим выбором в качестве ездового животного для большинства существ, но он вполне может служить в качестве охранника или стража - особенно для потусторонних существ, которым может не нравиться постоянный вой существа, но они не страдают от этих сверхъестественных звуков. Когда ревун видит добычу, тон его воя меняется - ревуны не могут говорить, но они могут использовать свой вой, чтобы передать довольно много информации, если это необходимо. Они понимают демонический язык, и, когда они служат демонам в качестве стражей, их вой может не только предупредить их хозяев о присутствии нарушителей, но также рассказать об их количестве, внешнем виде и слабостях.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ревун размером с тигра - 12 футов от морды до хвоста и весит 6000 фунтов. Обычно они бледного цвета, с более темными иглами и молочными глазами.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "37 (5d10+10)",
+  "reach": "5 футов",
+  "wisdom": "14",
+  "defensive_abilities": "защита иглами",
+  "creature_type": "Потустороннее существо",
+  "name": "Ревун",
+  "base_attack": "+5",
+  "skills": "Акробатика +10 (+22 при прыжках), Лазание +12, Внимание +13, Скрытность +6",
+  "reflex": "+6",
+  "cmd": "22",
+  "cmb": "+10",
+  "will": "+3",
+  "url": "pfsrd://Bestiary 2/Monsters/Howler",
+  "organization": "одиночка или стая (2-4)",
+  "creature_subtype": "хаотичный, злой, экстрапланарный"
 }

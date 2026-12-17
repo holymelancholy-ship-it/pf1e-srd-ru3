@@ -1,98 +1,98 @@
 {
-    "dexterity": "15", 
-    "ac": "19, touch 11, flat-footed 17 (+2 Dex, +8 natural, -1 size)", 
-    "special_attacks": "ball lightning breath, capsize", 
-    "intelligence": "8", 
-    "melee": "bite +12 (1d8+6 plus 1d6 electricity), tail slap +7 (1d8+3)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "20 ft., fly 60 ft. (average), swim 60 ft.", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Draconic", 
-    "strength": "23", 
-    "constitution": "18", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+6", 
-    "environment": "any coastlines", 
-    "source": "Bestiary 2", 
-    "charisma": "9", 
-    "immune": "electricity, paralysis, sleep", 
-    "fortitude": "+9", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Lightning Reflexes, Power Attack, Skill Focus (Stealth)", 
-    "senses": "darkvision 60 ft., low-light vision, scent; Perception +10", 
-    "description": "Not quite sea serpent or dragon, this vicious beast is covered with shiny blue-green scales. Its arms serve as both wings and flippers.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "20, касание 12, врасплох 18 (+2 Лвк, +8 естественная)",
+  "special_attacks": "дыхание шаровой молнии, опрокидывание",
+  "intelligence": "8",
+  "melee": "укус +12 (1d8+6 и 1d6 электричеством), удар хвостом +7 (1d8+3)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "20 футов, плавание 60 футов, полёт 60 футов (средняя маневренность)",
+  "alignment": "НЗ",
+  "size": "Крупный (высокий)",
+  "languages": "драконий",
+  "strength": "23",
+  "constitution": "18",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+6",
+  "environment": "любые побережья",
+  "source": "Bestiary 2",
+  "charisma": "9",
+  "immune": "паралич, сон, электричество",
+  "fortitude": "+9",
+  "type": "creature",
+  "feats": "Молниеносная реакция, Сокрушительный удар, Улучшенная инициатива, Эксперт (Скрытность)",
+  "senses": "ночное зрение 60 футов, нюх, сумеречное зрение; Внимание +10",
+  "description": "Не совсем морской змей или дракон, этот злобный зверь покрыт блестящей сине-зеленой чешуей. Его руки служат как крыльями, так и ластами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Drake/Sea/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Drake/Sea/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A sea drake can, as a standard action, breathe a ball of electricity that strikes one target first, then arcs to other targets like chain lightning. This attack has a range of 100 feet, and deals 6d6 points of electricity damage (DC 17 Reflex half) to the primary target. After it strikes, the ball lightning can arc to a number of secondary targets equal to the sea drake's Hit Dice (usually 7) within 20 feet of the primary target. The secondary bolts each strike one target and deal as much damage as the primary bolt. Once a sea drake has used its ball lightning breath, it cannot do so again for 1d6 rounds. The Reflex save is Constitution-based.", 
-                    "name": "Ball Lightning Breath", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Drake/Sea/Special Abilities/Ball Lightning Breath", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A sea drake can attempt to capsize a boat or ship of its size or smaller by ramming it as a charge attack and making a combat maneuver check. The DC of this check is 25 or the result of the boat captain's Profession (sailor) check, whichever is higher.", 
-                    "name": "Capsize", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Drake/Sea/Special Abilities/Capsize", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Three times per day as a swift action, a sea drake may draw on its draconic heritage for a boost of strength and speed to take an additional move action in that round.", 
-                    "name": "Speed Surge", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Drake/Sea/Special Abilities/Speed Surge", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "в качестве основного действия морской дрейк может выдохнуть шар электричества, который сначала поражает одну цель, а затем, подобно цепи молний, разряжается ещё в несколько. Атака поражает основную цель на расстоянии до 100 футов, нанося ей 6d6 урона электричеством (испытание Реакции со СЛ 17 уменьшает урон вдвое). После этого молния может разветвиться и ударить по другим существам на расстоянии до 20 футов от основной цели, но не более одного за каждую КЗ дрейка (обычно 7 целей). Каждое ответвление молнии поражает одну цель и наносит столько же урона, сколько основной удар. Повторно использовать эту способность морской дрейк может не ранее чем через 1d6 раундов. СЛ испытания Реакции зависит от Выносливости дрейка.",
+          "name": "Дыхание шаровой молнии (Ball Lightning Breath) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Drake/Sea/Special Abilities/Ball Lightning Breath",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>While obviously the product of draconic inbreeding, the heritage of sea drakes is less clear than that of other drakes. Among the strongest of the drakes, sea drakes still lack the mental acuity of their true dragon forebears, though they remain as brutally cunning as other drakes. Although amphibious, sea drakes spend the majority of their time in shallow coastal waters.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "три раза в день в качестве быстрого действия морской дрейк может воззвать к своему драконьему наследию, чтобы ощутить прилив сил и совершить в этом раунде дополнительное сопутствующее действие.",
+          "name": "Неимоверная скорость (Speed Surge) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Drake/Sea/Special Abilities/Capsize",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Sea drakes are up to 14 feet long from their noses to the tips of their powerful tails. They weigh 2,000 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The most solitary of all drakes, sea drakes prefer to hunt alone. Occasionally, however, they band together in packs to hunt larger prey. Such rampages can be a significant danger to coastal shipping.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "морской дрейк может попытаться опрокинуть лодку или корабль своего или меньшего размера, проведя атаку с разбега и выполнив проверку МБМ (СЛ 25 или результат проверки Профессии (матрос) капитана судна - смотря что выше).",
+          "name": "Опрокидывание (Capsize) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Drake/Sea/Special Abilities/Speed Surge",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "73 (7d12+28)", 
-    "reach": "10 ft.", 
-    "wisdom": "10", 
-    "creature_type": "Dragon", 
-    "special_qualities": "amphibious, speed surge", 
-    "name": "Drake, Sea", 
-    "base_attack": "+7", 
-    "skills": "Fly +10, Intimidate +9, Perception +10, Stealth +11, Swim +24", 
-    "reflex": "+9", 
-    "cmd": "26", 
-    "cmb": "+14", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary 2/Monsters/Drake/Sea", 
-    "organization": "solitary, pair, or rampage (3-12)", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Хотя очевидно, что это продукт близкородственного скрещивания драконов, наследие морских дрейков менее ясно, чем у других дрейков. Хотя они и одни из самых сильных дрейков морские дрейки всё ещё не обладают остротой ума своих предков - истинных драконов, хотя они остаются такими же жестокими и хитрыми, как и другие дрейки. Хотя морские дрейки являются амфибиями, они проводят большую часть времени на мелководье прибрежных вод.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Морские дрейки достигают 14 футов в длину от носов до кончиков мощных хвостов. Они весят 2000 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Самые уединенные из всех дрейков, морские дрейки предпочитают охотиться в одиночку. Однако иногда они объединяются в стаи для охоты на более крупную добычу. Такие неистовства могут представлять серьезную опасность для прибрежного судоходства.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "73 (7d12+28)",
+  "reach": "10 футов",
+  "wisdom": "10",
+  "creature_type": "Дракон",
+  "special_qualities": "амфибия, неимоверная скорость",
+  "name": "Морской Дрейк",
+  "base_attack": "+7",
+  "skills": "Внимание +10, Запугивание +9, Плавание +24, Полёт +10, Скрытность +11",
+  "reflex": "+9",
+  "cmd": "26",
+  "cmb": "+14",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 2/Monsters/Drake/Sea",
+  "organization": "одиночка, пара или стая (3-12)",
+  "creature_subtype": "подводный"
 }

@@ -1,121 +1,121 @@
 {
-    "dexterity": "15", 
-    "ac": "30, touch 11, flat-footed 27 (+2 Dex, +1 dodge, +19 natural, -2 size)", 
-    "special_attacks": "savage bite, shore storming, swallow whole (2d8+15 bludgeoning damage plus 4d6 cold, AC 19, 18 hp)", 
-    "intelligence": "4", 
-    "racial_modifiers": "+4 Perception, +12 Stealth in snow", 
-    "melee": "bite +27 (4d8+15/15-20 plus 4d6 cold and grab)", 
-    "cr": "13", 
-    "xp": "25,600", 
-    "speed": "40 ft., swim 60 ft.", 
-    "alignment": "N", 
-    "size": "Huge", 
-    "languages": "Aquan (cannot speak)", 
-    "strength": "31", 
-    "constitution": "20", 
-    "space": "15 ft.", 
-    "treasure": "none", 
-    "init": "+6", 
-    "environment": "cold lakes, plains, or oceans", 
-    "source": "Bestiary 3", 
-    "charisma": "6", 
-    "immune": "cold", 
-    "fortitude": "+16", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "32, касание 13, врасплох 29 (+2 Лвк, +19 естественная, +1 уклонение)",
+  "special_attacks": "проглатывание (2d8+15 дробящего урона и 4d6, КБ 19, 18 ПЗ), ужасный укус",
+  "intelligence": "4",
+  "racial_modifiers": "+4 к Вниманию, +12 к Скрытности в снегах",
+  "melee": "укус +27 (4d8+15/15–20 и 4d6 холодом и захват",
+  "cr": "13",
+  "xp": "25600",
+  "speed": "40 футов, плавание 60 футов",
+  "alignment": "Н",
+  "size": "Огромный (длинный)",
+  "languages": "акван (не может говорить)",
+  "strength": "31",
+  "constitution": "20",
+  "space": "15 футов",
+  "treasure": "нет",
+  "init": "+6",
+  "environment": "холодные озёра, равнины или океаны",
+  "source": "Bestiary 3",
+  "charisma": "6",
+  "immune": "холод",
+  "fortitude": "+16",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 18; концентрация +16):</p>\n<ul>\n<li>1/день — <i>управление погодой</i> (только ветреная или холодная погода).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Жестокий удар, Жестокий удар&#43;, Сокрушительный удар, Стальная воля, Уверенное владение оружием (укус), Уворот, Улучшенная инициатива, Улучшенный критический удар (укус), Эксперт (Скрытность)",
+  "senses": "ночное зрение 60 футов, нюх, снегозрение, сумеречное зрение; Внимание +14",
+  "description": "Спинной плавник поднимается из хребта этого огромного зверя с чёрно-белым мехом, похожего на волка.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Akhlut/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 18th; concentration +16)<p class=\"stat-block-2\">1/day-<i>control weather</i> (windy or cold weather only)</p>"
+          "body": "ахлут прекрасно видит в заснеженных условиях и не получает никаких штрафов к проверкам Внимания в снежную погоду.",
+          "name": "Снегозрение (Snow Vision) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Akhlut/Special Abilities/Savage Bite",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "ахлут может ходить по снегу или тонкому льду, словно под действием <i>хождения по воде</i>. Он оставляет след на таких поверхностях только тогда, когда сам этого пожелает.",
+          "name": "Снегоход (Snow Walking) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Akhlut/Special Abilities/Shore Storming",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "критический диапазон укуса ахлута равен 18-20.",
+          "name": "Ужасный укус (Savage Bite) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Akhlut/Special Abilities/Snow Vision",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "ахлут автоматически превращается в косатку, когда полностью погружается в воду, теряя ноги и мех. Аналогично, когда ахлут выходит из воды, он автоматически превращается в гибрид волка и косатки. Если ахлут переходит из воды на сушу (или наоборот) в раунде до начала боя, он получает +8 к проверке инициативы. Эта начальная атака считается атакой с разбега. Параметры ахлута в обеих формах одинаковы.",
+          "name": "Шторм на берегу (Shore Storming) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Akhlut/Special Abilities/Snow Walking",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, Skill Focus (Stealth), Vital Strike, Weapon Focus (bite)", 
-    "senses": "darkvision 60 ft., low-light vision, scent, snow vision; Perception +14", 
-    "description": "A dorsal fin rises up from the back of this immense black-and-white-furred, wolflike beast.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Akhlut/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "An akhlut's bite threatens a critical hit on a roll of 18&ndash;20.", 
-                    "name": "Savage Bite", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Akhlut/Special Abilities/Savage Bite", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An akhlut automatically transforms into an orca whenever it is fully immersed in water, losing its legs and fur. Likewise, when an akhlut emerges from the water, it automatically transforms into its wolf-orca hybrid form. If an akhlut moves from water to land (or vice versa) on the round before initiating combat, it gains a +8 bonus on its initiative check. This initial attack resolves as a charge. An akhlut has the same statistics in both forms.", 
-                    "name": "Shore Storming", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Akhlut/Special Abilities/Shore Storming", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An akhlut can see perfectly well in snowy conditions, and does not take any penalties on Perception checks while in snowy weather.", 
-                    "name": "Snow Vision", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Akhlut/Special Abilities/Snow Vision", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An akhlut can walk on snow or thin sheets of ice as though affected by water walk. It only leaves a trail on such surfaces when it wants to.", 
-                    "name": "Snow Walking", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Akhlut/Special Abilities/Snow Walking", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Resembling nothing so much as a killer whale mixed with a wolf, the rarely seen akhlut stalks frigid seas and the frozen lands nearby, shrouded by perpetual blizzards. Legend holds that the first akhlut was born fully-formed in the eye of a polar hurricane, the merciless anger of the elements made flesh. Whether or not the tale is true, the akhlut's ferocity is certainly as memorable as that of any storm.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>While the akhlut appears as a wolf-orca hybrid on land, when it enters the water, its legs and fur vanish and it transforms fully into the form of an orca. Akhluts are particularly skilled at charging into and out of water, their transformation between shapes occurring in the blink of an eye.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Each akhlut fiercely defends its hunting grounds from other predators, and especially against other akhluts. While this does reduce the number of dangerous predators in a region, it's unclear whether replacing lesser predators with something as dangerous as an akhlut is actually preferable. Typically, an akhlut considers its territory to be the boundaries of the storm created by its <i>control weather</i> spell-like ability, and rarely travels far from this storm's borders.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>An akhlut is 22 feet long and weighs 8,000 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "189 (18d10+90)", 
-    "weaknesses": "vulnerability to fire", 
-    "reach": "10 ft.", 
-    "wisdom": "15", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "change shape (orca; beast shape III), hold breath, snow walking", 
-    "dr": "15/magic", 
-    "name": "Akhlut", 
-    "base_attack": "+18", 
-    "skills": "Acrobatics +2 (+6 when jumping), Perception +14, Stealth +16 (+28 in snow), Swim +18", 
-    "reflex": "+13", 
-    "cmd": "43 (47 vs. trip)", 
-    "cmb": "+30 (+34 grapple)", 
-    "will": "+10", 
-    "url": "pfsrd://Bestiary 3/Monsters/Akhlut", 
-    "organization": "solitary", 
-    "creature_subtype": "cold, shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Редко встречающийся ахлут, больше всего похожий на помесь волка и кита-убийцы, обитает в холодных морях и близлежащих к ним замёрзших землях, окутан вечными метелями. Легенда гласит, что первый ахлут родился полностью сформировавшимся в глазу полярного урагана, воплотившего в себе беспощадный гнев стихий. Правдива эта история или нет, свирепость ахлута, безусловно, столь же памятна, как и свирепость любого шторма.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя на суше ахлут выглядит как гибрид волка и косатки, когда он входит в воду, его ноги и мех исчезают, и он полностью превращается в косатку. Ахлуты особенно искусны в прыжках в воду и обратно, их трансформация из одного облика в другой происходит в мгновение ока.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Каждый ахлут яростно защищает свои охотничьи угодья от других хищников, и особенно от других ахлутов. Хотя это действительно сокращает численность опасных хищников в регионе, неясно, является ли замена мелких хищников чем-то столь опасным, как ахлут, на самом деле предпочтительнее. Как правило, ахлут считает своей территорией границы бури, созданной его псевдозаклинанием <i>управление погодой</i> и редко уходит далеко от её границ.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Длина ахлута составляет 22 фута, а вес — 8&nbsp;000 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "189 (18d10+90)",
+  "weaknesses": "уязвимость к огню",
+  "reach": "10 футов",
+  "wisdom": "15",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "задержка дыхания, смена формы (косатка; <i>облик зверя III</i>), снегоход, шторм на берегу",
+  "dr": "15/магия",
+  "name": "Ахлут",
+  "base_attack": "+18",
+  "skills": "Акробатика +2 (+6 при прыжках), Внимание +14, Плавание +18, Скрытность +16 (+28 в снегах)",
+  "reflex": "+13",
+  "cmd": "43 (47 против сбивания с ног)",
+  "cmb": "+30 (+34 при захвате)",
+  "will": "+10",
+  "url": "pfsrd://Bestiary 3/Monsters/Akhlut",
+  "organization": "одиночка",
+  "creature_subtype": "холодный, перевёртыш"
 }

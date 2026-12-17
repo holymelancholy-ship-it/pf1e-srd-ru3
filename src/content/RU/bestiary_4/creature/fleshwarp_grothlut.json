@@ -1,90 +1,90 @@
 {
-    "dexterity": "6", 
-    "ac": "13, touch 8, flat-footed 13 (\u20132 Dex, +5 natural)", 
-    "special_attacks": "digestive spew, disgusting demise, piteous moan", 
-    "intelligence": "1", 
-    "melee": "2 slams +6 (1d6+3)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "20 ft.", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "strength": "15", 
-    "constitution": "18", 
-    "immune": "acid, mind-affecting effects", 
-    "treasure": "none", 
-    "init": "+2", 
-    "environment": "any underground", 
-    "source": "Bestiary 4", 
-    "charisma": "5", 
-    "fortitude": "+7", 
-    "type": "creature", 
-    "feats": "Great Fortitude, Improved Initiative, Weapon Focus (slam)", 
-    "senses": "darkvision 60 ft.; Perception \u20131", 
-    "description": "Pale and glistening with moisture, this sluglike creature stares vacantly as a droning moan escapes its slobbering lips.", 
-    "sections": [
+  "dexterity": "6",
+  "ac": "13, касание 8, врасплох 13 (-2 Лвк, +5 естественная)",
+  "special_attacks": "жалобный стон, отвратительная кончина, пищеварительная рвота",
+  "intelligence": "1",
+  "melee": "2 крушащих удара +6 (1d6+3)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "20 футов",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "strength": "15",
+  "constitution": "18",
+  "immune": "воздействующие на разум эффекты, кислота",
+  "treasure": "нет",
+  "init": "+2",
+  "environment": "любые подземелья",
+  "source": "Bestiary 4",
+  "charisma": "5",
+  "fortitude": "+7",
+  "type": "creature",
+  "feats": "Внушительная стойкость, Уверенное владение оружием (крушащий удар), Улучшенная инициатива,",
+  "senses": "ночное зрение 60 футов; Внимание -1",
+  "description": "Это бледное и блестящее от влаги, похожее на слизняка существо бессмысленно смотрит, а с его слюнявых губ срывается гудящий стон.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Fleshwarp/Grothlut/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Fleshwarp/Grothlut/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "In order to ingest food, a grothlut must first regurgitate its digestive liquids upon its victim. As a standard action, it can spit these liquids on a creature within 5 feet. This spew deals 3d6 acid damage (Reflex DC 15 half). The save DC is Constitution-based.", 
-                    "name": "Digestive Spew", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Fleshwarp/Grothlut/Special Abilities/Digestive Spew", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When a grothlut reaches 0 or fewer hit points, its digestive organs rupture, freeing alchemical agents that have a violent effect on the rest of the grothlut's internal organs and flesh. This causes an explosion of grothlut viscera within a 30-foot-radius burst of the creature. Though this viscera deals no damage, it's disgusting to behold and its smell can cause living creatures within that radius to become nauseated for 1d4 rounds (Fortitude DC 14 negates). This is a poison effect. The save DC is Constitution-based.", 
-                    "name": "Disgusting Demise", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Fleshwarp/Grothlut/Special Abilities/Disgusting Demise", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Whenever a grothlut sees another creature, it begins to moan as free action. Anyone within 60 feet who can hear the moan must succeed at a DC 15 Will saving throw or become sickened by the moaning for as long as she can hear it. Every two additional grothluts with the area increase the DC by 1, to a maximum of DC 18. This is a mind-affecting sonic effect. The save DC is Constitution-based.", 
-                    "name": "Piteous Moan", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Fleshwarp/Grothlut/Special Abilities/Piteous Moan", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "когда гротлут видит другое существо, он начинает стонать в качестве свободного действия. Любое слышащее стон существо в радиусе 60 футов должно пройти испытание Воли со СЛ 15 и при провале стать дезориентированным, пока оно его слышит. Каждые два дополнительных гротлута в этой области увеличивают СЛ на 1, максимум до 18. Это звуковой эффект, влияющий на разум. СЛ испытания основана на Выносливости.",
+          "name": "Жалобный стон (Piteous Moan) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Fleshwarp/Grothlut/Special Abilities/Digestive Spew",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Grothluts are sluglike abominations with vaguely human heads and torsos, and rubbery arms that move awkwardly at their sides. They shuffle mindlessly until other creatures come into view, then piteously moan before slithering forward to attack and feed. Those moans are the last vestige of their formerly human selves crying for release as slivers of the creatures' intellects are forced to continuously relive their transformation.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
+          "body": "когда ПЗ гротлута опускаются до 0 или менее, его органы пищеварения взрываются, высвобождая алхимические вещества, которые оказывают сильное воздействие на остальные его внутренние органы и плоть. Это вызывает взрыв внутренностей гротлута в радиусе 30 футов от существа. Хотя эти внутренности не наносят урона, смотреть на них отвратительно, а их запах может вызвать у живых существ в этом радиусе тошноту на 1d4 раунда (испытание Стойкости со СЛ 14 отменяет). Это эффект яда. СЛ испытания основана на Выносливости.",
+          "name": "Отвратительная кончина (Disgusting Demise) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Fleshwarp/Grothlut/Special Abilities/Disgusting Demise",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Many fleshcrafters consider the grothlut a failure, as the transformation all but stamps out its human consciousness. Others disagree, arguing that warping the creature's mind makes it more useful, as its stupidity makes it pliable and easy to herd. The drow typically use grothluts only as guardians to slowly patrol the remote edges of their enclaves. Once in position, though, grothluts can be used as crude shock troops, unleashed to soften enemy forces before more valuable warriors wade in and cut down the enemies who have been nauseated by the grothluts' exploded organs and flesh.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
+          "body": "чтобы проглотить пищу, гротлут должен сначала изрыгнуть пищеварительную жидкость на жертву. В качестве основного действия он может выплюнуть эту жидкость на существо в радиусе 5 футов. Эта рвота наносит 3d6 урона кислотой (испытание Реакции со СЛ 15 уменьшает вдвое). СЛ испытания основана на Выносливости.",
+          "name": "Пищеварительная рвота (Digestive Spew) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Fleshwarp/Grothlut/Special Abilities/Piteous Moan",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "hp": "42 (5d8+20)", 
-    "wisdom": "8", 
-    "creature_type": "Aberration", 
-    "special_qualities": "compression", 
-    "name": "Fleshwarp, Grothlut", 
-    "base_attack": "+3", 
-    "skills": "Climb +10", 
-    "reflex": "\u20131", 
-    "cmd": "13 (can't be tripped)", 
-    "cmb": "+5", 
-    "will": "+3", 
-    "url": "pfsrd://Bestiary 4/Monsters/Fleshwarp/Grothlut", 
-    "aura": "piteous moan (30 ft.)", 
-    "organization": "solitary or rout (2\u201310)"
+      ]
+    },
+    {
+      "body": "<p>Гротлуты — это слизнеподобные мерзости с человеческими головами и туловищами, а также эластичными руками, которые неуклюже болтаются по бокам. Они бездумно передвигаются, пока в поле зрения не появляются другие существа, затем жалобно стонут, прежде чем скользнуть вперёд, чтобы атаковать их и съесть. Эти стоны являются последними остатками их прежней человеческой сущности, жаждущими освобождения, поскольку кусочки интеллекта существ вынуждены постоянно заново переживать трансформацию.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Многие мастера плоти считают гротлута неудачей, поскольку трансформация практически уничтожает его человеческое сознание. Другие с этим не согласны, утверждая, что формование разума существа делает его более полезным, поскольку глупость делает его податливым и лёгким для управления. Дроу обычно используют гротлутов только в качестве стражей, медленно патрулирующих отдалённые окраины их анклавов. Однако, оказавшись на позиции, гротлуты могут быть использованы в качестве грубых ударных отрядов, выпущенных на волю, чтобы ослабить силы врага, прежде чем более ценные воины выдвинутся и вырежут врагов, которых тошнит от взорванных органов и плоти гротлутов.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "42 (5d8+20)",
+  "wisdom": "8",
+  "creature_type": "Аберрация",
+  "special_qualities": "сжатие",
+  "name": "Гротлут",
+  "base_attack": "+3",
+  "skills": "Лазание +10",
+  "reflex": "-1",
+  "cmd": "13 (нельзя сбить с ног)",
+  "cmb": "+5",
+  "will": "+3",
+  "url": "pfsrd://Bestiary 4/Monsters/Fleshwarp/Grothlut",
+  "aura": "жалобный стон (30 футов)",
+  "organization": "одиночка или скопище (2-10)"
 }

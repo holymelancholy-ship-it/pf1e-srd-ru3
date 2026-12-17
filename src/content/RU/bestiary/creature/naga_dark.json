@@ -1,121 +1,121 @@
 {
-    "dexterity": "21", 
-    "ac": "22, touch 15, flat-footed 16 (+5 Dex, +1 dodge, +7 natural, -1 size)", 
-    "intelligence": "16", 
-    "melee": "bite +8 (1d4+2), sting +8 (2d4+2 plus poison)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "40 ft.", 
-    "alignment": "LE", 
-    "size": "Large", 
-    "languages": "Common, Infernal", 
-    "strength": "14", 
-    "constitution": "18", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+5", 
-    "environment": "any underground", 
-    "source": "Bestiary", 
-    "charisma": "17", 
-    "immune": "poison", 
-    "fortitude": "+7", 
-    "spells": [
+  "dexterity": "21",
+  "ac": "23, касание 16, врасплох 17 (+5 Лвк, +7 естественная, +1 уклонение)",
+  "intelligence": "16",
+  "melee": "укус +8 (1d4+2), жало +8 (2d4+2 и яд)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "40 футов",
+  "alignment": "ПЗ",
+  "size": "Крупный (длинный)",
+  "languages": "всеобщий, дьявольский",
+  "strength": "14",
+  "constitution": "18",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+5",
+  "environment": "любые подземелья (пещеры)",
+  "source": "Bestiary",
+  "charisma": "17",
+  "immune": "яд",
+  "fortitude": "+7",
+  "spells": [
+    {
+      "spells known": "<p class=\"indent\"><b>Известные заклинания (УЗ 7):</b></p>\n<ul>\n    <li>3 (5/день) - марево, удар молнии (СЛ 16).</li>\n    <li>2 (7/день) - кошачья грация, невидимость, опаляющий луч.</li>\n    <li>1 (7/день) - волшебная стрела, немой образ, ослабляющий луч (СЛ 14), поспешное отступление, щит.</li>\n    <li>0 (неограниченно) - ледяной луч, магическая рука, обнаружение магии, открывание/закрывание, свет, ступор, чтение магических текстов.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Боевая магия, Заклинания без реагентов<sup>Д</sup>, Молниеносная реакция, Проныра, Уворот",
+  "senses": "ночное зрение 60 футов, чтение мыслей; Внимание +19",
+  "description": "У этого змееподобного существа мощное извивающееся тело и гуманоидное лицо, выделяющееся резкими чертами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Naga/Dark/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spells known": "(CL 7th)<p class=\"stat-block-2\">3rd (5/day)-<i>displacement, lightning bolt</i> (DC 16)</p><p class=\"stat-block-2\">2nd (7/day)-<i>cat's grace, invisibility, scorching ray</i></p><p class=\"stat-block-2\">1st (7/day)-<i>expeditious retreat, magic missile, ray of enfeeblement</i> (DC 14), <i>shield, silent image</i></p><p class=\"stat-block-2\">0 (at will)-<i>daze, detect magic, light, mage hand, open/close, ray of frost, read magic</i></p>"
+          "body": "тёмные наги творят заклинания как чародеи 7 уровня.",
+          "name": "Заклинания",
+          "url": "pfsrd://Bestiary/Monsters/Naga/Dark/Special Abilities/Detect Thoughts",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "тёмные наги невосприимчивы к любому чтению мыслей, например заклинанию чтение мыслей. Кроме этого, наги получают +2 (народ) к испытаниям против эффектов обольщения.",
+          "name": "Защищённый разум (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Naga/Dark/Special Abilities/Guarded Thoughts",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "тёмная нага может постоянно использовать чтение мыслей (аналогично заклинанию, УЗ 9, испытание Воли со СЛ 18 отменяет эффект). СЛ испытания зависит от Харизмы тёмной наги.",
+          "name": "Чтение мыслей (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Naga/Dark/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Dark Naga Venom",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Naga/Dark/Special Abilities/Poison/Dark Naga Venom",
+              "contracted": "ранение",
+              "effect": "sleep for 2d4 minutes",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1 round",
+              "save": "Fortitude DC 19",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "Dark nagas cast spells as 7th-level sorcerers.",
+          "source": "Bestiary",
+          "type": "section",
+          "name": "Spells"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Combat Casting, Dodge, Eschew MaterialsB, Lightning Reflexes, Stealthy", 
-    "senses": "darkvision 60 ft., detect thoughts; Perception +19", 
-    "description": "A sharp-featured humanoid head crowns the powerful, sinuous body of this snake-like monstrosity.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Naga/Dark/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A dark naga can continuously use detect thoughts as per the spell (caster level 9th; Will DC 18 negates). The save DC is Charisma-based.", 
-                    "name": "Detect Thoughts", 
-                    "url": "pfsrd://Bestiary/Monsters/Naga/Dark/Special Abilities/Detect Thoughts", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Dark nagas are immune to any form of mind reading, such as that granted by detect thoughts. This ability also grants a +2 racial bonus on all saves against charm effects.", 
-                    "name": "Guarded Thoughts", 
-                    "url": "pfsrd://Bestiary/Monsters/Naga/Dark/Special Abilities/Guarded Thoughts", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Sting:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary/Monsters/Naga/Dark/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Dark Naga Venom", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Naga/Dark/Special Abilities/Poison/Dark Naga Venom", 
-                            "contracted": "injury", 
-                            "effect": "sleep for 2d4 minutes", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1 round", 
-                            "save": "Fortitude DC 19", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Dark nagas cast spells as 7th-level sorcerers.", 
-                    "source": "Bestiary", 
-                    "type": "section", 
-                    "name": "Spells"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Dark nagas covet luxury, wealth, and power over others. With bodies covered by shimmering, eel-like black scales, dark nagas slither deftly through forsaken lands and abandoned ruins, scouring such places for treasures and weaker creatures they might force into service. Their forked tongues spread only lies, and others whom they can't manipulate they destroy with their insidious poison and destructive magical abilities. A typical dark naga measures approximately 12 feet long and weighs upward of 300 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Arrogant and sybaritic, dark nagas seek to dominate lesser creatures, relishing the fear they inspire and power over other beings. While some manage to carve indulgent fiefdoms from tribes of goblins, orcs, lizardfolk, or other barbarous races, the luster of cosmopolitan fineries proves enticing as well, leading some to infiltrate city sewers and slums to gather an urban following. They particularly relish morbidly crafted jewelry and treasures, often adorning themselves with jeweled bands or taking their ease atop piles of treasure.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Dark nagas hate others of their kind, especially other dark nagas, seeing their brethren as deadly opponents to be dispatched swiftly and mercilessly&mdash;often rightly so.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "85 (10d8+40)", 
-    "reach": "5 ft.", 
-    "wisdom": "15", 
-    "defensive_abilities": "guarded thoughts", 
-    "creature_type": "Aberration", 
-    "name": "Naga, Dark", 
-    "base_attack": "+7", 
-    "skills": "Bluff +13, Diplomacy +9, Disguise +9, Escape Artist +13, Intimidate +12, Knowledge (arcana) +13, Perception +19, Sense Motive +10, Spellcraft +12, Stealth +18", 
-    "reflex": "+10", 
-    "cmd": "26 (can't be tripped)", 
-    "cmb": "+10", 
-    "will": "+9 (+11 vs. charm effects)", 
-    "url": "pfsrd://Bestiary/Monsters/Naga/Dark", 
-    "organization": "solitary or nest (2-4)"
+      ]
+    },
+    {
+      "body": "<p>Тёмные наги стремятся к роскоши, богатству и власти. Этих покрытых блестящей чёрной чешуёй созданий можно часто заметить в безлюдных землях и заброшенных руинах, где они ищут сокровища и слабых существ, которых могли бы подчинить своей воле. Все слова, срывающиеся со змеиных уст наги, - ложь, и каждый, кто не пойдёт у них на поводу, будет безжалостно уничтожен при помощи яда или магии. Длина обычной тёмной наги - около 12 футов, а вес - более 300 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Тёмные наги - праздные и заносчивые создания, стремящиеся подчинять слабых и упивающиеся получаемой властью и внушаемым ими ужасом. Некоторым нагам удаётся заполучить в подчинение племена гоблинов, орков, людоящеров или других диких народов, но блеск и роскошь крупных городов ничуть не менее притягательны, поэтому отдельные представители вида проникают в канализации и трущобы, чтобы вскоре обзавестись группой последователей. Они обожают жуткие и пугающие драгоценности и реликвии и часто украшают себя самоцветными браслетами или отдыхают, возлежа на куче сокровищ.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Тёмные наги ненавидят своих сородичей, в особенности других тёмных наг, которых воспринимают исключительно как опасных конкурентов (зачастую небезосновательно), и потому стремятся быстро и безжалостно их уничтожить.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "85 (10d8+40)",
+  "reach": "5 футов",
+  "wisdom": "15",
+  "defensive_abilities": "защищённый разум",
+  "creature_type": "Аберрация",
+  "name": "Тёмная нага",
+  "base_attack": "+7",
+  "skills": "Блеф +13, Внимание +19, Дипломатия +9, Запугивание +12, Знание (магия) +13, Изворотливость +13, Колдовство +12, Маскировка +9, Проницательность +10, Скрытность +18",
+  "reflex": "+10",
+  "cmd": "26 (нельзя сбить с ног)",
+  "cmb": "+10",
+  "will": "+9 (+11 против эффектов обольщения)",
+  "url": "pfsrd://Bestiary/Monsters/Naga/Dark",
+  "organization": "одиночка или гнездо (2-4)"
 }

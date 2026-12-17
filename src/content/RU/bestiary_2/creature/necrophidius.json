@@ -1,116 +1,116 @@
 {
-    "dexterity": "17", 
-    "ac": "15, touch 13, flat-footed 12 (+3 Dex, +2 natural)", 
-    "special_attacks": "dance of death", 
-    "intelligence": "-", 
-    "melee": "bite +6 (1d8+4 plus paralysis)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "30 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "16", 
-    "constitution": "-", 
-    "immune": "construct traits", 
-    "treasure": "none", 
-    "init": "+3", 
-    "environment": "any", 
-    "source": "Bestiary 2", 
-    "charisma": "1", 
-    "fortitude": "+1", 
-    "type": "creature", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +0", 
-    "description": "The soft scrape of bone reveals the long, sinuous skeleton of a large snake, its head a humanoid skull with a snake's jaws.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "15, касание 13, врасплох 12 (+3 Лвк, +2 естественная)",
+  "special_attacks": "танец смерти",
+  "intelligence": "-",
+  "melee": "укус +6 (1d8+4 и паралич)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "30 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "16",
+  "constitution": "-",
+  "immune": "особенности конструкций",
+  "treasure": "нет",
+  "init": "+3",
+  "environment": "любая",
+  "source": "Bestiary 2",
+  "charisma": "1",
+  "fortitude": "+1",
+  "type": "creature",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +0",
+  "description": "Тихий перестук костей являет длинный, извилистый скелет крупной змеи, её голова представляет собой гуманоидный череп со змеиными челюстями.",
+  "sections": [
+    {
+      "body": "<p>Несмотря на его зловещую внешность, змееобразный некрофидий не является существом нежити. Скорее, это волшебная конструкция, построенная из скелета гигантской змеи, которую завершает череп гуманоидного существа. Клыки цементируются в челюсти черепа, после чего всё творение может быть пробуждено к жизни серией неясных и дорогих ритуалов - эти ритуалы традиционно хорошо охраняются теми, кто их узнаёт.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Necrophidius/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "body": "<p>+12 Stealth</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "любое живое существо, которое укусил некрофидий, должно преуспеть в испытании Стойкости со СЛ 13 или будет парализовано на 1d4 раунда. СЛ испытания основана на Выносливости и включает в себя бонус народа +2.",
+          "name": "Паралич (Paralysis) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Necrophidius/Special Abilities/Dance of Death",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Necrophidius/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A necrophidius can entrance opponents by swaying back and forth as a full-round action. All creatures within 30 feet who can see the necrophidius when it uses its dance of death must succeed on a DC 15 Will save or be dazed for 2d4 rounds. This is a mind-affecting effect. The save DC is Constitution-based and includes a +4 racial bonus.", 
-                    "name": "Dance of Death", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Necrophidius/Special Abilities/Dance of Death", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Any living creature that is bitten by a necrophidius must succeed on a DC 13 Fortitude save or be paralyzed for 1d4 rounds. The save DC is Constitution-based and includes a +2 racial bonus.", 
-                    "name": "Paralysis", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Necrophidius/Special Abilities/Paralysis", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Despite its sinister appearance, the snake-like necrophidius is not an undead creature. Rather, it is a magical construct built from the skeleton of a giant snake and then mounted with the skull of a humanoid creature. Fangs are cemented into the jaws of the skull, after which the entire creation can be brought to life by a series of obscure and expensive rituals&mdash;these rituals are traditionally well guarded by those who discover them.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>As a mindless construct that requires neither food nor sleep, a necrophidius makes an excellent guardian, and its innate stealth allows it to slip up on the unwary undetected. In certain areas, the necrophidius is commonly employed as an assassin, able to disable its quarries with its dance of death or paralyzing bite before disposing of them in a gruesome manner&mdash;as long as the assassination doesn't require any particular intelligence to carry out. Particularly macabre creators might even construct the creature from the skull of a friend or loved one of the intended victim in order to magnify the horror of the assassination, leaving much of the flesh on the skull so the victim can recognize its source. This flesh rots eventually&mdash;only freshly crafted necrophidiuses have this grisly feature (although regular applications of <i>gentle repose</i> spells can keep such a morbid decoration fresh for a much longer period of time).</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although a necrophidius is mindless, it can follow the simple commands of its creator. These can include commands to lie dormant until some specific condition is met or to follow and kill an indicated target to the exclusion of all other activities.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical necrophidius is 10 feet long and weighs 200 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A necrophidius's body consists of a human skull and the skeletal remains of a constrictor snake, all treated with rare oils and powders worth 1,000 gp.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "name": "Necrophidius", 
-                    "cl": "10th", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Necrophidius/Construction/Necrophidius", 
-                    "price": "7,500 gp", 
-                    "misc": {
-                        "Construction": {
-                            "Skill": "Craft (sculpture) or Heal DC 15", 
-                            "Cost": "4,250 gp", 
-                            "Requirements": "Craft Construct, cat's grace, daze monster, geas/quest, ghoul touch, creator must be caster level 7th"
-                        }
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "item"
-                }
-            ], 
-            "name": "Construction", 
-            "source": "Bestiary 2"
+          "body": "некрофидий может ввести противников в транс, покачиваясь взад-вперед, в качестве действия полного хода. Все существа в пределах 30 футов, которые могут видеть некрофидия, когда он использует танец смерти, должны преуспеть в испытании Воли со СЛ 15 или будут в ступоре на 2d4 раунда. Это эффект, воздействующий на разум. СЛ испытания зависит от Выносливости и включает бонус народа +4.",
+          "name": "Танец смерти (Dance of Death) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Necrophidius/Special Abilities/Paralysis",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "36 (3d10+20)", 
-    "wisdom": "11", 
-    "creature_type": "Construct", 
-    "dr": "5/bludgeoning", 
-    "name": "Necrophidius", 
-    "base_attack": "+3", 
-    "skills": "Stealth +15", 
-    "reflex": "+4", 
-    "cmd": "19 (can't be tripped)", 
-    "cmb": "+6", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary 2/Monsters/Necrophidius", 
-    "organization": "solitary or coil (2-6)"
+      ]
+    },
+    {
+      "body": "<p>Как бессмысленная конструкция, которая не требует ни еды, ни сна, некрофидий становится отличным охранником, а врожденная скрытность позволяет ему проскользнуть за неосторожными незамеченным. В некоторых районах некрофидий обычно используется как убийца, способный вывести из строя жертв танцем смерти или парализующим укусом, прежде чем устранить их ужасающим образом - если убийство не требует хоть какого-то интеллекта. Отдельные жуткие создатели могут даже построить существо из черепа друга или любимого предполагаемой жертвы, чтобы увеличить ужас перед убийством, оставляя большую часть плоти на черепе, чтобы жертва могла распознать донора. Эта плоть сгниёт в конечном итоге - только свежесозданные некрофидии обладают этой ужасной особенностью (хотя регулярные применения заклинания посмертный покой могут сохранить такое болезненное украшение в течение гораздо более длительного периода времени).</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя некрофидий неразумный, он может следовать простым командам создателя. Эти команды могут включать лежать неподвижным, пока не будет выполнено некоторое определённое условие или следовать и убить указанную цель, исключив все другие действия.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Типичный некрофидий длиной 10 футов и весит 200 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>A typical necrophidius is 10 feet long and weighs 200 pounds.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>A necrophidius's body consists of a human skull and the skeletal remains of a constrictor snake, all treated with rare oils and powders worth 1,000 gp.</p>",
+      "type": "section",
+      "sections": [
+        {
+          "name": "Necrophidius",
+          "cl": "10th",
+          "url": "pfsrd://Bestiary 2/Monsters/Necrophidius/Construction/Necrophidius",
+          "price": "7,500 gp",
+          "misc": {
+            "Construction": {
+              "Skill": "Craft (sculpture) or Heal DC 15",
+              "Cost": "4,250 gp",
+              "Requirements": "Craft Construct, cat's grace, daze monster, geas/quest, ghoul touch, creator must be caster level 7th"
+            }
+          },
+          "source": "Bestiary 2",
+          "type": "item"
+        }
+      ],
+      "name": "Construction",
+      "source": "Bestiary 2"
+    }
+  ],
+  "hp": "36 (3d10+20)",
+  "wisdom": "11",
+  "creature_type": "Конструкция",
+  "dr": "5/дробящее",
+  "name": "Некрофидий",
+  "base_attack": "+3",
+  "skills": "Скрытность +15",
+  "reflex": "+4",
+  "cmd": "19 (не может быть сбит с ног)",
+  "cmb": "+6",
+  "will": "+1",
+  "url": "pfsrd://Bestiary 2/Monsters/Necrophidius",
+  "organization": "одиночка или виток (2-6)"
 }

@@ -1,83 +1,83 @@
 {
-    "dexterity": "25", 
-    "ac": "19, touch 17, flat-footed 12 (+7 Dex, +2 natural)", 
-    "special_attacks": "bleed (2d4), blood drain (1d2 Constitution)", 
-    "intelligence": "-", 
-    "racial_modifiers": "Perception+8", 
-    "melee": "bite +10 (1d8+6 plus bleed, disease, and grab)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "20 ft., fly 60 ft. (good)", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "18", 
-    "constitution": "17", 
-    "immune": "mind-affecting effects", 
-    "treasure": "none", 
-    "init": "+7", 
-    "environment": "temperate or tropical swamps", 
-    "source": "Bestiary 2", 
-    "charisma": "6", 
-    "fortitude": "+9", 
-    "type": "creature", 
-    "senses": "darkvision 60 ft., scent; Perception +9", 
-    "description": "A bloated, red belly dangles beneath the furiously beating wings of this massive mosquito.", 
-    "sections": [
+  "dexterity": "25",
+  "ac": "19, касание 17, врасплох 12 (+7 Лвк, +2 естественная)",
+  "special_attacks": "кровотечение (2d4), кровопийца (1d2 урона Выносливости)",
+  "intelligence": "-",
+  "racial_modifiers": "+8 к Вниманию",
+  "melee": "укус +10 (1d8+6 и кровотечение, болезнь и захват)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "20 футов, полет 60 футов (хорошая маневренность)",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "18",
+  "constitution": "17",
+  "immune": "воздействующие на разум эффекты",
+  "treasure": "нет",
+  "init": "+7",
+  "environment": "трясины с умеренным или тёплым климатом",
+  "source": "Bestiary 2",
+  "charisma": "6",
+  "fortitude": "+9",
+  "type": "creature",
+  "senses": "ночное зрение 60 футов, нюх; Внимание +9",
+  "description": "Под яростно бьющимися крыльями этого массивного комара свисает раздутый красный живот.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Mosquito/Giant/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Mosquito/Giant/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "The save DC is Constitution-based. Bite:", 
-                    "name": "Disease", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Mosquito/Giant/Special Abilities/Disease", 
-                    "sections": [
-                        {
-                            "name": "Malaria", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Mosquito/Giant/Special Abilities/Disease/Malaria", 
-                            "contracted": "injury", 
-                            "effect": "1d3 Constitution damage and 1d3 Wisdom damage", 
-                            "onset": "1d3 days", 
-                            "subtype": "disease", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1 day", 
-                            "save": "Fortitude DC 17, ", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Horrifically enlarged versions of the common mosquito, giant mosquitoes bring death on swift wings. A single specimen can drain the blood from a human adult with shocking speed, while swarms of fist-sized mosquitoes can lay waste to herds of livestock or entire villages. In the wild, giant mosquitoes prey upon megafauna like dinosaurs and other huge creatures.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Giant mosquitoes grow to 6 feet in length, and weigh up to 150 pounds. Variant species of giant mosquitoes exist, although not in the great diversity seen in many other giant vermin. The most common variant is the smaller goblin mosquito (a giant mosquito with the young creature template), but stories of Large jungle mosquitoes (giant mosquitoes with the advanced and giant simple templates) are not unheard of.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "Малярия: укус - ранение; Испытание: Стойкости со СЛ 17; Скрытый период: 1d3 дня; Частота: 1/день; Действие: 1d3 урона Вын и 1d3 урона Мдр; Лечение: 2 испытания подряд. СЛ испытания зависит от Выносливости.",
+          "name": "Болезнь (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Mosquito/Giant/Special Abilities/Disease",
+          "sections": [
+            {
+              "name": "Malaria",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Mosquito/Giant/Special Abilities/Disease/Malaria",
+              "contracted": "ранение",
+              "effect": "1d3 Constitution damage and 1d3 Wisdom damage",
+              "onset": "1d3 days",
+              "subtype": "disease",
+              "cure": "2 consecutive saves",
+              "frequency": "1 day",
+              "save": "Fortitude DC 17, ",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "60 (8d8+24)", 
-    "wisdom": "13", 
-    "creature_type": "Vermin", 
-    "name": "Mosquito, Giant", 
-    "base_attack": "+6", 
-    "skills": "Fly +11, Perception +9", 
-    "reflex": "+9", 
-    "cmd": "27 (35 vs. trip)", 
-    "cmb": "+10 (+14 grapple)", 
-    "will": "+3", 
-    "url": "pfsrd://Bestiary 2/Monsters/Mosquito/Giant", 
-    "organization": "solitary, pair, or swarm (3-12)"
+      ]
+    },
+    {
+      "body": "<p>Ужасно увеличенные версии обычных комаров, гигантские комары несут смерть на быстрых крыльях. Один экземпляр может выпить кровь взрослого человека с потрясающей скоростью, в то время как стаи комаров размером с кулак могут опустошить стада домашнего скота или целые деревни. В дикой природе гигантские комары охотятся на мегафауну, такую как динозавры и другие огромные существа.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Гигантские комары вырастают до 6 футов в длину и весят до 150 фунтов. Существуют различные виды гигантских комаров, хотя и не в том большом разнообразии, которое наблюдается у многих других гигантских паразитов. Наиболее распространенным вариантом является более мелкий комар-гоблин, но истории о крупных комарах из джунглей (гигантские комары с простыми шаблонами усиленный и великанский) не являются чем-то неслыханным.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "60 (8d8+24)",
+  "wisdom": "13",
+  "creature_type": "Волшебный зверь",
+  "name": "Гигантский комар",
+  "base_attack": "+6",
+  "skills": "Полёт +11, Внимание +9",
+  "reflex": "+9",
+  "cmd": "27 (35 против сбивания с ног)",
+  "cmb": "+10 (+14 к захвату)",
+  "will": "+3",
+  "url": "pfsrd://Bestiary 2/Monsters/Mosquito/Giant",
+  "organization": "одиночка, пара или рой (3-12)"
 }

@@ -1,94 +1,94 @@
 {
-    "dexterity": "17", 
-    "ac": "26, touch 13, flat-footed 22 (+3 Dex, +1 dodge, +13 natural, -1 size)", 
-    "special_attacks": "bleed (1d6), poison, rend (2 claws, 1d8+7), surgical strikes, unnerving gaze (30 ft.; DC 22)", 
-    "intelligence": "15", 
-    "melee": "4 claws +20 (1d8+7/19-20 plus bleed)", 
-    "cr": "12", 
-    "xp": "19,200", 
-    "speed": "40 ft.", 
-    "alignment": "LE", 
-    "size": "Large", 
-    "languages": "Common, Infernal", 
-    "strength": "24", 
-    "constitution": "21", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "any (Plane of Shadow)", 
-    "source": "Bestiary 3", 
-    "charisma": "20", 
-    "immune": "cold", 
-    "fortitude": "+14", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "27, касание 14, врасплох 23 (+3 Лвк, +13 естественная, +1 уклонение)",
+  "special_attacks": "кровотечение (1d6), яд, раздирание (2 удара когтями, 1d8+7), хирургические удары, пугающий взгляд (30 футов; СЛ 22)",
+  "intelligence": "15",
+  "melee": "4 удара когтями +20 (1d8+7/19-20 и кровотечение)",
+  "cr": "12",
+  "xp": "19200",
+  "speed": "40 футов",
+  "alignment": "ПЗ",
+  "size": "Крупный (высокий)",
+  "languages": "всеобщий, дьявольский",
+  "strength": "24",
+  "constitution": "21",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "любая (Теневой План)",
+  "source": "Bestiary 3",
+  "charisma": "20",
+  "immune": "холод",
+  "fortitude": "+14",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 14; концентрация +19):</b></p>\n<ul>\n    <li>Неограниченно - кровотечение (СЛ 15), планарный переход (из Материального Плана в Теневой План, только на себя), первая помощь.</li>\n    <li>3/день - исцеление тяжелых ранений, восстановление.</li>\n    <li>1/день - дыхание жизни.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бойня, Боевые рефлексы, Уворот, Улучшенная инициатива, Стальная воля, Молниеносная реакция, Сокрушительный удар",
+  "senses": "ночное зрение 60 футов; Внимание +23",
+  "description": "В основе этого многоногого чудовища из когтей и лезвий бьётся блестящая масса вен, органов и искривлённой плоти.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Kyton/Interlocutor/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 14th; concentration +19)<p class=\"stat-block-2\">At will-<i>bleed</i> (DC 15), <i>plane shift</i> (from the Material Plane to the Plane of Shadow Plane, self only), <i>stabilize</i></p><p class=\"stat-block-2\">3/day-<i>cure serious wounds</i>, <i>restoration</i></p><p class=\"stat-block-2\">1/day-<i>breath of life</i></p>"
+          "body": "существо, подпавшее под действие пугающего взгляда собеседника, становится ошеломлённым на 1 раунд, поскольку думает, что видит некоторые части собственного тела в теле собеседника.",
+          "name": "Пугающий взгляд (Unnerving Gaze) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Kyton/Interlocutor/Special Abilities/Surgical Strikes",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "когти собеседника имеют диапазон критической угрозы при выпадении 19-20. При успешном критическом ударе коготь наносит 2d6 урона кровотечением, а не 1d6.",
+          "name": "Хирургические удары (Surgical Strikes) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Kyton/Interlocutor/Special Abilities/Unnerving Gaze",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Cleave, Combat Reflexes, Dodge, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack", 
-    "senses": "darkvision 60 ft.; Perception +23", 
-    "description": "At the core of this multi-limbed monstrosity of claws and blades struggles a glistening mass of veins, organs, and twisted flesh.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Kyton/Interlocutor/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "An interlocutor's claws threaten a critical hit on a roll of 19&ndash;20. On a successful critical hit, that claw deals 2d6 bleed damage rather than 1d6.", 
-                    "name": "Surgical Strikes", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Kyton/Interlocutor/Special Abilities/Surgical Strikes", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A creature that succumbs to an eremite's unnerving gaze becomes staggered for 1 round as it becomes convinced that it recognizes some of its own body parts entangled in the interlocutor's body.", 
-                    "name": "Unnerving Gaze", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Kyton/Interlocutor/Special Abilities/Unnerving Gaze", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Interlocutors are the self-proclaimed surgeon-sculptors among kytons, viewing their practice as more art than medical process. Each victim is a new chance to study the art of pain and sensation through horror-stricken eyes. Their ability to heal the damage they inflict, even to the extent of restoring life to a subject that has only just expired, is perhaps more feared than their eagerness to cut flesh. To an interlocutor's victim, death is a mercy that is rarely offered.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Nowhere is the interlocutor's mastery of flesh more apparent than in their bodies, for their apotheosis from mortal into kyton involves the shedding of useless parts down to a tangle of nerves, veins, and various organs. These are then incorporated into bodies made of semi-living metal fashioned from raw shadowstuff harvested in strange reaches of the Plane of Shadow, giving the kyton a terrifying body. Periodically, an arm or other &ldquo;leftover&rdquo; limb is retained by the kyton, but only in the same way someone might retain ownership of a treasured piece of jewelry as a keepsake or memento. Some interlocutors retain nothing of their old bodies of flesh save the brain, nerves, and portions of their circulatory system.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Interlocutors are 9 feet tall and weigh 800 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "147 (14d10+70); regeneration 5 (good weapons and spells, silver weapons)", 
-    "reach": "10 ft.", 
-    "wisdom": "22", 
-    "creature_type": "Outsider", 
-    "dr": "10/silver or good", 
-    "name": "Kyton, Interlocutor", 
-    "base_attack": "+14", 
-    "skills": "Heal +23, Intimidate +22, Knowledge (arcana, local, religion) +9, Knowledge (dungeoneering, nature, planes) +12, Perception +23, Sense Motive +23, Stealth +16", 
-    "reflex": "+9", 
-    "cmd": "36 (38 vs. trip)", 
-    "cmb": "+22", 
-    "will": "+17", 
-    "url": "pfsrd://Bestiary 3/Monsters/Kyton/Interlocutor", 
-    "sr": "23", 
-    "organization": "solitary, pair, or gang (3-5)", 
-    "creature_subtype": "evil, extraplanar, kyton, lawful"
+      ]
+    },
+    {
+      "body": "<p>Собеседники - самопровозглашённые хирурги-скульпторы среди кайтонов, рассматривающие свою практику скорее как искусство, чем медицинский процесс. Каждая жертва - это новый шанс изучить искусство боли и ощущений в глазах, охваченных ужасом. Их способность исцелять наносимые ими повреждения, вплоть до восстановления жизни только что умершему субъекту, возможно, более пугающая, чем их рвение резать плоть. Для жертвы собеседника смерть - милость, которую редко предлагают.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Нигде мастерство собеседника над плотью не проявляется так ярко, как в его собственном теле, ибо апофеоз их превращения из смертных в кайтонов включает в себя сбрасывание бесполезных частей до сплетения нервов, вен и различных органов. Затем они вставляют эту массу в тела, сделанные из полуживого металла, состоящего из необработанного теневого материала, собранного в странных уголках Теневого Плана, что придаёт кайтону ужасающее тело. Периодически кайтон оставляет руку или другую «остаточную» конечность, но только таким же образом, как кто-то может сохранить право собственности на заветное украшение на память. Некоторые собеседники не сохраняют ничего из своих старых плотских тел, кроме мозга, нервов и частей системы кровообращения.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Собеседники ростом 9 футов и весом 800 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "147 (14d10+70); регенерация 5 (доброе или серебряное оружие, заклинания с дескриптором «добро»",
+  "reach": "10 футов",
+  "wisdom": "22",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/добро или серебро",
+  "name": "Собеседник",
+  "base_attack": "+14",
+  "skills": "Лечение +23, Запугивание +22, Знание (магия, краеведение, религия) +9, Знание (подземелья, природа, планы) +12, Внимание +23, Проницательность +23, Скрытность +16",
+  "reflex": "+9",
+  "cmd": "36 (38 против сбивания с ног)",
+  "cmb": "+22",
+  "will": "+17",
+  "url": "pfsrd://Bestiary 3/Monsters/Kyton/Interlocutor",
+  "sr": "23",
+  "organization": "одиночка, пара или банда (3-5)",
+  "creature_subtype": "злой, экстрапланарный, kyton, принципиальный"
 }

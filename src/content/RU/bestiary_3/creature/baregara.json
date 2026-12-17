@@ -1,105 +1,105 @@
 {
-    "dexterity": "19", 
-    "ac": "25, touch 13, flat-footed 21 (+4 Dex, +12 natural, -1 size)", 
-    "special_attacks": "devouring grapple, monstrous challenge, one-armed hold", 
-    "intelligence": "15", 
-    "resist": "acid 10, cold 10, fire 10", 
-    "melee": "bite +23 (1d8+8), 2 claws +23 (1d10+8 plus grab), gore +23 (1d8+8)", 
-    "cr": "12", 
-    "xp": "19,200", 
-    "speed": "30 ft., climb 40 ft.", 
-    "alignment": "CE", 
-    "size": "Large", 
-    "languages": "Abyssal, Celestial, Common, Draconic; telepathy 100 ft.", 
-    "strength": "26", 
-    "constitution": "20", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+8", 
-    "environment": "warm forests (Abyss)", 
-    "source": "Bestiary 3", 
-    "charisma": "17", 
-    "immune": "electricity, poison", 
-    "fortitude": "+15", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "26, касание 14, врасплох 22 (+4 Лвк, +12 естественная)",
+  "special_attacks": "однорукая хватка, пожирающий захват, чудовищный вызов",
+  "intelligence": "15",
+  "resist": "кислота 10, огонь 10, холод 10",
+  "melee": "укус +23 (1d8+8), 2 удара когтями +23 (1d10+8 и захват), рога +23 (1d8+8)",
+  "cr": "12",
+  "xp": "19200",
+  "speed": "30 футов, лазание 40 футов",
+  "alignment": "ХЗ",
+  "size": "Крупный (высокий)",
+  "languages": "всеобщий, драконий, демонический, небесный; телепатия 100 футов",
+  "strength": "26",
+  "constitution": "20",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+8",
+  "environment": "тёплые леса (Бездна)",
+  "source": "Bestiary 3",
+  "charisma": "17",
+  "immune": "электричество, яд",
+  "fortitude": "+15",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 16; концентрация +19):</p>\n<ul>\n    <li>постоянно — <i>увидеть невидимое</i>;</li>\n    <li>неограниченно — <i>рассеивание магии</i>, <i>телепортация</i> (только сам заклинатель и 50 фунтов предметов);</li>\n    <li>3/день — быстрый <i>паралич (гуманоид)</i> (СЛ 16);</li>\n    <li>1/день — <i>нечестивая погибель</i> (СЛ 17), призыв (4 круг, 1d4 свирепых примата с шансом 50% или 1d2 гираллона с шансом 35%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Быстрое псевдозаклинание (<i>паралич [гуманоид]</i>), Внушительный вид, Критическая точность, Преграда, Сокрушительный удар, Стальная воля, Улучшенная инициатива, Универсальный метатель",
+  "senses": "ночное зрение 60 футов; Внимание +22",
+  "description": "У этого неуклюжего обезьяноподобного чудовища кроваво-красный мех, искривлённые рога и отвратительное клыкастое отверстие в центре груди.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Baregara/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 16th; concentration +19)<p class=\"stat-block-2\">Constant-<i>see invisibility</i></p><p class=\"stat-block-2\">At will-<i>dispel magic</i>, <i>teleport</i> (self plus 50 lbs. of objects only)</p><p class=\"stat-block-2\">3/day-quickened <i>hold person</i> (DC 16)</p><p class=\"stat-block-2\">1/day-summon (level 4, 1d4 dire apes 50% or 1d2 girallons 35%), <i>unholy blight</i> (DC 17)</p>"
+          "body": "барегара может совершать и удерживать захват одной рукой без штрафа -4 за то, что вторая рука занята.",
+          "name": "Однорукая хватка (One-Armed Hold) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Baregara/Special Abilities/Devouring grapple",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "пасть в центре груди барегары автоматически наносит 2d8+4 урона каждый раунд любому взятому им в захват существу.",
+          "name": "Пожирающий захват (Devouring Grapple) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Baregara/Special Abilities/Monstrous Challenge",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве основного действия барегара может совершить проверку Запугивания, чтобы деморализовать противника. При успехе барегара испытывает прилив сил и получает бонус усиления +4 к Силе и Выносливости на 10 минут. Эту способность можно использовать три раза в день.",
+          "name": "Чудовищный вызов (Monstrous Challenge) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Baregara/Special Abilities/One-Armed Hold",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Critical Focus, Improved Initiative, Intimidating Prowess, Iron Will, Power Attack, Quicken Spell-Like Ability (hold person), Step Up, Throw Anything", 
-    "senses": "darkvision 60 ft.; Perception +22", 
-    "description": "This lumbering apelike monster has blood-red fur, twisted horns, and a hideous fanged orifice set in the center of its chest.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Baregara/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "The mouth at the center of a baregara's chest automatically deals 2d8+4 points of damage per round to any creature the baregara successfully grapples.", 
-                    "name": "Devouring grapple", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Baregara/Special Abilities/Devouring grapple", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a standard action, a baregara can make an Intimidate check to demoralize an opponent. If this check is successful, the baregara surges with power and gains a +4 enhancement bonus to Strength and Constitution for 10 minutes. This ability is usable three times per day.", 
-                    "name": "Monstrous Challenge", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Baregara/Special Abilities/Monstrous Challenge", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A baregara's huge arms allow it to initiate and maintain a grapple without the standard &ndash;4 penalty for not having both hands free.", 
-                    "name": "One-Armed Hold", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Baregara/Special Abilities/One-Armed Hold", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Although natives of the Abyss that often serve as minions for powerful demons or demon lords, baregaras are not in fact demons themselves. Some scholars classify them as &ldquo;proto-demons&rdquo;&mdash;monsters like bebiliths or xacabras that could perhaps someday complete their supernatural evolution into full demonic glory, but that have not quite yet reached that end. Of course, to the baregara's victims, these debates are incidental.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>In the Abyss, baregaras form small troops just like the apes of the Material Plane. These troops are led by the strongest fighter or an individual anointed by a powerful demon the baregara troop serves. Rivalries between troops are part of a complex hierarchy that is all but incomprehensible to non-baregaras, but planar scholars have observed that all baregaras take trophies from notable kills, and that these grisly mementos play some role in establishing the convoluted social standing of the troop leaders and their followers.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Even when knuckle-walking on their enormous hands, baregaras stand over 12 feet high when measured to the top of their horns, and their dense bodies can weigh up to 1,500 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "168 (16d10+80)", 
-    "reach": "10 ft.", 
-    "wisdom": "16", 
-    "creature_type": "Outsider", 
-    "dr": "10/good", 
-    "name": "Baregara", 
-    "base_attack": "+16", 
-    "skills": "Acrobatics +15, Bluff +14, Climb +27, Diplomacy +11, Intimidate +30, Knowledge (nature) +10, Knowledge (planes) +13, Perception +22, Sense Motive +14, Stealth +19, Survival +19, Swim +16", 
-    "reflex": "+14", 
-    "cmd": "39", 
-    "cmb": "+25 (+29 grapple)", 
-    "will": "+10", 
-    "url": "pfsrd://Bestiary 3/Monsters/Baregara", 
-    "sr": "23", 
-    "organization": "solitary, pair, or troop (3-5)", 
-    "creature_subtype": "chaotic, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Хотя барегары являются уроженцами Бездны, которые часто служат миньонами могущественных демонов или повелителей демонов, на самом деле сами они не являются демонами. Некоторые учёные классифицируют их как «протодемонов» - чудовищ, подобных бебилитам или закарбам, которые, возможно, когда-нибудь смогут завершить свою сверхъестественную эволюцию до полной демонической славы, но ещё не достигли этой цели. Конечно, для жертв барегары эти дебаты второстепенны.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>В Бездне барегары образуют небольшие отряды, совсем как обезьяны Материального Плана. Эти отряды возглавляет сильнейший боец ​​или особь, помазанная могущественным демоном, которому служит отряд барегаров. Соперничество между войсками является частью сложной иерархии, которая почти непостижима для не-барегаров, но планарные учёные заметили, что все барегары получают трофеи за выдающиеся убийства, и что эти ужасные сувениры играют определённую роль в установлении запутанного социального положения лидеров отрядов и их последователей.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Даже при ходьбе на костяшках пальцев на огромных руках барегары возвышаются в высоту более 12 футов, если измерять их до верхушек рогов, а их плотные тела могут весить до 1500 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "168 (16d10+80)",
+  "reach": "10 футов",
+  "wisdom": "16",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/добро",
+  "name": "Барегара",
+  "base_attack": "+16",
+  "skills": "Акробатика +15, Блеф +14, Внимание +22, Выживание +19, Дипломатия +11, Запугивание +30, Знание (планы) +13, Знание (природа) +10, Лазание +27, Плавание +16, Проницательность +14, Скрытность +19",
+  "reflex": "+14",
+  "cmd": "39",
+  "cmb": "+25 (+29 к захвату)",
+  "will": "+10",
+  "url": "pfsrd://Bestiary 3/Monsters/Baregara",
+  "sr": "23",
+  "organization": "одиночка, пара или отряд (3-5)",
+  "creature_subtype": "хаотичный, злой, экстрапланарный"
 }

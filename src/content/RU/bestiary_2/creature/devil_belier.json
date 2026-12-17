@@ -1,80 +1,80 @@
 {
-    "dexterity": "23", 
-    "ac": "33, touch 15, flat-footed 27 (+6 Dex, +18 natural, -1 size)", 
-    "special_attacks": "blood drain (1d4 Con damage), constrict (1d6+7), possession, strangle", 
-    "intelligence": "25", 
-    "resist": "acid 10, cold 10", 
-    "melee": "bite +23 (4d8+7), 3 tongues +23 (2d6+7/19-20 plus grab)", 
-    "cr": "16", 
-    "xp": "76,800", 
-    "speed": "20 ft., fly 60 ft. (perfect)", 
-    "alignment": "LE", 
-    "size": "Large", 
-    "languages": "Celestial, Common, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "24", 
-    "constitution": "25", 
-    "space": "10 ft.", 
-    "treasure": "double", 
-    "init": "+10", 
-    "environment": "any (Hell)", 
-    "source": "Bestiary 2", 
-    "charisma": "24", 
-    "immune": "fire, poison", 
-    "fortitude": "+17", 
-    "spells": [
+  "dexterity": "23",
+  "ac": "34, касание 16, врасплох 28 (+6 Лвк, +18 естественная)",
+  "special_attacks": "кровопийца (1d4 урона Вын), сдавливание (1d6+7), одержимость, удушение",
+  "intelligence": "25",
+  "resist": "кислота 10, холод 10",
+  "melee": "укус +23 (4d8+7), 3 языка +23 (2d6+7/19-20 и захват)",
+  "cr": "16",
+  "xp": "76800",
+  "speed": "20 футов, полет 60 футов (безупречная маневренность)",
+  "alignment": "ПЗ",
+  "size": "Крупный (высокий)",
+  "languages": "небесный, всеобщий, драконий, дьявольский; телепатия 100 футов",
+  "strength": "24",
+  "constitution": "25",
+  "space": "10 футов",
+  "treasure": "удвоенные",
+  "init": "+10",
+  "environment": "любая (Преисподняя)",
+  "source": "Bestiary 2",
+  "charisma": "24",
+  "immune": "огонь, яд",
+  "fortitude": "+17",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 17; концентрация +24):</b></p>\n<ul>\n    <li>Неограниченно - кислотная стрела, высшее рассеивание магии, высшая телепортация (только сам заклинатель и 50 фунтов предметов), устойчивый образ (СЛ 22).</li>\n    <li>3/день - кислотный туман, пространственный якорь, подчинение гуманоида (СЛ 22), высшее тайновидение (СЛ 24), массовое внушение (СЛ 23).</li>\n    <li>1/день - святотатство (СЛ 24), требование (СЛ 25), колдовской сосуд (СЛ 22), планарный переход (СЛ 22), призыв (6 круг, 3 шипастый дьявола с шансом 45%), волна бессилия.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Защитная стойка, Боевые рефлексы, Разоружение++, Сбивание с ног++, Улучшенный критический удар (язык), Разоружение+, Улучшенная инициатива, Сбивание с ног+, Стальная воля",
+  "senses": "ночное зрение 60 футов, темновидение; Внимание +28",
+  "description": "У этого амфисбенского чудовища тело слизняка с пастью пиявки на одном конце и узлом из трёх человеческих голов на другом.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Devil/Belier/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 17th; concentration +24)<p class=\"stat-block-2\">At will-<i>acid arrow</i>, <i>greater dispel magic</i>, <i>greater teleport</i> (self plus 50 pounds of objects only), <i>persistent image</i> (DC 22)</p><p class=\"stat-block-2\">3/day-<i>acid fog</i>, <i>dimensional anchor</i>, <i>dominate person</i> (DC 22), <i>greater scrying</i> (DC 24), <i>mass suggestion</i> (DC 23)</p><p class=\"stat-block-2\">1/day-<i>blasphemy</i> (DC 24), <i>demand</i> (DC 25), <i>magic jar</i> (DC 22), <i>plane shift</i> (DC 22), summon (level 6, 3 barbed devils 45%), <i>waves of exhaustion</i></p>"
+          "body": "Когда дьявол-оклеветатель использует псевдозаклинание колдовской сосуд, он может точно определять тип и местоположение жизненных сил, что позволяет ему с легкостью выбирать жертв. Для использования колдовского сосуда не требуется сосуд. Если он использует колдовской сосуд на носителе, находясь на Материальном Плане, его собственное тело становится эфирным на время одержимости, а эффект колдовского сосуда длится до тех пор, пока не будет рассеян, дьявол его не отменит, его не вытеснят из тела хозяина или его или тело носителя не будет убито.",
+          "name": "Одержимость (Possession) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Devil/Belier/Special Abilities/Possession",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Expertise, Combat Reflexes, Greater Disarm, Greater Trip, Improved Critical (tongue), Improved Disarm, Improved Initiative, Improved Trip, Iron Will", 
-    "senses": "darkvision 60 ft., see in darkness; Perception +28", 
-    "description": "This amphisbaenic monstrosity has the body of a slug with a leech's mouth at one end and a knot of three human heads at the other.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Devil/Belier/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "When a belier devil uses its magic jar spell-like ability, it can identify and pinpoint life forces accurately, allowing it to select its victims with ease. It does not require a receptacle to use magic jar. If it uses magic jar on a host while on the Material Plane, its own body becomes ethereal for the duration of the possession and the magic jar effect lasts until the effect is dispelled, the devil ends the effect, it is forced out of its host body, or it or its host body is slain.", 
-                    "name": "Possession", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Devil/Belier/Special Abilities/Possession", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Masterful possessors and foul manipulators, belier devils are among the most feared masterminds of Hell. Known as bdellavritras to devilkind, these worm-like fiends avoid physical confrontation. Instead, they target influential individuals for possession, using them to manipulate events by proxy. If their schemes are uncovered, the devils retaliate with all the power at their host bodies' disposal.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A bdellavritra's voice can emanate from its worm-like maw, from any of its human-like mouths, or from all four at once, as it desires. Each mouth has its own distinct voice, often pleasing to the human ear. Bdellavritras typically reach lengths of 16 feet from worm-mouth to human heads, and weigh 3,000 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "212 (17d10+119)", 
-    "reach": "10 ft. (20 ft. with tongues)", 
-    "wisdom": "26", 
-    "creature_type": "Outsider", 
-    "dr": "10/good and silver", 
-    "name": "Devil, Belier", 
-    "base_attack": "+17", 
-    "skills": "Appraise +24, Bluff +27, Diplomacy +27, Fly +32, Intimidate +24, Knowledge (arcana, local, nobility, and planes) +27, Perception +28, Sense Motive +28, Spellcraft +24, Stealth +22", 
-    "reflex": "+11", 
-    "cmd": "41 (can't be tripped)", 
-    "cmb": "+25 (+29 grapple)", 
-    "will": "+20", 
-    "url": "pfsrd://Bestiary 2/Monsters/Devil/Belier", 
-    "sr": "28", 
-    "organization": "solitary", 
-    "creature_subtype": "devil, evil, extraplanar, lawful"
+      ]
+    },
+    {
+      "body": "<p>Мастера одержимости и грязные манипуляторы, дьяволы-оклеветатели - одни из самых страшных вдохновителей Преисподней. Эти червеобразные бестии, известные дьявольскому роду как бделлавритра, избегают физической конфронтации. Вместо этого они нацелены на обладание влиятельными личностями, используя их для манипулирования событиями по доверенности. Если их планы будут раскрыты, дьяволы нанесут ответный удар со всей силой, которой располагают тела носителей.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Голос бделлавритры может исходить из червеобразной пасти, из любого из человекоподобных ртов или из всех четырёх сразу, как он пожелает. Каждый рот имеет свой отчетливый голос, часто приятный для человеческого уха. Бделлавритры обычно достигают длины 16 футов от рта червя до головы человека и весят 3000 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "212 (17d10+119)",
+  "reach": "10 футов (20 футов языками)",
+  "wisdom": "26",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/добро и серебро",
+  "name": "Дьявол-оклеветатель",
+  "base_attack": "+17",
+  "skills": "Оценка +24, Блеф +27, Дипломатия +27, Полет +32, Запугивание +24, Знание (магия, краеведение, высший свет и планы) +27, Внимание +28, Проницательность +28, Колдовство +24, Скрытность +22",
+  "reflex": "+11",
+  "cmd": "41 (не может быть сбит с ног)",
+  "cmb": "+25 (+29 к захвату)",
+  "will": "+20",
+  "url": "pfsrd://Bestiary 2/Monsters/Devil/Belier",
+  "sr": "28",
+  "organization": "одиночка",
+  "creature_subtype": "дьявол, злой, экстрапланарный, принципиальный"
 }

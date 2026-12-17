@@ -1,66 +1,66 @@
 {
-    "dexterity": "15", 
-    "ac": "16, touch 13, flat-footed 13 (+2 Dex, +1 dodge, +3 natural)", 
-    "special_attacks": "rend (2 claws 1d4 +1)", 
-    "intelligence": "10", 
-    "racial_modifiers": "+2 Perception, +4 Stealth (+10 in forests and jungles)", 
-    "melee": "bite +5 (1d6+1), 2 claws +5 (1d4+1)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "40 ft., climb 20 ft.", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Kech", 
-    "strength": "13", 
-    "constitution": "12", 
-    "treasure": "standard (longbow with 20 arrows, other treasure)", 
-    "init": "+2", 
-    "environment": "warm forests", 
-    "source": "Bestiary 3", 
-    "charisma": "11", 
-    "fortitude": "+2", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 4th; concentration +4)<p class=\"stat-block-2\">Constant-<i>pass without trace</i></p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Mobility", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +10", 
-    "description": "This hairless simian's leathery skin has a camouflage pattern to it that shifts and changes as the creature moves.", 
-    "sections": [
-        {
-            "body": "<p>Not quite man nor ape, the kech is a hairless primate that dwells in the deepest jungles. There they live in sizable tribes, relying upon their uncanny coloration and skill with bows to hunt prey. The green-and-brown camouflage coloration of a kech's flesh shifts and adapts to all surroundings to aid in stealth, but works particularly well in forests or jungles. This, combined with its uncanny ability to move through any terrain and leave no trace of its passage, makes the kech a masterful ambush hunter. A kech is 6 feet tall and weighs 240 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>These creatures prefer to dwell in ruined jungle buildings, and when presented with an opportunity to seize a remote town, slaughter the citizens, and move in, the typical kech tribe does not hesitate. Keches are as cruel as they are stealthy, and most jungle villages do not realize that they are under attack by a band of keches until the battle is already decided, with more than half the village dead in their beds, never having had the chance to awake and sound an alarm. Once a village does rouse to mount a resistance, the keches often seek to subdue remaining victims rather than kill them. Those who are slaughtered are inevitably eaten within 24 hours as part of a tremendous victory feast. Prisoners are often kept in cages in close proximity to the feasting, for keches enjoy the sound of wailing as their victims watch their kin being consumed.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A kech tribe is typically led by a chieftain with 2&ndash;4 levels of ranger or fighter. Keches value magical support, particularly divine magic, for the jungle has no shortage of methods to wound, poison, or sicken those who dwell within. A kech cleric is as likely to worship an evil deity as it is one of the Four Horsemen or an evil elemental lord, but most kech priests are in fact druids. The combination of restorative magic and power over the natural world is often too seductive a path for a devout kech to ignore. Kech druids typically take apes as animal companions, and even tribes that lack druids generally have a few well-trained guard apes among them.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Cannibalism is seen as a particularly vile taboo by keches&mdash;this prohibition extends to the consumption of ape or monkey flesh, but notably does not extend to the flesh of humanoids.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "26 (4d10+4)", 
-    "wisdom": "12", 
-    "creature_type": "Monstrous Humanoid", 
-    "ranged": "longbow +6 (1d8/&times;3)", 
-    "name": "Kech", 
-    "base_attack": "+4", 
-    "skills": "Acrobatics +6 (+10 when jumping), Climb +16, Perception +10, Stealth +13 (+19 in forests and jungles)", 
-    "reflex": "+6", 
-    "cmd": "18", 
-    "cmb": "+5", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary 3/Monsters/Kech", 
-    "organization": "solitary, pair, or tribe (3-36 plus 2-6 dire apes)"
+  "dexterity": "15",
+  "ac": "16, касание 13, врасплох 13 (+2 Лвк, +3 естественная, +1 уклонение)",
+  "special_attacks": "раздирание (2 удара когтями 1d4+1)",
+  "intelligence": "10",
+  "racial_modifiers": "+2 к Вниманию, +4 к Скрытности (+10 в лесах и джунглях)",
+  "melee": "укус +5 (1d6+1), 2 удара когтями +5 (1d4+1)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "40 футов, лазание 20 футов",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "кеч",
+  "strength": "13",
+  "constitution": "12",
+  "treasure": "обычные (длинный лук с 20 стрелами, другие сокровища)",
+  "init": "+2",
+  "environment": "тёплые леса",
+  "source": "Bestiary 3",
+  "charisma": "11",
+  "fortitude": "+2",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 4; концентрация +4):</b></p>\n<ul>\n    <li>Постоянно - бесследный шаг.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Уворот, Подвижность",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +10",
+  "description": "Кожистая шкура этой безволосой обезьяны имеет камуфляжный рисунок, который смещается и меняется по мере движения существа.",
+  "sections": [
+    {
+      "body": "<p>Не совсем человек и не обезьяна, кеч - безволосый примат, обитающий в самых глубоких джунглях. Там они живут большими племенами, полагаясь на невероятную окраску и умение обращаться с луком для охоты. Зелёно-коричневая камуфляжная окраска тела кеча меняется и адаптируется к любому окружению, помогая ему оставаться незамеченным, но особенно хорошо работает в лесах или джунглях. Это, в сочетании с его невероятной способностью перемещаться по любой местности и не оставлять следов за собой, делает кеча искусным охотником из засады. Ростом кеч 6 футов и весит 240 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Эти существа предпочитают жить в разрушенных зданиях в джунглях, и когда им предоставляется возможность захватить отдалённый город, перебить горожан и переселиться, типичное племя кечей не колеблется. Кечи так же жестоки, как и скрытны, и большинство деревень в джунглях не осознают, что на них напала банда кечей, пока битва уже не решена, когда более половины деревни мертвы в своих постелях, так и не успев проснуться и забить тревогу. Как только деревня поднимает сопротивление, кечи часто стремятся подчинить оставшихся жертв, а не убить их. Те, кого убивают, неизбежно съедаются в течение 24 часов в рамках грандиозного пира победы. Заключённых часто держат в клетках в непосредственной близости от пиршества, потому что кечи наслаждаются звуками стенаний, когда жертвы наблюдают, как поедают их родственников.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Племя кечей обычно возглавляет вождь с 2-4 уровнями следопыта или воина. Кечи ценят магическую поддержку, особенно божественную магию, поскольку в джунглях нет недостатка в методах ранить, отравлять или вызывать болезни у тех, кто там обитает. Кеч-жрец с равной вероятностью будет поклоняться злому божеству, как и одному из Четырёх Всадников или злому повелителю стихии, но на самом деле большинство священников кечей - друиды. Сочетание восстанавливающей магии и власти над миром природы часто является слишком соблазнительным путём, чтобы набожный кеч мог его игнорировать. Кечи-друиды обычно берут обезьян в качестве верных зверей, и даже в племенах, в которых друидов нет, обычно есть среди них несколько хорошо обученных обезьян-охранников.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Кечи считают каннибализм особенно гнусным табу - этот запрет распространяется на употребление в пищу мяса приматов или обезьян, но, в частности, не распространяется на плоть гуманоидов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "26 (4d10+4)",
+  "wisdom": "12",
+  "creature_type": "Гуманоидное чудовище",
+  "ranged": "длинный лук +6 (1d8/x3)",
+  "name": "Кеч",
+  "base_attack": "+4",
+  "skills": "Акробатика +6 (+10 при прыжках), Лазание +16, Внимание +10, Скрытность +13 (+19 в лесах и джунглях)",
+  "reflex": "+6",
+  "cmd": "18",
+  "cmb": "+5",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 3/Monsters/Kech",
+  "organization": "одиночка, пара, или племя (3-36 и 2-6 свирепых примата)"
 }

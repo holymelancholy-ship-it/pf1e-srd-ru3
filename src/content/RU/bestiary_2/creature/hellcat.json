@@ -1,91 +1,91 @@
 {
-    "dexterity": "21", 
-    "ac": "21, touch 15, flat-footed 15 (+5 Dex, +1 dodge, +6 natural, -1 size)", 
-    "special_attacks": "pounce, rake (2 claws +13, 1d6+5/19-20)", 
-    "intelligence": "10", 
-    "racial_modifiers": "+4 Perception, +4 Stealth", 
-    "resist": "fire 10", 
-    "melee": "bite +13 (1d8+5), 2 claws +13 (1d6+5/19-20 plus grab)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "40 ft.", 
-    "alignment": "LE", 
-    "size": "Large", 
-    "languages": "Infernal (can't speak); telepathy 100 ft.", 
-    "strength": "21", 
-    "constitution": "19", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+9", 
-    "environment": "any land (Hell)", 
-    "source": "Bestiary 2", 
-    "charisma": "10", 
-    "fortitude": "+10", 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Dodge, Improved Initiative, Lightning Reflexes, Mobility", 
-    "senses": "darkvision 60 ft., scent; Perception +18", 
-    "description": "This eerie beast appears to be the animated skeleton of a huge fanged cat, its bones glowing with fire and seething with smoke.", 
-    "sections": [
+  "dexterity": "21",
+  "ac": "22, касание 16, врасплох 16 (+5 Лвк, +6 естественная, +1 уклонение)",
+  "special_attacks": "наскок, полосование (2 удара когтями +13, 1d6+5/19-20)",
+  "intelligence": "10",
+  "racial_modifiers": "+4 к Вниманию, +4 к Скрытность",
+  "resist": "огонь 10",
+  "melee": "укус +13 (1d8+5), 2 удара когтями +13 (1d6+5/19-20 и захват)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "40 футов",
+  "alignment": "ПЗ",
+  "size": "Крупный (длинный)",
+  "languages": "дьявольский (не может говорить); телепатия 100 футов",
+  "strength": "21",
+  "constitution": "19",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+9",
+  "environment": "любая земля (Преисподняя)",
+  "source": "Bestiary 2",
+  "charisma": "10",
+  "fortitude": "+10",
+  "type": "creature",
+  "feats": "Боевые рефлексы, Уворот, Улучшенная инициатива, Молниеносная реакция, Подвижность",
+  "senses": "ночное зрение 60 футов, нюх; Внимание +18",
+  "description": "Этот жуткий зверь выглядит как оживший скелет огромной клыкастой кошки, кости которой пылают огнём и исходят дымом.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Hellcat/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Hellcat/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "In bright light, a hellcat has natural invisibility. In normal light, a hellcat has partial concealment (20% miss chance). In dim light, it has no concealment. In darkness, a hellcat's flickering glow limits it to partial concealment, unless the darkness is magical in nature.", 
-                    "name": "Invisible in Light", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Hellcat/Special Abilities/Invisible in Light", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The hellcat is a devious predator native to the fiery pits of Hell. While the hellcat is not a devil itself, it often acts as a guardian or mount for devils. Some might assume that hellcats serve devils as pets, but since hellcats are as intelligent as humans, they take offense to the idea that they might be anyone's pet.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>On its own, a hellcat prefers to spend its time hunting and stalking prey. While the hellcat, as an outsider, need not eat to survive, it does enjoy eating for pleasure, often leaving significant portions of its kills behind for others to find. A hellcat that enters into an alliance with a devil is often used as a sort of hunter as a result. Human mortals can use spells like <i>planar ally</i> or <i>planar binding</i> to conjure hellcats for similar purposes. Those who do so are well advised to treat the hellcat with respect, for should any master prove too haughty with his hellcat or treat it as a dumb animal, the hellcat nurtures a lasting grudge. In such instances, the hellcat goes to great lengths to plan and coordinate revenge on the spellcaster, hoping to satisfy its own pride and to provide a lesson and example to all those who would deal with their kind.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though incapable of speech themselves, hellcats understand the Infernal tongue of their home plane, and can communicate by telepathy with any creature capable of speech. Hellcats are quick to retreat if they are clearly overmatched or up against foes they cannot reach, but they never forget prey that escapes them, and will often track potential victims and try to lead allies (including other hellcats) to them in order to make coordinated attacks or ambushes.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The hellcat is only clearly visible in dim light, at these times appearing as a skeletal dire tiger with hellish flames burning and flickering along the surface of its bones. Despite this eerie appearance, the hellcat is neither undead nor an elemental creature. The &ldquo;fires&rdquo; are actually its blood coursing through transparent flesh. In bright light, the hellcat's entire body fades away into obscurity, while in darkness its glowing blood is muted. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Hellcats are as large as tigers, measuring 9 feet long and weighing 900 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "при ярком свете адский кот обладает естественной невидимостью. При обычном освещении адский кот находится в плохой видимости (шанс промаха 20%). В тусклом свете у него нет плохой видимости. В темноте мерцающее свечение адского кота ограничивает его до плохой видимости, если только темнота не является магической по своей природе.",
+          "name": "Невидимость на свету (Invisible in Light) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Hellcat/Special Abilities/Invisible in Light",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "85 (9d10+36)", 
-    "reach": "5 ft.", 
-    "wisdom": "14", 
-    "defensive_abilities": "invisible in light", 
-    "creature_type": "Outsider", 
-    "dr": "5/good", 
-    "name": "Hellcat", 
-    "base_attack": "+9", 
-    "skills": "Acrobatics +17 (+21 jump), Climb +17, Perception +18, Stealth +17, Survival +14, Swim +17", 
-    "reflex": "+13", 
-    "cmd": "31 (35 vs. trip)", 
-    "cmb": "+15 (+19 grapple)", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary 2/Monsters/Hellcat", 
-    "sr": "18", 
-    "organization": "solitary, pair, or pack (3-8)", 
-    "creature_subtype": "evil, extraplanar, lawful"
+      ]
+    },
+    {
+      "body": "<p>Адский кот - коварный хищник, обитающий в огненных безднах Ада. Хотя адский кот сам по себе не дьявол, он часто выступает в роли защитника или ездового животного для дьяволов. Некоторые могут подумать, что адские коты служат дьяволам в качестве домашних животных, но поскольку адские коты так же умны, как и люди, они обижаются на мысль, что могут быть чьим-то домашним животным.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Предоставленный сам себе адский кот предпочитает проводить время, охотясь и выслеживая добычу. Хотя адскому коту, как потустороннему существу, не нужно есть, чтобы выжить, он любит есть для удовольствия, часто оставляя значительную часть своих убитых, чтобы другие могли их найти. Адский кот, вступающий в союз с дьяволом, в результате часто используется как своего рода охотник. Смертные люди могут использовать заклинания, такие как потусторонний союзник или потусторонний слуга, чтобы вызвать адских котов для аналогичных целей. Тем, кто так поступает, рекомендуется относиться к адскому коту с уважением, поскольку, если какой-либо хозяин окажется слишком высокомерным со своим адским котом или будет относиться к нему как к тупому животному, этот адский кот будет питать постоянную обиду. В таких случаях адский кот идёт на всё, чтобы спланировать и скоординировать месть заклинателю, надеясь удовлетворить свою гордость и преподать урок и пример всем тем, кто будет иметь дело с их видом.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя адские коты сами не способны к речи, они понимают дьявольский язык своего домашнего плана и могут телепатически общаться с любым существом, способным говорить. Адские коты быстро отступают, если их явно превосходят или сражаются с врагами, которых они не могут достать, но они никогда не забывают добычу, которая убегает от них, и часто выслеживают потенциальных жертв и пытаются привести к ним союзников (включая других адских котов), чтобы скоординировать нападения или засады.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Адский кот отчетливо виден только в тусклом свете, в это время он выглядит как ужасный скелет тигра с адским пламенем, горящим и мерцающим на поверхности его костей. Несмотря на этот жуткий вид, адский кот не является ни нежитью, ни элементальным существом. «Огни» - это на самом деле его кровь, текущая сквозь прозрачную плоть. При ярком свете всё тело адского кота исчезает, а в темноте его светящаяся кровь приглушается.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Адские коты размером с тигра, их длина составляет 9 футов, а вес - 900 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "85 (9d10+36)",
+  "reach": "5 футов",
+  "wisdom": "14",
+  "defensive_abilities": "невидимость на свету",
+  "creature_type": "Потустороннее существо",
+  "dr": "5/добро",
+  "name": "Адский кот",
+  "base_attack": "+9",
+  "skills": "Акробатика +17 (+21 при прыжках), Лазание +17, Внимание +18, Скрытность +17, Выживание +14, Плавание +17",
+  "reflex": "+13",
+  "cmd": "31 (35 против сбивания с ног)",
+  "cmb": "+15 (+19 к захвату)",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 2/Monsters/Hellcat",
+  "sr": "18",
+  "organization": "одиночка, пара или стая (3-8)",
+  "creature_subtype": "злой, экстрапланарный, принципиальный"
 }

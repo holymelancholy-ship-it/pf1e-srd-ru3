@@ -1,350 +1,632 @@
 ﻿---
-import { getCollection } from 'astro:content';
+import fs from 'node:fs/promises';
+import path from 'node:path';
 import Layout from '@layouts/Layout.astro';
-import AppLink from '@components/AppLink.astro';
-import {
-  detectClassOrCreatureBucket,
-  getBucketSlug,
-  parseEntryPath,
-  type BucketKey,
-} from '../lib/entryBuckets.ts';
 
-type AuditCategory =
-  | BucketKey
-  | 'spell'
-  | 'feat'
-  | 'affliction'
-  | 'animal_companion'
-  | 'trait'
-  | 'racial_trait'
-  | 'skill';
+const CONTENT_ROOT = path.resolve(process.cwd(), 'src', 'content');
+const ENG_ROOT = path.resolve(CONTENT_ROOT, 'ENG');
+const RU_ROOT = path.resolve(CONTENT_ROOT, 'RU');
 
-const CATEGORIES: { key: AuditCategory; label: string }[] = [
-  { key: 'class', label: 'Классы' },
-  { key: 'prestige', label: 'Престиж-классы' },
-  { key: 'spell', label: 'Заклинания' },
-  { key: 'feat', label: 'Черты' },
-  { key: 'affliction', label: 'Недуги' },
-  { key: 'animal_companion', label: 'Верные звери' },
-  { key: 'trait', label: 'Штрихи' },
-  { key: 'racial_trait', label: 'Особенности народов' },
-  { key: 'skill', label: 'Навыки' },
-  { key: 'creature', label: 'Существа' },
-  { key: 'npc', label: 'Персонажи ведущего' },
-];
-
-type FileStatus = 'translated' | 'untranslated' | 'missing_ru' | 'missing_eng';
-
-interface AuditRow {
-  book: string;
-  category: AuditCategory;
-  categoryLabel: string;
-  slug: string;
-  title: string;
-  status: FileStatus;
-  link: string;
-}
-
-const getComparableSignature = (data: Record<string, any>) => {
-  const {
-    translator,
-    translator_ru,
-    engName,
-    companion_category,
-    trait_type,
-    trait_parent_type,
-    is_base,
-    attribute_ru,
-    ...rest
-  } = data;
-  return JSON.stringify(rest);
+const CAT_LABELS: Record<string, string> = {
+  class: 'Классы',
+  prestige: 'Престиж-классы',
+  npc: 'Персонажи ведущего',
+  spell: 'Заклинания',
+  feat: 'Черты',
+  affliction: 'Недуги',
+  animal_companion: 'Верные звери',
+  trait: 'Штрихи',
+  racial_trait: 'Особенности народов',
+  skill: 'Навыки',
+  class_archetype: 'Архетипы',
+  creature: 'Существа',
+  drawback: 'Недостатки',
+  haunt: 'Видения',
+  item: 'Предметы',
+  mythic_spell: 'Мифические заклинания',
+  race: 'Народы',
+  rules: 'Правила',
+  settlement: 'Поселения',
+  trap: 'Ловушки',
+  vehicle: 'Транспорт',
 };
 
-const grouped = new Map<AuditCategory, any[]>();
-for (const cat of CATEGORIES) grouped.set(cat.key, []);
+const SKIP_KEYS = new Set([
+  'type',
+  'url',
+  'source',
+  'subtype',
+  'companion_category',
+  'alias',
+  'engName',
+  'eng_name',
+  'translator',
+  'translator_ru',
+  'helpers',
+  'cr',
+  'mr',
+  'strength',
+  'dexterity',
+  'constitution',
+  'intelligence',
+  'wisdom',
+  'charisma',
+  'base_attack',
+  'cmb',
+  'cmd',
+  'init',
+  'fortitude',
+  'reflex',
+  'will',
+  'xp',
+]);
 
-for (const entry of [...(await getCollection('class')), ...(await getCollection('creature'))]) {
-  const bucket = detectClassOrCreatureBucket(entry);
-  if (bucket) grouped.get(bucket)!.push(entry);
-}
+const IGNORED_WORDS = new Set([
+  'd', 'x', 'ft', 'lb', 'lbs', 'gp', 'sp', 'cp', 'pp', 'dc', 'cl', 'hd', 'hp', 'ac',
+]);
 
-for (const directKey of [
-  'spell',
-  'feat',
-  'affliction',
-  'animal_companion',
-  'trait',
-  'racial_trait',
-  'skill',
-] as const) {
-  grouped.set(directKey, await getCollection(directKey));
-}
-const rows: AuditRow[] = [];
+const ROMAN_NUMERALS = new Set([
+  'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X',
+  'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX',
+]);
 
-for (const cat of CATEGORIES) {
-  const entries = grouped.get(cat.key) || [];
-  const ruMap = new Map<string, any>();
-  const engMap = new Map<string, any>();
+const CYRILLIC_RE = /[А-Яа-яЁё]/;
+const LATIN_WORD_RE = /[A-Za-z]+/g;
+const TAG_RE = /<[\s\S]*?>/g;
+const DICE_RE = /\b\d+d\d+\b/gi;
 
-  for (const entry of entries) {
-    const parsed = parseEntryPath(entry.id);
-    const lang = parsed.lang.toUpperCase();
-    if (!lang || !parsed.book || parsed.tail.length === 0) continue;
-
-    const slug =
-      cat.key === 'class' ||
-      cat.key === 'prestige' ||
-      cat.key === 'creature' ||
-      cat.key === 'npc'
-        ? getBucketSlug(entry, cat.key)
-        : cat.key === 'animal_companion'
-          ? parsed.tail[parsed.tail.length - 1]
-          : parsed.tail.join('/');
-
-    const matchKey = `${parsed.book.toLowerCase()}/${slug.toLowerCase()}`;
-    if (lang === 'RU' && !ruMap.has(matchKey)) ruMap.set(matchKey, { entry, slug, book: parsed.book });
-    if (lang === 'ENG' && !engMap.has(matchKey)) engMap.set(matchKey, { entry, slug, book: parsed.book });
+function toSafeFsPath(absPath: string): string {
+  if (process.platform === 'win32' && !absPath.startsWith('\\\\?\\')) {
+    return `\\\\?\\${absPath}`;
   }
+  return absPath;
+}
 
-  const allKeys = new Set([...ruMap.keys(), ...engMap.keys()]);
+function getLatinWords(raw: string): string[] {
+  const plain = raw
+    .replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, ' ')
+    .replace(TAG_RE, ' ')
+    .replace(/&[a-z0-9#]+;/gi, ' ')
+    .replace(DICE_RE, ' ');
+  const matches = plain.match(LATIN_WORD_RE) || [];
+  return matches.filter(
+    (w) => !IGNORED_WORDS.has(w.toLowerCase()) && !ROMAN_NUMERALS.has(w)
+  );
+}
 
-  for (const matchKey of allKeys) {
-    const ruItem = ruMap.get(matchKey);
-    const engItem = engMap.get(matchKey);
-    const sample = ruItem || engItem;
+function inspectJson(node: unknown): { hasCyrillic: boolean; latinFields: string[] } {
+  let hasCyrillic = false;
+  const latinFields: string[] = [];
 
-    let status: FileStatus = 'translated';
-    let title = '';
-    let link = `/RU/${sample.book}/${cat.key}/${sample.slug}`;
-
-    if (ruItem && !engItem) {
-      status = 'missing_eng';
-      title = ruItem.entry.data.name_ru || ruItem.entry.data.name || sample.slug;
-    } else if (!ruItem && engItem) {
-      status = 'missing_ru';
-      title = engItem.entry.data.name || sample.slug;
-      link = `/ENG/${sample.book}/${cat.key}/${sample.slug}`;
-    } else if (ruItem && engItem) {
-      title =
-        ruItem.entry.data.name_ru ||
-        ruItem.entry.data.name ||
-        engItem.entry.data.name ||
-        sample.slug;
-      const ruSig = getComparableSignature(ruItem.entry.data);
-      const engSig = getComparableSignature(engItem.entry.data);
-      status = ruSig === engSig ? 'untranslated' : 'translated';
+  const walk = (cur: unknown, fieldPath: string) => {
+    if (typeof cur === 'string') {
+      if (CYRILLIC_RE.test(cur)) hasCyrillic = true;
+      if (getLatinWords(cur).length > 0 && latinFields.length < 8) {
+        latinFields.push(fieldPath.replace(/\[\d+\]/g, '[]'));
+      }
+      return;
     }
+    if (Array.isArray(cur)) {
+      cur.forEach((item, idx) => walk(item, `${fieldPath}[${idx}]`));
+      return;
+    }
+    if (cur && typeof cur === 'object') {
+      for (const [k, v] of Object.entries(cur as Record<string, unknown>)) {
+        if (SKIP_KEYS.has(k)) continue;
+        walk(v, fieldPath ? `${fieldPath}.${k}` : k);
+      }
+    }
+  };
 
-    rows.push({
-      book: sample.book,
-      category: cat.key,
-      categoryLabel: cat.label,
-      slug: sample.slug,
-      title,
-      status,
-      link,
+  walk(node, '');
+  return { hasCyrillic, latinFields: Array.from(new Set(latinFields)) };
+}
+
+async function collectJsonFiles(rootDir: string): Promise<string[]> {
+  const out: string[] = [];
+  async function walk(dir: string) {
+    let entries;
+    try {
+      entries = await fs.readdir(toSafeFsPath(dir), { withFileTypes: true });
+    } catch {
+      return;
+    }
+    for (const entry of entries) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        await walk(full);
+      } else if (entry.isFile() && entry.name.endsWith('.json')) {
+        out.push(path.relative(rootDir, full).replace(/\\/g, '/'));
+      }
+    }
+  }
+  await walk(rootDir);
+  return out;
+}
+
+type GroupRow = {
+  book: string;
+  category: string;
+  total: number;
+  full: number;
+  partial: number;
+  none: number;
+};
+
+type BookRow = {
+  book: string;
+  total: number;
+  full: number;
+  partial: number;
+  none: number;
+};
+
+type PartialItem = {
+  rel: string;
+  book: string;
+  category: string;
+  title: string;
+  fields: string[];
+};
+
+const [engFiles, ruFiles] = await Promise.all([
+  collectJsonFiles(ENG_ROOT),
+  collectJsonFiles(RU_ROOT),
+]);
+const allFiles = Array.from(new Set([...engFiles, ...ruFiles])).sort();
+
+const groups = new Map<string, GroupRow>();
+const booksMap = new Map<string, BookRow>();
+const categoriesSet = new Set<string>();
+const partialList: PartialItem[] = [];
+
+for (const rel of allFiles) {
+  const parts = rel.split('/');
+  if (parts.length < 3) continue;
+  const [book, category] = parts;
+  const groupKey = `${book}::${category}`;
+  categoriesSet.add(category);
+
+  if (!groups.has(groupKey)) {
+    groups.set(groupKey, { book, category, total: 0, full: 0, partial: 0, none: 0 });
+  }
+  if (!booksMap.has(book)) {
+    booksMap.set(book, { book, total: 0, full: 0, partial: 0, none: 0 });
+  }
+  const row = groups.get(groupKey)!;
+  const bRow = booksMap.get(book)!;
+  row.total += 1;
+  bRow.total += 1;
+
+  const ruAbs = path.resolve(RU_ROOT, rel);
+  let parsed: Record<string, any> | null = null;
+  try {
+    const raw = await fs.readFile(toSafeFsPath(ruAbs), 'utf-8');
+    parsed = JSON.parse(raw);
+  } catch {
+    parsed = null;
+  }
+
+  if (!parsed) {
+    row.none += 1;
+    bRow.none += 1;
+    continue;
+  }
+
+  const { hasCyrillic, latinFields } = inspectJson(parsed);
+  if (!hasCyrillic) {
+    row.none += 1;
+    bRow.none += 1;
+  } else if (latinFields.length > 0) {
+    row.partial += 1;
+    bRow.partial += 1;
+    partialList.push({
+      rel,
+      book,
+      category,
+      title: String(parsed?.name || path.basename(rel, '.json')),
+      fields: latinFields,
     });
+  } else {
+    row.full += 1;
+    bRow.full += 1;
   }
 }
 
-const STATUS_ORDER: Record<FileStatus, number> = {
-  untranslated: 1,
-  missing_ru: 2,
-  missing_eng: 3,
-  translated: 4,
-};
-
-rows.sort((a, b) => {
-  if (STATUS_ORDER[a.status] !== STATUS_ORDER[b.status]) {
-    return STATUS_ORDER[a.status] - STATUS_ORDER[b.status];
-  }
-  return a.book.localeCompare(b.book) || a.title.localeCompare(b.title, 'ru');
-});
-
-const stats = {
-  total: rows.length,
-  translated: rows.filter((r) => r.status === 'translated').length,
-  untranslated: rows.filter((r) => r.status === 'untranslated').length,
-  missing_ru: rows.filter((r) => r.status === 'missing_ru').length,
-  missing_eng: rows.filter((r) => r.status === 'missing_eng').length,
-};
-
-const categoryCounts = Object.fromEntries(
-  CATEGORIES.map((c) => [c.key, rows.filter((r) => r.category === c.key).length])
+const rows = Array.from(groups.values()).sort(
+  (a, b) => a.book.localeCompare(b.book) || a.category.localeCompare(b.category)
 );
 
-const uniqueBooks = Array.from(new Set(rows.map((r) => r.book))).sort();
+const bookRows = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(b.book));
+const categoryList = Array.from(categoriesSet).sort((a, b) =>
+  (CAT_LABELS[a] || a).localeCompare(CAT_LABELS[b] || b, 'ru')
+);
+
+const totals = bookRows.reduce(
+  (acc, r) => ({
+    total: acc.total + r.total,
+    full: acc.full + r.full,
+    partial: acc.partial + r.partial,
+    none: acc.none + r.none,
+  }),
+  { total: 0, full: 0, partial: 0, none: 0 }
+);
+
+const pct = (n: number, d: number) => (d > 0 ? ((n / d) * 100).toFixed(1) : '0.0');
+const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
 ---
-<Layout title="Статус переводов">
+<Layout title="Статус перевода">
   <div class="card">
-    <h1 style="margin: 0 0 0.75rem;">Контроль переводов и синхронизации (RU / ENG)</h1>
+    <h1>Статус перевода</h1>
 
-    <div class="summary-grid">
-      <div class="stat-box stat-ok">
-        <span class="stat-num">{stats.translated}</span>
-        <span class="stat-label">Переведено</span>
+    <div class="st-summary">
+      <div class="st-box">
+        <div class="st-num">{totals.total}</div>
+        <div class="st-lbl">Всего файлов</div>
       </div>
-      <div class="stat-box stat-warn">
-        <span class="stat-num">{stats.untranslated}</span>
-        <span class="stat-label">Не переведено (идентичен ENG)</span>
+      <div class="st-box st-full">
+        <div class="st-num">{totals.full} ({pct(totals.full, totals.total)}%)</div>
+        <div class="st-lbl">Полностью</div>
       </div>
-      <div class="stat-box stat-err">
-        <span class="stat-num">{stats.missing_ru}</span>
-        <span class="stat-label">Отсутствует русский</span>
+      <div class="st-box st-partial">
+        <div class="st-num">{totals.partial} ({pct(totals.partial, totals.total)}%)</div>
+        <div class="st-lbl">Частично</div>
       </div>
-      <div class="stat-box stat-info">
-        <span class="stat-num">{stats.missing_eng}</span>
-        <span class="stat-label">Отсутствует английский</span>
+      <div class="st-box st-none">
+        <div class="st-num">{totals.none} ({pct(totals.none, totals.total)}%)</div>
+        <div class="st-lbl">Не переведено</div>
       </div>
     </div>
 
-    <div class="filters-row">
-      <input type="search" id="audit-search" placeholder="Поиск по названию..." />
-
-      <select id="audit-status">
-        <option value="all_issues" selected>Все проблемы (кроме переведённых)</option>
-        <option value="">Все статусы ({stats.total})</option>
-        <option value="untranslated">Не переведено ({stats.untranslated})</option>
-        <option value="missing_ru">Отсутствует русский ({stats.missing_ru})</option>
-        <option value="missing_eng">Отсутствует английский ({stats.missing_eng})</option>
-        <option value="translated">Переведено ({stats.translated})</option>
-      </select>
-
-      <select id="audit-category">
-        <option value="">Все категории</option>
-        {CATEGORIES.map((c) => (
-          <option value={c.key}>{c.label} ({categoryCounts[c.key] || 0})</option>
+    <div class="st-controls">
+      <label for="book-filter">Книга:</label>
+      <select id="book-filter">
+        <option value="">Все книги ({bookRows.length})</option>
+        {bookRows.map((b) => (
+          <option value={b.book}>
+            {b.book.replace(/_/g, ' ')} — {pct(b.full, b.total)}% полностью, {pct(b.partial, b.total)}% частично ({b.total})
+          </option>
         ))}
       </select>
 
-      <select id="audit-book">
-        <option value="">Все книги ({uniqueBooks.length})</option>
-        {uniqueBooks.map((b) => (
-          <option value={b}>{b.replace(/_/g, ' ')}</option>
+      <label for="category-filter">Раздел:</label>
+      <select id="category-filter">
+        <option value="">Все разделы ({categoryList.length})</option>
+        {categoryList.map((cat) => (
+          <option value={cat}>{CAT_LABELS[cat] || cat}</option>
         ))}
       </select>
+
+      <button type="button" id="book-reset" class="st-reset" hidden>Сбросить</button>
     </div>
-  </div>
 
-  <div class="card" style="padding: 0;">
-    <table style="margin: 0;">
+    <h2 class="st-sub">Прогресс по книгам</h2>
+    <div class="book-grid" id="book-grid">
+      {bookRows.map((b) => {
+        const fullW = b.total ? (b.full / b.total) * 100 : 0;
+        const partW = b.total ? (b.partial / b.total) * 100 : 0;
+        return (
+          <button type="button" class="book-card" data-book={b.book}>
+            <div class="book-head">
+              <span class="book-name">{b.book.replace(/_/g, ' ')}</span>
+              <span class="book-pct">{pct(b.full + b.partial, b.total)}%</span>
+            </div>
+            <div class="st-bar" title={`Полностью: ${b.full}, Частично: ${b.partial}, Не переведено: ${b.none}`}>
+              <span class="seg-full" style={`width:${fullW}%`} />
+              <span class="seg-partial" style={`width:${partW}%`} />
+            </div>
+            <div class="book-meta">
+              <span class="c-full">Полн.: {b.full}</span>
+              <span class="c-partial">Част.: {b.partial}</span>
+              <span class="c-none">Нет: {b.none}</span>
+              <span>Всего: {b.total}</span>
+            </div>
+          </button>
+        );
+      })}
+    </div>
+
+    <h2 class="st-sub">По разделам</h2>
+    <table id="sections-table">
       <thead>
         <tr>
-          <th>Статус</th>
-          <th>Название</th>
-          <th>Категория</th>
           <th>Книга</th>
+          <th>Раздел</th>
+          <th>Всего</th>
+          <th>Полностью</th>
+          <th>Частично</th>
+          <th>Не переведено</th>
+          <th>Прогресс</th>
         </tr>
       </thead>
-      <tbody id="audit-tbody">
-        {rows.map((row) => (
-          <tr
-            data-status={row.status}
-            data-category={row.category}
-            data-book={row.book}
-            data-search={`${row.title} ${row.slug}`.toLowerCase()}
-          >
-            <td>
-              {row.status === 'translated' && <span class="badge st-ok">Переведено</span>}
-              {row.status === 'untranslated' && <span class="badge st-warn">Не переведено</span>}
-              {row.status === 'missing_ru' && <span class="badge st-err">Отсутствует русский</span>}
-              {row.status === 'missing_eng' && <span class="badge st-info">Отсутствует английский</span>}
-            </td>
-            <td>
-              <AppLink href={row.link} style="font-weight: 600; color: var(--accent);">
-                {row.title}
-              </AppLink>
-              <div style="font-size: 0.8rem; color: var(--muted);">{row.slug}</div>
-            </td>
-            <td>{row.categoryLabel}</td>
-            <td>{row.book.replace(/_/g, ' ')}</td>
-          </tr>
-        ))}
+      <tbody>
+        {rows.map((r) => {
+          const fullW = r.total ? (r.full / r.total) * 100 : 0;
+          const partW = r.total ? (r.partial / r.total) * 100 : 0;
+          return (
+            <tr data-book={r.book} data-category={r.category}>
+              <td>{r.book.replace(/_/g, ' ')}</td>
+              <td>{CAT_LABELS[r.category] || r.category}</td>
+              <td>{r.total}</td>
+              <td class="c-full">{r.full}</td>
+              <td class="c-partial">{r.partial}</td>
+              <td class="c-none">{r.none}</td>
+              <td class="bar-cell">
+                <div class="st-bar" title={`Полностью: ${r.full}, Частично: ${r.partial}, Не переведено: ${r.none}`}>
+                  <span class="seg-full" style={`width:${fullW}%`} />
+                  <span class="seg-partial" style={`width:${partW}%`} />
+                </div>
+              </td>
+            </tr>
+          );
+        })}
       </tbody>
     </table>
-  </div>
 
+    <details class="st-details" id="partial-details">
+      <summary id="partial-summary">Частично переведённые файлы ({partialList.length})</summary>
+      <div class="st-filter-row">
+        <input
+          type="search"
+          id="partial-search"
+          placeholder="Фильтр по разделу, имени или полю..."
+        />
+      </div>
+      <table id="partial-table">
+        <thead>
+          <tr>
+            <th>Файл</th>
+            <th>Название</th>
+            <th>Поля с латиницей</th>
+            <th>Правка</th>
+          </tr>
+        </thead>
+        <tbody>
+          {partialList.map((item) => (
+            <tr
+              data-book={item.book}
+              data-category={item.category}
+              data-q={`${item.rel} ${item.title} ${item.fields.join(' ')}`.toLowerCase()}
+            >
+              <td class="mono">{item.rel}</td>
+              <td>{item.title}</td>
+              <td class="mono">{item.fields.join(', ')}</td>
+              <td>
+                <a
+                  class="ed-go"
+                  href={`${basePrefix}/editor?path=${encodeURIComponent(`RU/${item.rel}`)}`}
+                >
+                  Редактировать JSON
+                </a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </details>
+  </div>
   <style>
-    .summary-grid {
+    .st-summary {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
       gap: 0.75rem;
-      margin-bottom: 1.25rem;
+      margin: 1rem 0 1.25rem;
     }
-    .stat-box {
-      padding: 0.85rem 1rem;
-      border-radius: 6px;
+    .st-box {
       border: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
+      border-radius: 6px;
+      padding: 0.75rem 1rem;
+      background: #faf7f2;
     }
-    .stat-num { font-size: 1.6rem; font-weight: 700; line-height: 1.2; }
-    .stat-label { font-size: 0.85rem; margin-top: 0.2rem; }
-    .stat-ok { background: #e9f3e8; border-color: #c5dec5; color: #1c5c1c; }
-    .stat-warn { background: #fdf6e7; border-color: #ebd6a7; color: #8a5a00; }
-    .stat-err { background: #f8e8e8; border-color: #e3bcbc; color: #8a1c1c; }
-    .stat-info { background: #e8eef3; border-color: #c2d1de; color: #1c497a; }
-    .filters-row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
-    .filters-row input,
-    .filters-row select {
-      padding: 0.5rem 0.75rem;
-      font-size: 0.9rem;
+    .st-full { border-left: 4px solid #2e7d32; }
+    .st-partial { border-left: 4px solid #c97a16; }
+    .st-none { border-left: 4px solid #9e9589; }
+    .st-num { font-size: 1.2rem; font-weight: 700; color: var(--text); }
+    .st-lbl { font-size: 0.84rem; color: var(--muted); margin-top: 0.15rem; }
+    .st-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      margin: 0.75rem 0 1rem;
+      padding: 0.65rem 0.85rem;
+      background: #faf7f2;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    .st-controls label { font-weight: 700; font-size: 0.92rem; }
+    .st-controls select {
+      flex: 1;
+      min-width: 210px;
+      max-width: 440px;
+      padding: 0.42rem 0.65rem;
       border: 1px solid var(--border);
       border-radius: 4px;
       background: #fff;
+      color: var(--text);
+      font-size: 0.9rem;
     }
-    .filters-row input { flex: 1; min-width: 200px; }
-    .badge {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 0.2rem 0.55rem;
+    .st-reset {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--accent);
       border-radius: 4px;
+      padding: 0.38rem 0.75rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .st-sub {
+      font-size: 1.05rem;
+      color: var(--accent);
+      margin: 1.1rem 0 0.6rem;
+    }
+    .book-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 0.65rem;
+      margin-bottom: 1.25rem;
+    }
+    .book-card {
+      text-align: left;
+      background: #faf7f2;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.65rem 0.8rem;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      color: var(--text);
+      font-family: inherit;
+    }
+    .book-card:hover { background: #f2ece1; }
+    .book-card.active {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(122, 28, 28, 0.2);
+      background: #fff;
+    }
+    .book-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+    }
+    .book-name { font-weight: 700; font-size: 0.9rem; text-transform: capitalize; }
+    .book-pct { font-size: 0.84rem; font-weight: 700; color: var(--accent); }
+    .book-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    .c-full { color: #2e7d32; font-weight: 600; }
+    .c-partial { color: #a8620a; font-weight: 600; }
+    .c-none { color: var(--muted); }
+    .bar-cell { min-width: 120px; }
+    .st-bar {
+      display: flex;
+      width: 100%;
+      height: 10px;
+      background: #e6dfd3;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .seg-full { background: #2e7d32; display: block; }
+    .seg-partial { background: #e09a2b; display: block; }
+    .st-details { margin-top: 1.5rem; }
+    .st-details summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--accent);
+      padding: 0.4rem 0;
+    }
+    .st-filter-row { margin: 0.65rem 0; }
+    .st-filter-row input {
+      width: 100%;
+      max-width: 420px;
+      padding: 0.45rem 0.7rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+    .mono { font-family: monospace; font-size: 0.82rem; overflow-wrap: anywhere; }
+    .ed-go {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
       white-space: nowrap;
     }
-    .st-ok { background: #e9f3e8; color: #1c5c1c; }
-    .st-warn { background: #fdf6e7; color: #8a5a00; }
-    .st-err { background: #f8e8e8; color: #8a1c1c; }
-    .st-info { background: #e8eef3; color: #1c497a; }
+    .ed-go:hover { text-decoration: underline; }
   </style>
 
-  <script>
-    const searchInput = document.getElementById('audit-search') as HTMLInputElement;
-    const statusSelect = document.getElementById('audit-status') as HTMLSelectElement;
-    const catSelect = document.getElementById('audit-category') as HTMLSelectElement;
-    const bookSelect = document.getElementById('audit-book') as HTMLSelectElement;
-    const rows = document.querySelectorAll('#audit-tbody tr');
+  <script is:inline>
+    const bookSelect = document.getElementById('book-filter');
+    const categorySelect = document.getElementById('category-filter');
+    const resetBtn = document.getElementById('book-reset');
+    const bookCards = document.querySelectorAll('#book-grid .book-card');
+    const sectionRows = document.querySelectorAll('#sections-table tbody tr');
+    const filterInput = document.getElementById('partial-search');
+    const partialRows = document.querySelectorAll('#partial-table tbody tr');
+    const partialSummary = document.getElementById('partial-summary');
+    const partialDetails = document.getElementById('partial-details');
 
-    function applyFilters() {
-      const q = (searchInput?.value || '').trim().toLowerCase();
-      const st = statusSelect?.value || '';
-      const cat = catSelect?.value || '';
-      const book = bookSelect?.value || '';
-
-      rows.forEach((row) => {
-        const rStatus = row.getAttribute('data-status') || '';
-        const rCat = row.getAttribute('data-category') || '';
-        const rBook = row.getAttribute('data-book') || '';
-        const rText = row.getAttribute('data-search') || '';
-
-        const matchQuery = !q || rText.includes(q);
-        const matchCat = !cat || rCat === cat;
-        const matchBook = !book || rBook === book;
-        const matchStatus =
-          !st ||
-          (st === 'all_issues' && rStatus !== 'translated') ||
-          rStatus === st;
-
-        (row as HTMLElement).style.display =
-          matchQuery && matchCat && matchBook && matchStatus ? '' : 'none';
-      });
+    function syncUrl(book, category) {
+      const next = new URLSearchParams();
+      if (book) next.set('book', book);
+      if (category) next.set('category', category);
+      const qs = next.toString();
+      const target = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+      window.history.replaceState(null, '', target);
     }
 
-    searchInput?.addEventListener('input', applyFilters);
-    statusSelect?.addEventListener('change', applyFilters);
-    catSelect?.addEventListener('change', applyFilters);
-    bookSelect?.addEventListener('change', applyFilters);
+    function applyFilters() {
+      const selectedBook = bookSelect ? bookSelect.value : '';
+      const selectedCategory = categorySelect ? categorySelect.value : '';
+      const q = filterInput ? filterInput.value.trim().toLowerCase() : '';
 
+      if (resetBtn) resetBtn.hidden = !selectedBook && !selectedCategory;
+      syncUrl(selectedBook, selectedCategory);
+
+      bookCards.forEach((card) => {
+        card.classList.toggle('active', card.getAttribute('data-book') === selectedBook);
+      });
+
+      sectionRows.forEach((tr) => {
+        const rowBook = tr.getAttribute('data-book') || '';
+        const rowCat = tr.getAttribute('data-category') || '';
+        const show =
+          (!selectedBook || rowBook === selectedBook) &&
+          (!selectedCategory || rowCat === selectedCategory);
+        tr.style.display = show ? '' : 'none';
+      });
+
+      let visiblePartial = 0;
+      partialRows.forEach((tr) => {
+        const rowBook = tr.getAttribute('data-book') || '';
+        const rowCat = tr.getAttribute('data-category') || '';
+        const hay = tr.getAttribute('data-q') || '';
+        const show =
+          (!selectedBook || rowBook === selectedBook) &&
+          (!selectedCategory || rowCat === selectedCategory) &&
+          (!q || hay.includes(q));
+        tr.style.display = show ? '' : 'none';
+        if (show) visiblePartial += 1;
+      });
+
+      if (partialSummary) {
+        partialSummary.textContent = `Частично переведённые файлы (${visiblePartial})`;
+      }
+    }
+
+    const initParams = new URLSearchParams(window.location.search);
+    const initBook = initParams.get('book') || '';
+    const initCategory = initParams.get('category') || '';
+    if (bookSelect && initBook) bookSelect.value = initBook;
+    if (categorySelect && initCategory) categorySelect.value = initCategory;
+    if (partialDetails && (initBook || initCategory)) {
+      partialDetails.open = true;
+    }
     applyFilters();
+
+    if (bookSelect) bookSelect.addEventListener('change', applyFilters);
+    if (categorySelect) categorySelect.addEventListener('change', applyFilters);
+    if (filterInput) filterInput.addEventListener('input', applyFilters);
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        if (bookSelect) bookSelect.value = '';
+        if (categorySelect) categorySelect.value = '';
+        applyFilters();
+      });
+    }
+    bookCards.forEach((card) => {
+      card.addEventListener('click', () => {
+        if (!bookSelect) return;
+        const val = card.getAttribute('data-book') || '';
+        bookSelect.value = bookSelect.value === val ? '' : val;
+        applyFilters();
+      });
+    });
   </script>
 </Layout>

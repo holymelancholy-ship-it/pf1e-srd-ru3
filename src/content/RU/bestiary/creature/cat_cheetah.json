@@ -1,67 +1,67 @@
 {
-    "dexterity": "19", 
-    "ac": "15, touch 14, flat-footed 11 (+4 Dex, +1 natural)", 
-    "intelligence": "2", 
-    "racial_modifiers": "+4 Stealth in tall grass", 
-    "melee": "bite +6 (1d6+3 plus trip), 2 claws +6 (1d3+3)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "50 ft.; sprint", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "17", 
-    "constitution": "15", 
-    "treasure": "none", 
-    "init": "+8", 
-    "environment": "warm plains", 
-    "source": "Bestiary", 
-    "charisma": "6", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Weapon Finesse", 
-    "senses": "low-light vision, scent; Perception +5", 
-    "description": "This large, sleek feline has a golden coat spotted with black. Its long and powerful legs are obviously capable of great speed.", 
-    "sections": [
+  "dexterity": "19",
+  "ac": "15, касание 14, врасплох 11 (+4 Лвк, +1 естественная)",
+  "intelligence": "2",
+  "racial_modifiers": "+4 к Скрытности в высокой траве",
+  "melee": "укус +6 (1d6+3 и сбивание с ног), 2 удара когтями +6 (1d3+3)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "50 футов; бег",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "17",
+  "constitution": "15",
+  "treasure": "нет",
+  "init": "+8",
+  "environment": "тёплые равнины",
+  "source": "Bestiary",
+  "charisma": "6",
+  "fortitude": "+5",
+  "type": "creature",
+  "feats": "Улучшенная инициатива, Фехтование",
+  "senses": "нюх, сумеречное зрение; Внимание +5",
+  "description": "Золотистая шкура этого крупного и стройного представителя семейства кошачьих покрыта чёрными пятнами, а длинные и мощные лапы говорят о потрясающей быстроте.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Cat/Cheetah/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Cat/Cheetah/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per hour, a cheetah can move at 10 times its normal speed (500 feet) when it makes a charge.", 
-                    "name": "Sprint", 
-                    "url": "pfsrd://Bestiary/Monsters/Cat/Cheetah/Special Abilities/Sprint", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The cheetah is a swift and deadly predator capable of moving with incredible speed, allowing it to run down unsuspecting foes hundreds of feet away. The hunting cat avoids areas of dense and tangled undergrowth, but has great skill at lying in wait in tall grass.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>An adult cheetah is 4-1/2 feet long and weighs 140 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "один раз в час гепард может увеличить свою скорость при атаке с разбега в 10 раз (до 500 футов).",
+          "name": "Бег (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Cat/Cheetah/Special Abilities/Sprint",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "19 (3d8+6)", 
-    "wisdom": "12", 
-    "creature_type": "Animal", 
-    "name": "Cat, Cheetah", 
-    "base_attack": "+2", 
-    "skills": "Acrobatics +8, Perception +5, Stealth +8 (+12 in tall grass)", 
-    "reflex": "+7", 
-    "cmd": "19 (23 vs. trip)", 
-    "cmb": "+5", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary/Monsters/Cat/Cheetah", 
-    "organization": "solitary or pair"
+      ]
+    },
+    {
+      "body": "<p>Гепард - быстрый и опасный хищник, способный двигаться с невероятной скоростью, моментально настигая ничего не подозревающую добычу. Этот охотник избегает густых зарослей и кустарника, предпочитая затаиться в высокой траве.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Взрослый гепард достигает 4,5 фута в длину и весит 140 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "19 (3d8+6)",
+  "wisdom": "12",
+  "creature_type": "Животное",
+  "name": "Гепард",
+  "base_attack": "+2",
+  "skills": "Акробатика +8, Внимание +5, Скрытность +8 (+12 в высокой траве)",
+  "reflex": "+7",
+  "cmd": "19 (23 против сбивания с ног)",
+  "cmb": "+5",
+  "will": "+2",
+  "url": "pfsrd://Bestiary/Monsters/Cat/Cheetah",
+  "organization": "одиночка или пара"
 }

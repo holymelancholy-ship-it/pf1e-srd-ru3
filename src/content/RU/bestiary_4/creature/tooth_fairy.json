@@ -1,103 +1,103 @@
 {
-    "dexterity": "14", 
-    "ac": "16, touch 16, flat-footed 14 (+2 Dex, +4 size)", 
-    "special_attacks": "death throes, paralysis (1d3 rounds, DC 11), pliers, tricky thief", 
-    "intelligence": "8", 
-    "racial_modifiers": "\u20134 Acrobatics when jumping", 
-    "melee": "+1 pliers +8 (1d4\u20132/19\u201320/\u00d72), bite +7 (1d4\u20133 plus paralysis)", 
-    "cr": "1/4", 
-    "xp": "100", 
-    "speed": "15 ft., fly 60 ft. (perfect)", 
-    "alignment": "CE", 
-    "size": "Diminutive", 
-    "languages": "Sylvan", 
-    "strength": "5", 
-    "constitution": "9", 
-    "space": "1 ft.", 
-    "treasure": "standard", 
-    "init": "+2", 
-    "environment": "any urban or plains", 
-    "source": "Bestiary 4", 
-    "charisma": "14", 
-    "fortitude": "\u20131", 
-    "spells": [
+  "dexterity": "14",
+  "ac": "16, касание 16, врасплох 14 (+2 Лвк, +4 размер)",
+  "special_attacks": "предсмертная агония, паралич (1d3 раундов, СЛ 11), клещи, хитрый вор",
+  "intelligence": "8",
+  "racial_modifiers": "–4 Акробатика при прыжках",
+  "melee": "+1 клещи +8 (1d4–2/19–20/×2), укус +7 (1d4–3 и паралич)",
+  "cr": "1/4",
+  "xp": "100",
+  "speed": "15 футов, полёт 60 футов (идеальная манёвренность)",
+  "alignment": "ХЗ",
+  "size": "Миниатюрный",
+  "languages": "сильван",
+  "strength": "5",
+  "constitution": "9",
+  "space": "1 футов",
+  "treasure": "обычные",
+  "init": "+2",
+  "environment": "любые города или равнины",
+  "source": "Bestiary 4",
+  "charisma": "14",
+  "fortitude": "-1",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\">Псевдозаклинания (УЗ 5; концентрация +7)<br>Неограниченно — магическая рука, открывание/закрывание<br>1/день — невидимость (только на себя), сон (СЛ 13)</p>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Фехтование, Кража+<sup>B</sup>, Кража++<sup>B</sup>",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +7",
+  "description": "У этой измождённой феи рваные уши, чёрные глаза и огромный рот, полный неподходящих друг другу зубов. Она несёт чрезмерно большие для неё клещи.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Tooth Fairy/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 5th; concentration +7)<p class=\"stat-block-2\">At will-<i>mage hand</i>, <i>open/close</i></p><p class=\"stat-block-2\">1/day-<i>invisibility</i> (self only), <i>sleep</i> (DC 13)</p>"
+          "body": "When killed, a tooth fairy explodes into a cloud of sparkling white fairy dust that clings to creatures within 5 feet. This glittery substance has a stench so foul that it sickens any creature coated by it for 1d4 rounds (Fortitude DC 10 negates). This is a poison effect. The save DC is Constitution-based.",
+          "name": "Death Throes",
+          "url": "pfsrd://Bestiary 4/Monsters/Tooth Fairy/Special Abilities/Death Throes",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
+        {
+          "body": "Each tooth fairy owns a pair of pliers it uses to torment its victims. In the hands of a tooth fairy, the pliers deal damage as a +1 dagger wielded by a Medium creature. The pliers have hardness 10 and 3 hit points. If its pliers are destroyed, a tooth fairy is stunned for 1 round. If the tooth fairy is killed, the pliers rust away into worthless splinters 1d4 rounds later. A tooth fairy can create a new pair of pliers by spending one hour crafting (no materials required), which destroys the previous pair. The pliers grant the tooth fairy the Greater Dirty Trick feat and a +4 bonus on dirty trick and steal combat maneuvers.",
+          "name": "Pliers",
+          "url": "pfsrd://Bestiary 4/Monsters/Tooth Fairy/Special Abilities/Pliers",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
+        {
+          "body": "A tooth fairy can use a dirty trick combat maneuver with its pliers to pinch an opponent's fingers, or a steal combat maneuver to steal an opponent's tooth. A finger pinch deals 1 point of Dexterity damage. Stealing a tooth deals 1 point of Charisma damage and 1 point of bleed damage. If the stolen tooth is reattached within 10 minutes and the character receives any amount of magical healing, the tooth reattaches, the bleed damage ends, and the Charisma damage is cured.",
+          "name": "Tricky Thief",
+          "url": "pfsrd://Bestiary 4/Monsters/Tooth Fairy/Special Abilities/Tricky Thief",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Weapon Finesse, Improved StealB, APG, Greater StealB, APG", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +7", 
-    "description": "This gaunt fairy has tattered ears, black eyes, and a huge mouth filled with mismatched teeth. It carries an oversized pair of pliers.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Tooth Fairy/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "When killed, a tooth fairy explodes into a cloud of sparkling white fairy dust that clings to creatures within 5 feet. This glittery substance has a stench so foul that it sickens any creature coated by it for 1d4 rounds (Fortitude DC 10 negates). This is a poison effect. The save DC is Constitution-based.", 
-                    "name": "Death Throes", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Tooth Fairy/Special Abilities/Death Throes", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Each tooth fairy owns a pair of pliers it uses to torment its victims. In the hands of a tooth fairy, the pliers deal damage as a +1 dagger wielded by a Medium creature. The pliers have hardness 10 and 3 hit points. If its pliers are destroyed, a tooth fairy is stunned for 1 round. If the tooth fairy is killed, the pliers rust away into worthless splinters 1d4 rounds later. A tooth fairy can create a new pair of pliers by spending one hour crafting (no materials required), which destroys the previous pair. The pliers grant the tooth fairy the Greater Dirty Trick feat and a +4 bonus on dirty trick and steal combat maneuvers.", 
-                    "name": "Pliers", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Tooth Fairy/Special Abilities/Pliers", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A tooth fairy can use a dirty trick combat maneuver with its pliers to pinch an opponent's fingers, or a steal combat maneuver to steal an opponent's tooth. A finger pinch deals 1 point of Dexterity damage. Stealing a tooth deals 1 point of Charisma damage and 1 point of bleed damage. If the stolen tooth is reattached within 10 minutes and the character receives any amount of magical healing, the tooth reattaches, the bleed damage ends, and the Charisma damage is cured.", 
-                    "name": "Tricky Thief", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Tooth Fairy/Special Abilities/Tricky Thief", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Tooth fairies are fey created when a willful child's tooth (or, rarely, a whole child) is buried in a place with strong connections to the mysterious realm of the fey. Wicked and capricious, tooth fairies delight in spreading fear and pain, and have a perverse need to steal the teeth of humanoid creatures.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Each night, gangs of tooth fairies stalk humanoid settlements, using their magic to confuse and distract their victims, and reveling in the looks of horror on their victims' faces as the fey suddenly appear out of the darkness with their dirty, bloody pliers. The fairies then lull their targets to sleep and get to work at claiming their prizes. Some cautious fairies bite their targets to paralyze them and ensure the victims can't wriggle away from the fairy's grasping pliers; others enjoy the sounds of creatures awakening to their own screams as the fairy torments them with harsh pinches and painful tugs on fingers, teeth, or eyelids. </p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Tooth fairies use stolen teeth either to replace their own lost teeth (if the stolen teeth are small) or to decorate their dwellings, which usually lie inside abandoned buildings or knotholes in trees. Used as stools, carved into minuscule sculptures, or worn as crowns, the prized teeth serves as trophies of their successful raids.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }
-    ], 
-    "hp": "5 (2d6\u20132)", 
-    "reach": "0 ft. (5 ft. with pliers)", 
-    "wisdom": "15", 
-    "creature_type": "Fey", 
-    "dr": "2/cold iron", 
-    "name": "Tooth Fairy", 
-    "base_attack": "+1", 
-    "skills": "Acrobatics +7 (+3 when jumping), Escape Artist +7, Fly +16, Perception +7, Sense Motive +7, Stealth +19", 
-    "reflex": "+5", 
-    "cmd": "6 (8 vs. steal)", 
-    "cmb": "\u20131 (+3 dirty trick, +7 steal)", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary 4/Monsters/Tooth Fairy", 
-    "organization": "solitary, pair, or gang (3\u201312)", 
-    "creature_subtype": "extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Зубные феи создаются, когда зуб своенравного ребёнка (или, реже, целый ребёнок) закапывают в месте, тесно связанном с таинственным царством фей. Злые и капризные зубные феи наслаждаются тем, что сеют страх и боль, и испытывают извращенную потребность красть зубы гуманоидных существ.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Каждую ночь банды зубных фей бродят по гуманоидным поселениям, используя магию, чтобы сбить с толку и отвлечь жертв, и упиваются выражением ужаса на их лицах, когда феи внезапно появляются из темноты с грязными, окровавленными клещами. Затем феи убаюкивают цели и приступают к получению своих наград. Некоторые осторожные феи кусают цели, чтобы парализовать их и гарантировать, что жертвы не смогут вывернуться из их цепких клещей; другие наслаждаются звуками существ, пробуждающихся от собственных криков, когда фея мучает их резкими щипками и болезненными рывками за пальцы, зубы или веки.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Зубные феи используют украденные зубы либо для замены собственных утраченных зубов (если украденные зубы небольшин), либо для украшения своих жилищ, которые обычно находятся внутри заброшенных зданий или сучков на деревьях. Используемые в качестве табуреток, вырезаемые в крошечные скульптуры или носимые как короны, ценные зубы служат трофеями их успешных набегов.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "5 (2d6–2)",
+  "reach": "0 футов (5 футов при атаке клещи)",
+  "wisdom": "15",
+  "creature_type": "Фея",
+  "dr": "2/холодное железо",
+  "name": "Зубная фея",
+  "base_attack": "+1",
+  "skills": "Акробатика +7 (+3 при прыжках), Изворотливость +7, Полет +16, Внимание +7, Проницательность +7, Скрытность +19",
+  "reflex": "+5",
+  "cmd": "6 (8 против кражи)",
+  "cmb": "-1 (+3 грязного трюка, +7 кражи)",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 4/Monsters/Tooth Fairy",
+  "organization": "одиночка, пара, или банда (3–12)",
+  "creature_subtype": "экстрапланарный"
 }

@@ -1,0 +1,86 @@
+{
+  "name": "Дварф-боец-скелет",
+  "engName": "Dwarf warrior skeleton",
+  "type": "creature",
+  "source": "Hollow's Last Hope",
+  "url": "https://pathfinder.family/bestiary/beast/dwarfWarriorSkeleton",
+  "cr": "0.333",
+  "xp": "135",
+  "alignment": "",
+  "size": "Средний",
+  "creature_type": "Нежить",
+  "creature_subtype": "",
+  "super_race": "Нейтральная злая средняя нежить.",
+  "init": "+6",
+  "senses": "ночное зрение 60 футов; Внимание +0",
+  "aura": "",
+  "ac": "16, касание 12, врасплох 14 (+2 Лвк, +2 броня, +2 естественная)",
+  "hp": "4 (1d8)",
+  "fortitude": "+0",
+  "reflex": "+2",
+  "will": "+2",
+  "defensive_abilities": "",
+  "dr": "5/дробящее",
+  "immune": "особенности нежити, холод",
+  "resist": "",
+  "sr": "",
+  "weaknesses": "",
+  "speed": "30 футов",
+  "melee": "2 удара когтями +2 (1d4+2)",
+  "ranged": "",
+  "space": "",
+  "reach": "",
+  "special_attacks": "",
+  "spells": [],
+  "base_attack": "+0",
+  "cmb": "+2",
+  "cmd": "14",
+  "strength": "15",
+  "dexterity": "14",
+  "constitution": "",
+  "intelligence": "",
+  "wisdom": "10",
+  "charisma": "10",
+  "feats": "Улучшенная инициатива<sup>Д</sup>",
+  "skills": "",
+  "racial_modifiers": "",
+  "languages": "",
+  "special_qualities": "",
+  "gear": "кожаный фартук",
+  "combat_gear": "",
+  "other_gear": "",
+  "environment": "",
+  "organization": "",
+  "treasure": "",
+  "description": "",
+  "body": "",
+  "sections": [
+    {
+      "type": "section",
+      "name": "Особые способности",
+      "sections": [
+        {
+          "type": "ability",
+          "name": "Особенности нежити (Экс)",
+          "body": "нежить невосприимчива к смертельным эффектам, болезням, эффектам, воздействующим на разум (обольщению, принуждению, фантазмам, узорам и эффектам боевого духа), параличу, яду, сну, шоку и любому другому эффекту, требующему испытания Стойкости (кроме эффектов, влияющих и на предметы, а также безвредных), несмертельному урону, урону характеристикам и их потере. Нежить невосприимчива к урону или штрафам для физических характеристик (Силы, Ловкости и Выносливости), а также к эффектам утомления и бессилия. Кроме этого, нежить невозможно уничтожить массированным уроном."
+        }
+      ]
+    }
+  ],
+  "api_extra": {
+    "isUnique": false,
+    "names": "Дварф-боец-скелет",
+    "climate": {
+      "name": "Умеренный",
+      "alias": "temperate"
+    },
+    "terrain": {
+      "name": "Подземелье",
+      "alias": "underground"
+    },
+    "parent": {
+      "name": "Скелет",
+      "alias": "skeleton"
+    }
+  }
+}

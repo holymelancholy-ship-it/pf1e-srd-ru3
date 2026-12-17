@@ -1,113 +1,113 @@
 {
-    "dexterity": "8", 
-    "ac": "18, touch 8, flat-footed 18 (-1 Dex, +10 natural, -1 size)", 
-    "intelligence": "5", 
-    "resist": "fire 10", 
-    "melee": "4 slams +7 (1d4+3)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "10 ft., climb 10 ft.", 
-    "alignment": "N", 
-    "size": "Large", 
-    "languages": "Flail Snail (sign language, slime writing, cannot speak)", 
-    "strength": "16", 
-    "constitution": "14", 
-    "space": "10 ft.", 
-    "treasure": "standard (shell worth 800 gp, other treasure)", 
-    "init": "-1", 
-    "environment": "underground", 
-    "source": "Bestiary 3", 
-    "charisma": "8", 
-    "immune": "poison", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "feats": "Power Attack, Weapon Focus (slam)", 
-    "senses": "blindsense 30 ft., darkvision 60 ft., low-light vision, scent, tremorsense 60 ft.; Perception +5", 
-    "description": "This enormous snail has a brightly colored shell and four tentacles on its head, each tipped with a mace-like club.", 
-    "sections": [
+  "dexterity": "8",
+  "ac": "19, касание 9, врасплох 19 (-1 Лвк, +10 естественная)",
+  "intelligence": "5",
+  "resist": "огонь 10",
+  "melee": "4 крушащих удара +7 (1d4+3)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "10 футов, лазание 10 футов",
+  "alignment": "Н",
+  "size": "Крупный (длинный)",
+  "languages": "цеповая улитка (язык жестов, письмо слизью, не может говорить)",
+  "strength": "16",
+  "constitution": "14",
+  "space": "10 футов",
+  "treasure": "обычные (раковина стоимостью 800 зм, другие сокровища)",
+  "init": "-1",
+  "environment": "подземелья",
+  "source": "Bestiary 3",
+  "charisma": "8",
+  "immune": "яд",
+  "fortitude": "+6",
+  "type": "creature",
+  "feats": "Сокрушительный удар, Уверенное владение оружием (крушащий удар)",
+  "senses": "виброчувствительность 60 футов, ночное зрение 60 футов, нюх, слепое чутьё 30 футов, сумеречное зрение; Внимание +5",
+  "description": "У этой огромной улитки яркая раковина и четыре щупальца на голове, каждое из которых оканчивается похожей на булаву головкой.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Flail Snail/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Flail Snail/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a free action, a flail snail can excrete a trail of mucus that covers its space and lasts for 10 minutes. This mucus comes in two types: slimy and sticky. A character who attempts to move through an area covered in slippery mucus must make a DC 14 Reflex save each round or fall prone. Sticky mucus transforms squares into difficult terrain. Only one type of mucus can be in effect at a time in any one square. Flail snails can move through either type of slime with ease. A square of mucus exposed to a fire source dries and reverts to normal. The save DC is Constitution-based.", 
-                    "name": "Mucus", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Flail Snail/Special Abilities/Mucus", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A flail snail can pull its fleshy parts into its shell as a swift action, increasing its natural armor bonus by +6, but it cannot move or attack while retracted. It can return to normal as a free action.", 
-                    "name": "Retraction", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Flail Snail/Special Abilities/Retraction", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A flail snail can turn its mucus into a ropelike strand up to 60 feet long, and can use this rope to hang itself and up to 1,000 extra pounds from the ceiling indefinitely, or to lower itself safely at a speed of 20 feet per round. It can climb back up this rope at a speed of 10 feet per round. Once the snail breaks contact with the rope, the slime decomposes in 1d4 rounds. While the slime rope exists, other creatures can climb the rope with a DC 20 Climb check.", 
-                    "name": "Slime Rope", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Flail Snail/Special Abilities/Slime Rope", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A flail snail's foot adheres to surfaces so well that its 10-foot climb speed applies even to perfectly sheer surfaces and ceilings, with no chance of the flail snail falling off unless it is actively pinned and peeled away as part of a grapple.", 
-                    "name": "Suction", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Flail Snail/Special Abilities/Suction", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Anytime a spell targets a flail snail, there is an 80% chance that it produces a random effect instead of affecting the snail. Only spells that directly target the flail snail are warped; area effect spells are not affected. If a spell is warped, roll 1d10 and consult the following table.", 
-                    "name": "Warp Magic", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Flail Snail/Special Abilities/Warp Magic", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "цеповая улитка может превратить свою слизь в верёвку длиной до 60 футов и может использовать её чтобы подвесить себя и до 1000 дополнительных фунтов на потолок без ограничений по времени или безопасно спуститься со скоростью 20 футов в раунд. Она может подняться обратно по верёвке со скоростью 10 футов в раунд. Как только улитка разрывает контакт с веревкой, слизь разлагается за 1d4 раунда. Пока верёвка из слизи существует, другие существа могут подняться по веревке с помощью проверки Лазания со СЛ 20.",
+          "name": "Верёвка из слизи (Slime Rope) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Flail Snail/Special Abilities/Mucus",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<center><table><tr><td>1&ndash;3</td><td>Spell misfires. For the next 1d4 rounds, the caster must make a DC 15 concentration check to successfully cast spells.</td></tr><tr><td>4&ndash;6</td><td>Spell misfires. The creature nearest the flail snail is affected as if the spell had been cast on it instead.</td></tr><tr><td>7&ndash;9</td><td>Spell fails. Nothing happens.</td></tr><tr><td>10</td><td>Spell rebounds on caster (as <i>spell turning</i>).</td></tr></table></center>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "нога цеповой улитки прилипает к поверхности настолько хорошо, что её скорость лазания 10 футов применима даже к идеально отвесным поверхностям и потолкам, без каких-либо шансов на то, что она упадёт, если только её не обездвижить и не отлепить в ходе захвата.",
+          "name": "Всасывание (Suction) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Flail Snail/Special Abilities/Retraction",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Flail snails are intelligent gastropods that subsist on fungus, mold, and vermin, though they may attack larger creatures in self-defense. Known for their magic-warping shells and club-like tentacles, flail snails roam slowly through subterranean caverns writing great epics in their slime trails.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "цеповая улитка может втянуть свои мясистые части в панцирь в качестве быстрого действия, увеличивая бонус естественный брони на +6, но она не может двигаться или атаковать, пока делает так. Она может вернуться в нормальное состояние в качестве свободного действия.",
+          "name": "Втягивание (Retraction) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Flail Snail/Special Abilities/Slime Rope",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "когда заклинание выбирает целью цеповую улитку существует 80% вероятность того, что оно произведёт случайный эффект вместо воздействия на улитку. Искажаются только заклинания, нацеленные непосредственно на цеповую улитку; заклинания, воздействующие на область не затрагиваются. Если заклинание искажено, бросьте 1d10 и сверьтесь со следующей таблицей.",
+          "name": "Искажение магии (Warp Magic) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Flail Snail/Special Abilities/Suction",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве свободного действия цеповая улитка может выделять след слизи, покрывающий её пространство и сохраняющийся в течение 10 минут. Эта слизь бывает двух типов: скользкая и липкая. Персонаж, который пытается пройти через область, покрытую скользкой слизью, должен каждый раунд проходить испытание Реакции со СЛ 14 и при провале распластывается. Липкая слизь превращает квадраты в пересечённую местность. В одном квадрате одновременно может действовать только один вид слизи. Цеповые улитки могут легко перемещаться по любому типу слизи. Квадрат слизи, подвергшийся воздействию источника огня, высыхает и возвращается в нормальное состояние. СЛ испытания основана на Выносливости.",
+          "name": "Слизь (Mucus) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Flail Snail/Special Abilities/Warp Magic",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "30 (4d10+8)", 
-    "reach": "10 ft.", 
-    "wisdom": "12", 
-    "defensive_abilities": "retraction, warp magic", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "mucus, slime rope, suction", 
-    "name": "Flail Snail", 
-    "base_attack": "+4", 
-    "skills": "Climb +15, Perception +5, Stealth +0", 
-    "reflex": "+3", 
-    "cmd": "17 (can't be tripped)", 
-    "cmb": "+8", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary 3/Monsters/Flail Snail", 
-    "organization": "solitary, pair, or rout (3-30)"
+      ]
+    },
+    {
+      "body": "<p>Цеповые улитки — это разумные брюхоногие моллюски, которые питаются грибками, плесенью и вредителями, хотя в целях самозащиты могут нападать на более крупных существ. Известные своими искажающими магию панцирями и булавообразными щупальцами, цеповые улитки медленно ползают по подземным пещерам, описывая великие эпопеи своими слизистыми следами.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Flail snails are intelligent gastropods that subsist on fungus, mold, and vermin, though they may attack larger creatures in self-defense. Known for their magic-warping shells and club-like tentacles, flail snails roam slowly through subterranean caverns writing great epics in their slime trails.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "30 (4d10+8)",
+  "reach": "10 футов",
+  "wisdom": "12",
+  "defensive_abilities": "втягивание, искажение магии",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "верёвка из слизи, всасывание, слизь",
+  "name": "Цеповая улитка",
+  "base_attack": "+4",
+  "skills": "Внимание +5, Лазание +15, Скрытность +0",
+  "reflex": "+3",
+  "cmd": "17 (нельзя сбить с ног)",
+  "cmb": "+8",
+  "will": "+2",
+  "url": "pfsrd://Bestiary 3/Monsters/Flail Snail",
+  "organization": "одиночка, пара или скопище (3-30)"
 }

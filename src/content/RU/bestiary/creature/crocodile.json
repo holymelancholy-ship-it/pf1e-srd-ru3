@@ -1,91 +1,91 @@
 {
-    "dexterity": "12", 
-    "ac": "14, touch 10, flat-footed 13 (+1 Dex, +4 natural, -1 size)", 
-    "special_attacks": "death roll (1d8+6 plus trip)", 
-    "intelligence": "1", 
-    "racial_modifiers": "+8 on Stealth in water", 
-    "melee": "bite +5 (1d8+4 plus grab) and tail slap +0 (1d12+2)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "20 ft., swim 30 ft.; sprint", 
-    "alignment": "N", 
-    "size": "Large", 
-    "strength": "19", 
-    "constitution": "17", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+1", 
-    "environment": "warm rivers and marshes", 
-    "source": "Bestiary", 
-    "charisma": "2", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "feats": "Skill Focus (Perception, Stealth)", 
-    "senses": "low-light vision; Perception +8", 
-    "description": "This reptile lunges out of the placid water with shocking speed. Its jaw gapes open in a roar, its powerful tail lashing behind.", 
-    "sections": [
+  "dexterity": "12",
+  "ac": "15, касание 11, врасплох 14 (+1 Лвк, +4 естественная)",
+  "special_attacks": "смертоносное вращение (1d8+6 и сбивание с ног)",
+  "intelligence": "1",
+  "racial_modifiers": "+8 к Скрытности в воде",
+  "melee": "укус +5 (1d8+4 и захват) и удар хвостом +0 (1d12+2)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "20 футов, плавание 30 футов; бег",
+  "alignment": "Н",
+  "size": "Крупный (длинный)",
+  "strength": "19",
+  "constitution": "17",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "+1",
+  "environment": "реки и болота в тёплом климате",
+  "source": "Bestiary",
+  "charisma": "2",
+  "fortitude": "+6",
+  "type": "creature",
+  "feats": "Эксперт (Внимание, Скрытность)",
+  "senses": "сумеречное зрение; Внимание +8",
+  "description": "Эта рептилия с ошеломляющей скоростью выпрыгивает на берег из-под воды, волоча за собой мощный хвост, и издаёт угрожающий рык.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Crocodile/Crocodile/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Crocodile/Crocodile/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "When grappling a foe of its size or smaller, a crocodile can perform a death roll upon making a successful grapple check. As it clings to its foe, it tucks in its legs and rolls rapidly, twisting and wrenching its victim. The crocodile inflicts its bite damage and knocks the creature prone. If successful, the crocodile maintains its grapple.", 
-                    "name": "Death Roll", 
-                    "url": "pfsrd://Bestiary/Monsters/Crocodile/Crocodile/Special Abilities/Death Roll", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A crocodile can hold its breath for a number of rounds equal to 4 times its Constitution score before it risks drowning.", 
-                    "name": "Hold Breath", 
-                    "url": "pfsrd://Bestiary/Monsters/Crocodile/Crocodile/Special Abilities/Hold Breath", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per minute a crocodile may sprint, increasing its land speed to 40 feet for 1 round.", 
-                    "name": "Sprint", 
-                    "url": "pfsrd://Bestiary/Monsters/Crocodile/Crocodile/Special Abilities/Sprint", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "один раз в минуту крокодил может на один раунд увеличить свою наземную скорость до 40 футов.",
+          "name": "Бег (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Crocodile/Crocodile/Special Abilities/Death Roll",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>A crocodile is a primeval reptile that dwells in swamps or along the banks of rivers, a habitat that often puts it in violent contact with unsuspecting prey that come to the water's edge to drink.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
+          "body": "количество раундов, в течение которых крокодил может непрерывно задерживать дыхание, не рискуя захлебнуться, равно значению его Выносливости, умноженному на 4.",
+          "name": "Задержка дыхания (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Crocodile/Crocodile/Special Abilities/Hold Breath",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>The typical crocodile is 14 feet long and weighs 1,400 pounds, but larger species exist. You can use these statistics for similar creatures, such as alligators. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "когда крокодил схватил противника такого же или меньшего размера, он может совершить смертоносное вращение при успешной проверке захвата. Вцепившись в противника, крокодил поджимает лапы и вращается вокруг своей оси, закручивая и опрокидывая жертву, которая получает урон от укуса и распластывается. Если эта атака прошла успешно, крокодил сохраняет захват.",
+          "name": "Смертоносное вращение (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Crocodile/Crocodile/Special Abilities/Sprint",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "22 (3d8+9)", 
-    "reach": "5 ft.", 
-    "wisdom": "12", 
-    "creature_type": "Animal", 
-    "special_qualities": "hold breath", 
-    "name": "Crocodile", 
-    "base_attack": "+2", 
-    "skills": "Perception +8, Stealth +5 (+13 in water), Swim +12", 
-    "reflex": "+4", 
-    "cmd": "18 (22 vs. trip)", 
-    "cmb": "+7 (+11 grapple)", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary/Monsters/Crocodile/Crocodile", 
-    "organization": "solitary, pair, or colony (3-12)"
+      ]
+    },
+    {
+      "body": "<p>Крокодил - доисторическая рептилия, обитающая в болотах или у берегов рек, где часто нападает на животных, пришедших на водопой.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Обычный крокодил достигает 14 футов в длину и весит 1 400 фунтов, но встречаются и более крупные его разновидности. Приведённый блок параметров можно использовать для всех подобных существ, например аллигаторов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "22 (3d8+9)",
+  "reach": "5 футов",
+  "wisdom": "12",
+  "creature_type": "Животное",
+  "special_qualities": "задержка дыхания",
+  "name": "Крокодил",
+  "base_attack": "+2",
+  "skills": "Внимание +8, Плавание +12, Скрытность +5 (+13 в воде)",
+  "reflex": "+4",
+  "cmd": "18 (22 против сбивания с ног)",
+  "cmb": "+7 (+11 при захвате)",
+  "will": "+2",
+  "url": "pfsrd://Bestiary/Monsters/Crocodile/Crocodile",
+  "organization": "одиночка, пара или колония (3-12)"
 }

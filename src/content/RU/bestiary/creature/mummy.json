@@ -1,108 +1,108 @@
 {
-    "dexterity": "10", 
-    "ac": "20, touch 10, flat-footed 20 (+10 natural)", 
-    "intelligence": "6", 
-    "melee": "slam +14 (1d8+10 plus mummy rot)", 
-    "cr": "5", 
-    "xp": "1,600", 
-    "speed": "20 ft.", 
-    "alignment": "LE", 
-    "size": "Medium", 
-    "languages": "Common", 
-    "strength": "24", 
-    "constitution": "-", 
-    "immune": "undead traits", 
-    "treasure": "standard", 
-    "init": "+0", 
-    "environment": "any", 
-    "source": "Bestiary", 
-    "charisma": "15", 
-    "fortitude": "+4", 
-    "type": "creature", 
-    "feats": "Power Attack, Toughness, Skill Focus (Perception), Weapon Focus (slam)", 
-    "senses": "darkvision 60 ft.; Perception +16", 
-    "description": "Wrapped from head to toe in ancient strips of moldering linen, this humanoid moves with a shuffling gait.", 
-    "sections": [
+  "dexterity": "10",
+  "ac": "20, касание 10, врасплох 20 (+10 естественная)",
+  "intelligence": "6",
+  "melee": "крушащий удар +14 (1d8+10 и фараонова чума)",
+  "cr": "5",
+  "xp": "1600",
+  "speed": "20 футов",
+  "alignment": "ПЗ",
+  "size": "Средний",
+  "languages": "всеобщий",
+  "strength": "24",
+  "constitution": "-",
+  "immune": "особенности нежити",
+  "treasure": "обычные",
+  "init": "+0",
+  "environment": "любая",
+  "source": "Bestiary",
+  "charisma": "15",
+  "fortitude": "+4",
+  "type": "creature",
+  "feats": "Живучесть, Сокрушительный удар, Уверенное владение оружием (крушащий удар), Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов; Внимание +16",
+  "description": "Это человекоподобное существо, с ног до головы обёрнутое истлевшими полотняными лентами, медленно передвигается, шаркая ногами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Mummy/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Mummy/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
+          "body": "все существа в радиусе 30 футов, видящие мумию, должны пройти испытание Воли со СЛ 16 и при провале парализованы ужасом на 1d4 раунда. Существо, прошедшее испытание (вне зависимости от успеха), невосприимчиво к ауре отчаяния этой мумии на следующие 24 часа. Это эффект ужаса и паралича, воздействующий на разум. СЛ испытания зависит от Харизмы мумии.",
+          "name": "Отчаяние (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Mummy/Special Abilities/Despair",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "проклятие и болезнь - крушащий удар; Испытание: Стойкости со СЛ 16; Скрытый период: 1 минута; Частота: 1/день; Действие: 1d6 урона Вын и 1d6 урона Хар; Лечение: -. Фараонова чума - одновременно и проклятие, и болезнь. После снятия проклятия болезнь не проходит естественным путём и может быть вылечена только магией. При любой попытке воздействовать на это существо заклинанием школы воплощения (исцеление) заклинатель должен пройти проверку УЗ со СЛ 20, при провале заклинание тратится впустую и не срабатывает. Если существо погибает от фараоновой чумы, оно рассыпается в прах и может быть возвращено к жизни только заклинанием воскрешение или более могущественной магией. СЛ испытания зависит от Харизмы мумии.",
+          "name": "Фараонова чума (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Mummy/Special Abilities/Mummy Rot",
+          "sections": [
+            {
+              "name": "Фараонова чума",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Mummy/Special Abilities/Mummy Rot/Mummy Rot",
+              "type": "affliction",
+              "contracted": "болезнь, ранение",
+              "effect": "1d6 урона Выносливости и 1d6 урона Харизме",
+              "onset": "1 минута",
+              "subtype": "disease",
+              "cure": "фараонову чуму можно вылечить, только успешно применив и снятие проклятия, и исцеление от болезней в пределах одной минуты",
+              "frequency": "1/день",
+              "save": "Стойкости со СЛ 16",
+              "sections": [
                 {
-                    "body": "All creatures within a 30-foot radius that see a mummy must make a DC 16 Will save or be paralyzed by fear for 1d4 rounds. Whether or not the save is successful, that creature cannot be affected again by the same mummy's despair ability for 24 hours. This is a paralysis and a mind-affecting fear affect. The save DC is Charisma-based.", 
-                    "name": "Despair", 
-                    "url": "pfsrd://Bestiary/Monsters/Mummy/Special Abilities/Despair", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The save DC is Charisma-based. Curse and disease&mdash;slam:", 
-                    "name": "Mummy Rot", 
-                    "url": "pfsrd://Bestiary/Monsters/Mummy/Special Abilities/Mummy Rot", 
-                    "sections": [
-                        {
-                            "name": "Mummy Rot", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Mummy/Special Abilities/Mummy Rot/Mummy Rot", 
-                            "type": "affliction", 
-                            "contracted": "injury", 
-                            "effect": "1d6 Constitution damage and 1d6 Charisma damage", 
-                            "onset": "1 minute", 
-                            "subtype": "disease", 
-                            "cure": "&mdash;", 
-                            "frequency": "1/day", 
-                            "save": "Fortitude DC 16", 
-                            "sections": [
-                                {
-                                    "body": "Mummy rot is both a curse and disease and can only be cured if the curse is first removed, at which point the disease can be magically removed. Even after the curse element of mummy rot is lifted, a creature suffering from it cannot recover naturally over time. Anyone casting a conjuration (healing) spell on the afflicted creature must succeed on a DC 20 caster level check, or the spell is wasted and the healing has no effect. Anyone who dies from mummy rot turns to dust and cannot be raised without a resurrection or greater magic.", 
-                                    "source": "Bestiary", 
-                                    "type": "section"
-                                }
-                            ]
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
+                  "body": "<p>Гробницы влиятельных существ, отошедших в мир иной, находятся под неусыпной охраной мумий, созданных специально для этой цели.</p>",
+                  "source": "Bestiary",
+                  "type": "section"
                 }
-            ]
-        }, 
-        {
-            "body": "<p>Created to guard the tombs of the honored dead, mummies are ever vigilant for those who would desecrate their sacred ground.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Mummies are created through a rather lengthy and gruesome embalming process, during which all of the body's major organs are removed and replaced with dried herbs and flowers. After this process, the flesh is anointed with sacred oils and wrapped in purified linens. The creator then finishes the ritual with a <i>create undead</i> spell.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although most mummies are created merely as guardians and remain loyal to their charge until their destruction, certain powerful mummies have much more free will. The majority are at least 10th-level clerics, and are often kings or pharaohs who have called upon dark gods or sinister necromancers to bind their souls to their bodies after death&mdash;usually as a means to extend their rule beyond the grave, but at times simply to escape what they fear will be an eternity of torment in their own afterlife.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+              ]
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "60 (8d8+24)", 
-    "weaknesses": "vulnerable to fire", 
-    "wisdom": "15", 
-    "creature_type": "Undead", 
-    "dr": "5/-", 
-    "name": "Mummy", 
-    "base_attack": "+6", 
-    "skills": "Perception +16, Stealth +11", 
-    "reflex": "+2", 
-    "cmd": "23", 
-    "cmb": "+13", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary/Monsters/Mummy", 
-    "aura": "despair (30 ft., paralyzed for 1d4 rounds, Will DC 16 negates)", 
-    "organization": "solitary, warden squad (2-6), or guardian detail (7-12)"
+      ]
+    },
+    {
+      "body": "<p>Для мумификации тело существа бальзамируют - во время этого достаточно длительного и неприятного процесса из тела извлекаются все основные органы, а освободившееся место заполняется сушёными травами, цветами и благовониями. Затем тело смазывается священными маслами и обёртывается чистыми полотняными лентами, после чего создатель завершает ритуал заклинанием создание нежити.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Большая часть мумий - всего лишь стражи, несущие службу до тех пор, пока не будут разрушены, но некоторые могущественные мумии обладают свободой воли. Обычно такие мумии имеют 10 и более уровней в классе жреца, и ими становятся короли или фараоны, воспользовавшиеся помощью тёмных богов или некромантов, чтобы удержать душу в теле и продолжать править даже после смерти или попросту избежать таким образом вечных мучений в загробной жизни.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Although most mummies are created merely as guardians and remain loyal to their charge until their destruction, certain powerful mummies have much more free will. The majority are at least 10th-level clerics, and are often kings or pharaohs who have called upon dark gods or sinister necromancers to bind their souls to their bodies after death&mdash;usually as a means to extend their rule beyond the grave, but at times simply to escape what they fear will be an eternity of torment in their own afterlife.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "60 (8d8+24)",
+  "weaknesses": "уязвимость к огню",
+  "wisdom": "15",
+  "creature_type": "Нежить",
+  "dr": "5/-",
+  "name": "Мумия",
+  "base_attack": "+6",
+  "skills": "Внимание +16, Скрытность +11",
+  "reflex": "+2",
+  "cmd": "23",
+  "cmb": "+13",
+  "will": "+8",
+  "url": "pfsrd://Bestiary/Monsters/Mummy",
+  "aura": "отчаяние (30 футов, паралич на 1d4 раунда, испытание Воли со СЛ 16 отменяет эффект)",
+  "organization": "одиночка, отряд часовых (2-6) или почётный караул (7-12)"
 }

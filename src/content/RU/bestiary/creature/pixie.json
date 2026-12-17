@@ -1,87 +1,87 @@
 {
-    "dexterity": "21", 
-    "ac": "18, touch 17, flat-footed 12 (+5 Dex, +1 dodge, +1 natural, +1 size)", 
-    "special_attacks": "special arrows", 
-    "intelligence": "16", 
-    "melee": "short sword +8 (1d4-2/19-20)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "20 ft., fly 60 ft. (good)", 
-    "alignment": "NG", 
-    "size": "Small", 
-    "languages": "Common, Sylvan", 
-    "strength": "7", 
-    "constitution": "12", 
-    "treasure": "standard", 
-    "init": "+5", 
-    "environment": "temperate forests", 
-    "source": "Bestiary", 
-    "charisma": "16", 
-    "fortitude": "+2", 
-    "spells": [
+  "dexterity": "21",
+  "ac": "17, касание 16, врасплох 11 (+5 Лвк, +1 естественная, +1 уклонение)",
+  "special_attacks": "особые стрелы",
+  "intelligence": "16",
+  "melee": "короткий меч +8 (1d4-2/19-20)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "20 футов, полёт 60 футов (хорошая маневренность)",
+  "alignment": "НД",
+  "size": "Небольшой",
+  "languages": "всеобщий, сильван",
+  "strength": "7",
+  "constitution": "12",
+  "treasure": "обычные",
+  "init": "+5",
+  "environment": "леса с умеренным климатом",
+  "source": "Bestiary",
+  "charisma": "16",
+  "fortitude": "+2",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 8):</b></p>\n<ul>\n    <li>Постоянные - определение мировоззрения (добро), определение мировоззрения (зло), определение мировоззрения (принципиальность), определение мировоззрения (хаос).</li>\n    <li>1/день - вечный образ (СЛ 19; только зрительные и звуковые элементы), низшее замешательство (СЛ 14), опутывание (СЛ 14), пляшущие огоньки, рассеивание магии, чтение мыслей (СЛ 15), щит.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Уворот, Фехтование",
+  "senses": "сумеречное зрение; Внимание +9",
+  "description": "Этот крохотный причудливо выглядящий гуманоид юрко порхает туда-сюда на ярких лёгких крыльях.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Pixie/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 8th)<p class=\"stat-block-2\">Constant-<i>detect chaos, detect evil, detect good, detect law</i></p><p class=\"stat-block-2\">1/day-<i>dancing lights, detect thoughts</i> (DC 15), <i>dispel magic, entangle</i> (DC 14), <i>lesser confusion</i> (DC 14), <i>permanent image</i> (DC 19; visual and auditory elements only), <i>shield</i></p>"
+          "body": "пикси сохраняет невидимость даже при атаках. Это постоянная способность, но пикси может приостановить или возобновить её в качестве свободного действия.",
+          "name": "Невидимость (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Pixie/Special Abilities/Invisibility",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "когда пикси выпускает стрелу из любого лука, он может изменить её свойства, посыпав волшебной пылью: если стрелу выпускает сам пикси, это требует свободного действия. Количество использований этой способности в день равно значению Харизмы пикси (16 раз в день для большинства), но она бесполезна для других существ, если пикси не делится пылью добровольно: в таком случае он сам выбирает эффект пыли, а её нанесение требует основного действия. Посыпанная стрела сохраняет волшебные свойства один раунд и в это время не наносит урона - при попадании срабатывает лишь эффект. Пикси выбирает один из трёх эффектов, когда наносит пыль (СЛ испытаний зависит от Харизмы пикси): <p><dfn>Обольщение:</dfn> цель должна пройти испытание Воли со СЛ 15 и при провале на 10 минут попадает под эффект, аналогичный заклинанию приворот (чудовище).</p> <p><dfn>Потеря памяти:</dfn> цель должна пройти испытание Воли со СЛ 15 и при провале подвергается эффекту заклинания манипуляция памятью (эффект может стереть из памяти лишь последние 5 минут - пикси обычно использует эту способность, чтобы цель забыла его и не пустилась в погоню).</p> <p><dfn>Усыпление:</dfn> цель должна пройти испытание Воли со СЛ 15 и при провале засыпает на 5 минут.</p>",
+          "name": "Особые стрелы (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Pixie/Special Abilities/Special Arrows",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Weapon Finesse", 
-    "senses": "low-light vision; Perception +9", 
-    "description": "This tiny, whimsical-looking humanoid darts about swiftly on wildly colored gossamer wings.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Pixie/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A pixie remains invisible even when it attacks. This ability is constant, but the pixie can suppress or resume it as a free action.", 
-                    "name": "Invisibility", 
-                    "url": "pfsrd://Bestiary/Monsters/Pixie/Special Abilities/Invisibility", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When a pixie fires an arrow from any bow, it can decide to change the arrow's properties by sprinkling it with magical pixie dust. Doing so is a free action as long as the pixie is the one who fires the arrow. A pixie can generate a number of uses of dust equal to its Charisma score each day (16 uses per day for most pixies)&mdash;the dust is useless to another creature unless the pixie gives the dust freely. In this case, the pixie chooses what effect the dust will have on an arrow when it is applied, and it takes a standard action to apply the dust to the arrow. Once pixie dust is applied to an arrow, the pixie's chosen effect persists on the arrow for only 1 round. As long as an arrow is altered in this way, it does not inflict damage when it hits&mdash;it only causes its new effect. A pixie can choose any one of the following three effects when dusting an arrow. Save DCs are Charisma-based.<p class=\"stat-block-2\"><i>Charm</i>: The target must succeed on a DC 15 Will save or be affected as though by a <i>charm monster</i> spell for 10 minutes.</p><p class=\"stat-block-2\"><i>Memory Loss</i>: The target must succeed on a DC 15 Will save or be affected by a <i>modify memory</i> spell (this effect can only eliminate the previous 5 minutes of memory&mdash;a pixie typically uses this ability to make the target forget it encountered the pixie so it won't chase the pixie when he flees).</p><p class=\"stat-block-2\"><i>Sleep</i>: The target must succeed on a DC 15 Will save or fall asleep for 5 minutes.</p>", 
-                    "name": "Special Arrows", 
-                    "url": "pfsrd://Bestiary/Monsters/Pixie/Special Abilities/Special Arrows", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Perhaps the best-known and most elusive of all fey creatures, pixies live in the deepest, most pristine forests, but their insatiable curiosity often leads them far from home. Most pixies stand just over 2 feet tall&mdash;though they typically fly about the eye level of creatures they're conversing with in order to maintain eye contact&mdash;and weigh about 30 pounds. Pixies talk quickly and easily become overexcited.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Strange beings both of and beyond the natural world, pixies have magic that occasionally favors them in strange ways. For example, one out of every 10 pixies exhibits an additional spell-like ability that it can use once per day (caster level 8th), usually <i>baleful polymorph</i>, <i>beast shape II</i> (Tiny creatures only), or even a powerful spell like <i>irresistible dance</i>. Alternatively, you can change the types of effects that pixie dust can have on arrows&mdash;as a general rule, these alternate effects should be mind-affecting effects. <i>Confusion</i>, <i>fear</i>, <i>hideous laughter</i>, and <i>hypnotism</i> are all good choices for variant pixie arrow powers. You should take care when assigning alternate powers to a pixie, though, since doing so can create a threat that far exceeds what their physical statistics (and relatively low CR) can logically support.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "18 (4d6+4)", 
-    "wisdom": "15", 
-    "defensive_abilities": "invisibility", 
-    "creature_type": "Fey", 
-    "dr": "10/cold iron", 
-    "ranged": "longbow +8 (1d6-2/&times;3)", 
-    "name": "Pixie", 
-    "base_attack": "+2", 
-    "skills": "Acrobatics +12, Bluff +10, Escape Artist +12, Fly +18, Knowledge (nature) +10, Perception +9, Sense Motive +9, Stealth +16, Use Magic Device +10", 
-    "reflex": "+9", 
-    "cmd": "15", 
-    "cmb": "-1", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary/Monsters/Pixie", 
-    "sr": "15", 
-    "organization": "solitary, gang (2-4), band (6-11), or tribe (20-80)"
+      ]
+    },
+    {
+      "body": "<p>Пикси - это самые известные и неуловимые представители народа фей. Они живут в глубине нетронутых лесов, но неутолимое любопытство частенько уводит их далеко от дома. Весят пикси около 30 фунтов, а ростом чуть больше 2 футов, хотя обычно они порхают на уровне головы существа, с которым разговаривают, чтобы смотреть ему в глаза. Речь пикси очень быстра, и они легко перевозбуждаются под действием новых впечатлений.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Эти странные существа немного не от мира сего и несут в себе магию, которая иногда проявляется необычно. Например, один из 10 пикси обладает дополнительным псевдозаклинанием, которое может использовать раз в день (УЗ 8), обычно это губительный полиморф, облик зверя II (только маленькие существа) или даже мощное заклинание вроде безудержной пляски. Вы также можете изменить эффект их волшебной пыли - как правило, изменённые эффекты должны воздействовать на разум, поэтому замешательство, ужас, безудержный смех и гипноз прекрасно подойдут.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "18 (4d6+4)",
+  "wisdom": "15",
+  "defensive_abilities": "невидимость",
+  "creature_type": "Фея",
+  "dr": "10/холодное железо",
+  "ranged": "длинный лук +8 (1d6-2/×3)",
+  "name": "Пикси",
+  "base_attack": "+2",
+  "skills": "Акробатика +12, Блеф +10, Внимание +9, Знание (природа) +10, Изворотливость +12, Использование магических устройств +10, Полёт +18, Проницательность +9, Скрытность +16",
+  "reflex": "+9",
+  "cmd": "15",
+  "cmb": "-1",
+  "will": "+6",
+  "url": "pfsrd://Bestiary/Monsters/Pixie",
+  "sr": "15",
+  "organization": "одиночка, группа (2-4), банда (6-11) или племя (20-80)"
 }

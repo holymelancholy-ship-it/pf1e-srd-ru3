@@ -1,119 +1,119 @@
 {
-    "dexterity": "15", 
-    "ac": "16, touch 15, flat-footed 13 (+2 Dex, +1 dodge, +1 natural, +2 size)", 
-    "special_attacks": "wrath", 
-    "intelligence": "10", 
-    "melee": "3 blades +4 (1d4-1)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "fly 50 ft. (perfect)", 
-    "alignment": "LG", 
-    "size": "Tiny", 
-    "languages": "Celestial, Draconic, Infernal; truespeech", 
-    "strength": "6", 
-    "constitution": "11", 
-    "space": "2-1/2 ft.", 
-    "treasure": "none", 
-    "init": "+6", 
-    "environment": "any (Heaven)", 
-    "source": "Bestiary 3", 
-    "charisma": "12", 
-    "immune": "electricity, petrification", 
-    "fortitude": "+1", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "14, касание 13, врасплох 11 (+2 Лвк, +1 естественная, +1 уклонение)",
+  "special_attacks": "гнев",
+  "intelligence": "10",
+  "melee": "3 клинка +4 (1d4-1)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "полет 50 футов (безупречная маневренность)",
+  "alignment": "ПД",
+  "size": "Маленький",
+  "languages": "небесный, драконий, дьявольский; истинная речь",
+  "strength": "6",
+  "constitution": "11",
+  "space": "2,5 футов",
+  "treasure": "нет",
+  "init": "+6",
+  "environment": "любая (Небеса)",
+  "source": "Bestiary 3",
+  "charisma": "12",
+  "immune": "электричество, окаменение",
+  "fortitude": "+1",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 6; концентрация +7):</b></p>\n<ul>\n    <li>Постоянно - определение мировоззрения (зло).</li>\n    <li>Неограниченно - пляшущие огоньки (продолжительность длится до отмены).</li>\n    <li>3/день - исцеление легких ранений, защита от зла.</li>\n    <li>1/неделю - божественное откровение (УЗ 12, 6 вопросов).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Уворот, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов, определение мировоззрения (зло), сумеречное зрение; Внимание +7",
+  "description": "Что-то похожее на миниатюрный планетарий проносится по воздуху, периодически сверкая изнутри тонкими острыми лезвиями.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Archon/Harbinger/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th; concentration +7)<p class=\"stat-block-2\">Constant-<i>detect evil</i></p><p class=\"stat-block-2\">At will-<i>dancing lights</i> (duration lasts until dismissed)</p><p class=\"stat-block-2\">3/day-<i>cure light wounds</i>, <i>protection from evil</i></p><p class=\"stat-block-2\">1/week-<i>commune</i> (CL 12th, 6 questions)</p>"
+          "body": "раз в минуту архон-предвестник может испустить взрыв энергии, который наносит 2d6 урона силой соседним существам. Испытание Реакции со СЛ 12 уменьшает этот урон вдвое. Предвестник может исключить любую цель из этого взрыва, если пожелает, нанося урон только тем противникам, которых выберет. СЛ испытания основана на Харизме.",
+          "name": "Гнев (Wrath) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Archon/Harbinger/Special Abilities/Blades",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "предвестник может вытягивать из своего тела лезвия, чтобы наносить ими удары в качестве основных естественных атак. Эти клинки обладают бонусом улучшения +1 к броскам атаки и урона и считаются как магическими, так и добрыми для целей преодоления снижения урона.",
+          "name": "Клинки (Blades) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Archon/Harbinger/Special Abilities/Disassemble",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "у архонов-предвестников нет ауры угрозы и телепортации более могущественных архонов.",
+          "name": "Низший архон (Minor Archon) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Archon/Harbinger/Special Abilities/Minor Archon",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "предвестник может разделиться на составные части в качестве сопутствующего действия. Эффект аналогичен заклинанию газообразность за исключением того, что архонт сохраняет полную скорость полёта и СУ и не может пройти через щели диаметром менее 1 дюйма. Преображение обратно в планетарий является основным действием.",
+          "name": "Разборка (Disassemble) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Archon/Harbinger/Special Abilities/Wrath",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Improved Initiative", 
-    "senses": "darkvision 60 ft., detect evil, low-light vision; Perception +7", 
-    "description": "What appears to be a miniaturized orrery zips through the air, with thin, sharp blades flashing periodically from within.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Archon/Harbinger/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A harbinger can extend blades from its body to strike with as primary natural attacks. These blades possess a +1 enhancement bonus on attack and damage rolls, and are treated as both magic and good-aligned for the purposes of penetrating damage reduction.", 
-                    "name": "Blades", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Archon/Harbinger/Special Abilities/Blades", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a move-equivalent action, a harbinger can break apart into its components. This is treated as gaseous form, except the archon retains its full flight speed and DR, and cannot fit through gaps smaller than 1 inch in diameter. Reforming into an orrery is a standard action.", 
-                    "name": "Disassemble", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Archon/Harbinger/Special Abilities/Disassemble", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Harbinger archons lack the aura of menace and teleport abilities of more powerful archons.", 
-                    "name": "Minor Archon", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Archon/Harbinger/Special Abilities/Minor Archon", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per minute, a harbinger archon can emit a blast of energy that deals 2d6 points of force damage to adjacent creatures. A DC 12 Reflex save halves this damage. The harbinger can choose to omit any target from this blast that it desires, damaging only those foes it chooses. The save DC is Charisma-based.", 
-                    "name": "Wrath", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Archon/Harbinger/Special Abilities/Wrath", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Though counted among the least of the archons, harbingers nonetheless remain steadfast in their dedication to combating evil. These tiny beings serve as heralds and assistants for the forces of Heaven. While on the Material Plane, they advise mortals on how best to serve the causes of order and light. Some even venture to the other Outer Planes as minor ambassadors. Harbingers can also be bound into service as familiars, a role they accept eagerly, taking full responsibility for guiding their masters' souls toward salvation. A spellcaster must have the Improved Familiar feat, a lawful good alignment, and be an arcane caster level of 7th or higher to gain a harbinger familiar.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A harbinger resembles a whirling mechanical model of a planetary system. Its sun, moons, and planets are crafted of tiny glowing jewels whose color shifts with the harbinger's mood. Electric arcs and sparks of magical essence dance between its whirling pieces. The harbinger can dismantle itself into its component parts to squeeze through tiny gaps, its rings dissolving into glowing vapor while its star and planets remain. Harbingers shed light as brightly as a torch under normal conditions, but can dim to a faint glow if desired, and frequently spin off bits of their essence into <i>dancing lights</i>.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A harbinger archon's voice resembles the ringing of a dozen tiny bells, and regardless of the language the archon speaks, it retains that tinkling musical quality.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Most harbinger archons form from souls that led simple lives of wisdom and piety before their deaths. They remember nothing of their mortal existences, but retain a decidedly practical, if parochial, view of worldly matters. Only rarely does a harbinger want for a parable or proverb apropos to the task at hand.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "16 (3d10)", 
-    "reach": "0 ft.", 
-    "wisdom": "13", 
-    "creature_type": "Outsider", 
-    "special_qualities": "disassemble, minor archon", 
-    "dr": "5/evil", 
-    "name": "Archon, Harbinger", 
-    "base_attack": "+3", 
-    "skills": "Diplomacy +7, Fly +20, Knowledge (planes) +6, Knowledge (religion) +6, Perception +7, Sense Motive +7", 
-    "reflex": "+5", 
-    "cmd": "12", 
-    "cmb": "+3", 
-    "will": "+4; +4 vs. poison", 
-    "url": "pfsrd://Bestiary 3/Monsters/Archon/Harbinger", 
-    "organization": "solitary, pair, or constellation (3-12)", 
-    "creature_subtype": "archon, extraplanar, good, lawful"
+      ]
+    },
+    {
+      "body": "<p>Хотя предвестники считаются одними из самых слабых архонов, они, тем не менее, остаются непоколебимыми в своей приверженности борьбе со злом. Эти крошечные существа служат глашатаями и помощниками небесных сил. Находясь на Материальном Плане, они советуют смертным, как лучше всего служить делу порядка и света. Некоторые даже отправляются на другие Внешние Планы в качестве младших послов. Предвестников также можно заставить служить в качестве фамильяров, роль, которую они охотно принимают, беря на себя полную ответственность за направление душ своих хозяев к спасению. Чтобы получить предвестника в качестве фамильяра заклинатель должен взять черту Улучшенный фамильяр, иметь принципиальное доброе мировоззрение и быть мистическим заклинателем 7 или выше уровня.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Предвестник напоминает вращающуюся механическую модель планетарной системы. Его солнце, луны и планеты созданы из крошечных светящихся драгоценных камней, цвет которых меняется в зависимости от настроения предвестника. Электрические дуги и искры магической сущности танцуют между вращающимися частями. Предвестник может разбираться на составные части, чтобы протискиваться сквозь крошечные щели, его кольца растворяются в светящийся пар, а звезда и планеты остаются. Предвестники излучают свет так же ярко, как факел в нормальных условиях, но при желании могут тускнеть до слабого свечения и часто превращают частички своей сущности в пляшущие огоньки.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Голос архона-предвестника напоминает звон дюжины крошечных колокольчиков, и, независимо от языка, на котором говорит архон, он сохраняет это звенящее музыкальное качество.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Большинство архонов-предвестников формируются из душ, которые перед смертью вели простую жизнь, полную мудрости и благочестия. Они ничего не помнят о своём смертном существовании, но сохраняют решительно практичный, хотя и ограниченный взгляд на мирские дела. Лишь изредка предвестник вспоминает притчи или пословицы, относящиеся к поставленной задаче.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "16 (3d10)",
+  "reach": "0 футов",
+  "wisdom": "13",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "разборка, низший архон",
+  "dr": "5/зло",
+  "name": "Архон-предвестник",
+  "base_attack": "+3",
+  "skills": "Дипломатия +7, Полет +20, Знание (планы) +6, Знание (религия) +6, Внимание +7, Проницательность +7",
+  "reflex": "+5",
+  "cmd": "12",
+  "cmb": "+3",
+  "will": "+4 (+4 против яда)",
+  "url": "pfsrd://Bestiary 3/Monsters/Archon/Harbinger",
+  "organization": "одиночка, пара или созвездие (3-12)",
+  "creature_subtype": "архон, экстрапланарный, добрый, принципиальный"
 }

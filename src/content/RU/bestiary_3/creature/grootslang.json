@@ -1,98 +1,98 @@
 {
-    "dexterity": "19", 
-    "ac": "31, touch 11, flat-footed 26 (+4 Dex, +1 dodge, +20 natural, -4 size)", 
-    "special_attacks": "impaling bite, thunderous stomp (DC 28), trample (2d6+19, DC 33)", 
-    "intelligence": "15", 
-    "melee": "bite +30 (4d8+13/19-20), 2 stomps +27 (2d6+6), tail slap +27 (2d6+6)", 
-    "cr": "16", 
-    "xp": "76,800", 
-    "speed": "40 ft., swim 30 ft.", 
-    "alignment": "CE", 
-    "size": "Gargantuan", 
-    "languages": "Aquan, Common, Draconic", 
-    "strength": "36", 
-    "constitution": "26", 
-    "space": "20 ft.", 
-    "treasure": "double (at least 50% gems)", 
-    "init": "+4", 
-    "environment": "warm lakes and rivers", 
-    "source": "Bestiary 3", 
-    "charisma": "15", 
-    "fortitude": "+20", 
-    "type": "creature", 
-    "feats": "Awesome Blow, Bleeding Critical, Cleave, Critical Focus, Dodge, Improved Bull Rush, Improved Critical (bite), Mobility, Multiattack, Power Attack, Spring Attack", 
-    "senses": "darkvision 120 ft., scent; Perception +28", 
-    "description": "This enormous beast has the combined features of an elephant and a serpent. Its tremendous maw sports six frightening tusks.", 
-    "sections": [
+  "dexterity": "19",
+  "ac": "35, касание 15, врасплох 30 (+4 Лвк, +20 естественная, +1 уклонение)",
+  "special_attacks": "громовой топот (СЛ 28), затаптывание (2d6+19, СЛ 33), пронзающий укус",
+  "intelligence": "15",
+  "melee": "укус +30 (4d8+13/19–20), 2 топота +27 (2d6+6), удар хвостом +27 (2d6+6)",
+  "cr": "16",
+  "xp": "76800",
+  "speed": "40 футов, плавание 30 футов",
+  "alignment": "ХЗ",
+  "size": "Гигантский (длинный)",
+  "languages": "акван, всеобщий, драконий",
+  "strength": "36",
+  "constitution": "26",
+  "space": "20 футов",
+  "treasure": "удвоенные (не менее 50% драгоценными камнями)",
+  "init": "+4",
+  "environment": "тёплые озёра и реки",
+  "source": "Bestiary 3",
+  "charisma": "15",
+  "fortitude": "+20",
+  "type": "creature",
+  "feats": "Бойня, Критическая точность, Критическое кровотечение, Мультиатака, Подвижность, Сметающий удар, Сокрушительный удар, Таран&#43;, Уворот, Удар на проходе, Улучшенный критический удар (укус)",
+  "senses": "ночное зрение 120 футов, нюх; Внимание +28",
+  "description": "Это огромное чудовище сочетает в себе черты слона и змеи. Его гигантская пасть усеяна шестью устрашающими бивнями.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Grootslang/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Grootslang/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a standard action, a grootslang that is fully immersed in water can teleport to another body of water without error. This ability functions like tree stride, but the grootslang can exit from any body of water within 1 mile so long as both the entry and exit are wide enough for the creature to enter.", 
-                    "name": "Aquatic Elusion", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Grootslang/Special Abilities/Aquatic Elusion", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A grootslang can make a bite attack against any creature it is grappling. If this attack hits, it is automatically treated as a critical threat.", 
-                    "name": "Impaling Bite", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Grootslang/Special Abilities/Impaling Bite", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a full-round action, a grootslang can rear up on its serpentine body to bring its massive forelimbs down with awesome force. The grootslang chooses two adjacent targets to be affected as though trampling them. In addition, each creature within 10 feet must make a DC 28 Reflex save or be knocked prone. The save DC is Constitution-based.", 
-                    "name": "Thunderous Stomp", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Grootslang/Special Abilities/Thunderous Stomp", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "в качестве основного действия полностью погружённый в воду грутсланг может безошибочно телепортироваться в другой водоём. Эта способность работает аналогично заклинанию <i>древесный путь</i>, но грутсланг может выйти из любого водоёма в пределах 1 мили, если вход и выход достаточно широки для того, чтобы существо могло поместится.",
+          "name": "Водная уловка (Aquatic Elusion) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Grootslang/Special Abilities/Aquatic Elusion",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Legends claim that the grootslang is a primordial creature as old as the world itself. Such tales state that in those ancient days, the gods&mdash;new to the crafting of things&mdash;made a terrible mistake in the grootslang's creation, for they gave it tremendous strength, cunning, and intellect. Upon realizing their mistake, the gods split the grootslang into separate creatures and thus created the first elephants and the first snakes. But one of the original grootslangs escaped, and from this first sire all other grootslangs were born. Scholars debate the veracity of such stories, and have looked to either biological or magical explanations of the creature's origins, but nevertheless bards and sages alike agree that the grootslang's fearsome reputation is well deserved.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "в качестве действия полного хода грутсланг может подняться на змеевидное тело, чтобы с огромной силой обрушить массивные передние конечности. Грутсланг выбирает две соседние цели, которые подвергаются затаптыванию. Кроме того, каждое существо в пределах 10 футов должно пройти испытание Реакции со СЛ 28 и при провале оно окажется распластано. СЛ испытания основана на Выносливости.",
+          "name": "Громовой топот (Thunderous Stomp) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Grootslang/Special Abilities/Impaling Bite",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>A grootslang's thick, leathery hide has a metallic sheen and a dull copper color, shot through with thin veins of green. Both males and females grow to a length of 60 feet and stand 20 feet tall. Little differentiation exists between sexes save for a lighter green hue to the female's hide. Grootslangs can weigh 20 tons and live up to 500 years.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>All grootslangs covet gems, particularly diamonds, and despite the creatures' lust for cruelty, victims can often bargain for their freedom by offering a grootslang enough precious gems.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "грутсланг может совершить атаку укусом по захваченному существу. При попадании она автоматически получает шанс нанести критический удар.",
+          "name": "Пронзающий укус (Impaling Bite) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Grootslang/Special Abilities/Thunderous Stomp",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "283 (21d10+168)", 
-    "reach": "20 ft.", 
-    "wisdom": "20", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "aquatic elusion, hold breath", 
-    "dr": "10/magic", 
-    "name": "Grootslang", 
-    "base_attack": "+21", 
-    "skills": "Acrobatics +15 (+19 when jumping), Bluff +4, Intimidate +12, Perception +28, Sense Motive +13, Stealth +10, Swim +45", 
-    "reflex": "+16", 
-    "cmd": "53 (55 vs. trip)", 
-    "cmb": "+38", 
-    "will": "+12", 
-    "url": "pfsrd://Bestiary 3/Monsters/Grootslang", 
-    "sr": "27", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Легенды гласят, что грутсланг — это первобытное существо, столь же древнее, как и сам мир. В таких сказаниях говорится, что в те древние времена боги — новички в сотворении вещей — совершили ужасную ошибку при создании грутсланга, наделив его огромной силой, хитростью и интеллектом. Осознав свою ошибку, боги разделили грутсланга на отдельных существ и таким образом создали первых слонов и первых змей. Но один из первородных грутслангов сбежал, и от этого первого создателя родились все остальные грутсланги. Учёные спорят о достоверности таких историй и рассматривают биологические или магические объяснения происхождения существа, но тем не менее барды и мудрецы сходятся во мнении, что устрашающая репутация грутсланга вполне заслужена.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Толстая, кожистая шкура грутсланга имеет металлический блеск и тусклый медный цвет, пронизанный тонкими зелёными прожилками. И самцы, и самки достигают длины 60 футов и высоты 20 футов. Между полами практически нет различий, за исключением более светлого зелёного оттенка шкуры самок. Грутсланги могут весить 20 тонн и жить до 500 лет.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Все грутсланги жаждут драгоценных камней, особенно алмазов, и, несмотря на  жестокость, жертвы часто могут выторговать свободу, предложив грутслангу достаточное количество драгоценных камней.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "283 (21d10+168)",
+  "reach": "20 футов",
+  "wisdom": "20",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "водная уловка, задержка дыхания",
+  "dr": "10/магия",
+  "name": "Грутсланг",
+  "base_attack": "+21",
+  "skills": "Акробатика +15 (+19 при прыжках), Блеф +4, Внимание +28, Запугивание +12, Плавание +45, Проницательность +13, Скрытность +10",
+  "reflex": "+16",
+  "cmd": "53 (55 против сбивания с ног)",
+  "cmb": "+38",
+  "will": "+12",
+  "url": "pfsrd://Bestiary 3/Monsters/Grootslang",
+  "sr": "27",
+  "organization": "одиночка"
 }

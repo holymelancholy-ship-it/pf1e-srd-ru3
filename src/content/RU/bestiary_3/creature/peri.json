@@ -1,98 +1,98 @@
 {
-    "dexterity": "24", 
-    "ac": "30, touch 18, flat-footed 22 (+7 Dex, +1 dodge, +12 natural)", 
-    "special_attacks": "burn (2d6, DC 23), whirlwind dance", 
-    "intelligence": "21", 
-    "resist": "acid 10, cold 10", 
-    "melee": "+2 flaming burst scimitar +27/+22/+17/+12 (1d6+11/18-20 plus 1d6 fire), 2 wings +20 (1d6+3 plus burn)", 
-    "cr": "14", 
-    "xp": "38,400", 
-    "speed": "30 ft., fly 90 ft. (good)", 
-    "alignment": "NG", 
-    "size": "Medium", 
-    "languages": "Celestial, Common, Draconic, Elven, Ignan; telepathy 100 ft.", 
-    "strength": "22", 
-    "constitution": "19", 
-    "immune": "electricity, fire", 
-    "treasure": "triple (+2 flaming burst scimitar, other treasure)", 
-    "init": "+7", 
-    "environment": "any good-aligned plane", 
-    "source": "Bestiary 3", 
-    "charisma": "26", 
-    "fortitude": "+12", 
-    "spells": [
+  "dexterity": "24",
+  "ac": "30, касание 18, врасплох 22 (+7 Лвк, +12 естественная, +1 уклонение)",
+  "special_attacks": "поджигание (2d6, СЛ 23), танец вихря",
+  "intelligence": "21",
+  "resist": "кислота 10, холод 10",
+  "melee": "+2 скимитар огненного взрыва +27/+22/+17/+12 (1d6+11/18-20 и 1d6 урона огнём), 2 крыла +20 (1d6+3 и поджигание)",
+  "cr": "14",
+  "xp": "38400",
+  "speed": "30 футов, полёт 90 футов (хорошая манёвренность)",
+  "alignment": "НД",
+  "size": "Средний",
+  "languages": "небесный, всеобщий, драконий, эльфийский, игнан; телепатия 100 футов",
+  "strength": "22",
+  "constitution": "19",
+  "immune": "электричество, огонь",
+  "treasure": "утроенные (+2 скимитар огненного взрыва, другие сокровища)",
+  "init": "+7",
+  "environment": "любой добрый План",
+  "source": "Bestiary 3",
+  "charisma": "26",
+  "fortitude": "+12",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 15; концентрация +23):</b></p>\n<ul>\n    <li>Постоянно - огненный щит (горячий щит).</li>\n    <li>Неограниченно - помощь, пламенный прыжок, пиротехника (СЛ 20), опаляющий луч.</li>\n    <li>3/день - огненный шар (СЛ 21), огненный столп (СЛ 23), огненная стена.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Защитная стойка, Боевые рефлексы, Уворот, Внушительная стойкость, Разоружение+, Стальная воля, Подвижность, Сокрушительный удар, Удар на проходе, Вихрь ударов",
+  "senses": "ночное зрение 60 футов, сумеречное зрение, дымное зрение; Внимание +26",
+  "description": "Эта красивая женщина-альбинос окутана крыльями яркого пламени.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Peri/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 15th; concentration +23)<p class=\"stat-block-2\">Constant-<i>fire shield</i> (warm shield)</p><p class=\"stat-block-2\">At will-<i>aid</i>, <i>flame jump</i>, <i>pyrotechnics</i> (DC 20), <i>scorching ray</i></p><p class=\"stat-block-2\">3/day-<i>fireball</i> (DC 21), <i>flame strike</i> (DC 23), <i>wall of fire</i></p>"
+          "body": "пери может видеть сквозь огонь, туман и дым без штрафов.",
+          "name": "Дымное зрение (Smoke Sight) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Peri/Special Abilities/Flame Jump",
+          "ability_types": {
+            "ability_type": "Пс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "пери может войти в любой огонь, равный размеру пери или больше, и переместиться на любое расстояние к другому огню за один раунд, независимо от расстояния между ними. В остальном эта способность действует как высшая телепортация (уровень заклинателя 14), но пери может перемещать только себя и до 50 фунтов предметов.",
+          "name": "Пламенный прыжок (Flame Jump) (Пс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Peri/Special Abilities/Smoke Sight",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "один раз в день в качестве действия полного хода пери может вращаться во всё более быстром вихре танца, превращаясь во вращающийся огненный вихрь высотой от 10 до 40 футов на срок до 9 раундов. Эта способность действует подобно вихрю (испытание Реакции со СЛ 26), но любое существо, вступающее в контакт с вихрем или пойманное внутри него, получает 2d6+6 урона огнём и становится целью поджигания. СЛ испытания зависит от Ловкости.",
+          "name": "Танец вихря (Whirlwind Dance) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Peri/Special Abilities/Whirlwind Dance",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Expertise, Combat Reflexes, Dodge, Great Fortitude, Improved Disarm, Iron Will, Mobility, Power Attack, Spring Attack, Whirlwind Attack", 
-    "senses": "darkvision 60 ft., low-light vision, smoke sight; Perception +26", 
-    "description": "This beautiful albino woman is wreathed in wings of brilliant flame.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Peri/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A peri can enter any fire equal to the peri's size or larger and travel any distance to another fire in a single round, regardless of the distance between the two. This ability otherwise functions as greater teleport (caster level 14th), but the peri can transport only itself and up to 50 pounds of objects.", 
-                    "name": "Flame Jump", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Peri/Special Abilities/Flame Jump", 
-                    "ability_types": {
-                        "ability_type": "Spell-Like"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A peri can see through fire, fog, and smoke without penalty.", 
-                    "name": "Smoke Sight", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Peri/Special Abilities/Smoke Sight", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per day as a full-round action, a peri can spin in an ever-faster, whirling dance, transforming itself into a spinning vortex of flame 10 to 40 feet high for up to 9 rounds. This ability functions as the whirlwind ability (DC 26 Reflex save), but any creature that comes in contact with the whirlwind or is caught inside it takes 2d6+6 points of fire damage and is subject to the peri's burn special attack. The save DC is Dexterity-based.", 
-                    "name": "Whirlwind Dance", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Peri/Special Abilities/Whirlwind Dance", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Peris are a race of celestials native to the good-aligned Outer Planes, but they are also often found in the company of mortals on the Material Plane. Believed to be the descendants of fallen angels, peris do penance for their ancestors' sins before they can earn a place in paradise. As a result, peris work tirelessly to aid and support good heroes of the mortal realms in a never-ending battle against evil. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Peris hate the evil fiends known as divs, who constantly seek to ruin the good works of mortals. Peris often work to repair damage wrought by the destructive divs. For their part, the divs take great pleasure in tormenting and persecuting peris, locking the fiery-winged celestials in cages of cold iron and endlessly torturing them.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "180 (19d10+76)", 
-    "wisdom": "19", 
-    "creature_type": "Outsider", 
-    "dr": "10/cold iron and evil", 
-    "name": "Peri", 
-    "base_attack": "+19", 
-    "skills": "Acrobatics +29, Diplomacy +30, Fly +33, Heal +23, Knowledge (planes) +27, Knowledge (religion) +24, Perception +26, Perform (any one) +30, Sense Motive +26, Spellcraft +27, Stealth +29", 
-    "reflex": "+18", 
-    "cmd": "43 (45 disarm)", 
-    "cmb": "+25 (+27 disarm)", 
-    "will": "+17", 
-    "url": "pfsrd://Bestiary 3/Monsters/Peri", 
-    "sr": "25", 
-    "organization": "solitary or pair", 
-    "creature_subtype": "good, native"
+      ]
+    },
+    {
+      "body": "<p>Пери - народ небожителей, обитающий на Внешних Планах доброго мировоззрения, но их также часто можно встретить в компании смертных на Материальном Плане. Считающиеся потомками падших ангелов, пери должны раскаиться в грехах своих предков, прежде чем смогут заслужить место в раю. В результате пери неустанно работают, помогая и поддерживая добрых героев царств смертных в нескончаемой битве со злом.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Пери ненавидят злых бестий, известных как дивы, которые постоянно стремятся разрушить добрые дела смертных. Пери часто работают над устранением повреждений, нанесённых деструктивными дивами. Со своей стороны, дивы получают огромное удовольствие, терзая и преследуя пери, запирая огнекрылых небожителей в клетки из холодного железа и без конца истязая их.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "180 (19d10+76)",
+  "wisdom": "19",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/холодное железо и зло",
+  "name": "Пери",
+  "base_attack": "+19",
+  "skills": "Акробатика +29, Дипломатия +30, Полет +33, Лечение +23, Знание (планы) +27, Знание (религия) +24, Внимание +26, Исполнение (одно любое) +30, Проницательность +26, Колдовство +27, Скрытность +29",
+  "reflex": "+18",
+  "cmd": "43",
+  "cmb": "+25",
+  "will": "+17",
+  "url": "pfsrd://Bestiary 3/Monsters/Peri",
+  "sr": "25",
+  "organization": "одиночка или пара",
+  "creature_subtype": "добрый, местный"
 }

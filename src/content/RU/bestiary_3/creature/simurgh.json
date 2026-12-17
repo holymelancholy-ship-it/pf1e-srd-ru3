@@ -1,106 +1,106 @@
 {
-    "dexterity": "16", 
-    "ac": "34, touch 10, flat-footed 30 (+3 Dex, +1 dodge, +24 natural, -4 size)", 
-    "special_attacks": "banishing swipe, glaring ray, radiant feathers", 
-    "intelligence": "16", 
-    "racial_modifiers": "+10 Knowledge (all)", 
-    "resist": "acid 10, cold 10, electricity 10", 
-    "melee": "bite +32 (2d8+12 plus 2d6 fire), 2 claws +32 (2d8+12 plus 2d6 fire), tail slap +30 (1d4+6 plus banishing swipe)", 
-    "cr": "18", 
-    "xp": "153,600", 
-    "speed": "40 ft., fly 120 ft. (good)", 
-    "alignment": "NG", 
-    "size": "Gargantuan", 
-    "languages": "Celestial, Common, Draconic; tongues", 
-    "strength": "34", 
-    "constitution": "27", 
-    "space": "20 ft.", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "warm deserts or mountains", 
-    "source": "Bestiary 3", 
-    "charisma": "23", 
-    "immune": "ability damage, ability drain, disease, fire, negative energy, petrification, poison, sleep", 
-    "fortitude": "+22", 
-    "spells": [
+  "dexterity": "16",
+  "ac": "38, касание 14, врасплох 34 (+3 Лвк, +24 естественная, +1 уклонение)",
+  "special_attacks": "изгоняющий удар, ослепительный луч, сияющие перья",
+  "intelligence": "16",
+  "racial_modifiers": "+10 к Знанию (все)",
+  "resist": "кислота 10, холод 10, электричество 10",
+  "melee": "укус +32 (2d8+12 и 2d6 урона огнём), 2 удара когтями +32 (2d8+12 и 2d6 урона огнём), удар хвостом +30 (1d4+6 и изгоняющий удар)",
+  "cr": "18",
+  "xp": "153600",
+  "speed": "40 футов, полёт 120 футов (хорошая манёвренность)",
+  "alignment": "НД",
+  "size": "Гигантский (высокий)",
+  "languages": "небесный, всеобщий, драконий; полиглот",
+  "strength": "34",
+  "constitution": "27",
+  "space": "20 футов",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "тёплые пустыни и горы",
+  "source": "Bestiary 3",
+  "charisma": "23",
+  "immune": "урон характеристикам, вытягивание характеристик, болезни, огонь, негативная энергия, окаменение, яд, сон",
+  "fortitude": "+22",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 16; концентрация +22):</b></p>\n<ul>\n    <li>Постоянно - определение мировоззрения (зло), обнаружение магии, полиглот.</li>\n    <li>Неограниченно - свет\" class=\"link\">дневной свет</a>, место истины (СЛ 18).</li>\n    <li>3/день - огненный столп (СЛ 21), массовое исцеление критических ранений.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Защитная стойка, Боевые рефлексы, Уворот, Атака в полете, Парение, Разоружение+, Улучшенная инициатива, Стальная воля, Подвижность, Мультиатака, Сильная хватка, Вираж",
+  "senses": "ночное зрение 60 футов, определение мировоззрения (зло), обнаружение магии, сумеречное зрение; Внимание +27",
+  "description": "У этого массивного существа тело великолепной птицы, но голова царственного пса.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Simurgh/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 16th; concentration +22)<p class=\"stat-block-2\">Constant-<i>detect evil</i>, <i>detect magic</i>, <i>tongues</i></p><p class=\"stat-block-2\">At will-<i>daylight, zone of truth</i> (DC 18)</p><p class=\"stat-block-2\">3/day-<i>flame strike</i> (DC 21), <i>mass cure critical wounds</i></p>"
+          "body": "существа в пределах 50 футов от симурга чувствуют, как на них накатывает ощущение мира, как если бы они были затронуты спокойствием, за исключением того, что симург может выбирать, какие существа затронуты. Испытание Воли со СЛ 28 отменяет эффекты этой ауры на 1 раунд, но каждый раунд необходимо проходить новое испытание, чтобы продолжать сопротивляться эффектам. Испытание основано на Харизме.",
+          "name": "Аура мира (Aura of Peace) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Simurgh/Special Abilities/Aura of Peace",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "симург может использовать сияющий хвост, чтобы возвращать существ в их родные планы. Вдобавок к получению урона, любое экстрапланарное существо, которого коснулся хвост симурга, должно пройти испытание Воли со СЛ 28 и при провале оно подвергнется изгнанию. Прошедшее испытание существо не может быть целью изгоняющего удара того же симурга в течение следующих 24 часов. СЛ испытания основана на Харизме.",
+          "name": "Изгоняющий удар (Banishing Swipe) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Simurgh/Special Abilities/Banishing Swipe",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве основного действия симург может выпустить огненный луч яркого света из глаз на дистанцию 100 футов.",
+          "name": "Ослепительный луч (Glaring Ray) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Simurgh/Special Abilities/Glaring Ray",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "один раз в день в качестве основного действия симург может распустить мерцающие хвостовые перья и поразить врагов 100-футовым конусом сияющего света. За исключением размера, эта атака аналогична радужным брызгам (СЛ 28). Испытание основано на Харизме.",
+          "name": "Сияющие перья (Radiant Feathers) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Simurgh/Special Abilities/Radiant Feathers",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Expertise, Combat Reflexes, Dodge, Flyby Attack, Hover, Improved Disarm, Improved Initiative, Iron Will, Mobility, Multiattack, Snatch, Wingover", 
-    "senses": "darkvision 60 ft., detect evil, detect magic, low-light vision; Perception +27", 
-    "description": "This massive creature has the body of a resplendent bird but the head of a regal canine.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Simurgh/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Creatures within a 50-foot spread from a simurgh feel a sensation of peace wash over them, as if affected by calm emotions, except the simurgh can choose which creatures are affected. A DC 28 Will save negates the effects of this aura for 1 round, but a new save must be made each round to continue to resist the effects. The saving throw is Charisma-based.", 
-                    "name": "Aura of Peace", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Simurgh/Special Abilities/Aura of Peace", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A simurgh can use its radiant tail to return creatures to their native planes. In addition to taking damage, any extraplanar creature touched by a simurgh's tail must succeed at a DC 28 Will save or be affected as if by banishment. A creature that makes this save cannot be affected by the same simurgh's banishing swipe for the next 24 hours. The save DC is Charisma-based.", 
-                    "name": "Banishing Swipe", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Simurgh/Special Abilities/Banishing Swipe", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A simurgh can blast a fiery ray of brilliant light from its eyes as a standard action to a range of 100 feet.", 
-                    "name": "Glaring Ray", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Simurgh/Special Abilities/Glaring Ray", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per day as a standard action, a simurgh can fan out its glimmering tail feathers and blast its foes with a 100-foot cone of radiant light from its tail. Aside from its size, this attack is identical to a prismatic spray (DC 28). The save is Charisma-based.", 
-                    "name": "Radiant Feathers", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Simurgh/Special Abilities/Radiant Feathers", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Regarded as living legends, simurghs are held in high regard by desert dwellers. Those who live in the desert lands where these benevolent creatures sometimes reside consider it a lifetime's worth of luck even to spot one soaring through the sky. Simurghs prefer to keep to themselves, well out of the way of lesser creatures and their often dubious morals, though they can be relied upon for aid when called by those in true need and with a pure heart. A simurgh can live for thousands of years, and frequent mentions of these giant avian beings throughout a region's historical record are more often than not sightings of the same creature.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "324 (24d10+192)", 
-    "reach": "20 ft.", 
-    "wisdom": "19", 
-    "creature_type": "Magical Beast", 
-    "ranged": "glaring ray +23 touch (20d6 fire)", 
-    "name": "Simurgh", 
-    "base_attack": "+24", 
-    "skills": "Diplomacy +26, Fly +7, Heal +14, Knowledge (arcana) +33, Knowledge (dungeoneering) +21, Knowledge (all others) +15, Perception +27, Perform (sing) +19, Survival +14", 
-    "reflex": "+17", 
-    "cmd": "54", 
-    "cmb": "+40", 
-    "will": "+14", 
-    "url": "pfsrd://Bestiary 3/Monsters/Simurgh", 
-    "aura": "peace (50 ft.)", 
-    "sr": "29", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Симурги, считающиеся живыми легендами, пользуются большим уважением у жителей пустыни. Те, кто живёт в пустынных землях, где иногда обитают эти доброжелательные существа, считают удачей всей жизни хотя бы увидеть парящего в небе. Симурги предпочитают держаться особняком, подальше от низших существ и их часто сомнительных нравов, хотя на них можно положиться в плане помощи, когда их зовут те, кто действительно нуждается и обладает чистым сердцем. Симург может жить тысячи лет, и частые упоминания об этих гигантских летающих существах в исторических записях одного региона чаще всего являются наблюдениями одного и того же существа.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "324 (24d10+192)",
+  "reach": "20 футов",
+  "wisdom": "19",
+  "creature_type": "Волшебный зверь",
+  "ranged": "ослепительный луч +23 касательная (20d6 урона огнём)",
+  "name": "Симург",
+  "base_attack": "+24",
+  "skills": "Дипломатия +26, Полет +7, Лечение +14, Знание (магия) +33, Знание (подземелья) +21, Знание (все остальные) +15, Внимание +27, Исполнение (пение) +19, Выживание +14",
+  "reflex": "+17",
+  "cmd": "54",
+  "cmb": "+40",
+  "will": "+14",
+  "url": "pfsrd://Bestiary 3/Monsters/Simurgh",
+  "aura": "аура мира (50 футов)",
+  "sr": "29",
+  "organization": "одиночка"
 }

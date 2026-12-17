@@ -1,104 +1,104 @@
 {
-    "dexterity": "17", 
-    "ac": "27, touch 19, flat-footed 24 (+8 armor, +6 deflection, +3 Dex)", 
-    "intelligence": "13", 
-    "resist": "acid 10, fire 10", 
-    "melee": "+2 returning spear +23/+18/+13/+8 (1d8+8/&times;3)", 
-    "cr": "12", 
-    "xp": "19,200", 
-    "speed": "30 ft., fly 100 ft. (perfect)", 
-    "alignment": "CN", 
-    "size": "Medium", 
-    "languages": "Celestial, Common; tongues", 
-    "strength": "18", 
-    "constitution": "20", 
-    "immune": "cold, electricity, poison", 
-    "treasure": "triple (+2 breastplate, +2 returning spear, other treasure)", 
-    "init": "+3", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "23", 
-    "fortitude": "+10", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "27, касание 19, врасплох 24 (+3 Лвк, +8 броня, +6 отклонение)",
+  "intelligence": "13",
+  "resist": "кислота 10, огонь 10",
+  "melee": "+2 возвращающееся копье +23/+18/+13/+8 (1d8+8/x3)",
+  "cr": "12",
+  "xp": "19200",
+  "speed": "30 футов, полет 100 футов (безупречная маневренность)",
+  "alignment": "ХН",
+  "size": "Средний",
+  "languages": "небесный, всеобщий; полиглот",
+  "strength": "18",
+  "constitution": "20",
+  "immune": "холод, электричество, яд",
+  "treasure": "утроенные (+2 нагрудник, +2 возвращающееся копье, другие сокровища)",
+  "init": "+3",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "23",
+  "fortitude": "+10",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 12; концентрация +18):</b></p>\n<ul>\n    <li>Постоянные - зрение некроманта, полиглот.</li>\n    <li>Неограниченно - помощь, защита от смерти, посмертный покой, планарный переход (только себя и скакуна).</li>\n    <li>3/день - вызов грозы (СЛ 21), божественная мощь, гейс/миссия.</li>\n    <li>1/день - дыхание жизни, излечение, призыв (8 круг, 1 слейпнир 100%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бой верхом, Сокрушительный удар, Удар на скаку, Эксперт (Верховая езда), Лихой натиск, Затаптывание, Жестокий удар, Уверенное владение оружием (копье)",
+  "senses": "ночное зрение 60 футов, зрение некроманта; Внимание +24",
+  "description": "Окруженная молниями, эта впечатляющая женщина-воин носит сверкающий золотой нагрудник и вооружена сверкающим копьем.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Valkyrie/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th; concentration +18)<p class=\"stat-block-2\">Constant-<i>deathwatch</i>, <i>tongues</i></p><p class=\"stat-block-2\">At will-<i>aid</i>, <i>death ward</i>, <i>gentle repose</i>, <i>plane shift</i> (self and mount only)</p><p class=\"stat-block-2\">3/day-<i>call lightning storm</i> (DC 21), <i>divine power</i>, <i>geas/quest</i></p><p class=\"stat-block-2\">1/day-<i>breath of life</i>, <i>heal</i>, summon (level 8, 1 sleipnir 100%)</p>"
+          "body": "Валькирия опытна в ношении всех видов доспехов. Доспех никогда не влияет на скорость валькирии, и валькирия не получает штрафа за доспех при проверке Верховой езды.",
+          "name": "Боевая подготовка (Battle Trained) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Valkyrie/Special Abilities/Battle Trained",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "Валькирия может вытащить душу из только что умершего тела и поместить её в своё копьё для транспортировки на Внешние Планы. Это действует как вместилище для души, но мёртвое существо должно желать, чтобы его душу забрали. Если существо не желает, эта способность не действует.",
+          "name": "Выбрать убитого (Choose the Slain) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Valkyrie/Special Abilities/Choose the Slain",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "Валькирия добавляет свой модификатор Харизмы в качестве бонуса отражения к Классу Брони.",
+          "name": "Святое рвение (Holy Zeal) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Valkyrie/Special Abilities/Holy Zeal",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Mounted Combat, Power Attack, Ride-By Attack, Skill Focus (Ride), Spirited Charge, Trample, Vital Strike, Weapon Focus (spear)", 
-    "senses": "darkvision 60 ft., deathwatch; Perception +24", 
-    "description": "Surrounded by lightning, this impressive female warrior wears a gleaming golden breastplate and carries a shining spear.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Valkyrie/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A valkyrie is proficient with all armor. Armor never impacts a valkyrie's speed, nor does a valkyrie take armor check penalties on Ride checks.", 
-                    "name": "Battle Trained", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Valkyrie/Special Abilities/Battle Trained", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A valkyrie can draw the soul from a newly dead body and store it in her spear for transport to the Outer Planes. This functions as soul bind, but the dead creature must be willing to have its soul taken. If the creature is unwilling, this ability has no effect.", 
-                    "name": "Choose the Slain", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Valkyrie/Special Abilities/Choose the Slain", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A valkyrie adds her Charisma modifier as a deflection bonus to her Armor Class.", 
-                    "name": "Holy Zeal", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Valkyrie/Special Abilities/Holy Zeal", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Valkyries are outsiders who scour the battlefields of the Material Plane for warriors of great prowess and legendary renown. With a glance, a valkyrie can tell who is near death and ready to give up life and who fights on to live another day, and can either claim the soul of the slain or aid the living to continue the fight.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Valkyries are always female, and appear as strong and beautiful human, dwarven, or elven women. A human valkyrie is 6 feet tall and weighs close to 200 pounds. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Valkyries serve a variety of deities, though they are most often associated with the gods of war, conflict, valor, and courage. Although capable combatants in their own right, valkyries are almost always encountered mounted, typically on flying steeds such as dragon horses, pegasi, or sleipnirs.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "168 (16d10+80)", 
-    "wisdom": "20", 
-    "creature_type": "Outsider", 
-    "special_qualities": "battle trained, choose the slain, holy zeal", 
-    "dr": "10/cold iron and lawful", 
-    "ranged": "+2 returning spear +22 (1d8+6/&times;3)", 
-    "name": "Valkyrie", 
-    "base_attack": "+16", 
-    "skills": "Fly +27, Handle Animal +25, Heal +24, Knowledge (planes) +20, Perception +24, Ride +28, Sense Motive +24", 
-    "reflex": "+13", 
-    "cmd": "39", 
-    "cmb": "+20", 
-    "will": "+15", 
-    "url": "pfsrd://Bestiary 3/Monsters/Valkyrie", 
-    "sr": "23", 
-    "organization": "solitary or ride (2-8 valkyries)", 
-    "creature_subtype": "extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Валькирии - пришельцы, которые прочесывают поля сражений Материального Плана в поисках доблестных и легендарных воинов. Одним взглядом валькирия может сказать, кто близок к смерти и готов отказаться от жизни, а кто борется, чтобы прожить ещё один день, и может либо забрать душу убитого, либо помочь живым продолжить борьбу.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Валькирии - всегда женского пола и выглядят как сильные и красивые человеческие, дварфийские или эльфийские женщины. Человеческая валькирия имеет рост 6 футов и весит около 200 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Валькирии служат множеству божеств, хотя чаще всего их связывают с богами войны, конфликтов, доблести и отваги. Хотя валькирии сами по себе являются способными бойцами, они почти всегда встречаются верхом, обычно на летающих скакунах, таких как драконовые лошади, пегасы или слейпниры.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "168 (16d10+80)",
+  "wisdom": "20",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "боевая подготовка, выбрать убитого, святое рвение",
+  "dr": "10/холодное железо и принципиальность",
+  "ranged": "+2 возвращающееся копье +22 (1d8+6/x3)",
+  "name": "Валькирия",
+  "base_attack": "+16",
+  "skills": "Полет +27, Дрессировка +25, Лечение +24, Знание (планы) +20, Внимание +24, Верховая езда +28, Проницательность +24",
+  "reflex": "+13",
+  "cmd": "39",
+  "cmb": "+20",
+  "will": "+15",
+  "url": "pfsrd://Bestiary 3/Monsters/Valkyrie",
+  "sr": "23",
+  "organization": "одиночка или скачка (2-8 валькирий)",
+  "creature_subtype": "экстрапланарный"
 }

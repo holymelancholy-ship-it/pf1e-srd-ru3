@@ -1,0 +1,86 @@
+{
+  "name": "Лютая крыса",
+  "engName": "Cruel dire rat",
+  "type": "creature",
+  "source": "Dragon's Demand",
+  "url": "https://pathfinder.family/bestiary/beast/cruelDireRat",
+  "cr": "0.5",
+  "xp": "200",
+  "alignment": "",
+  "size": "Небольшой",
+  "creature_type": "Животное",
+  "creature_subtype": "",
+  "super_race": "Усиленная свирепая крыса. Нейтральное небольшое животное.",
+  "init": "+5",
+  "senses": "нюх, сумеречное зрение; Внимание +6",
+  "aura": "",
+  "ac": "17, касание 15, врасплох 12 (+5 Лвк, +2 естественная)",
+  "hp": "7 (1d8+3)",
+  "fortitude": "+5",
+  "reflex": "+7",
+  "will": "+3",
+  "defensive_abilities": "",
+  "dr": "",
+  "immune": "",
+  "resist": "",
+  "sr": "",
+  "weaknesses": "",
+  "speed": "40 футов, лазание 20 футов, плавание 20 футов",
+  "melee": "укус +3 (1d4+2 и болезнь)",
+  "ranged": "",
+  "space": "",
+  "reach": "",
+  "special_attacks": "болезнь",
+  "spells": [],
+  "base_attack": "+0",
+  "cmb": "+1",
+  "cmd": "16 (20 против сбивания с ног)",
+  "strength": "14",
+  "dexterity": "21",
+  "constitution": "17",
+  "intelligence": "2",
+  "wisdom": "17",
+  "charisma": "8",
+  "feats": "Эксперт (Внимание)",
+  "skills": "Внимание +6, Лазание +13, Плавание +13, Скрытность +13",
+  "racial_modifiers": "добавляет к Лазанию и Плаванию модификатор Лвк вместо Сил",
+  "languages": "",
+  "special_qualities": "",
+  "gear": "",
+  "combat_gear": "",
+  "other_gear": "",
+  "environment": "любые города",
+  "organization": "одиночка или семейство (2-20)",
+  "treasure": "нет",
+  "description": "",
+  "body": "<p class=\"indent\">Свирепые крысы вырастают до 2 футов в длину и весят до 25 фунтов. Они часто встречаются в подземельях и городской канализации.</p>",
+  "sections": [
+    {
+      "type": "section",
+      "name": "Особые способности",
+      "sections": [
+        {
+          "type": "ability",
+          "name": "Болезнь (Св)",
+          "body": "Заражение крови: укус - ранение; Испытание: Стойкости со СЛ 11; Скрытый период: 1d3 дня; Частота: 1 / день; Действие: 1d3 урона Вын и 1d3 урона Лвк; Лечение: 2 испытания подряд. СЛ испытания зависит от Выносливости свирепой крысы."
+        }
+      ]
+    }
+  ],
+  "api_extra": {
+    "isUnique": false,
+    "names": "Лютая крыса",
+    "climate": {
+      "name": "Умеренный",
+      "alias": "temperate"
+    },
+    "terrain": {
+      "name": "Город",
+      "alias": "urban"
+    },
+    "parent": {
+      "name": "Свирепая крыса",
+      "alias": "direRat"
+    }
+  }
+}

@@ -1,99 +1,99 @@
 {
-    "dexterity": "16", 
-    "ac": "27, touch 11, flat-footed 24 (+3 Dex, +16 natural, -2 size)", 
-    "special_attacks": "breath weapon (60-ft. cone, 15d6 cold damage, Reflex DC 23 half, usable once per hour), death throes, trill", 
-    "intelligence": "2", 
-    "racial_modifiers": "+8 Stealth in ice and snow", 
-    "melee": "bite +25 (4d10+15 plus 4d6 cold)", 
-    "cr": "12", 
-    "xp": "19,200", 
-    "speed": "30 ft., burrow 10 ft.", 
-    "alignment": "N", 
-    "size": "Huge", 
-    "strength": "31", 
-    "constitution": "21", 
-    "space": "15 ft.", 
-    "treasure": "incidental", 
-    "init": "+7", 
-    "environment": "cold plains or mountains", 
-    "source": "Bestiary 2", 
-    "charisma": "11", 
-    "immune": "cold", 
-    "fortitude": "+15", 
-    "type": "creature", 
-    "feats": "Cleave, Combat Reflexes, Improved Initiative, Iron Will, Power Attack, Skill Focus (Perception), Stand Still, Weapon Focus (bite)", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +17", 
-    "description": "This immense white worm has a single circular eye in the center of its head. Wisps of icy fog waft up from between its mandibles.", 
-    "sections": [
+  "dexterity": "16",
+  "ac": "29, касание 13, врасплох 26 (+3 Лвк, +16 естественная)",
+  "special_attacks": "губительное дыхание (60-футовый конус, 15d6 урона холодом, Реакция СЛ 23, 1/2 урона, применяется раз в час), предсмертная агония, трель",
+  "intelligence": "2",
+  "racial_modifiers": "+8 к Скрытности в снегу и льдах",
+  "melee": "укус +25 (4d10+15 и 4d6 урона холодом)",
+  "cr": "12",
+  "xp": "19200",
+  "speed": "30 футов, рытьё 10 футов",
+  "alignment": "Н",
+  "size": "Огромный (длинный)",
+  "strength": "31",
+  "constitution": "21",
+  "space": "15 футов",
+  "treasure": "скудные",
+  "init": "+7",
+  "environment": "холодные равнины или горы",
+  "source": "Bestiary 2",
+  "charisma": "11",
+  "immune": "холод",
+  "fortitude": "+15",
+  "type": "creature",
+  "feats": "Боевые рефлексы, Бойня, Задержание, Сокрушительный удар, Стальная воля, Уверенное владение оружием (укус), Улучшенная инициатива, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +17",
+  "description": "У этого огромного белого червя всего один глаз в самой середине головы. Между мандибулами витают облачка ледяного тумана.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Frost Worm/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Frost Worm/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A frost worm's body generates intense cold, allowing it to deal an additional 4d6 cold damage with its bite attack. Any creature that attacks a frost worm with an unarmed strike or a natural weapon takes 1d6 points of cold damage per successful hit. A creature that grapples or is grappled by a frost worm takes 4d6 points of cold damage per round the grapple is maintained.", 
-                    "name": "Cold", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Frost Worm/Special Abilities/Cold", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When killed, a frost worm explodes in a 100-foot-radius burst that deals 12d6 cold damage and 8d6 piercing damage (DC 23 Reflex half). The save DC is Constitution-based.", 
-                    "name": "Death Throes", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Frost Worm/Special Abilities/Death Throes", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a full-round action, a frost worm can emit a strange trilling sound that affects all creatures within a 100-foot radius. Creatures must succeed on a DC 18 Will save or be fascinated for as long as the worm continues to trill (the frost worm can maintain this trill by concentrating). Once a creature has resisted or broken the effect, it cannot be affected again by that same frost worm's trill for 24 hours. This is a sonic mind-affecting effect. The save DC is Charisma-based.", 
-                    "name": "Trill", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Frost Worm/Special Abilities/Trill", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "когда ледяной червь убит, он наносит во взрыве радиусом 100 футов 12d6 урона холодом и 8d6 колющего урона (испытание реакции со СЛ 23 снижает урон вдвое). СЛ испытания зависит от Выносливости ледяного червя.",
+          "name": "Предсмертная агония (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Frost Worm/Special Abilities/Cold",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>With armor-crushing jaws, flesh that radiates cold, and a terrible keening cry capable of holding creatures fascinated, frost worms are apex predators of the frozen tundra and glaciers. In the frost worms' far-reaching hunting grounds, they fear only the remorhaz, for the heat generated by an enraged remorhaz causes intense pain to a frost worm.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "в качестве действия полного хода ледяной червь может издать странную трель, которая действует на всех существ в радиусе 100 футов. Существа должны пройти испытание Воли со СЛ 18, чтобы не быть заворожёнными, пока червь продолжает издавать трель (ледяной червь может поддерживать трель, концентрируясь). Как только существо успешно проходит испытание или же освободилось от эффекта, оно не может подпасть под эффект трели того же ледяного червя в течение 24 часов. Трель является звуковым эффектом, воздействующим на разум. СЛ испытания зависит от Харизмы червя.",
+          "name": "Трель (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Frost Worm/Special Abilities/Death Throes",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>This extreme aversion to heat, as well as its freezing touch and devastating breath weapon, stems from an unusual facet of frost worm physiology&mdash;veins that run with magically cold blood. This creature's ichor is clear, but infused with such sub-freezing temperatures that the monster's flesh can freeze water in the skin of creatures that touch it. When a frost worm dies, this magical energy dissipates, and both blood and muscle immediately freeze solid and then explode into a catastrophic barrage of icy shrapnel. As a result, even those predators that might legitimately prey upon the burrowing monstrosities tend to leave frost worms well enough alone.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>An adult frost worm measures 35 feet long and weighs 8,000 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "тело ледяного червя испускает жуткий холод, позволяя ему наносить дополнительные 4d6 урона холодом с помощью укуса. Любое существо, которое наносит урон ледяному червю безоружным ударом или естественным оружием, получает 1d6 урона холодом за каждое попадание. Существо, которое ледяной червь взял в захват или взявшее ледяного червя в захват, получает 4d6 урона холодом за каждый раунд, пока захват продолжается.",
+          "name": "Холод (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Frost Worm/Special Abilities/Trill",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "168 (16d10+80)", 
-    "weaknesses": "vulnerable to fire", 
-    "reach": "10 ft.", 
-    "wisdom": "16", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "cold", 
-    "name": "Frost Worm", 
-    "base_attack": "+16", 
-    "skills": "Perception +17, Stealth +6 (+14 in ice and snow)", 
-    "reflex": "+13", 
-    "cmd": "41 (can't be tripped)", 
-    "cmb": "+28", 
-    "will": "+10", 
-    "url": "pfsrd://Bestiary 2/Monsters/Frost Worm", 
-    "organization": "solitary", 
-    "creature_subtype": "cold"
+      ]
+    },
+    {
+      "body": "<p>С сокрушающими броню челюстями, излучающей холод плотью и ужасным пронзительным криком, способным парализовать существ, ледяные черви - высшие хищники замерзшей тундры и ледников. В отдалённых охотничьих угодьях ледяных червей они боятся только ремораза, потому что тепло, создаваемое разъяренным реморазом, причиняет сильную боль ледяному червю.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Это крайнее отвращение к теплу, а также его холодное прикосновение и разрушительное дыхательное оружие проистекают из необычной стороны физиологии ледяного червя - вены, по которым течет магически холодная кровь. Сукровица этого существа прозрачная, но наполнена такими отрицательными температурами, что плоть монстра может замораживать воду на коже существ, которые касаются её. Когда ледяной червь умирает, эта магическая энергия рассеивается, и кровь, и мышцы немедленно замерзают, а затем взрываются катастрофическим потоком ледяной шрапнели. В результате даже те хищники, которые могут законно охотиться на роющих чудовищ, как правило, оставляют морозных червей в покое.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Взрослый ледяной червь имеет длину 35 футов и вес 8000 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "168 (16d10+80)",
+  "weaknesses": "уязвимость к огню",
+  "reach": "10 футов",
+  "wisdom": "16",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "холод",
+  "name": "Ледяной червь",
+  "base_attack": "+16",
+  "skills": "Внимание +17, Скрытность +6 (+14 в снегу и льдах)",
+  "reflex": "+13",
+  "cmd": "41 (нельзя сбить с ног)",
+  "cmb": "+28",
+  "will": "+10",
+  "url": "pfsrd://Bestiary 2/Monsters/Frost Worm",
+  "organization": "одиночка",
+  "creature_subtype": "холодный"
 }

@@ -1,97 +1,97 @@
 {
-    "dexterity": "19", 
-    "ac": "15, touch 15, flat-footed 11 (+4 Dex, +1 size)", 
-    "special_attacks": "bardic performance (7 rounds), dark curse, death throes, sneak attack +1d6", 
-    "intelligence": "8", 
-    "racial_modifiers": "+4 Climb, +4 Perception, +4 Stealth", 
-    "melee": "club +2 (1d4) or<p class=\"stat-block-2\">dagger +6 (1d3/19\u201320 plus poison)</p>", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "30 ft.", 
-    "alignment": "CN", 
-    "size": "Small", 
-    "languages": "Dark Folk", 
-    "strength": "11", 
-    "constitution": "14", 
-    "treasure": "standard (club, dagger, black smear poison [3 doses; Pathfinder RPG Bestiary 54], other gear)", 
-    "init": "+4", 
-    "environment": "any underground", 
-    "source": "Bestiary 4", 
-    "charisma": "13", 
-    "fortitude": "+2", 
-    "type": "creature", 
-    "feats": "Weapon Finesse", 
-    "senses": "see in darkness; Perception +4", 
-    "description": "Dancing in a wicked celebration, this slight humanoid is wrapped head to toe in dirty scraps of dark cloth.", 
-    "sections": [
+  "dexterity": "19",
+  "ac": "14, касание 14, врасплох 10 (+4 Лвк)",
+  "special_attacks": "атака исподтишка +1d6, выступление барда (7 раундов), предсмертная агония, тёмное проклятие",
+  "intelligence": "8",
+  "racial_modifiers": "+4 к Вниманию, +4 к Лазанию, +4 к Скрытности",
+  "melee": "дубинка +2 (1d4) или</p>\n<p class=\"indent\">кинжал +6 (1d3/19–20 и яд)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "30 футов",
+  "alignment": "ХН",
+  "size": "Небольшой",
+  "languages": "язык тёмного народа",
+  "strength": "11",
+  "constitution": "14",
+  "treasure": "обычные (дубинка, кинжал, яд чёрной кляксы [3 дозы], другое снаряжение)",
+  "init": "+4",
+  "environment": "любые подземелья",
+  "source": "Bestiary 4",
+  "charisma": "13",
+  "fortitude": "+2",
+  "type": "creature",
+  "feats": "Фехтование",
+  "senses": "темновидение; Внимание +4",
+  "description": "Этот худощавый гуманоид, танцующий в порочном празднестве, с ног до головы закутан в грязные лоскутья тёмной ткани.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Dark Dancer/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Dark Dancer/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A dark dancer can use its dancing to help its allies. A dark dancer can use bardic performance as a 2nd-level bard, but only for distraction and inspire courage effects.", 
-                    "name": "Bardic Performance", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Dark Dancer/Special Abilities/Bardic Performance", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a standard action, a dark dancer can make a touch attack against a foe and curse it. The foe must succeed at a DC 12 Will saving throw to resist the effects. Creatures that fail the saving throw take a -2 penalty on all Dexterity and Charisma-based skill checks. This curse is permanent, but the victim of this curse can attempt a new saving throw each day.", 
-                    "name": "Dark Curse", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Dark Dancer/Special Abilities/Dark Curse", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When a dark dancer is slain, its body combusts in a flash of bright white light, leaving its gear in a heap on the ground. All creatures within a 10-foot burst must succeed at a DC 13 Fortitude save or be dazzled for 1d6 rounds. Other dark folk within 20 feet must succeed at a DC 13 Will save or be shaken for 1 round. The save DC is Constitution-based.", 
-                    "name": "Death Throes", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Dark Dancer/Special Abilities/Death Throes", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "тёмный танцор может танцем помогать союзникам. Тёмный танцор может использовать выступление барда как бард 2 уровня, но только для отвлечения и песни отваги.",
+          "name": "Выступление барда (Bardic Performance) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Dark Dancer/Special Abilities/Bardic Performance",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Though still clad in the tattered dark clothing worn by other dark folk, dark dancers appear to be the most decorated and festive of these strange humanoids. They are intermediaries between clans and factions, and thus clans can't restrict the actions of dark dancers in their realms. Dark dancers answer only to dark stalkers and dark callers.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
+          "body": "когда тёмный танцор убит, его тело исчезает во вспышке яркого белого света, а всё снаряжение кучей падает на землю. Все существа в области 10-футового взрыва должны пройти испытание Стойкости со СЛ 13 или стать растерянными на 1d6 раундов. Другие представители тёмного народа в пределах 20 футов должны пройти испытание Воли со СЛ 13 и при провале будут потрясены на 1 раунд. СЛ испытания зависит от Выносливости.",
+          "name": "Предсмертная агония (Death Throes) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Dark Dancer/Special Abilities/Dark Curse",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Though fickle and erratic, dark dancers are well liked and usually welcome among clans for as long as they wish to stay. Yet they rarely stay long, instead insinuating themselves into dozens of underground communities over the course of a year. They serve as storytellers, entertainers, and messengers. One of their favorite stories to share is about the relationship between their kind and the owbs.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though dark dancers are rare and weak, they are highly appreciated by dark folk society. Dark folk consider it a bad omen when a dark dancer dies. Dark dancers stand just under 4 feet tall and weigh 60 pounds.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
+          "body": "в качестве основного действия тёмный танцор может совершить атаку касанием по противнику и проклясть его. Враг должен пройти испытание Воли со СЛ 12 и при провале получает штраф -2 ко всем проверкам навыков, основанных на Ловкости и Харизме. Это проклятие постоянно, но его жертва может каждый день проходить новое испытание.",
+          "name": "Тёмное проклятие (Dark Curse) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Dark Dancer/Special Abilities/Death Throes",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "hp": "13 (2d8+4)", 
-    "weaknesses": "light blindness", 
-    "wisdom": "10", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "poison use", 
-    "name": "Dark Dancer", 
-    "base_attack": "+1", 
-    "skills": "Climb +4, Perception +4, Perform (dance) +2, Sleight of Hand +5, Stealth +12", 
-    "reflex": "+7", 
-    "cmd": "14", 
-    "cmb": "+0", 
-    "will": "+0", 
-    "url": "pfsrd://Bestiary 4/Monsters/Dark Dancer", 
-    "organization": "solitary, pair, troupe (3\u20135), or delegation (1 plus 1 dark stalker and 4\u201310 dark creepers)", 
-    "creature_subtype": "dark folk"
+      ]
+    },
+    {
+      "body": "<p>Хотя они всё ещё одеты в рваные тёмные одежды, которые носят другие представители тёмного народа, тёмные танцоры кажутся самыми украшенными и праздничными из этих странных гуманоидов. Они являются посредниками между кланами и фракциями, и поэтому кланы не могут ограничивать действия тёмных танцоров в своих владениях. Тёмные танцоры отвечают только перед тёмными охотниками и тёмными зовущими.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Несмотря на непостоянство и неустойчивость, тёмных танцоров любят и обычно приветствуют в кланах столько, сколько они пожелают оставаться. Однако они редко остаются надолго, вместо этого проникая в десятки подземных сообществ в течение года. Они служат рассказчиками, артистами и посланниками. Одна из их любимых историй — об отношениях между их сородичами и оубами.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя тёмные танцоры редки и слабы, они высоко ценятся обществом тёмного народа. Тёмный народ считает дурным предзнаменованием смерть тёмного танцора. Рост тёмных танцоров чуть менее 4 футов, а весят они 60 фунтов.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "13 (2d8+4)",
+  "weaknesses": "световая слепота",
+  "wisdom": "10",
+  "creature_type": "Гуманоид",
+  "special_qualities": "специалист по ядам",
+  "name": "Тёмный танцор",
+  "base_attack": "+1",
+  "skills": "Внимание +4, Исполнение (танец) +2, Лазание +4, Ловкость рук +5, Скрытность +12",
+  "reflex": "+7",
+  "cmd": "14",
+  "cmb": "+0",
+  "will": "+0",
+  "url": "pfsrd://Bestiary 4/Monsters/Dark Dancer",
+  "organization": "одиночка, пара, труппа (3-5) или делегация (1 теневой танцор, 1 тёмный охотник и 4-10 тёмных проныр",
+  "creature_subtype": "dark folk"
 }

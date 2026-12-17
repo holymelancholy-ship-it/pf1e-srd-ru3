@@ -1,93 +1,93 @@
 {
-    "dexterity": "10", 
-    "ac": "23, touch 8, flat-footed 23 (+15 natural, -2 size)", 
-    "special_attacks": "breath weapon, capsize", 
-    "intelligence": "12", 
-    "racial_modifiers": "+8 Stealth in water", 
-    "melee": "bite +18 (3d6+8), 2 claws +18 (2d6+8)", 
-    "cr": "9", 
-    "xp": "6,400", 
-    "speed": "20 ft., swim 30 ft.", 
-    "alignment": "N", 
-    "size": "Huge", 
-    "languages": "Aquan, Common, Draconic", 
-    "strength": "27", 
-    "constitution": "19", 
-    "space": "15 ft.", 
-    "treasure": "double", 
-    "init": "+4", 
-    "environment": "temperate aquatic", 
-    "source": "Bestiary", 
-    "charisma": "12", 
-    "immune": "fire, sleep, paralysis", 
-    "fortitude": "+12", 
-    "type": "creature", 
-    "feats": "Awesome Blow, Blind-Fight, Cleave, Improved Bull Rush, Improved Initiative, Power Attack", 
-    "senses": "low-light vision, darkvision 60 ft., scent; Perception +16", 
-    "description": "This long-tailed aquatic beast resembles a massive snapping turtle with draconic features.", 
-    "sections": [
+  "dexterity": "10",
+  "ac": "25, касание 10, врасплох 25 (+15 естественная)",
+  "special_attacks": "губительное дыхание, опрокидывание",
+  "intelligence": "12",
+  "racial_modifiers": "+8 к Скрытности в воде",
+  "melee": "укус +18 (3d6+8), 2 удара когтями +18 (2d6+8)",
+  "cr": "9",
+  "xp": "6400",
+  "speed": "20 футов, плавание 30 футов",
+  "alignment": "Н",
+  "size": "Огромный (длинный)",
+  "languages": "акван, всеобщий, драконий",
+  "strength": "27",
+  "constitution": "19",
+  "space": "15 футов",
+  "treasure": "удвоенные",
+  "init": "+4",
+  "environment": "водоёмы с умеренным климатом",
+  "source": "Bestiary",
+  "charisma": "12",
+  "immune": "огонь, паралич, сон",
+  "fortitude": "+12",
+  "type": "creature",
+  "feats": "Бой вслепую, Бойня, Сметающий удар, Сокрушительный удар, Таран+, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов, нюх, сумеречное зрение; Внимание +16",
+  "description": "Это длиннохвостое водное чудище напоминает помесь огромной каймановой черепахи и дракона.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Dragon Turtle/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Dragon Turtle/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Cloud of steam 20 feet high, 25 feet wide, and 50 feet long, once every 1d4 rounds, damage 12d6 fire, Reflex DC 20 half; effective both on the surface and underwater. The save DC is Constitution-based.", 
-                    "name": "Breath Weapon", 
-                    "url": "pfsrd://Bestiary/Monsters/Dragon Turtle/Special Abilities/Breath Weapon", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A dragon turtle can attempt to capsize a boat or ship by ramming it as a charge attack and making a CMB check. The DC of this check is 25, or the result of the boat captain's Profession (sailor) check, whichever is higher. For each size category larger than the dragon turtle's size, it takes a cumulative &ndash;10 penalty on this CMB check.", 
-                    "name": "Capsize", 
-                    "url": "pfsrd://Bestiary/Monsters/Dragon Turtle/Special Abilities/Capsize", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "облако пара 20 футов в высоту, 25 футов в ширину и 50 футов в длину один раз в 1d4 раунда, 12d6 урона огнём, может применяться на суше и под водой, испытание Реакции со СЛ 20 уменьшает урон вдвое. СЛ испытания зависит от Выносливости драконовой черепахи.",
+          "name": "Губительное дыхание (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Dragon Turtle/Special Abilities/Breath Weapon",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Dragon turtles make their homes in both salt and fresh water, where they rank among the biggest threats to sailors and those who travel by ship through the waterways of the world. Skilled mariners know the territory dragon turtles claim and frequently make offerings of gold and magic for safe passage or avoid the area entirely. For its part, a dragon turtle quickly grows to appreciate and even expect such tithes and gifts, and a dragon turtle that expects gifts but is ignored is a dangerous foe indeed.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A dragon turtle's shell varies in color between individuals. Some have dull shells of brown and rust red, while others have carapaces of a deep green-blue color with silver highlights across the rocky ridges. The coloration of the head, tail, and legs is slightly paler than the shell and contains golden streaks along the crest and spines.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Dragon turtles claim vast territories in the open seas, encompassing regions often in excess of 50 square miles. Here, these dangerous beasts capsize ships that fail to respect their territories, adding the sunken wrecks and their valuable cargoes to their lairs. Dragon turtles generally make their homes in deep caves only accessible through the water, and often decorate their lairs not only with the wealth seized from ships they've sunk, but the wrecks of these unfortunate ships themselves. Their territorial natures and fondness for these types of lairs put them in direct conflict with other undersea races such as merfolk and sahuagin. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Large fish, such as tuna, sturgeons, and even sharks, rank among dragon turtles' favorite foods, but being omnivores, they also sometimes feed on large undersea fields of seaweed. They certainly aren't above supplementing their diets with the passengers of ships they sink, although such feeding is not borne of any intrinsic evil or cruelty. Dragon turtles possess shells 15 feet in diameter, with their appendages stretching a few feet further, and measure over 25 feet long from the tip of their noses to the ends of their powerful tails.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "драконовая черепаха может попытаться перевернуть лодку или корабль, атаковав его с разбега и совершив проверку МБМ (СЛ 25 или результат проверки Профессии (матрос) капитана судна, в зависимости от того, что окажется выше). Если корабль больше черепахи, она получает -10 к проверке МБМ за каждую категорию разницы в размерах.",
+          "name": "Опрокидывание (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Dragon Turtle/Special Abilities/Capsize",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "126 (12d12+48)", 
-    "reach": "10 ft.", 
-    "wisdom": "13", 
-    "creature_type": "Dragon", 
-    "name": "Dragon Turtle", 
-    "base_attack": "+12", 
-    "skills": "Diplomacy +16, Intimidate +16, Perception +16, Sense Motive +16, Stealth +7 (+15 in water), Survival +16, Swim +31", 
-    "reflex": "+8", 
-    "cmd": "32 (36 vs. trip)", 
-    "cmb": "+22", 
-    "will": "+9", 
-    "url": "pfsrd://Bestiary/Monsters/Dragon Turtle", 
-    "organization": "solitary", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Драконовые черепахи обитают в пресных и солёных водах и считаются одной из серьёзнейших угроз для моряков и вообще всех, кто пустился в плавание по водным просторам на корабле. Опытные мореплаватели знают о местах обитания черепах и часто задабривают их золотом и магией либо стараются вообще туда не заплывать. Драконовые черепахи, в свою очередь, быстро входят во вкус, начинают ожидать подношений и даров и становятся крайне опасны, если их ожидания не оправдываются.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Цвет панцирей у представителей этого вида различается: у некоторых он коричневый или ржаво-красный, а у других окрашен в тёмный сине-зелёный цвет с серебристыми участками по краям. Голова, хвост и ноги несколько бледнее, чем панцирь, но имеют золотистые прожилки вдоль гребней и шипов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Драконовые черепахи считают своими владениями обширные территории, площадью зачастую превышающие 50 квадратных миль, и нападают на все корабли, которые заплывают туда, добавляя их продырявленные корпуса и ценный груз в свою коллекцию. Эти существа обычно устраивают логова в глубоких пещерах, попасть в которые можно только из-под воды, и часто украшают свои дома не только богатствами с потопленных кораблей, но и самими этими кораблями. Их крайняя территориальность и любовь к подобного рода логовам зачастую приводят к конфликтам с другими подводными обитателями, например мерфолками и сахваджинами.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Драконовые черепахи предпочитают питаться крупной рыбой: тунцом, осетрами и даже акулами, но поскольку они всеядны, то иногда едят и водоросли и не откажутся закусить пассажирами потопленных судов, но делают это не изза злобы или жестокости. Диаметр панциря драконовых черепах - 15 футов, но из-под него ещё на несколько футов выступают конечности, а длина всей черепахи от кончика носа до кончика хвоста - более 25 футов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "126 (12d12+48)",
+  "reach": "10 футов",
+  "wisdom": "13",
+  "creature_type": "Дракон",
+  "name": "Драконовая черепаха",
+  "base_attack": "+12",
+  "skills": "Внимание +16, Выживание +16, Дипломатия +16, Запугивание +16, Плавание +31, Проницательность +16, Скрытность +7 (+15 в воде)",
+  "reflex": "+8",
+  "cmd": "32 (36 против сбивания с ног)",
+  "cmb": "+22",
+  "will": "+9",
+  "url": "pfsrd://Bestiary/Monsters/Dragon Turtle",
+  "organization": "одиночка",
+  "creature_subtype": "подводный"
 }

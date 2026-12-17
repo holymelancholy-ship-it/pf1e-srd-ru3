@@ -1,101 +1,101 @@
 {
-    "dexterity": "19", 
-    "ac": "30, touch 15, flat-footed 25 (+4 Dex, +1 dodge, +15 natural; +4 deflection vs. evil)", 
-    "special_attacks": "shockwave, push (tail slap, 10 ft.)", 
-    "intelligence": "14", 
-    "racial_modifiers": "+4 Perception", 
-    "resist": "sonic 10", 
-    "melee": "+1 shocking burst shortspear +28/+23/+18/+13 (1d6+14 plus 1d6 electricity), tail slap +22 (1d6+4 plus push and stun)", 
-    "cr": "15", 
-    "xp": "51,200", 
-    "speed": "10 ft., swim 80 ft.", 
-    "alignment": "NG", 
-    "size": "Medium", 
-    "languages": "Celestial, Draconic, Infernal; speak with animals, truespeech", 
-    "strength": "29", 
-    "constitution": "24", 
-    "immune": "cold, electricity, petrification", 
-    "treasure": "double (+1 shocking burst shortspear, other treasure)", 
-    "init": "+8", 
-    "environment": "any water (Nirvana)", 
-    "source": "Bestiary 2", 
-    "charisma": "17", 
-    "fortitude": "+17", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "30, касание 15, врасплох 25 (+4 Лвк, +15 естественная, +1 уклонение); +4 отражение против зла",
+  "special_attacks": "шоковый разряд, отталкивание (удар хвостом, 10 футов)",
+  "intelligence": "14",
+  "racial_modifiers": "+4 Внимание",
+  "resist": "звук 10",
+  "melee": "+1 короткое копьё вспышки потрясения +28/+23/+18/+13 (1d6+10 плюс 1d6 электричеством), удар хвостом +22 (1d6+4 плюс толкание и шок)",
+  "cr": "15",
+  "xp": "51200",
+  "speed": "10 футов, плавание 80 футов",
+  "alignment": "НД",
+  "size": "Средний",
+  "languages": "небесный, драконий, дьявольский; говорить с животными, истинная речь",
+  "strength": "29",
+  "constitution": "24",
+  "immune": "холод, электричество, окаменение",
+  "treasure": "удвоенные (+1 грозового взрыва короткое копье, другие сокровища)",
+  "init": "+8",
+  "environment": "любая воды (Нирвана)",
+  "source": "Bestiary 2",
+  "charisma": "17",
+  "fortitude": "+17",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 15; Концентрация +20):</b></p>\n<ul>\n    <li>Постоянное - разговор с животными.</li>\n    <li>Неограниченно - чтение мыслей (СЛ 15), свет, удар молнии (СЛ 16), паралич (чудовище) (СЛ 17), сообщение, телепортация высшая (на себя и плюс 50 фунтов только предметы).</li>\n    <li>7/день - разрушение чар, исцеление серьезных ранений, нейтрализация яда, исцеление от болезней.</li>\n    <li>3/день - конус холода (СЛ 18), исцеление критических ранений, восстановление высшее, излечение.</li>\n    <li>1/день - пробуждение, призыв чудовища VIII (только элементали воды).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевая Магия, Уворот, Улучшенная Инициатива, Молниеносная Реакция, Подвижность, Преодолевающая Магия, Уверенное Владение Оружием (Короткое Копье, Шлепок Хвостом), Стремительность",
+  "senses": "слепое чутьё 60 футов, ночное зрение 60 футов, сумеречное зрение; Внимание +28",
+  "description": "Это похожее на русалку существо имеет туловище и голову длинноволосой женщины, а нижнюю половину - косатки.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Agathion/Cetaceal/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 15th; concentration +18)<p class=\"stat-block-2\">Constant-<i>speak with animals</i></p><p class=\"stat-block-2\">At will-<i>detect thoughts</i> (DC 15), <i>light</i>, <i>lightning bolt</i> (DC 16), <i>hold monster</i> (DC 18), <i>message, greater teleport</i> (self plus 50 lbs. of objects only),</p><p class=\"stat-block-2\">7/day-<i>break enchantment</i>, <i>cure serious wounds</i>, <i>neutralize poison</i>, <i>remove disease</i></p><p class=\"stat-block-2\">3/day-<i>cone of cold</i> (DC 18), <i>cure critical wounds</i>, <i>greater restoration</i>, <i>heal</i></p><p class=\"stat-block-2\">1/day-<i>awaken</i>, <i>summon monster VIII</i> (water elementals only)</p>"
+          "body": "Против атак или эффектов, совершенных злыми существами, эта способность дает +4 бонус отклонения к КБ и +4 бонус сопротивления к проверкам любому, кто находится в пределах 20 футов от сетасеала. В противном случае он функционирует как магический круг против зла и сфера неуязвимости (низшая), оба с радиусом 20 футов (УЗ равен КЗ сетасеала). Преимущества защиты от круга не включены в вышеуказанный блок статистики.",
+          "name": "Защитная аура (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Agathion/Cetaceal/Special Abilities/Protective Aura",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Один раз в день сетасеал может выпустить 100-футовый заряд энергии. Все существа в области получают 17d6 урона; половина этого урона холодом, а половина - электричеством (СЛ 25 Реакции, чтобы уменьшить вдвое). Проверка СЛ основана на Выносливости.",
+          "name": "Шоковый разряд (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Agathion/Cetaceal/Special Abilities/Shockwave",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Любое существо, отталкиваемое атакой сетасеала, должно пройти испытание Стойкости СЛ 25 или быть оглушенным на 1 раунд. Проверка СЛ основана на Выносливости.",
+          "name": "Шок (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Agathion/Cetaceal/Special Abilities/Stun",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Casting, Dodge, Improved Initiative, Lightning Reflexes, Mobility, Spell Penetration, Weapon Focus (shortspear, tail slap), Wind Stance", 
-    "senses": "blindsense 60 ft., darkvision 60 ft., low-light vision; Perception +28", 
-    "description": "This mermaid-like creature has the torso and head of a long-haired woman and the lower half of a sleek killer whale.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Agathion/Cetaceal/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Against attacks made or effects created by evil creatures, this ability provides a +4 deflection bonus to AC and a +4 resistance bonus on saving throws to anyone within 20 feet of the cetaceal. Otherwise, it functions as a magic circle against evil effect and a lesser globe of invulnerability, both with a radius of 20 feet (caster level equals cetaceal's HD). The defensive benefits from the circle are not included in the above stat block.", 
-                    "name": "Protective Aura", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Agathion/Cetaceal/Special Abilities/Protective Aura", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per day, a cetaceal can release a 100-foot-radius burst of energy. All creatures in the area take 17d6 damage; half of this damage is cold, and half is electricity (DC 25 Reflex save halves). The save DC is Constitution-based.", 
-                    "name": "Shockwave", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Agathion/Cetaceal/Special Abilities/Shockwave", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Any creature moved by a cetaceal's push attack must make a DC 25 Fortitude saving throw or be stunned for 1 round. The DC is Constitution-based.", 
-                    "name": "Stun", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Agathion/Cetaceal/Special Abilities/Stun", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Cetaceals are great water-dwelling agathions who swim the planar seas and commune with the creatures of the deeps. Rarely seen by landwalkers, they defend the waters against aquatic evils such as aboleths. Their spirits usually were those of great mortal leaders of aquatic or coastal tribes, or good folk who died underwater serving some great cause, reborn in a celestial form that is part humanoid, part orca. They are social beings and develop close friendships with other celestials and marine creatures.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A cetaceal is 8 feet long and weighs 400 pounds, although some grow quite a bit larger than that.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "212 (17d10+119); regeneration 5 (evil weapons and spells)", 
-    "wisdom": "18", 
-    "creature_type": "Outsider", 
-    "special_qualities": "amphibious, lay on hands (8d6, 11/day, as a 17th-level paladin)", 
-    "dr": "10/evil and silver", 
-    "name": "Agathion, Cetaceal", 
-    "base_attack": "+17", 
-    "skills": "Diplomacy +12, Handle Animal +14, Heal +21, Knowledge (arcana) +22, Knowledge (nature) +19, Knowledge (planes) +22, Perception +28, Sense Motive +24, Stealth +24, Swim +17", 
-    "reflex": "+16", 
-    "cmd": "41 (can't be tripped)", 
-    "cmb": "+26", 
-    "will": "+9; +4 vs. poison, +4 resistance vs. evil", 
-    "url": "pfsrd://Bestiary 2/Monsters/Agathion/Cetaceal", 
-    "aura": "protective aura (20 ft.)", 
-    "sr": "26", 
-    "organization": "solitary, pair, or pod (3-6)", 
-    "creature_subtype": "agathion, aquatic, extraplanar, good"
+      ]
+    },
+    {
+      "body": "<p>Сетасеалы - великие водные обитатели, которые плавают в морях Планов и общаются с существами глубин. Редко замеченные сухопутными существами, они защищают воды от зла, такого как аболеты. Их душами обычно были души великих смертных вождей водных или прибрежных племен или добрых людей, которые погибли под водой, служа какой-то великой цели, возродившись в небесной форме, которая является отчасти гуманоидной, отчасти косаткой. Они являются социальными существами и развивают близкие дружеские отношения с другими небесными существами и морскими существами.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Сетасеал имеет длину 8 футов и весит 400 фунтов, хотя некоторые вырастают немного больше.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "212 (17d10+119)); регенерация 5 (злое оружие и заклинания)",
+  "wisdom": "18",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "амфибия, возложение рук (8d6, 11/день, как 17й-ур. паладина)",
+  "dr": "10/зло и серебро",
+  "name": "Сетасеал",
+  "base_attack": "+17",
+  "skills": "Дипломатия +12, Дрессировка +14, Лечение +21, Знание (магия) +22, Знание (природа) +19, Знание (планы) +22, Внимание +28, Проницательность +24, Скрытность +24, Плавание +17",
+  "reflex": "+16",
+  "cmd": "41 (не может быть сбит с ног)",
+  "cmb": "+26",
+  "will": "+9 (+4 против яда, +4 сопротивление злу)",
+  "url": "pfsrd://Bestiary 2/Monsters/Agathion/Cetaceal",
+  "aura": "защитная аура (20 футов)",
+  "sr": "26",
+  "organization": "одиночка, пара, или стая (3-6)",
+  "creature_subtype": "agathion, подводный, экстрапланарный, добрый"
 }

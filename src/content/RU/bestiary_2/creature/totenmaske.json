@@ -1,97 +1,97 @@
 {
-    "dexterity": "23", 
-    "ac": "20, touch 16, flat-footed 14 (+6 Dex, +4 natural)", 
-    "special_attacks": "fleshdrink, shape flesh", 
-    "intelligence": "16", 
-    "resist": "cold 20", 
-    "melee": "bite +13 (1d8+4 plus 1d4 Cha drain), 2 claws +13 (1d6+4)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "50 ft.", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Abyssal, Celestial, Common, Infernal", 
-    "strength": "18", 
-    "constitution": "-", 
-    "immune": "undead traits", 
-    "treasure": "standard", 
-    "init": "+10", 
-    "environment": "any land or underground", 
-    "source": "Bestiary 2", 
-    "charisma": "19", 
-    "fortitude": "+7", 
-    "type": "creature", 
-    "feats": "Ability Focus (Charisma drain), Combat Expertise, Combat Reflexes, Improved Initiative, Weapon Finesse", 
-    "senses": "darkvision 60 ft.; Perception +15", 
-    "description": "This spindly, skeletal humanoid has moldy green flesh, long talons for hands, and a head that seems to be mostly mouth. ", 
-    "sections": [
+  "dexterity": "23",
+  "ac": "20, касание 16, врасплох 14 (+6 Лвк, +4 естественная)",
+  "special_attacks": "всасывание, преображение плоти",
+  "intelligence": "16",
+  "resist": "холод 20",
+  "melee": "укус +13 (1d8+4 и потеря 1d4 Хар), 2 удара когтями +13 (1d6+4)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "50 футов",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "всеобщий, демонический, дьявольский, небесный",
+  "strength": "18",
+  "constitution": "-",
+  "immune": "особенности нежити",
+  "treasure": "обычные",
+  "init": "+10",
+  "environment": "любая суша или подземелье",
+  "source": "Bestiary 2",
+  "charisma": "19",
+  "fortitude": "+7",
+  "type": "creature",
+  "feats": "Боевые рефлексы, Защитная стойка, Улучшенная инициатива, Усиленная способность (потеря Харизмы), Фехтование",
+  "senses": "ночное зрение 60 футов; Внимание +15",
+  "description": "У этого длинного скелетообразного гуманоида заплесневелая зеленая плоть, длинные когти вместо рук и голова, которая кажется большей частью ртом.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Totenmaske/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Totenmaske/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A totenmaske can eat the hopes and dreams of a creature it bites, dealing 1d4 points of Charisma drain unless the victim makes a DC 21 Will save. The save DC is Charisma-based.", 
-                    "name": "Charisma Drain", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Totenmaske/Special Abilities/Charisma Drain", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "If a totenmaske hits a single creature with both claw attacks, the hollow claws drain away some of the target's flesh, dealing 1d6 points of Constitution damage and making the victim sickened for 1d4 rounds. A successful DC 19 Fortitude save negates the Constitution damage and reduces the sickened condition duration to 1 round. The save DC is Charisma-based.", 
-                    "name": "Fleshdrink", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Totenmaske/Special Abilities/Fleshdrink", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "By spending 1 minute in contact with a helpless creature, a totenmaske can reshape the target's face, causing flesh to cover vital features. The target may attempt a DC 19 Fortitude save to resist. Changes are permanent, but can be reversed with heal, restoration, or regeneration, or by surgically opening the sealed flesh with a DC 15 Heal check that takes 1d3 rounds and deals 1d4 points of damage even if the check is not successful. A totenmaske can use this ability on one of four different features per use: ears (target becomes deaf), eyes (target becomes blind), mouth (target cannot speak or eat), or nose (target cannot smell). Multiple uses can have increasingly serious effects (such as sealing the mouth and nose, which causes suffocation). The save DC is Charisma-based.", 
-                    "name": "Shape Flesh", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Totenmaske/Special Abilities/Shape Flesh", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "когда тотемная маска поражает одно существо двумя атаками когтями, полые когти вытягивают у жертвы часть тканей, нанося ей 1d6 урона Выносливости и вызывая дезориентацию на 1d4 раунда. Успешное испытание Стойкости со СЛ 19 отменяет урон Выносливости и сокращает длительность дезориентации до 1 раунда. СЛ испытания зависит от Харизмы тотемной маски.",
+          "name": "Всасывание (Fleshdrink) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Totenmaske/Special Abilities/Charisma Drain",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Consumed by the same lusts and excesses that led them in life, the souls of some sinners rise as totenmaskes, drinking the flesh and memories of living creatures and even stepping into their lives to once more pursue their base desires. Incapable of resuming their sinful pursuits in their natural form, totenmaskes often keep their victims alive for as long as possible, renewing their stolen identities regularly in order to continue indulging in pleasures of the flesh.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "тотемная маска может съесть надежды и мечты существа, которое она укусила. В результате жертва теряет 1d4 Харизмы, если не сможет успешно пройти испытание Воли со СЛ 21. СЛ испытания зависит от Харизмы тотемной маски.",
+          "name": "Потеря Харизмы (Charisma Drain) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Totenmaske/Special Abilities/Fleshdrink",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>A totenmaske can be created from the corpse of a sinful mortal by a cleric of at least 18th level using the <i>create greater undead</i> spell. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A totenmaske is 6 feet tall and weighs 140 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "проведя 1 минуту в контакте с беспомощным существом, тотемная маска способна скрыть его черты лица, зарастив их кожей. Цель может пройти испытание Стойкости со СЛ 19, чтобы противостоять эффекту. Это постоянные изменения, но их можно отменить излечением, восстановлением или регенерацией или сделав хирургический надрез с проверкой Лечения со СЛ 15. Эта проверка занимает 1d3 раунда и наносит пострадавшему 1d4 урона даже при провале. За один раз тотемная маска может применить эту способность к одной из четырёх частей лица: ушам (цель глохнет), глазам (цель слепнет), рту (цель не может говорить и есть) или носу (цель теряет обоняние). Повторное применение может иметь более серьёзные последствия (например, запечатывание рта и носа ведёт к удушью). СЛ испытания зависит от Харизмы тотемной маски.",
+          "name": "Преображение плоти (Shape Flesh) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Totenmaske/Special Abilities/Shape Flesh",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "85 (10d8+40)", 
-    "wisdom": "15", 
-    "creature_type": "Undead", 
-    "special_qualities": "change shape (the previous humanoid it successfully used its fleshdrink ability on; alter self)", 
-    "name": "Totenmaske", 
-    "base_attack": "+7", 
-    "skills": "Acrobatics +16 (+24 jump), Bluff +14, Diplomacy +14, Disguise +17, Perception +15, Sense Motive +15, Stealth +19", 
-    "reflex": "+9", 
-    "cmd": "27", 
-    "cmb": "+11", 
-    "will": "+9", 
-    "url": "pfsrd://Bestiary 2/Monsters/Totenmaske", 
-    "organization": "solitary or pair", 
-    "creature_subtype": "shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Поглощенные теми же похотями и излишествами, которые вели их по жизни, души некоторых грешников восстают в виде тотемной маски, питаясь плотью и памятью живых существ и даже вторгаясь в их жизнь, чтобы еще раз преследовать свои низменные желания. Неспособные возобновить свои греховные занятия в своей естественной форме, тотемные маски часто сохраняют своих жертв в живых как можно дольше, регулярно обновляя свою украденную личность, чтобы продолжать предаваться плотским удовольствиям.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Тотемная маска может быть создана из трупа грешного смертного жрецом по крайней мере 18-го уровня, используя заклинание создание высшей нежити.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Тотемная маска имеет рост 6 футов и весит 140 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "85 (10d8+40)",
+  "wisdom": "15",
+  "creature_type": "Нежить",
+  "special_qualities": "смена формы (последний гуманоид, к которому тотемная маска успешно применила всасывание; иной облик)",
+  "name": "Тотемная маска",
+  "base_attack": "+7",
+  "skills": "Акробатика +16 (+24 при прыжках), Блеф +14, Внимание +15, Дипломатия +14, Маскировка +17, Проницательность +15, Скрытность +19",
+  "reflex": "+9",
+  "cmd": "27",
+  "cmb": "+11",
+  "will": "+9",
+  "url": "pfsrd://Bestiary 2/Monsters/Totenmaske",
+  "organization": "одиночка или пара",
+  "creature_subtype": "перевёртыш"
 }

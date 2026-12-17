@@ -1,90 +1,90 @@
 {
-    "dexterity": "15", 
-    "ac": "15, touch 11, flat-footed 13 (+2 Dex, +4 natural, -1 size)", 
-    "special_attacks": "web (+4 ranged, DC 19, 5 hp)", 
-    "intelligence": "-", 
-    "racial_modifiers": "+8 Climb, +4 Perception, +4 Stealth (+8 webs)", 
-    "melee": "bite +6 (1d8+6 plus poison)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "30 ft., climb 30 ft.", 
-    "alignment": "N", 
-    "size": "Large", 
-    "strength": "19", 
-    "constitution": "16", 
-    "space": "10 ft.", 
-    "treasure": "incidental", 
-    "init": "+2", 
-    "environment": "any land", 
-    "source": "Bestiary 2", 
-    "charisma": "2", 
-    "immune": "mind-affecting effects", 
-    "fortitude": "+7", 
-    "type": "creature", 
-    "senses": "darkvision 60 ft., tremorsense 60 ft.; Perception +4", 
-    "description": "This long-legged spider has a huge, glossy black abdomen, marked on the underside with the shape of a crimson hourglass.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "16, касание 12, врасплох 14 (+2 Лвк, +4 естественная)",
+  "special_attacks": "паутина (дистанционная атака +4, СЛ 19, прочность 5)",
+  "intelligence": "-",
+  "racial_modifiers": "+4 к Вниманию, +8 к Лазанию, +4 к Скрытности (+8 в паутине)",
+  "melee": "укус +6 (1d8+6 и яд)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "30 футов, лазание 30 футов",
+  "alignment": "Н",
+  "size": "Крупный (длинный)",
+  "strength": "19",
+  "constitution": "16",
+  "space": "10 футов",
+  "treasure": "скудные",
+  "init": "+2",
+  "environment": "любая суша",
+  "source": "Bestiary 2",
+  "charisma": "2",
+  "immune": "эффекты, воздействующие на разум",
+  "fortitude": "+7",
+  "type": "creature",
+  "senses": "виброчувствительность 60 футов, ночное зрение 60 футов; Внимание +4",
+  "description": "Снизу чёрного блестящего брюшка этого длинноногого паука изображён рисунок, похожий на алые песочные часы.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Black Widow/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Black Widow/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Save DC is Constitution-based with a +2 racial bonus. Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Black Widow/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Giant Black Widow Venom", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Black Widow/Special Abilities/Poison/Giant Black Widow Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d3 Constitution and staggered", 
-                            "subtype": "poison", 
-                            "cure": "2 saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 17", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A black widow's webs gain a +4 bonus to the DC to break or escape.", 
-                    "name": "Strong Webs", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Black Widow/Special Abilities/Strong Webs", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "паутина чёрной вдовы получает бонус +4 к СЛ разрывания или освобождения из неё.",
+          "name": "Крепкая паутина (Strong Webs) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Black Widow/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Giant Black Widow Venom",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Black Widow/Special Abilities/Poison/Giant Black Widow Venom",
+              "contracted": "ранение",
+              "effect": "1d3 Constitution and staggered",
+              "subtype": "poison",
+              "cure": "2 saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 17",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Females of this species are larger than males. Males are identical to the typical giant spider (<i>Pathfinder RPG Bestiary</i> 258).</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "укус — ранение; <i>Испытание:</i> Стойкости со СЛ 17; <i>Частота:</i> 1/раунд до 6 раундов; <i>Действие:</i> 1d3 урона Вын и ошеломление; <i>Лечение:</i> 2 испытания. СЛ испытания зависит от Выносливости чёрной вдовы и включает бонус +2 (народ).",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Black Widow/Special Abilities/Strong Webs",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "37 (5d8+15)", 
-    "reach": "5 ft.", 
-    "wisdom": "10", 
-    "creature_type": "Vermin", 
-    "special_qualities": "strong webs", 
-    "name": "Spider, Giant Black Widow", 
-    "base_attack": "+3", 
-    "skills": "Climb +20, Perception +4", 
-    "reflex": "+3", 
-    "cmd": "20 (32 vs. trip)", 
-    "cmb": "+8", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Black Widow", 
-    "organization": "solitary, pair, or colony (3-8)"
+      ]
+    },
+    {
+      "body": "<p>Самки этого вида крупнее самцов. Самцы идентичны типичному гигантскому пауку.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "37 (5d8+15)",
+  "reach": "5 футов",
+  "wisdom": "10",
+  "creature_type": "Вредитель",
+  "special_qualities": "крепкая паутина",
+  "name": "Гигантская чёрная вдова",
+  "base_attack": "+3",
+  "skills": "Внимание +4, Лазание +20",
+  "reflex": "+3",
+  "cmd": "20 (32 против сбивания с ног)",
+  "cmb": "+8",
+  "will": "+1",
+  "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Black Widow",
+  "organization": "одиночка, пара или колония (3-8)"
 }

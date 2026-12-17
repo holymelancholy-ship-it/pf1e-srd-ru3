@@ -1,99 +1,99 @@
 {
-    "dexterity": "21", 
-    "ac": "25, touch 14, flat-footed 20 (+5 Dex, +11 natural, -1 size)", 
-    "intelligence": "16", 
-    "resist": "acid 10, cold 10", 
-    "melee": "bite +14 melee (1d8+5), 2 claws +14 melee (1d6+5), sting +14 melee (3d4+5 plus poison)", 
-    "cr": "9", 
-    "xp": "6,400", 
-    "speed": "40 ft., fly 60 ft. (good)", 
-    "alignment": "LE", 
-    "size": "Large", 
-    "languages": "Celestial, Common, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "21", 
-    "constitution": "20", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+9", 
-    "environment": "any (Hell)", 
-    "source": "Bestiary", 
-    "charisma": "18", 
-    "immune": "fire, poison", 
-    "fortitude": "+12", 
-    "spells": [
+  "dexterity": "21",
+  "ac": "26, касание 15, врасплох 21 (+5 Лвк, +11 естественная)",
+  "intelligence": "16",
+  "resist": "кислота 10, холод 10",
+  "melee": "укус +14 (1d8+5), 2 удара когтями +14 (1d6+5), жало +14 (3d4+5 и яд)",
+  "cr": "9",
+  "xp": "6400",
+  "speed": "40 футов, полёт 60 футов (хорошая маневренность)",
+  "alignment": "ПЗ",
+  "size": "Крупный (высокий)",
+  "languages": "всеобщий, драконий, дьявольский, небесный; телепатия 100 футов",
+  "strength": "21",
+  "constitution": "20",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+9",
+  "environment": "любая (Преисподняя)",
+  "source": "Bestiary",
+  "charisma": "18",
+  "immune": "огонь, яд",
+  "fortitude": "+12",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 12):</b></p>\n<ul>\n    <li>Постоянные - полёт.</li>\n    <li>Неограниченно - высшая телепортация (только сам заклинатель и 50 фунтов предметов), невидимость (только на себя), полноценный образ (СЛ 17), пространственный якорь, стена льда.</li>\n    <li>3/день - быстрая невидимость (только на себя).</li>\n    <li>1/день - призыв (4 круг, 1 костяной дьявол с шансом 35%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Боевые рефлексы, Быстрое псевдозаклинание (невидимость), Стальная воля, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов, темновидение; Внимание +19",
+  "description": "Во внешнем виде этого костистого дьявола сочетаются самые отвратительные черты иссушенного трупа и насекомого-падальщика, а при движении он неестественно подёргивается и пошатывается.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Devil/Bone/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th)<p class=\"stat-block-2\">Constant-<i>fly</i></p><p class=\"stat-block-2\">At will-<i>dimensional anchor, greater teleport</i> (self plus 50 lbs. of objects only),<i> invisibility</i> (self only),<i> major image</i> (DC 17)<i>, wall of ice</i></p><p class=\"stat-block-2\">3/day-quickened <i>invisibility</i> (self only)</p><p class=\"stat-block-2\">1/day-summon (level 4, 1 bone devil, 35%)</p>"
+          "body": "жало - ранение; Испытание: Стойкости со СЛ 20; Частота: 1/раунд до 6 раундов; Действие: 1d3 урона Силе; Лечение: 2 испытания подряд. СЛ испытания зависит от Выносливости костяного дьявола.",
+          "name": "Яд (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Devil/Bone/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Bone Devil Venom",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Devil/Bone/Special Abilities/Poison/Bone Devil Venom",
+              "contracted": "ранение",
+              "effect": "1d3 Strength damage",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 20",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Combat Reflexes, Improved Initiative, Iron Will, Quicken Spell-Like Ability (invisibility)", 
-    "senses": "darkvision 60 ft., see in darkness; Perception +19", 
-    "description": "Merging the most horrifying features of carrion-fed insect and withered cadaver, this bony devil moves in unsettling lurches.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Devil/Bone/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "The save DC is Constitution-based. Sting:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary/Monsters/Devil/Bone/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Bone Devil Venom", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Devil/Bone/Special Abilities/Poison/Bone Devil Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d3 Strength damage", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 20", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The interrogators and inquisitors of devilkind, bone devils delight in torturing those weaker than themselves&mdash;mortals, souls, and other devils alike. Born of ancient heresies mired amid the Styx-fed swamps of Stygia, Hell's fifth layer, bone devils&mdash;also known as osyluths&mdash;enforce infernal order and the will of the archdevils. Powerful fiends favor these terrifying sadists for their unwavering devotion to Hell's laws and the commands of their masters, as osyluths eagerly report the disobedience of other devils&mdash;regardless of standing&mdash;and take to the craft of torture like morbid artists. Diabolists risk much to bargain with them, as bone devils glean many infernal secrets amid their nightmarish calcified torture hives. These devils especially delight in journeying to the mortal plane, as their cruel talents and service to evil spellcasters often mean gaining much valuable information, which they might hold in their perfect memories for centuries before reporting back to their diabolical masters.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>In battle, an osyluth uses quickened <i>invisibility</i> after each attack to confuse foes. Many osyluths carry twisted and eerie bone weapons, but these tools are more for torture and intimidation than actual combat. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Osyluths tower over lesser devils at 9 feet tall&mdash;though their tails and fearsome but useless wings make them appear much larger&mdash;and weigh upward of 400 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "105 (10d10+50)", 
-    "reach": "10 ft.", 
-    "wisdom": "15", 
-    "creature_type": "Outsider", 
-    "dr": "10/good", 
-    "name": "Devil, Bone", 
-    "base_attack": "+10", 
-    "skills": "Bluff +17, Diplomacy +17, Fly +21, Intimidate +17, Knowledge (planes) +16, Perception +19, Sense Motive +19, Spellcraft +16, Stealth +14", 
-    "reflex": "+12", 
-    "cmd": "31", 
-    "cmb": "+16", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary/Monsters/Devil/Bone", 
-    "aura": "fear aura (5 ft., DC 19, 1d6 rounds)", 
-    "sr": "20", 
-    "organization": "solitary, pair, or inquisition (3-10)", 
-    "creature_subtype": "devil, evil, extraplanar, lawful"
+      ]
+    },
+    {
+      "body": "<p>Костяные дьяволы - инквизиторы и пыточных дел мастера, наслаждающиеся страданиями более слабых существ - смертных, душ и других бестий. Рождённые из древней ереси, клубящейся в питаемых рекой Стикс болотах Стигии, пятого круга Преисподней, óсилуты следят за дьявольским порядком и исполнением воли архидьяволов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Могучие бестии любят этих ужасающих садистов за их беспрекословное подчинение адским законам и повелениям хозяев, ведь осилуты с радостью донесут о неповиновении любого дьявола вне зависимости от его положения в иерархии и считают пытки своего рода искусством, которому себя и посвящают. Дьяволопоклонники многим рискуют, чтобы заключить с ними сделку: костяные дьяволы знают множество секретов, выпытанных ими в кошмарных застенках известковых ульев, служащих им пыточными камерами. Эти дьяволы любят находиться среди смертных, поскольку их таланты вкупе со служением злым заклинателям зачастую приносят свои плоды в виде ценных знаний, которые они способны веками удерживать в безупречной памяти, чтобы затем передать своим владыкам.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>В бою осилут применяет быстрое псевдозаклинание невидимость после каждой атаки, чтобы сбить противника с толку. Многие осилуты вооружены искривлёнными и пугающими костяными приспособлениями, но это инструменты пыток и запугивания, малопригодные для настоящего боя.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "105 (10d10+50)",
+  "reach": "10 футов",
+  "wisdom": "15",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/добро",
+  "name": "Костяной дьявол",
+  "base_attack": "+10",
+  "skills": "Блеф +17, Внимание +19, Дипломатия +17, Запугивание +17, Знание (планы) +16, Колдовство +16, Полёт +21, Проницательность +19, Скрытность +14",
+  "reflex": "+12",
+  "cmd": "31",
+  "cmb": "+16",
+  "will": "+7",
+  "url": "pfsrd://Bestiary/Monsters/Devil/Bone",
+  "aura": "ужас (5 футов, СЛ 19, 1d6 раундов)",
+  "sr": "20",
+  "organization": "одиночка, пара или отряд (3-10)",
+  "creature_subtype": "дьявол, злой, экстрапланарный, принципиальный"
 }

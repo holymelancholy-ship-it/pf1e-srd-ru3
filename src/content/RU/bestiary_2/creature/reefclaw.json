@@ -1,116 +1,116 @@
 {
-    "dexterity": "13", 
-    "ac": "14, touch 12, flat-footed 13 (+1 Dex, +2 natural, +1 size)", 
-    "special_attacks": "death frenzy, constrict (1d4)", 
-    "intelligence": "5", 
-    "resist": "cold 5", 
-    "melee": "2 claws +2 (1d4 plus grab and poison)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "5 ft., swim 40 ft.", 
-    "alignment": "CN", 
-    "size": "Small", 
-    "languages": "Common (can't speak)", 
-    "strength": "10", 
-    "constitution": "14", 
-    "treasure": "none", 
-    "init": "+5", 
-    "environment": "any water (coastal)", 
-    "source": "Bestiary 2", 
-    "charisma": "13", 
-    "fortitude": "+2", 
-    "type": "creature", 
-    "feats": "Improved Initiative", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +6", 
-    "description": "Blood-red spines run the length of this frightening creature, which resembles a lobster in the front and an eel in the back. ", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "13, касание 11, врасплох 12 (+1 Лвк, +2 естественная)",
+  "special_attacks": "предсмертная ярость, сдавливание (1d4)",
+  "intelligence": "5",
+  "resist": "холод 5",
+  "melee": "2 удара когтями +2 (1d4, захват и яд)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "5 футов, плавание 40 футов",
+  "alignment": "ХН",
+  "size": "Небольшой",
+  "languages": "всеобщий (не может говорить)",
+  "strength": "10",
+  "constitution": "14",
+  "treasure": "нет",
+  "init": "+5",
+  "environment": "любая вода (прибрежная)",
+  "source": "Bestiary 2",
+  "charisma": "13",
+  "fortitude": "+2",
+  "type": "creature",
+  "feats": "Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +6",
+  "description": "Кроваво-красные шипы проходят по всей длине этого устрашающего существа, которое напоминает лобстера спереди и угря сзади.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Reefclaw/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Reefclaw/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "When a reefclaw is killed, its body spasms horrifically. Immediately upon dying, the reefclaw makes a full attack against a creature it threatens. If more than one creature is within reach, roll randomly for each attack to determine the target (which may be another reefclaw).", 
-                    "name": "Death Frenzy", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Reefclaw/Special Abilities/Death Frenzy", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A reefclaw can use its grab ability on a target of any size. Reefclaws have a +8 racial bonus on grapple checks; this bonus replaces the normal +4 bonus a creature with grab receives.", 
-                    "name": "Grab", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Reefclaw/Special Abilities/Grab", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The save DC is Constitution-based. Claw:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Reefclaw/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Reefclaw Venom", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Reefclaw/Special Abilities/Poison/Reefclaw Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d2 Strength", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 4 rounds", 
-                            "save": "Fortitude DC 13. ", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "илохват может попытаться схватить существо любого размера. Илохватов получает бонус +8 (народ) к проверкам захвата вместо обычного для существ с этой способностью бонуса +4.",
+          "name": "Захват (Grab) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Reefclaw/Special Abilities/Death Frenzy",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Reefclaws are vicious predators. They possess greater intelligence than animals, but rely mainly on their strength and instincts to survive. They hunt fish, giant crabs, dolphins, and even land-dwelling creatures that come within a hundred paces of the water.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "во время гибели илохвата его тело содрогается в предсмертных конвульсиях. Сразу же после смерти илохват совершает действие полной атаки по существу, которое находится в его зоне досягаемости. Если в этой зоне два или более существ, определите цель каждой атаки случайным образом (ею может оказаться и другой илохват).",
+          "name": "Предсмертная ярость (Death Frenzy) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Reefclaw/Special Abilities/Grab",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>In populated areas, reefclaws prey on beachcombers, divers, and fishermen, sometimes abandoning their usual solitary nature and coordinating attacks with other reefclaws. The creatures must be wary, however, because in some regions, these abominations find their way to the dinner plate. Brave fishermen troll bays and coastlines infested with reefclaws, baiting the creatures with fresh meat and then harvesting their powerful claws with axes.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Reefclaws cannot speak, but the creatures understand the languages used by humanoids near their hunting grounds. They use this knowledge in order to avoid fishermen and coordinate attacks. Reefclaws keep no treasure, instead savoring the taste of flesh and crunch of bone and shell as much as a miser covets his gold.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical reefclaw reaches approximately 3-1/2 feet long at adulthood and weighs 70 pounds. Females gather to breed once every 2 to 3 years, engaging in a predatory hunt for a male and leaving him shredded to pieces.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "удар когтями — ранение; <i>Испытание:</i> Стойкости со СЛ 13; <i>Частота:</i> 1/раунд до 4 раундов; <i>Действие:</i> 1d2 урона Силе; <i>Лечение:</i> 1 испытание. СЛ испытания зависит от Выносливости илохвата.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Reefclaw/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Reefclaw Venom",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Reefclaw/Special Abilities/Poison/Reefclaw Venom",
+              "contracted": "ранение",
+              "effect": "1d2 Strength",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 4 rounds",
+              "save": "Fortitude DC 13. ",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "13 (2d8+4)", 
-    "wisdom": "12", 
-    "defensive_abilities": "ferocity", 
-    "creature_type": "Aberration", 
-    "special_qualities": "amphibious", 
-    "name": "Reefclaw", 
-    "base_attack": "+1", 
-    "skills": "Perception +6, Swim +8", 
-    "reflex": "+1", 
-    "cmd": "11 (can't be tripped)", 
-    "cmb": "+0 (+8 grapple)", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 2/Monsters/Reefclaw", 
-    "organization": "solitary, school (2-5), or harem (6-11)", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Илохваты - жестокие хищники. Они обладают большим интеллектом, чем животные, но в основном полагаются на свою силу и инстинкты, чтобы выжить. Они охотятся на рыбу, гигантских крабов, дельфинов и даже на наземных существ, которые подходят на сотню шагов от воды.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>В густонаселённых районах илохваты охотятся на гребцов, ныряльщиков и рыбаков, иногда отказываясь от своего обычного уединенного характера и координируя атаки с другими илохватами. Однако существам следует быть осторожными, потому что в некоторых регионах эти мерзости находят свой путь к обеденной тарелке. Отважные рыбаки ловят в заливах и береговых линиях, кишащих илохватами, травят существ свежим мясом, а затем собирают их мощные когти топорами.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Илохваты не могут говорить, но существа понимают языки, на которых говорят гуманоиды вблизи своих охотничьих угодий. Они используют эти знания, чтобы избегать рыбаков и координировать нападения. Илохваты не хранят сокровища, вместо этого наслаждаясь вкусом мяса и хрустом костей и панцирей, как скряга жаждет золота.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Типичный илохват в зрелом возрасте достигает примерно 3,5 фута в длину и весит 70 фунтов. Самки собираются для размножения раз в 2-3 года, участвуя в хищной охоте на самца и оставляя его разорванным на куски.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "13 (2d8+4)",
+  "wisdom": "12",
+  "defensive_abilities": "свирепость",
+  "creature_type": "Аберрация",
+  "special_qualities": "амфибия",
+  "name": "Илохват",
+  "base_attack": "+1",
+  "skills": "Внимание +6, Плавание +8",
+  "reflex": "+1",
+  "cmd": "11 (нельзя сбить с ног)",
+  "cmb": "+0 (+8 к захвату)",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 2/Monsters/Reefclaw",
+  "organization": "одиночка, стая (2-5) или гарем (6-11)",
+  "creature_subtype": "подводный"
 }

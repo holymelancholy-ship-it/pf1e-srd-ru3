@@ -1,0 +1,86 @@
+{
+  "name": "Хограт Грол",
+  "engName": "Hograth Graul",
+  "type": "creature",
+  "source": "Rise of the Runelords",
+  "url": "https://pathfinder.family/bestiary/beast/hograthGraul",
+  "cr": "2",
+  "xp": "600",
+  "alignment": "",
+  "size": "Средний",
+  "creature_type": "Гуманоид",
+  "creature_subtype": "",
+  "super_race": "Мужчина, человек, полуогр, воин 2. Хаотичный злой средний гуманоид (великан).",
+  "init": "+5",
+  "senses": "сумеречное зрение; Внимание +1",
+  "aura": "",
+  "ac": "14, касание 11, врасплох 13 (+1 Лвк, +3 естественная)",
+  "hp": "25 (2d1О+10)",
+  "fortitude": "+7",
+  "reflex": "+1",
+  "will": "+1",
+  "defensive_abilities": "храбрость +1",
+  "dr": "",
+  "immune": "",
+  "resist": "",
+  "sr": "",
+  "weaknesses": "",
+  "speed": "30 футов",
+  "melee": "короткое копьё +7 (1d6+5)",
+  "ranged": "",
+  "space": "",
+  "reach": "",
+  "special_attacks": "",
+  "spells": [],
+  "base_attack": "+2",
+  "cmb": "+7 (+11 при захвате)",
+  "cmd": "18 (22 против захвата)",
+  "strength": "21",
+  "dexterity": "13",
+  "constitution": "18",
+  "intelligence": "8",
+  "wisdom": "12",
+  "charisma": "6",
+  "feats": "Бойня, Сокрушительный удар, Стальная воля, Улучшенная инициатива",
+  "skills": "Лазание +7, Плавание +7",
+  "racial_modifiers": "",
+  "languages": "великаний",
+  "special_qualities": "уродство полуогра",
+  "gear": "",
+  "combat_gear": "",
+  "other_gear": "",
+  "environment": "",
+  "organization": "",
+  "treasure": "",
+  "description": "",
+  "body": "",
+  "sections": [
+    {
+      "type": "section",
+      "name": "Особые способности",
+      "sections": [
+        {
+          "type": "ability",
+          "name": "Уродство полуогра (Экс)",
+          "body": "у Хограта есть рудиментарная рука, которая даёт ему бонус +4 (народ) к проверкам захвата. Из-за того, что голова у него небольшая, ум его соответствует, так что он получает штраф -2 к испытаниям Воли."
+        }
+      ]
+    }
+  ],
+  "api_extra": {
+    "isUnique": true,
+    "names": "Хограт Грол",
+    "climate": {
+      "name": "Умеренный",
+      "alias": "temperate"
+    },
+    "terrain": {
+      "name": "Руины/катакомбы",
+      "alias": "ruinsDungeon"
+    },
+    "parent": {
+      "name": "Огролюд",
+      "alias": "ogrekin"
+    }
+  }
+}

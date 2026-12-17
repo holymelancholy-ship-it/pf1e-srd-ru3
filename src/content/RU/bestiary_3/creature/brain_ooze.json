@@ -1,107 +1,107 @@
 {
-    "dexterity": "19", 
-    "ac": "23, touch 19, flat-footed 18 (+4 armor, +4 Dex, +1 dodge, +2 insight, +2 size)", 
-    "intelligence": "15", 
-    "melee": "2 tentacles +13 touch (1d6 electricity plus neural pulse)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "5 ft., fly 60 ft. (good)", 
-    "alignment": "NE", 
-    "size": "Tiny", 
-    "languages": "Aklo (cannot speak); telepathy 100 ft.", 
-    "strength": "4", 
-    "constitution": "16", 
-    "space": "2-1/2 feet", 
-    "treasure": "incidental", 
-    "init": "+6", 
-    "environment": "any ruins or underground", 
-    "source": "Bestiary 3", 
-    "charisma": "19", 
-    "immune": "ooze traits", 
-    "fortitude": "+6", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "21, касание 17, врасплох 16 (+4 Лвк, +4 броня, +1 уклонение, +2 проницательность)",
+  "intelligence": "15",
+  "melee": "2 щупальца +13 (атака касанием, 1d6 урона электричеством и нейронный импульс)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "5 футов, полёт 60 футов (хорошая манёвренность)",
+  "alignment": "НЗ",
+  "size": "Маленький",
+  "languages": "акло (не может говорить); телепатия 100 футов",
+  "strength": "4",
+  "constitution": "16",
+  "space": "2,5 фута",
+  "treasure": "скудные",
+  "init": "+6",
+  "environment": "любые руины или подземелья",
+  "source": "Bestiary 3",
+  "charisma": "19",
+  "immune": "особенности жиж",
+  "fortitude": "+6",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 10; концентрация +14):</b></p>\n<ul>\n    <li>Постоянные - магический доспех, чтение мыслей.</li>\n    <li>Неограниченно - подчинение гуманоида (СЛ 19), подчинение животного (СЛ 17), приворот (чудовище) (СЛ 18).</li>\n    <li>3/день - манипуляция памятью (СЛ 18), рассеивание магии.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Подвижность, Самооборона, Стальная Воля, Уворот, Фехтование",
+  "senses": "слепозрение 60 футов; Внимание +11",
+  "description": "Два слизистых щупальца торчат по бокам этой трепещущей жижи в форме мозга.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Brain Ooze/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 10th; concentration +14)<p class=\"stat-block-2\">Constant-<i>detect thoughts</i>, <i>mage armor</i></p><p class=\"stat-block-2\">At will-<i>charm monster</i> (DC 18), <i>dominate animal</i> (DC 17), <i>dominate person</i> (DC 19)</p><p class=\"stat-block-2\">3/day-<i>dispel magic</i>, <i>modify memory</i> (DC 18)</p>"
+          "body": "существо, по которому попало щупальце жижи, должно пройти испытание Стойкости со СЛ 18 и при провале получить 1d6 урона Интеллекта и ошеломление на 1d4 раунда. Каждый раз, когда мозговая жижа наносит урон Интеллекту, она получает 5 временных ПЗ. СЛ испытания зависит от Выносливости мозговой жижи.",
+          "name": "Нейронный импульс (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Brain Ooze/Special Abilities/Neural Pulse",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "ограниченные способности к предвидению событий дают мозговой жиже бонус +2 (интуитивный) к проверкам инициативы, испытаниям Реакции и КБ. Мозговую жижу нельзя застать врасплох, и она всегда может действовать во время предбоевого раунда.",
+          "name": "Предвосхищение (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Brain Ooze/Special Abilities/Prescience",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "неровный психический шум, издаваемый мозговой жижей, приводит существ в ступор на 1d4 раунда. Когда существо начинает свой ход в пределах ауры, оно должно пройти испытание Воли со СЛ 19, чтобы отменить эффект. Независимо от исхода испытания, существо становится невосприимчиво к психическому шуму этой мозговой жижи на следующие 24 часа. В конце каждого своего хода существо, попавшее под воздействие эффекта, может вновь пройти испытание, чтобы избавиться от эффекта раньше. Это воздействующий на разум эффект. СЛ испытания зависит от Харизмы мозговой жижи.",
+          "name": "Психический шум (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Brain Ooze/Special Abilities/Psychic Noise",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Defensive Combat Training, Dodge, Iron Will, Mobility, Weapon Finesse", 
-    "senses": "blindsight 60 ft.; Perception +11", 
-    "description": "Two slimy tentacles protrude from the sides of this brain-shaped mass of quivering ooze.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Brain Ooze/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Creatures hit by a brain ooze's tentacle must succeed at a DC 18 Fortitude save or take 1d6 points of Intelligence damage and be staggered for 1d4 rounds. Each time a brain ooze causes Intelligence damage, it gains 5 temporary hit points. The save DC is Constitution-based.", 
-                    "name": "Neural Pulse", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Brain Ooze/Special Abilities/Neural Pulse", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Limited precognitive abilities grant a brain ooze a +2 insight bonus on initiative checks, on Reflex saves, and to its Armor Class. Brain oozes are never surprised or flat-footed.", 
-                    "name": "Prescience", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Brain Ooze/Special Abilities/Prescience", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The discordant psychic noise emitted by a brain ooze dazes nearby creatures for 1d4 rounds. When a creature begins its turn within the aura, it must succeed at a DC 19 Will save to negate this effect. Whether or not the save is successful, that creature cannot be affected again by the same brain ooze's psychic noise for 24 hours. An affected creature may attempt a new save to shake off the effect at the end of each of its turns. This is a mind-affecting effect. The save DC is Charisma-based.", 
-                    "name": "Psychic Noise", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Brain Ooze/Special Abilities/Psychic Noise", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>A brain ooze (sometimes known as a &ldquo;killer brain&rdquo;) resembles almost precisely the raw brain of a human, save for the eldritch energy surrounding it and the twin tentacles extending from its sides. The creature's thought patterns are unusually powerful, and cause painful mental feedback in the minds of other conscious beings.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p> Other intelligent beings are nothing more than cattle and playthings to brain oozes&mdash;victims to be tormented, thought patterns to be consumed. Brain oozes prefer to manipulate their prey from the shadows. Rather than assaulting openly, they provoke fights and conflict within groups, or lure one or two victims away for the kill. Brain oozes derive particular satisfaction from forcing an individual to commit terrible acts, then wiping away all knowledge of the crimes from the victim's memory. They torment such hapless puppets again and again, forcing them to commit ever greater atrocities. Once weary of their sport they return the modified memories with <i>dispel magic</i>, and feast upon the delicious misery of the victim's final despair.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Brain oozes feed through their tentacles by extracting the thoughts of living creatures. Animals and less intelligent creatures provide little nourishment, but they prize fey, outsiders, and spellcasters as delicacies. After several feedings, a brain ooze divides into two nearly identical brains, each retaining only a portion of the knowledge and experiences of the parent.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The similarities between intellect devourers and brain oozes have not gone unnoticed, but the two species appear to have little in common beyond appearance. Some theorize that brain oozes are actually the result of an ancient race's failed attempt to achieve immortality by preserving their minds via alien technology or magic.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "75 (10d8+30)", 
-    "reach": "0 ft.", 
-    "wisdom": "12", 
-    "defensive_abilities": "evasion, prescience", 
-    "creature_type": "Ooze", 
-    "name": "Brain Ooze", 
-    "base_attack": "+7", 
-    "skills": "Bluff +10, Diplomacy +5, Fly +25, Perception +11, Sense Motive +11, Stealth +15", 
-    "reflex": "+9", 
-    "cmd": "22 (can't be tripped)", 
-    "cmb": "+9", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary 3/Monsters/Brain Ooze", 
-    "aura": "psychic noise (10 ft., DC 19)", 
-    "organization": "solitary, pair, flight (3-6), or colony (7-12)"
+      ]
+    },
+    {
+      "body": "<p>Мозговая жижа (иногда известная как «мозг-убийца») почти в точности напоминает необработанный мозг человека, за исключением окружающей его сверхъестественной энергии и двух щупалец, выходящих по бокам. Образ мышления существа необычайно мощный и вызывает болезненную мысленную обратную связь в умах других разумных существ.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Другие разумные существа - не что иное, как скот и игрушки для мозговых жиж - жертвы, которых нужно мучить, шаблоны мышления, которые нужно поглощать. Мозговые жижи предпочитают манипулировать добычей из тени. Вместо того, чтобы открыто нападать, они провоцируют драки и конфликты внутри групп или уводят одну или две жертвы для убийства. Мозговые жижи получают особое удовлетворение от принуждения человека к совершению ужасных действий, а затем стирания всех сведений о преступлениях из памяти жертвы. Они снова и снова мучают таких несчастных марионеток, заставляя их совершать ещё более жестокие зверства. Утомившись игрой, они возвращают измененные воспоминания с помощью магии рассеивания и наслаждаются восхитительными страданиями последнего отчаяния жертвы.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Мозговые жижи питаются через щупальца, извлекая мысли живых существ. Животные и менее разумные существа дают мало пищи, но они ценят фей, потусторонних существ и заклинателей как деликатесы. После нескольких кормлений мозговая жижа делится на два почти идентичных мозга, каждый из которых сохраняет только часть знаний и опыта родителя.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Сходство между пожирателями интеллекта и мозговыми жижами не осталось незамеченным, но у этих двух видов, похоже, мало общего, кроме внешнего вида. Некоторые предполагают, что мозговые жижи на самом деле являются результатом неудачной попытки древней расы достичь бессмертия, сохранив свой разум с помощью инопланетных технологий или магии.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "75 (10d8+30)",
+  "reach": "0 футов",
+  "wisdom": "12",
+  "defensive_abilities": "предвосхищение, уклонение",
+  "creature_type": "Жижа",
+  "name": "Мозговая жижа",
+  "base_attack": "+7",
+  "skills": "Блеф +10, Внимание +11, Дипломатия +5, Полёт +25, Проницательность +11, Скрытность +15",
+  "reflex": "+9",
+  "cmd": "22 (нельзя сбить с ног)",
+  "cmb": "+9",
+  "will": "+6",
+  "url": "pfsrd://Bestiary 3/Monsters/Brain Ooze",
+  "aura": "психический шум (10 футов, СЛ 19)",
+  "organization": "одиночка, пара, стая (3-6) или колония (7-12)"
 }

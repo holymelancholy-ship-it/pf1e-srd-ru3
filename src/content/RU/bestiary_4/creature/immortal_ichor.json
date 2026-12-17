@@ -1,73 +1,73 @@
 {
-    "dexterity": "17", 
-    "ac": "42, touch 42, flat-footed 38 (+3 Dex, +1 dodge, +28 profane)", 
-    "intelligence": "21", 
-    "resist": "cold 30", 
-    "melee": "slam +21 (6d6+7 plus 1d3 Wis drain)", 
-    "cr": "17", 
-    "xp": "102,400", 
-    "speed": "20 ft., fly 20 ft. (average)", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Abyssal, Aklo, Infernal, Undercommon (can't speak any language); telepathy 100 ft.", 
-    "strength": "20", 
-    "constitution": "26", 
-    "immune": "acid, bludgeoning damage, electricity, mind-affecting effects, ooze traits, piercing damage", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "any ruins or underground", 
-    "source": "Bestiary 4", 
-    "charisma": "21", 
-    "fortitude": "+16", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "32, касание 32, врасплох 28 (+3 Лвк, +1 уклонение, +18 скверна); в оригинале нечестивый бонус +28, но это явная ошибка и противоречит таблице Параметры чудовищ в зависимости от КО",
+  "intelligence": "21",
+  "resist": "холод 30",
+  "melee": "крушащий удар +21 (6d6+7 и потеря 1d3 Мдр)",
+  "cr": "17",
+  "xp": "102400",
+  "speed": "20 футов, полёт 20 футов (средняя манёвренность)",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "акло, демонический, дьявольский, подземный (не может говорить ни на каком языке); телепатия 100 футов",
+  "strength": "20",
+  "constitution": "26",
+  "immune": "воздействующие на разум эффекты, дробящий урон, кислота, колющий урон, черты жижи, электричество",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "любые руины или подземелья",
+  "source": "Bestiary 4",
+  "charisma": "21",
+  "fortitude": "+16",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 17; концентрация +22):</b></p>\n<ul>\n<li>Неограниченно — <i>приворот (гуманоид)</i> (СЛ 18), <i>призыв стаи тварей</i>, <i>телекинез</i> (СЛ 20), <i>чтение мыслей</i> (СЛ 17).</li>\n<li>3/день — быстрый <i>приворот (гуманоид)</i> (СЛ 18), <i>власть над нежитью</i> (СЛ 22), <i>кошмар</i> (СЛ 20), <i>получая погибель</i> (СЛ 22), <i>приворот (чудовище)</i> (СЛ 19), <i>призыв ос</i>, <i>туман безволия</i> (СЛ 20).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевая магия, Быстрое псевдозаклинание (<i>приворот (гуманоид)</i>), Внушительная стойкость, Внушительная стойкость+, Живучесть, Парение, Уверенное владение оружием (крушащий удар), Уворот, Улучшенная инициатива, Усиленная способность (<i>приворот (гуманоид)</i>)",
+  "senses": "слепое чутьё 60 футов; Внимание +25",
+  "description": "Эта странная — почти прекрасная — фиолетовая жидкость гудит от мощной энергии и светится жутким светом.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Immortal Ichor/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 17th; concentration +22)<p class=\"stat-block-2\">At will-<i>charm person</i> (DC 18), <i>detect thoughts</i> (DC 17), <i>summon swarm</i>, <i>telekinesis </i>(DC 20)</p><p class=\"stat-block-2\">3/day-<i>charm monster</i> (DC 19), quickened <i>charm person</i> (DC 18), <i>control undead</i> (DC 22), <i>creeping doom</i> (DC 22), <i>insect plague</i>, <i>mind fog</i> (DC 20), <i>nightmare</i> (DC 20)</p>"
+          "body": ": любое очарованное бессмертным ихором существо получает 1d6 урона Мудрости в день. Когда урон Мудрости очарованного существа становится равен его значению Мудрости, оно становится полностью подчинённым бессмертному ихору (как <i>подчинение чудовища</i>, за исключением того, что оно даже подчиняется самоубийственным приказам) и теряет полученный от этой способности урон Мудрости. Убитый подчинённый союзник восстаёт в следующем раунде как зомби-джуджу под контролем бессмертного ихора. Если ихор убит, эти зомби немедленно уничтожаются.",
+          "name": "Развращение союзника (Corrupt Ally) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Immortal Ichor/Special Abilities/Corrupt Ally",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Ability Focus (charm person), Combat Casting, Dodge, Great Fortitude, Hover, Improved Great Fortitude, Improved Initiative, Quicken Spell-Like Ability (charm person), Toughness, Weapon Focus (slam)", 
-    "senses": "blindsense 60 ft.; Perception +25", 
-    "description": "This strange&mdash;almost beautiful&mdash;purple ooze thrums with powerful energy and glows with an eerie light.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Immortal Ichor/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Any creature charmed by an immortal ichor takes 1d6 points of Wisdom damage per day. When a charmed creature's Wisdom damage equals its Wisdom score, it becomes completely subservient to the immortal ichor (as dominate monster, except it even obeys self-destructive orders) and loses the Wisdom damage it has taken from this ability. A subservient ally who is killed rises the next round as a juju zombie under the immortal ichor's control. If the ichor is killed, these zombies are immediately destroyed.", 
-                    "name": "Corrupt Ally", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Immortal Ichor/Special Abilities/Corrupt Ally", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>An immortal ichor is an intelligent mass of blood from a dead evil deity. Blessed with profane powers and the will to dominate other creatures, these oozes are a threat to all living things. The rare few that exist are banished underground or sealed away in chambers that block their magical abilities. Over time these seals break or erode, allowing a trickle of an ooze's substance to escape and giving it a narrow aperture to exert its power through. Retaining vague memories of the god it was taken from, an immortal ichor uses its minions to find a body to possess, and either sets itself up as a godling or tries to find a way to revive its divine source.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }
-    ], 
-    "hp": "270 (20d8+180); regeneration 10 (good spells, good weapons)", 
-    "wisdom": "20", 
-    "defensive_abilities": "amorphous", 
-    "creature_type": "Ooze", 
-    "special_qualities": "compression, corrupt ally, no breath", 
-    "dr": "15/-", 
-    "name": "Immortal Ichor", 
-    "base_attack": "+15", 
-    "skills": "Fly +3, Intimidate +25, Knowledge (arcana, history, planes) +25, Perception +25, Sense Motive +25, Spellcraft +25", 
-    "reflex": "+9", 
-    "cmd": "34 (can't be tripped)", 
-    "cmb": "+20 (+24 grapple)", 
-    "will": "+11", 
-    "url": "pfsrd://Bestiary 4/Monsters/Immortal Ichor", 
-    "organization": "solitary or cult (1 plus 3\u201312 worshipers or juju zombies)", 
-    "creature_subtype": "extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Бессмертный ихор — это разумная масса крови мёртвого злого божества. Благословленные нечистыми силами и желанием доминировать над другими существами, эти жижи представляют угрозу для всех живых существ. Немногочисленные существующие экземпляры изгнаны под землю или запечатаны в блокирующие их магические способности помещения. Со временем эти печати ломаются или разрушаются, позволяя струйке субстанции слизи вырваться наружу и давая ей узкое отверстие для проявления своей силы. Сохраняя смутные воспоминания о боге, от которого произошёл, бессмертный ихор использует своих приспешников, чтобы найти тело, которым можно овладеть, и либо выдаёт себя за божество, либо пытается найти способ возродить свой божественный источник.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "270 (20d8+180); регенерация 10 (заклинания с дескриптором «добро», доброе оружие",
+  "wisdom": "20",
+  "defensive_abilities": "аморфный",
+  "creature_type": "Жижа",
+  "special_qualities": "недышащий, развращение союзника, сжатие",
+  "dr": "15/—",
+  "name": "Бессмертный ихор",
+  "base_attack": "+15",
+  "skills": "Внимание +25, Запугивание +25, Знание (история, магия, планы) +25, Колдовство +25, Полёт +3, Проницательность +25",
+  "reflex": "+9",
+  "cmd": "34 (нельзя сбить с ног)",
+  "cmb": "+20 (+24 при захвате)",
+  "will": "+11",
+  "url": "pfsrd://Bestiary 4/Monsters/Immortal Ichor",
+  "organization": "одиночка или культ (1 и 3–12 последователей или зомби-джуджу)",
+  "creature_subtype": "экстрапланарный"
 }

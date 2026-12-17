@@ -1,0 +1,87 @@
+{
+  "name": "Живая статуя",
+  "engName": "Living statue",
+  "type": "creature",
+  "source": "Starter",
+  "url": "https://pathfinder.family/bestiary/beast/livingStatue",
+  "cr": "3",
+  "xp": "800",
+  "alignment": "",
+  "size": "Средний",
+  "creature_type": "Конструкция",
+  "creature_subtype": "",
+  "super_race": "Нейтральная средняя конструкция.",
+  "init": "+0",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание -5",
+  "aura": "",
+  "ac": "15, касание 10, врасплох 12",
+  "hp": "36",
+  "fortitude": "+1",
+  "reflex": "+1",
+  "will": "+4",
+  "defensive_abilities": "неразумное создание",
+  "dr": "",
+  "immune": "сон; все эффекты, требующие испытания Стойкости",
+  "resist": "",
+  "sr": "",
+  "weaknesses": "",
+  "speed": "30 футов",
+  "melee": "крушащий удар +5 (1d6+3 и захват)",
+  "ranged": "",
+  "space": "",
+  "reach": "",
+  "special_attacks": "",
+  "spells": [],
+  "base_attack": "",
+  "cmb": "",
+  "cmd": "",
+  "strength": "14",
+  "dexterity": "10",
+  "constitution": "",
+  "intelligence": "",
+  "wisdom": "1",
+  "charisma": "1",
+  "feats": "",
+  "skills": "Внимание -5",
+  "racial_modifiers": "",
+  "languages": "всеобщий",
+  "special_qualities": "",
+  "gear": "",
+  "combat_gear": "",
+  "other_gear": "",
+  "environment": "",
+  "organization": "",
+  "treasure": "",
+  "description": "Живые статуи используются в качестве стражей храмов и башен волшебников, а иногда и для охраны городов. Создатели приказывают им атаковать незваных гостей, и остановить этих существ может лишь полное уничтожение.",
+  "body": "",
+  "sections": [
+    {
+      "type": "section",
+      "name": "Особые способности",
+      "sections": [
+        {
+          "type": "ability",
+          "name": "Захват",
+          "body": "схваченное живой статуей существо не может покинуть свою клетку в следующий ход, не прибавляет Лвк (если он положительный) к КБ и получает -2 к попаданию."
+        },
+        {
+          "type": "ability",
+          "name": "Твёрдость",
+          "body": "любой урон, полученный живой статуей, уменьшается на 8 (вплоть до 0)."
+        }
+      ]
+    }
+  ],
+  "api_extra": {
+    "isUnique": true,
+    "names": "Живая статуя",
+    "climate": {
+      "name": "Умеренный",
+      "alias": "temperate"
+    },
+    "terrain": {
+      "name": "Город",
+      "alias": "urban"
+    }
+  }
+}

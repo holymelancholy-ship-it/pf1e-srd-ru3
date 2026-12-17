@@ -1,63 +1,63 @@
 {
-    "dexterity": "15", 
-    "ac": "14, touch 14, flat-footed 12 (+2 Dex, +2 size)", 
-    "special_attacks": "musk", 
-    "intelligence": "2", 
-    "melee": "bite +4 (1d3-4), 2 claws +4 (1d2-4)", 
-    "cr": "1/4", 
-    "xp": "100", 
-    "speed": "30 ft.", 
-    "alignment": "N", 
-    "size": "Tiny", 
-    "strength": "3", 
-    "constitution": "9", 
-    "treasure": "none", 
-    "init": "+2", 
-    "environment": "temperate forests", 
-    "source": "Bestiary 3", 
-    "charisma": "6", 
-    "fortitude": "+1", 
-    "type": "creature", 
-    "feats": "Weapon Finesse", 
-    "senses": "low-light vision, scent; Perception +5", 
-    "description": "Built like a small badger, this creature has black fur with white stripes running from its face to its fluffy tail, which is raised in warning.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "12, касание 12, врасплох 10 (+2 Лвк)",
+  "special_attacks": "мускус",
+  "intelligence": "2",
+  "melee": "укус +4 (1d3-4), 2 удара когтями +4 (1d2-4)",
+  "cr": "1/4",
+  "xp": "100",
+  "speed": "30 футов",
+  "alignment": "Н",
+  "size": "Маленький",
+  "strength": "3",
+  "constitution": "9",
+  "treasure": "нет",
+  "init": "+2",
+  "environment": "леса с умеренным климатом",
+  "source": "Bestiary 3",
+  "charisma": "6",
+  "fortitude": "+1",
+  "type": "creature",
+  "feats": "Фехтование",
+  "senses": "сумеречное зрение, нюх; Внимание +5",
+  "description": "Это существо похоже на небольшого барсука. У него чёрный мех с белыми полосами, идущими от морды к пушистому хвосту, который предупреждающе поднят.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Skunk/Skunk/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Skunk/Skunk/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Up to twice per day, a skunk can spray a stream of noxious musk at a single target within 10 feet as a standard action. With a successful ranged touch attack, the creature struck by this spray must make a DC 11 Fortitude save or be nauseated for 1d4 rounds and then sickened for 1d4 minutes by the horrific stench. A successful save reduces the effect to only 1d4 rounds of being sickened. A creature cannot use the scent ability as long as it is affected by this musk. The save DC is Constitution-based, and includes a +2 racial bonus.", 
-                    "name": "Musk", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Skunk/Skunk/Special Abilities/Musk", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>These small mammals are well known to humanoids and forest creatures alike, with their distinctive black-and-white-striped markings and infamous scent glands. Creatures like big cats or wolves that normally would make a meal of such a small creature give skunks plenty of space, for they have learned well that the combination of black and white on a skunk's back equates to a hideously overpowering stench.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "до двух раз в день скунс может распылить струю ядовитого мускуса на одну цель в пределах 10 футов в качестве основного действия. При успешной дистанционной атаке касанием существо, по которому попали этой струёй, должно пройти испытание Стойкости со СЛ 11, и при провале оно будет мучимо тошнотой в течение 1d4 раундов, а затем станет дезориентированным на 1d4 минуты от ужасающей вони. Успешное испытание снижает эффект до 1d4 раундов дезориентации. Существо не может использовать способность нюх, пока на него воздействует этот мускус. СЛ испытания зависит от Выносливости и включает бонус народа +2.",
+          "name": "Мускус (Musk) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Skunk/Skunk/Special Abilities/Musk",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "3 (1d8-1)", 
-    "wisdom": "12", 
-    "creature_type": "Animal", 
-    "ranged": "spray +4 touch (musk)", 
-    "name": "Skunk", 
-    "base_attack": "+0", 
-    "skills": "Perception +5", 
-    "reflex": "+4", 
-    "cmd": "6", 
-    "cmb": "+0", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary 3/Monsters/Skunk/Skunk", 
-    "organization": "solitary, pair, or surfeit (3-5)"
+      ]
+    },
+    {
+      "body": "<p>Эти мелкие млекопитающие хорошо известны как гуманоидам, так и лесным существам благодаря характерным чёрно-белым полоскам и печально известным запаховым железам. Такие существа, как большие кошки или волки, которые обычно едят такое маленькое существо, обходят скунсов стороной, потому что хорошо усвоили, что сочетание чёрного и белого на спине скунса соответствует ужасной, непреодолимой вони.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "3 (1d8-1)",
+  "wisdom": "12",
+  "creature_type": "Животное",
+  "ranged": "струя +4 касательная (мускус)",
+  "name": "Скунс",
+  "base_attack": "+0",
+  "skills": "Внимание +5",
+  "reflex": "+4",
+  "cmd": "6",
+  "cmb": "+0",
+  "will": "+1",
+  "url": "pfsrd://Bestiary 3/Monsters/Skunk/Skunk",
+  "organization": "одиночка, пара или избыток (3-5)"
 }

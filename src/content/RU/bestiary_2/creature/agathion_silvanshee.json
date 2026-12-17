@@ -1,105 +1,105 @@
 {
-    "dexterity": "15", 
-    "ac": "15, touch 14, flat-footed 13 (+2 Dex, +1 natural, +2 size)", 
-    "special_attacks": "heroic strength, pounce", 
-    "intelligence": "10", 
-    "racial_modifiers": "+4 Acrobatics, +4 Perception, +4 Stealth", 
-    "resist": "cold 10, sonic 10", 
-    "melee": "bite +6 (1d3-4), 2 claws +6 (1d2-4)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "30 ft., fly 90 ft. (good)", 
-    "alignment": "NG", 
-    "size": "Tiny", 
-    "languages": "Celestial, Draconic, Infernal; speak with animals, truespeech", 
-    "strength": "3", 
-    "constitution": "12", 
-    "immune": "electricity, petrification", 
-    "treasure": "standard", 
-    "init": "+6", 
-    "environment": "any land (Nirvana)", 
-    "source": "Bestiary 2", 
-    "charisma": "13", 
-    "fortitude": "+5", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "13, касание 12, врасплох 11 (+2 Лвк, +1 естественная)",
+  "special_attacks": "героическая сила, наскок",
+  "intelligence": "10",
+  "racial_modifiers": "+4 Акробатика, +4 Внимание, +4 Скрытность",
+  "resist": "звук 10, холод 10",
+  "melee": "укус +6 (1d3-4), 2 удара когтями +6 (1d2-4)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "30 футов, полет 90 футов (хорошая)",
+  "alignment": "НД",
+  "size": "Маленький",
+  "languages": "небесный, драконий, дьявольский; говорить с животными, истинная речь",
+  "strength": "3",
+  "constitution": "12",
+  "immune": "электричество, окаменение",
+  "treasure": "обычные",
+  "init": "+6",
+  "environment": "любая суша (Нирвана)",
+  "source": "Bestiary 2",
+  "charisma": "13",
+  "fortitude": "+5",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 2; Концентрация +3):</b></p>\n<ul>\n    <li>Постоянное - определение направления, разговор с животными.</li>\n    <li>Неограниченно - пляшущие огоньки, мелкие фокусы, первая помощь.</li>\n    <li>1/день - дверь в пространстве (на себя и плюс 5 фунтов только предметы).</li>\n    <li>1/неделя - божественное откровение (6 вопросов, УЗ 12).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Улучшенная Инициатива, Фехтование",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +10",
+  "description": "Эта черная кошка имеет серые полосы, фиолетовые глаза и необычное белое пламя на груди.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Agathion/Silvanshee/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 2nd; concentration +3)<p class=\"stat-block-2\">Constant-<i>know direction, speak with animals</i></p><p class=\"stat-block-2\">At will-<i>dancing lights</i>, <i>prestidigitation</i>, <i>stabilize</i></p><p class=\"stat-block-2\">1/day-<i>dimension door</i> (self plus 5 lbs. of objects only)</p><p class=\"stat-block-2\">1/week-<i>commune</i> (6 questions, CL 12th)</p>"
+          "body": "Сильванши добавляет свой модификатор Харизмы в качестве бонуса удачи на все свои спасброски. Один раз в день в качестве основного действия, он также может предоставить этот бонус одному союзнику в пределах 30 футов в течение 10 минут.",
+          "name": "Кошачья удача (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Agathion/Silvanshee/Special Abilities/Cats Luck",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Раз в день сильванши могут дать себе +8 бонус к Силе на 1 минуту.",
+          "name": "Героическая сила (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Agathion/Silvanshee/Special Abilities/Heroic Strength",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Сильванши могут принимать жуткую, похожую на туман форму размером примерно с кошку. Эта способность имеет тот же эффект, что и заклинание газообразность, за исключением того, что сильванши сохраняет свои собственные СУ и сверхъестественные способности и может двигаться с нормальной скоростью. Он может оставаться в виде тумана до 5 минут в день. Эта минуты не обязательно должны идти подряд, но должны использоваться с шагом в 1 минуту.",
+          "name": "Призрачный туман (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Agathion/Silvanshee/Special Abilities/Spectral Mist",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Improved Initiative, Weapon FinesseB", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +10", 
-    "description": "This black cat has gray stripes, violet eyes, and an unusual white blaze on its chest.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Agathion/Silvanshee/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A silvanshee adds its Charisma modifier as a luck bonus on all its saving throws. Once per day as a standard action, it can also grant this bonus to one ally within 30 feet for 10 minutes.", 
-                    "name": "Cat's Luck", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Agathion/Silvanshee/Special Abilities/Cats Luck", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per day, a silvanshee can grant itself a +8 enhancement bonus to Strength for 1 minute.", 
-                    "name": "Heroic Strength", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Agathion/Silvanshee/Special Abilities/Heroic Strength", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A silvanshee can assume an eerie, mist-like form roughly the size and shape of a cat. This ability has the same effect as a gaseous form spell, except the silvanshee retains its own DR and supernatural abilities and can move at its normal speed. It can remain in mist form up to 5 minutes per day. This duration does not have to be consecutive, but it must be used in 1-minute increments.", 
-                    "name": "Spectral Mist", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Agathion/Silvanshee/Special Abilities/Spectral Mist", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Silvanshees are curious but reclusive cat agathions. Unobtrusive and able to blend in among normal animals (unlike the more anthropomorphic agathions), they are the eyes and ears of the good planes in the mortal world. Most roam hills, forests, and plains, keeping an eye out for evil influences. They can be taken as familiars by 7th-level good spellcasters who utilize the Improved Familiar feat and meet the proper prerequisites. As familiars, silvanshees act as moral guides and steer their mortal allies toward corruptive forces that must be eliminated. In some mortal lands, they are called cat s\u00ecth or cath sidhe, and are believed to be disguised witches or fairies&mdash;and not necessarily benign creatures, which only encourages silvanshees to avoid strangers.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Silvanshees are not fond of open combat, even against demons, devils, or other fiendish threats, and they're likely to run away if confronted. When they must fight, they prefer greater numbers and the element of surprise, using their magic to temporarily overcome their physical weaknesses, and melting away into mist if the battle turns against them.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A silvanshee is the size of a large domestic cat, though almost always sleek rather than fat, and weighs 20 pounds on average.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "13 (2d10+2)", 
-    "wisdom": "12", 
-    "creature_type": "Outsider", 
-    "special_qualities": "cat's luck, flight, lay on hands (1d6, 1/day, always as a 2nd-level paladin), spectral mist", 
-    "dr": "5/evil or silver", 
-    "name": "Agathion, Silvanshee", 
-    "base_attack": "+2", 
-    "skills": "Acrobatics +11, Climb +7, Fly +6, Knowledge (arcana) +5, Knowledge (planes) +5, Perception +10, Stealth +19", 
-    "reflex": "+6", 
-    "cmd": "8 (12 vs. trip)", 
-    "cmb": "+2", 
-    "will": "+2; +4 vs. poison", 
-    "url": "pfsrd://Bestiary 2/Monsters/Agathion/Silvanshee", 
-    "sr": "13", 
-    "organization": "solitary, pair, or clowder (3-10)", 
-    "creature_subtype": "agathion, extraplanar, good"
+      ]
+    },
+    {
+      "body": "<p>Сильванши - любопытные, но затворнические кошачьи агафионы. Ненавязчивые и способные сливаться с обычными животными (в отличие от более антропоморфных агафионов), они являются глазами и ушами добрых планов в мире смертных. Большинство бродит по холмам, лесам и равнинам, следя за злым влиянием. Они могут быть взяты в качестве фамильяров добрыми заклинателями 7-го уровня с чертой Улучшенный фамильяр, которые отвечают необходимым условиям. Как фамильяры, сильванши действуют как моральные гиды и направляют своих смертных союзников к развращенным силам, которые должны быть ликвидированы. В некоторых странах смертных их называют кот-ситх, и полагают, что они являются замаскированными ведьмами или феями - и не обязательно доброжелательными существами, что только побуждает сильванши избегать незнакомцев.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Сильванши не любят открытого боя, даже против демонов, дьяволов или другого зла, и они могут убежать, если столкнутся с ними. Но когда они должны сражаться, они предпочитают элемент неожиданности и брать числом, используя свою магию, чтобы временно преодолеть свои физические слабости, и растворяться в тумане, если бой оборачивается против них.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Сильванши размером с крупную домашнюю кошку, почти всегда холеная, а не толстая, и весит в среднем 20 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "13 (2d10+2)",
+  "wisdom": "12",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "кошачья удача, полёт, возложение рук (1d6, 1/день, как 2й-ур. паладина), призрачный туман",
+  "dr": "5/зло или серебро",
+  "name": "Сильванши",
+  "base_attack": "+2",
+  "skills": "Акробатика +11, Лазание +7, Полет +6, Знание (магия) +5, Знание (планы) +5, Внимание +10, Скрытность +19",
+  "reflex": "+6",
+  "cmd": "8 (12 от сбивания с ног)",
+  "cmb": "+2",
+  "will": "+2 (+4 против яда)",
+  "url": "pfsrd://Bestiary 2/Monsters/Agathion/Silvanshee",
+  "sr": "13",
+  "organization": "одиночка, пара, или стая (3-10)",
+  "creature_subtype": "agathion, экстрапланарный, добрый"
 }

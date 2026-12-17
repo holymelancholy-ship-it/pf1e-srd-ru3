@@ -1,97 +1,97 @@
 {
-    "dexterity": "13", 
-    "ac": "32, touch 9, flat-footed 31 (+1 Dex, +23 natural, -2 size)", 
-    "special_attacks": "breath weapon (80-foot cone, 20d8 fire damage, Reflex DC 29 half, usable once every 1d4 rounds), entangling chains, powerful charge (gore, 4d8+24)", 
-    "intelligence": "5", 
-    "resist": "electricity 30", 
-    "melee": "2 bites +26 (2d6+10), 4 claws +26 (1d8+10), gore +26 (2d6+10)", 
-    "cr": "17", 
-    "xp": "102,400", 
-    "speed": "50 ft., climb 50 ft.", 
-    "alignment": "CE", 
-    "size": "Huge", 
-    "languages": "Aklo, Sylvan", 
-    "strength": "30", 
-    "constitution": "31", 
-    "space": "15 ft.", 
-    "treasure": "double", 
-    "init": "+5", 
-    "environment": "any", 
-    "source": "Bestiary 2", 
-    "charisma": "20", 
-    "immune": "fire, sonic", 
-    "fortitude": "+21", 
-    "spells": [
+  "dexterity": "13",
+  "ac": "34, касание 11, врасплох 33 (+1 Лвк, +23 естественная)",
+  "special_attacks": "губительное дыхание (80-футовый конус, 20d8 урона огнем, Реакции СЛ 29, 1/2 урона, применяется раз в 1d4 раунда), запутывающие цепи, сокрушительная атака с разбега (рога, 4d8+24)",
+  "intelligence": "5",
+  "resist": "электричество 30",
+  "melee": "2 укуса +26 (2d6+10), 4 когтя +26 (1d8+10), рога +26 (2d6+10)",
+  "cr": "17",
+  "xp": "102400",
+  "speed": "50 футов, лазание 50 футов",
+  "alignment": "ХЗ",
+  "size": "Огромный (высокий)",
+  "languages": "акло, сильван",
+  "strength": "30",
+  "constitution": "31",
+  "space": "15 футов",
+  "treasure": "удвоенные",
+  "init": "+5",
+  "environment": "любая",
+  "source": "Bestiary 2",
+  "charisma": "20",
+  "immune": "огонь, звук",
+  "fortitude": "+21",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 18; концентрация +23):</b></p>\n<ul>\n    <li>Постоянно - хождение по воздуху, увидеть невидимое.</li>\n    <li>1/день - высшая телепортация (только сам заклинатель и 50 фунтов предметов и только со стороны хозяина).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Критическая точность, Жестокий удар++, Улучшенная инициатива, Жестокий удар+, Стальная воля, Молниеносная реакция, Сокрушительный удар, Критическое ошеломление, Жестокий удар",
+  "senses": "ночное зрение 120 футов, сумеречное зрение, увидеть невидимое; Внимание +28",
+  "description": "Ни медведь, ни бык, ни змея, это огромное шестиногое существо заковано в цепи и покрыто мерцающей красной чешуёй.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Thrasfyr/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 18th; concentration +23)<p class=\"stat-block-2\">Constant-<i>air walk</i>, <i>see invisibility</i></p><p class=\"stat-block-2\">1/day-<i>greater teleport</i> (self plus 50 lbs. of objects only, and only to a master's side)</p>"
+          "body": "трасфир может управлять шестью цепями, свисающими с него, как если бы они были его собственными конечностями. Основным действием он может заставить эти цепи извиваться в радиусе 30 футов. Все существа в этой области получают 10d6 пунктов режущего урона и опутываются - испытание Реакции со СЛ 20 уменьшает урон вдвое и отменяет состояние опутывания. Опутанное существо может вырваться, пройдя испытание Реакции со СЛ 20 или проверку Изворотливости со СЛ 30 в качестве действия полного хода. Цепи также можно разорвать (твёрдость 10, 20 пунктов прочности, СЛ ломания 28). Трасфир создаёт эти цепи из собственного тела - разрушенные цепи вырастают заново за 24 часа. СЛ испытания зависит от Ловкости.",
+          "name": "Запутывающие цепи (Entangling Chains) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Thrasfyr/Special Abilities/Entangling Chains",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "считается, что трасфир всегда находится на своём домашнем плане, независимо от того, на каком плане он находится. Он никогда не получает экстрапланарный подтип.",
+          "name": "Планарная акклиматизация (Planar Acclimation) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Thrasfyr/Special Abilities/Masters Bond",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "трасфир может образовать связь с желающим существом, прикоснувшись к этому существу. Это позволяет трасфиру телепатически общаться со связанным существом без ограничения дальности (при условии, что трасфир и его хозяин находятся на одном плане). И трасфир, и хозяин могут ощущать состояние друг друга, как если бы оба находились под действием заклинания состояние. Трасфир может одновременно поддерживать связь только с одним хозяином.",
+          "name": "Связь с хозяином (Master's Bond) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Thrasfyr/Special Abilities/Planar Acclimation",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Critical Focus, Greater Vital Strike, Improved Initiative, Improved Vital Strike, Iron Will, Lightning Reflexes, Power Attack, Staggering Critical, Vital Strike", 
-    "senses": "darkvision 120 ft., low-light vision, see invisibility; Perception +28", 
-    "description": "Neither quite bear nor bull nor serpent, this immense, six-legged creature is bound in chains and covered with scintillating red scales.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Thrasfyr/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A thrasfyr can control the six chains that hang from its body as if they were its own limbs. As a standard action, it can cause these chains to snake outward to a radius of 30 feet. All creatures in this area take 10d6 points of slashing damage and become entangled&mdash;a DC 20 Reflex save halves the damage and negates the entangled condition. An entangled creature can escape with a DC 20 Reflex save or a DC 30 Escape Artist check made as a full-round action. The chains can also be sundered (hardness 10, hp 20, Break DC 28). The thrasfyr creates these chains from its own body&mdash;destroyed chains regrow in 24 hours. The save DC is Dexterity-based.", 
-                    "name": "Entangling Chains", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Thrasfyr/Special Abilities/Entangling Chains", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A thrasfyr can form a bond with a willing creature by touching that creature. This allows the thrasfyr to communicate telepathically with the bonded creature with no range restriction (provided the thrasfyr and its master are on the same plane). Both thrasfyr and master can sense the other's condition as if both were under the effect of a status spell. A thrasfyr can maintain a bond with only one master at a time.", 
-                    "name": "Master's Bond", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Thrasfyr/Special Abilities/Masters Bond", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A thrasfyr is always considered to be on its home plane, regardless of what plane it finds itself upon. It never gains the extraplanar subtype.", 
-                    "name": "Planar Acclimation", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Thrasfyr/Special Abilities/Planar Acclimation", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The legendary thrasfyr is one of the Tane&mdash;a group of powerful monsters created by godlike beings from the primal world of the fey. A thrasfyr without a master prefers to dwell in rugged hilly regions, where it spends most of its time slumbering and dreaming&mdash;it is said that all thrasfyrs dream of themselves as graceful and beautiful fey, for legends say that the first thrasfyrs were created from such creatures as a form of punishment.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "279 (18d10+180); regeneration 15 (acid or cold)", 
-    "weaknesses": "vulnerable to cold", 
-    "reach": "15 ft.", 
-    "wisdom": "24", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "master's bond, planar acclimation", 
-    "dr": "15/cold iron and slashing", 
-    "name": "Thrasfyr", 
-    "base_attack": "+18", 
-    "skills": "Climb +18, Perception +28", 
-    "reflex": "+14", 
-    "cmd": "41 (49 vs. trip)", 
-    "cmb": "+30", 
-    "will": "+15", 
-    "url": "pfsrd://Bestiary 2/Monsters/Thrasfyr", 
-    "sr": "28", 
-    "organization": "solitary", 
-    "creature_subtype": "fire"
+      ]
+    },
+    {
+      "body": "<p>Легендарный трасфир - один из Тане - группы могущественных чудовищ, созданных богоподобными существами из первобытного мира фей. Трасфир без хозяина предпочитает обитать в труднопроходимых холмистых местностях, где большую часть времени проводит в дремоте и грёзах - говорят, что все трасфиры видят сны о себе как о грациозных и красивых феях, ибо легенды гласят, что первые трасфиры были созданы из таких существ в качестве наказания.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "279 (18d10+180); регенерация 15 (кислота или холод)",
+  "weaknesses": "уязвимость к холоду",
+  "reach": "15 футов",
+  "wisdom": "24",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "связь с хозяином, планарная акклиматизация",
+  "dr": "15/холодное железо и рубящий",
+  "name": "Трасфир",
+  "base_attack": "+18",
+  "skills": "Лазание +18, Внимание +28",
+  "reflex": "+14",
+  "cmd": "41 (49 против сбивания с ног)",
+  "cmb": "+30",
+  "will": "+15",
+  "url": "pfsrd://Bestiary 2/Monsters/Thrasfyr",
+  "sr": "28",
+  "organization": "одиночка",
+  "creature_subtype": "огненный"
 }

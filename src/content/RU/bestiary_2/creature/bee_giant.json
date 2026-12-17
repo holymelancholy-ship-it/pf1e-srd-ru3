@@ -1,101 +1,101 @@
 {
-    "dexterity": "14", 
-    "ac": "13, touch 12, flat-footed 11 (+2 Dex, +1 natural)", 
-    "intelligence": "-", 
-    "melee": "sting +2 (1d4 plus poison)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "20 ft., fly 60 ft. (good)", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "11", 
-    "constitution": "13", 
-    "immune": "mind-affecting effects", 
-    "treasure": "incidental", 
-    "init": "+2", 
-    "environment": "temperate or warm plains", 
-    "source": "Bestiary 2", 
-    "charisma": "9", 
-    "fortitude": "+4", 
-    "type": "creature", 
-    "senses": "darkvision 60 ft.; Perception +1", 
-    "description": "Striking yellow and black markings and a coat of bristling hairs cover this immense bee. Its stinger is the size of a dagger blade. ", 
-    "sections": [
+  "dexterity": "14",
+  "ac": "13, касание 12, врасплох 11 (+2 Лвк, +1 естественная)",
+  "intelligence": "-",
+  "melee": "жало +2 (1d4 плюс яд)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "20 футов, полет 60 футов (хорошая)",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "11",
+  "constitution": "13",
+  "immune": "эффекты влияющие на разум",
+  "treasure": "скудные",
+  "init": "+2",
+  "environment": "умеренные или теплые равнины",
+  "source": "Bestiary 2",
+  "charisma": "9",
+  "fortitude": "+4",
+  "type": "creature",
+  "senses": "ночное зрение 60 футов; Внимание +1",
+  "description": "Яркие желтые и черные отметины и шерстистые волосы покрывают эту огромную пчелу. Ее жало размером с лезвие кинжала.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Bee/Giant/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Bee/Giant/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Sting:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Bee/Giant/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Giant Bee Venom", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Bee/Giant/Special Abilities/Poison/Giant Bee Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d2 Strength", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 4 rounds", 
-                            "save": "Fortitude DC 12", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Smoke from particularly smoky fires or effects (such as that created by a pyrotechnics spell) causes a giant bee to become nauseated if it fails a DC 14 Fortitude save. This condition persists as long as the giant bee remains in the smoke, plus 1d4 rounds.", 
-                    "name": "Vulnerable to Smoke", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Bee/Giant/Special Abilities/Vulnerable to Smoke", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "Тип: жало, ранение; Испытание: Стойкости со СЛ 12; Частота: 1/раунд до 4 раундов; Действие: 1d2 урона Силы; Лечение: 1 испытание.",
+          "name": "Яд Гигантской Пчелы (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Bee/Giant/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Giant Bee Venom",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Bee/Giant/Special Abilities/Poison/Giant Bee Venom",
+              "contracted": "ранение",
+              "effect": "1d2 Strength",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 4 rounds",
+              "save": "Fortitude DC 12",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Like their smaller cousins, giant bees fill their ecological niche by playing matchmaker for a vast array of flowering plant life. As a giant bee feeds on plant nectars, clumps of pollen attach to the coarse hairs covering its body and legs.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Giant bees grow to approximately 5 feet in length, with a similar wingspan. These creatures weigh 60 pounds and live in their adult form for nearly 10 years. Giant bees' stingers are not barbed like those of their diminutive counterparts, so these creatures can sting foes repeatedly and do not die after one sting.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p class=\"h2-body-2\">Giant Bumblebee (CR 2)</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>These bulky and aggressive giant bees have the advanced creature simple template. Their venom is deadly, and deals Constitution damage rather than Strength damage.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "дым от особенно дымных огней или эффектов (например, созданных заклинанием пиротехника) вызывает у гигантской пчелы тошноту, если она терпит неудачу при проверке Стойкости со СЛ 14. Это условие сохраняется, пока гигантская пчела остается в дыму, плюс 1d4 раундов.",
+          "name": "Уязвимость К Дыму (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Bee/Giant/Special Abilities/Vulnerable to Smoke",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "16 (3d8+3)", 
-    "weaknesses": "vulnerable to smoke", 
-    "wisdom": "12", 
-    "creature_type": "Vermin", 
-    "name": "Bee, Giant", 
-    "base_attack": "+2", 
-    "skills": "Fly +6", 
-    "reflex": "+3", 
-    "cmd": "14 (22 vs. trip)", 
-    "cmb": "+2", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary 2/Monsters/Bee/Giant", 
-    "organization": "solitary, group (2-5), or nest (6-19)"
+      ]
+    },
+    {
+      "body": "<p>Как и их маленькие тёзки, гигантские пчелы заполняют свою экологическую нишу, играя роль опылителей для огромного разнообразия цветущих растений. Когда гигантская пчела питается нектаром растений, пыльца прикрепляется к грубым волоскам, покрывающим ее тело и ноги.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Гигантские пчелы вырастают примерно до 5 футов в длину с таким же размахом крыльев. Эти существа весят 60 фунтов и живут в своей взрослой форме почти 10 лет. Жало гигантских пчел не такое, как у их крошечных собратьев, поэтому эти существа могут многократно жалить врагов и не умирают после одного укуса.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p class=\"h2-body-2\">Giant Bumblebee (CR 2)</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>These bulky and aggressive giant bees have the advanced creature simple template. Their venom is deadly, and deals Constitution damage rather than Strength damage.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "16 (3d8+3)",
+  "weaknesses": "уязвимость к дыму",
+  "wisdom": "12",
+  "creature_type": "Вредитель",
+  "name": "Гигантская пчела",
+  "base_attack": "+2",
+  "skills": "Полет +6",
+  "reflex": "+3",
+  "cmd": "14 (22 против сбивания с ног)",
+  "cmb": "+2",
+  "will": "+2",
+  "url": "pfsrd://Bestiary 2/Monsters/Bee/Giant",
+  "organization": "одиночка, группа (2-5), или гнездо (6-19)"
 }

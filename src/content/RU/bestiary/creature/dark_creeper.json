@@ -1,126 +1,126 @@
 {
-    "dexterity": "17", 
-    "ac": "16, touch 14, flat-footed 13 (+2 armor, +3 Dex, +1 size)", 
-    "special_attacks": "death throes, sneak attack (+1d6)", 
-    "intelligence": "9", 
-    "racial_modifiers": "+4 Climb, +4 Perception, +4 Stealth", 
-    "melee": "dagger +6 (1d3/19-20 plus poison)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "30 ft.", 
-    "alignment": "CN", 
-    "size": "Small", 
-    "languages": "Dark Folk", 
-    "strength": "11", 
-    "constitution": "14", 
-    "treasure": "standard (dagger, black poison [3 doses], other gear)", 
-    "init": "+3", 
-    "environment": "any underground", 
-    "source": "Bestiary", 
-    "charisma": "8", 
-    "fortitude": "+3", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "15, касание 13, врасплох 12 (+3 Лвк, +2 броня)",
+  "special_attacks": "атака исподтишка +1d6, предсмертная агония",
+  "intelligence": "9",
+  "racial_modifiers": "+4 к Вниманию, +4 к Лазанию, +4 к Скрытности",
+  "melee": "кинжал +6 (1d3/19-20 и яд)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "30 футов",
+  "alignment": "ХН",
+  "size": "Небольшой",
+  "languages": "язык тёмного народа",
+  "strength": "11",
+  "constitution": "14",
+  "treasure": "обычные (кинжал, яд чёрной кляксы (3), другое снаряжение)",
+  "init": "+3",
+  "environment": "любые подземелья (пещеры)",
+  "source": "Bestiary",
+  "charisma": "8",
+  "fortitude": "+3",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 3):</b></p>\n<ul>\n    <li>Неограниченно - обнаружение магии, тьма.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Фехтование, Эксперт (Ловкость рук)",
+  "senses": "темновидение; Внимание +4",
+  "description": "Этот небольшой гуманоид с ног до головы замотан в грязное, вонючее чёрное тряпьё, из которого виднеются лишь белый нос и пара рук.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Dark Creeper/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 3rd)<p class=\"stat-block-2\">At will-<i>darkness, detect magic</i></p>"
+          "body": "когда эти многослойные грязные лохмотья надеты на тёмного проныру, они считаются кожаным доспехом.",
+          "name": "Лохмотья (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Dark Creeper/Special Abilities/Death Throes",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "когда тёмный проныра убит, его тело исчезает во вспышке яркого белого света, а всё снаряжение кучей падает на землю. Все существа в области 10-футового взрыва должны пройти испытание Стойкости со СЛ 13 или ослепнуть на 1d6 раундов. Другие тёмные проныры в области действия автоматически слепнут минимум на 1 раунд из-за световой слепоты. СЛ испытания зависит от Выносливости тёмного проныры.",
+          "name": "Предсмертная агония (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Dark Creeper/Special Abilities/Poison Use",
+          "sections": [
+            {
+              "name": "Black Smear, Dark Creeper",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Dark Creeper/Special Abilities/Poison Use/Black Smear/Dark Creeper",
+              "contracted": "ранение",
+              "effect": "1d2 Strength",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 15",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "тёмные проныры умеют обращаться с ядами и не могут случайно отравиться. В качестве яда они предпочитают использовать зловонную чёрную пасту, которую делают из чёрной кляксы - одного из подземных грибов. Яд чёрной кляксы - ранение; Испытание: Стойкости со СЛ 15; Частота: 1/раунд до 6 раундов; Действие: 1d2 урона Силе; Лечение: 1 испытание.",
+          "name": "Специалист по ядам (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Dark Creeper/Special Abilities/Rag Armor",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "тёмные проныры прекрасно видят в любой тьме, даже созданной заклинанием кромешная тьма.",
+          "name": "Темновидение (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Dark Creeper/Special Abilities/See in Darkness",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Skill Focus (Sleight of Hand), Weapon Finesse", 
-    "senses": "see in darkness; Perception +4", 
-    "description": "Filthy, reeking black rags wrap this small humanoid from head to toe, leaving only its hands and pale white nose visible.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Dark Creeper/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "When a dark creeper is slain, its body combusts in a flash of bright white light, leaving its gear in a heap on the ground. All creatures within a 10-foot burst must make a DC 13 Fortitude save or be blinded for 1d6 rounds. Other dark creepers within 10 feet are automatically blinded for at least 1 round, due to their light blindness. The save is Constitution-based.", 
-                    "name": "Death Throes", 
-                    "url": "pfsrd://Bestiary/Monsters/Dark Creeper/Special Abilities/Death Throes", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Dark creepers are skilled in the use of poison and never risk accidentally poisoning themselves. Dark creepers favor a foul-smelling black paste distilled from certain deep-underground fungi known as black smear.", 
-                    "name": "Poison Use", 
-                    "url": "pfsrd://Bestiary/Monsters/Dark Creeper/Special Abilities/Poison Use", 
-                    "sections": [
-                        {
-                            "name": "Black Smear, Dark Creeper", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Dark Creeper/Special Abilities/Poison Use/Black Smear/Dark Creeper", 
-                            "contracted": "injury", 
-                            "effect": "1d2 Strength", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 15", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A dark creeper's multiple layers of filthy rags function as leather armor when worn by one of their kind.", 
-                    "name": "Rag Armor", 
-                    "url": "pfsrd://Bestiary/Monsters/Dark Creeper/Special Abilities/Rag Armor", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A dark creeper can see perfectly in darkness of any kind, including that created by deeper darkness.", 
-                    "name": "See in Darkness", 
-                    "url": "pfsrd://Bestiary/Monsters/Dark Creeper/Special Abilities/See in Darkness", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Dark creepers lurk in the black places deep below the surface of the world, venturing forth at night or into neighboring societies when the urge to steal and cause mayhem grows too great to resist. Endless layers of filthy, moldering black cloth shroud these small creatures, leading some to believe that the creature inside is smaller still. Usually encountered in groups, dark creepers flee from bright light, but are quite brave in the dark.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Dark creepers stand just under 4 feet tall and weigh 80 pounds. Their flesh is pale and moist, and their eyes are milky white. Dark creepers exude a foul stench of sweat and spoiled food, owing primarily to the fact that they never take off their clothing&mdash;instead piling on new layers when the outermost one grows too ragged.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>For all the mayhem and trouble a pack of dark creepers can cause, this is nothing compared to the dangers a tribe led by the taller, even more sinister dark stalkers represents. Dark creepers treat their tall, lithe masters almost like gods, presenting them with offerings and obeying their every whim. Invariably, several dark stalkers serve as leaders to dark creeper tribes, with all of the tribe's heavy work and labor falling on the diminutive shoulders of the creepers, freeing the dark stalkers for their own decadent pleasures. Yet the dark creepers themselves see no inherent imbalance in this arrangement&mdash;to a dark creeper, a life in the servitude of a dark stalker is a life fulfilled.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "19 (3d8+6)", 
-    "weaknesses": "light blindness", 
-    "wisdom": "10", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "poison use, rag armor", 
-    "name": "Dark Creeper", 
-    "base_attack": "+2", 
-    "skills": "Climb +8, Perception +4, Sleight of Hand +7, Stealth +12", 
-    "reflex": "+6", 
-    "cmd": "14", 
-    "cmb": "+1", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary/Monsters/Dark Creeper", 
-    "organization": "solitary, pair, gang (3-6), or clan (20-80 plus 1 dark stalker per 20 dark creepers)", 
-    "creature_subtype": "dark folk"
+      ]
+    },
+    {
+      "body": "<p>Тёмные проныры скрываются во тьме подземных глубин. Когда они больше не в силах сдерживать свою жажду к воровству и разбою, они досаждают соседям или даже выбираются на поверхность по ночам. Этих небольших существ покрывает множество слоёв смердящих чёрных лохмотьев, поэтому некоторые полагают, что на самом деле скрытый под тряпьём проныра совсем маленький. Они обычно держатся группами, убегают от яркого света, но крайне уверенно чувствуют себя в темноте.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Тёмный проныра чуть ниже 4 футов и весит 80 фунтов. Их кожа бледная и влажная, а глаза - молочно-белые. От этих созданий очень сильно пахнет потом и гнилой едой, ведь они никогда не снимают одежды, предпочитая натягивать новый слой поверх износившегося старого.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Группа проныр может доставить немало хлопот, но они меркнут в сравнении с той опасностью, которую представляет племя, ведомое зловещим тёмным охотником. Тёмные проныры почитают своих высоких худощавых хозяев почти как богов, осыпая их подношениями и исполняя каждое их желание. Несколько тёмных охотников являются неизменными предводителями племён проныр и наслаждаются свободой от забот, свалив всю тяжёлую и грязную работу на плечи этих существ. Тёмные проныры, в свою очередь, не возражают и вполне довольны таким положением дел, ведь с их точки зрения жизнь, посвящённая служению тёмному охотнику, прожита не зря.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "19 (3d8+6)",
+  "weaknesses": "световая слепота",
+  "wisdom": "10",
+  "creature_type": "Гуманоид",
+  "special_qualities": "лохмотья, специалист по ядам",
+  "name": "Тёмный проныра",
+  "base_attack": "+2",
+  "skills": "Внимание +4, Лазание +8, Ловкость рук +7, Скрытность +12",
+  "reflex": "+6",
+  "cmd": "14",
+  "cmb": "+1",
+  "will": "+1",
+  "url": "pfsrd://Bestiary/Monsters/Dark Creeper",
+  "organization": "одиночка, пара, банда (3-6) или клан (20-80 и по 1 тёмному охотнику на 20 тёмных проныр)",
+  "creature_subtype": "dark folk"
 }

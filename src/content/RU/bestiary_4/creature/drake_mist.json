@@ -1,109 +1,109 @@
 {
-    "dexterity": "15", 
-    "ac": "19, touch 12, flat-footed 16 (+2 Dex, +1 dodge, +7 natural, \u20131 size)", 
-    "special_attacks": "fogburst", 
-    "intelligence": "9", 
-    "racial_modifiers": "+8 Stealth in fog or mist", 
-    "melee": "bite +9 (2d6+4), tail slap +4 (1d8+2)", 
-    "cr": "5", 
-    "xp": "1,600", 
-    "speed": "30 ft., fly 80 ft. (average)", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Draconic", 
-    "strength": "19", 
-    "constitution": "16", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+2", 
-    "environment": "cold or temperate coasts, hills, or marshes", 
-    "source": "Bestiary 4", 
-    "charisma": "10", 
-    "immune": "paralysis, sleep", 
-    "fortitude": "+8", 
-    "type": "creature", 
-    "feats": "Dodge, Flyby Attack, Hover", 
-    "senses": "darkvision 60 ft., fogvision, low-light vision, scent; Perception +10", 
-    "description": "This lanky dragon's dappled grayish scales and sprawling wings shift and fade in color, blending in with the mist.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "20, касание 13, врасплох 17 (+2 Лвк, +7 естественная, +1 уклонение)",
+  "special_attacks": "взрыв тумана",
+  "intelligence": "9",
+  "racial_modifiers": "+8 к Скрытности в тумане или дымке",
+  "melee": "укус +9 (2d6+4), удар хвостом +4 (1d8+2)",
+  "cr": "5",
+  "xp": "1600",
+  "speed": "30 футов, полёт 80 футов (средняя маневренность)",
+  "alignment": "НЗ",
+  "size": "Крупный (высокий)",
+  "languages": "драконий",
+  "strength": "19",
+  "constitution": "16",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+2",
+  "environment": "побережья, холмы или болота в холодном или умеренном климате",
+  "source": "Bestiary 4",
+  "charisma": "10",
+  "immune": "паралич, сон",
+  "fortitude": "+8",
+  "type": "creature",
+  "feats": "Атака в полёте, Парение, Уворот",
+  "senses": "ночное зрение 60 футов, нюх, сумеречное зрение, туманное зрение; Внимание +10",
+  "description": "Пятнистая сероватая чешуя и раскинутые крылья этого долговязого дракона меняют цвет и тускнеют, сливаясь с туманом.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Drake/Mist/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Drake/Mist/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a standard action, a mist drake can expel a ball of solid mist that explodes into a cloud of fog upon impact. This attack has a range of 60 feet and deals 3d6 points of bludgeoning damage to all creatures in a 20-foot radius (Reflex DC 16 half). A flying creatures that fails its Reflex save is pushed 1d4 \u00d7 5 feet from the center of the fogburst's area of effect (taking 1d6 points of damage per 10 feet if it strikes a solid object), while creatures on the ground are knocked prone on a failed save. The area of effect of the fogburst is filled with mist (as obscuring mist) for 1d4 rounds after impact. Once a mist drake has used its fogburst attack, it cannot do so again for 1d6 rounds. The save DC is Constitution-based.", 
-                    "name": "Fogburst", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Drake/Mist/Special Abilities/Fogburst", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A mist drake can see normally through any form of natural or magical mist, fog, or precipitation.", 
-                    "name": "Fogvision", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Drake/Mist/Special Abilities/Fogvision", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A mist drake can use Stealth to hide whenever it is in or adjacent to an area of mist, even while being observed.", 
-                    "name": "Misty Camouflage", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Drake/Mist/Special Abilities/Misty Camouflage", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Three times per day as a swift action, a mist drake can draw on its draconic heritage for a boost of strength and speed that enables it to take an additional move action in that round.", 
-                    "name": "Speed Surge", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Drake/Mist/Special Abilities/Speed Surge", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "в качестве основного действия туманный дрейк может выпустить шар твёрдого тумана, который при ударе взрывается облаком тумана. У этой атаки дистанция 60 футов, а наносит она 3d6 дробящего урона всем существам в радиусе 20 футов (испытание Реакции со СЛ 16 уменьшает урон вдвое). Летающее существо, провалившее испытание Реакции, отталкивается на 1d4 × 5 футов от центра области действия туманного взрыва (получая 1d6 урона за каждые 10 футов, если сталкивается с твёрдым объектом), а наземные существа при провале испытания распластываются. Область действия туманного взрыва заполняется туманом (аналогично <i>непроглядному туману</i>) на 1d4 раунда после удара. После того, как туманный дрейк использовал туманный взрыв, он не может сотворить его снова в течение 1d6 раундов. СЛ испытания основана на Выносливости.",
+          "name": "Взрыв тумана (Fogburst) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Drake/Mist/Special Abilities/Fogburst",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Mist drakes are less openly aggressive than most drakes, as they are not as physically strong and imposing as most of their kin. Their bodies are narrow and serpentine, more suited for quick strikes and hit-and-run tactics than for close combat. However, they excel at stealth for creatures of their size, and can expel a burst of thick fog whenever they need to create a diversion or screen themselves from archers trying to target them. In the mist, they move swiftly and silently to disperse groups of foes with their explosive breath and then single out one of their enemies for a quick and deadly attack before their victim's allies can regroup and come to its rescue.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
+          "body": "три раза в день в качестве быстрого действия туманный дрейк может воззвать к своему драконьему наследию, чтобы ощутить прилив сил и совершить в этом раунде дополнительное сопутствующее действие.",
+          "name": "Неимоверная скорость (Speed Surge) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Drake/Mist/Special Abilities/Fogvision",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Mist drakes mate only once few decades, but are more caring parents than others of their ilk. After the clutch of two to six eggs hatch, the hatchlings stay with their mother for up to 20 years before seeking out their own hunting territory. Mist drakes live up to 200 years.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
+          "body": "туманный дрейк может нормально видеть сквозь любую форму естественного или магического тумана или осадков.",
+          "name": "Туманное зрение (Fogvision) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Drake/Mist/Special Abilities/Misty Camouflage",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>A typical mist drake is 13 feet long from head to tail tip, but these lithe dragons rarely weigh more than 1,000 pounds.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
+          "body": "туманный дрейк может использовать Скрытность, чтобы спрятаться всякий раз, когда находится в области тумана или рядом с ней, даже если за ним наблюдают.",
+          "name": "Туманный камуфляж (Misty Camouflage) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Drake/Mist/Special Abilities/Speed Surge",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "hp": "57 (6d12+18)", 
-    "reach": "10 ft.", 
-    "wisdom": "12", 
-    "creature_type": "Dragon", 
-    "special_qualities": "misty camouflage, speed surge", 
-    "name": "Drake, Mist", 
-    "base_attack": "+6", 
-    "skills": "Fly +9, Intimidate +9, Perception +10, Stealth +7 (+15 in fog or mist), Survival +10", 
-    "reflex": "+7", 
-    "cmd": "24", 
-    "cmb": "+11", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary 4/Monsters/Drake/Mist", 
-    "organization": "solitary, pair, or rampage (3\u201312)", 
-    "creature_subtype": "air"
+      ]
+    },
+    {
+      "body": "<p>Туманные дрейки менее открыто агрессивны, чем большинство дрейков, поскольку они не так физически сильны и внушительны, как многие их сородичи. Их тела узкие и змеевидные, и больше подходят для быстрых ударов и тактики «бей и беги», чем для ближнего боя. Тем не менее, они превосходно скрываются для существ своего размера и могут испускать густой туман всякий раз, когда им нужно создать отвлекающий манёвр или прикрыться от лучников, пытающихся целиться в них. В тумане они двигаются быстро и бесшумно, рассеивая группы врагов взрывным дыханием, а затем выбирают одного из врагов для быстрой и смертельной атаки, прежде чем союзники жертвы успевают перегруппироваться и прийти ей на помощь.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Туманные дрейки спариваются лишь раз в несколько десятилетий, но являются более заботливыми родителями, чем другие им подобные. После вылупления кладки из двух-шести яиц детёныши остаются с матерью до 20 лет, прежде чем отправиться на поиски собственной охотничьей территории. Туманные дрейки живут до 200 лет.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Типичный туманный дрейк имеет длину 13 футов от головы до кончика хвоста, но эти гибкие драконы редко весят более 1000 фунтов.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "57 (6d12+18)",
+  "reach": "10 футов",
+  "wisdom": "12",
+  "creature_type": "Дракон",
+  "special_qualities": "неимоверная скорость, туманный камуфляж",
+  "name": "Туманный дрейк",
+  "base_attack": "+6",
+  "skills": "Внимание +10, Выживание +10, Запугивание +9, Полёт +9, Скрытность +7 (+15 в тумане или дымке)",
+  "reflex": "+7",
+  "cmd": "24",
+  "cmb": "+11",
+  "will": "+6",
+  "url": "pfsrd://Bestiary 4/Monsters/Drake/Mist",
+  "organization": "одиночка, пара или буйство (3-12)",
+  "creature_subtype": "воздушный"
 }

@@ -1,141 +1,141 @@
 {
-    "dexterity": "26", 
-    "ac": "36, touch 10, flat-footed 28 (+8 Dex, +26 natural, -8 size)", 
-    "special_attacks": "breath weapon, constrict (tail, 3d6+24), death curse", 
-    "intelligence": "7", 
-    "racial_modifiers": "+8 Perception", 
-    "melee": "2 bites +30 (3d8+16/19-20 plus poison), 2 claws +30 (2d6+16), tail +25 (3d6+8 plus grab)", 
-    "cr": "20", 
-    "xp": "307,200", 
-    "speed": "40 ft., fly 100 ft. (average), swim 80 ft.", 
-    "alignment": "CE", 
-    "size": "Colossal", 
-    "languages": "Aklo, Draconic, Sylvan", 
-    "strength": "42", 
-    "constitution": "32", 
-    "space": "30 ft.", 
-    "treasure": "triple", 
-    "init": "+12", 
-    "environment": "cold lakes and swamps", 
-    "source": "Bestiary", 
-    "charisma": "27", 
-    "immune": "acid, curse effects, flanking mind-affecting effects, paralysis, poison, sleep", 
-    "fortitude": "+24", 
-    "type": "creature", 
-    "feats": "Awesome Blow, Blind-Fight, Combat Reflexes, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Improved Overrun, Improved Vital Strike, Lightning Reflexes, Power Attack, Vital Strike", 
-    "senses": "all-around vision, darkvision 120 ft., low-light vision, scent, true seeing; Perception +40", 
-    "description": "This nightmarishly huge, snake-like dragon possesses two equally fearsome heads. Its twin jaws seethe with acid and poison.", 
-    "sections": [
+  "dexterity": "26",
+  "ac": "44, касание 18, врасплох 36 (+8 Лвк, +26 естественная)",
+  "special_attacks": "губительное дыхание, сдавливание (удар хвостом, 3d6+24), смертельное проклятие",
+  "intelligence": "7",
+  "racial_modifiers": "+8 к Вниманию",
+  "melee": "2 укуса +30 (3d8+16/19-20 и яд), 2 удара когтями +30 (2d6+16), удар хвостом +25 (3d6+8 и захват)",
+  "cr": "20",
+  "xp": "307200",
+  "speed": "40 футов, плавание 80 футов, полёт 100 футов (средняя маневренность)",
+  "alignment": "ХЗ",
+  "size": "Колоссальный (высокий)",
+  "languages": "акло, драконий, сильван",
+  "strength": "42",
+  "constitution": "32",
+  "space": "30 футов",
+  "treasure": "утроенные",
+  "init": "+12",
+  "environment": "холодные озёра и трясины",
+  "source": "Bestiary",
+  "charisma": "27",
+  "immune": "взятие в тиски, кислота, паралич, сон, эффекты, воздействующие на разум, эффекты проклятия, яд",
+  "fortitude": "+24",
+  "type": "creature",
+  "feats": "Боевые рефлексы, Бой вслепую, Вторжение+, Жестокий удар, Жестокий удар+, Молниеносная реакция, Сметающий удар, Сокрушительный удар, Таран+, Улучшенная инициатива, Улучшенный критический удар (укус)",
+  "senses": "истинное зрение, круговой обзор, ночное зрение 120 футов, нюх, сумеречное зрение; Внимание +40",
+  "description": "Этот змееподобный дракон поистине кошмарных размеров имеет две ужасные головы, челюсти которых сочатся кислотой и ядом.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A tarn linnorm's two heads grant it a +8 racial bonus on Perception checks. It cannot be flanked.", 
-                    "name": "All-Around Vision", 
-                    "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/All-Around Vision", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once every 1d4 rounds as a standard action, a tarn linnorm can expel a 120-foot line or a 60-foot cone of acid, dealing 22d8 points of acid damage to all creatures struck (Reflex DC 32 halves). This acid creates toxic fumes when it consumes organic material&mdash;on the round after a creature takes acid damage from this attack, it must make a DC 32 Fortitude save or take 2d6 points of Strength damage from the poisonous fumes (this secondary effect is a poison effect). As a full-round action, the linnorm may breathe acid with one head and bite with the other (but not use its other weapons). Alternatively, as a full-round action, it can breathe acid from both heads to create two adjacent 60-foot-long cones or two separate 120-foot-long lines. In this case it cannot use its breath weapon again for 2d4 rounds. The save DC is Constitution-based.", 
-                    "name": "Breath Weapon", 
-                    "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/Breath Weapon", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When a creature slays a tarn linnorm, the slayer is affected by the curse of death.Curse of Death: save Will DC 29; effect creature can no longer be affected by healing spells and does not heal damage naturally from rest. The save DC is Charisma-based.", 
-                    "name": "Death Curse", 
-                    "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/Death Curse", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A tarn linnorm is under the constant effect of freedom of movement, as the spell of the same name. This effect cannot be dispelled.", 
-                    "name": "Freedom of Movement", 
-                    "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/Freedom of Movement", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The save DC is Constitution-based. Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Tarn Linnorm Venom", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/Poison/Tarn Linnorm Venom", 
-                            "contracted": "injury", 
-                            "effect": "6d6 acid damage and 1d8 Constitution drain", 
-                            "subtype": "poison", 
-                            "cure": "3 consecutive saves", 
-                            "frequency": "1/round for 10 rounds", 
-                            "save": "Fortitude DC 32, ", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A tarn linnorm has true seeing, as the spell of the same name. This effect cannot be dispelled.", 
-                    "name": "True Seeing", 
-                    "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/True Seeing", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "в качестве основного действия один раз каждые 1d4 раунда озёрный линнорм может исторгнуть 120-футовую линию или 60-футовый конус кислоты, нанося 22d8 урона кислотой всем существам в области действия (испытание Реакции со СЛ 32 уменьшает этот урон вдвое). При контакте с органикой кислота образует ядовитый пар - существа, получившие урон от кислоты, в следующем раунде должны пройти испытание Стойкости со СЛ 32 и при провале получают 2d6 урона Силе от ядовитых паров (это эффект яда). В качестве действия полного хода линнорм может исторгнуть кислоту одной головой и провести атаку укусом другой (но не может использовать других атак). Линнорм может также в качестве действия полного хода исторгнуть кислоту сразу обеими головами, создав два находящихся рядом 60-футовых конуса или две раздельных 120-футовых линии, но в этом случае не сможет использовать губительное дыхание на протяжении 2d4 раундов. СЛ испытания зависит от Выносливости линнорма.",
+          "name": "Губительное дыхание (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/All-Around Vision",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Although legends speak of even more powerful linnorms, it's hard to believe after witnessing the devastation a two-headed tarn linnorm can wreak. Content to slumber away the centuries at the bottom of dark mountain lakes, the tarn linnorms are true horrors that even the mightiest of heroes fear.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
+          "body": "у озёрного линнорма постоянное истинное зрение, эффект аналогичен одноимённому заклинанию. Этот эффект нельзя рассеять.",
+          "name": "Истинное зрение (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/Breath Weapon",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>A tarn linnorm is 120 feet long and weighs 24,000 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "благодаря двум головам озёрный линнорм получает +8 (народ) к проверкам Внимания, и его нельзя взять в тиски.",
+          "name": "Круговой обзор (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/Death Curse",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "у озёрного линнорма постоянная свобода движений, эффект аналогичен одноимённому заклинанию. Этот эффект нельзя рассеять.",
+          "name": "Свобода движений (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/Freedom of Movement",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "когда существо убивает озёрного линнорма, на него накладывается проклятие смерти. Проклятие смерти: Испытание Воли со СЛ 29; Действие: существо не может быть исцелено заклинаниями и не исцеляет полученный урон естественным образом при отдыхе. СЛ испытания зависит от Харизмы линнорма.",
+          "name": "Смертельное проклятие (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Tarn Linnorm Venom",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/Poison/Tarn Linnorm Venom",
+              "contracted": "ранение",
+              "effect": "6d6 acid damage and 1d8 Constitution drain",
+              "subtype": "poison",
+              "cure": "3 consecutive saves",
+              "frequency": "1/round for 10 rounds",
+              "save": "Fortitude DC 32, ",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "укус - ранение; Испытание: Стойкости со СЛ 32; Частота: 1/раунд до 10 раундов; Действие: 6d6 урона кислотой и потеря 1d8 Вын; Лечение: 3 испытания подряд. СЛ испытания зависит от Выносливости линнорма.",
+          "name": "Яд (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn/Special Abilities/True Seeing",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "385 (22d12+242); regeneration 15 (cold iron)", 
-    "reach": "30 ft.", 
-    "wisdom": "25", 
-    "defensive_abilities": "freedom of movement", 
-    "creature_type": "Dragon", 
-    "special_qualities": "amphibious", 
-    "dr": "20/cold iron", 
-    "name": "Linnorm, Tarn", 
-    "base_attack": "+22", 
-    "skills": "Fly +25, Perception +40, Stealth +17, Swim +49", 
-    "reflex": "+23", 
-    "cmd": "64 (can't be tripped)", 
-    "cmb": "+46 (+50 grapple)", 
-    "will": "+20", 
-    "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn", 
-    "sr": "31", 
-    "organization": "solitary", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>В легендах упоминаются и более могущественные чудовища, но в это с трудом верится, если воочию увидеть урон, нанесённый двухголовым озёрным линнормом - воплощением ужаса, которого боятся даже величайшие из героев. К счастью, эти существа столетиями спят в глубинах тёмных горных озёр. Длина озёрного линнорма - 120 футов, а вес - 24 000 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>A tarn linnorm is 120 feet long and weighs 24,000 pounds.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "385 (22d12+242); регенерация 15 (холодное железо)",
+  "reach": "30 футов",
+  "wisdom": "25",
+  "defensive_abilities": "свобода движений",
+  "creature_type": "Дракон",
+  "special_qualities": "амфибия",
+  "dr": "20/холодное железо",
+  "name": "Озёрный линнорм",
+  "base_attack": "+22",
+  "skills": "Внимание +40, Плавание +49, Полёт +25, Скрытность +17",
+  "reflex": "+23",
+  "cmd": "64 (нельзя сбить с ног)",
+  "cmb": "+46 (+50 при захвате)",
+  "will": "+20",
+  "url": "pfsrd://Bestiary/Monsters/Linnorm/Tarn",
+  "sr": "31",
+  "organization": "одиночка",
+  "creature_subtype": "подводный"
 }

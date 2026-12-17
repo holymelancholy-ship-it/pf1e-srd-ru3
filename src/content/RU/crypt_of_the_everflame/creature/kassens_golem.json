@@ -1,0 +1,86 @@
+{
+  "name": "Кассенов Голем",
+  "engName": "Kassen's Golem",
+  "type": "creature",
+  "source": "Crypt of the Everflame",
+  "url": "https://pathfinder.family/bestiary/beast/kassenGolem",
+  "cr": "3",
+  "xp": "800",
+  "alignment": "",
+  "size": "Крупный (высокий)",
+  "creature_type": "Конструкция",
+  "creature_subtype": "",
+  "super_race": "Нейтральная крупная конструкция.",
+  "init": "+0",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание -1",
+  "aura": "",
+  "ac": "14, касание 10, врасплох 14 (+4 естественная)",
+  "hp": "46 (3d10+30)",
+  "fortitude": "+1",
+  "reflex": "+1",
+  "will": "+0",
+  "defensive_abilities": "",
+  "dr": "5/режущее",
+  "immune": "магия, особенности конструкций",
+  "resist": "",
+  "sr": "",
+  "weaknesses": "огонь",
+  "speed": "30 футов",
+  "melee": "2 крушащих удара щитом +5 (1d8+4)",
+  "ranged": "",
+  "space": "10 футов",
+  "reach": "10 футов",
+  "special_attacks": "",
+  "spells": [],
+  "base_attack": "+3",
+  "cmb": "+8",
+  "cmd": "18",
+  "strength": "18",
+  "dexterity": "10",
+  "constitution": "",
+  "intelligence": "",
+  "wisdom": "8",
+  "charisma": "10",
+  "feats": "",
+  "skills": "",
+  "racial_modifiers": "",
+  "languages": "",
+  "special_qualities": "",
+  "gear": "",
+  "combat_gear": "",
+  "other_gear": "",
+  "environment": "",
+  "organization": "",
+  "treasure": "",
+  "description": "",
+  "body": "<p class=\"indent\">Напротив двери стоит высокая деревянная статуя, изображающая Кассена, держащего по гигантскому деревянному щиту в каждой руке. На одном из щитов надпись «дом», на другом - «семья».</p>",
+  "sections": [
+    {
+      "type": "section",
+      "name": "Особые способности",
+      "sections": [
+        {
+          "type": "ability",
+          "name": "Невосприимчивость к магии (Св)",
+          "body": "Кассенов голем невосприимчив к любым заклинаниям и псевдозаклинаниям, от которых защищает УкМ. Кроме этого, некоторые заклинания и эффекты иначе действуют на существо. Магический огонь действует на голема как обычно, но наносит двойной урон, вне зависимости от результатов испытаний. Магия, действующая на дерево (например, коробление), ошеломляет голема на 3 раунда (без испытаний)."
+        }
+      ]
+    }
+  ],
+  "api_extra": {
+    "isUnique": true,
+    "names": "Кассенов Голем",
+    "climate": {
+      "name": "Умеренный",
+      "alias": "temperate"
+    },
+    "terrain": {
+      "name": "Подземелье",
+      "alias": "underground"
+    },
+    "parent": {
+      "name": "Голем",
+      "alias": "golem"
+    }
+  }
+}

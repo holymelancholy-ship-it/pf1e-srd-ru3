@@ -1,98 +1,98 @@
 {
-    "dexterity": "21", 
-    "ac": "32, touch 14, flat-footed 27 (+5 Dex, +18 natural, -1 size)", 
-    "special_attacks": "constrict 1d8+9, reshape reality", 
-    "intelligence": "20", 
-    "resist": "electricity 10, sonic 10", 
-    "melee": "bite +31 (4d8+9 plus warpwave), 2 claws +31 (2d6+9 plus warpwave), tail slap +29 (2d8+4 plus grab)", 
-    "cr": "17", 
-    "xp": "102,400", 
-    "speed": "40 ft., fly 40 ft. (perfect), swim 40 ft.", 
-    "alignment": "CN", 
-    "size": "Large", 
-    "languages": "Abyssal, Protean; telepathy 100 ft.", 
-    "strength": "29", 
-    "constitution": "24", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+5", 
-    "environment": "any (Limbo)", 
-    "source": "Bestiary 2", 
-    "charisma": "24", 
-    "immune": "acid, polymorph", 
-    "fortitude": "+22", 
-    "spells": [
+  "dexterity": "21",
+  "ac": "33, касание 15, врасплох 28 (+5 Лвк, +18 естественная)",
+  "special_attacks": "сдавливание (1d8+9), преобразование реальности",
+  "intelligence": "20",
+  "resist": "электричество 10, звук 10",
+  "melee": "укус +31 (4d8+9 и варп-волна), 2 удара когтями +31 (2d6+9 и варп-волна), хвост +29 (2d8+4 и захват)",
+  "cr": "17",
+  "xp": "102400",
+  "speed": "40 футов, полет 40 футов (безупречная маневренность), плавание 40 футов",
+  "alignment": "ХН",
+  "size": "Крупный (высокий)",
+  "languages": "демонический, протеанский; телепатия 100 футов",
+  "strength": "29",
+  "constitution": "24",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+5",
+  "environment": "любая (Лимб)",
+  "source": "Bestiary 2",
+  "charisma": "24",
+  "immune": "кислота, полиморф",
+  "fortitude": "+22",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 17; концентрация +24):</b></p>\n<ul>\n    <li>Постоянно - определение мировоззрения (принципиальность), полиглот.</li>\n    <li>Неограниченно - молот хаоса (СЛ 21), высшее рассеивание магии, высшая телепортация (только себя и 50 фунтов предметов), великое созидание, движение грунта, разбивающий звук (СЛ 19).</li>\n    <li>3/день - быстрое замешательство (СЛ 21), рассеивание принципиальности (СЛ 22), мощный молот хаоса (СЛ 21), универсальный полиморф (СЛ 25).</li>\n    <li>1/день - дезинтеграция (СЛ 23), радужные брызги (СЛ 24), радужная сфера (СЛ 26), преобразование реальности.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Защитная стойка, Боевые рефлексы, Мощное псевдозаклинание (молот хаоса), Внушительная стойкость, Таран+, Жестокий удар+, Стальная воля, Молниеносная реакция, Мультиатака, Сокрушительный удар, Быстрое псевдозаклинание (замешательство), Жестокий удар",
+  "senses": "слепое чутьё 60 футов, ночное зрение 60 футов; Внимание +33",
+  "description": "Цвета танцуют на чешуе этого змеевидного существа. Странная корона энергии светится над головой рептилии.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Protean/Keketar/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 17th; concentration +24)<p class=\"stat-block-2\">Constant-<i>detect law</i>, <i>tongues</i></p><p class=\"stat-block-2\">At will-<i>chaos hammer</i> (DC 21), <i>greater dispel magic</i>, <i>greater teleport</i> (self plus 50 lbs. of objects only), <i>major creation</i>, <i>move earth</i>, <i>shatter</i> (DC 19)</p><p class=\"stat-block-2\">3/day-quickened<i> confusion</i> (DC 21), <i>dispel law</i> (DC 22), empowered<i> chaos hammer</i> (DC 21), <i>polymorph any object</i> (DC 25)</p><p class=\"stat-block-2\">1/day-<i>disintegrate</i> (DC 23), <i>prismatic spray</i> (DC 24), <i>prismatic sphere</i> (DC 26), reshape reality</p>"
+          "body": "Существо, по которому кекетар попадает атакой когтями или укусом, должно пройти испытание Стойкости со СЛ 28, иначе будет затронуто варп-волной. СЛ испытания основана на Выносливости.",
+          "name": "Варп-волна (Warpwave) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Protean/Keketar/Special Abilities/Reshape Reality",
+          "ability_types": {
+            "ability_type": "Пс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "эта способность действует как заклинание мистический мираж, повышенное до заклинания 9-го круга, за исключением того, что создаваемые изменения являются квазиреальными, как те, которые создаются теневым воплощением. Существо, взаимодействующее с измененной реальностью, может пройти испытание Воли со СЛ 26, чтобы видеть сквозь полуреальную иллюзию. Местность может обеспечить плохую видимость, а против врагов, которые не проходят испытание Воли, чтобы видеть сквозь иллюзию, изменённая реальность может обеспечить укрытие. Для неверящих квазиреальные объекты и местность имеют только 20% обычной твёрдости и пунктов здоровья, а СЛ разрушения на 10 ниже, чем обычно. Опасная местность не может превышать 5d6 урона за раунд (1d6 за раунд против неверящих). Эта способность не может повредить существующие строения и не работает в областях, где путешествия по планам запрещены.",
+          "name": "Преобразование реальности (Reshape Reality) (Пс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Protean/Keketar/Special Abilities/Spatial Riptide",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "любое существо, кроме протеан, телепортирующееся в ауру протеан или из неё, должно пройти испытание Стойкости со СЛ 28 или войти в состояние анабиоза (идентично стазису) на 1d3 раунда; успех означает, что существо просто мучимо тошнотой в течение 1 раунда. СЛ испытания основана на Выносливости.",
+          "name": "Пространственная толчея (Spatial Riptide) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Protean/Keketar/Special Abilities/Warpwave",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Expertise, Combat Reflexes, Empower Spell-like Ability (chaos hammer), Great Fortitude, Improved Bull Rush, Improved Vital Strike, Iron Will, Lightning Reflexes, Multiattack, Power Attack, Quicken Spell-like Ability (confusion), Vital Strike", 
-    "senses": "blindsense 60 ft., darkvision 60 ft.; Perception +33", 
-    "description": "Colors dance over this serpentine creature's scales. A strange crown of energy glows above the thing's reptilian head.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Protean/Keketar/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "This ability functions as the spell mirage arcana heightened to a 9th-level spell, except the changes created are quasi-real, like those created by shadow conjuration. A creature that interacts with reshaped reality may make a DC 26 Will save to see through the semi-real illusion. Terrain can provide concealment, and against foes who do not make the Will save to see through the facade, reshaped reality can provide cover. For disbelievers, quasi-real objects and terrain have only 20% normal hardness and hit points, and break DCs are 10 lower than normal. Dangerous terrain cannot exceed 5d6 points of damage per round (1d6 per round against disbelievers). This ability cannot damage existing structures, nor does it function in areas where planar travel is prohibited.", 
-                    "name": "Reshape Reality", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Protean/Keketar/Special Abilities/Reshape Reality", 
-                    "ability_types": {
-                        "ability_type": "Spell-Like"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Any non-protean teleporting into or out of the protean's aura must make a DC 28 Fortitude save or enter a state of suspended animation (identical to temporal stasis) for 1d3 rounds; success means the creature is merely nauseated for 1 round. The save DC is Constitution-based.", 
-                    "name": "Spatial Riptide", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Protean/Keketar/Special Abilities/Spatial Riptide", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A creature struck by a keketar's claw or bite must make a DC 28 Fortitude save or be affected by a warpwave. The save DC is Constitution-based.", 
-                    "name": "Warpwave", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Protean/Keketar/Special Abilities/Warpwave", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Priests and prophets, keketars are the leaders of their race, guiding proteans in their sacred mission to return all existence to primal chaos.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "287 (23d10+161); fast healing 10", 
-    "reach": "10 ft.", 
-    "wisdom": "25", 
-    "defensive_abilities": "amorphous anatomy, freedom of movement", 
-    "creature_type": "Outsider", 
-    "special_qualities": "change shape (greater polymorph)", 
-    "dr": "15/lawful", 
-    "name": "Protean, Keketar", 
-    "base_attack": "+23", 
-    "skills": "Acrobatics +31, Bluff +33, Diplomacy +33, Fly +11, Intimidate +33, Knowledge (arcana, planes) +31, Knowledge (any two) +28, Perception +33, Stealth +27, Swim +40", 
-    "reflex": "+14", 
-    "cmd": "48 (can't be tripped)", 
-    "cmb": "+33 (+35 bull rush, +37 grapple)", 
-    "will": "+22", 
-    "url": "pfsrd://Bestiary 2/Monsters/Protean/Keketar", 
-    "aura": "spatial riptide (30 ft.)", 
-    "sr": "28", 
-    "organization": "solitary or chorus (2-4)", 
-    "creature_subtype": "chaotic, extraplanar, protean, shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Жрецы и пророки, кекетары - лидеры своего народа, направляющие протеан в священной миссии по возвращению всего сущего в первобытный хаос.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "287 (23d10+161); быстрое исцеление 10",
+  "reach": "10 футов",
+  "wisdom": "25",
+  "defensive_abilities": "аморфная анатомия, свобода движений",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "смена формы (высший полиморф)",
+  "dr": "15/принципиальность",
+  "name": "Кекетар",
+  "base_attack": "+23",
+  "skills": "Акробатика +31, Блеф +33, Дипломатия +33, Полет +11, Запугивание +33, Знание (магия, планы) +31, Знание (любые два) +28, Внимание +33, Скрытность +27, Плавание +40",
+  "reflex": "+14",
+  "cmd": "48 (не может быть сбит с ног)",
+  "cmb": "+33 (+35 к тарану, +37 к захвату)",
+  "will": "+22",
+  "url": "pfsrd://Bestiary 2/Monsters/Protean/Keketar",
+  "aura": "пространственная толчея (30 футов)",
+  "sr": "28",
+  "organization": "одиночка или хор (2-4)",
+  "creature_subtype": "хаотичный, экстрапланарный, protean, перевёртыш"
 }

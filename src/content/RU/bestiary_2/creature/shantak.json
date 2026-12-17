@@ -1,98 +1,98 @@
 {
-    "dexterity": "17", 
-    "ac": "21, touch 11, flat-footed 18 (+3 Dex, +10 natural, -2 size)", 
-    "intelligence": "8", 
-    "racial_modifiers": "+8 Escape Artist", 
-    "melee": "bite +17 (2d6+8) 2 talons +17 (1d8+8 plus grab)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "20 ft., fly 80 ft. (average)", 
-    "alignment": "CE", 
-    "size": "Huge", 
-    "languages": "Aklo", 
-    "strength": "26", 
-    "constitution": "19", 
-    "space": "15 ft.", 
-    "treasure": "none", 
-    "init": "+3", 
-    "environment": "cold mountains", 
-    "source": "Bestiary 2", 
-    "charisma": "10", 
-    "immune": "cold, disease", 
-    "fortitude": "+11", 
-    "type": "creature", 
-    "feats": "Awesome Blow, Flyby Attack, Hover, Improved Bull Rush, Power Attack, Wingover", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +3", 
-    "description": "Larger than an elephant, this scaly, bird-like creature has a vaguely horse-like head and vast, slime-encrusted wings.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "23, касание 13, врасплох 20 (+3 Лвк, +10 естественная)",
+  "intelligence": "8",
+  "racial_modifiers": "+8 к Изворотливости",
+  "melee": "укус +17 (2d6+8), 2 лапы +17 (1d8+8 и захват)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "20 футов, полёт 80 футов (средняя маневренность)",
+  "alignment": "ХЗ",
+  "size": "Огромный (высокий)",
+  "languages": "акло",
+  "strength": "26",
+  "constitution": "19",
+  "space": "15 футов",
+  "treasure": "нет",
+  "init": "+3",
+  "environment": "холодные горы",
+  "source": "Bestiary 2",
+  "charisma": "10",
+  "immune": "болезнь, холод",
+  "fortitude": "+11",
+  "type": "creature",
+  "feats": "Атака в полёте, Вираж, Парение, Сметающий удар, Сокрушительный удар, Таран+",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +3",
+  "description": "Это птицеподобное покрытое чешуёй существо размером примерно со слона. Голова у него смутно напоминает лошадиную, а огромные крылья покрыты слизью.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Shantak/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Shantak/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a free action, a shantak can extend its no breath ability and cold immunity to a single creature touching it. It can withdraw this protection as a free action.", 
-                    "name": "Share Defenses", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Shantak/Special Abilities/Share Defenses", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A shantak's scales seep slippery slime. This grants the creature a +8 bonus on all Escape Artist checks and to its CMD against grapples, and imparts a &ndash;5 penalty on all Ride checks made by creatures attempting to ride a shantak.", 
-                    "name": "Slippery", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Shantak/Special Abilities/Slippery", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A shantak can survive in the void of outer space. It flies through space at an incredible speed. Although exact travel times vary, a trip within a single solar system should take 3d20 hours, while a trip beyond should take 3d20 days (or more, at the GM's discretion)&mdash;provided the shantak knows the way to its destination.", 
-                    "name": "Starflight", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Shantak/Special Abilities/Starflight", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "в качестве свободного действия шантак может поделиться своей способностью недышащий и невосприимчивостью к холоду с одним существом, касающимся его. Шантак может в качестве свободного действия прекратить защищать существо.",
+          "name": "Общая защита (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Shantak/Special Abilities/Share Defenses",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Shantaks speak in a shrill voice that sounds like glass grinding against stone. They are intelligent creatures and cannot be trained as mounts&mdash;a would-be shantak rider must use diplomacy or magic to secure a shantak's cooperation as a mount, and even then, shantaks have a tendency to deliberately strand riders in dangerous areas.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "шантак может выжить в открытом космосе, где летает с необычайной скоростью. Точное время путешествия различается от случая к случаю, но путешествие в одной солнечной системе должно занять 3d20 часов, в то время как путешествие за пределы солнечной системы должно занять 3d20 дней (или больше по желанию ведущего), при этом шантак должен знать путь к месту назначения.",
+          "name": "Полёт меж звёзд (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Shantak/Special Abilities/Slippery",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Many shantaks have a strange and irrational fear of certain creatures, such as the faceless nightgaunts said to dwell in certain remote mountains, or specific types of harpies or gargoyles in more civilized regions. A shantak avoids confrontations with these types of creatures if possible.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A shantak's ability to travel the gulfs of space ensures that these scaly, bird-like creatures can be found on numerous worlds. Yet despite this unique ability, shantaks are generally quite reluctant to seek out new worlds unless faced with no other option, for a shantak knows well that an attempt to fly to an unknown world could easily result in being lost forever in the gulfs of space.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "из чешуи шантака сочится скользкая слизь. Это даёт ему бонус +8 ко всем проверкам Изворотливости и его ЗБМ против захватов, а также штраф -5 ко всем проверкам Верховой езды, совершаемым существами, что пытаются ездить на шантаке верхом.",
+          "name": "Скользкий (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Shantak/Special Abilities/Starflight",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "104 (11d10+44)", 
-    "reach": "15 ft.", 
-    "wisdom": "17", 
-    "defensive_abilities": "slippery", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "no breath, share defenses, starflight", 
-    "name": "Shantak", 
-    "base_attack": "+11", 
-    "skills": "Escape Artist +11, Fly +13", 
-    "reflex": "+10", 
-    "cmd": "34 (42 vs. grapple)", 
-    "cmb": "+21 (+25 grapple)", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary 2/Monsters/Shantak", 
-    "organization": "solitary, pair, or flock (3-12)"
+      ]
+    },
+    {
+      "body": "<p>Шантаки говорят пронзительным голосом, похожим на скрежет стекла о камень. Это разумные существа и не могут быть обучены как ездовые животные - потенциальный наездник на шантаке должен использовать Дипломатию или магию, чтобы обеспечить сотрудничество шантака в качестве верхового животного, и даже в этом случае шантаки имеют тенденцию намеренно бросать всадников в опасных районах.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Многие шантаки испытывают странный и иррациональный страх перед определенными существами, такими как безликие ночные тощие, которые, как говорят, обитают в определенных отдаленных горах, или определенные типы гарпий или гаргулий в более цивилизованных регионах. Шантак по возможности избегает столкновений с этими типами существ.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Способность шантака путешествовать по просторам космоса гарантирует, что этих чешуйчатых, похожих на птиц существ можно встретить во многих мирах. Тем не менее, несмотря на эту уникальную способность, шантаки, как правило, неохотно ищут новые миры, если у них нет другого выбора, поскольку шантак хорошо знает, что попытка полететь в неизвестный мир может легко привести к тому, что он навсегда потеряется в безднах космоса.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "104 (11d10+44)",
+  "reach": "15 футов",
+  "wisdom": "17",
+  "defensive_abilities": "скользкий",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "недышащий, общая защита, полёт меж звёзд",
+  "name": "Шантак",
+  "base_attack": "+11",
+  "skills": "Изворотливость +11, Полёт +13",
+  "reflex": "+10",
+  "cmd": "34 (42 против захвата)",
+  "cmb": "+21 (+25 при захвате)",
+  "will": "+6",
+  "url": "pfsrd://Bestiary 2/Monsters/Shantak",
+  "organization": "одиночка, пара или стая (3-12)"
 }

@@ -1,133 +1,133 @@
 {
-    "dexterity": "18", 
-    "ac": "18, touch 15, flat-footed 14 (+4 Dex, +3 natural, +1 size)", 
-    "special_attacks": "sneak attack +3d6", 
-    "intelligence": "14", 
-    "melee": "2 claws +9 (1d3+1) or<p class=\"stat-block-2\">dagger +9 (1d3+1/19-20 plus poison)</p>", 
-    "cr": "5", 
-    "xp": "1,600", 
-    "speed": "30 ft., fly 30 ft. (average)", 
-    "alignment": "NE", 
-    "size": "Small", 
-    "languages": "Aklo, Common, Sylvan", 
-    "strength": "13", 
-    "constitution": "15", 
-    "immune": "blindness", 
-    "treasure": "standard (dagger, other treasure)", 
-    "init": "+8", 
-    "environment": "any land (extraplanar)", 
-    "source": "Bestiary 2", 
-    "charisma": "17", 
-    "fortitude": "+4", 
-    "spells": [
+  "dexterity": "18",
+  "ac": "17, касание 14, врасплох 13 (+4 Лвк, +3 естественная)",
+  "special_attacks": "атака исподтишка +3d6",
+  "intelligence": "14",
+  "melee": "2 удара когтями +9 (1d3+1) или кинжал +9 (1d3+1/19-20 плюс яд)",
+  "cr": "5",
+  "xp": "1600",
+  "speed": "30 футов, полет 30 футов (средняя)",
+  "alignment": "НЗ",
+  "size": "Небольшой",
+  "languages": "акло, всеобщий, сильван",
+  "strength": "13",
+  "constitution": "15",
+  "immune": "ослепление",
+  "treasure": "обычные (кинжал, другие сокровища)",
+  "init": "+8",
+  "environment": "любая суша (экстрапланарная)",
+  "source": "Bestiary 2",
+  "charisma": "17",
+  "fortitude": "+4",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 8; Концентрация +11):</b></p>\n<ul>\n    <li>Неограниченно - пляшущие огоньки, вспышка (СЛ 13), призрачный звук (СЛ 13), свет, магическая рука.</li>\n    <li>3/день - дневной свет, слепота/глухота (СЛ 16).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Атака В Полёте, Улучшенная Инициатива, Фехтование",
+  "senses": "сумеречное зрение; Внимание +16",
+  "description": "Этот крупноглазый гуманоид похож на светящегося, истощенного эльфийского ребенка, за исключением своих маленьких прозрачных крыльев.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 8th; concentration +11)<p class=\"stat-block-2\">At will-<i>dancing lights</i>, <i>flare</i> (DC 13), <i>ghost sound</i> (DC 13), <i>light</i>, <i>mage hand</i></p><p class=\"stat-block-2\">3/day-<i>daylight</i>, <i>blindness/deafness</i> (DC 16)</p>"
+          "body": "один раз в день скрытый в свете может перенести себя и до 50 фунтов снаряжения (но не других существ), использовав дверь в пространстве. Начальная и конечная точки телепортации должны быть в зонах с высоким уровнем освещённости. Если в точке назначения недостаточно света, телепортация не сработает и способность не потратится.",
+          "name": "Дверь дневного света (Daylight Door) (Пс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light/Special Abilities/Blend With Light",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "в зонах с высоким уровнем освещённости скрытые в свете невидимы. Как и при использовании высшей невидимости, они могут атаковать и при этом оставаться невидимыми. При низком уровне освещённости скрытый в свете теряет невидимость, хотя, как и все существа, в тени он обладает преимуществами плохой видимости, если у смотрящего нет ночного зрения. Когда скрытый в свете летит, его трепещущие крылья частично сводят на нет этот эффект, давая ему только частичную плохую видимость (20%), а не отсутствие видимости.",
+          "name": "Раствориться в свете (Blend With Light) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light/Special Abilities/Daylight Door",
+          "ability_types": {
+            "ability_type": "Пс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "принеся в жертву одного или нескольких гуманоидов, скрытый или группа скрытых могут создать врата на Материальный план, на один из стихийных планов или в царство фей, чтобы вернуться домой или вызвать союзников. Создание врат для собственного перемещения требует пяти жертв - такие врата закрываются через 1 минуту. Создание врат для того, чтобы привести союзников на Материальный план, требует одной жертвы за каждую КЗ существа, которое пройдёт через врата (таким образом, за пять жертв можно привести одного скрытого в свете или среднего элементаля воздуха, за восемь - крупного элементаля земли и так далее). Жертвоприношения необязательно совершать одновременно. Если приносить жертвы во время часового ритуала, магия будет накапливаться, пока её не хватит для открытия врат.",
+          "name": "Ритуальные врата (Ritual Gate) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Shadow essence poison",
+              "secondary_effect": "1d3 Strength Damage",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light/Special Abilities/Poison/Shadow essence poison",
+              "contracted": "ранение",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 6 rounds",
+              "initial_effect": "1 Strength Drain",
+              "save": "Fortitude DC 17",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "скрытые в свете обычно покрывают свои кинжалы эссенцией тени. <p><dfn>Эссенция тени (Shadow essence poison):</dfn> ранение; Испытание: Стойкости со СЛ 17; Частота: 1/раунд до 6 раундов; Первичное действие: потеря 1 Силы; Вторичное действие: 1d3 урона Силе; Лечение: 1 испытание.</p>",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light/Special Abilities/Ritual Gate",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Flyby Attack, Improved Initiative, Weapon Finesse", 
-    "senses": "low-light vision; Perception +16", 
-    "description": "This large-eyed humanoid looks like a glowing, emaciated elven child save for its small, transparent wings.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "In areas of bright light, lurkers are invisible. As with greater invisibility, they may attack and still remain invisible. In shadowy illumination, a lurker loses this invisibility, though like all creatures in shadows, they have concealment unless the viewer has darkvision. If the lurker is flying, its fluttering wings partially negate this effect, giving it only partial concealment (20%) rather than total concealment.", 
-                    "name": "Blend With Light", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light/Special Abilities/Blend With Light", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per day, a lurker can use dimension door, transporting only itself and up to 50 pounds of material. The start and end points of the teleport must be in areas of bright light; if the destination lacks sufficient light, the teleport fails but does not expend the ability for the day.", 
-                    "name": "Daylight Door", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light/Special Abilities/Daylight Door", 
-                    "ability_types": {
-                        "ability_type": "Spell-Like"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Lurkers typically coat their daggers with shadow essence poison.", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Shadow essence poison", 
-                            "secondary_effect": "1d3 Strength Damage", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light/Special Abilities/Poison/Shadow essence poison", 
-                            "contracted": "injury", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 6 rounds", 
-                            "initial_effect": "1 Strength Drain", 
-                            "save": "Fortitude DC 17", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "By sacrificing one or more humanoid victims, a lurker or group of lurkers can create a gate to the Material Plane, one of the Elemental Planes, or the realm of the fey, either to return home or to conjure allies. Creating a gate for travel requires the sacrifice of five victims&mdash;the gate created remains open for 1 minute. Creating a gate to bring allies to the Material Plane requires one sacrifice for every HD of the creature intended to pass through the gate (so five sacrifices can bring a lurker or a Medium air elemental, eight can bring a Large earth elemental, and so on). The sacrifices do not need to be simultaneous; as long all sacrifices occur at some point during the hour-long ritual, the magic continues to build until it reaches the required total.", 
-                    "name": "Ritual Gate", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light/Special Abilities/Ritual Gate", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Malicious and alien fey, lurkers in light venture to the Material Plane to perpetrate strangely targeted mischief, stealing and killing according to a logic or system of justice only they understand. Gnomes in particular seem to incur these unexplained attacks, leading some to believe that lurkers may be agents of ancient and vengeful forces. Creatures of the light, lurkers are visible only in dim illumination, with anything brighter than a flickering torch making them completely invisible, even as they savage their enemies&mdash;a prospect terrifying to those civilized races that equate light with safety.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A lurker in light turns conventional wisdom on its head, for they detest darkness and the creatures that dwell in it, yet they themselves are sadistic and evil. They particularly hate darkmantles, dwarves, and creatures from the Plane of Shadow, and given the time, they enjoy torturing such creatures to death if they can capture them alive.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>If killed, a lurker in light disintegrates over the course of several minutes into 2d6 pounds of dust that radiates faint evocation magic and glows for 1d6 days with a cold light equal to that provided by a candle. This dust damages shadows as if it were holy water, with a pound of dust equal to one flask of holy water.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A lurker in light is 3 feet tall, but weighs only 20 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "44 (8d6+16)", 
-    "wisdom": "16", 
-    "defensive_abilities": "blend with light", 
-    "creature_type": "Fey", 
-    "special_qualities": "daylight door, poison use, ritual gate", 
-    "dr": "5/cold iron", 
-    "name": "Lurker in Light", 
-    "base_attack": "+4", 
-    "skills": "Acrobatics +15, Escape Artist +15, Fly +17, Knowledge (arcana) +10, Knowledge (planes) +10, Perception +16, Stealth +19, Survival +11", 
-    "reflex": "+10", 
-    "cmd": "18", 
-    "cmb": "+4", 
-    "will": "+9", 
-    "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light", 
-    "organization": "solitary, pair, or gang (3-8)", 
-    "creature_subtype": "extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Злобные и чужеземные феи, скрытые в свете, отправляются на Материальный План, чтобы совершать странные вещи, охотится, воровать и убивать в соответствии с логикой или системой справедливости, которую только они понимают. В частности, кажется, что гномы чаще всего подвергаются этим необъяснимым атакам, что заставляет некоторых полагать, что скрытые могут быть агентами древних и мстительных сил. Являясь существами света, скрытые видны только при тусклом освещении, и всё, что ярче мерцающего факела, делает их совершенно невидимыми, даже когда они свирепо атакуют своих врагов - перспектива пугающая те цивилизованные народы, которые приравнивают свет к безопасности.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Скрытые в свете переворачивает традиционную мудрость с ног на голову, потому что они ненавидят тьму и обитающих в ней существ, но сами они садисты и зло. Они особенно ненавидят сумрачников, дварфов и существ с Плана Тени, им нравится мучить таких существ до смерти, если они могут поймать их живыми.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>В случае гибели скрытый в свете распадается в течение нескольких минут на 2d6 фунтов пыли, которая излучает слабую магию разрушения и светится в течение 1d6 дней холодным светом, равным свету свечи. Эта пыль наносит урон теням, как будто это святая вода; фунт пыли равен одной фляге святой воды.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Скрытые в свете имеет 3 фута в высоту, но весит всего 20 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "44 (8d6+16)",
+  "wisdom": "16",
+  "defensive_abilities": "смешивание со светом",
+  "creature_type": "Фея",
+  "special_qualities": "дверь дневного света, специалист по ядам, ритуальные ворота",
+  "dr": "5/холодное железо",
+  "name": "Скрытый В Свете",
+  "base_attack": "+4",
+  "skills": "Акробатика +15, Изворотливость +15, Полет +17, Знание (магия) +10, Знание (планы) +10, Внимание +16, Скрытность +19, Выживание +11",
+  "reflex": "+10",
+  "cmd": "18",
+  "cmb": "+4",
+  "will": "+9",
+  "url": "pfsrd://Bestiary 2/Monsters/Lurker in Light",
+  "organization": "одиночка, пара или группа (3-8)",
+  "creature_subtype": "экстрапланарный"
 }

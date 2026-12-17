@@ -1,81 +1,81 @@
 {
-    "dexterity": "12", 
-    "ac": "20, touch 10, flat-footed 19 (+3 armor, +1 Dex, +7 natural, \u20131 size)", 
-    "special_attacks": "rock throwing (120 ft.)", 
-    "intelligence": "10", 
-    "racial_modifiers": "+4 Craft (armor), +4 Craft (weapons)", 
-    "resist": "fire 30", 
-    "melee": "warhammer +15/+10 (2d6+12/\u00d73) or 2 slams +14 (1d8+8)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "40 ft.", 
-    "alignment": "LN", 
-    "size": "Large", 
-    "languages": "Common, Giant", 
-    "strength": "27", 
-    "constitution": "19", 
-    "space": "10 ft.", 
-    "treasure": "standard (warhammer, studded leather, other treasure)", 
-    "init": "+1", 
-    "environment": "warm mountains or underground", 
-    "source": "Bestiary 4", 
-    "charisma": "10", 
-    "fortitude": "+11", 
-    "type": "creature", 
-    "feats": "Improved Sunder, Lightning Reflexes, Martial Weapon Proficiency (warhammer), Power Attack, Weapon Focus (warhammer)", 
-    "senses": "low-light vision; Perception +9", 
-    "description": "Soot, ash, and coal dust streak this giant's rust-colored skin. Her eyes hold a look of both determination and detachment.", 
-    "sections": [
+  "dexterity": "12",
+  "ac": "21, касание 11, врасплох 20 (+1 Лвк, +3 броня, +7 естественная)",
+  "special_attacks": "камнемёт (120 футов)",
+  "intelligence": "10",
+  "racial_modifiers": "+4 к Ремеслу (бронник), +4 к Ремеслу (оружейник)",
+  "resist": "огонь 30",
+  "melee": "боевой молот +15/+10 (2d6+12/×3) или</p>\n<p class=\"indent\">2 крушащих удара +14 (1d8+8)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "40 футов",
+  "alignment": "ПН",
+  "size": "Крупный (высокий)",
+  "languages": "великаний, всеобщий",
+  "strength": "27",
+  "constitution": "19",
+  "space": "10 футов",
+  "treasure": "обычные (боевой молот, клёпаный кожаный доспех, другие сокровища)",
+  "init": "+1",
+  "environment": "тёплые горы или подземелья",
+  "source": "Bestiary 4",
+  "charisma": "10",
+  "fortitude": "+11",
+  "type": "creature",
+  "feats": "Молниеносная реакция, Обращение с особым оружием (боевой молот), Разрушение&#43;, Сокрушительный удар, Уверенное владение оружием (боевой молот)",
+  "senses": "сумеречное зрение; Внимание +9",
+  "description": "Сажа, пепел и угольная пыль покрывают ржаво-коричневую кожу этой великанши. В её глазах читается одновременно решимость и отстранённость.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Giant/Slag/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Giant/Slag/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A slag giant who makes a full attack against a metal or stone object or structure deals double damage.", 
-                    "name": "Shattering Blow", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Giant/Slag/Special Abilities/Shattering Blow", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Magically crafted and crossbred from fire giants and stone giants by ancient wizards, slag giants are among the foremost artisans and crafters of giantkind. Proportioned more like stone giants than fire giants, slag giants have long limbs with lean muscles; they stand 14 feet tall and weigh 3,000 pounds. Slag giants' skin color ranges from a deep and ruddy hue to a rusty orange. Their hair is black, gray, or white, though males and females both tend to keep their hair cropped close or shaved off. Slag giants can live to be 400 years old.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Slag giants usually evince a cold, detached attitude about everything other than their work. Their inherent understanding of metalworking and resistance to fire allow them to craft arms and armor from inside their huge forges, sometimes working the metal with their bare hands. Small families of slag giants often ally with clans of other giants, providing masterwork armor and weapons in exchange for ore and the freedom to practice their crafting skills in peace. Even militaristic fire giants (who pride themselves on their strength and martial prowess) respect the fine work of the weaker slag giants, and usually attempt to ally with the artisans rather than enslaving them.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Slag giant settlements usually consist of several stone homes (built from or surrounded by forge slag) with built-in forges and large, smoking chimneys. Most are in hills or mountains, but they can be found anywhere there is a ready supply of iron ore. Although they prefer creation to combat, slag giants are brutal and efficient fighters, capable of destroying an enemy's weapons or armor in a few precise blows. They often let opponents retreat if it gives the giants the opportunity to collect any broken weapons and armor as salvage. If approached peacefully, they are willing to barter or sell their goods, though they usually don't have human-sized items on hand. Trespassers who carelessly or wantonly destroy a slag giant's work or foul its forge usually end up in the fire. Most settlements have several giant-sized breastplates the residents can don if they expect a serious fight.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
+          "body": "когда шлаковый великан совершает полную атаку по металлическому или каменному предмету или сооружению, то наносит удвоенный урон.",
+          "name": "Разбивающий удар (Shattering Blow) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Giant/Slag/Special Abilities/Shattering Blow",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "hp": "85 (10d8+40)", 
-    "reach": "10 ft.", 
-    "wisdom": "12", 
-    "defensive_abilities": "rock catching", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "shattering blow", 
-    "ranged": "rock +8 (1d8+8)", 
-    "name": "Giant, Slag", 
-    "base_attack": "+7", 
-    "skills": "Craft (armor) +12, Craft (weapons) +12, Intimidate +8, Perception +9", 
-    "reflex": "+6", 
-    "cmd": "29 (31 vs. sunder)", 
-    "cmb": "+16 (+18 sunder)", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 4/Monsters/Giant/Slag", 
-    "organization": "solitary, pair, mining expedition (3\u20137), or tribe (5\u201320 plus 25% noncombatants and 1 cleric, or 1 fighter of 4th to 6th level plus 1\u20133 giant frilled lizards)", 
-    "creature_subtype": "giant"
+      ]
+    },
+    {
+      "body": "<p>Магически созданные древними волшебниками, путём скрещивания огненных и каменных великанов, шлаковые являются одними из ведущих ремесленников великаньего рода. Пропорционально ближе к каменным, чем к огненным, у шлаковых великанов длинные конечности с тощими мускулами; они достигают 14 футов в высоту и весят 3 000 фунтов. Цвет кожи шлаковых великанов варьируется от глубокого румяного до ржавого оранжевого цвета. Их волосы чёрные, седые или белые, хотя и мужчины, и женщины, как правило, держат волосы коротко подстриженными или сбривают их. Шлаковые великаны могут дожить до 400 лет.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Шлаковые великаны обычно демонстрируют холодное, отстранённое отношение ко всему, кроме своей работы. Их врождённое понимание металлообработки и устойчивость к огню позволяют им создавать оружие и доспехи в огромных кузницах, иногда обрабатывая металл голыми руками. Небольшие семьи шлаковых великанов часто заключают союзы с кланами других великанов, предоставляя им высококачественные доспехи и оружие в обмен на руду и свободу мирно заниматься своим ремеслом. Даже воинственные огненные великаны (гордящиеся своими силой и воинским мастерством) уважают прекрасную работу более слабых шлаковых великанов и обычно пытаются заключить союз с ремесленниками, а не порабощать их.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Поселения шлаковых великанов обычно состоят из нескольких каменных домов (построенных из кузнечного шлака или окружённых им) со встроенными кузницами и большими дымящимися трубами. Большинство из них расположены на холмах или в горах, но их можно найти везде, где есть доступ к железной руде. Хотя они предпочитают созидание сражениям, шлаковые великаны — жестокие и эффективные бойцы, способные уничтожить оружие или доспехи противника несколькими точными ударами. Они часто позволяют противникам отступить, если это даёт им возможность собрать обломки оружия и доспехов в качестве трофеев. При мирном обращении они готовы торговать или продавать свои товары, хотя обычно у них нет под рукой предметов человеческого размера. Нарушители, по неосторожности или недомыслию уничтожившие творения шлакового великана или загрязнившие его кузницу, обычно оказываются в огне. В большинстве поселений есть несколько нагрудников великаньего размера, которые жители могут надеть, если ожидают серьёзного боя.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "85 (10d8+40)",
+  "reach": "10 футов",
+  "wisdom": "12",
+  "defensive_abilities": "камнелов",
+  "creature_type": "Гуманоид",
+  "special_qualities": "разбивающий удар",
+  "ranged": "камень +8 (1d8+8)",
+  "name": "Шлаковый великан",
+  "base_attack": "+7",
+  "skills": "Внимание +9, Запугивание +8, Ремесло (бронник) +12, Ремесло (оружейник) +12",
+  "reflex": "+6",
+  "cmd": "29 (31 против разрушения)",
+  "cmb": "+16 (+18 при разрушении)",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 4/Monsters/Giant/Slag",
+  "organization": "одиночка, пара, горнодобывающая экспедиция (3-7) или племя (5-20 и 25% не участвующих в бою, 1 воин или жрец 4—6 уровня, 1-3 гигантские плащеносные ящерицы",
+  "creature_subtype": "великан"
 }

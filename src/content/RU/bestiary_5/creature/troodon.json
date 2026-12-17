@@ -1,0 +1,87 @@
+{
+  "name": "Троодон",
+  "engName": "Troodon",
+  "type": "creature",
+  "source": "Bestiary 5",
+  "url": "https://pathfinder.family/bestiary/beast/troodon",
+  "cr": "1",
+  "xp": "400",
+  "alignment": "",
+  "size": "Средний",
+  "creature_type": "Животное",
+  "creature_subtype": "",
+  "super_race": "Нейтральное среднее животное.",
+  "init": "+2",
+  "senses": "нюх, сумеречное зрение; Внимание +10",
+  "aura": "",
+  "ac": "13, касание 12, врасплох 11 (+2 Лвк, +1 естественная)",
+  "hp": "13 (2d8+4)",
+  "fortitude": "+5",
+  "reflex": "+5",
+  "will": "+2",
+  "defensive_abilities": "",
+  "dr": "",
+  "immune": "",
+  "resist": "",
+  "sr": "",
+  "weaknesses": "",
+  "speed": "40 футов",
+  "melee": "укус +3 (1d6), 2 удара когтями +3 (1d4)",
+  "ranged": "",
+  "space": "",
+  "reach": "",
+  "special_attacks": "",
+  "spells": [],
+  "base_attack": "+1",
+  "cmb": "+1",
+  "cmd": "13",
+  "strength": "11",
+  "dexterity": "15",
+  "constitution": "14",
+  "intelligence": "2",
+  "wisdom": "14",
+  "charisma": "13",
+  "feats": "Фехтование",
+  "skills": "Внимание +10, Скрытность +6",
+  "racial_modifiers": "+4 к Вниманию",
+  "languages": "",
+  "special_qualities": "легко дрессируется",
+  "gear": "",
+  "combat_gear": "",
+  "other_gear": "",
+  "environment": "тёплые равнины",
+  "organization": "одиночка, пара или стая (3-12)",
+  "treasure": "нет",
+  "description": "Яркие пытливые глаза этого маленького динозавра с тонкой шеей, кажется, ничего не упускают.",
+  "body": "<p class=\"indent\">Проворные, любопытные троодоны необычайно быстро учатся, а некоторые даже могут имитировать человеческую речь на манер попугая.</p>\n<p class=\"indent\">Троодон 3 фута в высоту и чуть более 6 футов в длину от носа до хвоста. Он весит 50 фунтов.</p>",
+  "sections": [
+    {
+      "type": "section",
+      "name": "Особые способности",
+      "sections": [
+        {
+          "type": "ability",
+          "name": "Легко дрессируется (Easily Trained) (Экс)",
+          "body": "троодон необычайно быстро усваивает команды и поддаётся дрессировке. Все проверки Дрессировки для обучения троодона получают бонус +2. Троодон может выучить дополнительно 2 трюка сверх обычного значения для животного с его интеллектом."
+        }
+      ]
+    }
+  ],
+  "translator": "Денис TaRs_WoLk Вишневский",
+  "api_extra": {
+    "isUnique": false,
+    "names": "Троодон",
+    "climate": {
+      "name": "Тропический",
+      "alias": "tropical"
+    },
+    "terrain": {
+      "name": "Равнины",
+      "alias": "plain"
+    },
+    "parent": {
+      "name": "Динозавр",
+      "alias": "dinosaur"
+    }
+  }
+}

@@ -1,88 +1,88 @@
 {
-    "dexterity": "13", 
-    "ac": "28, touch 9, flat-footed 27 (+1 Dex, +19 natural, -2 size)", 
-    "special_attacks": "constrict (tentacle, 1d6+10), swallow whole (3d6+10 damage, AC 19, hp 18)", 
-    "intelligence": "2", 
-    "racial_modifiers": "+8 Perception, +8 Stealth in marshes", 
-    "resist": "fire 10", 
-    "melee": "bite +20 (2d6+10/19-20 plus grab), 4 tentacles +18 (1d8+5 plus grab), tongue +18 (1d4+5 plus grab)", 
-    "cr": "13", 
-    "xp": "25,600", 
-    "speed": "20 ft., swim 30 ft.", 
-    "alignment": "N", 
-    "size": "Huge", 
-    "strength": "30", 
-    "constitution": "24", 
-    "space": "15 ft.", 
-    "treasure": "standard", 
-    "init": "+5", 
-    "environment": "temperate marsh", 
-    "source": "Bestiary", 
-    "charisma": "11", 
-    "immune": "electricity (partial)", 
-    "fortitude": "+12", 
-    "type": "creature", 
-    "feats": "Cleave, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Lunge, Multiattack, Power Attack, Skill Focus (Stealth)", 
-    "senses": "all-around vision, blindsight 30 ft., darkvision 60 ft.; Perception +16", 
-    "description": "This immense, three-eyed frog-like creature rears up on powerful hind legs. In place of arms, four huge tentacles thrash and writhe.", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "30, касание 11, врасплох 29 (+1 Лвк, +19 естественная)",
+  "special_attacks": "проглатывание (3d6+10 урона, КБ 19, 18 ПЗ), сдавливание (щупальце, 1d6+10)",
+  "intelligence": "2",
+  "racial_modifiers": "+8 к Вниманию, +8 к Скрытности в болотах",
+  "resist": "огонь 10",
+  "melee": "укус +20 (2d6+10/19-20 и захват), 4 щупальца +18 (1d8+5 и захват), язык +18 (1d4+5 и захват)",
+  "cr": "13",
+  "xp": "25600",
+  "speed": "20 футов, плавание 30 футов",
+  "alignment": "Н",
+  "size": "Огромный (высокий)",
+  "strength": "30",
+  "constitution": "24",
+  "space": "15 футов",
+  "treasure": "обычные",
+  "init": "+5",
+  "environment": "болота с умеренным климатом",
+  "source": "Bestiary",
+  "charisma": "11",
+  "immune": "электричество (частичная)",
+  "fortitude": "+12",
+  "type": "creature",
+  "feats": "Бойня, Выпад, Молниеносная реакция, Мультиатака, Сокрушительный удар, Улучшенная инициатива, Улучшенный критический удар (укус), Эксперт (Скрытность)",
+  "senses": "круговой обзор, ночное зрение 60 футов, слепозрение 30 футов; Внимание +16",
+  "description": "Это огромное лягушкоподобное чудовище стоит на задних лапах, а вместо передних конечностей у него четыре огромных извивающихся щупальца.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Froghemoth/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Froghemoth/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A froghemoth's stalked eyes allow it to see in all directions at once. It cannot be flanked.", 
-                    "name": "All-Around Vision", 
-                    "url": "pfsrd://Bestiary/Monsters/Froghemoth/Special Abilities/All-Around Vision", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Although a froghemoth is immune to damage from electricity, whenever it would otherwise take such damage it is instead slowed for 1 round.", 
-                    "name": "Slowed by Electricity", 
-                    "url": "pfsrd://Bestiary/Monsters/Froghemoth/Special Abilities/Slowed by Electricity", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "электричество не наносит лягумоту никакого урона, вместо этого замедляя его на 1 раунд.",
+          "name": "Замедление электричеством (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Froghemoth/Special Abilities/All-Around Vision",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Thankfully rare, the froghemoth is one of the deep swampland's most ferocious and monstrous predators. Capable of catching and eating dinosaurs and even dragons, the froghemoth is a frighteningly effective ambush hunter. When lying in wait for prey, the immense creature secrets itself in deep marsh pools and mud so that only the top of its eyestalk emerges from the surface. The froghemoth's eyes are incredibly keen, but even more impressive is the monster's tongue. Like a snake, a froghemoth can &ldquo;taste&rdquo; its surroundings with extraordinary accuracy.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Scholars have long debated the origin of this strangely immense predator, arguing that its unusual senses, physiology, and resistances make it something more than an animal. Druids and other servants of the natural world agree&mdash;the froghemoth may act like an animal, but it never seems fully &ldquo;comfortable&rdquo; in its environs. Perpetually ill-tempered, a froghemoth often seems to kill simply for the sake of killing&mdash;vomiting up partially digested meals in favor of new prey when it encounters such. It's not unheard of to find these strange creatures far from their normal habitations, as if the marsh didn't agree with them and sent them wandering in search of a new home. Some sages argue that the froghemoth isn't from this world at all, and that these wanderings are instinctual urges to seek out its true home&mdash;a home not represented by the strange world in which the beast finds itself trapped.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A froghemoth is 22 feet tall at the shoulder and weighs 16,000 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "стебельчатые глаза позволяют лягумоту видеть сразу во всех направлениях, поэтому его нельзя взять в тиски.",
+          "name": "Круговой обзор (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Froghemoth/Special Abilities/Slowed by Electricity",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "184 (16d8+112)", 
-    "weaknesses": "slowed by electricity", 
-    "reach": "15 ft. (30 ft. with tongue)", 
-    "wisdom": "13", 
-    "creature_type": "Aberration", 
-    "name": "Froghemoth", 
-    "base_attack": "+12", 
-    "skills": "Perception +16, Stealth +14 (+22 in marshes), Swim +18", 
-    "reflex": "+8", 
-    "cmd": "35", 
-    "cmb": "+24 (+28 grapple)", 
-    "will": "+11", 
-    "url": "pfsrd://Bestiary/Monsters/Froghemoth", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Лягумоты крайне редко встречаются, но входят в число самых чудовищных и опасных хищников, которых можно обнаружить в глубинах болот: это существо способно поймать и сожрать динозавра и даже дракона. В ожидании добычи этот гигант погружается в трясину, оставляя на поверхности лишь верхушку глазного стебля. У лягумота прекрасное зрение, которое дополняется языком, при помощи которого это существо может обонять и чувствовать вкус окружающей местности подобно змеям.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Учёные долгое время спорят о происхождении этого необычно большого чудовища, сходясь во мнении, что странные органы чувств, устойчивость и внешний вид указывают на то, что это не просто животное. Друиды и другие служители природного мира с этим согласны: несмотря на животные повадки, лягумот как будто бы чувствует себя не на своём месте и пребывает в постоянном раздражении, зачастую убивая исключительно ради удовольствия - заметив новую добычу, он отрыгивает полупереваренные останки предыдущей жертвы. Этих странных существ можно встретить и вне обычного ареала, как будто бы само болото вынудило их отправиться на поиски нового места обитания. Некоторые мудрецы полагают, что лягумот - существо из другого мира, попавшее сюда как в западню и с тех пор скитающееся в поисках родного дома, которого здесь для них нет и никогда не было.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Высота лягумота в холке достигает 22 футов, а вес - 16 000 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "184 (16d8+112)",
+  "weaknesses": "замедление электричеством",
+  "reach": "15 футов (30 футов для языка)",
+  "wisdom": "13",
+  "creature_type": "Аберрация",
+  "name": "Лягумот",
+  "base_attack": "+12",
+  "skills": "Внимание +16, Плавание +18, Скрытность +14 (+22 в болотах)",
+  "reflex": "+8",
+  "cmd": "35",
+  "cmb": "+24 (+28 при захвате)",
+  "will": "+11",
+  "url": "pfsrd://Bestiary/Monsters/Froghemoth",
+  "organization": "одиночка"
 }

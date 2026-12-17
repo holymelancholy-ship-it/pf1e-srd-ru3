@@ -1,137 +1,137 @@
 {
-    "dexterity": "15", 
-    "ac": "42, touch 4, flat-footed 40 (+8 armor, +2 Dex, +30 natural, -8 size)", 
-    "special_attacks": "rock throwing (200 ft.), stunning slam", 
-    "intelligence": "22", 
-    "melee": "+3 weapon +38/+33/+28/+23 (6d6+22 plus hundred-handed whirlwind) or slam +35 (4d8+28 plus stun)", 
-    "cr": "24", 
-    "xp": "1,228,800", 
-    "speed": "60 ft.; air walk", 
-    "alignment": "CE", 
-    "size": "Colossal", 
-    "languages": "Abyssal, Celestial, Common; telepathy 300 ft.", 
-    "strength": "48", 
-    "constitution": "43", 
-    "space": "30 ft.", 
-    "treasure": "triple (50-100 various weapons, other treasure)", 
-    "init": "+6", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "24", 
-    "immune": "aging, death effects, disease, mind-affecting effects", 
-    "fortitude": "+30", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "50, касание 12, врасплох 48 (+2 Лвк, +8 броня, +30 естественная)",
+  "special_attacks": "камнемёт (200 футов), шокирующий крушащий удар",
+  "intelligence": "22",
+  "melee": "<i>+3 оружие</i> +38/+33/+28/+23 (6d6+22 и сторукий вихрь) или</p>\n<p class=\"indent\">крушащий удар +35 (4d8+28 и шок)",
+  "cr": "24",
+  "xp": "1228800",
+  "speed": "60 футов; <i>хождение по воздуху</i>",
+  "alignment": "ХЗ",
+  "size": "Колоссальный (высокий)",
+  "languages": "всеобщий, демонический, небесный; телепатия 300 футов",
+  "strength": "48",
+  "constitution": "43",
+  "space": "30 футов",
+  "treasure": "утроенные (50-100 различных видов оружия, другие сокровища)",
+  "init": "+6",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "24",
+  "immune": "болезнь, смертельные эффекты, старение, эффекты, воздействующие на разум",
+  "fortitude": "+30",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 20; концентрация +27):</p>\n<ul>\n<li>постоянные — <i>истинное зрение</i>, <i>отражение заклинаний</i>, <i>хождение по воздуху</i>;</li>\n<li>неограниченно — <i>высшее рассеивание магии</i>, <i>поиск пути</i>, <i>послание</i>, <i>проклятие</i> (СЛ 21), <i>разрушение чар</i>, цепь молний</i> (СЛ 23);</li>\n<li>3/день — <i>высшее тайновидение</i> (СЛ 24), <i>излечение</i>, <i>массовое внушение</i> (СЛ 23);</li>\n<li>1/день — <i>буря возмездия</i> (СЛ 26), <i>высшая невосприимчивость к заклинаниям</i>, <i>заключение</i> (СЛ 26), <i>подчинение чудовища</i> (СЛ 26).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Бойня, Бойня&#43;, Жестокий удар, Жестокий удар&#43;, Жестокий удар&#43;&#43;, Защитная стойка, Критическая точность, Молниеносная реакция, Сокрушительный удар, Таран&#43;, Улучшенная инициатива",
+  "senses": "<i>истинное зрение</i>, круговой обзор, ночное зрение 120 футов; Внимание +35",
+  "description": "Эта громадина выглядит как возвышающийся гуманоид с пятьюдесятью головами и в два раза большим количеством рук, в каждой из которых держит разнообразное оружие.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Titan/Hekatonkheires/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 20th; concentration +27)<p class=\"stat-block-2\">Constant-<i>air walk, spell turning</i>, <i>true seeing</i></p><p class=\"stat-block-2\">At will-<i>bestow curse</i> (DC 21), <i>break enchantment</i>, <i>chain lightning</i> (DC 23), <i>greater dispel magic</i>, <i>find the path</i>, <i>sending</i></p><p class=\"stat-block-2\">3/day-<i>greater scrying</i> (DC 24), <i>heal</i>, <i>mass suggestion</i> (DC 23)</p><p class=\"stat-block-2\">1/day-<i>dominate monster</i> (DC 26), <i>greater spell immunity</i>, <i>imprisonment</i> (DC 26), <i>storm of vengeance</i> (DC 26)</p>"
+          "body": "гекатонхейры пересекают планы, физически преодолевая планарные границы и разрушительно врезаясь в сам целевой план. Один раз в год в качестве действия полного хода гекатонхейры могут как часть прыжка совершить <i>планарный переход</i> (аналогично одноименному заклинанию). В такое путешествие он может взять только своё снаряжение. Когда гекатонхейры достигают плана назначения, они падают с неба на землю, создавая разрушительный взрыв из грома и огня. Любое существо в пределах 300 футов от точки приземления гекатонхейров (включая самого титана) получает 20d6 дробящего урона и 20d6 урона звуком (испытание Реакции со СЛ 38 уменьшает урон вдвое). СЛ испытания основана на Выносливости.",
+          "name": "Планарный прыжок (Planar Leap) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Titan/Hekatonkheires/Special Abilities/Hands of War",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "любое оружие в руках гекатонхейров получает бонус усиления +3. Атаки гекатонхейров считаются эпическими и злыми в целях преодоления снижения урона. Кроме того, большое количество оружия позволяет гекатонхейрам эффективно блокировать атаки, давая ему +8 (броня) к КБ.",
+          "name": "Руки войны (Hands of War) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Titan/Hekatonkheires/Special Abilities/Hundred-Handed Whirlwind",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "гекатонхейры вооружены несколькими дюжинами видов оружия различных типов в сотне рук, но когда они атакуют в ближнем бою, вам не нужно проводить каждый удар как отдельную атаку. Вместо этого, когда титан атакует оружием, он проходит проверку попадания как обычно (либо одна атака в качестве основного действия, либо четыре в качестве действия полного хода) и бьёт по каждому существу в пределах досягаемости, если проверка попадания превышает КБ существа. Если результат проверки попадания оказывается критическим ударом, то критический удар применяется только к одному существу по выбору гекатонхейров. Гекатонхейры могут выбрать, нанести ли дробящий, колющий или режущий тип урона в качестве свободного действия для каждого отдельного удара.",
+          "name": "Сторукий вихрь (Hundred-Handed Whirlwind) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Titan/Hekatonkheires/Special Abilities/Planar Leap",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве основного действия гекатонхейры могут отказаться от любых атак оружием, чтобы совершить одиночный удар по любому существу, находящемуся в зоне досягаемости. Если он попадает, цель получает урон и должна пройти испытание Стойкости со СЛ 41 и при провале окажется в шоке на 1d6 раундов. СЛ испытания основана на Силе.",
+          "name": "Шокирующий крушащий удар (Stunning Slam) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Titan/Hekatonkheires/Special Abilities/Stunning Slam",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Cleave, Combat Expertise, Critical Focus, Great Cleave, Greater Vital Strike, Improved Bull Rush, Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Vital Strike", 
-    "senses": "all-around vision, darkvision 120 ft., true seeing; Perception +35", 
-    "description": "This behemoth looks like a towering humanoid with fifty heads and twice as many hands, each wielding a different weapon.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Titan/Hekatonkheires/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Any weapon a hekatonkheires wields gains a +3 enhancement bonus while the titan holds it. A hekatonkheires's attacks are treated as epic and evil for the purposes of overcoming damage reduction. In addition, a hekatonkheires's multitude of arms allows it to effectively block attacks, granting it a +8 armor bonus to its AC.", 
-                    "name": "Hands of War", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Titan/Hekatonkheires/Special Abilities/Hands of War", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A hekatonkheires carries several dozen weapons of various types in its hundred hands, but when it attacks in melee, you don't have to resolve each of these as a separate attack. Instead, when the titan attacks with its weapons, it rolls its attacks normally (either one attack for a standard action, or four as a full-round action) and hits every creature in its reach each time an attack roll exceeds that creature's AC. If any such attack roll results in a possible critical hit, the critical is applied to one creature of the hekatonkheires's choosing. The hekatonkheires can choose to deal bludgeoning, piercing, or slashing damage as a free action on each separate hit.", 
-                    "name": "Hundred-Handed Whirlwind", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Titan/Hekatonkheires/Special Abilities/Hundred-Handed Whirlwind", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A hekatonkheires traverses the planes by physically smashing through planar boundaries and crashing devastatingly into the target plane itself. Once per year as a full-round action, a hekatonkheires can, as part of a jump, plane shift to any other plane (as per the spell of the same name). It can only bring itself and its gear when it travels in this manner. When the hekatonkheires reaches its destination plane, it falls from the sky and crashes to the ground, creating a devastating explosion of thunder and fire. Any creature within 300 feet of the point where the hekatonkheires lands (including the titan itself) takes 20d6 points of bludgeoning damage and 20d6 points of sonic damage (Reflex DC 38 for half). The save DC is Constitution-based.", 
-                    "name": "Planar Leap", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Titan/Hekatonkheires/Special Abilities/Planar Leap", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a standard action, a hekatonkheires may forgo any weapon attacks to make a single slam attack against any creature in reach. If it hits, the target takes damage and must succeed at a DC 41 Fortitude save to avoid being stunned for 1d6 rounds. The save DC is Strength-based.", 
-                    "name": "Stunning Slam", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Titan/Hekatonkheires/Special Abilities/Stunning Slam", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Horrifying abominations shunned by the gods immediately upon their creation, the hekatonkheires are perhaps the most powerful and devastating race of titans in existence. When the titans&mdash;envious of the gods' divine strength&mdash;rebelled against the deities, the hekatonkheires were among the first to pick up arms, weary of the scorn their own creators felt for them. The betrayal of the Elysian titans led to the hekatonkheires' swift capture by the gods, who found the hekatonkheires' power to be so immense that they were not banished to the Abyss with their Thanatotic brethren. Instead, the gods cast the hekatonkheires into the furthest reaches of the multiverse they could find. There, the hekatonkheires drifted in expanses of nothingness for unknown eons, and the madness wrought upon them by isolation destroyed their memories. Yet from their madness these shattered monstrosities spawned progeny to replace them in their pursuit to destroy, and some of these monstrous offspring discovered ways to break through planar boundaries and wander the multiverse freely.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The gods initially created only three hekatonkheires, seeking to make the ultimate warriors in order to guard the gates to the Abyss. These three ancient titans still drift in the unknown expanses between planes&mdash;the hekatonkheires that now walk the worlds are their lesser spawn. But these so-called &ldquo;lesser&rdquo; titans remain almost unimaginably powerful themselves. They have no knowledge of why their forgotten ancestors were originally banished, and so they wander in search of answers, all the while destroying entire worlds. They are warped engines of mayhem, their existence based wholly on the devastation of life and anything that might remind them of their age-old war against the gods, having inherited only the haunting ghosts of such memories from their ancestors.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Those hekatonkheires who have emerged back into the multiverse have done so in different realms, and to date, no record of any two of these spawn meeting one another exists. It is fortunate that only one hekatonkheires is encountered on a world at any given time, as even scholars cannot fathom the power that would arise out of two or more of the titans' collective strength. They traverse the planes alone, caring not for allies of any sort until they can remember what their purpose was when they were born eons ago.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though hekatonkheires are as intelligent as the rest of their titan relatives, they wander with such destructive and seemingly mindless intentions that they spare no time in communicating with other creatures, especially those that would beg for mercy. The hekatonkheires were created to destroy, and so that is all they desire to do; the crushing blows of their fists and the goring slashes of their weapons speak for themselves. They serve no master, and halt their otherwise endless rampage only if called by their true names, which few&mdash;if any&mdash;mortals know. Those that do know these names speak them only in whispers, for their mere utterance seems to carry with it immeasurable power.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A hekatonkheires can only be called via mighty spells such as <i>gate</i> if a conjurer knows the plane the titan is currently on, and only if the conjurer knows the true name of the hekatonkheires it is seeking to call. Only the mad or depraved would dare such a feat, however, as the might of one of these unique goliaths is so massive that the being cannot be controlled, and even if it is banished back to the realm from whence it came, it is never long before the hekatonkheires sets its sights on the world it visited so briefly, if only to sate its lust for destroying it.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Each hekatonkheires has 50 heads and 100 arms so that one is never caught off guard. The stones that it hurls with its 100 hands are as big as boulders, and those who have seen a hekatonkheires hurl such rocks and lived to tell the tale have said that it is as though an entire mountain is falling from the sky. In addition to their unworldly strength, hekatonkheires are known for their awesome control over the powers of lightning and thunder, and an individual hekatonkheires's arrival is often prefaced by an abrupt and tumultuous storm in the area. Like all titans, hekatonkheires are immortal, and do not die unless they are slain.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A hekatonkheires is 50 feet tall and weighs 25 tons.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "516 (24d10+384); regeneration 10 (epic)", 
-    "reach": "30 ft.", 
-    "wisdom": "19", 
-    "defensive_abilities": "spell turning", 
-    "creature_type": "Outsider", 
-    "special_qualities": "hands of war, planar leap", 
-    "dr": "20/epic and lawful", 
-    "ranged": "rock +22/+17/+12/+7 (8d8+31/18-20)", 
-    "name": "Titan, Hekatonkheires", 
-    "base_attack": "+24", 
-    "skills": "Acrobatics +29 (+41 when jumping), Bluff +34, Climb +46, Craft (any) +33, Diplomacy +31, Escape Artist +29, Intimidate +34, Knowledge (history) +30, Knowledge (planes) +33, Perception +35, Sense Motive +35, Survival +28", 
-    "reflex": "+12", 
-    "cmd": "63 (65 vs. bull rush)", 
-    "cmb": "+51 (+53 bull rush)", 
-    "will": "+18", 
-    "url": "pfsrd://Bestiary 3/Monsters/Titan/Hekatonkheires", 
-    "sr": "35", 
-    "organization": "solitary", 
-    "creature_subtype": "chaotic, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Гекатонхейры — ужасающие мерзости, которых боги покинули сразу после их создания, — пожалуй, самый могущественный и разрушительный вид титанов из существующих. Когда титаны, завидуя божественной силе богов, восстали против божеств, гекатонхейры одними из первых взяли в руки оружие, устав от презрения, которое испытывали к ним их собственные создатели. Предательство Елисейских титанов привело к быстрому захвату гекатонхейров богами, которые сочли их силу настолько огромной, что не были изгнаны в Бездну вместе со своими Танатотическими собратьями. Вместо этого боги забросили гекатонхейров в самые дальние уголки мультивселенной, которые только смогли найти. Там гекатонхейры дрейфовали в просторах небытия в течение неведомых эпох, и безумие, вызванное изоляцией, уничтожило их воспоминания. Тем не менее, из-за своего безумия эти ущербные чудовища породили потомство, которое заменило их в стремлении к разрушению, и некоторые из этих чудовищных отпрысков нашли способы прорваться через планарные границы и свободно странствовать по мультивселенной.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Изначально боги создали только трёх гекатонхейров, стремясь создать лучших воинов, которые могли бы охранять врата в Бездну. Эти три древних титана всё ещё дрейфуют в неизведанных пространствах между планами — гекатонхейры, которые сейчас бродят по мирам, являются их порождениями. Но эти так называемые «низшие» титаны сами по себе остаются почти невообразимо могущественными. Они понятия не имеют, почему их забытые предки были первоначально изгнаны, и поэтому бродят в поисках ответов, при этом уничтожая целые миры. Они — извращённые машины хаоса, их существование полностью основано на опустошении жизни и всего, что может напомнить им об их многовековой войне против богов, поскольку они унаследовали от предков лишь призрачные отголоски таких воспоминаний.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Те гекатонхейры, которые вернулись в мультивселенную, сделали это в разных мирах, и на сегодняшний день не существует никаких записей о встрече любых двух из этих отродий друг с другом. К счастью, в мире в любой момент времени встречается только один гекатонхейры, поскольку даже учёные не могут представить мощь, которая могла бы возникнуть из коллективной силы двух или более титанов. Они путешествуют по планам в одиночку, не заботясь ни о каких союзниках, пока не вспомнят, какова была их цель, когда они родились эоны назад.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя гекатонхейры так же умны, как и остальные их родственники-титаны, они странствуют с такими разрушительными и, казалось бы, бессмысленными намерениями, что не тратят времени на общение с другими существами, особенно с теми, которые молят о пощаде. Гекатонхейры были созданы, чтобы разрушать, и это всё, что они желают делать; сокрушительные удары их кулаков и оружия говорят сами за себя. У них нет хозяина и они прекращают своё бесконечное буйство только в том случае, если их назовут настоящими именами, которые знают немногие смертные (если вообще есть такие). Те, кто знает эти имена, произносят их только шёпотом, поскольку кажется, что простое их произнесение несёт в себе неизмеримую силу.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Гекатонхейров можно призвать с помощью могущественных заклинаний, таких как <i>врата</i>, только если вызывающий знает, на каком плане в данный момент находится титан, и только если знает истинное имя гекатонхейров, которых пытается призвать. Однако только сумасшедший или отъявленный злодей осмелится на такой подвиг, поскольку мощь одного из этих уникальных голиафов настолько огромна, что существо невозможно контролировать, и даже если его изгонят обратно в царство, откуда они пришли, очень скоро гекатонхейры нацелятся на мир, который посетили так ненадолго, хотя бы для того, чтобы утолить свою жажду уничтожения.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>У каждых гекатонхейров по 50 голов и 100 рук, так что их никогда нельзя застать врасплох. Камни, которые они швыряют своими 100 руками, размером с валуны, и те, кто видел, как гекатонхейры швыряли такие камни, и дожили до того, чтобы рассказать эту историю, говорили, что это похоже на то, как будто с неба падает целая гора. Помимо своей неземной силы, гекатонхейры известны удивительным контролем над силами грома и молнии, и прибытие отдельных гекатонхейров часто предшествует внезапный, буйный шторм в этом районе. Как и все титаны, гекатонхейры бессмертны и не умирают, пока их не убьют.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Высота гекатонхейров 50 футов, а вес — 25 тонн.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "516 (24d10+384); регенерация 10 (эпическое",
+  "reach": "30 футов",
+  "wisdom": "19",
+  "defensive_abilities": "<i>отражение заклинаний</i>",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "планарный прыжок, руки войны",
+  "dr": "20/эпическое и принципиальное",
+  "ranged": "камень +22/+17/+12/+7 (8d8+31/18–20)",
+  "name": "Гекатонхейры",
+  "base_attack": "+24",
+  "skills": "Акробатика +29 (+41 при прыжках), Блеф +34, Внимание +35, Выживание +28, Дипломатия +31, Запугивание +34, Знание (история) +30, Знание (планы) +33, Изворотливость +29, Лазание +46, Проницательность +35, Ремесло (любое) +33",
+  "reflex": "+12",
+  "cmd": "63 (65 против тарана)",
+  "cmb": "+51 (+53 при таране)",
+  "will": "+18",
+  "url": "pfsrd://Bestiary 3/Monsters/Titan/Hekatonkheires",
+  "sr": "35",
+  "organization": "одиночка",
+  "creature_subtype": "хаотичный, злой, экстрапланарный"
 }

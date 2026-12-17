@@ -1,67 +1,67 @@
 {
-    "dexterity": "17", 
-    "ac": "17, touch 17, flat-footed 14 (+3 Dex, +4 size)", 
-    "special_attacks": "sneak attack +1d6", 
-    "intelligence": "11", 
-    "melee": "rapier +8 (1d2-2/18-20)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "20 ft., fly 50 ft. (good)", 
-    "alignment": "CN", 
-    "size": "Diminutive", 
-    "languages": "Common, Sylvan; speak with animals", 
-    "strength": "6", 
-    "constitution": "13", 
-    "space": "1 ft.", 
-    "treasure": "standard (rapier, other treasure)", 
-    "init": "+7", 
-    "environment": "any temperate", 
-    "source": "Bestiary 3", 
-    "charisma": "18", 
-    "fortitude": "+1", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 6th; concentration +10)<p class=\"stat-block-2\">Constant-<i>speak with animals</i></p><p class=\"stat-block-2\">At will-<i>dancing lights</i>, <i>reduce person</i> (DC 15)</p><p class=\"stat-block-2\">3/day-<i>invisibility</i> (self only)</p><p class=\"stat-block-2\">1/day-<i>shrink item</i></p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Improved InitiativeB, Weapon Finesse", 
-    "senses": "low-light vision; Perception +7", 
-    "description": "This miniscule, green-skinned humanoid wields a needle-thin rapier. A pair of dragonfly wings holds the wee creature aloft.", 
-    "sections": [
-        {
-            "body": "<p>Atomies perceive themselves as larger than they actually are. Like pups standing up to a full-grown cur, atomies never back down from aggression, and take tremendous pride in defeating and humiliating foes larger than themselves. Atomies find great pleasure in shoring up the odds in a fight against larger foes. They make use of their <i>reduce person</i> spell-like ability as an offensive measure, hoping to shock and humiliate humanoid opponents, giving them a chance to make a killing jab. Atomies employ their <i>invisibility</i> spell-like ability to get in close and make sneak attacks before darting back out of reach.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>In lands thick with fey, atomies often serve as border sentries or bodyguards to nymphs, dryads, or other more powerful fey creatures. While atomies prove only passable in their ability to defend such creatures, other fey accept their fealty out of respect and perhaps with a bit of mirth as well. Atomies enjoy their time as honor guards, but often grow bored and leave their posts in search of adventure.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>These nimble creatures adore swordplay and practice with their blades endlessly. Atomies often travel their lands seeking adventure tinged with mischief. Sensitive to bullying and oppression, atomies revel in turning the tables on a cruel mayor or tormenting dishonorable mercenary bands. Atomies, enamored with tales of epic duels and the defeat of great evils, sometimes follow adventuring parties and eavesdrop on their nightly tales by the campfire. If a warrior in the group tends to boast of his swordplay, an atomie rarely resists the urge to humble him by sabotaging his equipment or invisibly reducing him and challenging him to a duel.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Atomies get along well with grigs, and it is not uncommon to see the two types of creatures banding together for defense or companionship. Some sages claim the two creatures share a past link, pointing out their similar insectile wings. Anyone questioning an atomie or grig about this theory is greeted with bouts of shrill tiny laughter. An atomie stands just under a foot tall and weighs 2 pounds. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "9 (2d6+2)", 
-    "reach": "0 ft.", 
-    "wisdom": "14", 
-    "creature_type": "Fey", 
-    "dr": "2/cold iron", 
-    "name": "Atomie", 
-    "base_attack": "+1", 
-    "skills": "Acrobatics +8 (+4 when jumping), Bluff +9, Escape Artist +7, Fly +18, Perception +7, Sense Motive +6, Stealth +20", 
-    "reflex": "+6", 
-    "cmd": "8", 
-    "cmb": "+0", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary 3/Monsters/Atomie", 
-    "organization": "solitary, pair, gang (3-6), or band (7-14)"
+  "dexterity": "17",
+  "ac": "13, касание 13, врасплох 10 (+3 Лвк)",
+  "special_attacks": "атака исподтишка +1d6",
+  "intelligence": "11",
+  "melee": "рапира +8 (1d2-2/18-20)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "20 футов, полет 50 футов (хорошая маневренность)",
+  "alignment": "ХН",
+  "size": "Миниатюрный",
+  "languages": "всеобщий, сильван; разговор с животными",
+  "strength": "6",
+  "constitution": "13",
+  "space": "1 фут",
+  "treasure": "обычные (рапира, другие сокровища)",
+  "init": "+7",
+  "environment": "любая с умеренным климатом",
+  "source": "Bestiary 3",
+  "charisma": "18",
+  "fortitude": "+1",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 6; концентрация +10):</b></p>\n<ul>\n    <li>Постоянные - разговор с животными.</li>\n    <li>Неограниченно - пляшущие огоньки, уменьшение гуманоида (СЛ 15).</li>\n    <li>3/день - невидимость (только себя).</li>\n    <li>1/день - уменьшение предмета.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Улучшенная инициатива<sup>Д</sup> , Фехтование",
+  "senses": "сумеречное зрение; Внимание +7",
+  "description": "Этот крохотный зеленокожий гуманоид владеет тонкой, как игла, рапирой. Пара крыльев стрекозы удерживает крошечное существо в воздухе.",
+  "sections": [
+    {
+      "body": "<p>Атоми воспринимают себя больше, чем они есть на самом деле. Подобно щенкам, противостоящим взрослой собаке, атоми никогда не отступают от агрессии и испытывают огромную гордость, побеждая и унижая врагов, более крупных, чем они сами. Атоми с огромным удовольствием увеличивают шансы в борьбе с более крупными противниками. Они используют псевдозаклинание уменьшение гуманоида в качестве наступательной меры, надеясь шокировать и унизить гуманоидных противников, дав им шанс нанести смертельный удар. Атоми используют псевдозаклинание невидимость, чтобы приблизиться и совершить атаку исподтишка, прежде чем уйти обратно за пределы досягаемости.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>В землях, кишащих феями, атоми часто служат пограничниками или телохранителями нимф, дриад или других более могущественных фей. В то время как атоми проявляют лишь сносную способность защищать таких существ, другие феи принимают их верность из уважения и, возможно, тоже с легким весельем. Атоми любят проводить время в качестве почётного караула, но часто им становится скучно и они покидают свои посты в поисках приключений.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Эти проворные существа обожают фехтование и бесконечно тренируются с клинками. Атоми часто путешествуют по своим землям в поисках приключений, скрашивая будни озорством. Чувствительные к издевательствам и притеснениям, атоми упиваются тем, что обращают внимание на жестокого мэра или терзают бесчестные банды наёмников. Атоми, очарованные рассказами об эпических дуэлях и победе над великим злом, иногда следуют за отрядами приключенцев и подслушивают их ночные сказки у костра. Если воин в группе имеет тенденцию хвастаться мастерством в боях на мечах, атоми редко сопротивляется желанию унизить его, саботируя его снаряжение или невидимо уменьшая его и вызывая на дуэль.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Атоми хорошо ладят с григами, и нередко можно увидеть, как два типа существ объединяются для защиты или товарищества. Некоторые мудрецы утверждают, что эти два существа связаны прошлой связью, указывая на их похожие насекомые крылья. Любого, кто расспрашивает атоми об этой теории, встречают приступами пронзительного крошечного смеха. Атоми ростом чуть меньше фута и весит 2 фунта.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "9 (2d6+2)",
+  "reach": "0 футов",
+  "wisdom": "14",
+  "creature_type": "Фея",
+  "dr": "2/холодное железо",
+  "name": "Атоми",
+  "base_attack": "+1",
+  "skills": "Акробатика +8 (+4 при прыжках), Блеф +9, Изворотливость +7, Полет +18, Внимание +7, Проницательность +6, Скрытность +20",
+  "reflex": "+6",
+  "cmd": "8",
+  "cmb": "+0",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 3/Monsters/Atomie",
+  "organization": "одиночка, пара, группа (3-6) или отряд (7-14)"
 }

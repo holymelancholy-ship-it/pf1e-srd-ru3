@@ -1,57 +1,57 @@
 {
-    "dexterity": "11", 
-    "ac": "37, touch 6, flat-footed 37 (+31 natural, \u20134 size)", 
-    "special_attacks": "breath weapon (120-ft. line, 20d10 fire, DC 29), channel life (10/day), channel radiation (DC 29), crush, primal fire, tail sweep", 
-    "intelligence": "23", 
-    "melee": "bite +34 (4d6+19), 2 claws +34 (2d8+13), 2 wings +32 (2d6+6), tail slap +32 (2d8+19)", 
-    "cr": "18", 
-    "xp": "153,600", 
-    "speed": "50 ft., fly 250 ft. (clumsy)", 
-    "alignment": "LN", 
-    "size": "Gargantuan", 
-    "strength": "36", 
-    "constitution": "24", 
-    "space": "20 ft.", 
-    "init": "+4", 
-    "languages": "Auran, Celestial, Common, Draconic, Elven, Gnome, Ignan, Sylvan, Terran", 
-    "source": "Bestiary 4", 
-    "charisma": "25", 
-    "immune": "fire, paralysis, sleep", 
-    "fortitude": "+21", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 25th; concentration +32)<p class=\"stat-block-2\">At will-<i>animate plants</i>, <i>blight</i>, <i>cup of dust</i>,<i> detect magic</i>, <i>major creation,</i> <i>searing light</i></p>"
-        }, 
-        {
-            "sorcerer spells known": "(CL 15th; concentration +22)<p class=\"stat-block-2\">7th (5/day)-<i>control weather</i>, <i>plane shift</i> (DC 24)</p><p class=\"stat-block-2\">6th (7/day)-<i>chain lightning</i> (DC 23), <i>greater dispel magic</i>, <i>mislead</i></p><p class=\"stat-block-2\">5th (7/day)-<i>break enchantment</i>,<i> dismissal</i> (DC 22), <i>dominate person</i> (DC 23), <i>wall of force</i></p><p class=\"stat-block-2\">4th (7/day)-<i>charm monster</i> (DC 22), <i>dimension door</i>, <i>fear </i>(DC 21), <i>greater invisibility</i></p><p class=\"stat-block-2\">3rd (8/day)-<i>dispel magic</i>, <i>lightning bolt</i> (DC 20), <i>protection from energy</i>, <i>tongues</i></p><p class=\"stat-block-2\">2nd (8/day)-<i>continual flame</i>, <i>invisibility</i>, <i>resist energy</i>,<i> scorching ray</i>, <i>see invisibility</i></p><p class=\"stat-block-2\">1st (8/day)-<i>charm person</i> (DC 19), <i>color spray</i> (DC 18), <i>mage armor</i>, <i>magic missile</i>, <i>shield</i></p><p class=\"stat-block-2\">0 (at will)-<i>detect poison</i>, <i>mage hand</i>, <i>read magic</i>, 6 more</p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Improved Initiative, Iron Will, Lightning Reflexes, Maximize Spell, Multiattack, Power Attack, Quick Channel, Quicken Spell, Selective Channeling, Silent Spell, Skill Focus (Perception), Spell Focus (enchantment), Toughness", 
-    "senses": "dragon senses, see in darkness; Perception +39", 
-    "sections": [
-        {
-            "body": "<p>Arrogant and proud, solar dragons see themselves as the originators of light and life in the vastness of space. They treat all living creatures as their own creations.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }
-    ], 
-    "hp": "362 (25d12+200)", 
-    "weaknesses": "vulnerable to cold", 
-    "reach": "15 ft. (20 ft. with bite)", 
-    "wisdom": "20", 
-    "creature_type": "Dragon", 
-    "special_qualities": "no breath, starflight", 
-    "dr": "15/magic", 
-    "name": "Dragon, Outer, Solar, Ancient", 
-    "base_attack": "+25", 
-    "skills": "Diplomacy +35, Fly +14, Heal +31, Knowledge (arcana, geography, history, local, nature, planes, religion) +34, Linguistics +11, Perception +39, Sense Motive +33", 
-    "reflex": "+16", 
-    "cmd": "52 (56 vs. trip)", 
-    "cmb": "+42", 
-    "will": "+21", 
-    "url": "pfsrd://Bestiary 4/Monsters/Dragon/Outer/Solar/Ancient", 
-    "aura": "alien presence (300 ft., DC 29)", 
-    "sr": "29", 
-    "creature_subtype": "fire"
+  "dexterity": "11",
+  "ac": "37, касание 6, врасплох 36 (+31 естественная броня, –4 размер)",
+  "special_attacks": "губительное дыхание (120-футовая линия, 20d10 урона огнём, СЛ 29), проведение жизни (10/день), радиационное излучения (СЛ 29), раздавливание, первородный огонь, подсечка хвостом",
+  "intelligence": "23",
+  "melee": "укус +34 (4d6+19), 2 удара когтями +34 (2d8+13), 2 удара крыльями +32 (2d6+6), удар хвостом +32 (2d8+19)",
+  "cr": "18",
+  "xp": "153600",
+  "speed": "50 футов, полёт 250 футов (неуклюжая манёвренность)",
+  "alignment": "ПН",
+  "size": "Гигантский (длинный)",
+  "strength": "36",
+  "constitution": "24",
+  "space": "20 футов",
+  "init": "+4",
+  "languages": "ауран, небесный, всеобщий, драконий, эльфийский, гномий, игнан, сильван, терран",
+  "source": "Bestiary 4",
+  "charisma": "25",
+  "immune": "огонь, паралич, сон",
+  "fortitude": "+21",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\">Псевдозаклинания (УЗ 25; концентрация +32)<br>Неограниченно — оживить растения, увядание, чаша пыли<sup>APG</sup>, обнаружение магии, созидание, великое, палящий свет</p>"
+    },
+    {
+      "sorcerer spells known": "<p class=\"indent\">Известные заклинания чародея (УЗ 15; концентрация +22)<br>7 круг (5/день) — управление погодой, планарный переход (СЛ 24)<br>6 круг (7/день) — цепь молний (СЛ 23), рассеивание магии, высшее, обманка<br>5 круг (7/день) — разрушение чар, возвращение (СЛ 22), подчинение гуманоида (СЛ 23), силовая стена<br>4 круг (7/день) — приворот (чудовище) (СЛ 22), дверь в пространстве, ужас (СЛ 21), невидимость, высшая<br>3 круг (8/день) — рассеивание магии, удар молнии (СЛ 20), защита от стихии, полиглот<br>2 круг (8/день) — вечный свет, невидимость, устойчивость к стихии, опаляющий луч, увидеть невидимое<br>1 круг (8/день) — приворот (гуманоид) (СЛ 19), цветные брызги (СЛ 18), магический доспех, волшебная стрела, щит<br>0 круг (неограниченно) — обнаружение ядов, магическая рука, чтение магических текстов, 6 других</p>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Улучшенная инициатива, Стальная воля, Молниеносная реакция, Максимизированное заклинание, Мультиатака, Сокрушительный удар, Быстрая Божественная Сила<sup>UM</sup>, Быстрое заклинание, Избирательная божественная сила, Безмолвное заклинание, Эксперт (Внимание), Любимая школа магии (очарование), Живучесть",
+  "senses": "драконье чутьё, темновидение; Внимание +39",
+  "sections": [
+    {
+      "body": "<p>Высокомерные и гордые солнечные драконы считают себя создателями света и жизни на просторах космоса. Они относятся ко всем живым существам как к своим собственным творениям.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "362 (25d12+200)",
+  "weaknesses": "vulnerable to cold",
+  "reach": "15 футов (20 футов при атаке укус)",
+  "wisdom": "20",
+  "creature_type": "Дракон",
+  "special_qualities": "не дышит, звёздный полёт",
+  "dr": "15/магия",
+  "name": "Древний солнечный дракон",
+  "base_attack": "+25",
+  "skills": "Дипломатия +35, Полет +14, Лечение +31, Знание (магия) +34, Знание (география) +34, Знание (история) +34, Знание (краеведение) +34, Знание (природа) +34, Знание (планы) +34, Знание (религия) +34, Языкознание +11, Внимание +39, Проницательность +33",
+  "reflex": "+16",
+  "cmd": "52 (56 против сбивание с ног)",
+  "cmb": "+42",
+  "will": "+21",
+  "url": "pfsrd://Bestiary 4/Monsters/Dragon/Outer/Solar/Ancient",
+  "aura": "инопланетное присутствие (300 футов, СЛ 29)",
+  "sr": "29",
+  "creature_subtype": "огненный"
 }

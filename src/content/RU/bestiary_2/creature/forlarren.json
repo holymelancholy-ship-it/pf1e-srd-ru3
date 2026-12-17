@@ -1,94 +1,94 @@
 {
-    "dexterity": "15", 
-    "ac": "15, touch 12, flat-footed 13 (+2 Dex, +3 natural)", 
-    "intelligence": "4", 
-    "melee": "2 claws +4 (1d6+1)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "30 ft.", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Common, Sylvan", 
-    "strength": "12", 
-    "constitution": "12", 
-    "treasure": "standard", 
-    "init": "+2", 
-    "environment": "temperate plains or forests", 
-    "source": "Bestiary 2", 
-    "charisma": "9", 
-    "fortitude": "+2", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "15, касание 12, врасплох 13 (+2 Лвк, +3 естественная)",
+  "intelligence": "4",
+  "melee": "2 удара когтями +4 (1d6+1)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "30 футов",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "всеобщий, сильван",
+  "strength": "12",
+  "constitution": "12",
+  "treasure": "обычные",
+  "init": "+2",
+  "environment": "умеренные равнины или леса",
+  "source": "Bestiary 2",
+  "charisma": "9",
+  "fortitude": "+2",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 4; Концентрация +3):</b></p>\n<ul>\n   <li>3/день - раскаленный металл (СЛ 11).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Эксперт (Внимание), Фехтование",
+  "senses": "сумеречное зрение; Внимание +11",
+  "description": "Это гуманоидное существо с лысыми козлиными ногами, абсолютно безволосым телом и рогатой головой со зловещим выражением лица.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Forlarren/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 4th; concentration +3)<p class=\"stat-block-2\">3/day-<i>heat metal</i> (DC 11)</p>"
+          "body": "Всякий раз, когда форларрен убивает живое существо, он должен делать проверку Воли со СЛ 15, чтобы не быть перегруженным раскаянием. Если ему не удается пройти проверку, форларрена тошнит 1d6 раундов. Это эффект, влияющий на разум.",
+          "name": "Раскаяние (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Forlarren/Special Abilities/Remorse",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Skill Focus (Perception), Weapon Finesse", 
-    "senses": "low-light vision; Perception +11", 
-    "description": "This humanoid creature has the legs of a bald goat, a completely hairless body, and a horned head with a sinister expression.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Forlarren/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Whenever a forlarren kills a living creature, it must make a DC 15 Will save to avoid becoming overwhelmed with remorse. If it fails this save, the forlarren becomes nauseated for 1d6 rounds. This is a mind-affecting effect.", 
-                    "name": "Remorse", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Forlarren/Special Abilities/Remorse", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>A nymph's charm and beauty are such that she can seduce nearly any creature that she sets her attentions on&mdash;and often, unfortunately, creatures she would rather not consort with. When a nymph catches the attention of a fiend and the fiend takes advantage of the creature, the resulting offspring is not always a half-fiend. Roughly one in 20 such incidents results instead in a strange creature known as a forlarren&mdash;a unique creature that possesses its own unusual abilities and qualities.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Few nymphs survive the ordeal of giving birth to a forlarren&mdash;those who do might attempt to raise their children in loving environments, but the evil that lurks in a forlarren's soul is powerful. In most cases where a nymph attempts to raise a forlarren child, it's only a matter of time before the forlarren grows resentful and its evil nature compels it to murder its mother.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Most forlarrens are female, and few are capable of conceiving children of their own. A forlarren grows to adulthood with astonishing speed, reaching full growth in only a year&mdash;even those who come into the world as orphans are capable of defending themselves and seeking out food. Yet despite the rapidity with which they reach maturity, few forlarrens survive to adulthood. Cast out from both sylvan and fiendish society, the typical forlarren is a lonely creature, cursed by its own existence. It detests itself and everything it sees, and soon becomes consumed by hatred of life itself. The forlarren vents its rage on good and evil alike, lashing out at anything that approaches it.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The forlarren attacks with its clawed hands, typically focusing on a single opponent at a time and attacking until it or its opponent is slain. Yet curiously, when a forlarren succeeds in killing an opponent, the kindly traits of its fey mother sometimes surface, and it shows profound remorse for its cruelty. With such a pendulum of erratic behavior, it is no wonder that forlarrens are all but incapable of forming lasting friendships&mdash;even with others of their own kind.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The majority of forlarrens inherit little in the way of the magical abilities possessed by their fey mothers, but they do gain a small measure of the powers of their fiendish fathers. In most cases, this manifests as the ability to use <i>heat metal</i> three times per day, but some forlarren instead gain a different spell-like ability chosen from the following list: <i>chill metal</i>, <i>flame blade</i>, <i>flaming sphere</i>, <i>gust of wind</i>, <i>summon swarm</i>, or <i>warp wood</i>.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A forlarren stands 6 feet tall and weighs about 160 pounds. In theory, these creatures can live for hundreds of years, but most perish through violence before they turn 10.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "18 (4d6+4)", 
-    "weaknesses": "remorse", 
-    "wisdom": "13", 
-    "creature_type": "Fey", 
-    "dr": "5/cold iron", 
-    "name": "Forlarren", 
-    "base_attack": "+2", 
-    "skills": "Acrobatics +9, Perception +11, Stealth +9", 
-    "reflex": "+6", 
-    "cmd": "15", 
-    "cmb": "+3", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary 2/Monsters/Forlarren", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Очарование и красота нимфы таковы, что она может соблазнить практически любое существо, на которое она обращает свое внимание - и часто это несчастные существа, с которыми она не хотела бы общаться. Когда нимфа привлекает внимание бестии, и бестия добивается ее любым способом, получающееся потомство не всегда является полубестиями. Примерно один из 20 таких отпрысков - странное существо, известное как форларрен - уникальное существо, обладающее необычными способностями и качествами.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Немногие нимфы переживают испытание рождения форларрена, но те, кто всё же выживает, часто пытаются вырастить своих детей в любящей среде, но зло, скрывающееся в душе форларрена, сильно. В большинстве случаев, когда нимфа пытается вырастить такого ребенка, только вопрос времени, прежде чем форларрен станет злым, и его злая природа заставит его убить свою мать.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Большинство форларренов - женщины, и лишь немногие способны зачать детей самостоятельно. Форларрен с удивительной быстротой вырастает во взрослую особь, достигая полного роста всего за год - даже те, кто приходит в мир как сироты, способны защитить себя и искать пищу. Несмотря на скорость, с которой они достигают зрелости, немногие форларрены доживают до зрелого возраста. Изгнанный из сильванского общества и общества бестий, типичный форларен - одинокое существо, проклятое собственным существованием. Он ненавидит себя и все, что видит, и вскоре становится поглощенным ненавистью самой жизни. Форларрен набрасывается и ненавидит все, что к нему приближается.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Форларрен атакует когтистыми руками, обычно сосредотачиваясь на одном противнике одновременно и атакует, пока он или его противник не будет убит. Тем не менее, что любопытно, когда форларрену удается убить противника, достоинства его фей-матери иногда всплывают, и он демонстрирует глубокое раскаяние за его жестокость. С таким маятником неустойчивого поведения неудивительно, что форларрены почти неспособны установить длительные дружеские отношения - даже с другими в своем роде.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Большинство форларренов мало наследуют магические способности, но они действительно получают небольшую степень способностей своих отцов-бестий. В большинстве случаев это проявляется в способности использовать раскаленный металл три раза в день, но некоторые форларрены вместо этого получают другое псевдозаклинание, выбранное из следующего списка: ледяной металл, огненный клинок, пылающая сфера, порыв ветра, призыв стаи тварей, коробление.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Форларрен 6 футов ростом и весит около 160 фунтов. Теоретически, эти существа могут жить сотни лет, но большинство из них погибает в результате насилия до того, как им исполнится 10 лет.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "18 (4d6+4)",
+  "weaknesses": "раскаяние",
+  "wisdom": "13",
+  "creature_type": "Фея",
+  "dr": "5/холодное железо",
+  "name": "Форларрен",
+  "base_attack": "+2",
+  "skills": "Акробатика +9, Внимание +11, Скрытность +9",
+  "reflex": "+6",
+  "cmd": "15",
+  "cmb": "+3",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 2/Monsters/Forlarren",
+  "organization": "одиночка"
 }

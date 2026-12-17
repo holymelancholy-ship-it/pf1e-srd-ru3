@@ -1,80 +1,80 @@
 {
-    "dexterity": "26", 
-    "ac": "36, touch 17, flat-footed 28 (+8 Dex, +19 natural, -1 size)", 
-    "special_attacks": "burn (2d6, DC 31), hellfire", 
-    "intelligence": "24", 
-    "resist": "acid 10, cold 10", 
-    "melee": "bite +29 (2d6+12 plus burn), 2 claw +29 (1d8+12 plus burn), gore +29 (2d8+12 plus burn), 2 wings +27 (1d8+6)", 
-    "cr": "19", 
-    "xp": "204,800", 
-    "speed": "30 ft., fly 80 ft. (good)", 
-    "alignment": "LE", 
-    "size": "Large", 
-    "languages": "Celestial, Common, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "34", 
-    "constitution": "35", 
-    "space": "10 ft.", 
-    "treasure": "double", 
-    "init": "+8", 
-    "environment": "any (Hell)", 
-    "source": "Bestiary 2", 
-    "charisma": "24", 
-    "immune": "fire, poison", 
-    "fortitude": "+23", 
-    "spells": [
+  "dexterity": "26",
+  "ac": "37, касание 18, врасплох 29 (+8 Лвк, +19 естественная)",
+  "special_attacks": "поджигание (2d6, СЛ 31), огонь преисподней",
+  "intelligence": "24",
+  "resist": "кислота 10, холод 10",
+  "melee": "укус +29 (2d6+12 и поджигание), 2 удара когтями +29 (1d8+12 и поджигание), рога +29 (2d8+12 и поджигание), 2 удара крыльями +27 (1d8+6)",
+  "cr": "19",
+  "xp": "204800",
+  "speed": "30 футов, полет 80 футов (хорошая маневренность)",
+  "alignment": "ПЗ",
+  "size": "Крупный (высокий)",
+  "languages": "небесный, всеобщий, драконий, дьявольский; телепатия 100 футов",
+  "strength": "34",
+  "constitution": "35",
+  "space": "10 футов",
+  "treasure": "удвоенные",
+  "init": "+8",
+  "environment": "любая (Преисподняя)",
+  "source": "Bestiary 2",
+  "charisma": "24",
+  "immune": "огонь, яд",
+  "fortitude": "+23",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 17; концентрация +24):</b></p>\n<ul>\n    <li>Постоянные - огненный щит, истинное зрение.</li>\n    <li>Неограниченно - огненный шар (СЛ 20), высшая телепортация (только сам заклинатель и 50 фунтов предметов), устойчивый образ (СЛ 22), огненная стена.</li>\n    <li>3/день - вердикт (СЛ 24), огненная буря (СЛ 25), массовый приворот (чудовище) (СЛ 25).</li>\n    <li>1/день - призыв (9 круг, любые 2d4 дьявола с КЗ 10 или ниже с шансом 90%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бой вслепую, Критическое ослепление, Защитная стойка, Боевые рефлексы, Критическая точность, Стальная воля, Мультиатака, Сокрушительный удар, Задержание",
+  "senses": "ночное зрение 60 футов, истинное зрение; Внимание +27",
+  "description": "Пепел и угли покрывают тлеющее гуманоидное тело этого властного дьявола с крыльями дракона.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Devil/Immolation/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 17th; concentration +24)<p class=\"stat-block-2\">Constant-<i>fire shield</i>, <i>true seeing</i></p><p class=\"stat-block-2\">At will-<i>fireball</i> (DC 20), <i>greater teleport</i> (self plus 50 lbs. of objects only), <i>persistent image</i> (DC 22), <i>wall of fire</i></p><p class=\"stat-block-2\">3/day-<i>dictum</i> (DC 24), <i>firestorm</i> (DC 25), <i>mass charm monster</i> (DC 25)</p><p class=\"stat-block-2\">1/day-summon (level 9, any 2d4 devils of <span class=\"stat-block-cr\">CR 10</span> or lower, 90%)</p>"
+          "body": "Любой урон от огня, наносимый способностями и заклинаниями сжигающего дьявола, наполовину является огненным, наполовину нечестивым.",
+          "name": "Огонь Преисподней (Hellfire) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Devil/Immolation/Special Abilities/Hellfire",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Blind-Fight, Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Iron Will, Multiattack, Power Attack, Stand Still", 
-    "senses": "darkvision 60 ft., true seeing; Perception +27", 
-    "description": "Ash and embers encrust the smoldering humanoid frame of this imperious, dragon-winged devil.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Devil/Immolation/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Any fire damage caused by an immolation devil's abilities and spells is half fire damage, half unholy damage.", 
-                    "name": "Hellfire", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Devil/Immolation/Special Abilities/Hellfire", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Immolation devils are tyrant warlords and terrifying field generals among Hell's legions. While many other greater devils manipulate and corrupt subtly and from afar, puragaus surround themselves with lesser diabolical minions, lead interplanar incursions, hold infernal redoubts upon mortal worlds, or strike against any who would defy the will of Hell.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Immolation devils stand just over 10 feet tall, with wingspans nearing 20 feet, and weigh 900 pounds. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "315 (18d10+216); regeneration 5 (good weapons or good spells)", 
-    "reach": "10 ft.", 
-    "wisdom": "23", 
-    "creature_type": "Outsider", 
-    "dr": "15/good and silver", 
-    "name": "Devil, Immolation", 
-    "base_attack": "+18", 
-    "skills": "Bluff +28, Diplomacy +28, Disable Device +26, Fly +31, Intimidate +28, Knowledge (arcana, nobility) +25, Knowledge (engineering, planes) +28, Perception +27, Sense Motive +27, Spellcraft +28, Stealth +25", 
-    "reflex": "+19", 
-    "cmd": "49", 
-    "cmb": "+31", 
-    "will": "+14", 
-    "url": "pfsrd://Bestiary 2/Monsters/Devil/Immolation", 
-    "sr": "30", 
-    "organization": "solitary, pair, or council (3-6)", 
-    "creature_subtype": "devil, evil, extraplanar, lawful"
+      ]
+    },
+    {
+      "body": "<p>Сжигающие дьяволы - деспотичные военачальники и ужасающие полевые генералы среди легионов Преисподней. В то время как многие другие великие дьяволы манипулируют и развращают исподтишка и издалека, пьюрагаус окружают себя меньшими дьявольскими миньонами, возглавляют межпланарные вторжения, держат инфернальные цитадели в мирах смертных или наносят удары по любому, кто бросит вызов воле Преисподней.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Сжигающие дьяволы ростом чуть более 10 футов, размах крыльев у них около 20 футов и весят 900 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "315 (18d10+216); регенерация 5 (доброе оружие или добрые заклинания)",
+  "reach": "10 футов",
+  "wisdom": "23",
+  "creature_type": "Потустороннее существо",
+  "dr": "15/добро и серебро",
+  "name": "Сжигающий дьявол",
+  "base_attack": "+18",
+  "skills": "Блеф +28, Дипломатия +28, Механика +26, Полет +31, Запугивание +28, Знание (магия, высший свет) +25, Знание (инженерное дело, планы) +28, Внимание +27, Проницательность +27, Колдовство +28, Скрытность +25",
+  "reflex": "+19",
+  "cmd": "49",
+  "cmb": "+31",
+  "will": "+14",
+  "url": "pfsrd://Bestiary 2/Monsters/Devil/Immolation",
+  "sr": "30",
+  "organization": "одиночка, пара или совет (3-6)",
+  "creature_subtype": "дьявол, злой, экстрапланарный, принципиальный"
 }

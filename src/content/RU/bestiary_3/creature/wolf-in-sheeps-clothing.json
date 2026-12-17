@@ -1,101 +1,101 @@
 {
-    "dexterity": "10", 
-    "ac": "21, touch 10, flat-footed 21 (+11 natural)", 
-    "special_attacks": "constrict (tentacle 1d4+3), implant, pull (tentacle, 5 ft.)", 
-    "intelligence": "6", 
-    "racial_modifiers": "+12 Disguise as tree stump", 
-    "melee": "bite +12 (1d6+3), 8 tentacles +11 (1d4+1 plus grab and pull)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "5 ft., burrow 5 ft., climb 5 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "17", 
-    "constitution": "17", 
-    "space": "5 ft.", 
-    "treasure": "incidental", 
-    "init": "+4", 
-    "environment": "any forest", 
-    "source": "Bestiary 3", 
-    "charisma": "7", 
-    "fortitude": "+9", 
-    "type": "creature", 
-    "feats": "Great Fortitude, Greater GrappleB, Improved Initiative, Improved Lightning Reflexes, Lightning Reflexes, Multiattack, Skill Focus (Perception), Weapon Focus (tentacle)", 
-    "senses": "all-around vision, darkvision 60 ft.; Perception +14", 
-    "description": "A small forest animal sits motionless atop a worn stump&mdash;and then the stump's face peels open into a maw of sharp teeth.", 
-    "sections": [
+  "dexterity": "10",
+  "ac": "21, касание 10, врасплох 21 (+11 естественная)",
+  "special_attacks": "притягивание (щупальце, 5 футов), сдавливание (щупальце, 1d4+3), яйцеклад",
+  "intelligence": "6",
+  "racial_modifiers": "+12 к Маскировке в виде пня",
+  "melee": "укус +12 (1d6+3), 8 щупалец +11 (1d4+1, захват и притягивание)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "5 футов, лазание 5 футов, рытьё 5 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "17",
+  "constitution": "17",
+  "space": "5 футов",
+  "treasure": "скудные",
+  "init": "+4",
+  "environment": "любой лес",
+  "source": "Bestiary 3",
+  "charisma": "7",
+  "fortitude": "+9",
+  "type": "creature",
+  "feats": "Внушительная стойкость, Захват++<sup>Д</sup>, Молниеносная реакция, Молниеносная реакция+, Мультиатака, Уверенное владение оружием (щупальце), Улучшенная инициатива, Эксперт (Внимание)",
+  "senses": "круговой обзор, ночное зрение 60 футов; Внимание +14",
+  "description": "На старом пне неподвижно сидит небольшое животное. Казалось бы, ничего необычного. Но мгновение спустя оказывается, что у пня есть зубастая пасть.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Wolf-in-Sheeps-Clothing/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Wolf-in-Sheeps-Clothing/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "By setting a corpse atop its stump and riddling the body with small, extruded filaments, a wolf-in-sheep's-clothing can crudely maneuver the corpse, manipulating it like a puppet. The corpse cannot leave the stump or perform complex actions, but is instead used to lure larger prey within range of the wolf-in-sheep's-clothing's tentacles. The largest corpse a wolf-in-sheep's-clothing can manipulate in this fashion is two size categories smaller than itself (thus Tiny creatures for a Medium wolf-in-sheep's-clothing). When a wolf-in-sheep's-clothing uses a corpse like this, it gains a +8 bonus on Disguise checks beyond its normal racial bonus.", 
-                    "name": "Corpse Lure", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Wolf-in-Sheeps-Clothing/Special Abilities/Corpse Lure", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A wolf-in-sheep's-clothing can infest a creature with its eggs in one of two ways. A creature that eats a carcass used by the monster as a corpse lure automatically becomes implanted. Alternatively, up to once per day, a wolf-in-sheep's-clothing can implant an egg into a helpless or pinned creature as part of a grapple action. The target can resist being implanted with a DC 19 Fortitude save, but if it fails, the seed gestates and becomes a self-aware creature that slowly steals nourishment from its host before finally exploding free of its host's gut. The parasite can be cut free of the host's belly with a DC 25 Heal check, which takes 1 hour and deals 3d6 slashing damage regardless of success or failure. Remove disease (or any similar effect) also kills an implanted egg. The save DC is Constitution-based.", 
-                    "name": "Implant", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Wolf-in-Sheeps-Clothing/Special Abilities/Implant", 
-                    "sections": [
-                        {
-                            "name": "Wold-in-Sheep's-Clothing Egg", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Wolf-in-Sheeps-Clothing/Special Abilities/Implant/Wold-in-Sheeps-Clothing Egg", 
-                            "contracted": "ingestion", 
-                            "effect": "1d4 Strength damage until host reaches 0, then 3d6 damage as parasite bursts free", 
-                            "onset": "1 day", 
-                            "subtype": "infestation", 
-                            "cure": "3 consecutive saves", 
-                            "frequency": "1/day", 
-                            "save": "Fortitude DC 19", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "поместив поверх пня труп и вгоняя в него маленькие нити, волк в овечьей шкуре может грубо управлять им, словно куклой. Труп не может покидать поверхность пня или совершать сложные действия - волк в овечьей шкуре использует его лишь для того, чтобы приманить более крупную добычу поближе к щупальцам. Волк в овечьей шкуре может управлять трупом размером на две категории меньше его самого (например, средний волк в овечьей шкуре может управлять маленьким существом). Когда волк в овечьей шкуре использует труп таким образом, он получает бонус +8 к проверкам Маскировки в дополнение к своему модификатору народа.",
+          "name": "Труп-приманка (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Wolf-in-Sheeps-Clothing/Special Abilities/Corpse Lure",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>A wolf-in-sheep's-clothing appears at first to be little more than a tree stump sitting in a clearing, perhaps with a small animal sitting atop it. Only when a predator comes close does it become clear that the small animal is in fact long dead, given false life by tendrils springing up through its form, but by then it's too late, as the wolf-in-sheep's-clothing drags the would-be hunter into its waiting maw.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though intelligent, these monsters see little need for the company of others. Their method of reproduction is as hideous as their tactic of using corpses as lures, for they implant their parasitic eggs in living hosts, giving their spawn a fresh meal to eat upon hatching.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A wolf-in-sheep's-clothing is usually about 4 to 5 feet across and weighs 200 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "волк в овечьей шкуре может отложить в существо своё яйцо двумя способами. Если существо съедает труп, который волк в овечьей шкуре использует в качестве приманки, оно немедленно заражается его яйцами. Также раз в день волк в овечьей шкуре может отложить яйцо в беспомощное или обездвиженное существо в качестве части действия захвата. Жертва может сопротивляться заражению, пройдя испытание Стойкости со СЛ 19, но при провале яйцо закрепляется и становится сознательным существом, которое постепенно подпитывается от тела хозяина и в итоге вырывается из его живота. Паразита можно вырезать из живота хозяина с помощью проверки Лечения со СЛ 25, потратив на это 1 час и нанеся цели 3d6 режущего урона вне зависимости от успешности проверки. Заклинание исцеление от болезней (или любой подобный эффект) также избавляет жертву от паразита. <p><dfn>Зародыш волка в овечьей шкуре:</dfn> пища - заражение; Испытание: Стойкости со СЛ 19; Скрытый период: 1 день; Частота: 1/день; Действие: 1d4 урона Силе, пока она не достигнет 0, затем 3d6 урона, когда паразит вырывается на волю; Лечение: 3 испытания подряд. СЛ испытания зависит от Выносливости волка в овечьей шкуре.</p>",
+          "name": "Яйцеклад (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Wolf-in-Sheeps-Clothing/Special Abilities/Implant",
+          "sections": [
+            {
+              "name": "Wold-in-Sheep's-Clothing Egg",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Wolf-in-Sheeps-Clothing/Special Abilities/Implant/Wold-in-Sheeps-Clothing Egg",
+              "contracted": "ingestion",
+              "effect": "1d4 Strength damage until host reaches 0, then 3d6 damage as parasite bursts free",
+              "onset": "1 day",
+              "subtype": "infestation",
+              "cure": "3 consecutive saves",
+              "frequency": "1/day",
+              "save": "Fortitude DC 19",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "97 (13d8+39)", 
-    "reach": "5 ft. (15 ft. with tentacle)", 
-    "wisdom": "14", 
-    "creature_type": "Aberration", 
-    "special_qualities": "corpse lure", 
-    "name": "Wolf-in-Sheep's-Clothing", 
-    "base_attack": "+9", 
-    "skills": "Climb +15, Disguise -1 (+11 as tree stump), Knowledge (nature) +4, Perception +14, Sense Motive +8, Stealth +9", 
-    "reflex": "+6", 
-    "cmd": "22 (can't be tripped)", 
-    "cmb": "+12 (+18 grapple)", 
-    "will": "+10", 
-    "url": "pfsrd://Bestiary 3/Monsters/Wolf-in-Sheeps-Clothing", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Волк в овечьей шкуре сначала кажется не более чем пнём на поляне, возможно, с маленьким животным, сидящим на нём. Только когда хищник приближается, становится ясно, что маленькое животное на самом деле давно мертво, получая ложную жизнь из-за усиков, вырастающих из пня, но к тому времени уже слишком поздно, поскольку волк в овечьей шкуре утаскивает горе-охотника в разинутую пасть.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя эти чудовища умны, они не видят необходимости в компании других. Их метод размножения столь же отвратителен, как и их тактика использования трупов в качестве приманок, поскольку они вживляют свои паразитические яйца в живых хозяев, давая своему потомству свежую еду, чтобы подкрепиться после вылупления.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Волк в овечьей шкуре обычно составляет от 4 до 5 футов в поперечнике и весит 200 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "97 (13d8+39)",
+  "reach": "5 футов (15 футов для щупалец)",
+  "wisdom": "14",
+  "creature_type": "Аберрация",
+  "special_qualities": "труп-приманка",
+  "name": "Волк в овечьей шкуре",
+  "base_attack": "+9",
+  "skills": "Внимание +14, Знание (природа) +4, Лазание +15, Маскировка -1 (+11 в виде пня), Проницательность +8, Скрытность +9",
+  "reflex": "+6",
+  "cmd": "22 (нельзя сбить с ног)",
+  "cmb": "+12 (+18 при захвате)",
+  "will": "+10",
+  "url": "pfsrd://Bestiary 3/Monsters/Wolf-in-Sheeps-Clothing",
+  "organization": "одиночка"
 }

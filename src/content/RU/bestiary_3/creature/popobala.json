@@ -1,109 +1,109 @@
 {
-    "dexterity": "22", 
-    "ac": "29, touch 17, flat-footed 22 (+6 Dex, +1 dodge, +12 natural)", 
-    "special_attacks": "rend (2 talons, 2d6+9)", 
-    "intelligence": "17", 
-    "melee": "bite +25 (2d6+6 plus 1d4 Cha drain), 2 talons +25 (1d6+6 plus grab and popobala fever), 2 wings +20 (1d6+3)", 
-    "cr": "15", 
-    "xp": "51,200", 
-    "speed": "30 ft., climb 30 ft., fly 80 ft. (average)", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "languages": "Common", 
-    "strength": "23", 
-    "constitution": "22", 
-    "immune": "disease, nausea, poison, sickened, stunning", 
-    "treasure": "standard", 
-    "init": "+10", 
-    "environment": "warm coasts or forests", 
-    "source": "Bestiary 3", 
-    "charisma": "22", 
-    "fortitude": "+12", 
-    "spells": [
+  "dexterity": "22",
+  "ac": "29, касание 17, врасплох 22 (+6 Лвк, +12 естественная, +1 уклонение)",
+  "special_attacks": "раздирание (2 лапы, 2d6+9)",
+  "intelligence": "17",
+  "melee": "укус +25 (2d6+6 и потеря 1d4 Харизмы), 2 лапы +25 (1d6+6, захват и лихорадка попобалы), 2 удара крыльями (1d6+3)",
+  "cr": "15",
+  "xp": "51200",
+  "speed": "30 футов, лазание 30 футов, полёт 80 футов (средняя маневренность)",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "languages": "всеобщий",
+  "strength": "23",
+  "constitution": "22",
+  "immune": "болезнь, дезориентация, тошнота, шок, яд",
+  "treasure": "обычные",
+  "init": "+10",
+  "environment": "тёплые побережья или леса",
+  "source": "Bestiary 3",
+  "charisma": "22",
+  "fortitude": "+12",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 16; концентрация +22):</p>\n<ul>\n<li>Неограниченно — <i>призрачный звук</i> (СЛ 16), <i>чревовещание</i> (СЛ 17), </i>ясновидение/яснослышание</i>.</li>\n<li>3/день — <i>внушение</i> (СЛ 19), <i>грозные очи</i> (СЛ 22), <i>отражение заклинаний</i>, <i>подчинение гуманоида</i> (СЛ 21, может подчинять и контролировать только одного гуманоида за раз), <i>слабоумие</i> (СЛ 21), <i>телекинез</i> (СЛ 21).</li>\n<li>1/день — <i>оживить предметы</i>.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Атака в полёте, Живучесть, Подвижность, Сокрушительный удар, Уворот, Улучшенная инициатива, Эксперт (Запугивание), Уверенное владение оружием (лапы), Уверенное владение оружием (укус)",
+  "senses": "ночное зрение 60 футов, слепое чутьё 60 футов; Внимание +24",
+  "description": "Эта рельефная фигура с желтоватой кожей мускулистая, но худощавая, с крыльями, как у летучей мыши, и единственным отвратительным глазом на безносом лице.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Popobala/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 16th; concentration +22)<p class=\"stat-block-2\">At will-<i>clairaudience/clairvoyance, ghost sound</i> (DC 16), <i>ventriloquism</i> (DC 17)</p><p class=\"stat-block-2\">3/day-<i>dominate person</i> (DC 21, can only dominate and control one person at a time), <i>eyebite</i> (DC 22), <i>feeblemind</i> (DC 21), <i>spell turning</i>, <i>suggestion</i> (DC 19), <i>telekinesis</i> (DC 21)</p><p class=\"stat-block-2\">1/day-<i>animate objects</i></p>"
+          "body": "попобала исцеляется в результате страданий других. Он получает быстрое исцеление 10, если хотя бы в одного существа в радиусе 15 футов есть одно или несколько из следующих состояний: бессилие, дезориентация, замешательство, испуг, оцепенение, ошеломление, паника, потрясение, при смерти, тошнота, утомление, шок.",
+          "name": "Жнец Скорби (Harvester of Sorrow) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Popobala/Special Abilities/Change Shape",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "при попадании лапой попобала заражает существо лихорадкой. Раненое существо должно пройти испытание Стойкости со СЛ 25 и при провале становится дезориентированным на 1d6 минут. Уже подвергнутое лихорадке дезориентированное существо при повторном попадании становится мучимым тошнотой на 1d6 раундов, а мучимый тошнотой из-за этой лихорадки, становится беспомощным на 1d6 раундов. Это эффект болезни. СЛ испытания основана на Выносливости.",
+          "name": "Лихорадка попобалы (Popobala Fever) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Popobala/Special Abilities/Harvester of Sorrow",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "пока попобала не находится в своей истинной форме, он теряет лихорадку попобалы, пугающее присутствие и смрад.",
+          "name": "Смена формы (Change Shape) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Popobala/Special Abilities/Horrid Haunting",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "попобала может использовать <i>призрачный звук</i> или <i>чревовещание</i> в качестве свободного действия, покуда манипулирует существом или предметом с помощью <i>оживить предметы</i>, <i>подчинения гуманоида</i> или <i>телекинеза</i>. <i>Призрачный звук</i> и <i>чревовещание</i> исходят от контролируемого предмета или существа.",
+          "name": "Ужасающее видение (Horrid Haunting) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Popobala/Special Abilities/Popobala Fever",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Flyby Attack, Improved Initiative, Mobility, Power Attack, Skill Focus (Intimidate), Toughness, Weapon Focus (bite), Weapon Focus (talons)", 
-    "senses": "blindsense 60 ft., darkvision 60 ft.; Perception +24", 
-    "description": "This brawny, sallow-skinned figure is muscular but lean, with batlike wings and a single hideous eye in its noseless face.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Popobala/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A popobala loses its frightful presence, popobala fever, and stench abilities when not in its true form.", 
-                    "name": "Change Shape", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Popobala/Special Abilities/Change Shape", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A popobala heals as a result of the suffering of others. It gains fast healing 10 if at least one creature within 15 feet has one or more of the following conditions: confused, cowering, dying, exhausted, fatigued, frightened, nauseated, panicked, shaken, sickened, staggered, or stunned.", 
-                    "name": "Harvester of Sorrow", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Popobala/Special Abilities/Harvester of Sorrow", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A popobala may use ghost sound or ventriloquism as a free action whenever it manipulates a creature or object with animate objects, dominate person, or telekinesis. The ghost sound or ventriloquism originates from the controlled object or creature.", 
-                    "name": "Horrid Haunting", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Popobala/Special Abilities/Horrid Haunting", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A creature wounded by a popobala's talons becomes sickened for 1d6 minutes unless it makes a DC 25 Fortitude save. A creature already sickened by the fever becomes nauseated for 1d6 rounds. One already nauseated by the fever is helpless for 1d6 rounds. This is a disease effect. The save DC is Constitution-based.", 
-                    "name": "Popobala Fever", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Popobala/Special Abilities/Popobala Fever", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The popobala is a much-feared shapeshifter that haunts and hunts warm coastal lands, roaming night and day to terrorize and spread anarchy and unrest while slaking its insatiable twin urges for violence and prurience. Shifting freely between bat, human, and its natural form, the popobala is most dreaded for its mesmeric charms, but it is more than capable of engaging in savage bloodletting against those who anger it. Popobalas are attracted to chaos, anarchy, and unrest, as the intensity of emotions and uncertainty inflames its already fierce urges. War, changes of government, and religious or ethnic strife or persecution&mdash;all of these excite a popobala, and if a society remains too settled and stable, the beast is never above fomenting unrest through its own predations.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical popobala is 5 feet tall with a 12 foot wingspan. It weighs only 100 pounds. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "225 (18d10+126); fast healing 10 (see harvester of sorrow)", 
-    "wisdom": "17", 
-    "defensive_abilities": "harvester of sorrow", 
-    "creature_type": "Monstrous Humanoid", 
-    "special_qualities": "horrid haunting, change shape (bat, dire bat, or humanoid; polymorph)", 
-    "dr": "10/magic", 
-    "name": "Popobala", 
-    "base_attack": "+18", 
-    "skills": "Acrobatics +15, Bluff +24, Climb +14, Disguise +15, Intimidate +33, Knowledge (local) +21, Perception +24, Perform (act) +15, Sense Motive +12, Stealth +27", 
-    "reflex": "+17", 
-    "cmd": "41", 
-    "cmb": "+24 (+28 grapple)", 
-    "will": "+14", 
-    "url": "pfsrd://Bestiary 3/Monsters/Popobala", 
-    "aura": "frightful presence (30 ft., DC 25), stench (DC 25, 1d6 minutes)", 
-    "organization": "solitary", 
-    "creature_subtype": "shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Попобала — это наиболее устрашающий перевёртыш, населяющий и охотящийся в тёплых прибрежных землях, бродящий день и ночь, терроризирующий и распространяющий анархию и беспорядки, при этом ослабляя свои ненасытные двойственные устремления к насилию и похотливости. Он свободно становится летучей мышью, человеком и возвращается в естественную форму. Попобалу больше всего боятся за гипнотический чары, но он более чем способен жестоко выпустить кровь тем, кто разозлит его. Попобалу привлекают хаос, анархия и волнения, так как интенсивность эмоций и неопределенность воспламеняет его и без того яростные побуждения. Война, смена правительства, религиозные или этнические раздоры или преследования — всё это возбуждает попобалу, и если общество остаётся слишком устоявшимся и стабильным, этот зверь не выше того, чтобы учинить беспорядки своими собственными хищническими намерениями.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рост типичного попобалы 5 футов с размахом крыльев 12 футов. Он весит всего 100 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "225 (18d10+126); быстрое исцеление 10 (смотри жрец скорби",
+  "wisdom": "17",
+  "defensive_abilities": "жнец скорби",
+  "creature_type": "Гуманоидное чудовище",
+  "special_qualities": "смена формы (летучая мышь, свирепая летучая мышь или гуманоид; <i>полиморф</i>), ужасающее видение",
+  "dr": "10/магия",
+  "name": "Попобала",
+  "base_attack": "+18",
+  "skills": "Акробатика +15, Блеф +24, Внимание +24, Запугивание +33, Знание (краеведение) +21, Исполнение (лицедейство) +15, Лазание +14, Маскировка +15, Проницательность +12, Скрытность +27",
+  "reflex": "+17",
+  "cmd": "41",
+  "cmb": "+24 (+28 при захвате)",
+  "will": "+14",
+  "url": "pfsrd://Bestiary 3/Monsters/Popobala",
+  "aura": "пугающее присутствие (30 футов, СЛ 25), смрад (СЛ 25, 1d6 минут).",
+  "organization": "одиночка",
+  "creature_subtype": "перевёртыш"
 }

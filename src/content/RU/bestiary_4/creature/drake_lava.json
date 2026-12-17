@@ -1,95 +1,95 @@
 {
-    "dexterity": "16", 
-    "ac": "22, touch 12, flat-footed 19 (+3 Dex, +10 natural, \u20131 size)", 
-    "special_attacks": "magma shake, pyroclastic vomit", 
-    "intelligence": "9", 
-    "racial_modifiers": "+8 Stealth submerged in molten rock or metal", 
-    "melee": "bite +17 (1d8+7), 2 claws +17 (1d6+7), tail slap +15 (1d8+3)", 
-    "cr": "9", 
-    "xp": "6,400", 
-    "speed": "20 ft., burrow (lava only) 30 ft., fly 60 ft. (average)", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Draconic", 
-    "strength": "25", 
-    "constitution": "18", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "warm forests, hills, or mountains", 
-    "source": "Bestiary 4", 
-    "charisma": "11", 
-    "immune": "fire, paralysis, sleep", 
-    "fortitude": "+11", 
-    "type": "creature", 
-    "feats": "Awesome Blow, Flyby Attack, Improved Bull Rush, Improved Initiative, Multiattack, Power Attack", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +15", 
-    "description": "This muscular two-legged dragon is covered with scales of thick volcanic stone.", 
-    "sections": [
+  "dexterity": "16",
+  "ac": "23, касание 13, врасплох 20 (+3 Лвк, +10 естественная)",
+  "special_attacks": "стряхивание магмы, пирокластическая рвота",
+  "intelligence": "9",
+  "racial_modifiers": "+8 к Скрытности при погружении в расплавленную породу или металл",
+  "melee": "укус +17 (1d8+7), 2 удара когтями +17 (1d6+7), удар хвостом +15 (1d8+3)",
+  "cr": "9",
+  "xp": "6400",
+  "speed": "20 футов, рытьё (только в лаве) 30 футов, полет 60 футов (средняя маневренность)",
+  "alignment": "НЗ",
+  "size": "Крупный (высокий)",
+  "languages": "драконий",
+  "strength": "25",
+  "constitution": "18",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "тёплые леса, холмы или горы",
+  "source": "Bestiary 4",
+  "charisma": "11",
+  "immune": "огонь, паралич, сон",
+  "fortitude": "+11",
+  "type": "creature",
+  "feats": "Сметающий удар, Атака в полете, Таран+, Улучшенная инициатива, Мультиатака, Сокрушительный удар",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +15",
+  "description": "Этот мускулистый двуногий дракон покрыт чешуёй из толстого вулканического камня.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Drake/Lava/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Drake/Lava/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Whenever a lava drake exits from being submerged in molten rock (either magma or lava), on the next round as a full-round action, it can shake its body, flicking a fine spray of scalding molten rock in every direction. All creatures within a 30-foot radius of the lava drake take 5d6 points of fire damage from the shower of scalding rock; a successful DC 18 Reflex save halves the damage. Performing a magma shake clears the drake's scales of all excess molten rock and it must resubmerge itself in order to use this attack again. The save DC is Dexterity-based.", 
-                    "name": "Magma Shake", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Drake/Lava/Special Abilities/Magma Shake", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a standard action, a lava drake can vomit forth a ball of molten rock that explodes upon striking a target, showering the target and adjacent creatures in magma. This attack has a range of 100 feet, and deals 6d6 points of fire damage (Reflex DC 19 half) to the primary target and 3d6 points of fire damage to any creatures within 20 feet of the primary target. The magma continues to burn for 1d3 rounds, dealing an additional 3d6 points of fire damage per round to the primary target and 1d6 points of fire damage per round to any secondary targets. After the magma cools, it crumbles to dust. Once a lava drake has used its pyroclastic vomit, it cannot do so again for 1d6 rounds. The save DC is Constitution-based.", 
-                    "name": "Pyroclastic Vomit", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Drake/Lava/Special Abilities/Pyroclastic Vomit", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Three times per day as a swift action, a lava drake can draw on its draconic heritage for a boost of strength and speed that allows it to take an addition move action that round.", 
-                    "name": "Speed Surge", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Drake/Lava/Special Abilities/Speed Surge", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "три раза в день в качестве быстрого действия лавовый дрейк может воззвать к своему драконьему наследию, чтобы ощутить прилив сил и совершить в этом раунде дополнительное сопутствующее действие.",
+          "name": "Неимоверная скорость (Speed Surge) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Drake/Lava/Special Abilities/Magma Shake",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>The deviant and destructive cousins of primal magma dragons, lava drakes rise from smoldering volcanic crevasses to terrorize and devour those creatures weaker than themselves. While far less intelligent that their draconic kin, they are equally arrogant and seek out the adoration of humanoids. They can and often do submerge themselves in molten rock, burrowing through the lava to sneak up on prey, or to provide a dramatic display of power to those who worship them. Thick, black-crusted scales cover a lava drake's body.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
+          "body": "В качестве основного действия лавовый дрейк может извергнуть шар расплавленной породы, который взрывается при ударе по цели, осыпая цель и соседние существа магмой. Эта атака имеет диапазон 100 футов и наносит 6d6 пунктов огненного урона (Реакция СЛ 19 для уменьшения наполовину) основной цели и 3d6 пунктов огненного урона всем существам в пределах 20 футов от основной цели. Магма продолжает гореть 1d3 раунда, нанося дополнительные 3d6 пунктов огненного урона за раунд основной цели и 1d6 пунктов огненного урона за раунд всем второстепенным целям. После остывания магма рассыпается в пыль. Как только лавовый дрейк использовал свою пирокластическую рвоту, он не может сделать это снова в течение 1d6 раундов. СЛ испытания основана на Выносливости.",
+          "name": "Пирокластическая рвота (Pyroclastic Vomit) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Drake/Lava/Special Abilities/Pyroclastic Vomit",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Stockier than other drakes, adults can grow up to 18 feet in length and weigh over 3,000 pounds.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
+          "body": "Каждый раз, когда лавовый дрейк выходит из погружения в расплавленную породу (магма либо лава), в следующем раунде он может трясти своим телом, разбрасывая мелкие брызги обжигающего расплавленного камня во всех направлениях. Все существа в радиусе 30 футов от лавового дрэйка получают 5d6 пунктов огненного урона от ливня обжигающих камней; успешное испытание Реакции со СЛ 18 уменьшает урон вдвое. Стряхивание магмы очищает чешую дрейка от всей избыточной расплавленной породы, и он должен снова погрузиться, чтобы использовать эту атаку. СЛ испытания основана на Ловкости.",
+          "name": "Стряхивание магмы (Magma Shake) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Drake/Lava/Special Abilities/Speed Surge",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "hp": "115 (11d12+44)", 
-    "weaknesses": "vulnerable to cold", 
-    "reach": "10 ft.", 
-    "wisdom": "12", 
-    "creature_type": "Dragon", 
-    "special_qualities": "hold breath, speed surge", 
-    "name": "Drake, Lava", 
-    "base_attack": "+11", 
-    "skills": "Climb +21, Fly +15, Intimidate +14, Perception +15, Stealth +13 (+21 submerged in molten rock or metal)", 
-    "reflex": "+10", 
-    "cmd": "32 (34 vs. bull rush)", 
-    "cmb": "+19 (+21 bull rush)", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 4/Monsters/Drake/Lava", 
-    "organization": "solitary, pair, or rampage (3\u201312)", 
-    "creature_subtype": "fire"
+      ]
+    },
+    {
+      "body": "<p>Девиантные и разрушительные кузены изначальных магматических драконов, лавовые дрейки, поднимаются из тлеющих вулканических трещин, чтобы терроризировать и пожирать существ, более слабых, чем они сами. Хотя они гораздо менее умны, чем их драконьи сородичи, они столь же высокомерны и ищут обожания гуманоидов. Они могут и часто практикуют полное погружение в расплавленную породу, прорывая путь в лаве, чтобы подкрасться к добыче или произвести яркую демонстрацию силы тем, кто поклоняется им. Толстая, покрытая чёрной коркой чешуя покрывает тело лавового дрейка.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Более коренастые, чем другие дрейки, взрослые особи могут вырастать до 18 футов в длину и весить более 3000 фунтов.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "115 (11d12+44)",
+  "weaknesses": "уязвимость к холоду",
+  "reach": "10 футов",
+  "wisdom": "12",
+  "creature_type": "Дракон",
+  "special_qualities": "задержка дыхания, неимоверная скорость",
+  "name": "Лавовый дрейк",
+  "base_attack": "+11",
+  "skills": "Лазание +21, Полет +15, Запугивание +14, Внимание +15, Скрытность +13 (+21 при погружении в расплавленную породу или металл)",
+  "reflex": "+10",
+  "cmd": "32 (34 против тарана)",
+  "cmb": "+19 (+21 при таране)",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 4/Monsters/Drake/Lava",
+  "organization": "одиночка, пара или неистовство (3-12)",
+  "creature_subtype": "огненный"
 }

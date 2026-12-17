@@ -1,76 +1,76 @@
 {
-    "dexterity": "20", 
-    "ac": "31, touch 15, flat-footed 25 (+5 Dex, +1 dodge, +16 natural, -1 size)", 
-    "special_attacks": "destroy soul", 
-    "intelligence": "17", 
-    "resist": "acid 10, fire 10", 
-    "melee": "+3 axiomatic scythe +30/+25/+20/+15 (2d6+10/&times;4), 2 wings +21 (1d8+2)", 
-    "cr": "17", 
-    "xp": "102,400", 
-    "speed": "30 ft., fly 40 ft. (perfect)", 
-    "alignment": "LN", 
-    "size": "Large", 
-    "languages": "Celestial, Common, Draconic, Infernal; tongues", 
-    "strength": "21", 
-    "constitution": "24", 
-    "space": "10 ft.", 
-    "treasure": "double (+3 axiomatic scythe, other treasure)", 
-    "init": "+9", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "29", 
-    "immune": "ability damage, ability drain, cold, death effects, disease, energy drain, negative energy, poison", 
-    "fortitude": "+20", 
-    "spells": [
+  "dexterity": "20",
+  "ac": "32, касание 16, врасплох 26 (+5 Лвк, +16 естественная, +1 уклонение)",
+  "special_attacks": "уничтожение души",
+  "intelligence": "17",
+  "resist": "кислота 10, огонь 10",
+  "melee": "<i>+3 праведная коса</i> +30/+25/+20/+15 (2d6+10/×4), 2 удара крыльями +21 (1d8+2)",
+  "cr": "17",
+  "xp": "102400",
+  "speed": "30 футов, полёт 40 футов (безупречная маневренность)",
+  "alignment": "ПН",
+  "size": "Крупный (высокий)",
+  "languages": "всеобщий, драконий, дьявольский, небесный; <i>полиглот</i>",
+  "strength": "21",
+  "constitution": "24",
+  "space": "10 футов",
+  "treasure": "удвоенные (<i>+3 праведная коса</i>, другие сокровища)",
+  "init": "+9",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "29",
+  "immune": "болезнь, вытягивание жизни, негативная энергия, потеря характеристик, смертельные эффекты, урон характеристикам, холод, яд",
+  "fortitude": "+20",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 20; концентрация +29):</b></p>\n<ul>\n<li>Постоянные — <i>истинное зрение</i>, <i>определение мировоззрения (принципиальность)</i>, <i>определение мировоззрения (хаос)</i>, <i>полиглот</i>.</li>\n<li>3/день — <i>вместилище для души</i> (СЛ 28), <i>высшее тайновидение</i> (СЛ 26), <i>вытягивание жизни</i>, <i>уничтожение</i> (СЛ 26).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бойня, Боевые рефлексы, Вихрь ударов, Задержание, Защитная стойка, Подвижность, Сокрушительный удар, Уверенное владение оружием (коса), Уворот, Удар на проходе, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов, <i>истинное зрение</i>, <i>определение мировоззрения (принципиальность)</i>, <i>определение мировоззрения (хаос)</i>; Внимание +31",
+  "description": "Этот истощённый гуманоид в мантии вооружён костяной косой. Из его плеч торчат подобные ей крылья скелета.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Shinigami/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 20th; concentration +29)<p class=\"stat-block-2\">Constant-<i>detect chaos</i>, <i>detect law, tongues, true seeing</i></p><p class=\"stat-block-2\">3/day-<i>destruction</i> (DC 26), <i>energy drain</i>, <i>greater scrying</i> (DC 26), <i>soul bind</i> (DC 28)</p>"
+          "body": "шинигами обладает шестью драгоценными камнями, в которых он инкапсулирует души с помощью псевдозаклинания <i>вместилище для души</i>. Эти драгоценные камни полезны только тем шинигами, которым они принадлежат, и если шинигами умирает, драгоценные камни также уничтожаются. В качестве основного действия один раз в день шинигами может взять драгоценный камень, который в данный момент содержит душу, и раздавить его, навсегда уничтожив душу внутри и высвобождая взрыв негативной энергии в радиусе 30 футов, который накладывает 1d6 отрицательных уровней всем существам в зоне действия. Успешное испытание Стойкости со СЛ 30 снижает это значение до 1 отрицательного уровня. Душу, уничтоженную в процессе использования этой способности, можно вернуть к жизни только с помощью заклинаний <i>желание</i> или <i>чудо</i>. Это смертельный эффект. СЛ испытания основана на Харизме.",
+          "name": "Уничтожение души (Destroy Soul) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Shinigami/Special Abilities/Destroy Soul",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Cleave, Combat Expertise, Combat Reflexes, Dodge, Improved Initiative, Mobility, Power Attack, Spring Attack, Stand Still, Weapon Focus (scythe), Whirlwind Attack", 
-    "senses": "darkvision 60 ft., detect chaos, detect law, true seeing; Perception +31", 
-    "description": "This emaciated, robed humanoid wields a scythe made of bone to match the skeletal wings that protrude from its shoulders.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Shinigami/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A shinigami possesses six gems in which it encapsulates souls with its soul bind spell-like ability. These gems are only useful to the shinigami that owns them, and if the shinigami dies, the gems are destroyed as well. As a standard action once per day, a shinigami can hold up a gem that currently contains a soul and crush it, permanently destroying the soul within and releasing a 30-foot-radius burst of negative energy that inflicts 1d6 negative levels on all creatures in the area of effect. A successful DC 30 Fortitude save reduces this to 1 negative level. The soul destroyed in the process of using this ability can only be brought back to life by means of a miracle or wish spell. This is a death effect. The save DC is Charisma-based.", 
-                    "name": "Destroy Soul", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Shinigami/Special Abilities/Destroy Soul", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Feared as truly impartial and merciless harbingers of death, shinigamis are relentless in their pursuit of dispensing quick and just deaths upon those who would seek to disrupt the delicate balance of life. Unlike other, more sinister bringers of doom, shinigamis do not take pleasure in their work and do not seek to impose suffering&mdash;although there are exceptions. Some individuals, aptly described by their kin as &ldquo;rogue shinigamis,&rdquo; subscribe to either more merciful or more despicable forms of execution, and are either lawful good or lawful evil. Victims who have had their lives spared by kind shinigamis praise the angels of death for their clemency and willingness to listen to the victims' plight, while other dastardly survivors have successfully cheated or bribed their way out of death by manipulating credulous or less honorable shinigami. A shinigami is 9 feet tall and weighs 130 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "275 (22d10+154); fast healing 10", 
-    "reach": "10 ft.", 
-    "wisdom": "22", 
-    "creature_type": "Outsider", 
-    "dr": "10/chaotic and silver", 
-    "name": "Shinigami", 
-    "base_attack": "+22", 
-    "skills": "Acrobatics +30, Diplomacy +34, Fly +36, Intimidate +34, Knowledge (planes) +28, Perception +31, Sense Motive +31, Spellcraft +28, Stealth +26", 
-    "reflex": "+12", 
-    "cmd": "44", 
-    "cmb": "+28", 
-    "will": "+19", 
-    "url": "pfsrd://Bestiary 3/Monsters/Shinigami", 
-    "aura": "fear aura (60 ft., DC 30)", 
-    "sr": "28", 
-    "organization": "solitary", 
-    "creature_subtype": "extraplanar, lawful"
+      ]
+    },
+    {
+      "body": "<p>Шинигами, которых боятся как поистине беспристрастных и беспощадных предвестников смерти, неустанно стремятся устроить быструю и справедливую смерть тем, кто пытается нарушить хрупкий баланс жизни. В отличие от других, более зловещих носителей погибели, шинигами не получают удовольствия от своей работы и не стремятся причинять страдания, хотя есть исключения. Некоторые особи, которых представители их вида метко называют &laquo;шинигами-изгоями&raquo, придерживаются либо более милосердных, либо более презренных форм казни и являются либо принципиальными добрыми, либо принципиальными злыми. Жертвы, которым добросердечные шинигами сохранили жизнь, хвалят ангелов смерти за их милосердие и готовность выслушать истории о тяжёлом положении жертв, в то время как другие, подлые выжившие, идут на обман или подкуп, чтобы сбежать от смерти, манипулируя доверчивыми или менее благородными шинигами. Рост шинигами составляет 9 футов, а вес — 130 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "275 (22d10+154); быстрое исцеление 10",
+  "reach": "10 футов",
+  "wisdom": "22",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/хаос и серебро",
+  "name": "Шинигами",
+  "base_attack": "+22",
+  "skills": "Акробатика +30, Внимание +31, Запугивание +34, Знание (планы) +28, Дипломатия +34, Колдовство +28, Полёт +36, Проницательность +31, Скрытность +26",
+  "reflex": "+12",
+  "cmd": "44",
+  "cmb": "+28",
+  "will": "+19",
+  "url": "pfsrd://Bestiary 3/Monsters/Shinigami",
+  "aura": "ужаса (60 футов, СЛ 30)",
+  "sr": "28",
+  "organization": "одиночка",
+  "creature_subtype": "экстрапланарный, принципиальный"
 }

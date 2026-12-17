@@ -1,112 +1,112 @@
 {
-    "dexterity": "15", 
-    "ac": "22, touch 12, flat-footed 19 (+2 armor, +2 Dex, +1 dodge, +8 natural, -1 size)", 
-    "special_attacks": "constrict (1d6+5)", 
-    "intelligence": "10", 
-    "racial_modifiers": "+4 Climb, +4 Perception, +4 Stealth", 
-    "melee": "mwk spear +15/+10 (1d8+7/&times;3), 2 claws +9 (1d6+2 plus grab), sting +9 (1d6+2 plus poison)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "50 ft.", 
-    "alignment": "N", 
-    "size": "Large", 
-    "languages": "Common, Girtablilu", 
-    "strength": "20", 
-    "constitution": "21", 
-    "space": "10 ft.", 
-    "treasure": "standard (leather armor, masterwork spear)", 
-    "init": "+6", 
-    "environment": "warm deserts", 
-    "source": "Bestiary 3", 
-    "charisma": "11", 
-    "fortitude": "+8", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "23, касание 13, врасплох 20 (+2 Лвк, +2 броня, +8 естественная, +1 уклонение)",
+  "special_attacks": "сдавливание (1d6+5)",
+  "intelligence": "10",
+  "racial_modifiers": "+4 к Вниманию, +4 к Лазанию, +4 к Скрытности",
+  "melee": "искусно сделанное копьё +15/+10 (1d8+7/×3), 2 удара когтями +9 (1d6+2 и захват), жало +9 (1d6+2 и яд)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "50 футов",
+  "alignment": "Н",
+  "size": "Крупный (длинный)",
+  "languages": "всеобщий, гиртаблилу",
+  "strength": "20",
+  "constitution": "21",
+  "space": "10 футов",
+  "treasure": "обычные (искусно сделанное копьё, кожаный доспех)",
+  "init": "+6",
+  "environment": "тёплые пустыни",
+  "source": "Bestiary 3",
+  "charisma": "11",
+  "fortitude": "+8",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 10; концентрация +10):</p>\n<ul>\n<li>1/день — <i>призыв природного союзника v</i> (1d3 гигантских скорпиона).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Жестокий удар, Молниеносная реакция, Подвижность, Уворот, Улучшенная инициатива",
+  "senses": "виброчувствительность 30 футов, ночное зрение 60 футов; Внимание +14",
+  "description": "Из передней части этого чудовищно огромного скорпиона торчит тело вооружённой копьём женщины.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Girtablilu/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 10th; concentration +10)<p class=\"stat-block-2\">1/day-<i>summon nature's ally V</i> (1d3 giant scorpions)</p>"
+          "body": "эта способность работает аналогично пониманию животных друида, за исключением того, что она работает только со скорпионами. Гиртаблилу получает бонус народа к этой проверке, равный его костям здоровья (обычно +10). Скорпионы обычно безмозглы, но эта эмпатическая коммуникация наделяет их некоторой долей дарованного интеллекта, позволяя гиртаблилу дрессировать скорпионов и использовать их в качестве стражей (хотя это не даёт им навыков или черт).",
+          "name": "Понимание скорпионов (Scorpion Empathy) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Girtablilu/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Girtablilu Venom",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Girtablilu/Special Abilities/Poison/Girtablilu Venom",
+              "contracted": "ранение",
+              "effect": "1d4 Dexterity",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 20",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "жало — ранение; <i>Испытание:</i> Стойкости со СЛ 20; <i>Частота:</i> 1/раунд до 6 раундов; <i>Действие:</i> 1d4 урона Ловкости; <i>Лечение:</i> 2 испытания подряд.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Girtablilu/Special Abilities/Scorpion Empathy",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Improved Initiative, Lightning Reflexes, Mobility, Vital Strike", 
-    "senses": "darkvision 60 ft., tremorsense 30 ft.; Perception +14", 
-    "description": "The body of a spear-wielding woman rises from the front of this monstrously huge scorpion.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Girtablilu/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Sting", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Girtablilu/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Girtablilu Venom", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Girtablilu/Special Abilities/Poison/Girtablilu Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d4 Dexterity", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 20", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This ability functions as a druid's wild empathy ability, save that it works only on scorpions. A girtablilu uses its Hit Dice (normally 10) as its effective druid level. Scorpions are normally mindless, but this empathic communication imparts upon them a modicum of implanted intelligence, allowing girtablilus to train scorpions and use them as guardians (though it does not grant them skills or feats).", 
-                    "name": "Scorpion Empathy", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Girtablilu/Special Abilities/Scorpion Empathy", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Girtablilus fiercely guard ancient places and treasures lost to history. Far from civilized eyes, they thrive and piously protect their charges with the aid of monstrously large scorpions that girtablilus keep as pets.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>All girtablilus share a zeal for religion, although the objects of veneration vary from tribe to tribe. Some girtablilu tribes still serve long-forgotten deities, preserving the divinities' names and holy rituals. Others embrace religions derived from prehistoric worship, devoted to the idea of gods that once were or might never have been.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Girtablilu leaders are clerics or oracles, and are responsible for the tribe's religious observances and laws. Tradition and service to the group are important. Those who violate tribal beliefs are killed or exiled into the harsh wasteland. Girtablilus believe that no sacrifice in life (including death in the service of the gods) goes unrewarded in the hereafter; this belief makes them fierce and fearless fighters.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A girtablilu is 13 feet long and weighs 800 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "105 (10d10+50)", 
-    "reach": "10 ft.", 
-    "wisdom": "14", 
-    "creature_type": "Monstrous Humanoid", 
-    "special_qualities": "scorpion empathy +10, undersized weapons", 
-    "ranged": "mwk spear +12 (1d8+5/&times;3)", 
-    "name": "Girtablilu", 
-    "base_attack": "+10", 
-    "skills": "Climb +17, Craft (any one) +8, Knowledge (history) +5, Perception +14, Sense Motive +7, Stealth +10, Survival +15", 
-    "reflex": "+11", 
-    "cmd": "29 (41 vs. trip)", 
-    "cmb": "+16 (+20 grapple)", 
-    "will": "+9", 
-    "url": "pfsrd://Bestiary 3/Monsters/Girtablilu", 
-    "organization": "solitary, pair, patrol (3-5 plus 2-4 giant scorpions), or cult (6-14 plus 3-6 temple guardians of 3rd level, 1 cleric or oracle leader of 6th level, and 4-9 giant scorpions)"
+      ]
+    },
+    {
+      "body": "<p>Гиртаблилу яростно охраняют древние места и утраченные для истории сокровища. Вдали от глаз цивилизации они процветают и благочестиво защищают вверенное им с помощью чудовищно больших скорпионов, которых держат в качестве домашних животных.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Все гиртаблилу разделяют религиозное рвение, хотя объекты поклонения различаются от племени к племени. Некоторые племена гиртаблилу до сих пор служат давно забытым божествам, сохраняя их имена и священные ритуалы. Другие исповедуют религии, происходящие от доисторического культа, посвященные идее богов, которые когда-то существовали или, возможно, не существовали вовсе.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Вожди гиртаблилу — это жрецы или оракулы, ответственные за религиозные обряды и законы племени. Традиции и служение группе имеют важное значение. Тех, кто нарушает племенные верования, убивают или изгоняют в суровые пустыши. Гиртаблилу верят, что ни одна жертва при жизни (включая смерть на службе богам) не останется без награды в загробной жизни; эта вера делает их свирепыми и бесстрашными воинами.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Длина гиртаблилу составляет 13 футов, а вес — 800 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "105 (10d10+50)",
+  "reach": "10 футов",
+  "wisdom": "14",
+  "creature_type": "Гуманоидное чудовище",
+  "special_qualities": "понимание скорпионов +10, уменьшенное оружие",
+  "ranged": "искусно сделанное копьё +12 (1d8+5/×3)",
+  "name": "Гиртаблилу",
+  "base_attack": "+10",
+  "skills": "Внимание +14, Выживание +15, Знание (история) +5, Лазание +17, Проницательность +7, Ремесло (любое) +8, Скрытность +10",
+  "reflex": "+11",
+  "cmd": "29 (41 против сбивания с ног)",
+  "cmb": "+16 (+20 при захвате)",
+  "will": "+9",
+  "url": "pfsrd://Bestiary 3/Monsters/Girtablilu",
+  "organization": "одиночка, пара или патруль (3-5 и 2-4 гигантских скорпиона) или культ (6-14 плюс 3-6 храмовых стражей 3 уровня, 1 лидер [жрец или оракул 6 уровня] и 4-9 гигантских скорпиона)"
 }

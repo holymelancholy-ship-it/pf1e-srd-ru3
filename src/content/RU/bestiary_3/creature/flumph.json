@@ -1,78 +1,78 @@
 {
-    "dexterity": "16", 
-    "ac": "18, touch 14, flat-footed 15 (+3 Dex, +4 natural, +1 size)", 
-    "special_attacks": "stench spray", 
-    "intelligence": "10", 
-    "melee": "sting +5 (1d4 plus acid injection)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "5 ft., fly 20 ft. (perfect)", 
-    "alignment": "LG", 
-    "size": "Small", 
-    "languages": "Aklo, Common", 
-    "strength": "10", 
-    "constitution": "11", 
-    "treasure": "standard", 
-    "init": "+3", 
-    "environment": "any land or underground", 
-    "source": "Bestiary 3", 
-    "charisma": "10", 
-    "fortitude": "+0", 
-    "type": "creature", 
-    "feats": "Weapon Finesse", 
-    "senses": "darkvision 60 ft.; Perception +7", 
-    "description": "This pale, jellyfish-like creature floats gently in the air, two long eyestalks extending from either side of its puckered mouth.", 
-    "sections": [
+  "dexterity": "16",
+  "ac": "17, касание 13, врасплох 14 (+3 Лвк, +4 естественная)",
+  "special_attacks": "смрадные брызги",
+  "intelligence": "10",
+  "melee": "жало +5 (1d4 и инъекция кислоты)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "5 футов, полёт 20 футов (безупречная маневренность)",
+  "alignment": "ПД",
+  "size": "Небольшой",
+  "languages": "акло, всеобщий",
+  "strength": "10",
+  "constitution": "11",
+  "treasure": "обычные",
+  "init": "+3",
+  "environment": "любая суша или подземелья",
+  "source": "Bestiary 3",
+  "charisma": "10",
+  "fortitude": "+0",
+  "type": "creature",
+  "feats": "Фехтование",
+  "senses": "ночное зрение 60 футов; Внимание +7",
+  "description": "Это бледное, похожее на медузу существо аккуратно парит в воздухе, по обе стороны сморщенного рта торчат два длинных глазных стебелька.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Flumph/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Flumph/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "When a flumph strikes an opponent with its spikes, it injects a burning, irritating acid that deals 1d4 points of acid damage immediately and another 1d4 points of acid damage on the round after the attack. The target can end the acid's effects by submerging the wound in water for a round or by being treated with a DC 15 Heal check. A creature that grapples or swallows the flumph takes this acid damage automatically every round it maintains this contact with a living flumph.", 
-                    "name": "Acid Injection", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Flumph/Special Abilities/Acid Injection", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A flumph can spray a 20-foot line of foul- smelling liquid once every 1d4 rounds. This spray functions like the stench universal monster ability, except it only affects creatures struck by the spray, which must make a DC 11 Fortitude save or be sickened for 5 rounds. The save DC is Constitution-based. Alternatively, the flumph can concentrate the spray on a single target within 5 feet. To use this version of its stench spray, the flumph must succeed at a ranged touch attack (+5 for most flumphs). If the target is hit, it must make a DC 11 Fortitude save or become nauseated for 5 rounds; otherwise, it is sickened for 5 rounds. The odor from this spray lingers in the area and on all creatures struck for 1d4 hours, and can be detected at a range of 100 feet (creatures with the scent ability can smell it at double this range).", 
-                    "name": "Stench Spray", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Flumph/Special Abilities/Stench Spray", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "когда фламф попадает по противнику своими шипами, он впрыскивает жгучую, раздражающую кислоту, которая наносит 1d4 урона кислотой немедленно и ещё 1d4 урона кислотой на следующий раунд после атаки. Цель может прекратить действие кислоты, погрузив рану в воду на один раунд, или если кто-то обработает рану, пройдя проверку Лечения со СЛ 15. Существо, взявшее в захват или проглотившее фламфа, автоматически получает этот урон кислотой каждый раунд, пока оно поддерживает контакт с живым фламфом.",
+          "name": "Инъекция кислоты (Acid Injection) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Flumph/Special Abilities/Acid Injection",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Come from distant stars to protect unprepared worlds from cosmic horrors, flumphs are jellyfish-like creatures that float in the air and hunt with acidic spikes growing from their undersides. Gentle at heart, flumphs understand that their appearance often terrifies viewers, and thus conceal themselves and observe neighboring settlements from afar, only revealing themselves when absolutely necessary. They also know full well the limitations of their fragile forms, and rather than directly opposing the horrors they seek to defeat, they prefer to recruit and advise heroes to tackle these dangerous tasks instead.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Flumphs float and speak via a constant flow of air through tiny pores in their white bodies, emitting a rhythmic puffing whenever they're aloft. Typical flumphs weigh 15 pounds and are 3 feet across. Flumphs deeply revere dreams, seeing them as omens and portents. While they normally mate and reproduce on the world of their birth, flumphs occasionally engage in a ritual called the Seeding, in which seed pods are flung into outer space in order to provide other planets with guardians.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "фламф может распылять 20-футовую линию дурно пахнущей жидкости один раз в 1d4 раунда. Эти брызги действует подобно смраду, за исключением того, что они воздействуют только на существ, на которых попали, и которые должны пройти испытание Стойкости со СЛ 11 и при провале стать дезориентированными на 5 раундов. СЛ испытания основана на Выносливости. Кроме того, фламф может сконцентрировать брызги на одной цели в радиусе 5 футов. Чтобы использовать эту версию смрадных брызг, фламф должен провести дистанционную атаку касанием (+5 для большинства фламфов). При попадании цель должна пройти испытание Стойкости со СЛ 11 и при провале стать мучимой тошнотой на 5 раундов; при успехе она становится дезориентированной на 5 раундов. Запах от этих брызг сохраняется в зоне и на всех поражённых существах в течение 1d4 часов и может быть обнаружен на расстоянии 100 футов (существа со способностью нюх могут учуять его на расстоянии вдвое большем).",
+          "name": "Смрадные брызги (Stench Spray) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Flumph/Special Abilities/Stench Spray",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "9 (2d8)", 
-    "wisdom": "14", 
-    "creature_type": "Aberration", 
-    "name": "Flumph", 
-    "base_attack": "+1", 
-    "skills": "Diplomacy +2, Fly +18, Perception +7, Sense Motive +3, Stealth +11", 
-    "reflex": "+3", 
-    "cmd": "13", 
-    "cmb": "+0", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary 3/Monsters/Flumph", 
-    "organization": "solitary, pair, or colony (4-16)"
+      ]
+    },
+    {
+      "body": "<p>Прилетевшие с далёких звезд, чтобы защитить неподготовленные миры от космических ужасов, фламфы — существа, похожие на медуз, которые парят в воздухе и охотятся с помощью кислотных шипов, растущих из их нижней части. Мягкосердечные фламфы понимают, что их внешность часто пугает наблюдателей, и поэтому прячутся и следят за соседними поселениями издалека, показываясь только в случае крайней необходимости. Они также прекрасно знают ограничения своих хрупких форм, и вместо того, чтобы напрямую противостоять ужасам, которые они стремятся победить, они предпочитают набирать героев и давать им советы для решения этих опасных задач.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Фламфы плавают и разговаривают с помощью постоянного потока воздуха через крошечные поры в их белых телах, издавая ритмичное пыхтение всякий раз, когда они находятся в воздухе. Типичные фламфы весят 15 фунтов и имеют 3 фута в поперечнике. Фламфы глубоко почитают сны, рассматривая их как предзнаменования. Хотя они обычно спариваются и размножаются в своём родном мире, фламфы иногда участвуют в ритуале, называемом Посевом, в ходе которого семенные коробочки выбрасываются в открытый космос, чтобы обеспечить другие планеты стражами.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "9 (2d8)",
+  "wisdom": "14",
+  "creature_type": "Аберрация",
+  "name": "Фламф",
+  "base_attack": "+1",
+  "skills": "Внимание +7, Дипломатия +2, Полёт +18, Проницательность +3, Скрытность +11",
+  "reflex": "+3",
+  "cmd": "13",
+  "cmb": "+0",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 3/Monsters/Flumph",
+  "organization": "одиночка, пара или колония (4-16)"
 }

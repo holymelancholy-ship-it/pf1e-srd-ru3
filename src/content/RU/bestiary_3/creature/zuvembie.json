@@ -1,82 +1,82 @@
 {
-    "dexterity": "14", 
-    "ac": "15, touch 13, flat-footed 12 (+2 Dex, +1 dodge, +2 natural)", 
-    "special_attacks": "corpse call (DC 16)", 
-    "intelligence": "11", 
-    "racial_modifiers": "+4 Stealth", 
-    "melee": "battleaxe +4 (1d8+1/&times;3), claw -1 (1d4) or 2 claws +4 (1d4+1)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "30 ft.", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Common (can't speak)", 
-    "strength": "13", 
-    "constitution": "-", 
-    "immune": "cold, undead traits", 
-    "treasure": "standard (battleaxe)", 
-    "init": "+2", 
-    "environment": "any land", 
-    "source": "Bestiary 3", 
-    "charisma": "15", 
-    "fortitude": "+3", 
-    "spells": [
+  "dexterity": "14",
+  "ac": "15, касание 13, врасплох 12 (+2 Лвк, +2 естественная, +1 уклонение)",
+  "special_attacks": "corpse call (DC 16)",
+  "intelligence": "11",
+  "racial_modifiers": "+4 к Скрытности",
+  "melee": "боевой топор +4 (1d8+1/x3), удар когтями -1 (1d4) или 2 удара когтями +4 (1d4+1)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "30 футов",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "всеобщий (не может говорить)",
+  "strength": "13",
+  "constitution": "-",
+  "immune": "холод, особенности нежити",
+  "treasure": "обычные (боевой топор)",
+  "init": "+2",
+  "environment": "любая земля",
+  "source": "Bestiary 3",
+  "charisma": "15",
+  "fortitude": "+3",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 4; концентрация 6):</b></p>\n<ul>\n    <li>Неограниченно - тьма.</li>\n    <li>3/день - касание упыря, страх (СЛ 14).</li>\n    <li>1/день - оживить мертвецов, обессиливающий луч, призыв (круг 3, 1d3 летучих мышей или стая птиц (используйте те же параметры), 1d2 удава, 1d3 ядовитых змей или 1d4 волков).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Усиленная способность (трупный зов), Уворот, Живучесть",
+  "senses": "ночное зрение 60 футов; Внимание +10",
+  "description": "У этого иссохшего старого трупа дикий блеск в глазах, а в руках с жёлтыми ногтями сжат ржавый топор.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Zuvembie/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 4th; concentration +6)<p class=\"stat-block-2\">At will-<i>darkness</i></p><p class=\"stat-block-2\">3/day-<i>ghoul touch</i>, <i>scare</i> (DC 14)</p><p class=\"stat-block-2\">1/day-<i>animate dead</i>, <i>ray of exhaustion</i>, summon (level 3, 1d3 bat or bird swarms [use the same stats], 1d2 constrictor snakes, 1d3 venomous snakes, or 1d4 wolves)</p>"
+          "body": "зувемби не могут говорить, но их странные крики и свист пленяют умы тех, кто их слышит. Один раз в день зувемби может издать зов, и все живые существа с показателем Интеллекта 3 или выше в пределах облака радиусом 100 футов должны пройти испытание Воли со СЛ 16 и при провале двигаться к зувемби, используя самые прямые возможные средства. Если этот путь ведёт их в опасную область, например, через огонь или пропасть, существа получают шанс пройти второе испытание, чтобы прекратить эффект, прежде чем отправиться в опасность. Захваченные существа не могут предпринимать никаких действий, кроме самозащиты. Жертва в пределах 5 футов от зувемби просто стоит и не оказывает сопротивления атакам зувемби. Этот эффект продолжается до тех пор, пока зувемби продолжает свой зов в качестве основного действия каждый раунд. Это звуковой эффект очарования, воздействующий на разум, и не действует на глухих существ. СЛ испытания основана на Харизме.",
+          "name": "Трупный зов (Corpse Call) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Zuvembie/Special Abilities/Corpse Call",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Ability Focus (corpse call), Dodge, Toughness", 
-    "senses": "darkvision 60 ft.; Perception +10", 
-    "description": "This withered old corpse has a feral glint in her eyes and clasps a rusty axe in her yellow-nailed hands.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Zuvembie/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Zuvembies cannot speak, but their strange calls and whistles captivate the minds of those who hear them. Once per day, a zuvembie may call out, and all living creatures with an Intelligence score of 3 or higher within a 100-foot spread must succeed at a DC 16 Will save or move toward the zuvembie using the most direct means possible. If this path leads them into a dangerous area such as through fire or off a cliff, the creatures receive a second saving throw to end the effect before moving into peril. Captivated creatures can take no actions other than to defend themselves. A victim within 5 feet of the zuvembie simply stands and offers no resistance to the zuvembie's attacks. This effect continues for as long as the zuvembie continues its call as a standard action each round. This is a sonic mind-affecting charm effect, and has no effect on deaf creatures. The save DC is Charisma-based.", 
-                    "name": "Corpse Call", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Zuvembie/Special Abilities/Corpse Call", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Tied to the dark forces of nature and unholy magic, zuvembies employ fear and the wild creatures of the land to take their vengeance upon the living. Zuvembies appear to be withered, animate corpses but possess ruthless minds and blasphemous vigor. Revenge fuels a zuvembie, a hatefulness directed toward those who wronged it in life. Yet even when the last one who maligned it lies dead, its rage remains, turning against all who live, especially the relatives of the target of its original hate. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Most zuvembies willingly performed the vile rituals to attain vengeance through unlife, but the transformation can also be wrought upon a helpless victim. The method of transforming into a zuvembie involves the creation and consumption of a vial of <i>oil of animate dead</i>, plus the performance of additional dark rites that take a day to perform and cost 3,000 gp. The ritual kills the target, who must make a DC 20 Will save. Failure results in the victim's death, while success means it reanimates as a free-willed zuvembie. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Zuvembies stand between 5 and 6 feet tall and rarely weigh over 100 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "37 (5d8+15)", 
-    "wisdom": "14", 
-    "defensive_abilities": "channel resistance +4", 
-    "creature_type": "Undead", 
-    "dr": "5/piercing", 
-    "name": "Zuvembie", 
-    "base_attack": "+3", 
-    "skills": "Bluff +7, Knowledge (arcana) +8, Perception +10, Stealth +14", 
-    "reflex": "+3", 
-    "cmd": "17", 
-    "cmb": "+4", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary 3/Monsters/Zuvembie", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Связанные с тёмными силами природы и нечестивой магией, зувемби используют страх и диких существ земли, чтобы отомстить живым. Зувемби кажутся иссохшими, ожившими трупами, но обладают безжалостным разумом и богохульной силой. Месть подпитывает зувемби, а ненависть, направленная на тех, кто обидел его при жизни, ведёт его. Но даже когда последний обидчик мёртв, ярость остаётся, обращаясь против всех живых, особенно против родственников объекта изначальной ненависти.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Большинство зувемби охотно выполняли мерзкие ритуалы, чтобы отомстить через не-жизнь, но трансформация может быть совершена и в отношении беспомощной жертвы. Метод превращения в зувемби включает в себя создание и потребление флакона с маслом оживить мертвецов, а также выполнение дополнительных тёмных обрядов в течение целого дня и траты 3 000 зм на компоненты ритуала. Ритуал убивает цель, которая должна пройти испытание Воли со СЛ 20. Неудача приводит к смерти жертвы, а успех означает, что она поднимается как свободный от контроля зувемби.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Зувемби обычно ростом от 5 до 6 футов и редко весят более 100 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "37 (5d8+15)",
+  "wisdom": "14",
+  "defensive_abilities": "сопротивление проводимой энергии +4",
+  "creature_type": "Нежить",
+  "dr": "5/колющее",
+  "name": "Зувемби",
+  "base_attack": "+3",
+  "skills": "Блеф +7, Знание (магия) +8, Внимание +10, Скрытность +14",
+  "reflex": "+3",
+  "cmd": "17",
+  "cmb": "+4",
+  "will": "+6",
+  "url": "pfsrd://Bestiary 3/Monsters/Zuvembie",
+  "organization": "одиночка"
 }

@@ -1,90 +1,90 @@
 {
-    "dexterity": "15", 
-    "ac": "25, touch 10, flat-footed 23 (+2 Dex, +15 natural, -2 size)", 
-    "special_attacks": "acid spit, rend (1d10+11)", 
-    "intelligence": "14", 
-    "resist": "cold 10", 
-    "melee": "bite +21 (2d6+11), 2 claws +21 (1d10+11)", 
-    "cr": "13", 
-    "xp": "25,600", 
-    "speed": "50 ft., climb 30 ft.", 
-    "alignment": "CG", 
-    "size": "Huge", 
-    "languages": "Aklo, Common, Undercommon", 
-    "strength": "32", 
-    "constitution": "23", 
-    "space": "15 ft.", 
-    "treasure": "standard", 
-    "init": "+2", 
-    "environment": "underground", 
-    "source": "Bestiary 3", 
-    "charisma": "25", 
-    "immune": "acid", 
-    "fortitude": "+11", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "27, касание 12, врасплох 25 (+2 Лвк, +15 естественная)",
+  "special_attacks": "кислотный плевок, раздирание (2 удара когтями +21, 1d10+11)",
+  "intelligence": "14",
+  "resist": "холод 10",
+  "melee": "укус +21 (1d6+11), 2 удара когтями +21 (1d10+11)",
+  "cr": "13",
+  "xp": "25600",
+  "speed": "50 футов, лазание 30 футов",
+  "alignment": "ХД",
+  "size": "Огромный (длинный)",
+  "languages": "акло, всеобщий, подземный",
+  "strength": "32",
+  "constitution": "23",
+  "space": "15 футов",
+  "treasure": "обычные",
+  "init": "+2",
+  "environment": "подземелья",
+  "source": "Bestiary 3",
+  "charisma": "25",
+  "immune": "кислота",
+  "fortitude": "+11",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 16; концентрация 23):</p>\n<ul>\n<li>Неограниченно — <i>пляшущие огоньки</i>, <i>фейское сияние</i>.</li>\n<li>3/день — <i>барьер для вредителей</i> (СЛ 21), <i>гигантские насекомые</i>, <i>дневной свет</i>, <i>призыв ос</i>, <i>призыв стаи тварей</i>.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Сметающий удар, Сокрушительный удар, Стальная воля, Стрельба вблизи, Таран&#43;, Таран&#43;&#43;, Уверенное владение оружием (кислотный плевок)",
+  "senses": "виброчувствительность 100 футов, ночное зрение 60 футов; Внимание +22",
+  "description": "Из красиво переливающегося, покрытого шипами панциря огромного жука выглядывает голова гуманоида.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Azruverda/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 16th; concentration +23)<p class=\"stat-block-2\">At will-<i>dancing lights</i>, <i>faerie fire</i> </p><p class=\"stat-block-2\">3/day-<i>daylight</i>, <i>giant vermin</i>, <i>insect plague</i>, <i>repel vermin</i> (DC 21), <i>summon swarm</i></p>"
+          "body": "азруверда может выплюнуть струю кислоты в цель на расстоянии до 60 футов в качестве дистанционной атаки касанием, которая наносит 10d6 урона кислотой.",
+          "name": "Кислотный плевок (Acid Spit) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Azruverda/Special Abilities/Acid Spit",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "азруверда может мысленно контролировать вредителей с суммарным количеством КЗ до 32 (в два раза больше, чем КЗ народа в азруверды) одновременно с помощью комбинации сверхъестественных феромонов и магических манипуляций. Чтобы контролировать вредителя, азруверда должен быть в состоянии видеть его и находиться в пределах 120 футов. Попытка контролировать вредителя является основным действием и вредитель может сопротивляться этой попытке, пройдя испытание Воли со СЛ 25. Если паразит провалит это испытание, азруверда может быстро отдать простую мысленную команду, например “сражайся”, “иди сюда”, “иди туда” или “стой на месте”. Несмотря на то, что вредители подтипа стая состоят из тысяч особей, они также уязвимы к этой способности. Азруверда может освободить существо от этого контроля в качестве свободного действия. Подпавшие под эту способность вредители ведут себя нормально, если только азруверда активно не контролирует их, но никогда не нападают на своего хозяина азруверду. СЛ испытания основана на Харизме.",
+          "name": "Хозяин вредителей (Vermin Master) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Azruverda/Special Abilities/Vermin Master",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Awesome Blow, Combat Reflexes, Greater Bull Rush, Improved Bull Rush, Iron Will, Point-Blank Shot, Power Attack, Weapon Focus (acid spit)", 
-    "senses": "darkvision 60 ft., tremorsense 100 ft.; Perception +22", 
-    "description": "A humanoid head peers forth from this enormous creature's beautifully iridescent, spike-covered beetle carapace. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Azruverda/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "An azruverda can spit a stream of acid at a target within 60 feet as a ranged touch attack that deals 10d6 points of acid damage.", 
-                    "name": "Acid Spit", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Azruverda/Special Abilities/Acid Spit", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An azruverda can mentally control to up to 32 HD (twice the azruverda's racial Hit Dice) of vermin at any one time through a combination of supernatural pheromones and magical manipulation. To control a vermin, the azruverda must be able to see it, and it must be within 120 feet. Attempting to control a vermin is a standard action&mdash;the vermin can resist this attempt with a DC 25 Will save.  If the vermin fails this save, the azruverda can issue a simple mental command like &ldquo;fight,&rdquo; &ldquo;come here,&rdquo; &ldquo;go there,&rdquo; or &ldquo;stand still&rdquo; as a swift action. Though composed of thousands of individuals, vermin with the swarm subtype are vulnerable to this ability as well. An azruverda can release a creature from this control as a free action. Vermin affected by this ability act normally unless an azruverda is actively controlling it, but never attack their master azruverda. The save DC is Charisma-based.", 
-                    "name": "Vermin Master", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Azruverda/Special Abilities/Vermin Master", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Although repulsive in shape, these enormous, human-faced insectoid creatures are generally peaceful and serene. Left to its own devices, an azruverda is typically content to cultivate fungal gardens in deep underground sanctuaries. These gardens are beautiful to behold&mdash;masterful combinations of fungi, rocks, and other objects arranged in an artistic manner. Although generally solitary, azruverdas collaborate when a threat intrudes upon one of their underground homes. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Azruverdas stand 16 feet tall on their many legs and weigh close to 4,000 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "168 (16d8+96)", 
-    "reach": "15 ft.", 
-    "wisdom": "16", 
-    "creature_type": "Aberration", 
-    "special_qualities": "vermin master", 
-    "dr": "10/magic and slashing", 
-    "ranged": "acid spit +13 touch (10d6 acid)", 
-    "name": "Azruverda", 
-    "base_attack": "+12", 
-    "skills": "Climb +26, Handle Animal +17, Intimidate +26, Knowledge (dungeoneering) +12, Knowledge (nature) +12, Perception +22, Sense Motive +13, Spellcraft +15, Survival +16", 
-    "reflex": "+7", 
-    "cmd": "37 (39 vs. bull rush, 45 vs. trip)", 
-    "cmb": "+25 (+29 bull rush)", 
-    "will": "+15", 
-    "url": "pfsrd://Bestiary 3/Monsters/Azruverda", 
-    "organization": "solitary, pair, or brood (3-7)"
+      ]
+    },
+    {
+      "body": "<p>Несмотря на отталкивающую внешность, эти огромные насекомоподобные существа с человеческими лицами в целом миролюбивы и безмятежны. Предоставленные самим себе азруверды обычно довольствуются выращиванием грибных садов в глубоких подземных убежищах. На эти сады приятно смотреть — мастерски подобранные сочетания грибов, камней и других предметов, расположенных в художественной манере. Несмотря на то, что азруверды обычно живут в одиночестве, они объединяются, когда в одно из их подземных жилищ вторгается угроза.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Азруверды достигают 16 футов в высоту и весят около 4000 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "168 (16d8+96)",
+  "reach": "15 футов",
+  "wisdom": "16",
+  "creature_type": "Аберрация",
+  "special_qualities": "хозяин вредителей",
+  "dr": "10/магия и режущее",
+  "ranged": "кислотный плевок +13 (атака касанием, 10d6 кислотой)",
+  "name": "Азруверда",
+  "base_attack": "+12",
+  "skills": "Внимание +22, Выживание +16, Дрессировка +17, Запугивание +26, Знание (подземелья) +12, Знание (природа) +12, Колдовство +15, Лазание +26, Проницательность +13,",
+  "reflex": "+7",
+  "cmd": "37 (39 против тарана, 45 против сбивания с ног)",
+  "cmb": "+25 (+29 к тарану)",
+  "will": "+15",
+  "url": "pfsrd://Bestiary 3/Monsters/Azruverda",
+  "organization": "одиночка, пара или выводок (3-7)"
 }

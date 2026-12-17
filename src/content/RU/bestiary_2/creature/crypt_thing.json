@@ -1,84 +1,84 @@
 {
-    "dexterity": "14", 
-    "ac": "19, touch 13, flat-footed 16 (+2 Dex, +1 dodge, +6 natural)", 
-    "special_attacks": "teleporting burst", 
-    "intelligence": "13", 
-    "melee": "2 claws +10 (1d8+4)", 
-    "cr": "5", 
-    "xp": "1,600", 
-    "speed": "30 ft.", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Common", 
-    "strength": "19", 
-    "constitution": "-", 
-    "immune": "undead traits", 
-    "treasure": "standard", 
-    "init": "+6", 
-    "environment": "any underground", 
-    "source": "Bestiary 2", 
-    "charisma": "15", 
-    "fortitude": "+4", 
-    "spells": [
+  "dexterity": "14",
+  "ac": "19, касание 13, врасплох 16 (+2 Лвк, +6 естественная, +1 уклонение)",
+  "special_attacks": "взрыв телепортации",
+  "intelligence": "13",
+  "melee": "2 удара когтями +10 (1d8+4)",
+  "cr": "5",
+  "xp": "1600",
+  "speed": "30 футов",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "всеобщий",
+  "strength": "19",
+  "constitution": "-",
+  "immune": "особенности нежити",
+  "treasure": "обычные",
+  "init": "+6",
+  "environment": "любые подземелья",
+  "source": "Bestiary 2",
+  "charisma": "15",
+  "fortitude": "+4",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 8; концентрация +10):</b></p>\n<ul>\n    <li>3/день - быстрая дверь в пространстве.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Уворот, Улучшенная инициатива, Молниеносная реакция",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +15",
+  "description": "Кусочки кожистой плоти цепляются за тело этой скелетообразной фигуры, а две пылинки огненного света горят глубоко в её глазницах.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Crypt Thing/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 8th; concentration +10)<p class=\"stat-block-2\">3/day-quickened <i>dimension door</i></p>"
+          "body": "Один раз в день тварь из склепа может телепортировать всех существ в пределах 50 футов от себя в случайно определённые места. Тварь из склепа может воздействовать только на существ, о которых знает и до которых есть линия видимости. Успешное испытание Воли со СЛ 16 отменяет этот эффект. Провалившее испытание существо телепортируется в случайном направлении (бросьте 1d8, где 1 указывает на север, а остальные числа указывают на направление компаса по часовой стрелке) и на случайное расстояние (1d10 x 100 футов) от твари из склепа; определите направление каждого существа случайным образом. Телепортируемое существо прибывает в ближайшее к определённому ранее месту назначения свободное пространство, но должно появиться на твёрдой поверхности, способной выдержать его вес. Если в этом направлении нет подходящего места назначения, существо вообще не телепортируется. СЛ испытания основана на Харизме.",
+          "name": "Взрыв телепортации (Teleporting Burst) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Crypt Thing/Special Abilities/Teleporting Burst",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Dodge, Improved Initiative, Lightning Reflexes", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +15", 
-    "description": "Shreds of leathery flesh cling to this skeletal figure's body, while twin motes of fiery light glow deep in its eye sockets.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Crypt Thing/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per day, a crypt thing can teleport all creatures within 50 feet of it to randomly determined locations. The crypt thing can only affect creatures of which it is aware and to which it has line of sight. A successful DC 16 Will save negates this effect. An affected creature is teleported in a random direction (roll 1d8, with 1 indicating north and the other numbers indicating compass going clockwise) and a random distance (1d10 &times; 100 feet) away from the crypt thing; determine each creature's direction randomly. A teleported creature arrives in the closest open space to the determined destination, but must appear on a solid surface capable of supporting its weight. If there is no appropriate destination in that direction, the creature does not teleport at all. The save DC is Charisma-based.", 
-                    "name": "Teleporting Burst", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Crypt Thing/Special Abilities/Teleporting Burst", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Crypt things are undead creatures found guarding tombs, graves, and crypts. Necromancers and other spellcasters create them to guard such areas, and the crypt things never leave their appointed lairs, even to pursue enemies. Their warded area may be a single room or passage, an entire grave complex, or even a city-sized necropolis. Though naturally solitary, multiple crypt things may guard a common area, often in conjunction with constructs or other undead.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A crypt thing only initiates combat if it is attacked or if the object or crypt it is guarding is touched or entered. Until this condition is met, a crypt thing is content to remain motionless&mdash;it may even answer questions or otherwise interact with visitors if its master has directed it to do so. Rumors exist of variant crypt things that do not teleport their foes, but instead paralyze opponents and turn them invisible, leaving victims to helplessly watch their allies being torn apart by the angry guardian.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A 15th-level spellcaster can create a crypt thing using <i>create undead</i>. The spell also requires the creator or an assistant to be able to cast <i>teleport</i>, <i>greater teleport</i>, or <i>word of recall</i> (or provide this magic from a scroll or other source).</p>", 
-            "url": "pfsrd://Bestiary 2/Monsters/Crypt Thing/Creation", 
-            "type": "section", 
-            "name": "Creation", 
-            "source": "Bestiary 2"
-        }
-    ], 
-    "hp": "52 (8d8+16)", 
-    "wisdom": "14", 
-    "defensive_abilities": "channel resistance +2", 
-    "creature_type": "Undead", 
-    "dr": "10/bludgeoning or magic", 
-    "name": "Crypt Thing", 
-    "base_attack": "+6", 
-    "skills": "Bluff +6, Intimidate +13, Knowledge (arcana) +6, Knowledge (dungeoneering) +5, Knowledge (history) +3, Perception +15, Sense Motive +15, Stealth +9", 
-    "reflex": "+6", 
-    "cmd": "23", 
-    "cmb": "+10", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 2/Monsters/Crypt Thing", 
-    "aura": "fear (10 ft., frightened for 1d4 rounds, Will DC 16 negates)", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Твари из склепа - это существа-нежить, охраняющие гробницы, могилы и склепы. Некроманты и другие заклинатели создают их для охраны таких областей, и твари из склепа никогда не покидают назначенных им логовищ, даже для преследования врагов. Их охраняемой территорией может быть отдельная комната или проход, целый могильный комплекс или даже некрополь размером с город. Хотя по своей природе они одиночки, несколько тварей из склепа могут охранять общую территорию, часто в сочетании с конструкциями или другой нежитью.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Тварь из склепа начинает бой только в том случае, если на него нападают или если к предмету или склепу, который он охраняет, прикоснулись или вошли в него. До тех пор, пока это условие не будет соблюдено, тварь из склепа будет оставаться неподвижной - она может даже отвечать на вопросы или иным образом взаимодействовать с посетителями, если её хозяин приказал ей это сделать. Ходят слухи о различных тварях из склепа, которые не телепортируют своих противников, а вместо этого парализуют противников и делают их невидимыми, оставляя жертв беспомощно смотреть, как их союзников разрывает на части разъярённый страж.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>A 15th-level spellcaster can create a crypt thing using <i>create undead</i>. The spell also requires the creator or an assistant to be able to cast <i>teleport</i>, <i>greater teleport</i>, or <i>word of recall</i> (or provide this magic from a scroll or other source).</p>",
+      "url": "pfsrd://Bestiary 2/Monsters/Crypt Thing/Creation",
+      "type": "section",
+      "name": "Creation",
+      "source": "Bestiary 2"
+    }
+  ],
+  "hp": "52 (8d8+16)",
+  "wisdom": "14",
+  "defensive_abilities": "сопротивление проводимой энергии +2",
+  "creature_type": "Нежить",
+  "dr": "10/дробящее или магия",
+  "name": "Тварь из склепа",
+  "base_attack": "+6",
+  "skills": "Блеф +6, Запугивание +13, Знание (магия) +6, Знание (подземелья) +5, Знание (история) +3, Внимание +15, Проницательность +15, Скрытность +9",
+  "reflex": "+6",
+  "cmd": "23",
+  "cmb": "+10",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 2/Monsters/Crypt Thing",
+  "aura": "ужас (10 футов, испуг до 1d4 раундов, Воли со СЛ 16 отменяет)",
+  "organization": "одиночка"
 }

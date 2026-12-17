@@ -1,117 +1,117 @@
 {
-    "dexterity": "16", 
-    "ac": "17, touch 15, flat-footed 13 (+3 Dex, +1 dodge, +2 natural, +1 size)", 
-    "intelligence": "10", 
-    "melee": "spear +2 (1d6+1/\u00d73)", 
-    "cr": "1/2", 
-    "xp": "200", 
-    "speed": "30 ft., fly 40 ft. (poor)", 
-    "alignment": "CN", 
-    "size": "Small", 
-    "languages": "Common, Sylvan", 
-    "strength": "12", 
-    "constitution": "11", 
-    "treasure": "NPC gear (spear, other treasure)", 
-    "init": "+3", 
-    "environment": "temperate forests or jungles", 
-    "source": "Bestiary 4", 
-    "charisma": "17", 
-    "fortitude": "+0", 
-    "spells": [
+  "dexterity": "16",
+  "ac": "17, касание 15, врасплох 13 (+3 Лвк, +1 уклонение, +2 естественная броня, +1 размер)",
+  "intelligence": "10",
+  "melee": "копье +2 (1d6+1/×3)",
+  "cr": "1/2",
+  "xp": "200",
+  "speed": "30 футов, полёт 40 футов (плохая манёвренность)",
+  "alignment": "ХН",
+  "size": "Небольшой",
+  "languages": "всеобщий, сильван",
+  "strength": "12",
+  "constitution": "11",
+  "treasure": "снаряжение NPC (копье, прочие сокровища)",
+  "init": "+3",
+  "environment": "умеренные леса или джунгли",
+  "source": "Bestiary 4",
+  "charisma": "17",
+  "fortitude": "+0",
+  "spells": [
+    {
+      "bloodline spell-like abilities": "<p class=\"indent\">Псевдозаклинания (УЗ 1; концентрация +4)<br>1/день — опутывание, легкий шаг<sup>APG</sup></p>\n<p class=\"indent\">Наследственные псевдозаклинания (УЗ 1; концентрация +4)<br>6/день — смешащее касание</p>"
+    },
+    {
+      "sorcerer spells known": "<p class=\"indent\">Известные заклинания чародея (УЗ 1; концентрация +4)<br>1 круг (4/день) — цветные брызги (СЛ 14), волшебная стрела<br>0 круг (неограниченно) — пляшущие огоньки, ступор (СЛ 15), призрачный звук (СЛ 13), ледяной луч</p>"
+    },
+    {
+      "gathlain spell-like abilities": "<p class=\"indent\">Псевдозаклинания (УЗ 1; концентрация +4)<br>1/день — опутывание, легкий шаг<sup>APG</sup></p>\n<p class=\"indent\">Наследственные псевдозаклинания (УЗ 1; концентрация +4)<br>6/день — смешащее касание</p>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Уворот, Заклинания без реагентов",
+  "senses": "сумеречное зрение; Внимание -1",
+  "description": "Из тела этой гибкой феи вырастают крылья, состоящие из веток и лиан.",
+  "sections": [
+    {
+      "body": "<p>Согласно некоторым балладам о феях гатлейны были одним из первых народов, появившихся в мире фей. Они были созданы из семян огромного волшебного дерева, с омелой внутри плоти, формирующей их странные крылья</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Эти существа озорные и капризные и обладают противоречивыми темпераментами. Всё, чего они хотят - это развлекаться и утолять безмерное любопытство к окружающему миру. Именно это любопытство заставило многих из них мигрировать на Материальный План и отправиться на поиски приключений. Эти гатлейны часто ищут гномов и пытаются с ними смешаться. Однако гномы часто находят гатлейнов слишком недисциплинированными, непостоянными и глупыми.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Gathlains are defined by their class levels&mdash;they don't have racial Hit Dice. All gathlains have the following racial traits.</p>",
+      "name": "Gathlain",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Gathlain/Gathlain",
+      "type": "race",
+      "subtype": "monster_race",
+      "sections": [
         {
-            "bloodline spell-like abilities": "(CL 1st; concentration +4)<p class=\"stat-block-2\">6/day-laughing touch<i></i></p>"
-        }, 
+          "body": "<p>Gathlains are quick, with dynamic and engaging personalities, but are rather fragile.</p>",
+          "url": "pfsrd://Bestiary 4/Monsters/Gathlain/Gathlain/+2 Dexterity/–2 Constitution/+2 Charisma",
+          "type": "section",
+          "name": "+2 Dexterity, –2 Constitution, +2 Charisma",
+          "source": "Bestiary 4"
+        },
         {
-            "sorcerer spells known": "(CL 1st; concentration +4)<p class=\"stat-block-2\">1st (4/day)-<i>color spray</i> (DC 14), <i>magic missile</i></p><p class=\"stat-block-2\">0 (at will)-<i>dancing lights</i>, <i>daze</i> (DC 15), <i>ghost sound</i> (DC 13), <i>ray of frost</i></p><p class=\"stat-block-2\"><b>Bloodline</b> fey</p>"
-        }, 
+          "body": "<p>Gathlains are Small and gain a +1 size bonus on attack rolls, a -1 penalty on combat maneuver checks and to CMD, a +2 bonus on Fly checks, and a +4 size bonus on Stealth checks.</p>",
+          "url": "pfsrd://Bestiary 4/Monsters/Gathlain/Gathlain/Small",
+          "type": "section",
+          "name": "Small",
+          "source": "Bestiary 4"
+        },
         {
-            "gathlain spell-like abilities": "(CL 1st; concentration +4)<p class=\"stat-block-2\">1/day-<i>entangle</i>, <i>feather step</i></p>"
+          "body": "<p>Gathlains have a base speed of 30 feet and a fly speed of 40 feet (poor).</p>",
+          "source": "Bestiary 4",
+          "type": "section",
+          "name": "Обычная скорость"
+        },
+        {
+          "body": "<p>Gathlains can see twice as far as humans in dim light.</p>",
+          "source": "Bestiary 4",
+          "type": "section",
+          "name": "Сумеречное зрение"
+        },
+        {
+          "body": "<p>Gathlains have a +1 natural armor bonus.</p>",
+          "url": "pfsrd://Bestiary 4/Monsters/Gathlain/Gathlain/Natural Armor",
+          "type": "section",
+          "name": "Natural Armor",
+          "source": "Bestiary 4"
+        },
+        {
+          "body": "<p>1/day&mdash;<i>entangle</i>, <i>feather step</i> (caster level equals the gathlain's character level).</p>",
+          "url": "pfsrd://Bestiary 4/Monsters/Gathlain/Gathlain/Spell-Like Abilities",
+          "type": "section",
+          "name": "Псевдозаклинания",
+          "source": "Bestiary 4"
+        },
+        {
+          "body": "<p>Gathlains speak Common and Sylvan. A gathlain with a high Intelligence score can choose from the following languages: Draconic, Elven, Goblin, Halfling, and Orc.</p>",
+          "source": "Bestiary 4",
+          "type": "section",
+          "name": "Языки"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Eschew Materials", 
-    "senses": "low-light vision; Perception \u20131", 
-    "description": "Wings composed of wood and vines grow out of the body of this lithesome fey.", 
-    "sections": [
-        {
-            "body": "<p>According to some fey ballads, gathlains were one of the first peoples awakened in the primal world of fey. They were created from the seeds of an enormous magical tree, with the tree's mistletoe grown into their flesh forming their strange wings.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Mischievous and capricious, these creatures have discordant temperaments. They act purely to entertain themselves and sate their immense curiosity about the world around them. That very curiosity has caused many to migrate to the Material Plane and adventure there. These gathlains seek out and attempt to mingle with gnomes. However, gnomes often find gathlains too undisciplined, random, and foolish for their tastes.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Gathlains are defined by their class levels&mdash;they don't have racial Hit Dice. All gathlains have the following racial traits.</p>", 
-            "name": "Gathlain", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Gathlain/Gathlain", 
-            "type": "race", 
-            "subtype": "monster_race", 
-            "sections": [
-                {
-                    "body": "<p>Gathlains are quick, with dynamic and engaging personalities, but are rather fragile.</p>", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Gathlain/Gathlain/+2 Dexterity/\u20132 Constitution/+2 Charisma", 
-                    "type": "section", 
-                    "name": "+2 Dexterity, \u20132 Constitution, +2 Charisma", 
-                    "source": "Bestiary 4"
-                }, 
-                {
-                    "body": "<p>Gathlains are Small and gain a +1 size bonus on attack rolls, a -1 penalty on combat maneuver checks and to CMD, a +2 bonus on Fly checks, and a +4 size bonus on Stealth checks.</p>", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Gathlain/Gathlain/Small", 
-                    "type": "section", 
-                    "name": "Small", 
-                    "source": "Bestiary 4"
-                }, 
-                {
-                    "body": "<p>Gathlains have a base speed of 30 feet and a fly speed of 40 feet (poor).</p>", 
-                    "source": "Bestiary 4", 
-                    "type": "section", 
-                    "name": "Normal Speed"
-                }, 
-                {
-                    "body": "<p>Gathlains can see twice as far as humans in dim light.</p>", 
-                    "source": "Bestiary 4", 
-                    "type": "section", 
-                    "name": "Low-Light Vision"
-                }, 
-                {
-                    "body": "<p>Gathlains have a +1 natural armor bonus.</p>", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Gathlain/Gathlain/Natural Armor", 
-                    "type": "section", 
-                    "name": "Natural Armor", 
-                    "source": "Bestiary 4"
-                }, 
-                {
-                    "body": "<p>1/day&mdash;<i>entangle</i>, <i>feather step</i> (caster level equals the gathlain's character level).</p>", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Gathlain/Gathlain/Spell-Like Abilities", 
-                    "type": "section", 
-                    "name": "Spell-Like Abilities", 
-                    "source": "Bestiary 4"
-                }, 
-                {
-                    "body": "<p>Gathlains speak Common and Sylvan. A gathlain with a high Intelligence score can choose from the following languages: Draconic, Elven, Goblin, Halfling, and Orc.</p>", 
-                    "source": "Bestiary 4", 
-                    "type": "section", 
-                    "name": "Languages"
-                }
-            ]
-        }
-    ], 
-    "hp": "7 (1d6+1)", 
-    "wisdom": "8", 
-    "creature_type": "Fey", 
-    "special_qualities": "bloodline arcana (+2 DC for compulsion spells)", 
-    "name": "Gathlain", 
-    "base_attack": "+0", 
-    "level": "sorcerer 1", 
-    "skills": "Fly +1, Knowledge (arcana) +4, Spellcraft +4", 
-    "reflex": "+3", 
-    "cmd": "14", 
-    "cmb": "+0", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary 4/Monsters/Gathlain", 
-    "organization": "solitary, flight (2\u20136), or grove (2\u201312)"
+      ]
+    }
+  ],
+  "hp": "7 (1d6+1)",
+  "wisdom": "8",
+  "creature_type": "Фея",
+  "special_qualities": "тайна наследия (+2 СЛ для заклинания принуждения)",
+  "name": "Гатлейн",
+  "base_attack": "+0",
+  "level": "sorcerer 1",
+  "skills": "Полет +1, Знание (магия) +4, Колдовство +4",
+  "reflex": "+3",
+  "cmd": "14",
+  "cmb": "+0",
+  "will": "+1",
+  "url": "pfsrd://Bestiary 4/Monsters/Gathlain",
+  "organization": "одиночка, стая (2–6), или роща (2–12)"
 }

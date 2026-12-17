@@ -1,96 +1,96 @@
 {
-    "dexterity": "8", 
-    "ac": "16, touch 9, flat-footed 16 (-1 Dex, +7 natural)", 
-    "special_attacks": "death flood, push (water blast, 5 ft.)", 
-    "intelligence": "12", 
-    "melee": "bite +11 (1d8+4), 2 tentacles +6 (1d4+2 plus trip)", 
-    "cr": "5", 
-    "xp": "1,600", 
-    "speed": "30 ft., swim 60 ft.", 
-    "alignment": "CN", 
-    "size": "Medium", 
-    "languages": "Aquan, Sylvan", 
-    "strength": "18", 
-    "constitution": "19", 
-    "treasure": "standard", 
-    "init": "-1", 
-    "environment": "any water or coastlines", 
-    "source": "Bestiary 3", 
-    "charisma": "15", 
-    "fortitude": "+11", 
-    "spells": [
+  "dexterity": "8",
+  "ac": "16, касание 9, врасплох 16 (-1 Лвк, +7 естественная)",
+  "special_attacks": "отталкивание (водяной заряд, 5 футов), потоп смерти",
+  "intelligence": "12",
+  "melee": "укус +11 (1d8+4), 2 щупальца +6 (1d4+2 и сбивание с ног)",
+  "cr": "5",
+  "xp": "1600",
+  "speed": "30 футов, плавание 60 футов",
+  "alignment": "ХН",
+  "size": "Средний",
+  "languages": "акван, сильван",
+  "strength": "18",
+  "constitution": "19",
+  "treasure": "обычные",
+  "init": "-1",
+  "environment": "любые воды или береговая линия",
+  "source": "Bestiary 3",
+  "charisma": "15",
+  "fortitude": "+11",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 7; концентрация +9):</p>\n<ul>\n    <li>Неограниченно — <i>власть над водой</i>.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Внушительная стойкость, Стальная воля, Уверенное владение оружием (водяной заряд)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +1",
+  "description": "Из брюха этой четырехглазой рыбы растёт несколько щупалец, с которых капает вода, а из спины торчат длинные плавники.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Grodair/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 7th; concentration +9)<p class=\"stat-block-2\">At will-<i>control water</i></p>"
+          "body": "дистанционная атака гродайра — это струя воды, выбрасываемая под высоким давлением на дистанцию 60 футов (без шага дистанции).",
+          "name": "Водяной заряд (Water Blast) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Grodair/Special Abilities/Death Flood",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "если убить гродайра, его немедленно разорвёт изнутри давлением воды. Взрыв наносит 5d6 дробящего урона в радиусе 15 футов (испытание Реакции со СЛ 17 уменьшает урон вдвое). После взрыва можно успешной проверкой Выживания со СЛ 25 добыть из останков гроздь странных органов. Эти органы действуют в течение 2d6 часов как <i>источник бесконечной воды</i>, но дают только струйку или фонтан. Если провалить проверку Выживания на 5 или более, гроздь органов лопнет, нанося этому существу дополнительно 2d6 урона (без испытания), и органы будут полностью уничтожены. СЛ испытания зависит от Выносливости гродайра.",
+          "name": "Потоп смерти (Death Flood) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Grodair/Special Abilities/Muddy Field",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "когда гродайр на песке, земле или другом достаточно рыхлом грунте, он может в качестве основного действия залить окружающую его область стоячей водой. В результате земля в пределах 15 футов от гродайра считается мелкой топью. Вода не уходит, пока гродайр остаётся в пределах 15 футов и хочет поддерживать наличие воды. Как только гродайр погибает или выходит из этой области, болото исчезает.",
+          "name": "Создание топи (Muddy Field) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Grodair/Special Abilities/Water Blast",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Great Fortitude, Iron Will, Weapon Focus (water blast)", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +1", 
-    "description": "Several water-dripping tentacles sprout from this four-eyed fish's belly, while long fins protrude from its back.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Grodair/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "When a grodair is killed, it immediately explodes in a 15-foot-radius burst of highly pressurized water that deals 5d6 points of bludgeoning damage (DC 17 Reflex for half). After the explosion, a successful DC 25 Survival check allows a creature to recover a cluster of strange organs from the remains. This cluster functions as a decanter of endless water for 2d6 hours, but can only produce a &ldquo;stream&rdquo; or &ldquo;fountain&rdquo; effect. Failing this Survival check by 5 or more causes the cluster to burst, dealing an additional 2d6 points of damage to that creature (no save) and destroying the organs entirely. The save DC is Constitution-based.", 
-                    "name": "Death Flood", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Grodair/Special Abilities/Death Flood", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a standard action when on sand, soil, or other types of loose earth, a grodair can gush standing water into the area surrounding it. Upon doing so, the land within 15 feet of the grodair is treated as a shallow bog. This water remains as long as the grodair is within 15 feet and wishes to maintain the water. The bog instantly disperses as soon as the grodair is killed or moves out of the area.", 
-                    "name": "Muddy Field", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Grodair/Special Abilities/Muddy Field", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The grodair's ranged attack is a pressurized blast of water. This attack has a range of 60 feet with no range increment.", 
-                    "name": "Water Blast", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Grodair/Special Abilities/Water Blast", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>A grodair is a bloated aquatic creature from the primal world of the fey. The bulbous sac on its spine is an extradimensional space that can contain thousands of gallons of water. The creature drains water (including small bits of debris and even very small creatures) from one place and releases it in another, typically creating boggy areas as it moves so it can travel more quickly than its tentacles can carry it. A grodair can rise up to 6 feet on its tentacles, measures 7 feet long, and weighs about 400 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A grodair is intelligent, but extremely absentminded and careless. Its memory is poor, and it has difficulty remembering things it was told even 5 minutes prior&mdash;though it can recall some events of the distant past with perfect (and often frustrating) clarity.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "66 (7d10+28)", 
-    "wisdom": "13", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "amphibious, muddy field", 
-    "ranged": "water blast +7 touch (1d8 plus push)", 
-    "name": "Grodair", 
-    "base_attack": "+7", 
-    "skills": "Knowledge (nature) +8, Survival +8, Swim +22", 
-    "reflex": "+4", 
-    "cmd": "20 (24 vs. trip)", 
-    "cmb": "+11", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary 3/Monsters/Grodair", 
-    "organization": "solitary", 
-    "creature_subtype": "aquatic, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Гродайр — раздутое водное существо из первобытного мира фей. Луковичный мешок на его позвоночнике представляет собой внепространственный карман, который может содержать тысячи галлонов воды. Существо высасывает воду (включая мелкие обломки и даже очень маленьких существ) из одного места и выпускает её в другом, обычно создавая заболоченные участки во время движения, чтобы оно могло двигаться быстрее, чем с помощью щупалец. Гродайр может подняться на высоту до 6 футов на своих щупальцах, имеет длину 7 футов и весит около 400 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Гродайр умён, но крайне рассеян и небрежен. У него плохая память, и ему трудно вспомнить то, что ему сказали даже 5 минут назад, хотя он может вспомнить некоторые события далёкого прошлого с идеальной (и часто разочаровывающей) ясностью.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "66 (7d10+28)",
+  "wisdom": "13",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "амфибия, создание топи",
+  "ranged": "водяной заряд +7 (атака касанием, 1d8 и отталкивание)",
+  "name": "Гродаир",
+  "base_attack": "+7",
+  "skills": "Выживание +8, Знание (природа) +8, Плавание +22",
+  "reflex": "+4",
+  "cmd": "20 (24 против сбивания с ног)",
+  "cmb": "+11",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 3/Monsters/Grodair",
+  "organization": "одиночка",
+  "creature_subtype": "подводный, экстрапланарный"
 }

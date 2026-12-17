@@ -1,92 +1,92 @@
 {
-    "dexterity": "10", 
-    "ac": "17, touch 11, flat-footed 17 (+6 natural, +1 size)", 
-    "intelligence": "-", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "10 ft.", 
-    "alignment": "N", 
-    "size": "Small", 
-    "strength": "5", 
-    "constitution": "15", 
-    "immune": "acid, plant traits", 
-    "treasure": "incidental", 
-    "init": "+0", 
-    "environment": "any underground", 
-    "source": "Bestiary 2", 
-    "charisma": "1", 
-    "fortitude": "+7", 
-    "type": "creature", 
-    "senses": "tremorsense 30 ft.; Perception +0", 
-    "description": "This tangle of purple-capped mushrooms growing out of a nasty green sludge shudders and writhes, wafting tendrils of smoke. ", 
-    "sections": [
+  "dexterity": "10",
+  "ac": "16, касание 10, врасплох 16 (+6 естественная)",
+  "intelligence": "-",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "10 футов",
+  "alignment": "Н",
+  "size": "Небольшой",
+  "strength": "5",
+  "constitution": "15",
+  "immune": "кислота, особенности растений",
+  "treasure": "скудные",
+  "init": "+0",
+  "environment": "любые подземелья",
+  "source": "Bestiary 2",
+  "charisma": "1",
+  "fortitude": "+7",
+  "type": "creature",
+  "senses": "виброчувствительность 30 футов; Внимание +0",
+  "description": "Этот клубок грибов с фиолетовыми шляпками, выросший из противной зеленой тины, вздрагивает и корчится, выпуская щупальца дыма.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Phycomid/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Phycomid/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A phycomid attacks by firing a glob of acid from one of its several mushroom-like stalks. This attack has a range increment of 10 feet. A phycomid can fire up to six acid pellets per minute&mdash;during rounds in which the fungus has no acid pellets, it has no method of attacking at all and must wait until its acid stores replenish in 4 rounds before continuing a battle.", 
-                    "name": "Acid Pellet", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Phycomid/Special Abilities/Acid Pellet", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Any creature that takes damage from a phycomid's acid pellet (or consumes even a small portion of the fungus) becomes exposed to the fungus's spores. These spores grow quickly in living creatures. This affliction is a disease effect, although its course runs much faster than most diseases and is more poison-like in its speed, and like a poison, the spores &ldquo;burn out&rdquo; after a short period. A creature that is slain by a phycomid spore infestation bursts open in 1d4 rounds as a fully grown new phycomid emerges. The save DC is Constitution-based.", 
-                    "name": "Spores", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Phycomid/Special Abilities/Spores", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "name": "Phycomid Spores", 
-                    "source": "Bestiary 2", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Phycomid/Special Abilities/Phycomid Spores", 
-                    "contracted": "injury or ingested", 
-                    "effect": "1d2 Constitution damage", 
-                    "subtype": "disease", 
-                    "cure": "1 save", 
-                    "frequency": "1/round for 6 rounds", 
-                    "save": "Fortitude DC 15, ", 
-                    "type": "affliction"
-                }
-            ]
-        }, 
+          "body": "фикомид атакует, выстреливая шариком кислоты из одного из своих грибовидных побегов. Это атака с шагом дистанции 10 футов. Фикомид выбрасывает до 6 кислотных шариков в минуту. В те раунды, когда у гриба нет шариков, он вообще не может атаковать и должен выждать 4 раунда, пока не восстановится запас кислоты, прежде чем продолжить битву.",
+          "name": "Кислотный шарик (Acid Pellet) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Phycomid/Special Abilities/Acid Pellet",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Typically found in damp dungeons, refuse heaps, and forgotten, filthy chambers, phycomids are dangerous fungoid creatures that grow in small, steaming patches among decomposing organic matter. The phycomid's main body is a mass of green-brown mold that can slither and move when necessary to seek out new carrion to feed upon. Numerous mushrooms sprout from the main body&mdash;vile green stalks topped with purple or red caps that seem to steam with rank-smelling smoke. This smoke is in fact vapor escaping from the numerous globs of acid the plant produces as a method of both self-defense and reproduction.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "любое существо, которому фикомид нанёс урон кислотными шариками (или съевшее даже маленький кусочек этого гриба), подвергается воздействию его спор. В живом существе споры быстро прорастают. Это эффект болезни, но развивается он гораздо быстрее большинства болезней, приближаясь по скорости к отравлению. Как и яд, споры через некоторое время «выдыхаются». Существо, погибшее от заражения спорами фикомида, через 1d4 раунда взрывается, и из него вылезает полностью сформировавшийся фикомид. <p><dfn>Споры фикомида:</dfn> болезнь - ранение или пища; Испытание: Стойкости со СЛ 15; Частота: 1/раунд до 6 раундов; Действие: 1d2 урона Выносливости; Лечение: 1 испытание. СЛ испытания зависит от Выносливости фикомида.</p>",
+          "name": "Споры (Spores) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Phycomid/Special Abilities/Spores",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>This acidic substance is expelled from the phycomid whenever it senses movement nearby, and seasoned adventurers can often trick a phycomid into giving away its true nature by simulating movement within range of the fungus. Less fortunate encounters are typically marked by large infestations of phycomids growing among a scattered collection of dead bodies. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Because of the filthy environment in which this fungus thrives, goblins are one of the few races that have learned to coexist with phycomids. Not content to simply give the fungi a wide berth, these foolish goblins actually harvest the phycomids, prodding them into positions in their warrens where they can serve as guards and sentinels, utilizing long poles they call &ldquo;slime sticks&rdquo; or placing delicious-smelling carrion to attract the fungus to a desired position. Although phycomids are deadly to eat, many goblin tribes view those who eat a phycomid mushroom and survive as great heroes. Needless to say, most goblin lairs that attempt to utilize phycomids as guardians eventually become nothing more than phycomid lairs&mdash;a goblin tribe's luck can only hold up for so long, after all.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "name": "Споры фикомида",
+          "source": "Bestiary 2",
+          "url": "pfsrd://Bestiary 2/Monsters/Phycomid/Special Abilities/Phycomid Spores",
+          "contracted": "пища, ранение",
+          "effect": "1d2 урона Выносливости",
+          "subtype": "disease",
+          "cure": "1 испытание",
+          "frequency": "1/раунд до 6 раундов",
+          "save": "Стойкости СЛ 15",
+          "type": "affliction"
         }
-    ], 
-    "hp": "39 (6d8+12)", 
-    "wisdom": "11", 
-    "creature_type": "Plant", 
-    "ranged": "acid pellet +5 touch (2d6 acid plus spores)", 
-    "name": "Phycomid", 
-    "base_attack": "+4", 
-    "url": "pfsrd://Bestiary 2/Monsters/Phycomid", 
-    "reflex": "+2", 
-    "cmd": "10 (can't be tripped)", 
-    "cmb": "+0", 
-    "will": "+2", 
-    "organization": "solitary or infestation (2-8)"
+      ]
+    },
+    {
+      "body": "<p>Как правило, встречающиеся во влажных подземельях, кучах мусора и забытых грязных камерах, фикомиды представляют собой опасные грибовидные существа, которые растут небольшими дымящимися пятнами среди разлагающегося органического вещества. Основное тело фикомида представляет собой массу зелёно-коричневой плесени, которая может скользить и двигаться, когда это необходимо, в поисках новой падали для кормления. Из основного тела вырастают многочисленные грибы - мерзкие зелёные ножки с пурпурными или красными шляпками, которые, кажется, испаряются вонючим дымом. Этот дым на самом деле является паром, выделяемым многочисленными каплями кислоты, которые растение производит как метод самозащиты и размножения.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Это кислое вещество выбрасывается фикомидом всякий раз, когда он чувствует движение поблизости, и опытные искатели приключений часто могут обманом заставить фикомида выдать свою истинную природу, симулируя движение в пределах досягаемости гриба. Менее удачливые встречи обычно отмечены большим количеством фикомидов, растущих среди разбросанных трупов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Из-за грязной среды, в которой процветает этот грибок, гоблины - одна из немногих рас, которые научились сосуществовать с фикомидами. Не довольствуясь тем, чтобы просто обойти грибы стороной, эти глупые гоблины собирают фикомидов, подталкивая их к местам в своих норах, где те могут служить охранниками и часовыми, используя длинные шесты, которые они называют «слизневыми палочками», или размещая восхитительно пахнущую падаль, чтобы привлечь гриб в желаемое местоположение. Хотя фикомиды смертельно опасны, многие племена гоблинов считают тех, кто съел фикомид и выжил, великими героями. Излишне говорить, что большинство логовищ гоблинов, которые пытаются использовать фикомидов в качестве стражей, в конечном итоге становятся не чем иным, как логовами фикомидов - в конце концов, удача племени гоблинов не может длиться так долго.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "39 (6d8+12)",
+  "wisdom": "11",
+  "creature_type": "Растение",
+  "ranged": "кислотный шарик +4 (атака касанием, 2d6 урона кислотой и споры)",
+  "name": "Фикомид",
+  "base_attack": "+4",
+  "url": "pfsrd://Bestiary 2/Monsters/Phycomid",
+  "reflex": "+2",
+  "cmd": "10 (нельзя сбить с ног)",
+  "cmb": "+0",
+  "will": "+2",
+  "organization": "одиночка или нашествие (2-8)"
 }

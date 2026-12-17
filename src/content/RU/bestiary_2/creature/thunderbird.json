@@ -1,97 +1,97 @@
 {
-    "dexterity": "17", 
-    "ac": "25, touch 10, flat-footed 21 (+3 Dex, +1 dodge, +15 natural, -4 size)", 
-    "intelligence": "12", 
-    "melee": "2 claws +18 (2d6+8/19-20 plus grab), bite +18 (2d8+8/19-20)", 
-    "cr": "11", 
-    "xp": "12,800", 
-    "speed": "30 ft., fly 120 ft. (good)", 
-    "alignment": "N", 
-    "size": "Gargantuan", 
-    "languages": "Auran", 
-    "strength": "26", 
-    "constitution": "21", 
-    "space": "20 ft.", 
-    "treasure": "none", 
-    "init": "+7", 
-    "environment": "any hills or mountains", 
-    "source": "Bestiary 2", 
-    "charisma": "13", 
-    "immune": "electricity, sonic", 
-    "fortitude": "+14", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "29, касание 14, врасплох 25 (+3 Лвк, +15 естественная, +1 уклонение)",
+  "intelligence": "12",
+  "melee": "2 удара когтями +18 (2d6+8/19-20 и захват), укус +18 (2d8+8/19-20)",
+  "cr": "11",
+  "xp": "12800",
+  "speed": "30 футов, полёт 120 футов (хорошая маневренность)",
+  "alignment": "Н",
+  "size": "Гигантский (высокий)",
+  "languages": "ауран",
+  "strength": "26",
+  "constitution": "21",
+  "space": "20 футов",
+  "treasure": "нет",
+  "init": "+7",
+  "environment": "любые холмы или горы",
+  "source": "Bestiary 2",
+  "charisma": "13",
+  "immune": "звук, электричество",
+  "fortitude": "+14",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 11; концентрация +12):</b></p>\n<ul>\n    <li>Неограниченно - управление погодой.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Критическая точность, Сокрушительный удар, Стальная воля, Уворот, Улучшенная инициатива, Улучшенный критический удар (удар когтями), Улучшенный критический удар (укус)",
+  "senses": "ночное зрение 60 футов, око бури, сумеречное зрение; Внимание +20",
+  "description": "Перья этой огромной птицы по цвету напоминают затянутое грозовыми тучами небо. Сходство лишь усиливается проблесками молний, пробегающими по телу.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Thunderbird/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 11th; concentration +12)<p class=\"stat-block-2\">At will-<i>control weather</i></p>"
+          "body": "в качестве основного действия гром-птица может выпустить из распростёртых крыльев молнию, сопровождающуюся раскатом грома. Дистанция этой атаки 200 футов (без шага дистанции), для попадания требуется успешная дистанционная атака касанием. В случае критического удара цель разряда молнии должна пройти испытание Стойкости со СЛ 22 и при провале на 1 раунд ввергается в шок и глохнет. СЛ испытания зависит от Выносливости гром-птицы.",
+          "name": "Разряд молнии (Thunderbolt) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Thunderbird/Special Abilities/Thunderbolt",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "гром-птицу окружает облако крепкого ветра радиусом 100 футов, дующего от неё во все стороны и быстро стихающего на границе ауры. В области действия ауры гаснет открытый огонь, а проверки Полёта и атак дистанционным оружием (за исключением осадных орудий) получают штраф -4. Чтобы двигаться к гром-птице, существа небольшого размера должны успешно пройти проверку Силы со СЛ 10 (если стоят на земле) или Полёта со СЛ 20 (если летят), а существ маленького и меньшего размера может отбросить порывом ветра (на 1d4x10 футов, если они стоят на земле и провалят проверку Силы со СЛ 15, или на 2d6x10 футов, если они летят и провалят проверку Полёта со СЛ 25). Отброшенные существа на земле получают 1d4 несмертельного урона за каждые 10 футов, а отброшенные существа в воздухе получают 2d6 несмертельного урона вне зависимости от того, насколько далеко их отбросило. Кроме того, раз в 1d4 раунда в случайно выбранное существо в области ауры (за исключением самой гром-птицы) ударяет молния, нанося ему 12d6 урона электричеством (испытание Реакции со СЛ 22 уменьшает урон вдвое). СЛ испытания против молнии зависит от Выносливости гром-птицы, СЛ проверок против эффектов ветра неизменна.",
+          "name": "Штормовая аура (Storm Aura) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Thunderbird/Special Abilities/Storm Aura",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "гром-птица игнорирует помехи зрению и плохую видимость из-за эффектов погоды, включая облако тумана, непроглядный туман и другие подобные заклинания.",
+          "name": "Штормовое зрение (Stormsight) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Thunderbird/Special Abilities/Stormsight",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Critical Focus, Dodge, Improved Critical (bite), Improved Critical (claw), Improved Initiative, Iron Will, Power Attack", 
-    "senses": "darkvision 60 ft., low-light vision, stormsight; Perception +20", 
-    "description": "This enormous bird has feathers the color of a stormy sky, a resemblance enhanced by the lightning that dances over its body. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Thunderbird/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A thunderbird can fire a ray of thunder and lightning from its outspread wings as a standard action. This attack has a range of 200 feet with no range increment, and requires a ranged touch attack to hit. A creature critically hit by a thunderbolt is stunned and deafened for 1 round if it fails a DC 22 Fortitude save. The save DC is Constitution-based.", 
-                    "name": "Thunderbolt", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Thunderbird/Special Abilities/Thunderbolt", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A thunderbird is surrounded by a 100-foot-radius spread of severe winds that blow out from the center, dissipating swiftly at the limit of the aura's range. In this area, ranged weapons (but not siege weapons) take a &ndash;4 penalty on attack rolls, Fly checks are made at a &ndash;4 penalty, and exposed flames are extinguished. Small creatures must make a DC 10 Strength check (if on the ground) or a DC 20 Fly check to move toward the thunderbird, while Tiny or smaller creatures can be knocked backward (1d4 &times; 10 feet if they are on the ground and fail a DC 15 Strength check, or 2d6 &times; 10 feet if they are flying and fail a DC 25 Fly check). Creatures on the ground that are pushed back take 1d4 points of nonlethal damage per 10 feet, and flying creatures that are pushed back take 2d6 points of nonlethal damage regardless of the distance they are pushed. In addition, once every 1d4 rounds, a bolt of lightning strikes a random creature (other than the thunderbird) within the area of its storm aura. This bolt of lightning deals 12d6 points of electricity damage (DC 22 Reflex halves). The save DC for the lightning bolt is Constitution-based, while those for resisting the wind effects are fixed.", 
-                    "name": "Storm Aura", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Thunderbird/Special Abilities/Storm Aura", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A thunderbird ignores all vision penalties and concealment from weather effects, including those created by fog cloud, obscuring mist, and similar spells.", 
-                    "name": "Stormsight", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Thunderbird/Special Abilities/Stormsight", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Thunderbirds bring the storm on their wings. In times of drought, they are welcomed with joy and celebration. In other times, they are placated with gifts in hopes that they might leave quickly before flooding begins. When angered, thunderbirds can call down hurricanes and lay waste to entire villages, so in regions where these birds dwell, many villages maintain extensive rituals designed to appease and honor the local thunderbirds. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Thunderbirds nest near the base of waterfalls, where the constant thrum of crashing water prepares the hatchlings for a life at the heart of a storm. Once the chicks have hatched, their parents carry the offspring to nests at the top of mountains, where the young are struck by their first bolts of lightning and learn the mysteries of the storm.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "147 (14d10+70)", 
-    "reach": "20 ft.", 
-    "wisdom": "16", 
-    "creature_type": "Magical Beast", 
-    "ranged": "thunderbolt +13 ranged touch (6d6 electricity and 6d6 sonic)", 
-    "name": "Thunderbird", 
-    "base_attack": "+14", 
-    "skills": "Acrobatics +13, Fly +11, Perception +20, Perform (sing) +8, Sense Motive +10", 
-    "reflex": "+12", 
-    "cmd": "40", 
-    "cmb": "+26 (+30 grapple)", 
-    "will": "+9", 
-    "url": "pfsrd://Bestiary 2/Monsters/Thunderbird", 
-    "aura": "storm aura (100 ft.)", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Гром-птицы приносят бурю на своих крыльях. Во время засухи их встречают с радостью и праздником. В других случаях их умиротворяют подарками в надежде, что они могут быстро уйти, прежде чем начнется наводнение. Разгневанные гром-птицы могут вызывать ураганы и опустошать целые деревни, поэтому в регионах, где обитают эти птицы, многие деревни проводят обширные ритуалы, предназначенные для умиротворения и почитания местных гром-птиц.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Гром-птицы гнездятся у подножия водопадов, где постоянный шум грохочущей воды подготавливает детенышей к жизни в эпицентре шторма. После того, как птенцы вылупились, их родители несут потомство в гнёзда на вершине гор, где молодняк поражают первые удары молний и они познают тайны бури.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "147 (14d10+70)",
+  "reach": "20 футов",
+  "wisdom": "16",
+  "creature_type": "Волшебный зверь",
+  "ranged": "разряд молнии +13 (дистанционная атака касанием; 6d6 урона электричеством и 6d6 урона звуком)",
+  "name": "Гром-птица",
+  "base_attack": "+14",
+  "skills": "Акробатика +13, Внимание +20, Исполнение (пение) +8, Полёт +11, Проницательность +10",
+  "reflex": "+12",
+  "cmd": "40",
+  "cmb": "+26 (+30 при захвате)",
+  "will": "+9",
+  "url": "pfsrd://Bestiary 2/Monsters/Thunderbird",
+  "aura": "аура бури (100 футов)",
+  "organization": "одиночка"
 }

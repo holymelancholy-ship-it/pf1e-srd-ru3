@@ -1,91 +1,91 @@
 {
-    "dexterity": "15", 
-    "ac": "18, touch 12, flat-footed 16 (+2 Dex, +2 natural, +4 shield)", 
-    "special_attacks": "bleed (1d6), compel courage, unnerving gaze (30 ft., DC 19)", 
-    "intelligence": "19", 
-    "melee": "2 touches +2 (1 plus bleed)", 
-    "cr": "5", 
-    "xp": "1,600", 
-    "speed": "30 ft.", 
-    "alignment": "LE", 
-    "size": "Medium", 
-    "languages": "Common, Infernal; telepathy 100 ft.", 
-    "strength": "10", 
-    "constitution": "14", 
-    "immune": "cold, magic missile", 
-    "treasure": "standard", 
-    "init": "+6", 
-    "environment": "any (Plane of Shadow)", 
-    "source": "Bestiary 4", 
-    "charisma": "19", 
-    "fortitude": "+7", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "18, касание 12, врасплох 16 (+2 Лвк, +4 щит, +2 естественная)",
+  "special_attacks": "внушить отвагу, кровотечение (1d6), пугающий взгляд (30 футов, СЛ 19)",
+  "intelligence": "19",
+  "melee": "2 атаки касанием +2 (1 и кровотечение)",
+  "cr": "5",
+  "xp": "1600",
+  "speed": "30 футов",
+  "alignment": "ПЗ",
+  "size": "Средний",
+  "languages": "всеобщий, дьявольский; телепатия 100 футов",
+  "strength": "10",
+  "constitution": "14",
+  "immune": "<i>волшебная стрела</i>, холод",
+  "treasure": "обычные",
+  "init": "+6",
+  "environment": "любая (Теневой план)",
+  "source": "Bestiary 4",
+  "charisma": "19",
+  "fortitude": "+7",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 7; концентрация +11):</p>\n<ul>\n<li>постоянные — <i>щит</i>;</li>\n<li>неограниченно — <i>захватывающая речь</i> (СЛ 16), <i>полноценный образ</i> (СЛ 17), <i>спокойствие</i> (СЛ 16), <i>тьма</i>;</li>\n<li>3/день — <i>путь в тенях</i>, <i>сокрушительное отчаяние</i> (СЛ 17), <i>тишина</i> (СЛ 16);</li>\n<li>1/день — <i>вопль</i> (СЛ 18), <i>планарный переход</i> (СЛ 21; только на Материальный и Теневой планы, только принципиальные злые существа).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Бой вслепую, Стальная воля, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов; Внимание +16",
+  "description": "Окутанные тенями изгибы и рельефные мускулы этого идеально сложенного тела намекают на некое головокружительное удовольствие или соблазнительную пытку.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Kyton/Ostiarius/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 7th; concentration +11)<p class=\"stat-block-2\">Constant-<i>shield</i></p><p class=\"stat-block-2\">At will-<i>calm emotions</i> (DC 16), <i>darkness</i>, <i>enthrall</i> (DC 16), <i>major image</i> (DC 17)</p><p class=\"stat-block-2\">3/day-<i>crushing despair</i> (DC 17), <i>shadow walk</i>, <i>silence</i> (DC 16)</p><p class=\"stat-block-2\">1/day-<i>plane shift</i> (DC 21; to the Material Plane and the Plane of Shadow only, lawful evil creatures only), <i>shout</i> (DC 18)</p>"
+          "body": "остиарий может внушать отвагу как бард 5 уровня, использующий выступление барда (песнь отваги). Выбранные остиарием добровольцы, согласные получить преимущества выступления (без испытаний), получают бонус боевого духа +2 к испытаниям против эффектов очарования и ужаса и +2 (мастерство) к проверкам атаки и урона оружием. Дистанция этой способности равна 50 футам. Выступление остиария заставляет существ действовать на пределе своих возможностей. Любое живое существо (кроме потусторонних), согласившееся получить преимущества этой способности, получает 1 урон от кровотечения. Если оно пользуется этими преимуществами несколько раундов подряд, то урон от кровотечения увеличивается на 1 каждый раунд (максимум 5 урона от кровотечения). Это воздействующий на разум звуковой эффект, который можно отменить контрпесней барда.",
+          "name": "Внушить отвагу (Compel Courage) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Kyton/Ostiarius/Special Abilities/Compel Courage",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
+        {
+          "body": "остиарий может совершать атаки взглядом против тех, кто на него смотрит. Дистанция этой способности — 30 футов. Существо, провалившее испытание против пугающего взгляда остиария, дезориентировано на 1d4 раунда. Отменить эффект можно успешным испытанием Воли со СЛ 19. Все кайтоны невосприимчивы к пугающим взглядам других кайтонов. Это эффект ужаса, воздействующий на разум. СЛ испытания зависит от Харизмы остиария.",
+          "name": "Пугающий взгляд (Unnerving Gaze) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Kyton/Ostiarius/Special Abilities/Shadow Traveler",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
+        {
+          "body": "когда остиарий перемещается на Теневой план при помощи <i>планарного перехода</i>, он попадает точно в выбранное место. Когда остиарий использует <i>путь в тенях</i>, он движется со скоростью 100 миль в час.",
+          "name": "Теневой путник (Shadow Traveler) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Kyton/Ostiarius/Special Abilities/Unnerving Gaze",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Blind-Fight, Improved Initiative, Iron Will", 
-    "senses": "darkvision 60 ft.; Perception +16", 
-    "description": "Cloaked in shadows, every curve and sculpted muscle of this creature suggests some new gasping pleasure or titillating torture.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Kyton/Ostiarius/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "An ostiarius can inspire courage as a 5th-level bard using bardic performance, granting a +2 morale bonus on saving throws against charm and fear effects and a +2 competence bonus on attack and weapon damage rolls. This ability has a range of 50 feet and affects those creatures the ostiarius chooses who also willingly accept the benefits of the effect (no saving throw required). The ostiarius's performance compels creatures to perform at dangerous extremes. Any living non-outsider that benefits from this ability takes 1 point of bleed damage. A creature that accepts these benefits for multiple consecutive rounds gains additional points of bleed damage that stack with one another (to a maximum of 5). This is an audible, mind-affecting effect and can be countered by a bard's countersong class feature.", 
-                    "name": "Compel Courage", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Kyton/Ostiarius/Special Abilities/Compel Courage", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When an ostiarius uses plane shift to travel to the Plane of Shadow, it arrives at its intended destination with complete accuracy. When an ostiarius uses shadow walk, it moves at 100 miles per hour.", 
-                    "name": "Shadow Traveler", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Kyton/Ostiarius/Special Abilities/Shadow Traveler", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A creature that succumbs to an ostiarius's unnerving gaze becomes sickened for 1d4 rounds. This is a mind-affecting fear effect. The save DC is Charisma-based.", 
-                    "name": "Unnerving Gaze", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Kyton/Ostiarius/Special Abilities/Unnerving Gaze", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Ostiariuses mind the gate between the world of mortals and the delights of the Plane of Shadow. Their role is twofold: admitting their brethren onto the Material Plane and&mdash;more insidiously&mdash;convincing mortals to willingly journey with them to their shadowed homeland. They are the emissaries of their race, encouraging susceptible mortals to abandon their tired philosophies and embrace the possibilities of a realm of inscrutable darkness. Most proudly stand over 6 feet tall, though their weights range from exceedingly light to grossly heavy.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }
-    ], 
-    "hp": "52 (7d10+14); regeneration 2 (good weapons and spells)", 
-    "wisdom": "18", 
-    "creature_type": "Outsider", 
-    "special_qualities": "shadow traveler", 
-    "name": "Kyton, Ostiarius", 
-    "base_attack": "+7", 
-    "skills": "Bluff +14, Diplomacy +14, Escape Artist +9, Heal +14, Intimidate +14, Knowledge (planes) +14, Perception +16, Perform (oratory) +14, Sense Motive +16, Stealth +12", 
-    "reflex": "+4", 
-    "cmd": "19", 
-    "cmb": "+7", 
-    "will": "+11", 
-    "url": "pfsrd://Bestiary 4/Monsters/Kyton/Ostiarius", 
-    "organization": "solitary, pair, or synod (5\u20139)", 
-    "creature_subtype": "evil, extraplanar, kyton, lawful"
+      ]
+    },
+    {
+      "body": "<p>Остиарии — стражи врат, отделяющих мир смертных от бесконечных мучительных наслаждений Теневого плана. Задач у этих кайтонов две: доставлять собратьев на Материальный план, используя свою способность к путешествиям между планами, и, проявляя присущее им коварство, убеждать смертных добровольно отправиться с ними на их тёмную родину. Они посланники своего народа, искушающие податливых смертных отвернуться от избитых постулатов их скучных культур и скудного воображения и открыться неведомым возможностям в царстве непостижимой тьмы. Своими наставлениями остиарии подталкивают жертв на путь запретных наслаждений и эгоистических удовольствий, постепенно прививая им мерзкие привычки и ненасытность кайтонов. В конце концов остиарий уводит признанного достойным (то есть безнадёжно испорченного и, вероятно, направившего других на ту же скользкую дорожку) смертного во тьму Теневого плана и там вместе с сородичами жадно пожирает только что пойманный клочок плоти и обманутых ожиданий.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "52 (7d10+14); регенерация 2 (доброе оружие и заклинания)",
+  "wisdom": "18",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "теневой путник",
+  "name": "Остиарий",
+  "base_attack": "+7",
+  "skills": "Блеф +14, Внимание +16, Дипломатия +14, Запугивание +14, Знание (планы) +14, Изворотливость +9, Исполнение (красноречие) +14, Лечение +14, Проницательность +16, Скрытность +12",
+  "reflex": "+4",
+  "cmd": "19",
+  "cmb": "+7",
+  "will": "+11",
+  "url": "pfsrd://Bestiary 4/Monsters/Kyton/Ostiarius",
+  "organization": "одиночка, пара или синод (5-9)",
+  "creature_subtype": "злой, экстрапланарный, kyton, принципиальный"
 }

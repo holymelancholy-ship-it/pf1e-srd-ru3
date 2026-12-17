@@ -1,88 +1,88 @@
 {
-    "dexterity": "18", 
-    "ac": "18, touch 14, flat-footed 14 (+4 Dex, +4 natural)", 
-    "special_attacks": "bleed (1d4), blood drain (1 Constitution), dust cloud, fell shriek, powerful charge (claw, 2d6+6)", 
-    "intelligence": "9", 
-    "melee": "bite +10 (1d6+3 plus bleed), 2 claws +10 (1d6+3 plus grab)", 
-    "cr": "5", 
-    "xp": "1,600", 
-    "speed": "30 ft., fly 40 ft. (good)", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Abyssal", 
-    "strength": "16", 
-    "constitution": "15", 
-    "treasure": "standard", 
-    "init": "+8", 
-    "environment": "warm forests or underground", 
-    "source": "Bestiary 3", 
-    "charisma": "10", 
-    "fortitude": "+4", 
-    "type": "creature", 
-    "feats": "Flyby Attack, HoverB, Improved Initiative, Power Attack, Skill Focus (Perception)", 
-    "senses": "blindsense 60 ft., darkvision 60 ft., scent; Perception +14", 
-    "description": "This batlike humanoid has a lean, muscular body covered with fur and two large, leathery wings. ", 
-    "sections": [
+  "dexterity": "18",
+  "ac": "18, касание 14, врасплох 14 (+4 Лвк, +4 естественная)",
+  "special_attacks": "кровопийца (1 Выносливости), кровотечение (1d4), облако пыли, сокрушительная атака с разбега (удар когтями, 2d6+6), срубающий вопль",
+  "intelligence": "9",
+  "melee": "укус +10 (1d6+3 и кровотечение), 2 удара когтями +10 (1d6+3 и захват)",
+  "cr": "5",
+  "xp": "1600",
+  "speed": "30 футов, полёт 40 футов (хорошая маневренность)",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "демонический",
+  "strength": "16",
+  "constitution": "15",
+  "treasure": "обычные",
+  "init": "+8",
+  "environment": "тёплые леса или подземелья",
+  "source": "Bestiary 3",
+  "charisma": "10",
+  "fortitude": "+4",
+  "type": "creature",
+  "feats": "Атака в полёте, Парение<sup>Д</sup>, Сокрушительный удар, Улучшенная инициатива, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов, нюх, слепое чутьё 60 футов; Внимание +14",
+  "description": "У этого похожего на летучую мышь гуманоида худощавое, мускулистое тело, покрытое мехом, и два больших кожистых крыла.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Sabosan/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Sabosan/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A sabosan gains Hover as a bonus feat, and can use this feat to create a dust cloud even though it is not Large. The resulting dust cloud has only a 30-foot radius.", 
-                    "name": "Dust Cloud", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Sabosan/Special Abilities/Dust Cloud", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a standard action, a sabosan can emit a deafening cry in a 30-foot cone. Creatures in this area must make a successful DC 15 Fortitude save or be deafened for 1 minute. Sabosan are immune to this ability. The save DC is Constitution-based.", 
-                    "name": "Fell Shriek", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Sabosan/Special Abilities/Fell Shriek", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "сабосан получает Парение в качестве дополнительной черты и может использовать её для создания облака пыли, даже не являясь крупным существом. Образовавшееся облако пыли имеет радиус всего 30 футов.",
+          "name": "Облако пыли (Dust Cloud) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Sabosan/Special Abilities/Dust Cloud",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Sabosan are an intelligent and evil race of batlike humanoids that dwell in warm and isolated forests or deep underground in vast caverns. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Sabosan are vicious predators, combining human intelligence with a bat's natural adaptations for hunting. They favor warm climates, preferring to make their lairs in places that are inaccessible to most intruders, such as mountaintop crags, abandoned ruins, subterranean caverns near hidden hot springs, and dense canopies of jungle trees. With wingspans almost three times their height, sabosan are agile and graceful fliers, capable of traveling miles on a single current of air in their dauntless search for prey.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although they can see as well as any human in daylight, sabosan hunt at twilight or after dark when their echolocation-based blindsense ability gives them a great advantage. Sabosan can also use their voices offensively, funneling their screeches into blasts of high- pitched sound capable of deafening other creatures. When hunting en masse or attacking foes, a sabosan employs its fell shriek on adversaries while other sabosan use their massive wings to churn up great clouds of dust and debris, rendering foes deaf and blind.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A sabosan's emaciated frame belies its strength and agility, which are not apparent from its gaunt appearance. Its giant, leathery wings can reach a span of almost 20 feet. Both males and females have red or dark brown fur on their heads, necks, chests, and backs. Sabosan stand just under 6 feet tall and weigh only 150 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "в качестве основного действия сабосан может издать оглушающий крик в 30-футовом конусе. Существа в этой области должны пройти испытание Стойкости со СЛ 15 и при провале оглохнут на 1 минуту. Сабосан невосприимчив к этой способности. СЛ испытания основана на Выносливости.",
+          "name": "Срубающий вопль (Fell Shriek) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Sabosan/Special Abilities/Fell Shriek",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "52 (7d10+14)", 
-    "wisdom": "13", 
-    "creature_type": "Monstrous Humanoid", 
-    "name": "Sabosan", 
-    "base_attack": "+7", 
-    "skills": "Acrobatics +11, Fly +8, Perception +14, Stealth +14", 
-    "reflex": "+9", 
-    "cmd": "24", 
-    "cmb": "+10", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary 3/Monsters/Sabosan", 
-    "organization": "solitary, hunting party (2-6), or clan (7-12)"
+      ]
+    },
+    {
+      "body": "<p>Сабосан — разумный и злой народ похожих на летучих мышей гуманоидов, который живёт в тёплых и изолированных лесах или глубоко под поверхностью в огромных пещерах.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Сабосаны — жестокие хищники, сочетающие человеческий интеллект с естественными приспособлениями летучих мышей для охоты. Они предпочитают тёплый климат, устраивая свои логовища в местах, недоступных для большинства незваных гостей, таких как утёсы на вершинах гор, заброшенные руины, подземные пещеры возле скрытых горячих источников и густые кроны деревьев в джунглях. С размахом крыльев, почти в три раза превышающим их рост, сабосаны — проворные и грациозные летуны, способные преодолевать мили на одном воздушном потоке в бесстрашном поиске добычи.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя они могут видеть так же хорошо, как и любой человек при дневном свете, сабосаны охотятся в сумерках или после наступления темноты, когда их основанное на эхолокации слепое чутьё даёт большое преимущество. Сабосаны также могут использовать свои голоса для нападения, превращая визги во взрывы пронзительного звука, способные оглушить других существ. При массовой охоте или нападении на врагов одни сабосаны издают свой звериный визг, направленный на противников, в то время как другие используют массивные крылья, чтобы взбивать большие облака пыли и обломков, делая врагов глухими и слепыми.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Истощённое тело сабосана противоречит его силе и ловкости, которые не видны из-за измождённого вида. Его гигантские кожистые крылья могут достигать в размахе почти 20 футов. И самцы, и самки имеют красный или тёмно-коричневый мех на голове, шее, груди и спине. Рост сабосан чуть менее 6 футов, а вес всего 150 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "52 (7d10+14)",
+  "wisdom": "13",
+  "creature_type": "Гуманоидное чудовище",
+  "name": "Сабосан",
+  "base_attack": "+7",
+  "skills": "Акробатика +11, Внимание +14, Полёт +8, Скрытность +14",
+  "reflex": "+9",
+  "cmd": "24",
+  "cmb": "+10",
+  "will": "+6",
+  "url": "pfsrd://Bestiary 3/Monsters/Sabosan",
+  "organization": "одиночка, охотничья группа (2-6) или клан (7-12)"
 }

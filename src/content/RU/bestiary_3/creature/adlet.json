@@ -1,88 +1,88 @@
 {
-    "dexterity": "26", 
-    "ac": "24, touch 19, flat-footed 15 (+8 Dex, +1 dodge, +5 natural)", 
-    "special_attacks": "frozen breath", 
-    "intelligence": "13", 
-    "racial_modifiers": "+8 Stealth in snow", 
-    "melee": "+1 spear +17/+12/+7 (1d8+7/&times;3), bite +10 (1d6+2 plus 1d6 cold)", 
-    "cr": "10", 
-    "xp": "9,600 each", 
-    "speed": "40 ft.", 
-    "alignment": "CN", 
-    "size": "Medium", 
-    "languages": "Adlet, Common", 
-    "strength": "18", 
-    "constitution": "18", 
-    "immune": "cold", 
-    "treasure": "standard (+1 spear, other treasure)", 
-    "init": "+12", 
-    "environment": "cold plains, hills, or mountains", 
-    "source": "Bestiary 3", 
-    "charisma": "13", 
-    "fortitude": "+9", 
-    "spells": [
+  "dexterity": "26",
+  "ac": "24, касание 19, врасплох 15 (+8 Лвк, +5 естественная, +1 уклонение)",
+  "special_attacks": "замораживающее дыхание",
+  "intelligence": "13",
+  "racial_modifiers": "+8 к Скрытности в снегах",
+  "melee": "+1 копье +17/+12/+7 (1d8+7/x3), укус +10 (1d6+2 и 1d6 урона холодом)",
+  "cr": "10",
+  "xp": "9600",
+  "speed": "40 футов",
+  "alignment": "ХН",
+  "size": "Средний",
+  "languages": "всеобщий, адлетский",
+  "strength": "18",
+  "constitution": "18",
+  "immune": "холод",
+  "treasure": "обычные (+1 копье, другие сокровища)",
+  "init": "+12",
+  "environment": "холодные равнины, холмы или горы",
+  "source": "Bestiary 3",
+  "charisma": "13",
+  "fortitude": "+9",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 10; концентрация +11):</b></p>\n<ul>\n    <li>Постоянно - бесследный шаг.</li>\n    <li>Неограниченно - ледяной луч.</li>\n    <li>3/день - облако тумана, пурга.</li>\n    <li>1/день - ледяная буря, путешествие с ветром (только на себя).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Крепкий орешек, Уворот, Двужильный, Улучшенная инициатива, Сокрушительный удар, Бегун, Самодостаточность, Уверенное владение оружием (копье)",
+  "senses": "сумеречное зрение, нюх; Внимание +13",
+  "description": "Мех этого гуманоидного волка снежно-белая, а глаза пронзительно-голубые; в кулаке он сжимает богато украшенное копье.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Adlet/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 10th; concentration +11)<p class=\"stat-block-2\">Constant-<i>pass without trace</i></p><p class=\"stat-block-2\">At will-ray of frost</p><p class=\"stat-block-2\">3/day-<i>fog cloud, sleet storm</i></p><p class=\"stat-block-2\">1/day-<i>ice storm, wind walk</i> (self only)</p>"
+          "body": "находясь в арктической или заснеженной местности адлет может двигаться по любой пересечённой местности с обычной скоростью. Магически изменённая местность воздействует на адлета обычным образом.",
+          "name": "Арктический шаг (Arctic Stride) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Adlet/Special Abilities/Arctic Stride",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "дыхание адлета сверхъестественно холодное, и в результате его укус наносит дополнительно 1d6 урона холодом. Один раз каждые 1d4 раунда в качестве быстрого действия он может сделать выдох, заполнив 10-футовый радиус вокруг себя холодным воздухом, который наносит 2d6 урона холодом и ошеломляет находящихся в этой области невероятным холодом на 1d6 раундов. Испытание Стойкости со СЛ 21 отменяет ошеломление, но не урон холодом. СЛ испытания основана на Выносливости.",
+          "name": "Замораживающее дыхание (Frozen Breath) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Adlet/Special Abilities/Frozen Breath",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Diehard, Dodge, Improved Initiative, Power Attack, Run, Self-Sufficient, Weapon Focus (spear)", 
-    "senses": "low-light vision, scent; Perception +13", 
-    "description": "This humanoid wolf's fur is snowy white and its eyes piercing blue; it grips an ornate spear in its fist. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Adlet/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "An adlet can move through any sort of difficult terrain at its normal speed while within arctic or snowy terrain. Magically altered terrain affects an adlet normally.", 
-                    "name": "Arctic Stride", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Adlet/Special Abilities/Arctic Stride", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An adlet's breath is supernaturally cold, and deals an additional 1d6 points of cold damage with its bite as a result. Once every 1d4 rounds as a swift action, it can exhale, filling a 10-foot-radius spread around it with frigid air that deals 2d6 points of cold damage and staggers those in the area with numbing cold for 1d6 rounds. A DC 21 Fortitude save negates the staggered effect but not the cold damage. The save DC is Constitution-based.", 
-                    "name": "Frozen Breath", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Adlet/Special Abilities/Frozen Breath", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Adlets are cunning hunters of the arctic wilds. Tall, sinewy, nimble, and very quick, they see themselves as the true heritors of untamed arctic lands, and are offended by any other humanoid species that attempts to settle in such regions. Although not normally evil, adlets are very aggressive and warlike. They also have no social taboo against cannibalism, and their practice of eating their dead rather than burying them only further builds misconceptions about their morality.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Deeply religious, adlets worship the power and cruelty of nature, seeing divinity in the lash of the blizzard's wind, the ferocity of the polar bear, and the immensity of the towering iceberg. Many become oracles or druids, but all adlets know their place in the natural world. One in every dozen adlets is a shaman: an adlet with the advanced creature template and the ability to summon a greater ice elemental or 1d4+1 large ice elementals (see <i>Bestiary 2</i> 114) and <i>commune with nature</i> once per day each as spell-like abilities. An adlet is 6 feet tall and weighs 250 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "127 each (15d8+60)", 
-    "weaknesses": "vulnerability to fire", 
-    "wisdom": "17", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "arctic stride", 
-    "name": "Adlet", 
-    "base_attack": "+11", 
-    "skills": "Acrobatics +13 (+17 when jumping), Climb +12, Handle Animal +9, Heal +5, Perception +13, Stealth +13 (+21 in snow), Survival +20, Swim +9", 
-    "reflex": "+17", 
-    "cmd": "35", 
-    "cmb": "+15", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 3/Monsters/Adlet", 
-    "organization": "solitary, pair, or pack (3-18 plus 1 shaman)", 
-    "creature_subtype": "adlet, cold"
+      ]
+    },
+    {
+      "body": "<p>Адлеты - хитрые охотники арктических дебрей. Высокие, жилистые, проворные и очень быстрые, они считают себя истинными наследниками диких арктических земель и считают угрозой любых других гуманоидов, пытающихся поселиться в таких регионах. Хотя обычно адлеты не злые, они очень агрессивны и воинственны. У них также нет социального табу на каннибализм, и практикуют поедание своих мертвецов, а не захоронение, что только усугубляет заблуждения об их морали.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Глубоко религиозные адлеты поклоняются силе и жестокости природы, видя божественность в порывах метели, свирепости белого медведя и огромности возвышающегося айсберга. Многие становятся оракулами или друидами, но все адлеты знают своё место в мире природы. Один из дюжины адлетов является шаманом. Рост адлета - 6 футов, а вес - 250 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "127 (15d8+60)",
+  "weaknesses": "уязвимость к огню",
+  "wisdom": "17",
+  "creature_type": "Гуманоид",
+  "special_qualities": "арктический шаг",
+  "name": "Адлет",
+  "base_attack": "+11",
+  "skills": "Акробатика +13 (+17 при прыжках), Лазание +12, Дрессировка +9, Лечение +5, Внимание +13, Скрытность +13 (+21 в снегах), Выживание +20, Плавание +9",
+  "reflex": "+17",
+  "cmd": "35",
+  "cmb": "+15",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 3/Monsters/Adlet",
+  "organization": "одиночка, пара или стая (3-18 и 1 шаман)",
+  "creature_subtype": "adlet, холодный"
 }

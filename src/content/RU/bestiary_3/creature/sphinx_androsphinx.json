@@ -1,86 +1,86 @@
 {
-    "dexterity": "10", 
-    "ac": "23, touch 9, flat-footed 23 (+14 natural, -1 size)", 
-    "special_attacks": "pounce, rake (2 claws +20, 2d6+8), roar", 
-    "intelligence": "16", 
-    "melee": "2 claws +20 (2d6+8/19-20 plus grab)", 
-    "cr": "9", 
-    "xp": "6,400", 
-    "speed": "40 ft., fly 60 ft. (poor)", 
-    "alignment": "CG", 
-    "size": "Large", 
-    "languages": "Common, Draconic, Sphinx", 
-    "strength": "27", 
-    "constitution": "18", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+0", 
-    "environment": "warm deserts or hills", 
-    "source": "Bestiary 3", 
-    "charisma": "17", 
-    "fortitude": "+12", 
-    "spells": [
+  "dexterity": "10",
+  "ac": "24, касание 10, врасплох 24 (+14 естественная)",
+  "special_attacks": "наскок, полосование (2 удара когтями +20, 2d6+8), рёв",
+  "intelligence": "16",
+  "melee": "2 удара когтями +20 (2d6+8/19-20 и захват)",
+  "cr": "9",
+  "xp": "6400",
+  "speed": "40 футов, полёт 60 футов (скверная манёвренность)",
+  "alignment": "ХД",
+  "size": "Крупный (длинный)",
+  "languages": "всеобщий, драконий, сфинксов",
+  "strength": "27",
+  "constitution": "18",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+0",
+  "environment": "тёплые пустыни или холмы",
+  "source": "Bestiary 3",
+  "charisma": "17",
+  "fortitude": "+12",
+  "spells": [
+    {
+      "spells prepared": "<p class=\"indent\"><b>Подготовленные заклинания (УЗ 6; концентрация +9):</b></p>\n<ul>\n    <li>3 - проклятие (СЛ 16), палящий свет, разговор с мертвым.</li>\n    <li>2 - бычья сила, спокойствие (СЛ 15), исцеление серьезных ранений, устойчивость к стихии.</li>\n    <li>1 - понимание языков, милость божества, умиротворение, щит веры.</li>\n    <li>0 - обнаружение магии, божественное наставление, очищение еды и питья, первая помощь.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Бойня, Атака в полете, Бойня+, Парение, Улучшенный критический удар (удар когтями), Сокрушительный удар",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +23",
+  "description": "У этого царственного льва с птичьими крыльями голова человека, одетая в золотые одежды могущественного фараона.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Sphinx/Androsphinx/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spells prepared": "(CL 6th; concentration +9)<p class=\"stat-block-2\">3rd-<i>bestow curse</i> (DC 16), <i>searing light</i>, <i>speak with dead</i></p><p class=\"stat-block-2\">2nd-<i>bull's strength</i>, <i>calm emotions</i> (DC 15), <i>cure moderate wounds</i>, <i>resist energy</i></p><p class=\"stat-block-2\">1st-<i>comprehend languages</i>, <i>divine favor</i>, <i>remove fear</i>, <i>shield of faith</i></p><p class=\"stat-block-2\">0-<i>detect magic</i>, <i>guidance</i>, <i>purify food and drink</i>, <i>stabilize</i></p>"
+          "body": "андросфинкс может рычать до трёх раз в день в качестве основного действия. Каждый последующий рёв имеет разный эффект, в зависимости от того, является ли он первым, вторым или третьим из рёвов андросфинкса в этот день. Все виды рёва представляют собой звуковые эффекты, заполняющие взрыв радиусом 60 футов с центром на андросфинксе; СЛ испытаний основаны на Харизме. Сфинксы невосприимчивы ко всем эффектам рёва андросфинкса. <p><dfn>Первый рёв:</dfn> подвергнутые эффекту существа становятся испуганными на 2d6 раундов (испытание Воли со СЛ 19 отменяет эффект). Это воздействующий на разум эффект страха в дополнение к звуковому эффекту.</p> <p><dfn>Второй рёв:</dfn> подвергнутые эффекту существа парализованы страхом и оглушены на 1d4 раунда (испытание Воли со СЛ 19 отменяет эффект). Это воздействующий на разум эффект страха в дополнение к звуковому эффекту.</p> <p><dfn>Третий рёв:</dfn> подвергнутые эффекту существа получают штраф 2d4 к Силе на 2d4 раунда и получают 2d8 очков урона звуком. Существа меньше андросфинкса распластываются. Испытание Стойкости со СЛ 19 отменяет штраф Силы и распластывание.</p>",
+          "name": "Рёв (Roar) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Sphinx/Androsphinx/Special Abilities/Roar",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "An androsphinx casts divine spells as a 6th-level cleric. They do not gain access to domains or other cleric abilities.",
+          "source": "Bestiary 3",
+          "type": "section",
+          "name": "Spells"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Cleave, Flyby Attack, Great Cleave, Hover, Improved Critical (claw), Power Attack", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +23", 
-    "description": "This regal, bird-winged lion has a human's head, clad in the golden raiment of a powerful pharaoh.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Sphinx/Androsphinx/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "An androsphinx can roar up to three times per day as a standard action. Each progressive roar has a different effect, depending upon whether it is the first, second, or third of the androsphinx's roars for that day. All of these roars are sonic effects that fill a 60-foot-radius burst, centered on the androsphinx; the save DCs are Charisma-based. Sphinxes are immune to all of the effects of an androsphinx's roars.<p class=\"stat-block-2\"><i>First Roar</i>: Affected creatures become frightened for 2d6 rounds (DC 19 Will negates). This is a mind-affecting fear effect in addition to being a sonic effect.</p><p class=\"stat-block-2\"><i>Second Roar</i>: Affected creatures are paralyzed with fear and deafened for 1d4 rounds (DC 19 Will negates). This is a mind-affecting fear effect in addition to being a sonic effect.</p><p class=\"stat-block-2\"><i>Third Roar</i>: Affected creatures take a 2d4 penalty to Strength for 2d4 rounds and take 2d8 points of sonic damage. Creatures smaller than the androsphinx are knocked prone. A DC 19 Fortitude save negates the Strength penalty and being knocked prone.</p>", 
-                    "name": "Roar", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Sphinx/Androsphinx/Special Abilities/Roar", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An androsphinx casts divine spells as a 6th-level cleric. They do not gain access to domains or other cleric abilities.", 
-                    "source": "Bestiary 3", 
-                    "type": "section", 
-                    "name": "Spells"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The mightiest of the common sphinxes, androsphinxes see themselves as all that is worthy and noble in the species and carry themselves as though the weight of the world rests upon their good example. They view criosphinxes with paternalistic condescension, hieracosphinxes with poorly veiled disgust, and gynosphinxes as the only other sphinxes worthy of their time. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Androsphinxes put on a gruff and cantankerous front to outsiders. They make no effort to hide annoyance when displeased. Androsphinxes tend to be territorial, though less so than other sphinxes. They almost invariably warn and bluster before attacking, and nearly always heed a call to parley. Androsphinxes barter information and conversation for safe passage, not treasure.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Androsphinxes are 12 feet tall and weigh 1,000 pounds. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "123 (13d10+52)", 
-    "reach": "5 ft.", 
-    "wisdom": "17", 
-    "creature_type": "Magical Beast", 
-    "name": "Sphinx, Androsphinx", 
-    "base_attack": "+13", 
-    "skills": "Fly +5, Intimidate +13, Knowledge (any one) +16, Perception +23, Sense Motive +13, Survival +16", 
-    "reflex": "+8", 
-    "cmd": "32 (36 vs. trip)", 
-    "cmb": "+22", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 3/Monsters/Sphinx/Androsphinx", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Самые могущественные из распрастранённых сфинксов, андросфинксы, считают себя самыми достойными и благородными среди своих сородичей и ведут себя так, как будто вес мира покоится на их плечах и зависит от их хорошего примера. На криосфинксов они смотрят с отеческой снисходительностью, на иеракосфинксов - с плохо скрываемым отвращением, а на гиносфинксов - как на единственных других сфинксов, достойных их времени.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Андросфинксы ведут себя с посторонними грубо и сварливо. Они не пытаются скрыть раздражение, когда недовольны. Андросфинксы, как правило, территориальны, хотя и в меньшей степени, чем другие сфинксы. Они почти всегда предупреждают и буйствуют перед нападением и почти всегда прислушиваются к призыву к переговорам. Андросфинксы обменивают информацию и разговоры на безопасный проход, а не на сокровища.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Андросфинксы имеют рост 12 футов и весят 1000 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "123 (13d10+52)",
+  "reach": "5 футов",
+  "wisdom": "17",
+  "creature_type": "Волшебный зверь",
+  "name": "Андросфинкс",
+  "base_attack": "+13",
+  "skills": "Полет +5, Запугивание +13, Знание (любое одно) +16, Внимание +23, Проницательность +13, Выживание +16",
+  "reflex": "+8",
+  "cmd": "32 (36 против сбивания с ног)",
+  "cmb": "+22",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 3/Monsters/Sphinx/Androsphinx",
+  "organization": "одиночка"
 }

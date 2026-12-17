@@ -1,117 +1,117 @@
 {
-    "dexterity": "19", 
-    "ac": "27, touch 15, flat-footed 22 (+4 Dex, +1 dodge, +12 natural)", 
-    "special_attacks": "sneak attack +3d6, web (+18 ranged, DC 23, 14 hp)", 
-    "intelligence": "15", 
-    "racial_modifiers": "+8 Climb with spider legs", 
-    "melee": "bite +20 (1d4+6/19-20 plus poison), 2 claws +20 (1d6+6)", 
-    "cr": "12", 
-    "xp": "19,200", 
-    "speed": "30 ft., climb 50 ft., swim 40 ft.", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Aklo, Common, Sylvan", 
-    "strength": "22", 
-    "constitution": "22", 
-    "immune": "poison", 
-    "treasure": "standard", 
-    "init": "+4", 
-    "environment": "temperate mountain valleys", 
-    "source": "Bestiary 3", 
-    "charisma": "24", 
-    "fortitude": "+10", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "27, касание 15, врасплох 22 (+4 Лвк, +12 естественная, +1 уклонение)",
+  "special_attacks": "атака исподтишка +3d6, паутина (дистанционная атака +18, СЛ 23, прочность 14)",
+  "intelligence": "15",
+  "racial_modifiers": "+8 к Лазанию с паучьими лапками",
+  "melee": "укус +20 (1d4+6/19-20 и яд), 2 удара когтями +20 (1d6+6)",
+  "cr": "12",
+  "xp": "19200",
+  "speed": "30 футов, лазание 50 футов, плавание 40 футов",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "акло, всеобщий, сильван",
+  "strength": "22",
+  "constitution": "22",
+  "immune": "яд",
+  "treasure": "обычные",
+  "init": "+4",
+  "environment": "горные долины с умеренным климатом",
+  "source": "Bestiary 3",
+  "charisma": "24",
+  "fortitude": "+10",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 12; концентрация +19):</b></p>\n<ul>\n    <li>Неограниченно - приворот (гуманоид) (СЛ 18), чтение мыслей (СЛ 19).</li>\n    <li>3/день - проклятие (СЛ 21), внушение (СЛ 20).</li>\n    <li>1/день - паралич (чудовище) (СЛ 22), призыв природного союзника V (1 паук-людоед или 1d3 гигантских чёрный вдов или 1d4+1 гигантских пауков).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Уворот, Улучшенный критический удар (укус), Стальная воля+, Стальная воля, Подвижность, Сокрушительный удар, Удар на проходе",
+  "senses": "ночное зрение 60 футов; Внимание +18",
+  "description": "Восемь тонких паучьих лапок, покрытых густыми чёрными волосками, тянутся от спины этой красивой чёрноволосой женщины.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Jorogumo/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th; concentration +19)<p class=\"stat-block-2\">At will-<i>charm person</i> (DC 18), <i>detect thoughts</i> (DC 19)</p><p class=\"stat-block-2\">3/day-<i>bestow curse</i> (DC 21), <i>suggestion</i> (DC 20)</p><p class=\"stat-block-2\">1/day-<i>hold monster</i> (DC 22), <i>summon nature's ally V</i> (1 ogre spider or 1d3 giant black widow spiders or 1d4+1 giant spiders)</p>"
+          "body": "дзёрогумо может принять форму паука или человека в качестве быстрого действия.",
+          "name": "Быстрый перевёртыш (Swift Shapechanger) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Jorogumo/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Jorogumo Venom",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Jorogumo/Special Abilities/Poison/Jorogumo Venom",
+              "contracted": "ранение",
+              "effect": "1d6 Wisdom damage",
+              "subtype": "disease",
+              "cure": "3 saves",
+              "frequency": "1/round fo 6 rounds",
+              "save": "Fortitude DC 23",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "дзёрогумо может показать или спрятать паучьи лапки в качестве свободного действия. Когда паучьи лапки извлечены, дзёрогумо получает ситуативный бонус +8 к проверкам Лазания и получает Отбивание Стрел в качестве дополнительной черты.",
+          "name": "Паучьи лапки (Spider Legs) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Jorogumo/Special Abilities/Spider Empathy",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "эта способность действует как понимание животных друида, за исключением того, что она действует только на пауков. Дзёрогумо получает модификатор народа к этой проверке, равный её КЗ (обычно +14). Пауки обычно неразумные, но это эмпатическое общение наделяет их небольшим количеством дарованного интеллекта, позволяя дзёрогумо обучать их и использовать в качестве защитников (хотя это не даёт им навыков или черт).",
+          "name": "Пониманимание пауков (Spider Empathy) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Jorogumo/Special Abilities/Spider Legs",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "укус - ранение; Испытание: Стойкости со СЛ 23; Частота: 1/раунд до 6 раундов; Действие: 1d6 урона Мудрости; Лечение: 3 испытания подряд.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Jorogumo/Special Abilities/Swift Shapechanger",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Improved Critical (bite), Improved Iron Will, Iron Will, Mobility, Power Attack, Spring Attack", 
-    "senses": "darkvision 60 ft.; Perception +18", 
-    "description": "Eight spindly spider legs, flocked with coarse black hairs, stretch from the back of this otherwise beautiful black-haired woman.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Jorogumo/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Jorogumo/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Jorogumo Venom", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Jorogumo/Special Abilities/Poison/Jorogumo Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d6 Wisdom damage", 
-                            "subtype": "disease", 
-                            "cure": "3 saves", 
-                            "frequency": "1/round fo 6 rounds", 
-                            "save": "Fortitude DC 23", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This ability functions as a druid's wild empathy, save that it works only on spiders. A jorogumo uses her Hit Dice (normally 14) as her effective druid level. Spiders are normally mindless, but this empathic communication imparts upon them a modicum of implanted intelligence, allowing the jorogumo to train them and use them as guardians (though it does not grant them skills or feats).", 
-                    "name": "Spider Empathy", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Jorogumo/Special Abilities/Spider Empathy", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A jorogumo's spider legs can emerge or retract as a free action. When a jorogumo's spider legs are present, she gains a +8 circumstance bonus on Climb checks and gains Deflect Arrows as a bonus feat.", 
-                    "name": "Spider Legs", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Jorogumo/Special Abilities/Spider Legs", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A jorogumo can assume spider or human form as a swift action.", 
-                    "name": "Swift Shapechanger", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Jorogumo/Special Abilities/Swift Shapechanger", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Jorogumos are seductive schemers who secret themselves away in isolated mountain valleys where they lure travelers, especially men, to their dooms. Exclusively female, jorogumos must mate with humanoids to produce fertile eggs. After copulation, a jorogumo paralyzes her partner by poisoning him into a coma. She lays a single egg within the father's body, then cocoons the corpse and hides the victim. Periodic visits to re-poison the victim ensure his coma lasts for the 2d4 days required for the young jorogumo to hatch and feed. Jorogumos are enthusiastic enemies of tengus and attack them on sight&mdash;they never take tengus as &ldquo;mates.&rdquo;</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "161 (14d10+84)", 
-    "wisdom": "17", 
-    "creature_type": "Monstrous Humanoid", 
-    "special_qualities": "change shape (giant spider; vermin shape I), spider empathy +21, swift shapechanger.", 
-    "dr": "10/cold iron and magic", 
-    "name": "Jorogumo", 
-    "base_attack": "+14", 
-    "skills": "Acrobatics +14, Bluff +19, Climb +29 (+37 with spider legs), Diplomacy +18, Perception +18, Perform (string) +10, Sense Motive +15, Stealth +19, Swim +14", 
-    "reflex": "+13", 
-    "cmd": "35", 
-    "cmb": "+20", 
-    "will": "+14", 
-    "url": "pfsrd://Bestiary 3/Monsters/Jorogumo", 
-    "organization": "solitary or cult (2-6 plus 2-8 spiders of various sizes)", 
-    "creature_subtype": "shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Дзёрогумо - соблазнительные интриганы, которые прячутся в изолированных горных долинах, где они заманивают путешественников, особенно мужчин, на погибель. Дзёрогумо исключительно самки и должны спариваться с гуманоидами, чтобы откладывать оплодотворённые яйца. После совокупления дзёрогумо парализует партнёра, отравляя его до состояния комы. Она откладывает единственное яйцо в тело отца, затем покрывает труп коконом и прячет жертву. Периодические визиты для повторного отравления жертвы гарантируют, что кома продлится 2d4 дня, необходимых для вылупления и питания юной дзёрогумо. Дзёрогумо - ярые враги тэнгу и нападают на них, как только увидят - они никогда не берут тэнгу в качестве «самца».</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "161 (14d10+84)",
+  "wisdom": "17",
+  "creature_type": "Гуманоидное чудовище",
+  "special_qualities": "смена формы (гигантский паук; облик вредителя I), пониманимание пауков +21, быстрый перевёртыш",
+  "dr": "10/холодное железо и магия",
+  "name": "Дзёрогумо",
+  "base_attack": "+14",
+  "skills": "Акробатика +14, Блеф +19, Лазание +29 (+37 с паучьими лапками), Дипломатия +18, Внимание +18, Исполнение (сртунные) +10, Проницательность +15, Скрытность +19, Плавание +14",
+  "reflex": "+13",
+  "cmd": "35",
+  "cmb": "+20",
+  "will": "+14",
+  "url": "pfsrd://Bestiary 3/Monsters/Jorogumo",
+  "organization": "одиночка или культ (2-6 и 2-8 пауков различных размеров)",
+  "creature_subtype": "перевёртыш"
 }

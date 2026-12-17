@@ -1,90 +1,90 @@
 {
-    "dexterity": "27", 
-    "ac": "35, touch 17, flat-footed 27 (+8 Dex, +18 natural, -1 size)", 
-    "intelligence": "14", 
-    "resist": "acid 10, cold 10", 
-    "melee": "+1 unholy spiked chain +26/+21/+16 (2d6+11 plus stun), bite +22 (2d8+5), tail +22 (2d6+5 plus infernal wound) or 2 claws +24 (2d6+10), bite +24 (2d8+10), tail +22 (2d6+5 plus infernal wound)", 
-    "cr": "16", 
-    "xp": "76,800", 
-    "speed": "30 ft., fly 50 ft. (average)", 
-    "alignment": "LE", 
-    "size": "Large", 
-    "languages": "Celestial, Common, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "31", 
-    "constitution": "28", 
-    "space": "10 ft.", 
-    "treasure": "standard (+1 unholy spiked chain, other treasure)", 
-    "init": "+8", 
-    "environment": "any (Hell)", 
-    "source": "Bestiary", 
-    "charisma": "23", 
-    "immune": "fire, poison", 
-    "fortitude": "+18", 
-    "spells": [
+  "dexterity": "27",
+  "ac": "36, касание 18, врасплох 28 (+8 Лвк, +18 естественная)",
+  "intelligence": "14",
+  "resist": "кислота 10, холод 10",
+  "melee": "+1 нечестивая шипастая цепь +26/+21/+16 (2d6+11 и шок), укус +22 (2d8+5), удар хвостом +22 (2d6+5 и жуткая рана) или 2 удара когтями +24 (2d6+10), укус +24 (2d8+10), удар хвостом +22 (2d6+5 и жуткая рана)",
+  "cr": "16",
+  "xp": "76800",
+  "speed": "30 футов, полёт 50 футов (средняя маневренность)",
+  "alignment": "ПЗ",
+  "size": "Крупный (высокий)",
+  "languages": "всеобщий, драконий, дьявольский, небесный; телепатия 100 футов",
+  "strength": "31",
+  "constitution": "28",
+  "space": "10 футов",
+  "treasure": "обычные (+1 нечестивая шипастая цепь, другие сокровища)",
+  "init": "+8",
+  "environment": "любая (Преисподняя)",
+  "source": "Bestiary",
+  "charisma": "23",
+  "immune": "огонь, яд",
+  "fortitude": "+18",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 16):</b></p>\n<ul>\n    <li>Неограниченно - высшая телепортация (только сам заклинатель и 50 фунтов предметов), магический круг против добра, рассеивание добра (СЛ 21), рассеивание хаоса (СЛ 21), устойчивый образ (СЛ 21).</li>\n    <li>3/день - огненный шар (СЛ 19), удар молнии (СЛ 19).</li>\n    <li>1/день - призыв (6 круг, 3 шипастых дьявола с шансом 35%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Жестокий удар, Жестокий удар+, Мультиатака, Разрушение+, Сокрушительный удар, Стальная воля, Таран+, Уверенное владение оружием (шипастая цепь)",
+  "senses": "ночное зрение 60 футов, темновидение; Внимание +24",
+  "description": "Этот крылатый дьявол зловеще ухмыляется, покачивая увенчанной смертоносными рогами головой. Его кожа покрыта шипами, а в руках он держит жуткого вида шипастую цепь.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Devil/Horned/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 16th)<p class=\"stat-block-2\">At will-<i>dispel chaos</i> (DC 21), <i>dispel good</i> (DC 21), <i>magic circle against good, greater teleport</i> (self plus 50 lbs. of objects only), <i>persistent image</i> (DC 21)</p><p class=\"stat-block-2\">3/day-<i>fireball</i> (DC 19), <i>lightning bolt</i> (DC 19)</p><p class=\"stat-block-2\">1/day-summon (level 6, 3 barbed devils, 35%)</p>"
+          "body": "удар хвостом наносит рваные раны, причиняющие 2d6 урона от кровотечения, которое сложно остановить: успешная проверка Лечения со СЛ 26 прекращает получение урона. Заклинатель при любой попытке исцелить существо, которому нанесли жуткую рану, должен пройти проверку УЗ со СЛ 26, или заклинание не срабатывает. При успехе магия действует как обычно и останавливает кровотечение.",
+          "name": "Жуткая рана (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Devil/Horned/Special Abilities/Infernal Wound",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "когда рогатый дьявол попадает, атакуя шипастой цепью, его противник должен пройти испытание Стойкости со СЛ 27 и в случае провала оказывается в шоке на 1d4 раунда. Эта способность присуща рогатому дьяволу, а не шипастой цепи. СЛ испытания зависит от Силы корнугона.",
+          "name": "Шок (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Devil/Horned/Special Abilities/Stun",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Improved Bull Rush, Improved Sunder, Improved Vital Strike, Iron Will, Multiattack, Power Attack, Vital Strike, Weapon Focus (spiked chain)", 
-    "senses": "darkvision 60 ft., see in darkness; Perception +24", 
-    "description": "Bristling with terrible spines and a crown of deadly horns, this leering winged terror wields a whirling barbed chain.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Devil/Horned/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "The damage a horned devil deals with its tail causes persistent wounds that deal 2d6 points of bleed damage. Bleeding caused in this way is difficult to staunch&mdash;a DC 26 Heal check stops the damage, and any attempt to heal a creature suffering from an infernal wound must succeed on a DC 26 caster level check or the spell does not function. Success indicates the healing works normally and stops all bleed effects.", 
-                    "name": "Infernal Wound", 
-                    "url": "pfsrd://Bestiary/Monsters/Devil/Horned/Special Abilities/Infernal Wound", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Whenever a horned devil hits with a spiked chain attack, the opponent must succeed on a DC 27 Fortitude save or be stunned for 1d4 rounds. This ability is a function of the horned devil, not of the spiked chain. The save DC is Strength-based.", 
-                    "name": "Stun", 
-                    "url": "pfsrd://Bestiary/Monsters/Devil/Horned/Special Abilities/Stun", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Among the deadliest of the archdevils' warriors and able commanders of lesser fiends, horned devils spread the rule of Hell wherever they tread. These greater devils are trained, forged, and reforged to be among the most lethal, merciless, and obedient warriors in the multiverse. While rank-and-file horned devils are called cornugons, the greatest of their kind are known as malebranche.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical horned devil rises to a hulking 9 feet tall, bears 14-foot-wide wings, and weighs 700 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "217 (15d10+135); regeneration 5 (good weapons, good spells)", 
-    "reach": "10 ft.", 
-    "wisdom": "22", 
-    "creature_type": "Outsider", 
-    "dr": "10/good and silver", 
-    "name": "Devil, Horned", 
-    "base_attack": "+15", 
-    "skills": "Bluff +24, Diplomacy +21, Fly +15, Intimidate +24, Knowledge (planes) +20, Perception +24, Sense Motive +21, Spellcraft +20, Stealth +22", 
-    "reflex": "+17", 
-    "cmd": "44", 
-    "cmb": "+26", 
-    "will": "+13", 
-    "url": "pfsrd://Bestiary/Monsters/Devil/Horned", 
-    "aura": "fear aura (5 ft., DC 23)", 
-    "sr": "27", 
-    "organization": "solitary, pair, or wing (3-10)", 
-    "creature_subtype": "devil, evil, extraplanar, lawful"
+      ]
+    },
+    {
+      "body": "<p>Рогатые дьяволы по праву считаются смертоносными воинами и способными полководцами. Они распространяют скверну всюду, где появляются. Эти высшие дьяволы проходят через пекло, изменяясь вновь и вновь, чтобы в результате стать одними из самых смертоносных, безжалостных и дисциплинированных воинов в мультивселенной. Рядовых представителей этих дьяволов называют корнугонами, а самых величайших рогатых дьяволов - мальбраншами.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рогатый дьявол имеет внушительный рост - 9 футов, размах его крыльев - 14 футов, а вес - 700 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "217 (15d10+135); регенерация 5 (доброе оружие, заклинания с дескриптором «добро»)",
+  "reach": "10 футов",
+  "wisdom": "22",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/добро и серебро",
+  "name": "Рогатый дьявол",
+  "base_attack": "+15",
+  "skills": "Блеф +24, Внимание +24, Дипломатия +21, Запугивание +24, Знание (планы) +20, Колдовство +20, Полёт +15, Проницательность +21, Скрытность +22",
+  "reflex": "+17",
+  "cmd": "44",
+  "cmb": "+26",
+  "will": "+13",
+  "url": "pfsrd://Bestiary/Monsters/Devil/Horned",
+  "aura": "ужас (5 футов, СЛ 23)",
+  "sr": "27",
+  "organization": "одиночка, пара или отряд (3-10)",
+  "creature_subtype": "дьявол, злой, экстрапланарный, принципиальный"
 }

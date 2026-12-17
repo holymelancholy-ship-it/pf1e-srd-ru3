@@ -1,95 +1,95 @@
 {
-    "dexterity": "18", 
-    "ac": "21, touch 15, flat-footed 16 (+4 Dex, +1 dodge, +6 natural)", 
-    "special_attacks": "blood drain (1d4 Constitution), create spawn, disease (filth fever, DC 15), hexes (cackle, evil eye, misfortune)", 
-    "intelligence": "17", 
-    "racial_modifiers": "+8 Bluff, +8 Fly, +8 Knowledge (arcana), +8 Perception, +8 Sense Motive, +8 Stealth", 
-    "resist": "cold 10, fire 10", 
-    "melee": "bite +6 (1d6+4 plus disease), slam +6 (1d4+4 plus grab and wither)", 
-    "cr": "5", 
-    "xp": "1,600", 
-    "speed": "fly 60 ft. (good)", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Common, Draconic, Gnoll, Infernal", 
-    "strength": "18", 
-    "constitution": "-", 
-    "immune": "undead traits", 
-    "treasure": "NPC gear", 
-    "init": "+4", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "16", 
-    "fortitude": "+4", 
-    "spells": [
+  "dexterity": "18",
+  "ac": "21, касание 15, врасплох 16 (+4 Лвк, +6 естественная, +1 уклонение)",
+  "special_attacks": "кровопийца (1d4 Выносливости), создание отродья, болезнь (заражение крови, СЛ 15), наговоры (хохот, сглаз, неудача)",
+  "intelligence": "17",
+  "racial_modifiers": "+8 к Блефу, +8 к Полету, +8 к Знанию (магия), +8 к Вниманию, +8 к Проницательности, +8 к Скрытности",
+  "resist": "холод 10, огонь 10",
+  "melee": "укус +6 (1d6+4 и болезнь), крушащий удар +6 (1d4+4, захват и увядание)",
+  "cr": "5",
+  "xp": "1600",
+  "speed": "полет 60 футов (хорошая маневренность)",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "всеобщий, драконий, гнолльский, дьявольский",
+  "strength": "18",
+  "constitution": "-",
+  "immune": "особенности нежити",
+  "treasure": "снаряжение ПВ",
+  "init": "+4",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "16",
+  "fortitude": "+4",
+  "spells": [
+    {
+      "witch spells prepared": "<p class=\"indent\"><b>Подготовленные заклинания ведьмы (УЗ 5; концентрация +8):</b></p>\n<ul>\n    <li>3 - рассеивание магии, смрадное облако (СЛ 16).</li>\n    <li>2 - блестки (СЛ 15), паралич (гуманоид) (СЛ 16), увидеть невидимое.</li>\n    <li>1 - приворот (гуманоид) (СЛ 15), приказ (СЛ 15), магический доспех, непроглядный туман.</li>\n    <li>0 - пляшущие огоньки, обнаружение магии, чтение магических текстов, утомляющее касание (СЛ 13).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Уворот, Заклинания без реагентов, Любимая школа магии (очарование), Живучесть",
+  "senses": "ночное зрение 60 футов; Внимание +16",
+  "description": "Бледное лицо в обрамлении блестящих черных волос висит в воздухе, волоча внутренности от рваного обрубка шеи, как ужасный хвост.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Penanggalen/Penanggalen/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "witch spells prepared": "(CL 5th; concentration +8)<p class=\"stat-block-2\">3rd-<i>dispel magic</i>, <i>stinking cloud</i> (DC 16)</p><p class=\"stat-block-2\">2nd-<i>glitterdust</i> (DC 15), <i>hold person</i> (DC 16), <i>see invisibility</i></p><p class=\"stat-block-2\">1st-<i>charm person</i> (DC 15), <i>command</i> (DC 15), <i>mage armor</i>, <i>obscuring mist</i></p><p class=\"stat-block-2\">0 (at will)-<i>dancing lights</i>, <i>detect magic</i>, <i>read magic</i>, <i>touch of fatigue </i>(DC 13)</p><p class=\"stat-block-2\"><b>Patron</b> Plague</p>"
+          "body": "A penanggalen witch can use any of her hexes at will on any creature within 30 feet. Using a hex is a standard action (unless otherwise noted) that does not provoke an attack of opportunity. Save DCs are Intelligence-based.<p class=\"stat-block-2\"><i>Cackle Hex (Su) </i>As a move action, the penanggalen may cackle. Any creature within 30 feet that is under the effects of the penanggalen's evil eye or misfortune hex has the duration of that hex extended by 1 round.</p><p class=\"stat-block-2\"><i>Evil Eye Hex (Su) </i>This hex causes the target creature to take a &ndash;2 penalty on one of the following (penanggalen's choice): AC, ability checks, attack rolls, saving throws, or skill checks. This effect lasts for 6 rounds, or only 1 round if the target succeeds at a DC 15 Will save. This is a mind-affecting effect.</p><p class=\"stat-block-2\"><i>Misfortune Hex (Su)</i><span class=\"char-style-override-33\"> </span>This hex causes a creature to suffer grave misfortune for 1 round. Whenever the target makes an ability check, attack roll, saving throw, or skill check during this time, it must roll twice and take the worse result. A DC 15 Will save negates this effect. A creature may only be targeted by this hex once per day.</p>",
+          "url": "pfsrd://Bestiary 3/Monsters/Penanggalen/Penanggalen/Special Abilities/Hexes",
+          "type": "section",
+          "name": "Hexes",
+          "source": "Bestiary 3"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Eschew Materials, Spell Focus (enchantment), Toughness", 
-    "senses": "darkvision 60 ft.; Perception +16", 
-    "description": "A pale face framed by glossy black hair hangs in the air, trailing viscera from the ragged stump of its neck like a grisly tail.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Penanggalen/Penanggalen/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A penanggalen witch can use any of her hexes at will on any creature within 30 feet. Using a hex is a standard action (unless otherwise noted) that does not provoke an attack of opportunity. Save DCs are Intelligence-based.<p class=\"stat-block-2\"><i>Cackle Hex (Su) </i>As a move action, the penanggalen may cackle. Any creature within 30 feet that is under the effects of the penanggalen's evil eye or misfortune hex has the duration of that hex extended by 1 round.</p><p class=\"stat-block-2\"><i>Evil Eye Hex (Su) </i>This hex causes the target creature to take a &ndash;2 penalty on one of the following (penanggalen's choice): AC, ability checks, attack rolls, saving throws, or skill checks. This effect lasts for 6 rounds, or only 1 round if the target succeeds at a DC 15 Will save. This is a mind-affecting effect.</p><p class=\"stat-block-2\"><i>Misfortune Hex (Su)</i><span class=\"char-style-override-33\"> </span>This hex causes a creature to suffer grave misfortune for 1 round. Whenever the target makes an ability check, attack roll, saving throw, or skill check during this time, it must roll twice and take the worse result. A DC 15 Will save negates this effect. A creature may only be targeted by this hex once per day.</p>", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Penanggalen/Penanggalen/Special Abilities/Hexes", 
-                    "type": "section", 
-                    "name": "Hexes", 
-                    "source": "Bestiary 3"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The hideous penanggalen is one of the most horrific vampiric monstrosities. By day, a penanggalen appears to be a normal humanoid, but at night or when provoked, the creature's head rips free from the rest of her body, coils of viscera and entrails dangling from her throat as she launches into the air, seeking blood to sate her unholy thirst.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Unlike most undead, the penanggalen is more akin to the lich in that she willfully abandons both her mortality and morality to become a hideous undead monster. While penanggalens are traditionally female spellcasters, any creature capable of performing the vile ritual of transformation can become one. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Similar to a lich, a creature works toward becoming a penanggalen. More than one such transformation ritual exists, but all require heinous acts that symbolize the casting aside of kindness, benevolence, and any semblance of feelings other than cruelty. Many of these rituals call for the repeated consumption of blood, bile, tears, and other fluids drawn from captured and tortured innocents.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A penanggalen keeps a vat of vinegar in her lair. When returning from a night of feeding, a penanggalen's organs are swollen with blood. In order to fit back into her body, the penanggalen must soak for 1 hour in this vat of vinegar. Once reduced, a penanggalen slides back into her body. If a penanggalen is slain away from her body, the body rapidly deteriorates into foul-smelling grit.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The penanggalen presented above was a witch in life. The witch class is presented in full in the <i>Advanced Player's Guide</i>.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "45 (5d6+25); fast healing 5", 
-    "weaknesses": "light sensitivity, penanggalen weaknesses", 
-    "wisdom": "16", 
-    "defensive_abilities": "channel resistance +4", 
-    "creature_type": "Undead", 
-    "special_qualities": "separate, witch's familiar (centipede)", 
-    "dr": "5/silver and slashing", 
-    "name": "Penanggalen", 
-    "base_attack": "+2", 
-    "level": "witch 5", 
-    "skills": "Bluff +11, Fly +20, Knowledge (arcana) +19, Knowledge (nature) +7, Perception +16, Sense Motive +14, Spellcraft +11, Stealth +20, Use Magic Device +11", 
-    "reflex": "+5", 
-    "cmd": "21", 
-    "cmb": "+6 (+10 grapple)", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 3/Monsters/Penanggalen/Penanggalen", 
-    "super_race": "human", 
-    "organization": "solitary", 
-    "creature_subtype": "augmented humanoid"
+      ]
+    },
+    {
+      "body": "<p>Ужасная пенангален - одно из самых ужасных кровососущих чудовищ. Днём пенангален выглядит обычным гуманоидом, но ночью или когда ее спровоцировали, голова существа отрывается от остальной части тела, и клубки внутренностей свисают из горла, когда она взмывает в воздух, ища крови чтобы утолить её нечестивую жажду.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>В отличие от большинства нежити, пенангален больше похожа на лича в том смысле, что она сознательно отказывается как от своей смертности, так и от морали, чтобы стать ужасным чудовищем-нежитью. Хотя пенангалены традиционно являются женщинами-заклинательницами, любое существо, способное исполнить мерзкий ритуал трансформации, может им стать.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Подобно личу, существо стремится стать пенангаленом. Существует более одного такого ритуала трансформации, но все они требуют отвратительных действий, которые символизируют отказ от доброты, доброжелательности и любого подобия чувств, кроме жестокости. Многие из этих ритуалов требуют многократного употребления крови, желчи, слёз и других жидкостей, взятых у захваченных и замученных невинных.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Пенангален держит в своём логове чан с уксусом. При возвращении с ночного кормления органы пенангалена опухают от крови. Чтобы снова вставить их в тело, пенангален должен опуститься в чан с уксусом на 1 час. После этого пенангален возвращается в тело. Если пенангален убит вне тела, тело быстро превратится в зловонный песок.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Представленный выше пенангален был ведьмой при жизни.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "45 (5d6+25); быстрое исцеление 5",
+  "weaknesses": "светочувствительность, слабости пенангалена",
+  "wisdom": "16",
+  "defensive_abilities": "сопротивление проводимой энергии +4",
+  "creature_type": "Нежить",
+  "special_qualities": "разделение, фамильяр ведьмы (многоножка)",
+  "dr": "5/серебро и режущее",
+  "name": "Пенангален",
+  "base_attack": "+2",
+  "level": "witch 5",
+  "skills": "Блеф +11, Полет +20, Знание (магия) +19, Знание (природа) +7, Внимание +16, Проницательность +14, Колдовство +11, Скрытность +20, Использование магических устройств +11",
+  "reflex": "+5",
+  "cmd": "21",
+  "cmb": "+6 (+10 при захвате)",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 3/Monsters/Penanggalen/Penanggalen",
+  "super_race": "Человек, пенангален, ведьма 5. Нейтральная злая средняя нежить (изменённый гуманоид).",
+  "organization": "одиночка",
+  "creature_subtype": "усиленный гуманоид"
 }

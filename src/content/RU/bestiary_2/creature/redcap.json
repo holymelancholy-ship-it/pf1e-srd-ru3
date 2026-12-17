@@ -1,95 +1,95 @@
 {
-    "dexterity": "19", 
-    "ac": "20, touch 15, flat-footed 16 (+2 armor, +4 Dex, +3 natural, +1 size)", 
-    "intelligence": "16", 
-    "melee": "Medium scythe +10 (2d4+10/&times;4), kick +4 (1d4+6)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "60 ft.", 
-    "alignment": "NE", 
-    "size": "Small", 
-    "languages": "Aklo, Common, Giant, Sylvan", 
-    "strength": "18", 
-    "constitution": "18", 
-    "treasure": "NPC gear (leather armor, Medium scythe, other treasure)", 
-    "init": "+8", 
-    "environment": "temperate forests, mountains, or underground", 
-    "source": "Bestiary 2", 
-    "charisma": "15", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "feats": "Cleave, Improved Initiative, Power Attack, Weapon Focus (scythe)", 
-    "senses": "low-light vision; Perception +12", 
-    "description": "Like some miniscule, wicked old man, this snarling little humanoid wears metal boots and a blood-red pointed cap. ", 
-    "sections": [
+  "dexterity": "19",
+  "ac": "19, касание 14, врасплох 15 (+4 Лвк, +2 броня, +3 естественная)",
+  "intelligence": "16",
+  "melee": "средняя коса +10 (2d4+10/x4), пинок +4 (1d4+6)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "60 футов",
+  "alignment": "НЗ",
+  "size": "Небольшой",
+  "languages": "акло, великаний, всеобщий, сильван",
+  "strength": "18",
+  "constitution": "18",
+  "treasure": "снаряжение ПВ (кожаная броня, средняя коса, другое сокровище)",
+  "init": "+8",
+  "environment": "леса умеренного климата, горы или под землей",
+  "source": "Bestiary 2",
+  "charisma": "15",
+  "fortitude": "+6",
+  "type": "creature",
+  "feats": "Бойня, Сокрушительный удар, Уверенное владение оружием (коса), Улучшенная инициатива",
+  "senses": "сумеречное зрение; Внимание +12",
+  "description": "Как какой-то крохотный злой старик, этот рычащий маленький гуманоид носит металлические сапоги и кроваво-красный остроконечный колпак.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Redcap/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Redcap/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A redcap wears heavy iron boots with spiked soles that it uses to deadly effect in combat. These boots give the redcap a kick attack that it can make as a secondary attack, either as part of a full-attack action or as part of its movement just as if it had the Spring Attack feat.", 
-                    "name": "Boot Stomp", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Redcap/Special Abilities/Boot Stomp", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A redcap can wield weapons sized for Medium creatures without penalty.", 
-                    "name": "Heavy Weapons", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Redcap/Special Abilities/Heavy Weapons", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Bitter and blasphemous, redcaps cannot stand the symbols of good-aligned religions. If a foe spends a standard action presenting such a holy symbol, any redcap that can see the creature must make a DC 15 Will save or become frightened for 1 minute and attempt to flee. A redcap who successfully saves is shaken for 1 minute.", 
-                    "name": "Irreligious", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Redcap/Special Abilities/Irreligious", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A redcap wears a tiny, shapeless woolen hat, dyed over and over with the blood of its victims. While wearing this cap, a redcap gains a +4 bonus on damage rolls (included in the above totals) and fast healing 3. These benefits are lost if the cap is removed or destroyed. Caps are not transferable, even between redcaps. A redcap can create a new cap to replace a lost cap with 10 minutes of work, although until the redcap takes a standard action to dip the cap in the blood of a foe the redcap helped to kill, the cap does not grant its bonuses.", 
-                    "name": "Red Cap", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Redcap/Special Abilities/Red Cap", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "красный колпак носит маленькую бесформенную шерстяную шапку, раз за разом пропитываемую кровью жертв. Пока он носит колпак, он получает бонус +4 к проверкам урона (включён в параметры выше) и быстрое исцеление 3. Красный колпак теряет эти бонусы, если колпак снять или уничтожить. Его нельзя передать другому существу. За 10 минут работы можно создать новый колпак на замену старому, но пока красный колпак в качестве основного действия не обмакнёт головной убор в кровь врага, которого помог убить, новый колпак не даёт бонусов.",
+          "name": "Красный колпак (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Redcap/Special Abilities/Boot Stomp",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Redcaps embody both capriciousness and sadism. These stumpy, misanthropic fey freaks exist seemingly to indulge in blissful bloodletting and self-indulgent slaughter. Like prune-faced, angry old men, they mollycoddle their own inefficiencies and miseries in gore. Redcaps are most widely recognized for their long woolen caps, which they drench in the blood of their victims. Rumors and fairy stories abound concerning rituals and the cultural significance of their blood-soaked caps, though the practice likely evolved as an easy way for the brutish runts to create both fear and spectacle. Redcaps typically stand only 3 feet tall, with twisted frames, pointed ears, and long white beards. They dress in soiled leather armor and wear oversized, iron-shod boots that make a distinctive clanging when they run.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "озлобленные и богохульные красные колпаки терпеть не могут символы добрых религий. Если противник в качестве основного действия покажет такой символ, то любой красный колпак, который видит его, должен пройти испытание Воли со СЛ 15 или стать напуганным на 1 минуту и попытаться сбежать. Красный колпак, успешно прошедший испытание, потрясён на 1 минуту.",
+          "name": "Неверующий (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Redcap/Special Abilities/Heavy Weapons",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "красный колпак носит тяжёлые железные сапоги с шипованными подошвами, которые в бою могут быть весьма смертоносным оружием. Красный колпак с помощью сапог может провести атаку пинком в качестве вспомогательной атаки во время полной атаки или во время движения, как если бы у него была черта Удар на проходе.",
+          "name": "Топот (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Redcap/Special Abilities/Irreligious",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "красный колпак может использовать оружие для средних существ без штрафов.",
+          "name": "Тяжёлое оружие (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Redcap/Special Abilities/Red Cap",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "60 (8d6+32); fast healing 3", 
-    "weaknesses": "irreligious", 
-    "wisdom": "13", 
-    "creature_type": "Fey", 
-    "special_qualities": "boot stomp, heavy weapons, red cap", 
-    "dr": "10/cold iron", 
-    "name": "Redcap", 
-    "base_attack": "+4", 
-    "skills": "Acrobatics +15 (+27 jump), Bluff +13, Climb +15, Escape Artist +15, Intimidate +10, Knowledge (nature) +14, Perception +12, Sense Motive +12, Stealth +19", 
-    "reflex": "+10", 
-    "cmd": "21", 
-    "cmb": "+7", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 2/Monsters/Redcap", 
-    "organization": "solitary, pair, or gang (3-12)"
+      ]
+    },
+    {
+      "body": "<p>Красные колпаки олицетворяют капризность и садизм. Эти коренастые, человеконенавистнические феи-уродцы существуют, по-видимому, для того, чтобы предаваться блаженному кровопусканию и самоотверженной резне. Подобно сердитым старикам с черными мордочками, они до боли лелеют собственную неэффективность и невзгоды. Красные колпаки широко известны своими длинными шерстяными шапками, которые они пропитывают кровью своих жертв. Ходят слухи и сказки о ритуалах и культурном значении их пропитанных кровью шапок, хотя эта практика, вероятно, эволюционировала как простой способ для жестоких коротышек вызвать страх и зрелище. Красные колпаки обычно ростом всего 3 фута, с искревлённым скелетом, заостренными ушами и длинными белыми бородами. Они одеваются в грязные кожаные доспехи и носят огромные, обутые в железо ботинки, издающие характерный лязг при беге.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "60 (8d6+32); быстрое исцеление 3",
+  "weaknesses": "неверующий",
+  "wisdom": "13",
+  "creature_type": "Фея",
+  "special_qualities": "красный колпак, топот, тяжёлое оружие",
+  "dr": "10/холодное железо",
+  "name": "Красный колпак",
+  "base_attack": "+4",
+  "skills": "Акробатика +15 (+27 при прыжках), Блеф +13, Внимание +12, Запугивание +10, Знание (природа) +14, Изворотливость +15, Лазание +15, Проницательность +12, Скрытность +19",
+  "reflex": "+10",
+  "cmd": "21",
+  "cmb": "+7",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 2/Monsters/Redcap",
+  "organization": "одиночка, пара или группа (3-12)"
 }

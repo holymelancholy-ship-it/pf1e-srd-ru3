@@ -1,86 +1,86 @@
 {
-    "dexterity": "17", 
-    "ac": "20, touch 12, flat-footed 17 (+3 Dex, +8 natural, -1 size)", 
-    "special_attacks": "pounce, roar", 
-    "intelligence": "6", 
-    "racial_modifiers": "+4 Perception", 
-    "melee": "bite +13 (1d8+5), 2 claws +13 (1d6+5)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "40 ft., fly 30 ft. (poor)", 
-    "alignment": "N", 
-    "size": "Large", 
-    "languages": "Draconic", 
-    "strength": "21", 
-    "constitution": "17", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "temperate deserts", 
-    "source": "Bestiary 3", 
-    "charisma": "12", 
-    "fortitude": "+9", 
-    "type": "creature", 
-    "feats": "Blind-Fight, Combat Reflexes, Flyby Attack, Improved Initiative, Power Attack", 
-    "senses": "darkvision 60 ft., low-light vision, scent; Perception +12", 
-    "description": "This creature has the features of a lion but the wings and scales of a brass dragon, and a wild mane matching its scales.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "21, касание 13, врасплох 18 (+3 Лвк, +8 естественная)",
+  "special_attacks": "рёв, наскок",
+  "intelligence": "6",
+  "racial_modifiers": "+4 к Вниманию",
+  "melee": "укус +13 (1d8+5), 2 удара когтями +13 (1d6+5)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "40 футов, полет 30 футов (скверная маневренность)",
+  "alignment": "Н",
+  "size": "Крупный (высокий)",
+  "languages": "драконий",
+  "strength": "21",
+  "constitution": "17",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "пустыни с умеренным климатом",
+  "source": "Bestiary 3",
+  "charisma": "12",
+  "fortitude": "+9",
+  "type": "creature",
+  "feats": "Бой вслепую, Боевые рефлексы, Атака в полете, Улучшенная инициатива, Сокрушительный удар",
+  "senses": "ночное зрение 60 футов, сумеречное зрение, нюх; Внимание +12",
+  "description": "У этого существа черты льва, но крылья и чешуя латунного дракона, а также буйная грива, соответствующая по цвету его чешуи.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Dragonne/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Dragonne/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A dragonne can unleash a devastating roar every 1d4 rounds as a standard action. All creatures except dragonnes within 120 feet must succeed at a DC 17 Fortitude save or become fatigued. Those within 30 feet who fail their saves are also deafened for 2d4 rounds. This is a sonic effect. The save DC is Constitution-based.", 
-                    "name": "Roar", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Dragonne/Special Abilities/Roar", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Possessing the savage instincts of lions with the cunning of brass dragons, dragonnes combine the fiercest features of these noble creatures into predators both awe-inspiring and deadly.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The origin of dragonnes generates endless speculation. The odds of these creatures being direct crossbreeds of dragons and lions are quite remote, for numerous reasons: the two creatures rarely share the same territories; few creatures as clever as brass dragons would choose to mate with simple lions; and dragonne abilities differ significantly from those of metallic dragons. While otherworldly breeding experiments and magical mishaps remain possibilities, few satisfying explanations make themselves apparent.  </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although many creatures rightly fear these ferocious hunters, few dragonnes are blatantly evil&mdash;most are just highly territorial and seek to defend their homes and hunting grounds from interlopers. Creatures that draw too close to a dragonne's lair are typically met by the resident's fearsome roar, followed by its claws and fangs if this warning is ignored. Those who attempt to settle in a dragonne's territory find themselves harassed constantly until they decide to leave or the dragonne is slain. These intimidating predators spend the majority of their time on the ground, even when in combat, since their wings prove somewhat ungainly. They typically search for prey and intruders from the air, then land nearby to charge and pounce. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Despite their deadliness, dragonnes form strong bonds with those they consider members of their pride, sometimes even adopting creatures of other races. A character with the Leadership feat can take a dragonne as a cohort. Such characters must have an effective leadership level of 10th. Most dragonne cohorts gain levels in barbarian, fighter, or ranger.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A dragonne measures between 10 and 12 feet long and weighs up to 1,200 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "драгонне может издавать разрушительный рёв каждые 1d4 раунда в качестве основного действия. Все существа, кроме драгонне в пределах 120 футов, должны пройти испытание Стойкости со СЛ 17 и при провале получают утомление. Существа, находящиеся в пределах 30 футов, при провале испытания также получают глухоту на 2d4 раунда. Это звуковой эффект. СЛ испытания основана на Выносливости.",
+          "name": "Рёв (Roar) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Dragonne/Special Abilities/Roar",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "76 (9d10+27)", 
-    "reach": "10 ft.", 
-    "wisdom": "12", 
-    "creature_type": "Magical Beast", 
-    "name": "Dragonne", 
-    "base_attack": "+9", 
-    "skills": "Fly +5, Perception +12", 
-    "reflex": "+9", 
-    "cmd": "28 (32 vs. trip)", 
-    "cmb": "+15", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 3/Monsters/Dragonne", 
-    "organization": "solitary, pair, or pride (5-10)"
+      ]
+    },
+    {
+      "body": "<p>Обладая дикими инстинктами львов и хитростью латунных драконов, драгонне сочетают в себе самые свирепые черты этих благородных существ, превращая их во внушающих страх и смертоносных хищников.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Происхождение драгонне порождает бесконечные спекуляции. Вероятность того, что эти существа являются прямыми помесями драконов и львов, весьма мала по многим причинам: эти два вида существ редко живут на одной территории; немногие существа столь умные, как латунные драконы, согласились бы спариваться с простыми львами; и способности драгонне значительно отличаются от способностей металлических драконов. В то время как потусторонние эксперименты по размножению и магические неудачи остаются возможными, мало удовлетворительных объяснений становятся очевидными.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя многие существа справедливо боятся этих свирепых охотников, немногие драгонне откровенно злы - большинство из них просто очень территориальны и стремятся защитить свои дома и охотничьи угодья от незваных гостей. Существа, подошедшие слишком близко к логову драгонне, обычно встречают устрашающий рёв обитателя, за которым следуют когти и клыки, если это предупреждение игнорируется. Те, кто пытается поселиться на территории драгонне, постоянно подвергаются преследованиям, пока не решат уйти или пока драгонне не будет убит. Эти устрашающие хищники проводят большую часть своего времени на земле, даже в бою, так как их крылья несколько неуклюжи. Обычно они ищут добычу и нарушителей с воздуха, а затем приземляются поблизости, чтобы атаковать с разбега наскоком.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Несмотря на свою смертоносность, драгонне образуют прочные связи с теми, кого считают членами прайда, иногда даже усыновляя существ других видов. Персонаж с чертой Лидерство может взять драгонне в качестве соратника. Такие персонажи должны иметь модификатор Лидерства 10. Большинство драгонне-союзников берут уровни варвара, воина или следопыта.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Длина драгонне составляет от 10 до 12 футов, а весят они до 1200 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "76 (9d10+27)",
+  "reach": "10 футов",
+  "wisdom": "12",
+  "creature_type": "Волшебный зверь",
+  "name": "Драгонне",
+  "base_attack": "+9",
+  "skills": "Полет +5, Внимание +12",
+  "reflex": "+9",
+  "cmd": "28 (32 против сбивания с ног)",
+  "cmb": "+15",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 3/Monsters/Dragonne",
+  "organization": "одиночка, пара или прайд (6-12)"
 }

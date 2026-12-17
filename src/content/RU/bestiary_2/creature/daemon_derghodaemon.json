@@ -1,93 +1,93 @@
 {
-    "dexterity": "20", 
-    "ac": "27, touch 14, flat-footed 22 (+5 Dex, +13 natural, -1 size)", 
-    "special_attacks": "rend (2 claws, 1d8+12 plus 2 Con damage)", 
-    "intelligence": "7", 
-    "racial_modifiers": "+4 Perception", 
-    "resist": "cold 10, electricity 10, fire 10", 
-    "melee": "5 claws +21 (1d6+8/19-20)", 
-    "cr": "12", 
-    "xp": "19,200", 
-    "speed": "40 ft.", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Abyssal, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "27", 
-    "constitution": "22", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+5", 
-    "environment": "any (Abaddon)", 
-    "source": "Bestiary 2", 
-    "charisma": "16", 
-    "immune": "acid, death effects, disease, poison", 
-    "fortitude": "+15", 
-    "spells": [
+  "dexterity": "20",
+  "ac": "28, касание 15, врасплох 23 (+5 Лвк, +13 естественная)",
+  "special_attacks": "раздирание (2 удара когтями, 1d8+12 и 2 урона Вын)",
+  "intelligence": "7",
+  "racial_modifiers": "+4 Perception",
+  "resist": "огонь 10, холод 10, электричество 10",
+  "melee": "5 ударов когтями +21 (1d6+8/19-20)",
+  "cr": "12",
+  "xp": "19200",
+  "speed": "40 футов",
+  "alignment": "НЗ",
+  "size": "Крупный (высокий)",
+  "languages": "демонический, драконий, дьявольский; телепатия 100 футов",
+  "strength": "27",
+  "constitution": "22",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+5",
+  "environment": "любая (Абаддон)",
+  "source": "Bestiary 2",
+  "charisma": "16",
+  "immune": "болезнь, кислота, смертельные эффекты, яд",
+  "fortitude": "+15",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 12; концентрация +15):</b></p>\n<ul>\n    <li>Постоянные - обнаружение магии, увидеть невидимое.</li>\n    <li>Неограниченно - высшая телепортация (только сам заклинатель и 50 фунтов предметов).</li>\n    <li>3/день - быстрый призыв стаи тварей, ужас (СЛ 17).</li>\n    <li>1/день - ползучая погибель, призыв ос, призыв (4 круг, 1 дергодаймон с шансом 30%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бойня, Быстрое псевдозаклинание (призыв стаи тварей), Жестокий удар, Критическая дезориентация, Критическая точность, Сокрушительный удар, Улучшенный критический удар (удар когтями)",
+  "senses": "круговой обзор, ночное зрение 60 футов, обнаружение магии, увидеть невидимое; Внимание +28",
+  "description": "У этого ужасного трехногого, многоглазого зверя во все стороны торчат ужасающие смертоносные насекомоподобные когти.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Daemon/Derghodaemon/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th; concentration +15)<p class=\"stat-block-2\">Constant-<i>detect magic</i>, <i>see invisibility</i></p><p class=\"stat-block-2\">At will-<i>greater teleport</i> (self plus 50 lbs. of objects only)</p><p class=\"stat-block-2\">3/day-<i>fear</i> (DC 17), quickened <i>summon swarm</i></p><p class=\"stat-block-2\">1/day-<i>creeping doom</i>, <i>insect plague</i>, summon (level 4, 1 derghodaemon 30%) </p>"
+          "body": "потирая и пощёлкивая мандибулами и хитиновым панцирем (в качестве свободного действия), дергодаймон может применить на всех существ в 30 футах от него эффект заклинания слабоумие. Даймоны невосприимчивы к этому эффекту, но все остальные существа должны пройти испытание Воли со СЛ 20. Существо, прошедшее испытание, невосприимчиво к этому эффекту на 24 часа. Существо, провалившее испытание, находится под этим эффектом, пока дергодаймон продолжает поддерживать ауру и жертва находится в 30 футах от дергодаймона. Как только хоть одно из этих условий не будет соблюдаться, жертва, попавшая под действие эффекта, может совершать новое испытание Воли со СЛ 20 раз в минуту, чтобы прийти в себя. В противном случае существо можно освободить от эффекта излечением, ограниченным желанием, чудом или желанием. Дергодаймон не может использовать псевдозаклинания или раздирание в любой раунд, пока он поддерживает ауру слабоумия. Это звуковой эффект, воздействующий на разум. СЛ испытания зависит от Харизмы дергодаймона.",
+          "name": "Аура слабоумия (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Derghodaemon/Special Abilities/Feeblemind Aura",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "дергодаймон невосприимчив к урону или тошнотворности стай.",
+          "name": "Часть стаи (СВ)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Derghodaemon/Special Abilities/Swarmwalking",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Cleave, Critical Focus, Improved Critical (claws), Power Attack, Quicken Spell-Like Ability (summon swarm), Sickening Critical, Vital Strike", 
-    "senses": "all-around vision, darkvision 60 ft., detect magic, see invisibility; Perception +28", 
-    "description": "A deadly and vicious bouquet of insectile claws sprouts from this horrid, three-legged, multi-eyed beast.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Daemon/Derghodaemon/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "By grinding and clicking its mandibles and chitinous plates together (a free action), a derghodaemon can affect all creatures within 30 feet as if by a feeblemind spell. Daemons are immune to this effect, but all other creatures must make a DC 20 Will save to resist the effects. A creature that makes this save is immune to the effect for 24 hours. A creature that fails remains affected as long as the derghodaemon continues to maintain the aura and the subject remains within 30 feet of the derghodaemon. Once either condition ends, the victim of this effect can attempt a new DC 20 Will save once per minute to recover from the effect; otherwise, it can be cured by a heal, limited wish, miracle, or wish spell. A derghodaemon cannot use its spell-like abilities or rend attack in any round in which it uses its feeblemind aura. This is a sonic mind-affecting effect. The save DC is Charisma-based.", 
-                    "name": "Feeblemind Aura", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Derghodaemon/Special Abilities/Feeblemind Aura", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A derghodaemon is immune to damage or distraction effects caused by swarms.", 
-                    "name": "Swarmwalking", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Derghodaemon/Special Abilities/Swarmwalking", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>These brutal daemons personify death resulting from violent insanity, such as being murdered by a maniac or torn to shreds by a pack of rabid predators. These insectoid creatures roam the Outer Planes, scavenging battlefields and following the inevitable trail of violence in those hostile worlds. They hunt the weak and dying along the fringe of battles, feeding off their victims' suffering until they make their kill. Attacks from a derghodaemon often come from within a cloud of biting insects.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Brutish and low on intellect, derghodaemons find themselves serving as front-line fighters in fiendish armies. A derghodaemon stands 9 feet tall and weighs 800 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "161 (14d10+84)", 
-    "reach": "10 ft.", 
-    "wisdom": "17", 
-    "creature_type": "Outsider", 
-    "special_qualities": "swarmwalking", 
-    "dr": "10/good", 
-    "name": "Daemon, Derghodaemon", 
-    "base_attack": "+14", 
-    "skills": "Intimidate +20, Perception +28, Sense Motive +20, Stealth +18", 
-    "reflex": "+14", 
-    "cmd": "38 (40 vs. trip)", 
-    "cmb": "+23", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Derghodaemon", 
-    "aura": "feeblemind (DC 20)", 
-    "sr": "23", 
-    "organization": "solitary or infestation (2-6)", 
-    "creature_subtype": "daemon, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Эти жестокие даймоны олицетворяют смерть, вызванную жестоким безумием, например, убийством маньяка или разрывом в клочья стаей бешеных хищников. Эти насекомоядные существа бродят по Внешним Планам, собирая пищу с поля битвы и следуя неизбежному следу насилия в этих враждебных мирах. Они охотятся на слабых и умирающих на краю сражений, питаясь страданиями своих жертв, пока не совершат убийство. Атаки дергодаймона часто происходят из-за облака кусающих насекомых.\nГрубые и слабые по интеллекту дергодаймоны оказываются фронтовыми бойцами в злобных армиях. Дергодаймон 9 футов в высоту и весит 800 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Brutish and low on intellect, derghodaemons find themselves serving as front-line fighters in fiendish armies. A derghodaemon stands 9 feet tall and weighs 800 pounds.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "161 (14d10+84)",
+  "reach": "10 футов",
+  "wisdom": "17",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "часть стаи",
+  "dr": "10/добро",
+  "name": "Дергодаймон",
+  "base_attack": "+14",
+  "skills": "Внимание +28, Запугивание +20, Проницательность +20, Скрытность +18",
+  "reflex": "+14",
+  "cmd": "38 (40 против сбивания с ног)",
+  "cmb": "+23",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 2/Monsters/Daemon/Derghodaemon",
+  "aura": "слабоумие (СЛ 20)",
+  "sr": "23",
+  "organization": "одиночка или заражение (2-6)",
+  "creature_subtype": "даймон, злой, экстрапланарный"
 }

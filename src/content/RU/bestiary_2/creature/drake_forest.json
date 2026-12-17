@@ -1,103 +1,103 @@
 {
-    "dexterity": "14", 
-    "ac": "17, touch 11, flat-footed 15 (+2 Dex, +6 natural, -1 size)", 
-    "special_attacks": "acidic cloud", 
-    "intelligence": "9", 
-    "melee": "bite +8 (1d8+4), tail slap +3 (1d8+2)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "30 ft., fly 60 ft. (average), swim 30 ft.", 
-    "alignment": "LE", 
-    "size": "Large", 
-    "languages": "Draconic", 
-    "strength": "19", 
-    "constitution": "14", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+6", 
-    "environment": "any forests", 
-    "source": "Bestiary 2", 
-    "charisma": "12", 
-    "immune": "acid, paralysis, sleep", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Power Attack, Skill Focus (Perception)", 
-    "senses": "darkvision 60 ft., low-light vision, scent; Perception +11", 
-    "description": "This green-scaled dragon has two powerful legs and a pair of long, leathery wings. A long spike adorns its thrashing tail.", 
-    "sections": [
+  "dexterity": "14",
+  "ac": "18, касание 12, врасплох 16 (+2 Лвк, +6 естественная)",
+  "special_attacks": "кислотное облако",
+  "intelligence": "9",
+  "melee": "укус +8 (1d8+4), удар хвостом +3 (1d8+2)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "30 футов, полет 60 футов (средняя маневренность), плавание 30 футов",
+  "alignment": "ПЗ",
+  "size": "Крупный (высокий)",
+  "languages": "драконий",
+  "strength": "19",
+  "constitution": "14",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+6",
+  "environment": "любые леса",
+  "source": "Bestiary 2",
+  "charisma": "12",
+  "immune": "кислота, паралич, сон",
+  "fortitude": "+6",
+  "type": "creature",
+  "feats": "Улучшенная инициатива, Сокрушительный удар, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение, нюх; Внимание +11",
+  "description": "У этого дракона с зелёной чешуёй две мощные ноги и пара длинных кожистых крыльев. Длинный шип украшает его извивающийся хвост.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Drake/Forest/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Drake/Forest/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A forest drake can, as a standard action, spit a ball of acid that bursts into a cloud on impact. This attack has a range of 60 feet and deals 4d6 points of acid damage (Reflex DC 14 half) to all creatures within the resulting 10-foot-radius spread. The cloud remains for 1d4 rounds once created, acting as a 10-foot-radius obscuring mist (it no longer causes damage), but a strong wind disperses it in a single round. Once a forest drake has used its acidic cloud breath, it cannot do so again for 1d6 rounds. The Reflex save is Constitution-based.", 
-                    "name": "Acidic Cloud", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Drake/Forest/Special Abilities/Acidic Cloud", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A forest drake can breathe underwater indefinitely and can freely use its breath weapon and other abilities while underwater. The acidic cloud created by that attack dissipates after 1 round if used underwater.", 
-                    "name": "Aquatic Adaptation", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Drake/Forest/Special Abilities/Aquatic Adaptation", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Three times per day as a swift action, a forest drake may draw on its draconic heritage for a boost of strength and speed to take an additional move action in that round.", 
-                    "name": "Speed Surge", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Drake/Forest/Special Abilities/Speed Surge", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "Лесной дрейк основным действием может выплюнуть кислотный шар, который при ударе превращается в облако. Эта атака имеет дальность 60 футов и наносит 4d6 пунктов кислотного урона (испытание Реакции со СЛ 14 уменьшает в половину) всем существам в пределах облака радиусом 10 футов. Облако остаётся в течение 1d4 раундов после создания, действуя как непроглядный туман радиусом 10 футов (оно больше не наносит урона), но сильный ветер рассеивает его за один раунд. Как только лесной дрейк использовал свое кислотное облачное дыхание, он не может сделать это снова в течение 1d6 раундов. Испытание Реакции основано на Выносливости.",
+          "name": "Кислотное облако (Acidic Cloud) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Drake/Forest/Special Abilities/Acidic Cloud",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Forest drakes are the degenerate cousins of green dragons, possessed of cruel cunning but little actual wit. Like most drakes, forest drakes are bullies, prowling deep forests in search of their favorite prey&mdash;elves and fey. Forest drakes eagerly attack communities of such forest creatures unless driven off with arrows or other shows of force.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "Лесной дрейк может бесконечно дышать под водой и может свободно использовать губительное дыхание и другие способности, находясь под водой. Кислотное облако, созданное этой атакой, рассеивается после 1 раунда, если используется под водой.",
+          "name": "Водная адаптация (Aquatic Adaptation) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Drake/Forest/Special Abilities/Aquatic Adaptation",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Like many other drake types, forest drakes organize themselves in packs called &ldquo;rampages,&rdquo; and keep communal lairs in secluded forest locations. Such packs are usually made up of siblings who break from the pack only during mating season. A forest drake pack has a distinct pecking order, with younger and newer members receiving the least desirable portions of pack kills and the fewest mating options.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Forest drakes mate once a year, but do little to raise their offspring. A female lays a clutch of four to eight eggs, but abandons her young as soon as they hatch. Forest drake hatchlings immediately band together in a pack.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>While few survive so long, forest drakes can live up to 200 years. Forest drakes are typically about 10 feet long with equally long tails, and weigh around 1,000 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "три раза в день в качестве быстрого действия лесной дрейк может воззвать к своему драконьему наследию, чтобы ощутить прилив сил и совершить в этом раунде дополнительное сопутствующее действие.",
+          "name": "Неимоверная скорость (Speed Surge) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Drake/Forest/Special Abilities/Speed Surge",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "42 (5d12+10)", 
-    "reach": "10 ft.", 
-    "wisdom": "11", 
-    "creature_type": "Dragon", 
-    "special_qualities": "aquatic adaptation, speed surge", 
-    "name": "Drake, Forest", 
-    "base_attack": "+5", 
-    "skills": "Fly +8, Intimidate +9, Perception +11, Stealth +6, Swim +20", 
-    "reflex": "+6", 
-    "cmd": "22", 
-    "cmb": "+10", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 2/Monsters/Drake/Forest", 
-    "organization": "solitary, pair, or rampage (3-12)", 
-    "creature_subtype": "earth"
+      ]
+    },
+    {
+      "body": "<p>Лесные дрейки - выродившиеся кузены зелёных драконов, обладающие жестокой хитростью, но малым остроумием. Как и большинство дрейков, лесные дрейки - хулиганы, рыщущие по глубоким лесам в поисках своей любимой добычи - эльфов и фей. Лесные дрейки охотно нападают на сообщества таких лесных существ, если их не отгоняют стрелами или другими демонстрациями силы.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Как и многие другие типы дрейков, лесные дрейки объединяются в стаи, называемые «неистовствами», и держат общие берлоги в уединенных лесных местах. Такие стаи обычно состоят из братьев и сестёр, которые отделяются от стаи только во время брачного сезона. У стаи лесных дрейков есть чёткая иерархия: более молодые и новые члены получают наименее желательные части убитых стаей и наименьшее количество вариантов спаривания.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Лесные дрейки спариваются один раз в год, но мало что делают для выращивания потомства. Самка откладывает от четырёх до восьми яиц, но бросает детёнышей, как только они вылупляются. Детёныши лесных дрейков сразу же собираются в стаю.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя немногие выживают так долго, лесные дрейки могут жить до 200 лет. Лесные дрейки обычно имеют длину около 10 футов с хвостами такой же длины и весят около 1000 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "42 (5d12+10)",
+  "reach": "10 футов",
+  "wisdom": "11",
+  "creature_type": "Дракон",
+  "special_qualities": "водная адаптация, неимоверная скорость",
+  "name": "Лесной дрейк",
+  "base_attack": "+5",
+  "skills": "Полет +8, Запугивание +9, Внимание +11, Скрытность +6, Плавание +20",
+  "reflex": "+6",
+  "cmd": "22",
+  "cmb": "+10",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 2/Monsters/Drake/Forest",
+  "organization": "одиночка, пара или неистовство (3-12)",
+  "creature_subtype": "земляной"
 }

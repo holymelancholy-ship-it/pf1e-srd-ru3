@@ -1,94 +1,94 @@
 {
-    "dexterity": "12", 
-    "ac": "14, touch 13, flat-footed 13 (+1 Dex, +1 natural, +2 size)", 
-    "special_attacks": "horrific appearance (10 feet, DC 9)", 
-    "intelligence": "11", 
-    "resist": "acid 10, electricity 10, fire 10", 
-    "melee": "bite +6 (1d6+1 plus spores)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "40 ft., fly 60 ft. (good)", 
-    "alignment": "CE", 
-    "size": "Tiny", 
-    "languages": "Abyssal; telepathy (touch)", 
-    "strength": "12", 
-    "constitution": "11", 
-    "space": "2-1/2 ft.", 
-    "treasure": "standard", 
-    "init": "+1", 
-    "environment": "any (Abyss)", 
-    "source": "Bestiary 2", 
-    "charisma": "7", 
-    "immune": "cold, poison, mind-affecting effects", 
-    "fortitude": "+1", 
-    "spells": [
+  "dexterity": "12",
+  "ac": "12, касание 11, врасплох 11 (+1 Лвк, +1 естественная)",
+  "special_attacks": "жуткий облик (10 футов, СЛ 9)",
+  "intelligence": "11",
+  "resist": "кислота 10, электричество 10, огонь 10",
+  "melee": "укус +6 (1d6+1 и споры)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "40 футов, полет 60 футов (хорошая маневренность)",
+  "alignment": "ХЗ",
+  "size": "Маленький",
+  "languages": "демонический; телепатия касание",
+  "strength": "12",
+  "constitution": "11",
+  "space": "2,5 футов",
+  "treasure": "обычные",
+  "init": "+1",
+  "environment": "любая (Бездна)",
+  "source": "Bestiary 2",
+  "charisma": "7",
+  "immune": "холод, яд, воздействующие на разум эффекты",
+  "fortitude": "+1",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 6; концентрация +4):</b></p>\n<ul>\n    <li>Постоянно - определение мировоззрения (принципиальность), обнаружение магии, полет.</li>\n    <li>1/день - размягчение земли и камня, коробление.</li>\n    <li>1/неделю - божественное откровение (6 вопросов).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Молниеносная реакция, Фехтование",
+  "senses": "ночное зрение 60 футов, определение мировоззрения (принципиальность), обнаружение магии; Внимание +5",
+  "description": "У этого шестиногого ужаса паучья морда и волокнистый стебель, растущий из спины - стебель, оканчивающийся щёлкающей пастью.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Cythnigot/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th, concentration +4)<p class=\"stat-block-2\">Constant-<i>detect law</i>, <i>detect magic</i>, <i>fly</i></p><p class=\"stat-block-2\">1/day-<i>soften earth and stone</i>, <i>warp wood</i></p><p class=\"stat-block-2\">1/week-<i>commune</i> (six questions)</p>"
+          "body": "существа, подпавшие под действие жуткого облика ситнигота, становятся дезориентированными на 1 раунд - жуткий облик ситнигота действует только в пределах 10 футов. Как только существо проходит испытание против жуткого облика определённого ситнигота, это существо становится невосприимчивым к жуткому облику всех ситниготов на 24 часа. Заклинатель, которому ситнигот служит в качестве фамильяра, невосприимчив к жуткому облику всех ситниготов, а также получает бонус +4 к испытаниям против жуткого облика любого клипот.",
+          "name": "Жуткий облик (Horrific Appearance) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Cythnigot/Special Abilities/Horrific Appearance",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "любое существо, укушенное ситниготом, должно пройти испытание Стойкости со СЛ 11, иначе оно заразится спорами существа из другого мира. Эти споры вызывают появление дергающихся шипов и отвратительных бледных наростов волосовидных волокон, которые вырываются из раны от укуса и извиваются и обвиваются вокруг конечностей жертвы. Существо, пострадвшее от этих спор, оказывается опутанным и может попытаться пройти новое испытание Стойкости со СЛ 11 в последующих раундах в качестве основного действия, чтобы вырвать щупальца и выйти из состояния опутывания. Эффекты множественных укусов ситнигота не складываются. Существа растения получают штраф -4 к испытаниям против этого эффекта. Это эффект болезни. СЛ испытания основана на Выносливости.",
+          "name": "Споры (Spores) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Cythnigot/Special Abilities/Spores",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Lightning Reflexes, Weapon Finesse", 
-    "senses": "darkvision 60 ft., detect law, detect magic; Perception +5", 
-    "description": "This six-legged horror has a spider's face and a fibrous stalk growing out of its back&mdash;a stalk ending in a snapping mouth.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Cythnigot/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Creatures that succumb to a cythnigot's horrific appearance become sickened for 1 round&mdash;a cythnigot's horrific appearance only functions to a range of 10 feet. Once a creature makes a saving throw against a particular cythnigot's horrific appearance, that creature is immune to the horrific appearance of all cythnigots for 24 hours. A spellcaster that has a cythnigot as a familiar is immune to the horrific appearance of all cythnigots, and also gains a +4 bonus on saving throws made against any qlippoth's horrific appearance.", 
-                    "name": "Horrific Appearance", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Cythnigot/Special Abilities/Horrific Appearance", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Any creature bitten by a cythnigot must make a DC 11 Fortitude save or become infested by the creature's otherworldly spores. These spores cause twitching spikes and hideous pallid growths of hair-like fibers to erupt from the bite wound and to writhe and wrap around the target's limbs. A creature suffering from these spores is entangled, and can attempt a new DC 11 Fortitude save in later rounds as a standard action to rip the tendrils free and escape the entangled condition. The effects of multiple cythnigot bites on a creature do not stack. Plant creatures take a &ndash;4 penalty on saves against this effect. This is a disease effect. The save DC is Constitution-based.", 
-                    "name": "Spores", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Cythnigot/Special Abilities/Spores", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The cythnigot is a foul fungal parasite that grows and thrives within the corpses of small animals. The fungus transforms the host corpse in hideous ways, adding legs or rearranging features&mdash;a rat might gain an extra pair of legs and an insectoid visage, while a cat could lose all its legs and fur and gain a snake-like body. The only thing that all cythnigots have in common is a long stalk of fungal material that extends up from the creature's body, ending in a surprisingly strong set of fanged jaws. A cythnigot without a host body appears as little more than a foul-smelling puffball the size of a human's fist.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Chaotic evil spellcasters of caster level 7th who have the Improved Familiar feat can gain a cythnigot as a familiar&mdash;to do so, the spellcaster must already have a Tiny animal as a familiar. Infusing this familiar with the spores results in a cythnigot that is a loyal, if rather disgusting, minion of the spellcaster.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A cythnigot is about 20 inches long and weighs 10 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "16 (3d10)", 
-    "reach": "0 ft.", 
-    "wisdom": "8", 
-    "creature_type": "Outsider", 
-    "dr": "5/cold iron or lawful", 
-    "name": "Qlippoth, Cythnigot", 
-    "base_attack": "+3", 
-    "skills": "Acrobatics +7 (+11 jump), Fly +15, Knowledge (nature) +6, Knowledge (planes) +6, Perception +5, Stealth +15", 
-    "reflex": "+6", 
-    "cmd": "13 (21 vs. trip)", 
-    "cmb": "+2", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Cythnigot", 
-    "organization": "solitary or bloom (2-12)", 
-    "creature_subtype": "chaotic, evil, extraplanar, qlippoth"
+      ]
+    },
+    {
+      "body": "<p>Ситнигот - отвратительный грибковый паразит, который растёт и процветает в трупах мелких животных. Грибок отвратительным образом трансформирует труп хозяина, добавляя ноги или изменяя черты морды: крыса может получить дополнительную пару ног и облик насекомого, в то время как кошка может потерять все свои ноги и мех и получить змееподобное тело. Единственное, что объединяет всех ситниготов, - это длинный стебель из грибовидного материала, который тянется вверх из тела существа и заканчивается удивительно крепкими клыкастыми челюстями. Ситнигот без тела-хозяина выглядит немногим больше, чем зловонный гриб-дождевик размером с человеческий кулак.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хаотичные Злые заклинатели 7-го уровня с чертой Улучшенный фамильяр могут получить ситнигота в качестве фамильяра - для этого заклинатель уже должен иметь маленькое животное в качестве фамильяра. Внедрение в этого фамильяра спор приводит к появлению ситнигота, который является верным, хотя и довольно отвратительным, миньоном заклинателя.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ситнигот имеет длину около 20 дюймов и весит 10 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "16 (3d10)",
+  "reach": "0 футов",
+  "wisdom": "8",
+  "creature_type": "Потустороннее существо",
+  "dr": "5/холодное железо и принципиальность",
+  "name": "Ситнигот",
+  "base_attack": "+3",
+  "skills": "Акробатика +7 (+11 при прыжках), Полет +15, Знание (природа) +6, Знание (планы) +6, Внимание +5, Скрытность +15",
+  "reflex": "+6",
+  "cmd": "13 (21 против сбивания с ног)",
+  "cmb": "+2",
+  "will": "+2",
+  "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Cythnigot",
+  "organization": "одиночка или цветение (2-12)",
+  "creature_subtype": "хаотичный, злой, экстрапланарный, qlippoth"
 }

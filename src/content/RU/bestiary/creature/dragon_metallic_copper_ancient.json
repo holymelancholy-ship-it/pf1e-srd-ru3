@@ -1,57 +1,57 @@
 {
-    "dexterity": "10", 
-    "ac": "39, touch 8, flat-footed 39 (+31 natural, -2 size)", 
-    "special_attacks": "breath weapon (100-ft. line, DC 28, 20d6 acid), crush, mass laughter, slow breath", 
-    "intelligence": "22", 
-    "melee": "bite +32 (2d8+16/19-20), 2 claws +32 (2d6+11/19-20), 2 wings +27 (1d8+5), tail slap +27 (2d6+16)", 
-    "cr": "17", 
-    "xp": "102,400", 
-    "speed": "40 ft., fly 200 ft. (poor); climb stone", 
-    "alignment": "CG", 
-    "size": "Huge", 
-    "strength": "33", 
-    "constitution": "25", 
-    "space": "15 ft.", 
-    "init": "+4", 
-    "languages": "Common, Draconic, Dwarven, Elven, Giant, Gnome, Halfling", 
-    "source": "Bestiary", 
-    "charisma": "22", 
-    "immune": "acid, paralysis, sleep", 
-    "fortitude": "+20", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 23rd)<p class=\"stat-block-2\">At will-<i>grease</i> (DC 17), <i>hideous laughter</i> (DC 18), <i>stone shape, transmute mud to rock, transmute rock to mud</i>, <i>wall of stone</i></p>"
-        }, 
-        {
-            "spells known": "(CL 15th)<p class=\"stat-block-2\">7th (4/day)-<i>reverse gravity, teleport object</i> (DC 23)</p><p class=\"stat-block-2\">6th (7/day)-<i>antimagic field, mislead, programmed image</i> (DC 23)</p><p class=\"stat-block-2\">5th (7/day)-<i>mind fog</i> (DC 21), <i>polymorph, sending</i>, <i>teleport</i></p><p class=\"stat-block-2\">4th (7/day)-<i>confusion</i>, <i>rainbow pattern, stone shape</i>, <i>stoneskin</i></p><p class=\"stat-block-2\">3rd (7/day)-<i>dispel magic, haste, suggestion</i> (DC 19), <i>tongues</i></p><p class=\"stat-block-2\">2nd (7/day)-<i>glitterdust</i> (DC 18), <i>invisibility, phantom trap, pyrotechnics, see invisibility</i></p><p class=\"stat-block-2\">1st (8/day)-<i>expeditious retreat, magic aura, obscuring mist, shield, silent image</i> (DC 18)</p><p class=\"stat-block-2\">0 (at will)-<i>dancing lights, detect magic, ghost sound</i> (DC 17)<i>, light, mage hand, message, open/close, prestidigitation, read magic</i></p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Expertise, Greater Trip, Imp. Critical (bite, claw), Improved Disarm, Imp. Initiative, Imp. Trip, Improved Vital Strike, Power Attack, Quicken Spell, Spell Focus (illusion), Vital Strike", 
-    "senses": "dragon senses; Perception +32", 
-    "sections": [
-        {
-            "body": "<p>This whimsical dragon spends most of its time in combat trying to annoy and frustrate its enemies.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "310 (23d12+161)", 
-    "reach": "10 ft. (15 ft. with bite)", 
-    "wisdom": "23", 
-    "defensive_abilities": "uncanny dodge", 
-    "creature_type": "Dragon", 
-    "special_qualities": "trap master", 
-    "dr": "15/magic", 
-    "name": "Dragon, Metallic, Copper, Ancient", 
-    "base_attack": "+23", 
-    "skills": "Bluff +32, Craft (traps) +42, Diplomacy +32, Fly +18, Knowledge (geography) +32, Knowledge (history) +32, Perception +32, Perform (comedy) +29, Sense Motive +32, Spellcraft +32, Stealth +18, Use Magic Device +32", 
-    "reflex": "+13", 
-    "cmd": "46 (50 vs. trip)", 
-    "cmb": "+36", 
-    "will": "+19", 
-    "url": "pfsrd://Bestiary/Monsters/Dragon/Metallic/Copper/Ancient", 
-    "aura": "frightful presence (300 ft., DC 27), slow", 
-    "sr": "28", 
-    "creature_subtype": "earth"
+  "dexterity": "10",
+  "ac": "41, касание 10, врасплох 41 (+31 естественная)",
+  "special_attacks": "всеобщий смех, губительное дыхание (100-футовая линия, СЛ 28, 20d6 урона кислотой), замедляющее дыхание, сокрушение",
+  "intelligence": "22",
+  "melee": "укус +32 (2d8+16/19-20), 2 удара когтями +32 (2d6+11/19-20), 2 удара крыльями +27 (1d8+5), удар хвостом +27 (2d6+16)",
+  "cr": "17",
+  "xp": "102400",
+  "speed": "40 футов, полёт 200 футов (плохая маневренность); скалолазание",
+  "alignment": "ХД",
+  "size": "Огромный (длинный)",
+  "strength": "33",
+  "constitution": "25",
+  "space": "15 футов",
+  "init": "+4",
+  "languages": "великаний, всеобщий, гномий, дварфийский, драконий, полуросличий, эльфийский",
+  "source": "Bestiary",
+  "charisma": "22",
+  "immune": "кислота, паралич, сон",
+  "fortitude": "+20",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 23):</b></p>\n<ul>\n    <li>Неограниченно - безудержный смех (СЛ 18), каменная стена, масло (СЛ 17), превращение грязи в камень, превращение камня в грязь, преображение камня.</li>\n</ul>"
+    },
+    {
+      "spells known": "<p class=\"indent\"><b>Известные заклинания (УЗ 15):</b></p>\n<ul>\n    <li>7 (4/день) - обратная гравитация, телепортация предмета (СЛ 23).</li>\n    <li>6 (7/день) - обманка, поле антимагии, программируемый образ (СЛ 23).</li>\n    <li>5 (7/день) - полиморф, послание, телепортация, туман безволия (СЛ 21).</li>\n    <li>4 (7/день) - замешательство, каменная кожа, преображение камня, радужный узор.</li>\n    <li>3 (7/день) - внушение (СЛ 19), полиглот, рассеивание магии, ускорение.</li>\n    <li>2 (7/день) - блёстки (СЛ 18), невидимость, пиротехника, увидеть невидимое, фантомная ловушка.</li>\n    <li>1 (8/день) - аура магии, немой образ (СЛ 18), непроглядный туман, поспешное отступление, щит.</li>\n    <li>0 (неограниченно) - магическая рука, мелкие фокусы, обнаружение магии, открывание/закрывание, пляшущие огоньки, призрачный звук (СЛ 17), свет, сообщение, чтение магических текстов.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Быстрое заклинание, Жестокий удар, Жестокий удар+, Защитная стойка, Любимая школа магии (иллюзия), Разоружение+, Сбивание с ног+, Сбивание с ног++, Сокрушительный удар, Улучшенная инициатива, Улучшенный критический удар (удар когтями, укус)",
+  "senses": "драконье чутьё; Внимание +32",
+  "sections": [
+    {
+      "body": "<p>В бою этот взбалмошный дракон в основном дразнит врагов и пытается вывести их из себя.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "310 (23d12+161)",
+  "reach": "10 футов (15 футов для укуса)",
+  "wisdom": "23",
+  "defensive_abilities": "невероятное уклонение",
+  "creature_type": "Дракон",
+  "special_qualities": "знаток ловушек",
+  "dr": "15/магия",
+  "name": "Древний медный дракон",
+  "base_attack": "+23",
+  "skills": "Блеф +32, Внимание +32, Дипломатия +32, Знание (география) +32, Знание (история) +32, Исполнение (шутовство) +29, Использование магических устройств +32, Колдовство +32, Полёт +18, Проницательность +32, Ремесло (капканщик) +42, Скрытность +18",
+  "reflex": "+13",
+  "cmd": "46 (50 против сбивания с ног)",
+  "cmb": "+36",
+  "will": "+19",
+  "url": "pfsrd://Bestiary/Monsters/Dragon/Metallic/Copper/Ancient",
+  "aura": "пугающее присутствие (300 футов, СЛ 27), замедляющая аура",
+  "sr": "28",
+  "creature_subtype": "земляной"
 }

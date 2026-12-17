@@ -1,65 +1,65 @@
 {
-    "dexterity": "15", 
-    "ac": "14, touch 11, flat-footed 12 (+2 Dex, +3 natural, -1 size)", 
-    "special_attacks": "tongue, pull (tongue, 5 ft.)", 
-    "intelligence": "2", 
-    "racial_modifiers": "+12 Stealth (+22 when still)", 
-    "melee": "bite +5 (2d6+4) or tongue +5 touch (grab)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "40 ft., climb 40 ft.", 
-    "alignment": "N", 
-    "size": "Large", 
-    "strength": "16", 
-    "constitution": "18", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+6", 
-    "environment": "warm forests and mountains", 
-    "source": "Bestiary 3", 
-    "charisma": "7", 
-    "fortitude": "+8", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Skill Focus (Stealth)", 
-    "senses": "low-light vision; Perception +4", 
-    "description": "Nearly invisible in its surroundings, this scaly lizard's eyes dart about independently of each other.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "15, касание 12, врасплох 13 (+2 Лвк, +3 естественная)",
+  "special_attacks": "язык, притягивание (язык, 5 футов)",
+  "intelligence": "2",
+  "racial_modifiers": "+12 к Скрытности (+22 когда неподвижен)",
+  "melee": "укус +5 (2d6+4) или язык +5 касательная (захват)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "40 футов, лазание 40 футов",
+  "alignment": "Н",
+  "size": "Крупный (высокий)",
+  "strength": "16",
+  "constitution": "18",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "+6",
+  "environment": "теплые леса и горы",
+  "source": "Bestiary 3",
+  "charisma": "7",
+  "fortitude": "+8",
+  "type": "creature",
+  "feats": "Улучшенная инициатива, Эксперт (Скрытность)",
+  "senses": "сумеречное зрение; Внимание +4",
+  "description": "Глаза этой чешуйчатой ​​ящерицы, почти невидимой в окружающей среде, бегают независимо друг от друга.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Lizard/Giant Chameleon/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Lizard/Giant Chameleon/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A giant chameleon can grab a foe with its tongue and draw the victim to its mouth. This tongue attack has a reach of 15 feet. The attack does no damage, but allows the creature to grab. A giant chameleon does not gain the grappled condition while using its tongue in this manner.", 
-                    "name": "Tongue", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Lizard/Giant Chameleon/Special Abilities/Tongue", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>These large lizards have the ability to shift the pigments in their skin to match their surroundings. A giant chameleon is typically 11 feet long and weighs 160 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "Гигантский хамелеон может схватить врага языком и притянуть жертву ко рту. Эта атака языком имеет радиус действия 15 футов. Атака не наносит урон, но позволяет существу произвести захват. Гигантский хамелеон не получает состояния в захвате, используя свой язык таким образом.",
+          "name": "Язык (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Lizard/Giant Chameleon/Special Abilities/Tongue",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "34 (4d8+16)", 
-    "reach": "10 ft. (15 ft. with tongue)", 
-    "wisdom": "11", 
-    "creature_type": "Animal", 
-    "name": "Lizard, Giant Chameleon", 
-    "base_attack": "+3", 
-    "skills": "Climb +15, Perception +4, Stealth +18 (+28 when still)", 
-    "reflex": "+6", 
-    "cmd": "19 (23 vs. trip)", 
-    "cmb": "+7 (+11 grapple)", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary 3/Monsters/Lizard/Giant Chameleon", 
-    "organization": "solitary, pair, or blend (3-6)"
+      ]
+    },
+    {
+      "body": "<p>Эти большие ящерицы обладают способностью изменять пигменты своей кожи, чтобы они соответствовали окружающей среде. Гигантский хамелеон обычно достигает в длину 11 футов и весит 160 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "34 (4d8+16)",
+  "reach": "10 футов (15 футов с языком)",
+  "wisdom": "11",
+  "creature_type": "Животное",
+  "name": "Гигантский хамелеон",
+  "base_attack": "+3",
+  "skills": "Лазание +15, Внимание +4, Скрытность +18 (+28 когда неподвижен)",
+  "reflex": "+6",
+  "cmd": "19 (23 против сбивания с ног)",
+  "cmb": "+7 (+11 при захвате)",
+  "will": "+1",
+  "url": "pfsrd://Bestiary 3/Monsters/Lizard/Giant Chameleon",
+  "organization": "одиночка, пара или смешанная (3-6)"
 }

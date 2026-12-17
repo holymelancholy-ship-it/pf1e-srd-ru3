@@ -1,147 +1,147 @@
 {
-    "dexterity": "17", 
-    "ac": "16, touch 14, flat-footed 13 (+2 armor, +3 Dex, +1 size)", 
-    "special_attacks": "favored enemy (vermin +2)", 
-    "intelligence": "12", 
-    "racial_modifiers": "+4 Stealth in forests or marshes", 
-    "melee": "short sword +3 (1d4+1/19-20)", 
-    "cr": "1/2", 
-    "xp": "200", 
-    "speed": "30 ft., climb 20 ft.", 
-    "alignment": "N", 
-    "size": "Small", 
-    "languages": "Common, Grippli", 
-    "strength": "12", 
-    "constitution": "13", 
-    "treasure": "NPC gear (leather armor, 4 darts, net, short sword, other treasure)", 
-    "init": "+3", 
-    "environment": "warm forests or marshes", 
-    "source": "Bestiary 2", 
-    "charisma": "8", 
-    "fortitude": "+3", 
-    "type": "creature", 
-    "feats": "Self-Sufficient", 
-    "senses": "darkvision 60 ft.; Perception +5", 
-    "description": "Its slick skin a mottled pattern of bright colors, this agile, frog-like humanoid carries a bow and wears leather armor.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "15, касание 13, врасплох 12 (+3 Лвк, +2 броня)",
+  "special_attacks": "заклятый враг (паразит +2)",
+  "intelligence": "12",
+  "racial_modifiers": "+4 к Скрытности в лесах или болотах",
+  "melee": "короткий меч +3 (1d4+1/19-20)",
+  "cr": "1/2",
+  "xp": "200",
+  "speed": "30 футов, лазание 20 футов",
+  "alignment": "Н",
+  "size": "Небольшой",
+  "languages": "общий, гриппли",
+  "strength": "12",
+  "constitution": "13",
+  "treasure": "снаряжение ПВ (кожаный доспех, 4 дротика, сеть, короткий меч, другие сокровища)",
+  "init": "+3",
+  "environment": "теплые леса или болота",
+  "source": "Bestiary 2",
+  "charisma": "8",
+  "fortitude": "+3",
+  "type": "creature",
+  "feats": "Самодостаточность",
+  "senses": "ночное зрение 60 футов; Внимание +5",
+  "description": "У этого проворного, похожего на лягушку гуманоида, гладкая кожа с пятнистым узором ярких цветов, он носит лук и кожаные доспехи.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Grippli/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Grippli/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A grippli can move through difficult terrain at its normal speed while within a swamp. Magically altered terrain affects a grippli normally.", 
-                    "name": "Swamp Stride", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Grippli/Special Abilities/Swamp Stride", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>These small, intelligent, humanoid tree frogs live in primitive societies deep in the forests and marshes of the world. They hunt giant insects and eat fruits and flowers from their tree homes. They often barter with more advanced creatures for metal and gemstone ornaments.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Grippli hatchlings develop into adults in less than a year. Unless they meet a savage end from a forest threat, they can live 60 years, their skin graying and losing its luster as they age. A grippli stands just over 2 feet in height and weighs 30 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Gripplis are defined by their class levels&mdash;they do not possess racial Hit Dice. They have the following racial traits.</p>", 
-            "name": "Grippli", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Grippli/Grippli", 
-            "type": "race", 
-            "subtype": "monster_race", 
-            "sections": [
-                {
-                    "body": "<p id=\"+2-dexterity,-+2-wisdom,--2-strength\">Gripplis are nimble and alert, but spindly.</p>", 
-                    "source": "Bestiary 2", 
-                    "type": "section", 
-                    "name": "+2 Dexterity, +2 Wisdom, -2 Strength"
-                }, 
-                {
-                    "body": "<p id=\"small\">Gripplis are Small sized.</p>", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Grippli/Grippli/Small", 
-                    "type": "section", 
-                    "name": "Small", 
-                    "source": "Bestiary 2"
-                }, 
-                {
-                    "body": "<p id=\"fast-speed\">Gripplis have a base speed of 30 feet and a base climb speed of 20 feet.</p>", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Grippli/Grippli/Fast Speed", 
-                    "type": "section", 
-                    "name": "Fast Speed", 
-                    "source": "Bestiary 2"
-                }, 
-                {
-                    "body": "<p id=\"darkvision\">Gripplis can see in the dark up to 60 feet.</p>", 
-                    "source": "Bestiary 2", 
-                    "type": "section", 
-                    "name": "Darkvision"
-                }, 
-                {
-                    "body": "<p id=\"camouflage\">+4 Stealth in marshes or forested areas.</p>", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Grippli/Grippli/Camouflage", 
-                    "type": "section", 
-                    "name": "Camouflage", 
-                    "source": "Bestiary 2"
-                }, 
-                {
-                    "body": "See Grippli/Special Abilities/Swamp Stride", 
-                    "source": "Bestiary 2", 
-                    "type": "link", 
-                    "name": "Swamp Stride"
-                }, 
-                {
-                    "body": "<p id=\"weapon-familiarity\">Gripplis are proficient with nets.</p>", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Grippli/Grippli/Weapon Familiarity", 
-                    "type": "section", 
-                    "name": "Weapon Familiarity", 
-                    "source": "Bestiary 2"
-                }, 
-                {
-                    "body": "<p id=\"languages\">Gripplis speak Common and Grippli. Gripplis with high Int scores can choose from the following: Boggard, Draconic, Elven, Gnome, Goblin, Sylvan.</p>", 
-                    "source": "Bestiary 2", 
-                    "type": "section", 
-                    "name": "Languages"
-                }, 
-                {
-                    "type": "section", 
-                    "sections": [
-                        {
-                            "body": "Grippli Monster Entry", 
-                            "source": "Bestiary 2", 
-                            "type": "link"
-                        }
-                    ], 
-                    "name": "See Also", 
-                    "source": "Bestiary 2"
-                }
-            ]
+          "body": "Гриппли могут перемещаться по трудной местности на полной скорости пока идут по болоту. Магически созданная местность влияет на Гриппли как обычно.",
+          "name": "Болотный гуляка",
+          "url": "pfsrd://Bestiary 2/Monsters/Grippli/Special Abilities/Swamp Stride",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "12 (1d10+2)", 
-    "wisdom": "12", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "swamp stride, track, wild empathy", 
-    "ranged": "dart +5 (1d3+1) or<p class=\"stat-block-2\">net +5 (special)</p>", 
-    "name": "Grippli", 
-    "base_attack": "+1", 
-    "level": "ranger 1", 
-    "skills": "Acrobatics +4, Climb +13, Handle Animal +3, Heal +7, Perception +5, Stealth +11, (+15 in forests or marshes) Survival +7", 
-    "reflex": "+5", 
-    "cmd": "14", 
-    "cmb": "+1", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary 2/Monsters/Grippli", 
-    "organization": "solitary, gang (2-5), pack (6-11), or tribe (21-30 plus 1 cleric leader of 3rd level)", 
-    "creature_subtype": "grippli"
+      ]
+    },
+    {
+      "body": "<p>Эти маленькие, умные, гуманоидные древесные лягушки живут в примитивных обществах глубоко в лесах и болотах мира. Они охотятся на гигантских насекомых и едят фрукты и цветы в своих домах на деревьях. Они часто обмениваются с более продвинутыми существами на украшения из металла и драгоценных камней.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Детёныши гриппли становятся взрослыми менее чем за год. Если они не встретят свирепый конец из-за лесных угроз, они могут прожить 60 лет, их кожа седеет и теряет свой блеск с возрастом. Рост Гриппли составляет чуть более 2 футов и весит 30 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Gripplis are defined by their class levels&mdash;they do not possess racial Hit Dice. They have the following racial traits.</p>",
+      "name": "Grippli",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Grippli/Grippli",
+      "type": "race",
+      "subtype": "monster_race",
+      "sections": [
+        {
+          "body": "<p id=\"+2-dexterity,-+2-wisdom,--2-strength\">Gripplis are nimble and alert, but spindly.</p>",
+          "source": "Bestiary 2",
+          "type": "section",
+          "name": "+2 Dexterity, +2 Wisdom, -2 Strength"
+        },
+        {
+          "body": "<p id=\"small\">Gripplis are Small sized.</p>",
+          "url": "pfsrd://Bestiary 2/Monsters/Grippli/Grippli/Small",
+          "type": "section",
+          "name": "Small",
+          "source": "Bestiary 2"
+        },
+        {
+          "body": "<p id=\"fast-speed\">Gripplis have a base speed of 30 feet and a base climb speed of 20 feet.</p>",
+          "url": "pfsrd://Bestiary 2/Monsters/Grippli/Grippli/Fast Speed",
+          "type": "section",
+          "name": "Fast Speed",
+          "source": "Bestiary 2"
+        },
+        {
+          "body": "<p id=\"darkvision\">Gripplis can see in the dark up to 60 feet.</p>",
+          "source": "Bestiary 2",
+          "type": "section",
+          "name": "Ночное зрение"
+        },
+        {
+          "body": "<p id=\"camouflage\">+4 Stealth in marshes or forested areas.</p>",
+          "url": "pfsrd://Bestiary 2/Monsters/Grippli/Grippli/Camouflage",
+          "type": "section",
+          "name": "Camouflage",
+          "source": "Bestiary 2"
+        },
+        {
+          "body": "See Grippli/Special Abilities/Swamp Stride",
+          "source": "Bestiary 2",
+          "type": "link",
+          "name": "Swamp Stride"
+        },
+        {
+          "body": "<p id=\"weapon-familiarity\">Gripplis are proficient with nets.</p>",
+          "url": "pfsrd://Bestiary 2/Monsters/Grippli/Grippli/Weapon Familiarity",
+          "type": "section",
+          "name": "Знакомство с оружием",
+          "source": "Bestiary 2"
+        },
+        {
+          "body": "<p id=\"languages\">Gripplis speak Common and Grippli. Gripplis with high Int scores can choose from the following: Boggard, Draconic, Elven, Gnome, Goblin, Sylvan.</p>",
+          "source": "Bestiary 2",
+          "type": "section",
+          "name": "Языки"
+        },
+        {
+          "type": "section",
+          "sections": [
+            {
+              "body": "Grippli Monster Entry",
+              "source": "Bestiary 2",
+              "type": "link"
+            }
+          ],
+          "name": "См. также",
+          "source": "Bestiary 2"
+        }
+      ]
+    }
+  ],
+  "hp": "12 (1d10+2)",
+  "wisdom": "12",
+  "creature_type": "Гуманоид",
+  "special_qualities": "болотный гуляка, выслеживание, понимание животных",
+  "ranged": "дротик +5 (1d3+1) или сеть +5 (особое)",
+  "name": "Гриппли",
+  "base_attack": "+1",
+  "level": "ranger 1",
+  "skills": "Акробатика +4, Лазание +13, Дрессировка +3, Лечение +7, Внимание +5, Скрытность +11 (+15 в лесах или болотах), Выживание +7",
+  "reflex": "+5",
+  "cmd": "14",
+  "cmb": "+1",
+  "will": "+1",
+  "url": "pfsrd://Bestiary 2/Monsters/Grippli",
+  "organization": "одиночка, группа (2-5), стая (6-11) или племя (21-30 и 1 жрец предводитель 3 уровня)",
+  "creature_subtype": "grippli"
 }

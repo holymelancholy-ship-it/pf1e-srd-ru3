@@ -1,112 +1,112 @@
 {
-    "dexterity": "21", 
-    "ac": "32, touch 19, flat-footed 27 (+4 deflection, +5 Dex, +13 natural)", 
-    "special_attacks": "entrap (DC 26, instantaneous, hardness 8, hp 30), burn (2d6, DC 26), trample (1d8+7, DC 24)", 
-    "intelligence": "15", 
-    "resist": "cold 10", 
-    "melee": "+1 flaming burst keen longsword +25/+20/+15/+10 (1d8+8/17-20 plus 1d6 fire and burn)", 
-    "cr": "17", 
-    "xp": "102,400", 
-    "speed": "40 ft., fly 60 ft. (good)", 
-    "alignment": "CG", 
-    "size": "Medium", 
-    "languages": "Celestial, Draconic, Ignan, Infernal, Terran; truespeech", 
-    "strength": "20", 
-    "constitution": "24", 
-    "immune": "electricity, fire, petrification", 
-    "treasure": "double (no flammable items)", 
-    "init": "+5", 
-    "environment": "any (Elysium)", 
-    "source": "Bestiary 2", 
-    "charisma": "23", 
-    "fortitude": "+22", 
-    "spells": [
+  "dexterity": "21",
+  "ac": "32, касание 19, врасплох 27 (+5 Лвк, +13 естественная, +4 отклонение)",
+  "special_attacks": "ловушка (СЛ 26, мгновенное, твердость 8, ПЗ 30), поджигание (2d6, СЛ 26), затаптывание (1d8+7, СЛ 24)",
+  "intelligence": "15",
+  "resist": "холод 10",
+  "melee": "+1 острый длинный меч огненного взрыва +25/+20/+15/+10 (1d8+8/17-20 плюс 1d6 огнём и поджигание)",
+  "cr": "17",
+  "xp": "102400",
+  "speed": "40 футов, полет 60 футов (хорошая)",
+  "alignment": "ХД",
+  "size": "Средний",
+  "languages": "небесный, драконий, игнан, дьявольский, терран; истинная речь",
+  "strength": "20",
+  "constitution": "24",
+  "immune": "электричество, огонь, окаменение",
+  "treasure": "удвоенные (не горючие вещи)",
+  "init": "+5",
+  "environment": "любая (Элизиум)",
+  "source": "Bestiary 2",
+  "charisma": "23",
+  "fortitude": "+22",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 19; Концентрация +25):</b></p>\n<ul>\n   <li>Постоянные - аура святости (СЛ 24).</li>\n   <li>Неограниченно - пылающая сфера (СЛ 18), раскаленный металл (СЛ 18), слияние с камнем (только на себя), размягчение земли и камня, преображение камня.</li>\n   <li>5/день - исцеление серьезных ранений, огненный столп (СЛ 21), движение грунта, шипастые камни (СЛ 20), разговор с камнями, призыв природного союзника V (только элементали земли и огня), каменная стена (СЛ 22).</li>\n   <li>3/день - землетрясение, огненная буря (СЛ 23), излечение, каменная кожа, огненная стена.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бойня, Защитная Стойка, Боевые Рефлексы, Критическая Точность, Таран+, Стальная Воля, Выпад, Сокрушительный Удар, Критическое Ошеломление, Живучесть",
+  "senses": "ночное зрение 60 футов, сумеречное зрение, виброчувствительность 60 футов; Внимание +26",
+  "description": "У этой красивой женщины плоть сделана из лавы. Она парит по небу, оставляя огненный след.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Azata/Brijidine/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 19th; concentration +25)<p class=\"stat-block-2\">Constant-<i>holy aura</i> (DC 24)</p><p class=\"stat-block-2\">At will-<i>flaming sphere</i> (DC 18), <i>heat metal</i> (DC 18), <i>meld into stone</i> (self only), <i>soften earth and stone</i>, <i>stone shape</i></p><p class=\"stat-block-2\">5/day-<i>cure serious wounds</i>, <i>flame strike</i> (DC 21), <i>move earth</i>, <i>spike stones</i> (DC 20), <i>stone tell</i>, <i>summon nature's ally V</i> (earth and fire elementals only), <i>wall of stone</i> (DC 22)</p><p class=\"stat-block-2\">3/day-<i>earthquake</i>, <i>fire storm</i> (DC 23), <i>heal</i>, <i>stoneskin</i>, <i>wall of fire</i></p>"
+          "body": "Тело бриджидин - это расплавленная скала, покрытая танцующим пламенем. Любой, кто поражает бриджидин естественным оружием или невооруженным ударом, получает 1d6 единиц огненного урона. Существо, которое схватывает бриджидин или схвачено ей, получает 6d6 единиц огненного урона каждый раунд захвата.",
+          "name": "Горящее тело (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Azata/Brijidine/Special Abilities/Flaming Body",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Каждый раз, когда бриджидин использует псевдозаклинания слияние с камнем, размягчение земли и камня, шипастые камни, преображение камня или каменная стена, она может заставить пораженный камень излучать сильное тепло в течение 1 минуты. Любое существо в пределах 5 футов от камня получает 1d6 урона огнем за раунд.",
+          "name": "Горячий камень (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Azata/Brijidine/Special Abilities/Heat Stone",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Бриджидин может бросить в цель сгусток лавы как основное действие. Эта атака имеет диапазон дальности 30 футов.",
+          "name": "Взрыв лавы (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Azata/Brijidine/Special Abilities/Lava Blast",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "По желанию бриджидин может создать лезвие из зазубренного вулканического стекла, которое функционирует как +1 острый длинный меч огненного взрыва. Через один раунд после того, как оно покидает хватку бриджидин, оружие превращается в бесполезный порошок.",
+          "name": "Обсидиановый клинок (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Azata/Brijidine/Special Abilities/Obsidian Blade",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Cleave, Combat Expertise, Combat Reflexes, Critical Focus, Improved Bull Rush, Iron Will, Lunge, Power Attack, Staggering Critical, Toughness", 
-    "senses": "darkvision 60 ft., low-light vision, tremorsense 60 ft.; Perception +26", 
-    "description": "This beautiful woman has flesh made of lava. She soars through the sky on a trail of fire.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Azata/Brijidine/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A brijidine's body is molten rock covered in dancing flames. Anyone striking a brijidine with a natural weapon or unarmed strike takes 1d6 points of fire damage. A creature that grapples a brijidine or is grappled by one takes 6d6 points of fire damage each round the grapple persists.", 
-                    "name": "Flaming Body", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Azata/Brijidine/Special Abilities/Flaming Body", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Whenever a brijidine uses her meld into stone, soften earth and stone, spike stones, stone shape, or wall of stone spell-like abilities, she can have the affected stone radiate intense heat for 1 minute. Any creature within 5 feet of the stone takes 1d6 fire damage per round.", 
-                    "name": "Heat Stone", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Azata/Brijidine/Special Abilities/Heat Stone", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A brijidine can hurl a glob of lava at a target as a standard action. This attack has a range increment of 30 feet.", 
-                    "name": "Lava Blast", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Azata/Brijidine/Special Abilities/Lava Blast", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "At will as a free action, a brijidine can create a blade of jagged volcanic glass that functions as a +1 flaming burst keen longsword. One round after it leaves the brijidine's grasp, the weapon decays into useless powder.", 
-                    "name": "Obsidian Blade", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Azata/Brijidine/Special Abilities/Obsidian Blade", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Brijidines are passionate, powerful azatas attuned to the powers of earth and fire. They love basking in volcanoes, writing poetry, tending to sick creatures, and pursuing spicy recipes. The quickest way to befriend a brijidine is to present her with a fireproof copy of an exotic poem or a bag of rare peppers. Though their power is tied to primal destruction, they are quick-witted and love clever wordplay, whether in a sonnet or a dirty limerick.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The brijidine sees fire as a form of purity, a marked difference from its classical association with devastation and destruction. To a brijidine, the existence of hellfire is the rankest blasphemy, and while many azatas look to the demons of the Abyss as their greatest enemies, it is among the devils of Hell that most brijidines find focus for their anger. The fact that devils are immune to fire, the brijidine's greatest strength, frustrates and angers these azatas all the more, forcing them to become far more imaginative and creative in their tactics when facing such foes. A brijidine stands 5-1/2 feet tall and weighs 150 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "256 (19d10+152)", 
-    "weaknesses": "vulnerable to cold", 
-    "wisdom": "18", 
-    "creature_type": "Outsider", 
-    "special_qualities": "heat stone, obsidian blade", 
-    "dr": "10/cold iron and evil", 
-    "ranged": "lava blast +24 (16d6 fire plus burn and entrap)", 
-    "name": "Azata, Brijidine", 
-    "base_attack": "+19", 
-    "skills": "Craft (any one) +24, Escape Artist +27, Fly +9, Heal +26, Knowledge (nature) +24, Knowledge (planes) +24, Perception +26, Perform (oratory) +25, Sense Motive +26", 
-    "reflex": "+15", 
-    "cmd": "43", 
-    "cmb": "+24", 
-    "will": "+21", 
-    "url": "pfsrd://Bestiary 2/Monsters/Azata/Brijidine", 
-    "aura": "flaming body, holy aura", 
-    "sr": "28", 
-    "organization": "solitary or team (2-5)", 
-    "creature_subtype": "azata, chaotic, earth, extraplanar, fire, good"
+      ]
+    },
+    {
+      "body": "<p>Бриджидины - страстные, могущественные азаты, настроенные на силы земли и огня. Они любят купаться в вулканах, писать стихи, ухаживать за больными существами и готовить пряные рецепты. Самый быстрый способ подружиться с бриджидин - подарить ей несгораемую копию экзотического стихотворения или мешок редких перцев. Хотя их сила связана с изначальным разрушением, они сообразительны и любят умную игру слов, будь то в сонете или грязном лимерике.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Бриджидин рассматривает огонь как форму чистоты, что резко отличается от его классической ассоциации с опустошением и разрушением. Для бриджидин существование адского огня - это величайшее богохульство, и хотя многие азаты смотрят на демонов Бездны как на своих величайших врагов, именно среди дьяволов ада большинство бриджидин находят средоточие своего гнева. Тот факт, что дьяволы невосприимчивы к огню, величайшей силе бриджидин, еще больше расстраивает и злит этих азат, заставляя их проявлять гораздо больше изобретательности и прозорливости в своей тактике при столкновении с такими врагами. Бриджидин ростом 5,5 футов и весит 150 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "256 (19d10+152)",
+  "weaknesses": "уязвимость к холоду",
+  "wisdom": "18",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "горячий камень, обсидиановый клинок",
+  "dr": "10/холодное железо и зло",
+  "ranged": "взрыв лавы +24 (16d6 огонем плюс поджигание и ловушка)",
+  "name": "Бриджидин",
+  "base_attack": "+19",
+  "skills": "Ремесло (любое одно) +24, Изворотливость +27, Полет +9, Лечение +26, Знание (природа) +24, Знание (планы) +24, Внимание +26, Исполнение (красноречие) +25, Проницательность +26",
+  "reflex": "+15",
+  "cmd": "43",
+  "cmb": "+24",
+  "will": "+21",
+  "url": "pfsrd://Bestiary 2/Monsters/Azata/Brijidine",
+  "aura": "горящее тело, аура святости",
+  "sr": "28",
+  "organization": "одиночка или команда (2-5)",
+  "creature_subtype": "азата, хаотичный, земляной, экстрапланарный, огненный, добрый"
 }

@@ -1,98 +1,98 @@
 {
-    "dexterity": "13", 
-    "ac": "12, touch 12, flat-footed 11 (+1 Dex, +1 size)", 
-    "special_attacks": "hatred", 
-    "intelligence": "8", 
-    "racial_modifiers": "+4 Sleight of Hand, +4 Stealth", 
-    "melee": "dagger +0 (1d3-1/19-20)", 
-    "cr": "1/4", 
-    "xp": "100", 
-    "speed": "20 ft., climb 20 ft.", 
-    "alignment": "LE", 
-    "size": "Small", 
-    "languages": "Undercommon", 
-    "strength": "8", 
-    "constitution": "11", 
-    "treasure": "standard (dagger, 6 darts, other treasure)", 
-    "init": "+1", 
-    "environment": "any underground", 
-    "source": "Bestiary", 
-    "charisma": "8", 
-    "fortitude": "+0", 
-    "spells": [
+  "dexterity": "13",
+  "ac": "11, касание 11, врасплох 10 (+1 Лвк)",
+  "special_attacks": "ненависть",
+  "intelligence": "8",
+  "racial_modifiers": "+4 к Ловкости рук, +4 к Скрытности",
+  "melee": "кинжал +0 (1d3-1 / 19-20)",
+  "cr": "1/4",
+  "xp": "100",
+  "speed": "20 футов, лазание 20 футов",
+  "alignment": "ПЗ",
+  "size": "Небольшой",
+  "languages": "подземный",
+  "strength": "8",
+  "constitution": "11",
+  "treasure": "обычные (кинжал, 6 дротиков, другие сокровища)",
+  "init": "+1",
+  "environment": "любые подземелья (пещеры)",
+  "source": "Bestiary",
+  "charisma": "8",
+  "fortitude": "+0",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 1):</b></p>\n<ul>\n    <li>Неограниченно - мелкие фокусы.</li>\n    <li>1/день - погибель (СЛ 10).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Стрельба вблизи",
+  "senses": "ночное зрение 120 футов, нюх, сумеречное зрение; Внимание +5",
+  "description": "Огромная голова этого небольшого гуманоида в сочетании с уродливой одутловатой синей рожицей придают ему прискорбный вид.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Mite/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 1st)<p class=\"stat-block-2\">At will-<i>prestidigitation</i></p><p class=\"stat-block-2\">1/day-<i>doom</i> (DC 10)</p>"
+          "body": "козявки получают бонус +1 к атакам по гуманоидам с подтипами «дварф» или «гном», так как обучены сражаться против своих кровных врагов.",
+          "name": "Ненависть (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Mite/Special Abilities/Hatred",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "эта способность работает аналогично друидскому пониманию животных, но только в отношении вредителей. Козявка получает +4 (народ) к этим проверкам. Обычно вредители неразумны, но при эмпатическом общении обретают крупицу интеллекта, что позволяет козявкам дрессировать вредителей средних размеров и использовать их для верховой езды. В рамках применения этой способности считается, что стая - одно существо с одним разумом, поэтому козявка с относительной лёгкостью может применять её для управления действиями стаи.",
+          "name": "Понимание вредителей (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Mite/Special Abilities/Vermin Empathy",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Point-Blank Shot", 
-    "senses": "darkvision 120 ft., low-light vision, scent; Perception +5", 
-    "description": "This squat humanoid seems to be nearly all head&mdash;an unfortunate circumstance, considering how ugly its puffy blue face is.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Mite/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Mites receive a +1 bonus on attack rolls against humanoid creatures of the dwarf or gnome subtype due to special training against these hated foes.", 
-                    "name": "Hatred", 
-                    "url": "pfsrd://Bestiary/Monsters/Mite/Special Abilities/Hatred", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This ability functions as a druid's wild empathy, save that a mite can only use this ability on vermin. A mite gains a +4 racial bonus on this check. Vermin are normally mindless, but this empathic communication imparts on them a modicum of implanted intelligence, allowing mites to train Medium vermin and use them as mounts. Vermin empathy treats swarms as if they were one creature possessing a single mind&mdash;a mite can thus use this ability to influence and direct the actions of swarms with relative ease.", 
-                    "name": "Vermin Empathy", 
-                    "url": "pfsrd://Bestiary/Monsters/Mite/Special Abilities/Vermin Empathy", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Descended from even smaller fey, the mites are among the most pitiful and craven dwellers of the dark. Hideously ugly, even goblins have been known to mock mites for their homely appearances, mockery most mites take to heart and nurture for weeks, months, or even years in their tiny homes, until their distress and anger finally overcome their natural cowardice and impel them forth on short-lived bouts of bloody vengeance from the doubtful safety of a spider's back.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Mites, once closer to the strange realm of the fey, have grown larger and stockier after countless generations spent on the Material Plane. Yet still, their stature places them at the bottom of the pile in the dangerous caverns in which they live. Their traditional enemies are dwarves and gnomes, particularly the svirfneblin of the deep underground caves. The one thing that gives them a significant edge over an enemy in a fight is their natural ability to empathize with normally mindless vermin&mdash;mites are particularly fond of spiders, centipedes, and cave fishers, and a mite colony usually has a few of these far more dangerous monsters on hand to defend the group.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although they have lost the supernatural ability to tinker with magic items, luck, or mechanical objects possessed by their more sinister and dangerous gremlin kin, mites retain the ability to perform minor magical tricks with <i>prestidigitation</i>, and often use these tricks to annoy their enemies. When faced with dangerous foes, a mite uses its <i>doom</i> ability to hex a foe&mdash;a mite's eyes bulge hideously open when it uses this spell-like ability.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A mite is 3 feet tall and weighs 40 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "3 (1d6)", 
-    "weaknesses": "light sensitivity", 
-    "wisdom": "13", 
-    "creature_type": "Fey", 
-    "special_qualities": "vermin empathy +4", 
-    "dr": "2/cold iron", 
-    "ranged": "dart +2 (1d3-1)", 
-    "name": "Mite", 
-    "base_attack": "+0", 
-    "skills": "Climb +7, Handle Animal +0, Perception +5, Ride +2, Sleight of Hand +9, Stealth +13", 
-    "reflex": "+3", 
-    "cmd": "9", 
-    "cmb": "-2", 
-    "will": "+3", 
-    "url": "pfsrd://Bestiary/Monsters/Mite", 
-    "organization": "solitary, band (2-8), or tribe (9-20 plus 1 chieftain of 2nd-4th level and 2-6 giant vermin)"
+      ]
+    },
+    {
+      "body": "<p>Козявки произошли от еще более мелких фей и считаются одними из самых жалких и трусливых обитателей подземного мира. Они настолько безобразны, что даже гоблины называют их уродами. Сидя в своём крошечном жилище, козявки сокрушаются по этому поводу недели, месяцы и даже годы, пока гнев и расстройство наконец не пересилят природную трусость и козявка не отправится вершить быструю и кровавую месть верхом на верном пауке.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Когда-то козявки были ближе к загадочному миру фей. С момента их появления на Материальном плане сменилось бесчисленное множество поколений, и они стали крупнее и коренастее, но даже несмотря на это, козявки всё равно остаются не у дел в своих подземельях. Их давние враги - дварфы и гномы, особенно свирфнеблины, живущие в глубоких пещерах. В сражениях с врагами единственное преимущество этих существ - способность понимать вредителей: козявки обожают пауков, многоножек и пещерных удильщиков, поэтому колонии козявок обычно есть чем себя защитить.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хоть козявки, в отличие от своих зловещих родичей гремлинов, и лишились сверхъестественной способности манипулировать волшебными предметами, удачей и механизмами, они могут использовать мелкие фокусы, чтобы докучать врагам. В бою с несколькими противниками козявка страшно выпучивает глаза, применяя псевдозаклинание погибель, чтобы проклясть врага.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рост козявки - 3 фута, а вес - 40 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "3 (1d6)",
+  "weaknesses": "светочувствительность",
+  "wisdom": "13",
+  "creature_type": "Фея",
+  "special_qualities": "понимание вредителей +4",
+  "dr": "2/холодное железо",
+  "ranged": "дротик +2 (1d3-1)",
+  "name": "Козявка",
+  "base_attack": "+0",
+  "skills": "Верховая езда +2, Внимание +5, Дрессировка +0, Лазание +7, Ловкость рук +9, Скрытность +13",
+  "reflex": "+3",
+  "cmd": "9",
+  "cmb": "-2",
+  "will": "+3",
+  "url": "pfsrd://Bestiary/Monsters/Mite",
+  "organization": "одиночка, группа (2-8) или племя (9-20, 1 вождь 2-4 уровня и 2-6 гигантских вредителей)"
 }

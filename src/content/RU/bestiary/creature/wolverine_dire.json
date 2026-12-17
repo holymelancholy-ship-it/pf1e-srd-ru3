@@ -1,64 +1,64 @@
 {
-    "dexterity": "17", 
-    "ac": "16, touch 12, flat-footed 13 (+3 Dex, +4 natural, -1 size)", 
-    "special_attacks": "rage", 
-    "intelligence": "2", 
-    "melee": "2 claws +6 (1d8+4), bite +6 (1d6+4)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "30 ft., climb 10 ft.", 
-    "alignment": "N", 
-    "size": "Large", 
-    "strength": "19", 
-    "constitution": "17", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+7", 
-    "environment": "cold forests", 
-    "source": "Bestiary", 
-    "charisma": "10", 
-    "fortitude": "+7", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Skill Focus (Perception), Toughness", 
-    "senses": "low-light vision, scent; Perception +12", 
-    "description": "This terrible wolverine is as large as a bear, its jaws and claws oversized and brutal, its eyes dark and filled with rage.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "17, касание 13, врасплох 14 (+3 Лвк, +4 естественная)",
+  "special_attacks": "ярость",
+  "intelligence": "2",
+  "melee": "2 удара когтями +6 (1d8+4), укус +6 (1d6+4)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "30 футов, лазание 10 футов",
+  "alignment": "Н",
+  "size": "Крупный (длинный)",
+  "strength": "19",
+  "constitution": "17",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "+7",
+  "environment": "холодные леса",
+  "source": "Bestiary",
+  "charisma": "10",
+  "fortitude": "+7",
+  "type": "creature",
+  "feats": "Живучесть, Улучшенная инициатива, Эксперт (Внимание)",
+  "senses": "нюх, сумеречное зрение; Внимание +12",
+  "description": "Эта ужасная росомаха размером с медведя, её челюсти и когти чудовищно большие, а глаза заволокло красной пеленой.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Wolverine/Dire/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Wolverine/Dire/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A dire wolverine that takes damage in combat flies into a rage on its next turn, madly clawing and biting until either it or its opponent is dead. It gains +4 to Strength, +4 to Constitution, and &ndash;2 to AC. The creature cannot end its rage voluntarily.", 
-                    "name": "Rage", 
-                    "url": "pfsrd://Bestiary/Monsters/Wolverine/Dire/Special Abilities/Rage", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Dire wolverines tend to be even more territorial than their smaller wolverine cousins, and they defend to the death the areas where they choose to live, often selecting humanoid-settled regions as their own and then fearlessly tearing the settlements apart. Dire wolverines grow to about 12 feet in length and can weigh as much as 2,000 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "получив урон в бою, свирепая росомаха в следующий свой ход впадает в ярость, набрасываясь на противника и не отступая, пока один из них не умрёт. Она получает +4 к Силе, +4 к Выносливости и -2 к КБ. Существо не может прекратить ярость, даже если захочет.",
+          "name": "Ярость (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Wolverine/Dire/Special Abilities/Rage",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "42 (5d8+20)", 
-    "reach": "5 ft.", 
-    "wisdom": "12", 
-    "creature_type": "Animal", 
-    "name": "Wolverine, Dire", 
-    "base_attack": "+3", 
-    "skills": "Climb +12, Perception +12", 
-    "reflex": "+7", 
-    "cmd": "21 (25 vs. trip)", 
-    "cmb": "+8", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary/Monsters/Wolverine/Dire", 
-    "organization": "solitary or pair"
+      ]
+    },
+    {
+      "body": "<p>Свирепые росомахи охраняют место обитания ещё ревностнее, чем их обычные сородичи, сражаясь за него до последнего вздоха. Ситуация осложняется тем, что они часто живут в населённой местности и нападают на сёла и деревни. Свирепые росомахи вырастают до 12 футов в длину и весят до 2 000 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "42 (5d8+20)",
+  "reach": "5 футов",
+  "wisdom": "12",
+  "creature_type": "Животное",
+  "name": "Свирепая росомаха",
+  "base_attack": "+3",
+  "skills": "Внимание +12, Лазание +12",
+  "reflex": "+7",
+  "cmd": "21 (25 против сбивания с ног)",
+  "cmb": "+8",
+  "will": "+2",
+  "url": "pfsrd://Bestiary/Monsters/Wolverine/Dire",
+  "organization": "одиночка или пара"
 }

@@ -1,92 +1,92 @@
 {
-    "dexterity": "16", 
-    "ac": "19, touch 12, flat-footed 16 (+3 Dex, +7 natural, -1 size)", 
-    "special_attacks": "engulf, moan", 
-    "intelligence": "14", 
-    "racial_modifiers": "+8 Disguise to appear as a cloak, sheet, manta ray, or similarly shaped object or creature", 
-    "melee": "bite +8 (1d6+5), tail slap +3 (1d8+2)", 
-    "cr": "5", 
-    "xp": "1,600", 
-    "speed": "10 ft., fly 40 ft. (average)", 
-    "alignment": "CN", 
-    "size": "Large", 
-    "languages": "Undercommon", 
-    "strength": "21", 
-    "constitution": "19", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "underground", 
-    "source": "Bestiary", 
-    "charisma": "14", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Improved Initiative, Skill Focus (Perception)", 
-    "senses": "darkvision 60 ft.; Perception +14", 
-    "description": "This ray-like creature opens a toothy maw and leers with glaring red eyes. Behind it whips a menacing tail of segmented bone.", 
-    "sections": [
+  "dexterity": "16",
+  "ac": "20, касание 13, врасплох 17 (+3 Лвк, +7 естественная)",
+  "special_attacks": "поглощение, стон",
+  "intelligence": "14",
+  "racial_modifiers": "+8 к Маскировке при попытке выдать себя за плащ, покрывало, ската или аналогичные предметы и существа",
+  "melee": "укус +8 (1d6+5), удар хвостом +3 (1d8+2)",
+  "cr": "5",
+  "xp": "1600",
+  "speed": "10 футов, полёт 40 футов (средняя маневренность)",
+  "alignment": "ХН",
+  "size": "Крупный (высокий)",
+  "languages": "подземный",
+  "strength": "21",
+  "constitution": "19",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "подземелья (пещеры)",
+  "source": "Bestiary",
+  "charisma": "14",
+  "fortitude": "+6",
+  "type": "creature",
+  "feats": "Боевые рефлексы, Улучшенная инициатива, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов; Внимание +14",
+  "description": "Это скатоподобное существо щерит зубастую пасть, угрожающе покачивает длинным костистым хвостом и сверкает красными глазами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Cloaker/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Cloaker/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A cloaker can try to wrap a Medium or smaller creature in its body as a standard action. The cloaker attempts a grapple that does not provoke an attack of opportunity. If it wins the grapple check, it establishes a hold and bites the engulfed victim with a +4 bonus on its attack roll. It can still use its whip-like tail to strike at other targets. Attacks that hit an engulfing cloaker deal half their damage to the monster and half to the trapped victim.", 
-                    "name": "Engulf", 
-                    "url": "pfsrd://Bestiary/Monsters/Cloaker/Special Abilities/Engulf", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A cloaker can emit an infrasonic moan as a standard action, with one of four effects.<p class=\"stat-block-2\"><i>Fear</i>: All creatures in a 30-foot spread must save (Will negates) or become panicked for 2 rounds.</p><p class=\"stat-block-2\"><i>Nausea</i>: All creatures in a 30-foot cone must save (Fortitude negates) or fall prone and be nauseated for 1d4+1 rounds.</p><p class=\"stat-block-2\"><i>Stupor</i>: A single creature within 30 feet is affected by <i>hold monster</i> for 5 rounds (Will negates).</p><p class=\"stat-block-2\"><i>Unnerve</i>: Anyone within a 60-foot spread automatically takes a &ndash;2 penalty on attack and damage rolls. Those in the area for more than 6 consecutive rounds must save (Will negates) or enter a trance, helpless until the moaning stops.</p>Cloakers are immune to these sonic, mind-affecting attacks. A creature that successfully saves against the cloaker's fear, nausea, or unnerve moans cannot be affected by that same moan effect from that cloaker for 24 hours. All of the save DCs against a cloaker's moan are DC 15. Save DCs are Charisma-based.", 
-                    "name": "Moan", 
-                    "url": "pfsrd://Bestiary/Monsters/Cloaker/Special Abilities/Moan", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When in dim illumination, a cloaker can manipulate shadows as a free action to create one of three effects: blur (lasts 1d4 rounds, self only), mirror image (CL 6th), or silent image (DC 15, CL 6th, save DC is Charisma-based).", 
-                    "name": "Shadow Shift", 
-                    "url": "pfsrd://Bestiary/Monsters/Cloaker/Special Abilities/Shadow Shift", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "при низком уровне освещённости плащевик может в качестве свободного действия управлять тенями, чтобы получить один из трёх эффектов: расплывчатость (длительность 1d4 раунда, только на себя), зеркальное отражение (УЗ 6) или немой образ (СЛ 15, УЗ 6, СЛ зависит от Харизмы плащевика).",
+          "name": "Игра теней (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Cloaker/Special Abilities/Engulf",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Resembling hideously evil flying manta rays, cloakers are mysterious and paranoid creatures. A typical specimen has an 8-foot wingspan and weighs 100 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
+          "body": "в качестве основного действия плащевик может попытаться обернуть своим телом существо среднего или меньшего размера, проведя захват, который не провоцирует внеочередную атаку. Если проверка захвата успешна, он обёртывает жертву и кусает её с бонусом +4 к проверке попадания. Хвост плащевика остаётся свободным, поэтому он может атаковать им другие цели. Все атаки, направленные на плащевика, обернувшего цель, наносят половину урона чудовищу и половину урона его жертве.",
+          "name": "Поглощение (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Cloaker/Special Abilities/Moan",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>A cloaker's motives are hidden and confusing, and they distrust even their own kind. Their strange shape allows them to disguise themselves as a variety of cloaks, tapestries, and other mundane objects, and stories linger of cloakers that ally with other creatures, hitching a ride on their backs and aiding in their ally's protection for their own inscrutable reasons. A rare few are priests of ancient gods, leading cults of cloakers and skum to undertake all manner of hideous rites and working toward singularly sinister goals.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "в качестве основного действия плащевик может испустить инфразвуковой стон, вызывающий один из четырёх эффектов: <p><dfn>Ужас:</dfn> все существа в 30-футовом облаке должны пройти испытание Воли или впасть в панику на 2 раунда.</p> <p><dfn>Тошнота:</dfn> все существа в 30-футовом конусе должны пройти испытание Стойкости или испытывать тошноту в течение 1d4+1 раундов.</p> <p><dfn>Паралич:</dfn> одно существо в пределах 30 футов подвержено заклинанию паралич (чудовище) на 5 раундов (успешное испытание Воли отменяет этот эффект).</p> <p><dfn>Деморализация:</dfn> Все существа в 60-футовом облаке получают штраф -2 к проверкам атаки и урона. Все, кто находится в области эффекта более 6 раундов подряд, проходят испытание Воли или впадают в транс, становясь беспомощными, пока стон не прекратится</p> <p>Сами плащевики невосприимчивы к этим воздействующим на разум звуковым атакам. Существо, успешно прошедшее испытание против эффекта ужаса, тошноты или деморализации, невосприимчиво к данному эффекту стона этого плащевика на следующие 24 часа. Все испытания против стона плащевика имеют СЛ 15. СЛ испытаний зависит от Харизмы плащевика.</p>",
+          "name": "Стон (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Cloaker/Special Abilities/Shadow Shift",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "51 (6d8+24)", 
-    "reach": "10 ft. (5 ft. with bite)", 
-    "wisdom": "15", 
-    "defensive_abilities": "shadow shift", 
-    "creature_type": "Aberration", 
-    "name": "Cloaker", 
-    "base_attack": "+4", 
-    "skills": "Disguise +8 (+16 as cloak), Fly +10, Knowledge (religion) +11, Perception +14, Sense Motive +8, Stealth +8", 
-    "reflex": "+5", 
-    "cmd": "23 (can't be tripped)", 
-    "cmb": "+10", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary/Monsters/Cloaker", 
-    "organization": "solitary, pair, mob (3-6), or flock (7-12)"
+      ]
+    },
+    {
+      "body": "<p>Плащевики - странные и чрезмерно подозрительные существа, похожие на неимоверно злобных летучих скатов. Размах крыльев плащевика - 8 футов, а его вес - 100 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Плащевики крайне скрытны и не доверяют даже сородичам, поэтому никогда нельзя угадать, что именно у них на уме. Их странный облик позволяет им прикидываться разнообразными плащами, накидками и прочими подобными предметами, что породило множество историй о плащевиках, вступающих в симбиоз с другими существами ради достижения таинственных целей, путешествуя у них на спинах и защищая от опасностей.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "51 (6d8+24)",
+  "reach": "10 футов (5 футов для укуса)",
+  "wisdom": "15",
+  "defensive_abilities": "игра теней",
+  "creature_type": "Аберрация",
+  "name": "Плащевик",
+  "base_attack": "+4",
+  "skills": "Внимание +14, Знание (религия) +11, Маскировка +8 (+16 в виде плаща), Полёт +10, Проницательность +8, Скрытность +8",
+  "reflex": "+5",
+  "cmd": "23 (нельзя сбить с ног)",
+  "cmb": "+10",
+  "will": "+7",
+  "url": "pfsrd://Bestiary/Monsters/Cloaker",
+  "organization": "одиночка, пара, несколько (3-6) или стая (7-12)"
 }

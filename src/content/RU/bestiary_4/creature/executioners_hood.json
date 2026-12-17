@@ -1,91 +1,91 @@
 {
-    "dexterity": "12", 
-    "ac": "16, touch 13, flat-footed 15 (+1 Dex, +3 natural, +2 size)", 
-    "special_attacks": "constrict (1d4), engulfing drop, strangle", 
-    "intelligence": "3", 
-    "melee": "slam +3 (1d4 plus grab)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "10 ft., climb 5 ft.", 
-    "alignment": "N", 
-    "size": "Tiny", 
-    "strength": "10", 
-    "constitution": "12", 
-    "space": "2-1/2 ft.", 
-    "treasure": "standard", 
-    "init": "+1", 
-    "environment": "any underground", 
-    "source": "Bestiary 4", 
-    "charisma": "9", 
-    "immune": "sleep effects", 
-    "fortitude": "+1", 
-    "type": "creature", 
-    "feats": "Skill Focus (Perception)", 
-    "senses": "blindsense 10 ft., darkvision 60 ft., scent; Perception +8", 
-    "sections": [
+  "dexterity": "12",
+  "ac": "14, касание 11, врасплох 13 (+1 Лвк, +3 естественная)",
+  "special_attacks": "поглощающее падение, сдавливание (1d4), удушение",
+  "intelligence": "3",
+  "melee": "крушащий удар +3 (1d4 и захват)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "10 футов, лазание 5 футов",
+  "alignment": "Н",
+  "size": "Маленький",
+  "strength": "10",
+  "constitution": "12",
+  "space": "2,5 фута",
+  "treasure": "обычные",
+  "init": "+1",
+  "environment": "любые подземелья",
+  "source": "Bestiary 4",
+  "charisma": "9",
+  "immune": "эффекты сна",
+  "fortitude": "+1",
+  "type": "creature",
+  "feats": "Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов, нюх, слепое чутьё 10 футов; Внимание +8",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Lurking Ray/Executioners Hood/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Lurking Ray/Executioners Hood/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Though it is a Tiny monster, the hood can drop onto the head of a Medium or smaller creature and make a slam attack as a standard action. If the hood's attack succeeds, it can immediately attempt a grapple check against the target, and if successful, the executioner's hood can constrict.", 
-                    "name": "Engulfing Drop", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Lurking Ray/Executioners Hood/Special Abilities/Engulfing Drop", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A grappling executioner's hood entirely covers its opponent's head with an airtight grip. A creature that is grappled by the hood cannot speak or cast spells with verbal components and must hold its breath (see Suffocation, Pathfinder RPG Core Rulebook 445), unless it doesn't speak or breathe through its head. Any attacks against the hood deal half damage to the hood and the other half to the creature that it's strangling.", 
-                    "name": "Strangle", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Lurking Ray/Executioners Hood/Special Abilities/Strangle", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Strong alcohol harms the hood. Every quart poured on it deals 1 point of damage. Four quarts of alcohol incapacitates it and forces it to release a grappled target.", 
-                    "name": "Susceptible to Alcohol", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Lurking Ray/Executioners Hood/Special Abilities/Susceptible to Alcohol", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "крепкий алкоголь вредит колпаку. Каждая вылитая на него кварта (кварта = четверть галона = 2 пинты ≈ 1 литр) наносит 1 урона. Четыре кварты алкоголя выводят его из строя и заставляют отпустить захваченную цель.",
+          "name": "Восприимчивость к алкоголю (Susceptible to Alcohol) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Lurking Ray/Executioners Hood/Special Abilities/Engulfing Drop",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>These young rays are shaped roughly like hoods (hence their name), and drag themselves awkwardly about with their thin tentacles. Once an executioner's hood finds a suitable hunting ground, usually a cavern or dungeon room, it hauls itself up to a high perch and hangs there, disguising itself as an irregular stone formation or a strange bit of masonry on a dungeon wall. When suitable prey walks beneath it, the young lurking ray drops, attempting to engulf the creature's head and suffocate it, after which the ray can slowly dissolve the meat at its leisure.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
+          "body": "несмотря на маленький размер, колпак может упасть на голову среднего или меньше существа и совершить крушащий удар в качестве основного действия. При попадании колпак может немедленно пройти проверку захвата, и в случае успеха может совершить сдавливание.",
+          "name": "Поглощающее падение (Engulfing Drop) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Lurking Ray/Executioners Hood/Special Abilities/Strangle",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Executioner's hoods are hatched from eggs laid by trappers. They stay with the mother for a month, then leave to hunt for themselves.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
+          "body": "при захвате колпак палача полностью покрывает голову противника, перекрывает доступ воздуха. Захваченное колпаком существо не может говорить или произносить заклинания со словесными компонентами и должно задержать дыхание (см. правила удушья), если оно говорит и дышит через голову. Любые атаки по колпаку наносят ему лишь половину урона, а другую половину — тому существу, что он душит.",
+          "name": "Удушение (Strangle) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Lurking Ray/Executioners Hood/Special Abilities/Susceptible to Alcohol",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "hp": "11 (2d8+2)", 
-    "weaknesses": "light sensitivity, susceptible to alcohol", 
-    "reach": "0 ft.", 
-    "wisdom": "13", 
-    "defensive_abilities": "amorphous", 
-    "creature_type": "Aberration", 
-    "name": "Executioner's Hood", 
-    "base_attack": "+1", 
-    "skills": "Climb +8, Perception +8, Stealth +13", 
-    "reflex": "+1", 
-    "cmd": "10 (can't be tripped)", 
-    "cmb": "+0 (+4 grapple)", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 4/Monsters/Lurking Ray/Executioners Hood", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Форма этих молодых потаёнщики грубо напоминает колпаки (отсюда и их название). Они неуклюже тянут свои туши тонкими щупальцами. Как только колпак палача находит подходящее место для охоты — обычно пещеру или комнату в подземелье — он подтягивается к расположенному высоко насесту и висит там, маскируясь под неправильное каменное образование или странную кладку на стене подземелья. Когда под ним идёт подходящая добыча, молодой потаёнщик падает, пытаясь поглотить голову существа и задушить его, после чего может неспеша растворять мясо.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Колпаки палача вылупляются из яиц, отложенных ловцами. Они остаются с матерью на месяц, а потом уходят охотиться самостоятельно.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "11 (2d8+2)",
+  "weaknesses": "восприимчивость к алкоголю, светочувствительность",
+  "reach": "0 футов",
+  "wisdom": "13",
+  "defensive_abilities": "аморфный",
+  "creature_type": "Аберрация",
+  "name": "Колпак палача",
+  "base_attack": "+1",
+  "skills": "Внимание +8, Лазание +8, Скрытность +13",
+  "reflex": "+1",
+  "cmd": "10 (нельзя сбить с ног)",
+  "cmb": "+0 (+4 при захвате)",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 4/Monsters/Lurking Ray/Executioners Hood",
+  "organization": "одиночка"
 }

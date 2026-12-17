@@ -1,100 +1,100 @@
 {
-    "dexterity": "20", 
-    "ac": "20, touch 16, flat-footed 14 (+5 Dex, +1 dodge, +4 natural)", 
-    "special_attacks": "energy drain (1 level, DC 17), entropic touch", 
-    "intelligence": "13", 
-    "racial_modifiers": "+4 Knowledge (planes), +8 Stealth", 
-    "resist": "acid 10, electricity 10, sonic 10", 
-    "melee": "bite +14 (1d6+3 plus 1d6 negative energy and energy drain), 2 wings +9 (1d6+1 plus 1d6 negative energy)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "40 ft., fly 90 ft. (good)", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Aklo, Common", 
-    "strength": "17", 
-    "constitution": "18", 
-    "immune": "cold, death effects, disease, energy drain, poison", 
-    "treasure": "standard", 
-    "init": "+5", 
-    "environment": "any (Negative Energy Plane)", 
-    "source": "Bestiary 2", 
-    "charisma": "17", 
-    "fortitude": "+10", 
-    "spells": [
+  "dexterity": "20",
+  "ac": "20, касание 16, врасплох 14 (+5 Лвк, +4 естественная, +1 уклонение)",
+  "special_attacks": "вытягивание жизни (1 уровень, СЛ 17), прикосновение энтропии",
+  "intelligence": "13",
+  "racial_modifiers": "+4 к Знанию (планы), +8 к Скрытности",
+  "resist": "звук 10, кислота 10, электричество 10",
+  "melee": "укус +14 (1d6+3, 1d6 урона негативной энергией и вытягивание жизни), 2 удара крыльями +9 (1d6+1 и 1d6 урона негативной энергией)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "40 футов, полёт 90 футов (хорошая маневренность)",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "акло, всеобщий",
+  "strength": "17",
+  "constitution": "18",
+  "immune": "болезнь, вытягивание жизни, смертельные эффекты, холод, яд",
+  "treasure": "обычные",
+  "init": "+5",
+  "environment": "любая (план Негативной энергии)",
+  "source": "Bestiary 2",
+  "charisma": "17",
+  "fortitude": "+10",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 9; концентрация +12):</b></p>\n<ul>\n    <li>постоянные - невидимость для нежити (СЛ 14), щит энтропии.</li>\n    <li>неограниченно - дверь в пространстве (только на себя), кровотечение (СЛ 13), рассеивание магии.</li>\n    <li>3/день - истощение, кромешная тьма, нанесение тяжёлых ранений (СЛ 16), погребальный звон (СЛ 15), тишина.</li>\n    <li>1/день - барьер для жизни, высшая телепортация (только сам заклинатель и 50 фунтов предметов), повреждение (СЛ 19), сразить живого (СЛ 18).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Подвижность, Преграда, Уворот, Фехтование, Эксперт (Внимание)",
+  "senses": "ночное зрение 120 футов, сумеречное зрение, чутьё на жизнь; Внимание +17",
+  "description": "Это похожее на горгулью существо имеет длинные остроконечные ноги и голову, похожую на летучую мышь, а его тело кажется сделанным из живого темно-фиолетового кристалла.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Sceaduinar/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 9th; concentration +12)<p class=\"stat-block-2\">Constant-<i>entropic shield</i>, <i>hide from undead</i> (DC 14)</p><p class=\"stat-block-2\">At will-<i>bleed</i> (DC 13), <i>dimension door</i> (self only), <i>dispel magic</i></p><p class=\"stat-block-2\">3/day-<i>death knell</i> (DC 15), <i>deeper darkness</i>, <i>enervation</i>, <i>inflict serious wounds</i> (DC 16), <i>silence</i></p><p class=\"stat-block-2\">1/day-<i>antilife shell</i>, <i>greater teleport</i> (self plus 50 lbs. of objects only), <i>harm</i> (DC 19), <i>slay living</i> (DC 18)</p>"
+          "body": "скедьюнары невосприимчивы к тем эффектам, которые нацелены на душу (например, ловушка для души) или требуют знаний о личности цели (например, тайновидение). Если скедьюнар убит, его нельзя вернуть к жизни магией, за исключением желания, чуда или божественного вмешательства.",
+          "name": "Дитя пустоты (Void Child) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Sceaduinar/Special Abilities/Entropic Flesh",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "естественные атаки скедьюнара поражают бестелесных существ, как если бы это было оружие призрачного касания. Все естественные атаки скедьюнара наносят цели +1d6 урона негативной энергией. Эта энергия не исцеляет существ, которых лечат заклинания нанесения ранений.",
+          "name": "Прикосновение энтропии (Entropic Touch) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Sceaduinar/Special Abilities/Entropic Touch",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "любое существо, которое поражает скедьюнара атакой ближнего боя, получает 1d6 урона негативной энергией. Атака длинным оружием позволяет избежать этого урона.",
+          "name": "Энтропийное тело (Entropic Flesh) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Sceaduinar/Special Abilities/Void Child",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Mobility, Skill Focus (Perception), Step Up, Weapon Finesse", 
-    "senses": "darkvision 120 ft., lifesense, low-light vision; Perception +17", 
-    "description": "This gargoyle-like creature has long spiky legs and a bat-like head&mdash;its body seems to be made of living, dark purple crystal. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Sceaduinar/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Any creature that hits a sceaduinar with a melee attack takes 1d6 points of negative energy damage. Attacking with a weapon that provides reach allows a creature to avoid taking this damage.", 
-                    "name": "Entropic Flesh", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Sceaduinar/Special Abilities/Entropic Flesh", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A sceaduinar's natural attacks can strike incorporeal creatures as if they were ghost touch weapons. All of a sceaduinar's natural attacks deal +1d6 points of negative energy damage to the target. This energy does not heal creatures healed by inflict spells.", 
-                    "name": "Entropic Touch", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Sceaduinar/Special Abilities/Entropic Touch", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Sceaduinars are immune to effects that target souls (such as trap the soul) or require knowledge of a creature's identity (such as scrying). When one is slain, it cannot be restored to life by magic save by a miracle or wish, or by divine intervention.", 
-                    "name": "Void Child", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Sceaduinar/Special Abilities/Void Child", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Sceaduinars are strange creatures born of pure entropy, the antithesis of creation and life. In the cold heart of the Negative Energy Plane, the un-substance of that realm coalesces into snowflake-like crystals, and it is from these strange formations that sceaduinars arise, breaking free from their jagged &ldquo;eggs&rdquo; fully grown. They hate the living and the undead with equal passion, perhaps out of jealousy for those who have a spark of life (even if that spark is provided by a corruption of life in the form of undeath), though they usually ignore creatures from the Outer Sphere. They believe their positive energy counterparts, the jyoti, long ago stole their ability to create, breaking the parallel between the two energy planes and forcing these void-dwellers into an unwanted role of pure destruction.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>In a way, their hatred parallels that of another native of the Negative Energy Plane&mdash;the nightshade. Yet despite their similar goals, the sceaduinars see nightshades as just another corruption of life worthy of destruction&mdash;even though very few sceaduinars are powerful enough to directly oppose one of these deadly undead. Sceaduinars are quite intelligent, yet they have no real society to speak of. When they gather together, it is always to form a larger band to strike against a particularly dangerous foe.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "85 (9d10+36)", 
-    "wisdom": "14", 
-    "defensive_abilities": "entropic flesh, negative energy affinity, void child", 
-    "creature_type": "Outsider", 
-    "dr": "10/adamantine or good", 
-    "name": "Sceaduinar", 
-    "base_attack": "+9", 
-    "skills": "Escape Artist +17, Fly +9, Intimidate +15, Knowledge (nature) +13, Knowledge (planes) +17, Perception +17, Sense Motive +14, Stealth +25", 
-    "reflex": "+11", 
-    "cmd": "28", 
-    "cmb": "+12", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary 2/Monsters/Sceaduinar", 
-    "sr": "18", 
-    "organization": "solitary or death squad (2-11)", 
-    "creature_subtype": "extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Скедьюнары - странные существа, рожденные чистой энтропией, антитезой творения и жизни. В холодном сердце Плана Негативной Энергии антивещество этого царства сливается в кристаллы, похожие на снежные озера, и именно из этих странных образований возникают скедьюнары, вырывающиеся из своих полностью выращенных зазубренных «яиц». Они ненавидят живых и нежить с одинаковой страстью, возможно, из ревности к тем, у кого есть искра жизни (даже если эта искра обеспечена порчей жизни в форме нежити), хотя они обычно игнорируют существ из Внешнего Мира. Они верят, что их положительные энергетические аналоги, джоти, давным-давно украли их способность творить, нарушив параллель между двумя энергетическими планами и заставив этих обитателей пустоты играть нежелательную роль чистого разрушения.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>В некотором смысле их ненависть аналогична ненависти другого уроженца Плана Негативной Энергии - ночной тени. Тем не менее, несмотря на схожие цели, скедьюнары видят в ночных тенях еще одно искажение жизни, достойное уничтожения, даже несмотря на то, что очень немногие скедьюнары достаточно сильны, чтобы напрямую противостоять одной из этих смертоносных нежитей. Скедьюнары весьма разумны, но у них нет реального общества, о котором можно было бы говорить. Когда они собираются вместе, они всегда образуют большую группу, чтобы нанести удар по особенно опасному противнику.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "85 (9d10+36)",
+  "wisdom": "14",
+  "defensive_abilities": "дитя пустоты, сродство к негативной энергии, энтропийное тело",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/адамантин или добро",
+  "name": "Скедьюнар",
+  "base_attack": "+9",
+  "skills": "Внимание +17, Запугивание +15, Знание (планы) +17, Знание (природа) +13, Изворотливость +17, Полёт +9, Проницательность +14, Скрытность +25",
+  "reflex": "+11",
+  "cmd": "28",
+  "cmb": "+12",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 2/Monsters/Sceaduinar",
+  "sr": "18",
+  "organization": "одиночка или отряд (2-11)",
+  "creature_subtype": "экстрапланарный"
 }

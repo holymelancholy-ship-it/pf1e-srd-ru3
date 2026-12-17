@@ -1,122 +1,122 @@
 {
-    "dexterity": "17", 
-    "ac": "17, touch 12, flat-footed 14 (+3 Dex, +5 natural, -1 size)", 
-    "special_attacks": "savage bite (+7 melee, 2d6+4/18-20 plus poison), unholy blood", 
-    "intelligence": "3", 
-    "resist": "cold 10", 
-    "melee": "tentacles +7 (3d6+4 plus grab)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "10 ft., swim 40 ft.; jet (240 ft.)", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Abyssal, Aquan, Common", 
-    "strength": "17", 
-    "constitution": "16", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+3", 
-    "environment": "any aquatic", 
-    "source": "Bestiary 2", 
-    "charisma": "8", 
-    "fortitude": "+7", 
-    "type": "creature", 
-    "feats": "Cleave, Combat Reflexes, Power Attack", 
-    "senses": "low-light vision, see in darkness; Perception +5", 
-    "description": "This purple, seven-armed octopoid monstrosity is the size of a horse, with hook-lined tentacles and cold, blue eyes.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "18, касание 13, врасплох 15 (+3 Лвк, +5 естественная)",
+  "special_attacks": "нечестивая кровь, свирепый укус (+7 атака в ближнем бою, 2d6+4/18-20 и яд)",
+  "intelligence": "3",
+  "resist": "холод 10",
+  "melee": "щупальца +7 (3d6+4 и захват)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "10 футов, плавание 40 футов; реактивное движение (240 футов)",
+  "alignment": "НЗ",
+  "size": "Крупный (длинный)",
+  "languages": "демонический, акван, всеобщий",
+  "strength": "17",
+  "constitution": "16",
+  "space": "10 футов",
+  "treasure": "отсутствует",
+  "init": "+3",
+  "environment": "любая водная",
+  "source": "Bestiary 2",
+  "charisma": "8",
+  "fortitude": "+7",
+  "type": "creature",
+  "feats": "Бойня, Боевые Рефлексы, Сокрушительный Удар",
+  "senses": "сумеречное зрение, темновидение; Внимание +5",
+  "description": "Это пурпурный, семиконечный чудовищный осьминог размером с лошадь с крючками на щупальцах и холодными голубыми глазами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Devilfish/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Devilfish/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Savage bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Devilfish/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Devilfish Venom", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Devilfish/Special Abilities/Poison/Devilfish Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d2 Strength", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 15", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A devilfish can attack with its savage bite whenever it makes a successful grapple check. This attack is in place of any other action made with a successful grapple check. The bite threatens a critical hit on a roll of 18&ndash;20, and injects the target with poison as well.", 
-                    "name": "Savage Bite", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Devilfish/Special Abilities/Savage Bite", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A devilfish's blood is infused with fiendish magic. Once per day, as a swift action, a devilfish can emit a night-black cloud of this foul liquid, filling a 20-foot-radius cloud if underwater, or a 20-foot-radius burst on land. In water, the blood provides total concealment for everything but a devilfish (which can see through the blood with ease); on land the slippery blood coats the ground, making the area difficult terrain. The blood persists for 1 minute before fading. Anyone who enters a cloud of the blood in the water or who is within the area of a burst of blood on land must make a DC 15 Fortitude save or be nauseated for 1d4 rounds&mdash;this save need be made only once per cloud. The save DC is Constitution-based.", 
-                    "name": "Unholy Blood", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Devilfish/Special Abilities/Unholy Blood", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A devilfish can survive out of the water for 1 hour, after which it becomes fatigued. After 2 hours, the devilfish becomes exhausted and begins to suffocate (Pathfinder RPG Core Rulebook 445).", 
-                    "name": "Water Dependency", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Devilfish/Special Abilities/Water Dependency", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "рыба-дьявол выживает вне воды 1 час, а затем становится утомлённой. После 2 часов вне воды, рыба-дьявол становится обессиленной и начинает задыхаться.",
+          "name": "Зависимость от воды (Water Dependency) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Devilfish/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Devilfish Venom",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Devilfish/Special Abilities/Poison/Devilfish Venom",
+              "contracted": "ранение",
+              "effect": "1d2 Strength",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 15",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Although the devilfish superficially resembles a seven-armed octopus, it is an altogether different creature. Possessing a rudimentary intellect, a devilfish can understand and even speak a few words and phrases in various languages, although when it speaks, it has a tendency to mix languages together, making it somewhat difficult to understand for anyone who doesn't speak all the languages known by the devilfish.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "Один раз в день рыба-дьявол может выпустить облако чернил, заполняя шар 20 футов радиуса в воде или 20 футов радиуса область на земле. Это облако предоставляет полное укрытие в воде (но рыба-дьявол может видеть сквозь него), или пересечённую местность на земле. Облако рассеивается через 1 минуту. Все, кто входят в облако в воде или был в зоне взрыва на суше, должны пройти СЛ 15 Стойкости и при провале испытывают тошноту 1d4 раунда (испытание делается только один раз).",
+          "name": "Нечестивая кровь (Unholy Blood) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Devilfish/Special Abilities/Savage Bite",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>More than those of a mere animal, the devilfish's intelligence and several of its abilities are gifts from a fiendish legacy&mdash;most sages believe that the original devilfish were once outsiders from the Abyss, and that over the course of thousands of years they became true natives of the Material Plane's oceans. Rumors of far more intelligent devilfish dwelling in the deepest ocean trenches persist, although if these rumors are true, these deep-dwelling devilfish do not often come to the surface.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "рыба-дьявол атакует челюстями при успешном захвате. Эта атака заменяет любое другое действие, доступное при успешной проверке захвата. Диапазон критической угрозы укуса составляет 18—20, а также этот укус впрыскивает в жертву яд.",
+          "name": "Свирепый укус (Savage Bite) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Devilfish/Special Abilities/Unholy Blood",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>A devilfish is 10 feet long and weighs 500 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "Свирепый укус — ранение; <i>Испытание:</i> Стойкости со СЛ 15; <i>Частота:</i> 1/раунд до 6 раундов; <i>Действие:</i> 1d2 урона Сил; <i>Лечение:</i> 2 испытания подряд.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Devilfish/Special Abilities/Water Dependency",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "42 (5d10+15)", 
-    "reach": "15 ft.", 
-    "wisdom": "12", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "water dependency", 
-    "name": "Devilfish", 
-    "base_attack": "+5", 
-    "skills": "Escape Artist +5, Perception +5, Stealth +3, Swim +15", 
-    "reflex": "+7", 
-    "cmd": "22 (can't be tripped)", 
-    "cmb": "+9 (+13 grapple)", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary 2/Monsters/Devilfish", 
-    "organization": "solitary", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Хотя внешность рыбы-дьявола напоминает семиногого осьминога, это совершенно другое существо. Обладая рудиментарным интеллектом, рыба-дьявол может понимать и даже говорить несколько слов и фраз на разных языках, хотя, когда она говорит, она имеет тенденцию смешивать языки, что затрудняет понимание для тех, кто не говорит на всех известных рыбе-дьяволу языках.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Интеллект рыбы-дьявола больше, чем у простого животного, и некоторые из ее способностей являются дарами наследия бестии. Большинство мудрецов верят, что изначально рыба-дьявол когда-то была прибыла из Бездны, и что в течение тысячелетий она стала обычным обитателем морей Материального Плана. Слухи о гораздо более умных рыбах-дьяволах, обитающих в самых глубоких океанских впадинах, сохраняются, хотя, если эти слухи верны, эти глубинные рыбы-дьяволы не часто выходят на поверхность.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рыба-дьявол достигает в длину 10 футов и весит 500 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "42 (5d10+15)",
+  "reach": "15 футов",
+  "wisdom": "12",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "водозависимость",
+  "name": "Рыба-дьявол",
+  "base_attack": "+5",
+  "skills": "Изворотливость +5, Внимание +5, Скрытность +3, Плавание +15",
+  "reflex": "+7",
+  "cmd": "22 (не может быть сбит с ног)",
+  "cmb": "+9 (13 при захвате)",
+  "will": "+2",
+  "url": "pfsrd://Bestiary 2/Monsters/Devilfish",
+  "organization": "одиночка",
+  "creature_subtype": "подводный"
 }

@@ -1,97 +1,97 @@
 {
-    "dexterity": "16", 
-    "ac": "20, touch 13, flat-footed 16 (+3 Dex, +1 dodge, +7 natural, -1 size)", 
-    "special_attacks": "Wisdom drain", 
-    "intelligence": "13", 
-    "racial_modifiers": "+4 Bluff, +4 Stealth", 
-    "melee": "+1 dagger +13/+8 (1d4+4/19-20), touch +7 (1d4 Wisdom drain), 2 claws +7 (1d4+2)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "60 ft.", 
-    "alignment": "CE", 
-    "size": "Large", 
-    "languages": "Abyssal, Common", 
-    "strength": "18", 
-    "constitution": "14", 
-    "space": "10 ft.", 
-    "treasure": "double (+1 dagger, other treasure)", 
-    "init": "+3", 
-    "environment": "temperate deserts", 
-    "source": "Bestiary", 
-    "charisma": "13", 
-    "fortitude": "+7", 
-    "spells": [
+  "dexterity": "16",
+  "ac": "21, касание 14, врасплох 17 (+3 Лвк, +7 естественная, +1 уклонение)",
+  "special_attacks": "потеря Мудрости",
+  "intelligence": "13",
+  "racial_modifiers": "+4 к Блефу, +4 к Скрытности",
+  "melee": "+1 кинжал +13/+8 (1d4+5/19-20), атака касанием +7 (потеря 1d4 Мудрости), 2 удара когтями +7 (1d4+2)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "60 футов",
+  "alignment": "ХЗ",
+  "size": "Крупный (длинный)",
+  "languages": "всеобщий, демонический",
+  "strength": "18",
+  "constitution": "14",
+  "space": "10 футов",
+  "treasure": "удвоенные (+1 кинжал, другие сокровища)",
+  "init": "+3",
+  "environment": "пустыни с умеренным климатом",
+  "source": "Bestiary",
+  "charisma": "13",
+  "fortitude": "+7",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 9):</b></p>\n<ul>\n    <li>Неограниченно - изменение облика, чревовещание.</li>\n    <li>3/день - внушение (СЛ 14), зеркальное отражение, полноценный образ (СЛ 14), приворот (чудовище) (СЛ 15).</li>\n    <li>1/день - глубокий сон (СЛ 14).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Внушительная стойкость, Подвижность, Стальная воля, Уворот, Удар на проходе",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +15",
+  "description": "Это существо с головой и торсом привлекательной женщины на теле льва. Её глаза и клыки выглядят совсем как кошачьи.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Lamia/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 9th)<p class=\"stat-block-2\">At will-<i>disguise self, ventriloquism</i></p><p class=\"stat-block-2\">3/day-<i>charm monster</i> (DC 15),<i> major image</i> (DC 14),<i> mirror image, suggestion</i> (DC 14)</p><p class=\"stat-block-2\">1/day-<i>deep slumber</i> (DC 14)</p>"
+          "body": "каждый раз, когда ламия успешно проводит атаку касанием в ближнем бою, противник теряет 1d4 Мудрости (но в отличие от других схожих атак, это не исцеляет ламию). Ламии стараются использовать эту способность в начале боя, чтобы сделать врагов более уязвимыми к заклинаниям приворот (чудовище) и внушение.",
+          "name": "Потеря Мудрости (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Lamia/Special Abilities/Undersized Weapons",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "несмотря на то, что ламия - крупное существо, её торс соответствует гуманоиду среднего размера. В результате они подбирают оружие, размер которого на одну категорию меньше, чем они сами (большинство ламий используют оружие среднего размера).",
+          "name": "Уменьшенное оружие (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Lamia/Special Abilities/Wisdom Drain",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Great Fortitude, Iron Will, Mobility, Spring Attack", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +15", 
-    "description": "This creature's upper torso is that of a comely woman with cat's eyes and sharp fangs, while her lower body is that of a lion.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Lamia/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Although a lamia is Large, its upper torso is the same size as that of a Medium humanoid. As a result, lamias wield weapons as if they were one size category smaller than their actual size (Medium for most lamias).", 
-                    "name": "Undersized Weapons", 
-                    "url": "pfsrd://Bestiary/Monsters/Lamia/Special Abilities/Undersized Weapons", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A lamia drains 1d4 points of Wisdom each time it hits with its melee touch attack. (Unlike with other kinds of ability drain attacks, a lamia does not heal any damage when it uses its Wisdom drain.) Lamias try to use this power early in an encounter to make foes more susceptible to charm monster and suggestion.", 
-                    "name": "Wisdom Drain", 
-                    "url": "pfsrd://Bestiary/Monsters/Lamia/Special Abilities/Wisdom Drain", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The hate-filled inheritors of an ancient curse, lamias appear as lean and attractive women from the waist up, while below they possess the bodies of powerful lions. Even their humanoid features bear distinctly feline traits, their eyes slitted and feral and their teeth like predatory fangs. A typical lamia stands over 6 feet tall, measures more than 8 feet long, and weighs upward of 650 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Lamias are attracted to the ruined and forsaken parts of the world. Crumbling keeps, abandoned cities, and forgotten monuments all satisfy these deadly hunters' cruel aesthetic&mdash;particularly those in arid or otherwise lifeless environs. Foremost, though, lamias favor decrepit temples. They delight in seeing the shrines of good deities in ruins and go out of their way to bring hardship to thriving holy places.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Lamias look to the eldest female of the group as their leader, mother, and shaman, cleaving to her with fanatical reverence. While lamias shun most religious followings&mdash;viewing such as the source of the curse that blighted them with bestial forms&mdash;lamia elders claim to hear the whispers of the scouring desert winds and know the cold whims of the stars, drawing upon such mystical sources to lead their people.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The lamias presented here are but the most common and least powerful members of this cursed race, with others bearing serpentine, avian, and even more perverse forms.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "67 (9d10+18)", 
-    "reach": "5 ft.", 
-    "wisdom": "17", 
-    "creature_type": "Monstrous Humanoid", 
-    "special_qualities": "undersized weapons", 
-    "name": "Lamia", 
-    "base_attack": "+9", 
-    "skills": "Bluff +9, Diplomacy +4, Disguise +6, Intimidate +10, Knowledge (religion) +4, Perception +15, Stealth +15, Survival +12", 
-    "reflex": "+9", 
-    "cmd": "28 (32 vs. trip)", 
-    "cmb": "+14", 
-    "will": "+11", 
-    "url": "pfsrd://Bestiary/Monsters/Lamia", 
-    "organization": "solitary, pair, or cult (3-12)"
+      ]
+    },
+    {
+      "body": "<p>Ламии - полные ненависти существа, ставшие жертвами древнего проклятия. Выше пояса они выглядят как стройные и привлекательные девушки, а нижние их половины - сильные львиные тела. Даже в гуманоидной половине проступают кошачьи черты: зрачки диких глаз вертикальны, а зубы скорее напоминают клыки. Рост ламии - более 6 футов, длина - более 8 футов, а вес превышает 650 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ламий привлекают разрушенные и забытые уголки мира. Разрушающиеся замки, покинутые города и заброшенные памятники более чем соответствуют жестоким эстетическим пристрастиям этих хищников, особенно если находятся в пустыне или пустоши. Из всех заброшенных зданий ламии предпочитают селиться в храмах. Им доставляет удовольствие видеть святилища добрых божеств в запустении, и они прикладывают все усилия, чтобы максимально навредить процветающим святым местам. Предводитель группы ламий - старейшая из самок, являющаяся для них и матерью, и шаманом. К ней относятся с фанатичным почтением. Сами ламии презирают большинство религий, полагая их причиной проклятия, заключившего их в телах чудовищ, но старейшие ламии утверждают, что могут слышать шёпот раскалённых пустынь и внимать холодным прихотям звёзд, получая от них советы и наставления.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Описанные в этом разделе ламии - самые распространённые и слабые представительницы проклятого народа. Существуют и другие разновидности, имеющие змеиные, птичьи и даже более искажённые облики.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>The lamias presented here are but the most common and least powerful members of this cursed race, with others bearing serpentine, avian, and even more perverse forms.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "67 (9d10+18)",
+  "reach": "5 футов",
+  "wisdom": "17",
+  "creature_type": "Гуманоидное чудовище",
+  "special_qualities": "уменьшенное оружие",
+  "name": "Ламия",
+  "base_attack": "+9",
+  "skills": "Блеф +9, Внимание +15, Выживание +12, Дипломатия +4, Запугивание +10, Знание (религия) +4, Маскировка +6, Скрытность +15",
+  "reflex": "+9",
+  "cmd": "28 (32 против сбивания с ног)",
+  "cmb": "+14",
+  "will": "+11",
+  "url": "pfsrd://Bestiary/Monsters/Lamia",
+  "organization": "одиночка, пара или культ (3-12)"
 }

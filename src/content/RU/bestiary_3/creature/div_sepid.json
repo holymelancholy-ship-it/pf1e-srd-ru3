@@ -1,96 +1,96 @@
 {
-    "dexterity": "20", 
-    "ac": "32, touch 14, flat-footed 27 (+5 Dex, +18 natural, -1 size)", 
-    "special_attacks": "rain of debris", 
-    "intelligence": "19", 
-    "resist": "acid 10, electricity 10", 
-    "melee": "+1 falchion +23/+18/+13 (2d6+11/15-20) or2 claws +21 (1d6+7)", 
-    "cr": "14", 
-    "xp": "38,400", 
-    "speed": "40 ft.", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Abyssal, Celestial, Common, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "25", 
-    "constitution": "27", 
-    "space": "10 ft.", 
-    "treasure": "standard (+1 falchion, other treasure)", 
-    "init": "+9", 
-    "environment": "any (Abaddon)", 
-    "source": "Bestiary 3", 
-    "charisma": "22", 
-    "immune": "fire, poison", 
-    "fortitude": "+13", 
-    "spells": [
+  "dexterity": "20",
+  "ac": "33, касание 15, врасплох 28 (+5 Лвк, +18 естественная)",
+  "special_attacks": "дождь из обломков",
+  "intelligence": "19",
+  "resist": "кислота 10, электричество 10",
+  "melee": "+1 фальшион +23/+18/+13 (2d6+11/15-20) или 2 крушащих удара +21 (1d6+7)",
+  "cr": "14",
+  "xp": "38400",
+  "speed": "40 футов",
+  "alignment": "НЗ",
+  "size": "Крупный (высокий)",
+  "languages": "демонический, небесный, всеобщий, драконий, дьявольский; телепатия 100 футов",
+  "strength": "25",
+  "constitution": "27",
+  "space": "10 футов",
+  "treasure": "обычные (+1 фальшион, другие сокровища)",
+  "init": "+9",
+  "environment": "любая (Абаддон)",
+  "source": "Bestiary 3",
+  "charisma": "22",
+  "immune": "огонь, яд",
+  "fortitude": "+13",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 15; концентрация +21):</b></p>\n<ul>\n    <li>Неограниченно - понимание языков, кромешная тьма, высшая телепортация (только сам заклинатель и 50 фунтов предметов), необнаружимость, разговор с мертвым (СЛ 19).</li>\n    <li>3/день - слепота/глухота (СЛ 18), полет, ледяная буря, невидимость, зеркальное отражение, опаляющий луч, отупляющее касание, верный удар.</li>\n    <li>1/день - оживить мертвецов, губительный полиморф (СЛ 21), проклятие (СЛ 20), разрушение чар, создание нежити, дезинтеграция (СЛ 22), истощение, огненный шар (СЛ 19), паралич (чудовище) (СЛ 21), призыв (круг 4, 1 гаввас или 1 шира, шанс 40%), истинное зрение.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бойня, Боевые рефлексы, Отбивание стрел<sup>Д</sup>, Улучшенный критический удар (фальшион), Улучшенная инициатива, Стальная воля, Молниеносная реакция, Сокрушительный удар, Уверенное владение оружием (фальшион)",
+  "senses": "ночное зрение 60 футов, темновидение; Внимание +22",
+  "description": "Этот рогатый чудовищный воитель в два раза выше человека. У него в руках массивный клинок.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Div/Sepid/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 15th; concentration +21)<p class=\"stat-block-2\">At will-<i>comprehend languages</i>, <i>deeper darkness</i>, <i>greater teleport</i> (self plus 50 lbs. of objects only), <i>nondetection</i>, <i>speak with dead</i> (DC 19)</p><p class=\"stat-block-2\">3/day-<i>blindness/deafness</i> (DC 18), <i>fly</i>, <i>ice storm</i>, <i>invisibility</i>, <i>mirror image</i>, <i>scorching ray</i>, <i>touch of idiocy</i>, <i>true strike</i></p><p class=\"stat-block-2\">1/day-<i>animate dead</i>, <i>baleful polymorph</i> (DC 21), <i>bestow curse</i> (DC 20), <i>break enchantment</i>, <i>create undead</i>, <i>disintegrate</i> (DC 22), <i>enervation</i>, <i>fireball</i> (DC 19), <i>hold monster</i> (DC 21), summon (level 4, 1 ghawwas or 1 shira 40%), <i>true seeing</i></p>"
+          "body": "три раза в день в качестве основного действия сепид может вызвать град камней, дерева, металла и подобных обломков. Обломки падают вниз и забрасывают всех существ в цилиндре высотой 10 футов и радиусом 40 футов с центром на сепиде, нанося 15d6 дробящего урона (испытание Реакции со СЛ 25 уменьшает вдвое). Эта атака не причиняет вреда сепиду и считается злой с точки зрения снижения урона. СЛ испытания основана на Выносливости.",
+          "name": "Дождь из обломков (Rain of Debris) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Div/Sepid/Special Abilities/Deflect Rays",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "один раз в раунд в качестве прерывающего действия сепид может использовать черту Отбивание стрел, чтобы отразить луч или заклинание, использующее дистанционную атаку касанием.",
+          "name": "Отражение лучей (Deflect Rays) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Div/Sepid/Special Abilities/Rain of Debris",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Cleave, Combat Reflexes, Deflect ArrowsB, Improved Critical (falchion), Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Weapon Focus (falchion)", 
-    "senses": "darkvision 60 ft., see in darkness; Perception +22", 
-    "description": "Twice the height of a human, this horned monstrous warrior wields a massive blade.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Div/Sepid/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per round as an immediate action, a sepid can use its Deflect Arrows feat to deflect a ray or a spell that uses a ranged touch attack.", 
-                    "name": "Deflect Rays", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Div/Sepid/Special Abilities/Deflect Rays", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Three times per day as a standard action, a sepid can call forth a hail of stones, wood, metal, and similar debris. The debris rains down and pelts all creatures in a 10-foot-high, 40-foot-radius cylinder centered on the sepid, dealing 15d6 points of bludgeoning damage (Reflex DC 25 for half). This attack does not harm the sepid, and counts as an evil attack for the purpose of damage reduction. The save DC is Constitution-based.", 
-                    "name": "Rain of Debris", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Div/Sepid/Special Abilities/Rain of Debris", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Warlords among the divs, sepids spread fear, slaughter, and despair wherever they pass. They foster battles, incite rebellions, and seek heroes to slay, destroying all that which gives common people hope. With their falchions in hand, sepids often stand at the fore of the foul legions they raise.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Sepids delight in twisting the truth, but while all divs are liars, sepids make themselves predictable by always doing the opposite of what they claim, and wise opponents turn this knowledge to their own advantage.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Sepids stand 13 feet tall and weigh upward of 1,500 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "202 (15d10+120)", 
-    "reach": "10 ft.", 
-    "wisdom": "19", 
-    "creature_type": "Outsider", 
-    "special_qualities": "deflect rays", 
-    "dr": "10/cold iron and good", 
-    "name": "Div, Sepid", 
-    "base_attack": "+15", 
-    "skills": "Bluff +24, Fly +15, Intimidate +24, Knowledge (arcana) +19, Knowledge (planes) +22, Knowledge (religion) +15, Perception +22, Sense Motive +20, Spellcraft +22, Stealth +19, Use Magic Device +24", 
-    "reflex": "+16", 
-    "cmd": "38", 
-    "cmb": "+23", 
-    "will": "+15", 
-    "url": "pfsrd://Bestiary 3/Monsters/Div/Sepid", 
-    "sr": "25", 
-    "organization": "solitary", 
-    "creature_subtype": "div, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Сепиды - полководцы среди дивов, устраивающие резню и сеющие страх и отчаяние везде, где проходят. Они разжигают сражения, подстрекают к восстаниям и ищут героев, которых можно убить, уничтожая всё, что даёт простым людям надежду. С фальшионами в руках сепиды часто стоят в авангарде грязных легионов, которые поднимают.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Сепидам нравится искажать правду, но, хотя все дивы - лжецы, сепиды становятся предсказуемыми, всегда делая противоположное тому, что утверждают, и мудрые противники обращают это знание в свою пользу.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Сепиды достигают 13 футов в высоту и весят более 1500 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "202 (15d10+120)",
+  "reach": "10 футов",
+  "wisdom": "19",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "отражение лучей",
+  "dr": "10/холодное железо и добро",
+  "name": "Сепид",
+  "base_attack": "+15",
+  "skills": "Блеф +24, Полет +15, Запугивание +24, Знание (магия) +19, Знание (планы) +22, Знание (религия) +15, Внимание +22, Проницательность +20, Колдовство +22, Скрытность +19, Использование магических устройств +24",
+  "reflex": "+16",
+  "cmd": "38",
+  "cmb": "+23",
+  "will": "+15",
+  "url": "pfsrd://Bestiary 3/Monsters/Div/Sepid",
+  "sr": "25",
+  "organization": "одиночка",
+  "creature_subtype": "div, злой, экстрапланарный"
 }

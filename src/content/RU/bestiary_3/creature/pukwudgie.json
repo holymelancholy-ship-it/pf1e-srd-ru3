@@ -1,116 +1,116 @@
 {
-    "dexterity": "18", 
-    "ac": "20, touch 16, flat-footed 15 (+4 Dex, +1 dodge, +4 natural, +1 size)", 
-    "special_attacks": "sneak attack +3d6, spawn undead", 
-    "intelligence": "15", 
-    "melee": "2 claws +14 (1d4+2 plus poison)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "30 ft.", 
-    "alignment": "NE", 
-    "size": "Small", 
-    "languages": "Common, Draconic, Infernal", 
-    "strength": "14", 
-    "constitution": "19", 
-    "immune": "poison", 
-    "treasure": "standard", 
-    "init": "+4", 
-    "environment": "temperate forests, hills, or mountains", 
-    "source": "Bestiary 3", 
-    "charisma": "19", 
-    "fortitude": "+7", 
-    "spells": [
+  "dexterity": "18",
+  "ac": "19, касание 15, врасплох 14 (+4 Лвк, +4 естественная, +1 уклонение)",
+  "special_attacks": "атака исподтишка +3d6, порождение нежити",
+  "intelligence": "15",
+  "melee": "2 удара когтями +14 (1d4+2 и яд)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "30 футов",
+  "alignment": "НЗ",
+  "size": "Небольшой",
+  "languages": "всеобщий, драконий, дьявольский",
+  "strength": "14",
+  "constitution": "19",
+  "immune": "яд",
+  "treasure": "обычные",
+  "init": "+4",
+  "environment": "холмы, леса и горы умеренного климата",
+  "source": "Bestiary 3",
+  "charisma": "19",
+  "fortitude": "+7",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 10; концентрация +14):</b></p>\n<ul>\n    <li>постоянные - зрение некроманта, обнаружение магии, определение мировоззрения (добро).</li>\n    <li>неограниченно - сотворить пламя, управление нежитью (СЛ 16).</li>\n    <li>3/день - невидимость, оживить мертвецов, ослабляющий луч (СЛ 15), погребальный звон (СЛ 16), страх (СЛ 16).</li>\n    <li>1/день - необнаружимость (СЛ 17).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Подвижность, Стальная воля, Уверенное владение оружием (иглы), Уворот, Фехтование",
+  "senses": "ночное зрение 60 футов, зрение некроманта, обнаружение магии, определение мировоззрения (добро); Внимание +13",
+  "description": "Слияние изможденного человека и дикобраза - это зловещее существо пахнет смертью и разложением.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Pukwudgie/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 10th; concentration +14)<p class=\"stat-block-2\">Constant-<i>deathwatch, detect good, detect magic</i></p><p class=\"stat-block-2\">At will-<i>command undead</i> (DC 16), <i>produce flame</i></p><p class=\"stat-block-2\">3/day-<i>animate dead</i>, <i>death knell</i> (DC 16), <i>invisibility</i>, <i>ray of enfeeblement</i> (DC 15), <i>scare</i> (DC 16)</p><p class=\"stat-block-2\">1/day-<i>nondetection</i> (DC 17)</p>"
+          "body": "в качестве основного действия пакваджи может совершить дистанционную атаку, выстрелив двумя иглами. Иглы имеют шаг дистанции 40 футов. Любое существо, атакующее пакваджи одноручным или полуторным оружием ближнего боя, естественным оружием или безоружным ударом, получает 1d3 колющего урона. Существо, берущее пакваджи в захват, получает 2d4 колющего урона. Любой, кто получил урон от этих игл, также подвергается действию яда пакваджи.",
+          "name": "Иглы (Quills) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Pukwudgie/Special Abilities/Spawn Undead",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "любое существо, убитое ядовитыми иглами пакваджи, через 24 часа поднимается в виде зомби. Нежить, созданная этой способностью, не подчиняется пакваджи непосредственно, но получает штраф -4 к испытаниям против псевдозаклинания пакваджи управление нежитью.",
+          "name": "Порождение нежити (Spawn Undead) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Pukwudgie/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Pukwudgie Venom",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Pukwudgie/Special Abilities/Poison/Pukwudgie Venom",
+              "contracted": "Claw or quill&mdash;injury",
+              "effect": "1d3 Constitution damage",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 18",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "коготь или игла - ранение; Испытание: Стойкости со СЛ 18; Частота: 1/раунд до 6 раундов; Действие: 1d3 урона Вын; Лечение: 2 испытания подряд. СЛ испытания зависит от Выносливости пакваджи.",
+          "name": "Яд (Poison) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Pukwudgie/Special Abilities/Quills",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Iron Will, Mobility, Weapon Finesse, Weapon Focus (quill)", 
-    "senses": "darkvision 60 ft., deathwatch, detect good, detect magic; Perception +13", 
-    "description": "A merging of an emaciated man and a porcupine, this sinister creature smells of death and decay.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Pukwudgie/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Any creature slain by a pukwudgie's poisonous quills rises in 24 hours as a zombie. Undead created by this ability are not immediately under the control of a pukwudgie, but they receive a &ndash;4 penalty on saves against a pukwudgie's control undead spell-like ability.", 
-                    "name": "Spawn Undead", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Pukwudgie/Special Abilities/Spawn Undead", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The save DC is Constitution-based. Quill:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Pukwudgie/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Pukwudgie Venom", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Pukwudgie/Special Abilities/Poison/Pukwudgie Venom", 
-                            "contracted": "Claw or quill&mdash;injury", 
-                            "effect": "1d3 Constitution damage", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 18", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A pukwudgie can fire two of its quills as a ranged attack as a standard action. These quills have a range increment of 40 feet. Any creature attacking a pukwudgie with light or one-handed melee weapons, natural weapons, or an unarmed strike takes 1d3 points of piercing damage. A creature that grapples a pukwudgie takes 2d4 points of piercing damage. Anyone who takes damage from these quills is also exposed to the pukwudgie's poison.", 
-                    "name": "Quills", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Pukwudgie/Special Abilities/Quills", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The vile pukwudgie is a small, hunchbacked humanoid covered with long, sharp quills. These quills, like those of a porcupine, help protect the small creature but are also dangerous offensive weapons, for the quills hold a deadly poison that animates those it slays as zombies. This necromantic nature, along with their penchant for torment and sadistic ways, makes pukwudgies evil to the core. A pukwudgie stands 3-1/2 feet tall and weighs a little more than 30 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Pukwudgies are frequently found in the company of undead. This retinue usually consists of zombies and skeletons created via their poisonous quills ability or their ability to animate dead bodies. They have a strong preference for animating the bodies of dead animals over other creatures, and often use undead animals as mounts.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A pukwudgie usually stays away from well-traveled areas and humanoid settlements, but may sometimes slip into small villages in the night to steal children. The little horrors enjoy the tender flesh of newborn babies immensely, and are often willing to go through great personal risk to secure infantile repasts when they are available. Their delight in arson only further makes them a bane of small villages.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "85 (9d10+36)", 
-    "wisdom": "14", 
-    "creature_type": "Monstrous Humanoid", 
-    "special_qualities": "change shape (porcupine, beast shape II)", 
-    "ranged": "2 quills +15 (1d4+2 plus poison)", 
-    "name": "Pukwudgie", 
-    "base_attack": "+9", 
-    "skills": "Bluff +10, Heal +10, Knowledge (arcana) +11, Knowledge (religion) +11, Perception +13, Spellcraft +11, Stealth +16", 
-    "reflex": "+10", 
-    "cmd": "25", 
-    "cmb": "+10", 
-    "will": "+10", 
-    "url": "pfsrd://Bestiary 3/Monsters/Pukwudgie", 
-    "organization": "solitary, pair, or cult (3-10)", 
-    "creature_subtype": "shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Мерзкий пакваджи - небольшой горбатый гуманоид, покрытый длинными острыми иглами. Эти иглы, как и у дикобраза, помогают защитить небольшое существо, но также являются опасным наступательным оружием, поскольку иглы содержат смертельный яд, который оживляет тех, кого он убивает как зомби. Эта некромантская натура, наряду с их склонностью к мучениям и садистским поступкам, делает пакваджи злыми до глубины души. Пакваджи имеет рост 3,5 фута и весит немногим более 30 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Пакваджи часто встречаются в компании нежити. Эта свита обычно состоит из зомби и скелетов, созданных с помощью их способности ядовитых игл или их способности оживлять мертвые тела. Они предпочитают оживлять тела мертвых животных, а не других существ, и часто используют животных-нежить в качестве верховых животных.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Пакваджи обычно держится подальше от пройденных мест и поселений гуманоидов, но иногда может пробираться ночью в небольшие деревни, чтобы украсть детей. Маленькие ужасы безмерно наслаждаются нежной плотью новорожденных младенцев и часто готовы пойти на большой личный риск, чтобы обеспечить инфантильные трапезы, когда они доступны. Их увлечение поджогами только еще больше делает их проклятием маленьких деревень.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "85 (9d10+36)",
+  "wisdom": "14",
+  "creature_type": "Гуманоидное чудовище",
+  "special_qualities": "смена формы (дикобраз, облик зверя II)",
+  "ranged": "2 иглы +15 (1d4+2 и яд)",
+  "name": "Пакваджи",
+  "base_attack": "+9",
+  "skills": "Блеф +10, Внимание +13, Знание (магия) +11, Знание (религия) +11, Колдовство +11, Лечение +10, Скрытность +16",
+  "reflex": "+10",
+  "cmd": "25",
+  "cmb": "+10",
+  "will": "+10",
+  "url": "pfsrd://Bestiary 3/Monsters/Pukwudgie",
+  "organization": "одиночка, пара или культ (3-10)",
+  "creature_subtype": "перевёртыш"
 }

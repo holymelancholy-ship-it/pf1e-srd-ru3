@@ -1,81 +1,81 @@
 {
-    "dexterity": "15", 
-    "ac": "18, touch 13, flat-footed 15 (+2 Dex, +1 dodge, +5 natural)", 
-    "special_attacks": "pipes", 
-    "intelligence": "12", 
-    "racial_modifiers": "+4 Perception, +4 Perform, +4 Stealth", 
-    "melee": "dagger +6 (1d4+2/19-20), horns +1 (1d6+1)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "40 ft.", 
-    "alignment": "CN", 
-    "size": "Medium", 
-    "languages": "Common, Sylvan", 
-    "strength": "14", 
-    "constitution": "15", 
-    "treasure": "standard (dagger, short bow plus 20 arrows, masterwork panpipes, other treasure)", 
-    "init": "+2", 
-    "environment": "temperate forests", 
-    "source": "Bestiary", 
-    "charisma": "19", 
-    "fortitude": "+4", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "18, касание 13, врасплох 15 (+2 Лвк, +5 естественная, +1 уклонение)",
+  "special_attacks": "сиринга",
+  "intelligence": "12",
+  "racial_modifiers": "+4 к Вниманию, +4 к Исполнению, +4 к Скрытности",
+  "melee": "кинжал +6 (1d4+2/19-20), рога +1 (1d6+1)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "40 футов",
+  "alignment": "ХН",
+  "size": "Средний",
+  "languages": "всеобщий, сильван",
+  "strength": "14",
+  "constitution": "15",
+  "treasure": "обычные (кинжал, короткий лук с 20 стрелами, искусно сделанная сиринга, другие сокровища)",
+  "init": "+2",
+  "environment": "леса с умеренным климатом",
+  "source": "Bestiary",
+  "charisma": "19",
+  "fortitude": "+4",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 8):</b></p>\n<ul>\n    <li>Неограниченно - внушение (СЛ 17), пляшущие огоньки, приворот (гуманоид) (СЛ 15), призрачный звук (СЛ 14), сон (СЛ 15).</li>\n    <li>1/день - призыв природного союзника III, ужас (СЛ 18).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Подвижность, Уворот, Фехтование, Эксперт (Внимание)",
+  "senses": "сумеречное зрение; Внимание +18",
+  "description": "У  этого красивого ухмыляющегося человека козлиные ноги и бараньи рога, растущие из висков.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Satyr/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 8th)<p class=\"stat-block-2\">At will-<i>charm person</i> (DC 15)<i>, dancing lights</i>, <i>ghost sound</i> (DC 14), <i>sleep</i> (DC 15), <i>suggestion</i> (DC 17)</p><p class=\"stat-block-2\">1/day-<i>fear</i> (DC 18), <i>summon nature's ally III</i></p>"
+          "body": "сатир может фокусировать и усиливать свою магию, играя на сиринге чарующую музыку. Когда он играет, все существа в радиусе 60 футов должны пройти испытание Воли со СЛ 18 и при провале подвергаются эффекту заклинаний приворот (гуманоид), ужас, сон или внушение, в зависимости от выбранной сатиром мелодии. Существо, успешно прошедшее испытание против любого из эффектов, невосприимчиво к эффектам этой сиринги на следующие 24 часа, но прочие псевдозаклинания сатира работают на него как обычно. Использование сиринги не расходует псевдозаклинания сатира, которые он может применять, даже лишившись её. Сиринга - искусно сделанный инструмент, поэтому сатир должен потратить неделю, чтобы вырезать новую. СЛ испытания зависит от Харизмы сатира.",
+          "name": "Сиринга (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Satyr/Special Abilities/Pipes",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Mobility, Skill Focus (Perception), Weapon Finesse", 
-    "senses": "low-light vision; Perception +18", 
-    "description": "This handsome, grinning man has the furry legs of a goat and a set of curling ram horns extending from his temples.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Satyr/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A satyr can focus and empower his magic by playing haunting melodies on his panpipes. When he plays, all creatures within a 60-foot radius must make a DC 18 Will save or be affected by charm person, fear, sleep, or suggestion, depending on what tune the satyr chooses. A creature that successfully saves against any of the pipes' effects cannot be affected by the same set of pipes for 24 hours, but can still be affected by the satyr's other spell-like abilities as normal. The satyr's use of his pipes does not count toward his uses per day of his spell-like abilities, and if separated from them he may continue to use his standard abilities. The pipes themselves are masterwork, and a satyr can craft a replacement with 1 week of labor. The save DC is Charisma-based.", 
-                    "name": "Pipes", 
-                    "url": "pfsrd://Bestiary/Monsters/Satyr/Special Abilities/Pipes", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Satyrs, known in some regions as fauns, are debauched and hedonistic creatures of the deepest, most primeval parts of the woods. They adore wine, music, and carnal delights, and are renowned as rakes and smooth-talkers, wooing unwary maidens and shepherd boys and leaving a trail of awkward explanations and unplanned pregnancies in their wakes.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though their bodies are almost always those of attractive and well-built men, much of the satyrs' talent for seduction lies in their talent for music. With the aid of his eponymous pipes, a satyr is capable of weaving a wide variety of melodic spells designed to enchant others and bring them in line with his capricious desires.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>In addition to their constant frolicking, satyrs often act as guardians of the creatures in their forest homes, and any who manage to turn the satyr's lust to wrath are likely to find themselves facing down dangerous animals surrounding the faun. Still, while satyrs tend to value their own amusement well above the rights of others, they bear no ill will toward those they seduce. Children born from such encounters are always full-blooded satyrs, and are generally spirited away by their riotous kin soon after birth.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "44 (8d6+16)", 
-    "wisdom": "14", 
-    "creature_type": "Fey", 
-    "dr": "5/cold iron", 
-    "ranged": "short bow +6 (1d6/&times;3)", 
-    "name": "Satyr", 
-    "base_attack": "+4", 
-    "skills": "Bluff +15, Diplomacy +15, Disguise +9, Intimidate +9, Knowledge (nature) +10, Perception +18, Perform (wind instruments) +19, Stealth +17, Survival +7", 
-    "reflex": "+8", 
-    "cmd": "18", 
-    "cmb": "+6", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary/Monsters/Satyr", 
-    "organization": "solitary, pair, band (3-6), or orgy (7-11)"
+      ]
+    },
+    {
+      "body": "<p>Сатиры, которых в некоторых регионах называют фавнами, - распутные гедонисты, обитающие в первозданных частях леса. Они обожают вино, музыку и плотские утехи, отчего слывут повесами и обольстителями, совращающими юных дев и пастушков, оставляя после себя лишь незапланированные беременности и нескладные оправдания.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>У сатиров почти всегда ладно сложенные тела красивых мужчин, но секрет их притягательности кроется в музыкальном таланте. При помощи сиринги они способны вплетать в музыку многочисленные заклинания, очаровывающие слушателя и подчиняющие его сиюминутным прихотям сатира.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Праздные сатиры часто выступают в роли хранителей существ, живущих в их лесу, и каждый, кому не посчастливилось обратить сладострастие сатира в гнев, неизбежно столкнётся с опасными зверями, окружающими фавна. Хоть сатиры и ставят свои развлечения превыше всего, они не желают зла тем, кого совратили. Дети, рождённые в результате подобных свиданий, всегда полноценные сатиры и обычно похищаются своими взбалмошными сородичами вскоре после рождения.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "44 (8d6+16)",
+  "wisdom": "14",
+  "creature_type": "Фея",
+  "dr": "5/холодное железо",
+  "ranged": "короткий лук +6 (1d6/×3)",
+  "name": "Сатир",
+  "base_attack": "+4",
+  "skills": "Блеф +15, Внимание +18, Выживание +7, Дипломатия +15, Запугивание +9, Знание (природа) +10, Исполнение (духовые инструменты) +19, Маскировка +9, Скрытность +17",
+  "reflex": "+8",
+  "cmd": "19",
+  "cmb": "+6",
+  "will": "+8",
+  "url": "pfsrd://Bestiary/Monsters/Satyr",
+  "organization": "одиночка, пара, группа (3-6) или вакханалия (7-11)"
 }

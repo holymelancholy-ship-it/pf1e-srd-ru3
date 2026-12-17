@@ -1,71 +1,71 @@
 {
-    "dexterity": "15", 
-    "ac": "15, touch 11, flat-footed 13 (+2 Dex, +4 natural, -1 size)", 
-    "special_attacks": "screech", 
-    "intelligence": "6", 
-    "racial_modifiers": "+4 Perception when using blindsense", 
-    "melee": "bite +6 (2d6+4)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "20 ft., fly 40 ft. (good)", 
-    "alignment": "N", 
-    "size": "Large", 
-    "languages": "Undercommon (cannot speak)", 
-    "strength": "17", 
-    "constitution": "16", 
-    "space": "10 ft.", 
-    "treasure": "incidental", 
-    "init": "+2", 
-    "environment": "temperate or warm forests, hills, or underground", 
-    "source": "Bestiary 2", 
-    "charisma": "6", 
-    "fortitude": "+7", 
-    "type": "creature", 
-    "feats": "Flyby Attack, Skill Focus (Stealth)", 
-    "senses": "blindsense 120 ft., low-light vision; Perception +6", 
-    "description": "This bat has a wingspan the length of two humans, over-sized ears, and a squat, upturned snout with rows of needle-like teeth. ", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "16, касание 12, врасплох 14 (+2 Лвк, +4 естественная)",
+  "special_attacks": "визг",
+  "intelligence": "6",
+  "racial_modifiers": "+4 к Вниманию если использует слепое чутье",
+  "melee": "укус +6 (2d6+4)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "20 футов, полет 40 футов (хорошая)",
+  "alignment": "Н",
+  "size": "Крупный (длинный)",
+  "languages": "подземный (не может говорить)",
+  "strength": "17",
+  "constitution": "16",
+  "space": "10 футов",
+  "treasure": "скудные",
+  "init": "+2",
+  "environment": "умеренные или теплые леса, холмы, или подземелья",
+  "source": "Bestiary 2",
+  "charisma": "6",
+  "fortitude": "+7",
+  "type": "creature",
+  "feats": "Атака В Полёте, Эксперт (Скрытность)",
+  "senses": "слепое чутьё 120 футов, сумеречное зрение; Внимание +6",
+  "description": "Эта летучая мышь имеет размах крыльев длиной в два человека, огромные уши и приземистую, перевернутую морду с рядами иглоподобных зубов.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Bat/Mobat/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Bat/Mobat/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per day as a standard action, a mobat can produce an ear-splitting screech that stuns non-mobats in a 20-foot-radius burst. All creatures within the area must make a DC 15 Fortitude save or be staggered for 1d3 rounds. Other mobats and urdefhans are immune to this effect. This is a sonic mind-affecting effect. The save DC is Constitution-based.", 
-                    "name": "Screech", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Bat/Mobat/Special Abilities/Screech", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Mobats are magical giant bats with wolfish grins and immense wingspans. Survivors of a lost era, they are rarely seen beyond the dark forests and deep caves they haunt. Although mobats are omnivores, they vastly prefer the flavor of fresh meat over that of other prey.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Mobats' fur varies in coloration, from deep auburn to almost black, and their skin is black. A mobat's wingspan is 15 feet across, and it weighs 250 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "Один раз в день в качестве основного действия мобат может издавать оглушительный визг, который оглушает не-мобатов во взрыве с радиусом 20 футов. Все существа в области должны сделать проверку Стойкости со СЛ 15 или быть ошеломлеными в течение 1d3 раундов. Другие мобаты и урдефаны невосприимчивы к этому эффекту. Это звуковой эффект, влияющий на разум. СЛ основана на Выносливости.",
+          "name": "Визг (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Bat/Mobat/Special Abilities/Screech",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "34 (4d10+12)", 
-    "reach": "5 ft.", 
-    "wisdom": "13", 
-    "creature_type": "Magical Beast", 
-    "name": "Bat, Mobat", 
-    "base_attack": "+4", 
-    "skills": "Fly +8, Perception +6 (+10 when using blindsense), Stealth +5", 
-    "reflex": "+6", 
-    "cmd": "20", 
-    "cmb": "+8", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary 2/Monsters/Bat/Mobat", 
-    "organization": "solitary or colony (2-8)"
+      ]
+    },
+    {
+      "body": "<p>Мобаты - это волшебные гигантские летучие мыши с волчьей пастью и огромным размахом крыльев. Выжившие в потерянной эпохе, их редко можно увидеть за пределами темных лесов и глубоких пещер, которые они населяют. Несмотря на то, что мобаты всеядны, они предпочитают вкус свежего мяса вкусу другой добычи.\nШерсть мобатов варьируется по окраске, от темно-рыжего до почти черного, а кожа черная. Размах крыльев мобата составляет 15 футов в поперечнике, и он весит 250 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Mobats' fur varies in coloration, from deep auburn to almost black, and their skin is black. A mobat's wingspan is 15 feet across, and it weighs 250 pounds.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "34 (4d10+12)",
+  "reach": "5 футов",
+  "wisdom": "13",
+  "creature_type": "Волшебный зверь",
+  "name": "Мобат",
+  "base_attack": "+4",
+  "skills": "Полет +8, Внимание +6 (+10 если использует слепое чутье), Скрытность +5",
+  "reflex": "+6",
+  "cmd": "20",
+  "cmb": "+8",
+  "will": "+2",
+  "url": "pfsrd://Bestiary 2/Monsters/Bat/Mobat",
+  "organization": "одиночка или колония (2-8)"
 }

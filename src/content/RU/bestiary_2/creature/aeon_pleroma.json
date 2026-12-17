@@ -1,119 +1,119 @@
 {
-    "dexterity": "27", 
-    "ac": "36, touch 24, flat-footed 27 (+6 deflection, +8 Dex, +1 dodge, +12 natural, -1 size)", 
-    "special_attacks": "sphere of creation, sphere of oblivion", 
-    "intelligence": "26", 
-    "resist": "electricity 10, fire 10", 
-    "melee": "touch +30 (20d8 energy)", 
-    "cr": "20", 
-    "xp": "307,200", 
-    "speed": "0 ft., fly 60 ft. (perfect)", 
-    "alignment": "N", 
-    "size": "Large", 
-    "languages": "envisaging", 
-    "strength": "24", 
-    "constitution": "26", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+12", 
-    "environment": "any (Outer Planes)", 
-    "source": "Bestiary 2", 
-    "charisma": "25", 
-    "immune": "cold, critical hits, poison", 
-    "fortitude": "+24", 
-    "spells": [
+  "dexterity": "27",
+  "ac": "37, касание 25, врасплох 28 (+8 Лвк, +12 естественная, +1 уклонение, +6 отклонение)",
+  "special_attacks": "сфера создания, сфера забвения",
+  "intelligence": "26",
+  "resist": "огонь 10, электричество 10",
+  "melee": "энергетическое касание +30 (20d8 энергией)",
+  "cr": "20",
+  "xp": "307200",
+  "speed": "0 футов, полет 60 футов (безупречная)",
+  "alignment": "Н",
+  "size": "Крупный (высокий)",
+  "languages": "предвидение",
+  "strength": "24",
+  "constitution": "26",
+  "space": "10 футов",
+  "treasure": "отсутствует",
+  "init": "+12",
+  "environment": "любая (Внешние Планы)",
+  "source": "Bestiary 2",
+  "charisma": "25",
+  "immune": "холод, критические удары, яд",
+  "fortitude": "+24",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 20; Концентрация +27):</b></p>\n<ul>\n    <li>Неограниченно - создание еды и питья, починка, ржавящее прикосновение (СЛ 21), преображение камня, преображение дерева (СЛ 19).</li>\n    <li>7/день - изготовление, рост растений, изменение звуков, вопль (СЛ 21).</li>\n    <li>5/день - разрушение чар, дневной свет, кромешная тьма, свобода движений, великое созидание.</li>\n    <li>3/день - дезинтеграция (СЛ 23), жуткое иссушение (СЛ 25).</li>\n    <li>1/день - магическое разъединение (СЛ 26), желание (СЛ 26).</li>\n</ul>"
+    },
+    {
+      "cleric spells prepared": "<p class=\"indent\"><b>Подготовленные заклинания (УЗ 20; концентрация +30):</b></p>\n<ul>\n    <li>9 - астральная проекция, врата, схлопывание (3, СЛ 29).</li>\n    <li>8 - покров хаоса (СЛ 28), аура святости (СЛ 28), щит закона (СЛ 28), призыв чудовища VII, нечестивая аура (СЛ 28).</li>\n    <li>7 - вердикт (СЛ 27), уничтожение (СЛ 27), святотатство (СЛ 27), святое слово (СЛ 27), слово хаоса (СЛ 27).</li>\n    <li>6 - изгнание (СЛ 26), запрет (СЛ 26), гейс/миссия, знание легенд, отторжение (СЛ 26), вуаль (СЛ 26).</li>\n    <li>5 - связь с иным планом, рассеивание хаоса (СЛ 25), рассеивание зла (СЛ 25), рассеивание добра (СЛ 25), рассеивание принципиальности (СЛ 25), телепортация.</li>\n    <li>4 - молот хаоса (СЛ 24), священный гнев (СЛ 24), десница закона (СЛ 24), восстановление, тайновидение (СЛ 24), нечестивая погибель (СЛ 24).</li>\n    <li>3 - ясновидение/яснослышание, магический круг против хаоса, магический круг против зла, магический круг против добра, магический круг против принципиальности, внушение (СЛ 23).</li>\n    <li>2 - настройка оружия, чтение мыслей (СЛ 22), захватывающая речь (СЛ 22), ремонт, увидеть невидимое, скрытое мировоззрение, место истины (СЛ 22).</li>\n    <li>1 - определение мировоззрения хаос, определение мировоззрения зло, определение мировоззрения добро, определение мировоззрения принципиальность, опознание, аура магии, верный удар.</li>\n    <li>0 - создание воды, обнаружение магии, божественное наставление, чтение магических текстов.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Боевая Магия, Боевые Рефлексы, Уворот, Внушительная Стойкость, Улучшенная Инициатива, Стальная Воля+, Стальная Воля, Молниеносная Реакция, Стремительность+, Подвижность, Стремительность",
+  "senses": "слепое чутьё 120 футов, ночное зрение 120 футов, истинное зрение; Внимание +41",
+  "description": "В тени этой неясной фигуры гуманоида перемешиваются кружащиеся цвета и сферы, словно оно охватывает все ночное небо.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Aeon/Pleroma/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 20th; concentration +27)<p class=\"stat-block-2\">At will-<i>create food and water</i>, <i>mending</i>, <i>rusting grasp</i> (DC 21), <i>stone shape</i>, <i>wood shape</i> (DC 19)</p><p class=\"stat-block-2\">7/day-<i>fabricate</i>, <i>plant growth</i>, <i>sculpt sound</i>, <i>shout</i> (DC 21)</p><p class=\"stat-block-2\">5/day-<i>break enchantment</i>, <i>daylight</i>, <i>deeper darkness</i>, <i>freedom of movement</i>, <i>major creation</i></p><p class=\"stat-block-2\">3/day-<i>disintegrate</i> (DC 23), <i>horrid wilting</i> (DC 25)</p><p class=\"stat-block-2\">1/day-<i>mage's disjunction</i> (DC 26), <i>wish</i> (DC 26)</p>"
-        }, 
+          "body": "Плерома может творить заклинания как жрец 20 уровня, он не получают доступа к сферам или иным способностям жреца. Плерома может творить определенные заклинания волшебника/чародея как сакральные заклинания.",
+          "name": "Заклинания",
+          "url": "pfsrd://Bestiary 2/Monsters/Aeon/Pleroma/Special Abilities/Energy Touch",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "cleric spells prepared": "(CL 20th; concentration +27)<p class=\"stat-block-2\">9th-<i>astral projection</i>, <i>gate</i>, <i>implosion</i> (3, DC 29)</p><p class=\"stat-block-2\">8th-<i>cloak of chaos</i> (DC 28), <i>holy aura</i> (DC 28), <i>shield of law</i> (DC 28), <i>summon monster VIII</i>, <i>unholy aura</i> (DC 28)</p><p class=\"stat-block-2\">7th-<i>blasphemy</i> (DC 27), <i>destruction</i> (DC 27), <i>dictum</i> (DC 27), <i>holy word</i> (DC 27), <i>word of chaos</i> (DC 27)</p><p class=\"stat-block-2\">6th-<i>banishment</i> (DC 26), <i>forbiddance</i> (DC 26), <i>geas</i>, <i>legend lore</i>, <i>repulsion</i> (DC 26), <i>veil</i> (DC 26)</p><p class=\"stat-block-2\">5th-<i>contact other plane</i>, <i>dispel chaos</i> (DC 25), <i>dispel evil</i> (DC 25), <i>dispel good</i> (DC 25), <i>dispel law</i> (DC 25), <i>teleport</i></p><p class=\"stat-block-2\">4th-<i>chaos hammer</i> (DC 24), <i>holy smite</i> (DC 24), <i>order's wraith</i> (DC 21), <i>restoration</i>, <i>scrying</i> (DC 24), <i>unholy blight</i> (DC 24)</p><p class=\"stat-block-2\">3rd-<i>clairaudience/clairvoyance</i>, <i>magic circle against chaos</i>, <i>magic circle against evil</i>, <i>magic circle against good</i>, <i>magic circle against law</i>, <i>suggestion</i> (DC 23)</p><p class=\"stat-block-2\">2nd-<i>align weapon</i>, <i>detect thoughts</i> (DC 22), <i>enthrall</i> (DC 22), <i>make whole</i>, <i>see invisibility</i>, <i>undetectable alignment</i>, <i>zone of truth</i> (DC 22)</p><p class=\"stat-block-2\">1st-<i>detect chaos</i>, <i>detect evil</i>, <i>detect good</i>, <i>detect law</i>, <i>identify</i>, <i>magic aura</i>, <i>true strike</i></p><p class=\"stat-block-2\">0-<i>create water</i>, <i>detect magic</i>, <i>guidance</i>, <i>read magic</i></p>"
+          "body": "A pleroma casts spells as a 20th-level cleric, but does not have access to domains. A pleroma can cast certain sorcerer/wizard spells as divine spells.",
+          "source": "Bestiary 2",
+          "type": "section",
+          "name": "Spells"
+        },
+        {
+          "body": "Три раза в день плерома может образовать сферу белой энергии диаметром 2 фута, которая парит над его левой рукой. Концентрируясь, плерома может контролировать эту сферу, заставляя ее медленно летать со скоростью 10 футов в раунд. Сфера может перемещаться в любом направлении, но она должна оставаться в пределах 300 футов от плеромы, иначе она сразу рассеется. Везде, где сфера перемещается, она оставляет за собой путь новой материи шириной 5 футов, создавая либо новую местность (например, болото, тундра, пустыня или лес), либо стену площадью 10 футов, состоящую из единого природного вещества (такого как глина, дерево или камень). Любая существующая материя, живая или неживая, которая вступает в контакт со сферой, должна пройти испытание Стойкости с СЛ 30 или быть поглощенной и включенной в новую субстанцию ​​(только свобода, чудо или желание могут спасти существ, попавших в ловушку). Существа, которые спасаются, выталкиваются в ближайшее незанятое место рядом с вновь созданным веществом. Сфера очень нестабильна и длится всего 1d4 минуты до взрыва ослепительной вспышкой. Все существа в пределах 30 футов от вспышки должны пройти испытание Стойкости с СЛ 30 или быть постоянно ослеплены. Проверка СЛ основана на Выносливости.",
+          "name": "Сфера создания (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Aeon/Pleroma/Special Abilities/Sphere of Creation",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Три раза в день плерома может образовать сферу абсолютной темноты диаметром 2 фута, которая парит над его правой рукой. Сфера - это полнейшая пустота, похожая на сферу уничтожения. Любое вещество (живое или неживое), которое касается сферы, должно пройти испытание Стойкости СЛ 30 или быть втянутым в сферу и уничтожено. Более крупные объекты (такие как корабли или здания) уничтожаются со скоростью один 10-футовый куб за раунд контакта со сферой. Концентрируясь, плерома может контролировать эту сферу, заставляя ее медленно летать со скоростью 10 футов за раунд. Сфера может перемещаться в любом направлении, но она должна оставаться в пределах 300 футов от плеромы, иначе она сразу рассеется. Сфера очень нестабильна и длится всего 1d4 минуты, прежде чем безвредно взорвется. В качестве альтернативы, плерома может швырнуть сферу как дальнюю атаку касанием (с шагом в 10 футов) против одного существа. При броске таким образом сфера взрывается сразу же после совершения атаки. Проверка СЛ основана на Выносливости.",
+          "name": "Сфера забвения (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Aeon/Pleroma/Special Abilities/Sphere of Oblivion",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Combat Casting, Combat Reflexes, Dodge, Great Fortitude, Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Lightning Stance, Mobility, Wind Stance", 
-    "senses": "blindsight 120 ft., darkvision 120 ft., true seeing; Perception +41", 
-    "description": "Within the shadows of this vaguely humanoid figure stir swirling colors and spheres, as if it encompassed all the night sky. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Aeon/Pleroma/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A pleroma's touch deals 20d8 points of damage from positive or negative energy, depending upon which type of energy would harm the creature touched. A pleroma's touch never heals damage.", 
-                    "name": "Energy Touch", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Aeon/Pleroma/Special Abilities/Energy Touch", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A pleroma casts spells as a 20th-level cleric, but does not have access to domains. A pleroma can cast certain sorcerer/wizard spells as divine spells.", 
-                    "source": "Bestiary 2", 
-                    "type": "section", 
-                    "name": "Spells"
-                }, 
-                {
-                    "body": "Three times per day, the pleroma can manifest a 2-foot-diameter sphere of white energy that hovers above its left hand. By concentrating, the pleroma can control this sphere, causing it to fly slowly at a speed of 10 feet per round. The sphere can travel in any direction, but must remain within 300 feet of the pleroma or it immediately dissipates. Wherever the sphere travels, it leaves behind a 5-foot-wide path of new matter, creating either new terrain (such as swamp, tundra, desert, or forest) or a 10-foot-square wall composed of a single natural substance (such as clay, wood, or stone). Any existing matter, either living or nonliving that comes in contact with the sphere must make a DC 30 Fortitude save or be absorbed and incorporated into the new substance (only freedom, miracle, or wish can rescue creatures so trapped). Creatures that save are pushed to the nearest unoccupied location adjacent to the newly created substance. The sphere is highly unstable and only lasts 1d4 minutes before exploding with a blinding flash. All creatures within 30 feet of the flash must make a DC 30 Fortitude save or be permanently blinded. The save DCs are Constitution-based.", 
-                    "name": "Sphere of Creation", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Aeon/Pleroma/Special Abilities/Sphere of Creation", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Three times per day, the pleroma can manifest a 2-foot-diameter sphere of complete and utter darkness that hovers above its right hand. The sphere is an empty void similar to a sphere of annihilation. Any matter (living or nonliving) that touches the sphere must succeed on a DC 30 Fortitude save or be sucked into the sphere and destroyed. Larger objects (such as ships or buildings) are destroyed at a rate of one 10-foot cube per round of contact with the sphere. By concentrating, the pleroma can control this sphere, causing it to fly slowly at a speed of 10 feet per round. The sphere can travel in any direction, but must remain within 300 feet of the pleroma or it immediately dissipates. The sphere is highly unstable and only lasts 1d4 minutes before harmlessly imploding upon itself. Alternatively, the pleroma may hurl the sphere as a ranged touch attack (with a 10-foot range increment) against a single creature. When thrown in this manner, the sphere implodes immediately after the attack is resolved. The save DCs are Constitution-based.", 
-                    "name": "Sphere of Oblivion", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Aeon/Pleroma/Special Abilities/Sphere of Oblivion", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The pleroma is the most powerful of all the aeons. As a manifestation of the opposing acts of creation and destruction, a pleroma exists in a state of flux, its very form shifting between creation and oblivion within the ebon folds of its vaporous cloak. One who gazes upon a pleroma could spend days studying the continual changes of its form, which most resemble the shifting of celestial bodies within the universe sped up to a pace at which the swirling of galaxies and the tumble of planets form a strange dance.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p> Pleromas view the concepts of creation and oblivion not so much as separate processes, but rather as two parts of a cyclical passage that everything in existence must explore. Pleromas guide this progression, ensuring everything remains balanced, such that whatever is created can be destroyed, and that nothing becomes so static that these two processes slow to a halt. For everything that attains a state of semi-permanence, there must be many more things that do not, or rather that cannot ever be reformed into a state of permanence. While pleromas believe in eternity, they understand that eternity is cyclical and infinity is something that repeats itself. Therefore, eternity and infinity are states that can be changed, or altered, if only slightly. Pleromas maintain such changes are necessary to keep the cosmos from becoming static and unbalanced, a state they refer to as apocalypse, or the end of everything.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Of all the aeons, pleromas possess the strongest connection to the entity or concept they refer to as Monad. All aeons believe themselves to be extensions of this entity, and while they act freely and independently of the entity, they always act within the constricts of its will or needs. This behavior is not so much a state of servitude as a symbiosis in which the actions of the pleromas are universally beneficial to both themselves and the entity they are part of. Pleromas describe Monad as the sentience of the multiverse, from which all things are created through the recycling of everything that ever existed. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Pleromas typically travel alone. Their arrival in a region almost always heralds some sort of dramatic change. They pay little mind to the wants and needs of other creatures, and remain entirely focused upon their primary task. They avoid conflicts of ethics, wars, and similar pursuits, save when manipulating such events would help to restore the balance between creation and oblivion. Should any be so foolish as to attempt to interfere with or sway their work, pleromas immediately retaliate by bringing all of their significant powers and devastating abilities to bear until the intervention is destroyed.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "324 (24d10+192); fast healing 10", 
-    "reach": "10 ft.", 
-    "wisdom": "31", 
-    "creature_type": "Outsider", 
-    "special_qualities": "extension of all, void form", 
-    "name": "Aeon, Pleroma", 
-    "base_attack": "+24", 
-    "skills": "Appraise +30, Bluff +32, Fly +16, Heal +30, Intimidate +27, Knowledge (arcana) +47, Knowledge (dungeoneering) +44, Knowledge (engineering) +44, Knowledge (nature) +47, Knowledge (planes) +47, Knowledge (religion) +47, Perception +41, Sense Motive +39, Spellcraft +30, Stealth +27, Use Magic Device +27", 
-    "reflex": "+18", 
-    "cmd": "57 (can't be tripped)", 
-    "cmb": "+32", 
-    "will": "+26", 
-    "url": "pfsrd://Bestiary 2/Monsters/Aeon/Pleroma", 
-    "sr": "31", 
-    "organization": "solitary or tribunal (1 pleroma, 3 akhanas, and 2-5 theletos)", 
-    "creature_subtype": "aeon, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Плерома - самый могущественный из всех вечных. Как проявление борьбы созидания и разрушения, плерома существует в состоянии изменения, сама его форма переключается между творением и забвением в черных складках его парообразного плаща. Тот, кто смотрит на плерому, может проводить дни, изучая постоянные изменения его формы, которые больше всего напоминают смещение небесных тел во вселенной, ускоряясь до такой степени, что вращение галактик и падение планет образуют странный танец.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Плеромы рассматривают концепции сотворения и забвения не столько как отдельные процессы, сколько как две части циклического пути, который все существующее должно пройти. Плеромы управляют этим движение, обеспечивая, чтобы все оставалось сбалансированным, чтобы все, что было создано, могло быть уничтожено, и чтобы ничто не стало настолько статичным, что эти два процесса остановятся. Для всего, что достигает состояния полупостоянства, должно быть гораздо больше вещей, которые этого не делают, или, скорее, которые никогда не могут быть преобразованы в состояние постоянства. В то время как плеромы верят в вечность, они понимают, что вечность циклична, а бесконечность - это то, что повторяется. Следовательно, вечность и бесконечность - это состояния, которые можно изменить, хотя бы незначительно. Плеромы утверждают, что такие изменения необходимы, чтобы не дать космосу стать статичным и неуравновешенным, состояние, которое они называют апокалипсисом, или конец всего.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Из всех вечных плеромы обладают самой сильной связью с сущностью или концепцией, которую они называют Монадой. Все вечные считают себя продолжением этой сущности, и, хотя они действуют свободно и независимо от сущности, они всегда действуют в пределах ее воли или потребностей. Это поведение не столько состояние рабства, сколько симбиоз, в котором действия плером являются универсально выгодными как для самих себя, так и для сущности, частью которой они являются. Плеромы описывают Монаду как чувство Мультивселенной, из которой все вещи создаются путем переработки всего, что когда-либо существовало.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Плеромы обычно путешествуют в одиночку. Их прибытие в регион почти всегда предвещает какие-то драматические изменения. Они уделяют мало внимания желаниям и нуждам других существ и остаются полностью сосредоточенными на своей основной задаче. Они избегают конфликтов морали, войн и подобных стремлений, за исключением того, что манипулирование такими событиями поможет восстановить баланс между творением и забвением. Если кто-то настолько глуп, чтобы пытаться вмешиваться или влиять на их работу, плеромы немедленно принимают ответные меры, используя все свои значительные силы и разрушительные способности пока вмешательство не будет уничтожено.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "324 (24d10+192); быстрое исцеление 10",
+  "reach": "10 футов",
+  "wisdom": "31",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "общие знания, пустая форма",
+  "name": "Плерома",
+  "base_attack": "+24",
+  "skills": "Оценка +30, Блеф +32, Полет +16, Лечение +30, Запугивание +27, Знание (магия) +47, Знание (подземелья) +44, Знание (инженерное дело) +44, Знание (природа) +47, Знание (планы) +47, Знание (религия) +47, Внимание +41, Проницательность +39, Колдовство +30, Скрытность +27, Использование Магических Устройств +27",
+  "reflex": "+18",
+  "cmd": "57 (не может быть сбит с ног)",
+  "cmb": "+32",
+  "will": "+26",
+  "url": "pfsrd://Bestiary 2/Monsters/Aeon/Pleroma",
+  "sr": "31",
+  "organization": "одиночка или коллегия (1 плерома, 3 ахана, и 2-5 телетоса)",
+  "creature_subtype": "aeon, экстрапланарный"
 }

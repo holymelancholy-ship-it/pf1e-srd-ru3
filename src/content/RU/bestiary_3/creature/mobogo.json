@@ -1,103 +1,103 @@
 {
-    "dexterity": "15", 
-    "ac": "24, touch 10, flat-footed 22 (+2 Dex, +14 natural, -2 size)", 
-    "special_attacks": "crush (DC 21, 2d8+13), pull (tongue, 5 ft.), swallow whole (2d6+13 bludgeoning damage, AC 17, 13 hp), vile croak", 
-    "intelligence": "6", 
-    "racial_modifiers": "+8 Perception, +8 Acrobatics when jumping, +8 Stealth in swamps", 
-    "melee": "bite +20 (2d6+9), 2 slams +20 (1d8+9) ortongue +20 (1d6+9 plus grab and pull)", 
-    "cr": "10", 
-    "xp": "9,600", 
-    "speed": "30 ft., fly 30 ft. (poor), swim 40 ft.", 
-    "alignment": "CE", 
-    "size": "Huge", 
-    "languages": "Boggard; speak with animals", 
-    "strength": "28", 
-    "constitution": "21", 
-    "space": "15 ft.", 
-    "treasure": "standard", 
-    "init": "+2", 
-    "environment": "temperate swamps", 
-    "source": "Bestiary 3", 
-    "charisma": "16", 
-    "fortitude": "+13", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "26, касание 12, врасплох 24 (+2 Лвк, +14 естественная)",
+  "special_attacks": "сокрушение (СЛ 21, 2d8+13), притягивание (язык, 5 футов), проглатывание (2d6+13 дробящего урона, КБ 17, 13 ПЗ), мерзкое кваканье",
+  "intelligence": "6",
+  "racial_modifiers": "+8 к Акробатике при прыжках, +8 к Вниманию, +8 к Скрытности в болотах",
+  "melee": "укус +20 (2d6+9), 2 крушащих удара +20 (1d8+9) или язык +20 (1d6+9 и захват и притягивание)",
+  "cr": "10",
+  "xp": "9600",
+  "speed": "30 футов, полет 30 футов (плохая маневренность), плавание 40 футов",
+  "alignment": "ХЗ",
+  "size": "Огромный (высокий)",
+  "languages": "боггардский; разговор с животными",
+  "strength": "28",
+  "constitution": "21",
+  "space": "15 футов",
+  "treasure": "обычные",
+  "init": "+2",
+  "environment": "болота с умеренным климатом",
+  "source": "Bestiary 3",
+  "charisma": "16",
+  "fortitude": "+13",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 8; концентрация +11):</b></p>\n<ul>\n    <li>Постоянные - бесследный шаг, разговор с животными.</li>\n    <li>Неограниченно - приворот (животное) (СЛ 14), создание воды, раскат грома (СЛ 15).</li>\n    <li>3/день - власть над водой, облако тумана, порыв ветра (СЛ 15), рост растений, тушение (СЛ 16), размягчение земли и камня (СЛ 15).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Сметающий удар, Бойня, Боевые рефлексы, Таран+, Вторжение+, Стальная воля, Сокрушительный удар",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +19",
+  "description": "Это гротескное существо похоже на гигантскую жабу с кожистыми крыльями, клыками, рогами и тремя выпуклыми глазами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Mobogo/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 8th; concentration +11)<p class=\"stat-block-2\">Constant-<i>pass without trace</i>, <i>speak with animals</i></p><p class=\"stat-block-2\">At will-<i>charm animal</i> (DC 14), <i>create water, sound burst</i> (DC 15)</p><p class=\"stat-block-2\">3/day-<i>control water</i>, <i>fog cloud</i>, <i>gust of wind</i> (DC 15), <i>plant growth</i>, <i>quench</i> (DC 16), <i>soften earth and stone</i> (DC 15)</p>"
+          "body": "находясь в болоте, мобого может перемещаться по любой естественной труднопроходимой местности с нормальной скоростью. Магически измененная местность действует как обычно.",
+          "name": "Болотная походка (Swamp Stride) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Mobogo/Special Abilities/Swamp Stride",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "Язык мобого - это основная атака, досягаемость которой в три раза больше, чем у мобого (45 футов для типичного мобого). Мобого не получает состояние захвата, когда использует язык для захвата врага.",
+          "name": "Язык (Tongue) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Mobogo/Special Abilities/Tongue",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве основного действия, каждые 1d4 раунда мобого может издать громовое кваканье. Любой не-боггард или не-мобого в пределах 50 футов от мобого должен пройти испытание Воли со СЛ 19, иначе он станет ошеломлённым на 1d4 раунда. Как только существо проходит испытание от мерзкого кваканья конкретного мобого, оно невосприимчиво к кваканью этого мобого на 24 часа. Любые боггарты или мобоги в области мерзкого карканья мобого получают бонус боевого духа +2 к броскам атаки и испытаниям от эффектов страха на 1 раунд. СЛ испытания основана на Харизме.",
+          "name": "Мерзкое кваканье (Vile Croak) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Mobogo/Special Abilities/Vile Croak",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Awesome Blow, Cleave, Combat Reflexes, Improved Bull Rush, Improved Overrun, Iron Will, Power Attack", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +19", 
-    "description": "This grotesque creature looks like a gigantic toad with leathery wings, fangs, horns, and three bulbous eyes. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Mobogo/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A mobogo can move through any sort of natural difficult terrain at its normal speed while within a swamp. Magically altered terrain affects it normally.", 
-                    "name": "Swamp Stride", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Mobogo/Special Abilities/Swamp Stride", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A mobogo's tongue is a primary attack with reach equal to three times the mobogo's normal reach (45 feet for a typical mobogo). A mobogo does not gain the grappled condition when using its tongue to grapple a foe.", 
-                    "name": "Tongue", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Mobogo/Special Abilities/Tongue", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a standard action once every 1d4 rounds, a mobogo can unleash a thunderous croak. Any non-boggard or non-mobogo within 50 feet of the mobogo must make a DC 19 Will save or become staggered for 1d4 rounds. Once a creature makes its saving throw against a particular mobogo's vile croak, it is immune to that mobogo's croak for 24 hours. Any boggards or mobogos within the area of a mobogo's vile croak gains a +2 morale bonus on attack rolls and saving throws against fear effects for 1 round. The save DC is Charisma-based.", 
-                    "name": "Vile Croak", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Mobogo/Special Abilities/Vile Croak", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Huge and hungry, mobogos merge the features of gigantic toads and swampy dragons, and lair in the deepest, oldest swamps. Here, whole tribes of boggards serve the beasts' fickle, capricious whims.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Mobogos reside in the most primal swamps of the world, grotesque eldritch wildernesses unchanged for centuries. Boggards believe that in ancient times, after their fecund demon goddess deposited her frogspawn in the muddy morass of the world's still-forming continents, mobogos were among the first creatures to emerge. Ever since, the mobogos have slept and fed, preying upon the beasts of their fetid meres, growing huge and lethargic, and dreaming inscrutable amphibious dreams of their godly mother's return. Nearly all mobogos are attended by tribes of boggards. Mobogos care little for matters of origins and philosophies&mdash;they care only for the endless sacrifices of food, victims, and pleasing swamp art brought to them by their obedient tribes.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A mobogo is 18 feet tall and weighs 12,000 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "136 (13d10+65); regeneration 5 (acid, cold, or fire)", 
-    "reach": "15 ft. (45 ft. with tongue)", 
-    "wisdom": "15", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "amphibious, swamp stride", 
-    "name": "Mobogo", 
-    "base_attack": "+13", 
-    "skills": "Acrobatics +9 (+17 when jumping), Fly -6, Perception +19, Stealth +0 (+8 in swamps), Swim +17", 
-    "reflex": "+10", 
-    "cmd": "36 (40 vs. trip)", 
-    "cmb": "+24 (+28 grapple)", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 3/Monsters/Mobogo", 
-    "organization": "solitary or gang (2-4)", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Огромные и голодные мобоги сочетают в себе черты гигантских жаб и болотных драконов, а логова устраивают в самых глубоких и старых болотах. Здесь целые племена боггардов обслуживают непостоянные, капризные прихоти зверей.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Мобоги обитают в самых первобытных болотах мира, в гротескных жутких пустошах, неизменных на протяжении веков. Боггарды верят, что в древние времена, после того как их плодовитая богиня демонов поместила свое лягушачье отродье в илистые болота всё ещё формирующихся континентов мира, мобоги были одними из первых созданий, появившихся на свет. С тех пор мобоги спят и питаются, охотясь на зверей своих зловонных просторов, становясь огромными и вялыми, и грезят о непостижимых земноводных фантазиях о возвращении своей благочестивой матери. Почти все мобоги окружены племенами боггардов. Мобог мало заботят вопросы происхождения и философии - они заботятся только о бесконечных приношениях еды, жертв и приятных болотных искусств, принесённые им их послушными племенами.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рост мобого составляет 18 футов, а вес - 12 000 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "136 (13d10+65); регенерация 5 (кислота, холод или огонь)",
+  "reach": "15 футов (45 футов с языком)",
+  "wisdom": "15",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "амфибия, болотная походка",
+  "name": "Мобого",
+  "base_attack": "+13",
+  "skills": "Акробатика +9 (+17 при прыжках), Fly -6, Внимание +19, Скрытность +0 (+8 в болотах), Плавание +17",
+  "reflex": "+10",
+  "cmd": "36 (40 против сбивания с ног)",
+  "cmb": "+24 (+28 к захвату)",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 3/Monsters/Mobogo",
+  "organization": "одиночка или группа (2-4)",
+  "creature_subtype": "подводный"
 }

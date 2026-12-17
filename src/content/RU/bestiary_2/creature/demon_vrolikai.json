@@ -1,106 +1,106 @@
 {
-    "dexterity": "23", 
-    "ac": "35, touch 16, flat-footed 28 (+6 Dex, +1 dodge, +19 natural, -1 size)", 
-    "special_attacks": "black flame knives, death-stealing gaze, multiweapon mastery", 
-    "intelligence": "22", 
-    "racial_modifiers": "+8 Perception, +8 Stealth in shadowy areas", 
-    "resist": "acid 10, cold 10, fire 10", 
-    "melee": "+1 black flame knife +29/+24/+19/+14 (1d6+11/19-20 plus energy drain), 3 +1 black flame knives +29 (1d6+6/19-20 plus energy drain), bite +23 (1d8+5), sting +23 (1d6+5 plus madness) or bite +28 (1d8+10), 4 claws +28 (1d6+10), sting +28 (1d6+10 plus madness)", 
-    "cr": "19", 
-    "xp": "204,800", 
-    "speed": "40 ft., fly 60 ft. (perfect)", 
-    "alignment": "CE", 
-    "size": "Large", 
-    "languages": "Abyssal, Celestial, Draconic; telepathy 100 ft.", 
-    "strength": "30", 
-    "constitution": "35", 
-    "space": "10 ft.", 
-    "treasure": "double", 
-    "init": "+10", 
-    "environment": "any (the Abyss)", 
-    "source": "Bestiary 2", 
-    "charisma": "26", 
-    "immune": "death effects, electricity, poison", 
-    "fortitude": "+18", 
-    "spells": [
+  "dexterity": "23",
+  "ac": "36, касание 17, врасплох 29 (+6 Лвк, +19 естественная, +1 уклонение)",
+  "special_attacks": "ножи чёрного пламени, смертоносный взгляд, мастерство с несколькими видами оружия",
+  "intelligence": "22",
+  "racial_modifiers": "+8 к Вниманию, +8 к Скрытности в темных областях",
+  "resist": "кислота 10, холод 10, огонь 10",
+  "melee": "+1 нож черного пламени +29/+24/+19/+14 (1d6+11/19-20 и вытягивание жизни), 3 +1 ножа черного пламени +29 (1d6+6/19-20 и вытягивание жизни), укус +23 (1d8+5), жало +23 (1d6+5 и безумие) или укус +28 (1d8+10), 4 удара когтями +28 (1d6+10), жало +28 (1d6+10 и безумие)",
+  "cr": "19",
+  "xp": "204800",
+  "speed": "40 футов, полет 60 футов (безупречная маневренность)",
+  "alignment": "ХЗ",
+  "size": "Крупный (высокий)",
+  "languages": "демонический, небесный, драконий; телепатия 100 футов",
+  "strength": "30",
+  "constitution": "35",
+  "space": "10 футов",
+  "treasure": "удвоенные",
+  "init": "+10",
+  "environment": "любая (Бездна)",
+  "source": "Bestiary 2",
+  "charisma": "26",
+  "immune": "смертельные эффекты, электричество, яд",
+  "fortitude": "+18",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 19; концентрация +27):</b></p>\n<ul>\n    <li>Постоянные - истинное зрение.</li>\n    <li>Неограниченно - кромешная тьма, истощение, высшая телепортация (только сам заклинатель и 50 фунтов предметов), телекинез (СЛ 23).</li>\n    <li>3/день - быстрое истощение, регенерация, тишина (СЛ 20), касание вампира.</li>\n    <li>1/день - массовый паралич (чудовище) (СЛ 27), призыв (6 круг, 1 марилит с шансом 50% или 1d4 глабрезу с шансом 75%), символ смерти (СЛ 26).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бойня, Защитная стойка, Уворот, Атака в полете, Улучшенная инициатива, Жестокий удар+, Подвижность, Сокрушительный удар, Быстрое псевдозаклинание (истощение), Жестокий удар",
+  "senses": "ночное зрение 120 футов, сумеречное зрение, истинное зрение; Внимание +36",
+  "description": "У этого чернокожего демона с крыльями летучей мыши четыре руки, длинный тонкий хвост и ухмыляющееся клыкастое лицо с белыми глазами мертвеца.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Demon/Vrolikai/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 19th; concentration +27)<p class=\"stat-block-2\">Constant-<i>true seeing</i></p><p class=\"stat-block-2\">At will-<i>deeper darkness</i>, <i>enervation</i>, <i>greater teleport</i> (self plus 50 lbs. of objects only), <i>telekinesis</i> (DC 23)</p><p class=\"stat-block-2\">3/day-quickened<i> enervation</i>, <i>regenerate</i>, <i>silence</i> (DC 20), <i>vampiric touch</i></p><p class=\"stat-block-2\">1/day-<i>mass hold monster</i> (DC 27), summon (level 6, 1 marilith 50% or 1d4 glabrezus 75%), <i>symbol of death</i> (DC 26)</p>"
+          "body": "Существо, которое вроликай ужалил хвостом, должно пройти испытание Воли со СЛ 27, чтобы сопротивляться потере 1d6 пунктов Харизмы и замешательству на 1d4 раунда. При успешном испытании вместо этого жертва ошеломляется на 1d4 раунда, поскольку странные видения атакуют её разум. Это эффект, воздействующий на разум. СЛ испытания основана на Харизме.",
+          "name": "Безумие (Madness) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Demon/Vrolikai/Special Abilities/Black Flame Knives",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Вроликаи могут создавать кинжалы, сделанные из кристаллизованного чёрного пламени, в каждой из своих четырёх рук в качестве свободного действия. Это оружие действует в качестве +1 кинжалов, которые дают один постоянный отрицательный уровень при успешном попадании. Испытание Стойкости со СЛ 27 отменяет отрицательный уровень, хотя при критическом попадании пройти испытание нельзя. СЛ испытания основана на Харизме.",
+          "name": "Ножи чёрного пламени (Black Flame Knives) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Demon/Vrolikai/Special Abilities/Death-Stealing Gaze",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "1 постоянный отрицательный уровень, 30 футов, испытание Стойкости со СЛ 27 отменяет. Существа, убитые этими отрицательными уровнями, становятся зомби-джуджу под контролем вроликая. СЛ испытания основана на Харизме.",
+          "name": "Смертоносный Взгляд (Death-Stealing Gaze) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Demon/Vrolikai/Special Abilities/Madness",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "A vrolikai never takes penalties on its attack roll when fighting with multiple weapons.",
+          "name": "Multiweapon Mastery",
+          "url": "pfsrd://Bestiary 2/Monsters/Demon/Vrolikai/Special Abilities/Multiweapon Mastery",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Cleave, Combat Expertise, Dodge, Flyby Attack, Improved Initiative, Improved Vital Strike, Mobility, Power Attack, Quicken Spell-Like Ability (enervation), Vital Strike", 
-    "senses": "darkvision 120 ft., low-light vision, true seeing; Perception +36", 
-    "description": "This black-skinned, bat-winged demon has four arms; a long, thin tail; and a leering, fanged face with dead, white eyes. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Demon/Vrolikai/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A vrolikai can manifest daggers made of crystallized black flames in each of its four hands as a free action. These weapons function as +1 daggers that bestow one permanent negative level on a successful hit. A DC 27 Fortitude negates the negative level, although on a critical hit, no save is allowed. The save DC is Charisma-based.", 
-                    "name": "Black Flame Knives", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Demon/Vrolikai/Special Abilities/Black Flame Knives", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "1 permanent negative level, 30 ft., Fort DC 27 negates. Creatures slain by these negative levels become juju zombies under the vrolikai's control. The save DC is Charisma-based.", 
-                    "name": "Death-Stealing Gaze", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Demon/Vrolikai/Special Abilities/Death-Stealing Gaze", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A creature stung by a vrolikai's tail must make a DC 27 Will save to resist taking 1d6 points of Charisma drain and becoming confused for 1d4 rounds. On a successful save, the victim is instead staggered for 1d4 rounds as strange visions assault its mind. This is a mind-affecting effect. The save DC is Charisma-based.", 
-                    "name": "Madness", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Demon/Vrolikai/Special Abilities/Madness", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A vrolikai never takes penalties on its attack roll when fighting with multiple weapons.", 
-                    "name": "Multiweapon Mastery", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Demon/Vrolikai/Special Abilities/Multiweapon Mastery", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>A vrolikai is 14 feet tall but weighs only 500 pounds. Unlike other demons, it does not form from a sinful soul&mdash;it instead manifests from a nabasu demon that returns to the Abyss after growing to maturity on the Material Plane. Not all nabasus survive this transformation, but those who do become powerful indeed&mdash;vrolikai usually rule large regions of unclaimed Abyssal land, and often serve as assassins or ambassadors to demon lords in need of an agent in a distant realm.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "332 (19d10+228)", 
-    "reach": "10 ft.", 
-    "wisdom": "23", 
-    "creature_type": "Outsider", 
-    "dr": "15/cold iron and good", 
-    "name": "Demon, Vrolikai", 
-    "base_attack": "+19", 
-    "skills": "Acrobatics +25 (+29 jump), Bluff +30, Fly +34, Intimidate +27, Knowledge (arcana) +25, Knowledge (planes) +28, Perception +36, Sense Motive +28, Spellcraft +25, Stealth +24 (+32 in shadowy areas), Survival +25, Use Magic Device +27", 
-    "reflex": "+17", 
-    "cmd": "47", 
-    "cmb": "+30", 
-    "will": "+17", 
-    "url": "pfsrd://Bestiary 2/Monsters/Demon/Vrolikai", 
-    "sr": "30", 
-    "organization": "solitary", 
-    "creature_subtype": "chaotic, demon, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Вроликай ростом 14 футов, но весит всего 500 фунтов. В отличие от других демонов, он не формируется из грешной души - вместо этого он проявляется из демона набасу, который возвращается в Бездну после достижения зрелости на Материальном Плане. Не все набасу переживают это преобразование, но тем, кому это удаётся становятся действительно могущественными - вроликаи обычно правят большими областями невостребованных земель Бездны и часто служат убийцами или послами демонических владык, нуждающихся в агенте в отдаленном царстве.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "332 (19d10+228)",
+  "reach": "10 футов",
+  "wisdom": "23",
+  "creature_type": "Потустороннее существо",
+  "dr": "15/холодное железо и добро",
+  "name": "Вроликай",
+  "base_attack": "+19",
+  "skills": "Акробатика +25 (+29 при прыжках), Блеф +30, Полет +34, Запугивание +27, Знание (магия) +25, Знание (планы) +28, Внимание +36, Проницательность +28, Колдовство +25, Скрытность +24 (+32 в темных областях), Выживание +25, Использование магических устройств +27",
+  "reflex": "+17",
+  "cmd": "47",
+  "cmb": "+30",
+  "will": "+17",
+  "url": "pfsrd://Bestiary 2/Monsters/Demon/Vrolikai",
+  "sr": "30",
+  "organization": "одиночка",
+  "creature_subtype": "хаотичный, демон, злой, экстрапланарный"
 }

@@ -1,87 +1,87 @@
 {
-    "dexterity": "17", 
-    "ac": "27, touch 13, flat-footed 24 (+3 Dex, +14 natural; +2 deflection vs. evil)", 
-    "special_attacks": "trumpet", 
-    "intelligence": "16", 
-    "melee": "+4 greatsword +23/+18/+13 (2d6+11/19-20)", 
-    "cr": "14", 
-    "xp": "38,400", 
-    "speed": "40 ft., fly 90 ft. (good)", 
-    "alignment": "LG", 
-    "size": "Medium", 
-    "languages": "Celestial, Draconic, Infernal; truespeech", 
-    "strength": "20", 
-    "constitution": "25", 
-    "immune": "electricity, petrification", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "any (Heaven)", 
-    "source": "Bestiary", 
-    "charisma": "17", 
-    "fortitude": "+16", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "27, касание 13, врасплох 24 (+3 Лвк, +14 естественная); +2 (отражение) против зла",
+  "special_attacks": "трубный глас",
+  "intelligence": "16",
+  "melee": "+4 двуручный меч +23/+18/+13 (2d6+11/19-20)",
+  "cr": "14",
+  "xp": "38400",
+  "speed": "40 футов, полёт 90 футов (хорошая маневренность)",
+  "alignment": "ПД",
+  "size": "Средний",
+  "languages": "драконий, дьявольский, небесный; истинная речь",
+  "strength": "20",
+  "constitution": "25",
+  "immune": "окаменение, электричество",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "любая (Небеса)",
+  "source": "Bestiary",
+  "charisma": "17",
+  "fortitude": "+16",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 14):</b></p>\n<ul>\n    <li>Постоянные - магический круг против зла.</li>\n    <li>Неограниченно - вечный свет, высшая телепортация (только сам заклинатель и 50 фунтов предметов), определение мировоззрения (зло), помощь, сообщение.</li>\n</ul>"
+    },
+    {
+      "spells prepared": "<p class=\"indent\"><b>Подготовленные заклинания (УЗ 14):</b></p>\n<ul>\n    <li>7 - массовое исцеление тяжёлых ранений (2).</li>\n    <li>6 - изгнание (СЛ 21), излечение (2).</li>\n    <li>5 - возвращение к жизни, массовое исцеление лёгких ранений, планарный переход (СЛ 20), рассеивание зла (СЛ 20).</li>\n    <li>4 - божественная мощь, возвращение (СЛ 19), невосприимчивость к заклинаниям, нейтрализация яда (СЛ 19).</li>\n    <li>3 - волшебное одеяние, дневной свет, защита от стихии, исцеление тяжёлых ранений, сфера прозрения.</li>\n    <li>2 - бычья сила, исцеление серьёзных ранений (2), низшее восстановление (2), освящение, совиная мудрость.</li>\n    <li>1 - благословение, исцеление лёгких ранений (3), милость божества, убежище (СЛ 16), щит веры.</li>\n    <li>0 (неограниченно) - благо, обнаружение магии, очищение еды и питья, первая помощь.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Бой вслепую, Бойня, Молниеносная реакция, Сокрушительный удар, Убедительность, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +22",
+  "description": "Это стройное и грациозное существо с кожей цвета мрамора источает спокойствие, паря на распахнутых белоснежных крыльях.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Archon/Trumpet/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 14th)<p class=\"stat-block-2\">Constant-<i>magic circle against evil</i></p><p class=\"stat-block-2\">At will-<i>aid</i>, <i>continual flame</i>, <i>detect evil</i>, <i>greater teleport</i> (self plus 50 lbs. of objects only), <i>message</i></p>"
-        }, 
+          "body": "Trumpet archons can cast divine spells as 14th-level clerics. They do not gain access to domains or other cleric abilities.",
+          "source": "Bestiary",
+          "type": "section",
+          "name": "Spells"
+        },
         {
-            "spells prepared": "(CL 14th)<p class=\"stat-block-2\">7th-<i>mass cure serious wounds</i> (2)</p><p class=\"stat-block-2\">6th-<i>banishment</i> (DC 21), <i>heal</i> (2)</p><p class=\"stat-block-2\">5th-<i>dispel evil</i> (DC 20), <i>mass cure light wounds</i>, <i>plane shift</i> (DC 20), <i>raise dead</i></p><p class=\"stat-block-2\">4th-<i>dismissal</i> (DC 19), <i>divine power</i>, <i>neutralize poison</i> (DC 19), <i>spell immunity</i></p><p class=\"stat-block-2\">3rd-<i>cure serious wounds</i>, <i>daylight</i>, <i>invisibility purge</i>, <i>magic vestment</i>, <i>protection from energy</i></p><p class=\"stat-block-2\">2nd-<i>bull's strength</i>, <i>consecrate</i>, <i>cure moderate wounds</i> (2), <i>lesser restoration</i> (2), <i>owl's wisdom</i></p><p class=\"stat-block-2\">1st-<i>bless</i>, <i>cure light wounds</i> (3), <i>divine favor</i>, <i>sanctuary</i> (DC 16), <i>shield of faith</i></p><p class=\"stat-block-2\">0 (at will)-<i>detect magic</i>, <i>purify food and drink</i>, <i>stabilize</i>, <i>virtue</i></p>"
+          "body": "архоны-глашатаи могут творить сакральные заклинания как жрецы 14 уровня. Они не получают доступа к сферам или иным способностям жреца.",
+          "name": "Заклинания",
+          "url": "pfsrd://Bestiary/Monsters/Archon/Trumpet/Special Abilities/Trumpet",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Blind-Fight, Cleave, Combat Reflexes, Improved Initiative, Lightning Reflexes, Persuasive, Power Attack", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +22", 
-    "description": "Lithe and beautiful, with skin the color of marble, this being hovers upon powerful, white wings and radiates a sense of serenity.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Archon/Trumpet/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Trumpet archons can cast divine spells as 14th-level clerics. They do not gain access to domains or other cleric abilities.", 
-                    "source": "Bestiary", 
-                    "type": "section", 
-                    "name": "Spells"
-                }, 
-                {
-                    "body": "All creatures except archons within 100 feet of the trumpet's blast must succeed on a DC 19 Fortitude save or be paralyzed for 1d4 rounds. The save DC is Charisma-based. The archon can also command its trumpet to become a +4 greatsword as a free action. Out of the archon's hands, it is a chunk of useless metal.", 
-                    "name": "Trumpet", 
-                    "url": "pfsrd://Bestiary/Monsters/Archon/Trumpet/Special Abilities/Trumpet", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Messengers of good deities and mighty celestials, trumpet archons serve as the vanguard of divine armies and rally the legions of heaven to war. When lawful good deities have the need to communicate directly with a group of mortals, they often send trumpet archons to act as their intermediaries. Trumpet archons speak with clear, musical voices. Their otherworldly eyes are white and pupilless.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>All trumpet archons carry a gleaming magical trumpet or horn with which they create wondrous music, sound calls to other archons, paralyze enemies, or defend the virtuous. They typically adorn their trumpet with the standard of their liege. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "175 (14d10+98)", 
-    "wisdom": "20", 
-    "creature_type": "Outsider", 
-    "dr": "10/evil", 
-    "name": "Archon, Trumpet", 
-    "base_attack": "+14", 
-    "skills": "Diplomacy +24, Escape Artist +17, Fly +24, Handle Animal +20, Knowledge (religion) +20, Perception +22, Perform (wind instruments) +20, Sense Motive +24, Stealth +20", 
-    "reflex": "+9", 
-    "cmd": "32", 
-    "cmb": "+19", 
-    "will": "+14; +4 vs. poison, +2 resistance vs. evil", 
-    "url": "pfsrd://Bestiary/Monsters/Archon/Trumpet", 
-    "aura": "aura of menace (DC 22), magic circle against evil", 
-    "sr": "25", 
-    "organization": "solitary, pair, or squad (3-5)", 
-    "creature_subtype": "archon, extraplanar, good, lawful"
+      ]
+    },
+    {
+      "body": "<p>Архоны-глашатаи занимают роль посланников добрых божеств и могущественных небожителей, выступая в авангарде небесных армий и поднимая небесные легионы на очередную битву. Когда принципиальные добрые божества хотят напрямую обратиться к смертным, они используют архонов-глашатаев в качестве посредников. Голоса этих архонов чисты и музыкальны, а глаза абсолютно белые и не имеют зрачков.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>У каждого из глашатаев при себе имеется сверкающая труба или рог, обычно украшенный штандартом их повелителя. При помощи этого духового инструмента они не только исполняют чудесную музыку, но и подают сигналы другим архонам, парализуют врагов и защищают невинных.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "175 (14d10+98)",
+  "wisdom": "20",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/зло",
+  "name": "Архон-глашатай",
+  "base_attack": "+14",
+  "skills": "Внимание +22, Дипломатия +24, Дрессировка +20, Знание (религия) +20, Изворотливость +17, Исполнение (духовые инструменты) +20, Полёт +24, Проницательность +24, Скрытность +20",
+  "reflex": "+9",
+  "cmd": "32",
+  "cmb": "+19",
+  "will": "+14 (+4 против яда, +2 (сопротивляемость) против зла)",
+  "url": "pfsrd://Bestiary/Monsters/Archon/Trumpet",
+  "aura": "аура угрозы (СЛ 22), магический круг против зла",
+  "sr": "25",
+  "organization": "одиночка, пара или отряд (3-5)",
+  "creature_subtype": "архон, экстрапланарный, добрый, принципиальный"
 }

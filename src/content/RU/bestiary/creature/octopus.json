@@ -1,123 +1,123 @@
 {
-    "dexterity": "17", 
-    "ac": "15, touch 14, flat-footed 12 (+3 Dex, +1 natural, +1 size)", 
-    "intelligence": "2", 
-    "racial_modifiers": "+8 Stealth, +10 Escape Artist", 
-    "melee": "bite +5 (1d3+1 plus poison), tentacles +3 (grab)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "20 ft., swim 30 ft., jet 200 ft.", 
-    "alignment": "N", 
-    "size": "Small", 
-    "strength": "12", 
-    "constitution": "14", 
-    "treasure": "none", 
-    "init": "+3", 
-    "environment": "temperate or cold ocean", 
-    "source": "Bestiary", 
-    "charisma": "3", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "feats": "MultiattackB, Weapon Finesse", 
-    "senses": "low-light vision; Perception +1", 
-    "description": "Eight tentacles, each adorned with rows of countless suckers, unfurl from the barrel-shaped body of this large-eyed creature.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "14, касание 13, врасплох 11 (+3 Лвк, +1 естественная)",
+  "intelligence": "2",
+  "racial_modifiers": "+10 к Изворотливости, +8 к Скрытности",
+  "melee": "укус +5 (1d3+1 и яд), щупальце +3 (захват)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "20 футов, плавание 30 футов, реактивное движение 200 футов",
+  "alignment": "Н",
+  "size": "Небольшой",
+  "strength": "12",
+  "constitution": "14",
+  "treasure": "нет",
+  "init": "+3",
+  "environment": "океаны с умеренным или холодным климатом",
+  "source": "Bestiary",
+  "charisma": "3",
+  "fortitude": "+5",
+  "type": "creature",
+  "feats": "Мультиатака<sup>Д</sup>, Фехтование",
+  "senses": "сумеречное зрение; Внимание +1",
+  "description": "Из бочкообразного тела этого большеглазого существа растут восемь щупалец, каждое из которых покрыто множеством присосок.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "An octopus can emit a 10-foot-radius sphere of ink once per minute as a free action. The ink provides total concealment in water, and persists for 1 minute.", 
-                    "name": "Ink Cloud", 
-                    "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Special Abilities/Ink Cloud", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An octopus can jet backward once per round as a full-round action, at a speed of 200 feet. It must move in a straight line while jetting, and does not provoke attacks of opportunity when it does so.", 
-                    "name": "Jet", 
-                    "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Special Abilities/Jet", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Octopus Venom", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Special Abilities/Poison/Octopus Venom", 
-                            "contracted": "injury", 
-                            "effect": "1 Strength", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 13", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "в качестве действия полного хода осьминог может двигаться назад со скоростью 200 футов. Он должен двигаться исключительно по прямой, но при этом не провоцирует внеочередных атак.",
+          "name": "Реактивное движение (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Special Abilities/Ink Cloud",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>The octopus is a cunning animal capable of using complex tactics to get food.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
+          "body": "находясь под водой, осьминог может в качестве свободного действия раз в минуту выпустить сферическое облако чернил радиусом 10 футов. В облаке нельзя видеть. Оно сохраняет форму 1 минуту, после чего рассеивается.",
+          "name": "Чернильное облако (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Special Abilities/Jet",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "ac": "+1 natural", 
-            "name": "Octopus", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Octopus", 
-            "speed": "20 ft., swim 30 ft., jet 200 ft.", 
-            "subtype": "base", 
-            "attack": "bite (1d3), tentacles (grab)", 
-            "type": "animal_companion", 
-            "ability_scores": "Str 12, Dex 17, Con 14, Int 2, Wis 12, Cha 3", 
-            "sections": [
-                {
-                    "name": "4th-Level Advancement", 
-                    "source": "Bestiary", 
-                    "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Octopus/4th-Level Advancement", 
-                    "level": "4th", 
-                    "subtype": "advancement", 
-                    "attack": "bite (1d3 plus poison)", 
-                    "ability_scores": "Str +2, Con +2.", 
-                    "type": "animal_companion"
-                }
-            ], 
-            "special_qualities": "low-light vision, ink cloud.", 
-            "size": "Small"
+          "body": "укус - ранение; Испытание: Стойкости со СЛ 13; Частота: 1/раунд до 6 раундов; Действие: 1 урон Силе; Лечение: 1 испытание.",
+          "name": "Яд (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Octopus Venom",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Special Abilities/Poison/Octopus Venom",
+              "contracted": "ранение",
+              "effect": "1 Strength",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 13",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "13 (2d8+4)", 
-    "wisdom": "13", 
-    "defensive_abilities": "ink cloud", 
-    "creature_type": "Animal", 
-    "name": "Octopus", 
-    "base_attack": "+1", 
-    "skills": "Escape Artist +13, Stealth +20, Swim +9", 
-    "reflex": "+6", 
-    "cmd": "14 (can't be tripped)", 
-    "cmb": "+1 (+5 grapple)", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus", 
-    "organization": "solitary", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Осьминог - хитрое животное, способное совершать сложные действия для добычи пищи.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "ac": "+1 natural",
+      "name": "Octopus",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Octopus",
+      "speed": "20 ft., swim 30 ft., jet 200 ft.",
+      "subtype": "base",
+      "attack": "bite (1d3), tentacles (grab)",
+      "type": "animal_companion",
+      "ability_scores": "Str 12, Dex 17, Con 14, Int 2, Wis 12, Cha 3",
+      "sections": [
+        {
+          "name": "4th-Level Advancement",
+          "source": "Bestiary",
+          "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus/Octopus/4th-Level Advancement",
+          "level": "4th",
+          "subtype": "advancement",
+          "attack": "bite (1d3 plus poison)",
+          "ability_scores": "Str +2, Con +2.",
+          "type": "animal_companion"
+        }
+      ],
+      "special_qualities": "low-light vision, ink cloud.",
+      "size": "Small"
+    }
+  ],
+  "hp": "13 (2d8+4)",
+  "wisdom": "13",
+  "defensive_abilities": "чернильное облако",
+  "creature_type": "Животное",
+  "name": "Осьминог",
+  "base_attack": "+1",
+  "skills": "Изворотливость +13, Плавание +9, Скрытность +20",
+  "reflex": "+6",
+  "cmd": "14 (нельзя сбить с ног)",
+  "cmb": "+1 (+5 при захвате)",
+  "will": "+1",
+  "url": "pfsrd://Bestiary/Monsters/Octopus/Octopus",
+  "organization": "одиночка",
+  "creature_subtype": "подводный"
 }

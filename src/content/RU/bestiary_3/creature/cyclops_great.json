@@ -1,78 +1,78 @@
 {
-    "dexterity": "13", 
-    "ac": "26, touch 9, flat-footed 25 (+4 armor, +1 Dex, +13 natural, -2 size)", 
-    "special_attacks": "powerful charge (gore, 4d8+24), rock throwing (120 ft.)", 
-    "intelligence": "7", 
-    "melee": "mwk greatclub +24/+19/+14 (3d8+19), gore +18 (1d8+6) or gore +23 (1d8+13), 2 slams +23 (2d6+13)", 
-    "cr": "12", 
-    "xp": "19,200", 
-    "speed": "50 ft. (35ft. in armor)", 
-    "alignment": "CE", 
-    "size": "Huge", 
-    "languages": "Common, Cyclops, Giant", 
-    "strength": "36", 
-    "constitution": "25", 
-    "space": "15 ft.", 
-    "treasure": "standard (masterwork greatclub, hide armor, other treasure)", 
-    "init": "+1", 
-    "environment": "any temperate or tropical", 
-    "source": "Bestiary 3", 
-    "charisma": "8", 
-    "fortitude": "+12", 
-    "type": "creature", 
-    "feats": "Awesome Blow, Cleave, Critical Focus, Diehard, Endurance, Improved Bull Rush, Iron Will, Power Attack, Sickening Critical", 
-    "senses": "low-light vision; Perception +22", 
-    "description": "This misshapen but incredibly muscular humanoid has a single huge bloodshot eye set under a short, jagged horn on its brow. ", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "28, касание 11, врасплох 27 (+1 Лвк, +4 броня, +13 естественная)",
+  "special_attacks": "сокрушительная атака с разбега (рога, 4d8+24), камнемёт (120 футов)",
+  "intelligence": "7",
+  "melee": "искусно сделанная дубина +24/+19/+14 (3d8+19), рог +18 (1d8+6) или рог +23 (1d8+13), 2 крушащих удара +23 (2d6+13)",
+  "cr": "12",
+  "xp": "19200",
+  "speed": "50 футов (35 футов в доспехах)",
+  "alignment": "ХЗ",
+  "size": "Огромный (высокий)",
+  "languages": "всеобщий, циклопский, великаний",
+  "strength": "36",
+  "constitution": "25",
+  "space": "15 футов",
+  "treasure": "обычные (искусно сделанная дубина, сыромятный доспех, другие сокровища)",
+  "init": "+1",
+  "environment": "любая с умеренным или тропическим климатом",
+  "source": "Bestiary 3",
+  "charisma": "8",
+  "fortitude": "+12",
+  "type": "creature",
+  "feats": "Сметающий удар, Бойня, Критическая точность, Крепкий орешек, Двужильный, Таран+, Стальная воля, Сокрушительный удар, Критическая дезориентация",
+  "senses": "сумеречное зрение; Внимание +22",
+  "description": "У этого уродливого, но невероятно мускулистого гуманоида один огромный налитый кровью глаз расположен под коротким зазубренным рогом на лбу.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Cyclops/Great/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Cyclops/Great/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per day as a swift action, a great cyclops can gain a burst of savage of inspiration. When it does, it doubles the threat range of all weapons, natural attacks, and rock attacks it makes until the start of its next turn. Furthermore, once per day, when the great cyclops reaches 0 or fewer hit points and is conscious because of its Diehard feat, this ability recharges, allowing it to use the ability a second time that same day.", 
-                    "name": "Flash of Brutality", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Cyclops/Great/Special Abilities/Flash of Brutality", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Degenerate giants of cyclops-kind, the legendary great cyclopes embody the rage and dark doom of this race of uncanny seers. In their eyes blaze endless possibilities for bloodshed and terror, their myopic gazes seeming to witness the potential for infinite deaths and devastations hidden within each moment. Gigantic but dull-witted, these massive savages are usually loners, but occasionally either need or fate drives them to rampages from which few are safe. Such undeniable force brings with it a dread that, in many instances, grows to reverence, giving rise to strange cults that cloak these cyclopes with veils of menace and dark legends.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Denizens of remote and primeval parts of the world, great cyclopes typically dwell in lands where none might intrude upon them&mdash;deserted islands, high craggy mountains, and stoic hill countries often provide the great caves they favor as lairs. While most avoid well-traveled or populated lands, spending much of their time hunting megafauna and even monstrous prey in the wilds, some, driven by hunger or a desperation to wander, seek out the paths and settlements of humanoids, finding that their fragile buildings are easily shattered and that the mewling creatures make savory meals.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The average great cyclops stands approximately 30 feet tall and weighs upward of 4 tons, though individuals of significantly greater size are known.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "один раз в день в качестве быстрого действия великий циклоп может получить прилив дикого вдохновения. Когда это происходит, он удваивает диапазон критической угрозы всех видов оружия, естественных атак и атак камнями до начала своего следующего хода. Кроме того, один раз в день, когда великий циклоп достигает 0 или меньше ПЗ и находится в сознании из-за черты Крепкий орешек, эта способность перезаряжается, позволяя ему использовать её повторно в тот же день.",
+          "name": "Вспышка жестокости (Flash of Brutality) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Cyclops/Great/Special Abilities/Flash of Brutality",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "195 (17d8+119)", 
-    "reach": "15 ft.", 
-    "wisdom": "14", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "flash of brutality", 
-    "ranged": "rock +12 (2d6+19)", 
-    "name": "Cyclops, Great", 
-    "base_attack": "+12", 
-    "skills": "Perception +22", 
-    "reflex": "+6", 
-    "cmd": "38", 
-    "cmb": "+27", 
-    "will": "+14", 
-    "url": "pfsrd://Bestiary 3/Monsters/Cyclops/Great", 
-    "organization": "solitary, colony (2-5), or tribe (6-14)", 
-    "creature_subtype": "giant"
+      ]
+    },
+    {
+      "body": "<p>Выродившиеся великаны из рода циклопов, легендарные великие циклопы олицетворяют ярость и тёмную судьбу этого народа невероятных провидцев. В их глазах пылают бесконечные возможности для кровопролития и ужаса, их близорукие пристальные взгляды, кажется, свидетельствуют о потенциале бесконечных смертей и разрушений, скрытых в каждом мгновении. Гигантские, но тупые, эти массивные дикари, как правило, одиночки, но иногда нужда или судьба толкают их на буйство, от которого немногие спасаются. Такая неоспоримая сила приносит с собой страх, который во многих случаях перерастает в благоговение, порождая странные культы, окутывающие этих циклопов завесой угрозы и тёмных легенд.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Великие циклопы, населяющие отдалённые и первобытные части мира, обычно обитают в землях, где никто не может вторгнуться к ним - на пустынных островах, высоких скалистых горах и надёжных холмах, где часто можно найти большие пещеры, которые они предпочитают использовать в качестве логовищ. В то время как большинство избегает хоженых или населённых земель, тратя большую часть своего времени на охоту на мегафауну и даже чудовищную добычу в дикой природе, некоторые, движимые голодом или отчаянием, ищут пути и поселения гуманоидов, обнаруживая, что их хрупкие постройки легко разбиваются и что хныкающие существа являются вкусной едой.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Средний великий циклоп ростом около 30 футов и весит более 4 тонн, хотя известны особи значительно большего размера.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "195 (17d8+119)",
+  "reach": "15 футов",
+  "wisdom": "14",
+  "creature_type": "Гуманоид",
+  "special_qualities": "вспышка жестокости",
+  "ranged": "камень +12 (2d6+19)",
+  "name": "Великий циклоп",
+  "base_attack": "+12",
+  "skills": "Внимание +22",
+  "reflex": "+6",
+  "cmd": "38",
+  "cmb": "+27",
+  "will": "+14",
+  "url": "pfsrd://Bestiary 3/Monsters/Cyclops/Great",
+  "organization": "одиночка, колония (2-5) или племя (6-14)",
+  "creature_subtype": "великан"
 }

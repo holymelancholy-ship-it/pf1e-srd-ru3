@@ -1,97 +1,97 @@
 {
-    "dexterity": "24", 
-    "ac": "20, touch 19, flat-footed 12 (+7 Dex, +1 dodge, +1 natural, +1 size)", 
-    "special_attacks": "sneak attack +1d6", 
-    "intelligence": "15", 
-    "melee": "short sword +10 (1d4-1/19-20)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "120 ft.", 
-    "alignment": "CE", 
-    "size": "Small", 
-    "languages": "Aklo, Common, Sylvan", 
-    "strength": "8", 
-    "constitution": "13", 
-    "treasure": "NPC gear (blue whinnis poison [4 doses], Small short sword, other treasure)", 
-    "init": "+7", 
-    "environment": "temperate forests", 
-    "source": "Bestiary 2", 
-    "charisma": "14", 
-    "fortitude": "+2", 
-    "spells": [
+  "dexterity": "24",
+  "ac": "19, касание 18, врасплох 11 (+7 Лвк, +1 естественная, +1 уклонение)",
+  "special_attacks": "атака исподтишка +1d6",
+  "intelligence": "15",
+  "melee": "короткий меч +10 (1d4-1/19-20)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "120 футов",
+  "alignment": "ХЗ",
+  "size": "Небольшой",
+  "languages": "акло, всеобщий, сильван",
+  "strength": "8",
+  "constitution": "13",
+  "treasure": "снаряжение ПВ (синие уинни (4 порции), небольшой короткий меч, другие сокровища)",
+  "init": "+7",
+  "environment": "леса с умеренным климатом",
+  "source": "Bestiary 2",
+  "charisma": "14",
+  "fortitude": "+2",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 6; концентрация +8):</b></p>\n<ul>\n    <li>1/день - пляшущие огоньки, вспышка (СЛ 12), левитация, разбивающий звук (СЛ 14), чревовещание (СЛ 13).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Уворот, Подвижность, Удар на проходе, Фехтование",
+  "senses": "сумеречное зрение; Внимание +9",
+  "description": "Это существо напоминает невысокого худощавого эльфа в тусклой одежде и со злой ухмылкой. В мгновение ока существо исчезает из поля зрения.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Quickling/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th; concentration +8)1/day-dancing lights, flare (DC 12), levitate, shatter (DC 14), ventriloquism (DC 13)"
+          "body": "Квиклинг невидим, когда он неподвижен. Он теряет эту невидимость и остается видимым в течение 1 раунда в любом раунде, в котором он выполняет действие, отличное от свободного действия.",
+          "name": "Естественная невидимость (Natural Invisibility) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Quickling/Special Abilities/Natural Invisibility",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Квиклинг движется с невероятной скоростью. За исключением случаев, когда он остаётся неподвижным (в этот момент он невидим), форма квиклинга размывается и мерцает от этой скорости, обеспечивая плохую видимость (20% шанс промаха). Кроме того, эта способность даёт квиклингу уклонение и невероятное уклонение (как и одноименные способности плутов).",
+          "name": "Сверхъестественная скорость (Supernatural Speed) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Quickling/Special Abilities/Supernatural Speed",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Квиклинг, который попадает под эффект замедления, теряет свою сверхъестественную скорость и дезориентирован, пока эффект сохраняется. Это состояние сохраняется в течение 1 раунда после окончания эффекта замедления.",
+          "name": "Медленная восприимчивость (Slow Susceptibility) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Quickling/Special Abilities/Slow Susceptibility",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Mobility, Spring Attack, Weapon Finesse", 
-    "senses": "low-light vision; Perception +9", 
-    "description": "This creature resembles a short and slight elf wearing drab clothes and a wicked grin. In a blink, the thing darts from sight.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Quickling/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A quickling is invisible when motionless. It loses this invisibility and remains visible for 1 round in any round in which it takes an action other than a free action.", 
-                    "name": "Natural Invisibility", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Quickling/Special Abilities/Natural Invisibility", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A quickling moves with incredible speed. Save for when it remains motionless (at which point it is invisible), the quickling's shape blurs and shimmers with this speed, granting it concealment (20% miss chance). In addition, this ability grants the quickling evasion and uncanny dodge (as the rogue abilities of the same names).", 
-                    "name": "Supernatural Speed", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Quickling/Special Abilities/Supernatural Speed", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A quickling that succumbs to a slow effect loses its supernatural speed ability and is sickened as long as the effect persists. This sickened condition persists for 1 round after the slow effect ends.", 
-                    "name": "Slow Susceptibility", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Quickling/Special Abilities/Slow Susceptibility", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Few creatures can match the speed of a quickling. These malicious fey creatures delight in striking with blinding speed and accuracy, often killing their victims without ever fully revealing themselves; the victim simply spurts blood and falls over dead, with no witnesses to the quickling's deed. Though related to brownies and grigs, quicklings share none of their kin's generosity or merriment, choosing instead to live a life of cruelty and viciousness. Quicklings pride themselves on insults and brutality, and frequently stalk and harass their quarry until the victim gives up the chase. While quicklings are naturally invisible when motionless, they rarely contain themselves, and bob and twitch while standing and talking to other creatures. Quicklings hate every other race of creature, particularly elves, gnomes, and other kinds of fey. They barely tolerate their own kind, and rarely work together for longer than a few weeks.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Quicklings stand just over 2-1/2 feet tall and weigh 15 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "18 (4d6+4)", 
-    "weaknesses": "slow susceptibility", 
-    "wisdom": "15", 
-    "defensive_abilities": "evasion, natural invisibility, supernatural speed, uncanny dodge", 
-    "creature_type": "Fey", 
-    "special_qualities": "poison use", 
-    "dr": "5/cold iron", 
-    "name": "Quickling", 
-    "base_attack": "+2", 
-    "skills": "Acrobatics +14 (+50 jump), Bluff +9, Craft (any one) +9, Escape Artist +14, Perception +9, Spellcraft +6, Stealth +18, Survival +4, Use Magic Device +7", 
-    "reflex": "+11", 
-    "cmd": "18", 
-    "cmb": "+0", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary 2/Monsters/Quickling", 
-    "organization": "solitary, gang (2-5), or band (4-11 plus one advanced leader)"
+      ]
+    },
+    {
+      "body": "<p>Немногие существа могут сравниться по скорости с квиклингом. Эти злобные феи обожают наносить удары с ослепляющей скоростью и точностью, часто убивая свои жертвы, никогда полностью не раскрываясь себя; жертва просто брызгает кровью и падает замертво, не имея понятия, кто это сделал. Несмотря на то, что они связаны с домовыми и григами, квиклинги не разделяют щедрости или веселья своих сородичей, предпочитая вместо этого жить жизнью жестокости и порочности. Квиклинги гордятся оскорблениями и жестокостью, часто подкрадываются и преследуют свою жертву, пока та не бросается наутёк. В то время как квиклинги естественно невидимы когда неподвижны, они редко сдерживаются, подпрыгивая и дергаясь, пока стоят и разговаривают с другими существами. Квиклинги ненавидят все остальные народы существ, особенно эльфов, гномов и других фей. Они с трудом переносят себе подобных и редко работают вместе дольше нескольких недель.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Квиклинги ростом чуть более 2,5 футов и весят 15 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "18 (4d6+4)",
+  "weaknesses": "медленная восприимчивость",
+  "wisdom": "15",
+  "defensive_abilities": "уклонение, естественная невидимость, сверхъестественная скорость, невероятное уклонение",
+  "creature_type": "Фея",
+  "special_qualities": "специалист по ядам",
+  "dr": "5/холодное железо",
+  "name": "Квиклинг",
+  "base_attack": "+2",
+  "skills": "Акробатика +14 (+50 при прыжках), Блеф +9, Ремесло (любое одно) +9, Изворотливость +14, Внимание +9, Колдовство +6, Скрытность +18, Выживание +4, Использование магических устройств +7",
+  "reflex": "+11",
+  "cmd": "18",
+  "cmb": "+0",
+  "will": "+6",
+  "url": "pfsrd://Bestiary 2/Monsters/Quickling",
+  "organization": "одиночка, группа (2-5) или отряд (4-11 и один усиленный лидер)"
 }

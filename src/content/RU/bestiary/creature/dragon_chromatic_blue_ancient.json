@@ -1,56 +1,56 @@
 {
-    "dexterity": "8", 
-    "ac": "37, touch 5, flat-footed 37 (-1 Dex, +32 natural, -4 size)", 
-    "special_attacks": "breath weapon (120-ft. line, DC 29, 20d8 electricity), crush, desert thirst (DC 27), mirage, storm breath (DC 29, 20d8 electricity), tail sweep", 
-    "intelligence": "20", 
-    "melee": "bite +33 (4d6+18/19-20), 2 claws +32 (2d8+12), 2 wings +30 (2d6+6), tail slap +30 (2d8+18)", 
-    "cr": "18", 
-    "xp": "153,600", 
-    "speed": "40 ft., burrow 20 ft., fly 250 ft. (clumsy)", 
-    "alignment": "LE", 
-    "size": "Gargantuan", 
-    "strength": "35", 
-    "constitution": "25", 
-    "space": "20 ft.", 
-    "init": "+3", 
-    "languages": "Auran, Common, Draconic, Giant, Ignan, Infernal", 
-    "source": "Bestiary", 
-    "charisma": "20", 
-    "immune": "electricity, paralysis, sleep", 
-    "fortitude": "+21", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 24th)<p class=\"stat-block-2\">At will-<i>ghost sound</i> (DC 15), <i>hallucinatory terrain</i> (DC 19), <i>minor image</i> (DC 17), <i>veil, ventriloquism</i> (DC 16)</p>"
-        }, 
-        {
-            "spells known": "(CL 13th)<p class=\"stat-block-2\">6th (4/day)-<i>forceful hand, mislead</i></p><p class=\"stat-block-2\">5th (7/day)-<i>dream, persistent image, hold monster</i> (DC 20)</p><p class=\"stat-block-2\">4th (7/day)-<i>dimension door, enervation, fire shield, stoneskin</i></p><p class=\"stat-block-2\">3rd (7/day)-<i>dispel magic, displacement, haste</i>, <i>vampiric touch</i></p><p class=\"stat-block-2\">2nd (7/day)-<i>darkness, false life, invisibility, resist energy, shatter</i></p><p class=\"stat-block-2\">1st (7/day)-<i>alarm, mage armor, shield, true strike, unseen servant</i></p><p class=\"stat-block-2\">0 (at will)-<i>arcane mark, bleed</i> (DC 15), <i>detect magic, light, mage hand, mending, message, read magic, resistance</i></p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Casting, Dazzling Display, Deadly Stroke, Extend Spell, Hover, Improved Critical (bite), Improved Initiative, Multiattack, Quicken Spell, Silent Spell, Shatter Defenses, Weapon Focus (bite)", 
-    "senses": "dragon senses; Perception +32", 
-    "sections": [
-        {
-            "body": "<p>Blue dragons are consummate schemers and obsessively orderly. In combat, blue dragons prefer to surprise foes if possible, and are not above retreating if the odds turn against them. They prefer to lair near those that they control, sometimes even within the confines of a city.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "324 (24d12+168)", 
-    "reach": "15 ft. (20 ft. with bite)", 
-    "wisdom": "21", 
-    "creature_type": "Dragon", 
-    "special_qualities": "sound imitation", 
-    "dr": "15/magic", 
-    "name": "Dragon, Chromatic, Blue, Ancient", 
-    "base_attack": "+24", 
-    "skills": "Bluff +32, Fly +10, Intimidate +32, Knowledge (arcana) +32, Knowledge (history) +32, Knowledge (local) +32, Knowledge (geography) +32, Perception +32, Spellcraft +32, Stealth +14, Survival +32", 
-    "reflex": "+13", 
-    "cmd": "49 (53 vs. trip)", 
-    "cmb": "+40", 
-    "will": "+19", 
-    "url": "pfsrd://Bestiary/Monsters/Dragon/Chromatic/Blue/Ancient", 
-    "aura": "electricity (10 ft., 2d6 electricity), frightful presence (300 ft., DC 27)", 
-    "sr": "29", 
-    "creature_subtype": "earth"
+  "dexterity": "8",
+  "ac": "41, касание 9, врасплох 41 (-1 Лвк, +32 естественная)",
+  "special_attacks": "взмах хвостом, грозовое дыхание (СЛ 29, 20d8 урона электричеством), губительное дыхание (120-футовая линия, СЛ 29, 20d8 урона электричеством), мираж, пустынная жажда (СЛ 27), сокрушение",
+  "intelligence": "20",
+  "melee": "укус +33 (4d6+18/19-20), 2 удара когтями +32 (2d8+12), 2 удара крыльями +30 (2d6+6), удар хвостом +30 (2d8+18)",
+  "cr": "18",
+  "xp": "153600",
+  "speed": "40 футов, полёт 250 футов (скверная маневренность), рытьё 20 футов",
+  "alignment": "ПЗ",
+  "size": "Гигантский (длинный)",
+  "strength": "35",
+  "constitution": "25",
+  "space": "20 футов",
+  "init": "+3",
+  "languages": "ауран, великаний, всеобщий, драконий, дьявольский, игнан",
+  "source": "Bestiary",
+  "charisma": "20",
+  "immune": "паралич, сон, электричество",
+  "fortitude": "+21",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 24):</b></p>\n<ul>\n    <li>Неограниченно - вуаль, иллюзорная местность (СЛ 19), малый образ (СЛ 17), призрачный звук (СЛ 15), чревовещание (СЛ 16).</li>\n</ul>"
+    },
+    {
+      "spells known": "<p class=\"indent\"><b>Известные заклинания (УЗ 13):</b></p>\n<ul>\n    <li>6 (4/день) - могучая рука, обманка.</li>\n    <li>5 (7/день) - паралич (чудовище) (СЛ 20), сновидение, устойчивый образ.</li>\n    <li>4 (7/день) - дверь в пространстве, истощение, каменная кожа, огненный щит.</li>\n    <li>3 (7/день) - касание вампира, марево, рассеивание магии, ускорение.</li>\n    <li>2 (7/день) - ложная жизнь, невидимость, разбивающий звук, тьма, устойчивость к стихии.</li>\n    <li>1 (7/день) - верный удар, магический доспех, невидимый слуга, сигнал тревоги, щит.</li>\n    <li>0 (неограниченно) - кровотечение (СЛ 15), магическая рука, мистическая метка, обнаружение магии, починка, свет, сообщение, сопротивляемость, чтение магических текстов.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Безмолвное заклинание, Боевая магия, Быстрое заклинание, Демонстрация силы, Длительное заклинание, Мультиатака, Неожиданный выпад, Парение, Сокрушительный удар, Уверенное владение оружием (укус), Улучшенная инициатива, Улучшенный критический удар (укус)",
+  "senses": "драконье чутьё; Внимание +32",
+  "sections": [
+    {
+      "body": "<p>Синие драконы обожают замышлять недоброе и одержимы порядком во всём. В бою они предпочитают использовать элемент неожиданности и не стесняются отступать, если проигрывают. Синие драконы устраивают логова рядом с существами, которыми управляют, иногда прямо в пределах города.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "324 (24d12+168)",
+  "reach": "15 футов (20 футов для укуса)",
+  "wisdom": "21",
+  "creature_type": "Дракон",
+  "special_qualities": "звукоподражание",
+  "dr": "15/магия",
+  "name": "Древний синий дракон",
+  "base_attack": "+24",
+  "skills": "Блеф +32, Внимание +32, Выживание +32, Запугивание +32, Знание (география) +32, Знание (история) +32, Знание (краеведение) +32, Знание (магия) +32, Колдовство +32, Полёт +10, Скрытность +14",
+  "reflex": "+13",
+  "cmd": "49 (53 против сбивания с ног)",
+  "cmb": "+40",
+  "will": "+19",
+  "url": "pfsrd://Bestiary/Monsters/Dragon/Chromatic/Blue/Ancient",
+  "aura": "пугающее присутствие (300 футов, СЛ 27), электрическая аура (10 футов, 2d6 урона электричеством)",
+  "sr": "29",
+  "creature_subtype": "земляной"
 }

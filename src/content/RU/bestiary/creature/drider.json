@@ -1,113 +1,113 @@
 {
-    "dexterity": "15", 
-    "ac": "20, touch 12, flat-footed 17 (+2 Dex, +1 dodge, +8 natural, -1 size)", 
-    "special_attacks": "web (+7 ranged, DC 18, hp 9)", 
-    "intelligence": "15", 
-    "racial_modifiers": "+4 Stealth", 
-    "melee": "mwk heavy mace +9/+4 (1d8+3), bite +3 (1d4+1 plus poison)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "30 ft., climb 20 ft.", 
-    "alignment": "CE", 
-    "size": "Large", 
-    "languages": "Common, Elven, Undercommon", 
-    "strength": "15", 
-    "constitution": "18", 
-    "space": "10 ft.", 
-    "treasure": "double (masterwork heavy mace, masterwork composite longbow [+2 Str] with 20 arrows, additional treasure)", 
-    "init": "+2", 
-    "environment": "any underground", 
-    "source": "Bestiary", 
-    "charisma": "16", 
-    "immune": "sleep", 
-    "fortitude": "+7", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "21, касание 13, врасплох 18 (+2 Лвк, +8 естественная, +1 уклонение)",
+  "special_attacks": "паутина (дистанционная атака +7, СЛ 18, прочность 9)",
+  "intelligence": "15",
+  "racial_modifiers": "+4 к Скрытности",
+  "melee": "искусно сделанная тяжёлая булава +9/+4 (1d8+3), укус +3 (1d4+1 и яд)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "30 футов, лазание 20 футов",
+  "alignment": "ХЗ",
+  "size": "Крупный (длинный)",
+  "languages": "всеобщий, подземный, эльфийский",
+  "strength": "15",
+  "constitution": "18",
+  "space": "10 футов",
+  "treasure": "удвоенные (искусно сделанная тяжёлая булава, искусно сделанный композитный длинный лук (рейтинг силы +2) с 20 стрелами, другие сокровища)",
+  "init": "+2",
+  "environment": "любые подземелья (пещеры)",
+  "source": "Bestiary",
+  "charisma": "16",
+  "immune": "сон",
+  "fortitude": "+7",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 9):</p>\n<ul>\n    <li>постоянные — <i>обнаружение магии</i>, <i>определение мировоззрения (добро)</i>, <i>определение мировоззрения (принципиальность)</i>;</li>\n    <li>неограниченно — <i>пляшущие огоньки</i>, <i>тьма</i>, <i>фейское сияние</i>;</li>\n    <li>1/день — <i>внушение</i> (СЛ 16), <i>кромешная тьма</i>, <i>левитация</i>, <i>рассеивание магии</i>, <i>ясновидение/яснослышание</i>.</li>\n</ul>"
+    },
+    {
+      "spells known": "<p class=\"indent\"><b>Известные заклинания</b> (УЗ 6):</p>\n<ul>\n    <li>3 (4/день) — <i>удар молнии</i> (СЛ 16).</li>\n    <li>2 (6/день) — <i>невидимость</i>, <i>паутина</i> (СЛ 15).</li>\n    <li>1 (7/день) — <i>волшебная стрела</i>, <i>магический доспех</i>, <i>немой образ</i> (СЛ 14), <i>ослабляющий луч</i> (СЛ 14).</li>\n    <li>0 (неограниченно) — <i>кровотечение</i> (СЛ 13), <i>ледяной луч</i>, <i>магическая рука</i>, <i>призрачный звук</i>, <i>сопротивляемость</i>, <i>ступор</i> (СЛ 13), <i>чтение магических текстов</i>.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевая магия, Бой вслепую, Уверенное владение оружием (булава, укус), Уворот",
+  "senses": "ночное зрение 120 футов, <i>обнаружение магии</i>, <i>определение мировоззрения (добро)</i>, <i>определение мировоззрения (принципиальность)</i>; Внимание +15",
+  "description": "Шорох паучьих лап предвещает появление этого отвратительного чудовища: перед вами возникает кошмарная помесь дроу и паука.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Drider/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 9th)<p class=\"stat-block-2\">Constant-<i>detect good, detect law, detect magic</i></p><p class=\"stat-block-2\">At will-<i>dancing lights, darkness, faerie fire</i></p><p class=\"stat-block-2\">1/day-<i>clairaudience/clairvoyance, deeper darkness, dispel magic, levitate, suggestion</i> (DC 16)</p>"
-        }, 
+          "body": "драук творит заклинания как жрец, чародей или волшебник 6 уровня, но не получает никаких других классовых способностей.",
+          "name": "Заклинания",
+          "url": "pfsrd://Bestiary/Monsters/Drider/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Drider Venom",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Drider/Special Abilities/Poison/Drider Venom",
+              "contracted": "ранение",
+              "effect": "1d2 Strength",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 18",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "spells known": "(CL 6th)<p class=\"stat-block-2\">3rd (4/day)-<i>lightning bolt</i> (DC 16)</p><p class=\"stat-block-2\">2nd (6/day)-<i>invisibility, web</i> (DC 15)</p><p class=\"stat-block-2\">1st (7/day)-<i>mage armor, magic missile, ray of enfeeblement</i> (DC 14)<i>, silent image</i> (DC 14)</p><p class=\"stat-block-2\">0 (at will)-<i>bleed</i> (DC 13), <i>daze</i> (DC 13)<i>, ghost sound, mage hand, ray of frost, read magic, resistance</i></p>"
+          "body": "A drider casts spells as a 6th-level cleric, sorcerer, or wizard, but does not gain any other class abilities.",
+          "source": "Bestiary",
+          "type": "section",
+          "name": "Spells"
+        },
+        {
+          "body": "несмотря на то, что драук - крупное существо, его торс соответствует гуманоиду среднего размера. В результате они подбирают оружие, размер которого на одну категорию меньше, чем размер самого драука (большинство драуков используют оружие среднего размера).",
+          "name": "Уменьшенное оружие (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Drider/Special Abilities/Undersized Weapons",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Blind-Fight, Dodge, Combat Casting, Weapon Focus (bite, mace)", 
-    "senses": "darkvision 120 ft., detect good, detect law, detect magic; Perception +15", 
-    "description": "The dry rasping of spidery legs brings this hideous monstrosity into view&mdash;a nightmarish, centaurian fusion of drow and spider.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Drider/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "The save DC is Constitution-based. Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary/Monsters/Drider/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Drider Venom", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Drider/Special Abilities/Poison/Drider Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d2 Strength", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 18", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A drider casts spells as a 6th-level cleric, sorcerer, or wizard, but does not gain any other class abilities.", 
-                    "source": "Bestiary", 
-                    "type": "section", 
-                    "name": "Spells"
-                }, 
-                {
-                    "body": "Although a drider is Large, its upper torso is the same size as that of a Medium humanoid's upper torso. As a result, it wields weapons as if it were one size category smaller than its actual size (Medium for most driders).", 
-                    "name": "Undersized Weapons", 
-                    "url": "pfsrd://Bestiary/Monsters/Drider/Special Abilities/Undersized Weapons", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Created from the body of a drow, warped and mutated through special poisons and elixirs to take on the characteristics of a giant spider, the drider is a dangerous creature.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Driders are sexually dimorphic. A female drider's lower spider body is sleek and graceful, often similar to a black widow's body, while its upper drow torso retains its alluring curves and beautiful face (with the exception of sharp, poisonous fangs). A male drider's lower body is bulky like a tarantula, while its upper body is wiry and bears a hideous face more spider than drow, complete with fanged mandibles.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "76 (9d8+36)", 
-    "reach": "5 ft.", 
-    "wisdom": "16", 
-    "creature_type": "Aberration", 
-    "special_qualities": "undersized weapons", 
-    "ranged": "mwk composite longbow +8/+3 (1d8+2/&times;3)", 
-    "name": "Drider", 
-    "base_attack": "+6", 
-    "skills": "Climb +22, Intimidate +15, Knowledge (arcana) +14, Perception +15, Spellcraft +14, Stealth +14", 
-    "reflex": "+5", 
-    "cmd": "21 (33 vs. trip)", 
-    "cmb": "+9", 
-    "will": "+9", 
-    "url": "pfsrd://Bestiary/Monsters/Drider", 
-    "sr": "18", 
-    "organization": "solitary, pair, or group (3-8)"
+      ]
+    },
+    {
+      "body": "<p>Драук - опасное существо, созданное из тела дроу, изменённого и мутировавшего под воздействием особых зелий и эликсиров и ставшего похожим на гигантского паука.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Драуки двуполы. Нижняя часть драука женского пола стройная и подвижная, часто напоминая тело чёрной вдовы, а верхняя половина обладает всеми привлекательными изгибами женского тела и красивым лицом (на котором, впрочем, резко выделяются острые ядовитые клыки). Драук мужского пола нижней половиной похож на большого тарантула, верхняя половина тела худощава и жилиста, а ужасное лицо с клыкастыми жвалами больше смахивает на паучью морду.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "76 (9d8+36)",
+  "reach": "5 футов",
+  "wisdom": "16",
+  "creature_type": "Аберрация",
+  "special_qualities": "уменьшенное оружие",
+  "ranged": "искусно сделанный композитный длинный лук +8/+3 (1d8+2/×3)",
+  "name": "Драук",
+  "base_attack": "+6",
+  "skills": "Внимание +15, Запугивание +15, Знание (магия) +14, Колдовство +14, Лазание +22, Скрытность +14",
+  "reflex": "+5",
+  "cmd": "22 (34 против сбивания с ног)",
+  "cmb": "+9",
+  "will": "+9",
+  "url": "pfsrd://Bestiary/Monsters/Drider",
+  "sr": "18",
+  "organization": "одиночка, пара или группа (3-8)"
 }

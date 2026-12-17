@@ -1,75 +1,75 @@
 {
-    "dexterity": "19", 
-    "ac": "32, touch 13, flat-footed 28 (+4 Dex, +19 natural, -1 size; +4 deflection vs. evil)", 
-    "intelligence": "22", 
-    "resist": "electricity 10, fire 10", 
-    "melee": "+3 holy greatsword +27/+22/+17 (3d6+15/19-20) or slam +24 (2d8+12)", 
-    "cr": "16", 
-    "xp": "76,800", 
-    "speed": "30 ft., fly 90 ft. (good)", 
-    "alignment": "NG", 
-    "size": "Large", 
-    "languages": "Celestial, Draconic, Infernal; truespeech", 
-    "strength": "27", 
-    "constitution": "24", 
-    "space": "10 ft.", 
-    "treasure": "double (+3 holy greatsword)", 
-    "init": "+8", 
-    "environment": "any good-aligned plane", 
-    "source": "Bestiary", 
-    "charisma": "24", 
-    "immune": "acid, cold, petrification", 
-    "fortitude": "+19", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "33, касание 14, врасплох 29 (+4 Лвк, +19 естественная); +4 (отражение) против зла",
+  "intelligence": "22",
+  "resist": "огонь 10, электричество 10",
+  "melee": "+3 священный двуручный меч +27/+22/+17 (3d6+15/19-20) или крушащий удар +24 (2d8+12)",
+  "cr": "16",
+  "xp": "76800",
+  "speed": "30 футов, полёт 90 футов (хорошая маневренность)",
+  "alignment": "НД",
+  "size": "Крупный (высокий)",
+  "languages": "драконий, дьявольский, небесный; истинная речь",
+  "strength": "27",
+  "constitution": "24",
+  "space": "10 футов",
+  "treasure": "удвоенные (+3 священный двуручный меч)",
+  "init": "+8",
+  "environment": "любой добрый план",
+  "source": "Bestiary",
+  "charisma": "24",
+  "immune": "кислота, окаменение, холод",
+  "fortitude": "+19",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 16):</b></p>\n<ul>\n    <li>Постоянные - выявление лжи (СЛ 20), истинное зрение, обнаружение силков и ям, определение мировоззрения (зло).</li>\n    <li>Неограниченно - вечный свет, исцеление от болезней, невидимость (только на себя), низшее восстановление, разговор с мёртвым (СЛ 20), рассеивание магии, священный гнев (СЛ 21), снятие проклятия, умиротворение (СЛ 18).</li>\n    <li>3/день - возвращение к жизни, волна усталости, огненный столп (СЛ 22), слово силы: шок, стена лезвий (СЛ 21).</li>\n    <li>1/день - волна бессилия, высшее восстановление, землетрясение (СЛ 25), массовый приворот (чудовище) (СЛ 25).</li>\n</ul>"
+    },
+    {
+      "spells prepared": "<p class=\"indent\"><b>Подготовленные заклинания (УЗ 16):</b></p>\n<ul>\n    <li>8 - землетрясение (СЛ 25), огненная буря (СЛ 25).</li>\n    <li>7 - регенерация (2), святое слово (СЛ 24).</li>\n    <li>6 - высшее рассеивание магии, изгнание (СЛ 23), излечение, массовое исцеление серьёзных ранений (СЛ 23).</li>\n    <li>5 - планарный переход (СЛ 22), праведная мощь, разрушение чар, рассеивание зла (2, СЛ 22).</li>\n    <li>4 - возвращение (СЛ 21), защита от смерти, нейтрализация яда (СЛ 21), призыв чудовища IV.</li>\n    <li>3 - дневной свет, исцеление тяжёлых ранений (2), призыв чудовища III, стена ветра, сфера прозрения.</li>\n    <li>2 - исцеление серьёзных ранений (2), медвежья стойкость (2), настройка оружия (2), орлиное великолепие.</li>\n    <li>1 - благословение (2), исцеление лёгких ранений (4), щит веры.</li>\n    <li>0 (неограниченно) - благо, обнаружение магии, очищение еды и питья, первая помощь.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бой вслепую, Бойня, Внушительная стойкость, Живучесть, Молниеносная реакция, Разрушение+, Сокрушительный удар, Стальная воля, Улучшенная инициатива",
+  "senses": "истинное зрение, ночное зрение 60 футов, обнаружение силков и ям, определение мировоззрения (зло), сумеречное зрение; Внимание +27",
+  "description": "У этого высокого и мускулистого гуманоидного существа две пары крыльев с сияющим белым оперением, а его изумрудного цвета кожа начисто лишена волос.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Angel/Planetar/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 16th)<p class=\"stat-block-2\">Constant-<i>detect evil</i>, <i>detect snares and pits</i>, <i>discern lies</i> (DC 20), <i>true seeing</i></p><p class=\"stat-block-2\">At will-<i>continual flame</i>, <i>dispel magic</i>, <i>holy smite</i> (DC 21), <i>invisibility</i> (self only), <i>lesser restoration</i>, <i>remove curse</i>, <i>remove disease</i>, <i>remove fear</i> (DC 18), <i>speak with dead</i> (DC 20)</p><p class=\"stat-block-2\">3/day-<i>blade barrier</i> (DC 21), <i>flame strike</i> (DC 22), <i>power word stun</i>, <i>raise dead</i>, <i>waves of fatigue</i></p><p class=\"stat-block-2\">1/day-<i>earthquake</i> (DC 25), <i>greater restoration</i>, <i>mass charm monster</i> (DC 25), <i>waves of exhaustion</i></p>"
-        }, 
-        {
-            "spells prepared": "(CL 16th)<p class=\"stat-block-2\">8th-<i>earthquake</i> (DC 25), <i>fire storm</i> (DC 25)</p><p class=\"stat-block-2\">7th-<i>holy word</i> (DC 24), <i>regenerate</i> (2)</p><p class=\"stat-block-2\">6th-<i>banishment</i> (DC 23), <i>greater dispel magic</i>, <i>heal</i>, <i>mass cure moderate wounds</i> (DC 23)</p><p class=\"stat-block-2\">5th-<i>break enchantment</i>, <i>dispel evil</i> (2, DC 22), <i>plane shift</i> (DC 22), <i>righteous might</i></p><p class=\"stat-block-2\">4th-<i>death ward</i>, <i>dismissal</i> (DC 21), <i>neutralize poison</i> (DC 21), <i>summon monster IV</i></p><p class=\"stat-block-2\">3rd-<i>cure serious wounds</i> (2), <i>daylight</i>, <i>invisibility purge</i>, <i>summon monster III</i>, <i>wind wall</i></p><p class=\"stat-block-2\">2nd-<i>align weapon (2)</i>, <i>bear's endurance (2)</i>, <i>cure moderate wounds</i> (2), <i>eagle's splendor</i></p><p class=\"stat-block-2\">1st-<i>bless</i> (2), <i>cure light wounds</i> (4), <i>shield of faith</i></p><p class=\"stat-block-2\">0 (at will)-<i>detect magic</i>, <i>purify food and drink</i>, <i>stabilize</i>, <i>virtue</i></p>"
+          "body": "Planetars cast divine spells as 16th-level clerics. They do not gain access to domains or other cleric abilities.",
+          "source": "Bestiary",
+          "type": "section",
+          "name": "Spells"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Blind-Fight, Cleave, Great Fortitude, Improved Initiative, Improved Sunder, Iron Will, Lightning Reflexes, Power Attack, Toughness", 
-    "senses": "darkvision 60 ft., detect evil, detect snares and pits, low-light vision, true seeing; Perception +27", 
-    "description": "Muscular, bald, and tall, this humanoid creature has emerald skin and two pairs of shining, white-feathered wings.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Angel/Planetar/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Planetars cast divine spells as 16th-level clerics. They do not gain access to domains or other cleric abilities.", 
-                    "source": "Bestiary", 
-                    "type": "section", 
-                    "name": "Spells"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Planetars are the generals of celestial armies. A typical planetar stands 9 feet tall and weighs 500 pounds. They focus on combat and the destruction of evil; though they understand diplomacy, a planetar would rather lead the charge against an army of fiends than negotiate peace.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "229 (17d10+136); regeneration 10 (evil weapons and effects)", 
-    "reach": "10 ft.", 
-    "wisdom": "25", 
-    "creature_type": "Outsider", 
-    "special_qualities": "change shape (alter self)", 
-    "dr": "10/evil", 
-    "name": "Angel, Planetar", 
-    "base_attack": "+17", 
-    "skills": "Acrobatics +24, Craft (any one) +26, Diplomacy +27, Fly +26, Heal +24, Intimidate +27, Knowledge (history) +23, Knowledge (planes) +26, Knowledge (religion) +26, Perception +27, Sense Motive +27, Stealth +20", 
-    "reflex": "+11", 
-    "cmd": "40", 
-    "cmb": "+26", 
-    "will": "+19; +4 vs. poison, +4 resistance vs. evil", 
-    "url": "pfsrd://Bestiary/Monsters/Angel/Planetar", 
-    "aura": "protective aura", 
-    "sr": "27", 
-    "organization": "solitary or pair", 
-    "creature_subtype": "angel, extraplanar, good"
+      ]
+    },
+    {
+      "body": "<p>Планетары - генералы небесных армий. Рост обычного планетара составляет 9 футов, а вес - 500 фунтов. Хоть планетары и понимают значение дипломатии, они в основном сосредоточены на битвах и искоренении зла, поэтому планетар скорее предпочтёт возглавить атаку на армию бестий, нежели сесть за стол переговоров.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "229 (17d10+136); регенерация 10 (злое оружие и эффекты)",
+  "reach": "10 футов",
+  "wisdom": "25",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "смена формы (иной облик)",
+  "dr": "10/зло",
+  "name": "Планетар",
+  "base_attack": "+17",
+  "skills": "Акробатика +24, Внимание +27, Дипломатия +27, Запугивание +27, Знание (история) +23, Знание (планы) +26, Знание (религия) +26, Лечение +24, Полёт +26, Проницательность +27, Ремесло (одно любое) +26, Скрытность +20",
+  "reflex": "+11",
+  "cmd": "40",
+  "cmb": "+26",
+  "will": "+19 (+4 против яда, +4 (сопротивляемость) против зла)",
+  "url": "pfsrd://Bestiary/Monsters/Angel/Planetar",
+  "aura": "защитная аура",
+  "sr": "27",
+  "organization": "одиночка или пара",
+  "creature_subtype": "ангел, экстрапланарный, добрый"
 }

@@ -1,86 +1,86 @@
 {
-    "dexterity": "18", 
-    "ac": "23, touch 15, flat-footed 19 (+4 Dex, +8 natural, +1 size)", 
-    "special_attacks": "rake (4 claws +18, 1d4+5)", 
-    "intelligence": "2", 
-    "resist": "fire 10", 
-    "melee": "bite +18 (1d6+5 plus grab), 4 claws +18 (1d4+5 plus grab)", 
-    "cr": "9", 
-    "xp": "6,400", 
-    "speed": "30 ft., burrow 10 ft.", 
-    "alignment": "N", 
-    "size": "Small", 
-    "strength": "21", 
-    "constitution": "18", 
-    "immune": "poison", 
-    "treasure": "standard", 
-    "init": "+8", 
-    "environment": "temperate plains, hills, or forests", 
-    "source": "Bestiary 2", 
-    "charisma": "11", 
-    "fortitude": "+14", 
-    "type": "creature", 
-    "feats": "Bleeding Critical, Critical Focus, Great Fortitude, Improved Initiative, Iron Will, Skill Focus (Perception)", 
-    "senses": "darkvision 60 ft., low-light vision, scent; Perception +13", 
-    "description": "Powerful muscles ripple beneath the golden fur of this small yet fearsome eight-legged beast.", 
-    "sections": [
+  "dexterity": "18",
+  "ac": "22, касание 14, врасплох 18 (+4 Лвк, +8 естественная)",
+  "special_attacks": "полосование (4 удара когтями +18, 1d4+5)",
+  "intelligence": "2",
+  "resist": "огонь 10",
+  "melee": "укус +18 (1d6+5 плюс захват), 4 когтя +18 (1d4+5 плюс захват)",
+  "cr": "9",
+  "xp": "6400",
+  "speed": "30 футов, бурение 10 футов",
+  "alignment": "Н",
+  "size": "Небольшой",
+  "strength": "21",
+  "constitution": "18",
+  "immune": "яд",
+  "treasure": "обычные",
+  "init": "+8",
+  "environment": "умеренные равнины, холмы, или леса",
+  "source": "Bestiary 2",
+  "charisma": "11",
+  "fortitude": "+14",
+  "type": "creature",
+  "feats": "Критическое Кровотечение, Критическая Точность, Внушительная Стойкость, Улучшенная Инициатива, Стальная Воля, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение, нюх; Внимание +13",
+  "description": "Мощные мускулы дрожат под золотым мехом этого маленького, но грозного восьминогого зверя.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Aurumvorax/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Aurumvorax/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "An aurumvorax can grab a foe of up to one size category larger than itself (Medium size for most aurumvoraxes). It gains a +8 racial bonus on grapple attempts rather than the normal +4 racial bonus afforded by the grab ability.", 
-                    "name": "Grab", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Aurumvorax/Special Abilities/Grab", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Aurumvoraxes are very aggressive creatures, and lead solitary lives except when they mate. Adults typically claim the hunting area within a mile of their warrens, ruthlessly driving away other predators. In addition to fresh meat, aurumvoraxes are fond of gnawing on metals (particularly gold and copper), though whether they do this to sharpen their teeth or because of some nutritional need is unknown. Aurumvorax warrens can stretch for thousands of feet, often winding deep into the earth. The avaricious appetite of aurumvoraxes has earned them the appellation &quot;golden gorger&quot; among dwarves, who have lost more than a few miners to the dangerous beasts.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>In battle, an aurumvorax latches onto its victim with its jaws and gouges savage wounds with its claws. It rarely looses its grip before it or its foe is dead. It typically attacks the nearest living creature regardless of size, and ignores any wounds it suffers at the hands of others until its prey is dead.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical aurumvorax is only 3 feet long but weighs more than 200 pounds, for it is densely packed with muscle and thick, sturdy bones. Its fur is golden, while its claws are black and sharp. Its weight relative to its body size makes it a poor swimmer, and most dislike crossing water, though they can trundle along the bottom of still or slow water if necessary. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Adult aurumvoraxes are impossible to train, but their offspring are valued for training as guard beasts. A healthy aurumvorax kit can be sold for 5,000 gp or more to a discerning buyer. Female aurumvoraxes rarely give birth to more than one offspring at a time, and are ferociously protective of their young. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>An aurumvorax drags its prey back to its lair to consume at its leisure, and its bone-midden often contains valuable belongings from past kills. Uneaten precious metals, discarded gems, and well-chewed metal items can also be found in its warrens. Despite its metallic coloration, an aurumvorax is not vulnerable to attacks that target metal, such as <i>heat metal</i> or the touch of a rust monster&mdash;in fact, aurumvoraxes easily kill and eat rust monsters, and some dwarf clans use aurumvorax pets to protect their storehouses against them.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "златояд может взять в захват существо на одну категорию больше себя (среднего размера для большинства златоядов). Он получает бонус народа +8 к попыткам захвата (а не +4, как обычно).",
+          "name": "Захват (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Aurumvorax/Special Abilities/Grab",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "114 (12d10+48)", 
-    "wisdom": "13", 
-    "defensive_abilities": "ferocity", 
-    "creature_type": "Magical Beast", 
-    "dr": "10/piercing or slashing", 
-    "name": "Aurumvorax", 
-    "base_attack": "+12", 
-    "skills": "Perception +13, Stealth +17", 
-    "reflex": "+12", 
-    "cmd": "30 (42 vs. trip)", 
-    "cmb": "+16 (+24 grapple)", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 2/Monsters/Aurumvorax", 
-    "organization": "solitary or pair"
+      ]
+    },
+    {
+      "body": "<p>Златояды - очень агрессивные существа, и ведут одиночный образ жизни, кроме случаев, когда они спариваются. Взрослые обычно претендуют на охотничьи угодья в пределах мили от своих щенков, безжалостно отгоняя других хищников. В дополнение к свежему мясу, златояды любят грызть металлы (особенно золото и медь), хотя неизвестно, делают ли они это, чтобы обострить зубы или из-за какой-то пищевой потребности. Тунели златоядов могут простираться на тысячи футов, часто врезаясь глубоко в землю. Их аппетит принес им наименование «пожиратель золота» среди дварфов, которые потеряли много шахтеров после встреч с этим опасным животным.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>В битве златояды захватывает свою жертву своими челюстями и наносят дикие раны своими когтями. Он редко отпускает жертву до тех пор, пока он или его противник живы. Обычно он атакует ближайшее живое существо независимо от его размера и игнорирует любые раны, которые он получает от рук других, пока его жертва не мертва.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Типичный златояд имеет длину всего 3 фута, но весит более 200 фунтов, поскольку он плотно заполнен мышцами и толстыми, крепкими костями. Его мех золотистый, а когти черные и острые. Его вес по отношению к размеру тела делает его плохим пловцом, и он больше всего не любит пересекать воду, хотя при необходимости они могут идти по дну тихой или медленной воды.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Взрослых златоядов невозможно обучить, но их потомство ценится за обучение как охранные звери. Здоровый щенок златояда может быть продан за 5000 и более золотых требовательному покупателю. Златояды женского пола редко рождают больше чем одного детеныша одновременно, и яростно защищают его. Златояд тащит свою добычу обратно в свое логово, чтобы съесть в перерыве, а его костяная подстилка часто содержит ценные вещи от прошлых убийств.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Переваренные драгоценные металлы, выброшенные драгоценные камни и хорошо пережеванные металлические предметы также могут быть найдены в его помете. Несмотря на металлическую окраску, златояд неуязвим к атакам, нацеленным на металл, таким как раскаленный металл или прикосновение ржавильщика - фактически, златояды легко убивают и едят ржавильщиков, а некоторые кланы используют златоядов как домашних животных для защиты своих хранилищ от них.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "114 (12d10+48)",
+  "wisdom": "13",
+  "defensive_abilities": "свирепость",
+  "creature_type": "Волшебный зверь",
+  "dr": "10/колющее или рубящее",
+  "name": "Златояд",
+  "base_attack": "+12",
+  "skills": "Внимание +13, Скрытность +17",
+  "reflex": "+12",
+  "cmd": "30 (42 от сбивания с ног)",
+  "cmb": "+16 (+24 при захвате)",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 2/Monsters/Aurumvorax",
+  "organization": "одиночка или пара"
 }

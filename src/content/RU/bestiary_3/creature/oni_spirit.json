@@ -1,109 +1,109 @@
 {
-    "dexterity": "19", 
-    "ac": "17, touch 16, flat-footed 13 (+4 Dex, +1 natural, +2 size)", 
-    "special_attacks": "poison", 
-    "intelligence": "13", 
-    "melee": "bite +9 (1d4-2), gore +9 (1d4-2 plus poison)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "10 ft., fly 30 ft. (good)", 
-    "alignment": "LE", 
-    "size": "Tiny", 
-    "languages": "Common", 
-    "strength": "6", 
-    "constitution": "12", 
-    "treasure": "standard", 
-    "init": "+8", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "15", 
-    "fortitude": "+2", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "15, касание 14, врасплох 11 (+4 Лвк, +1 естественная)",
+  "special_attacks": "яд",
+  "intelligence": "13",
+  "melee": "укус +9 (1d4-2), рога +9 (1d4-2 и яд)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "10 футов, полёт 30 футов (хорошая манёвренность)",
+  "alignment": "ПЗ",
+  "size": "Маленький",
+  "languages": "всеобщий",
+  "strength": "6",
+  "constitution": "12",
+  "treasure": "обычные",
+  "init": "+8",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "15",
+  "fortitude": "+2",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 6; концентрация +8):</p>\n<ul>\n<li>Постоянные — <i>обнаружение магии</i>.</li>\n<li>Неограниченно — <i>магическая рука</i>, <i>невидимость</i> (только на себя).</li>\n<li>1/день — <i>приказ</i> (СЛ 13), <i>сон</i> (СЛ 13).</li>\n<li>1/неделя — <i>божественное откровение</i> (УЗ 12, 6 вопросов).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Улучшенная инициатива, Фехтование",
+  "senses": "ночное зрение 60 футов, <i>обнаружение магии</i>; Внимание +7",
+  "description": "На этой зловещей анимированной маске изображена морда рогатой бестии с выпученными глазами и ухмылкой, полной клыков.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Oni/Spirit/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th; concentration +8)<p class=\"stat-block-2\">Constant-<i>detect magic</i></p><p class=\"stat-block-2\">At will-<i>invisibility</i> (self only), <i>mage hand</i></p><p class=\"stat-block-2\">1/day-<i>command</i> (DC 13), <i>sleep</i> (DC 13)</p><p class=\"stat-block-2\">1/week-<i>commune</i> (CL 12th, 6 questions)</p>"
+          "body": "дух о́ни может быть добровольно надет как маска небольшим или средним существом. Нося его таким образом, владелец может видеть глазами о́ни и говорить его ртом, хотя владелец сохраняет свои чувства и голос. Дух о́ни остаётся отдельным существом и должен отделиться от лица своего хозяина (в качестве сопутствующего действия), если хочет предпринять какое-либо собственное действие (включая атаку или использование псевдозаклинания). Пока дух о́ни носят как маску, он дает +2 (интуитивный) к проверкам Внимания своего хозяина.",
+          "name": "Симбиоз с маской (Mask Symbiosis) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Oni/Spirit/Special Abilities/Mask Symbiosis",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "Рога — ранение; <i>испытание</i> Стойкости со СЛ 12; <i>частота</i> 1/раунд на 6 раундов; <i>действие</i> 1d2 урона Харизмы; <i>лечение</i> 2 испытания подряд.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Oni/Spirit/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Spirit Oni Venom",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Oni/Spirit/Special Abilities/Poison/Spirit Oni Venom",
+              "contracted": "ранение",
+              "effect": "1d2 Charisma",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 12",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Improved Initiative, Weapon Finesse", 
-    "senses": "darkvision 60 ft., detect magic; Perception +7", 
-    "description": "This evil-looking animated mask shows the face of a horned fiend, its eyes popping and its leering smile full of fangs.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Oni/Spirit/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A spirit oni can be worn as a mask by a willing Small or Medium creature. While worn in this way, the wearer can see through the oni's eyes and speak through its mouth, although the wearer retains its own senses and voice. The spirit oni remains a separate creature, and must detach from its host's face (as a move action) if it wishes to take any action of its own (including attacking or using a spell-like ability). While a spirit oni is worn as a mask, it grants a +2 insight bonus on its host's Perception checks.", 
-                    "name": "Mask Symbiosis", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Oni/Spirit/Special Abilities/Mask Symbiosis", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Gore:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Oni/Spirit/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Spirit Oni Venom", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Oni/Spirit/Special Abilities/Poison/Spirit Oni Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d2 Charisma", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 12", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Most oni that emerge on the Material Plane do so into a new body of humanoid flesh, yet this is not the case for all oni. Periodically, when an evil spellcaster wishes to engage the servitude of an oni as a familiar, the result is something relatively unusual&mdash;an oni made flesh directly from its spiritual form rather than one who takes the features of a humanoid as its own.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Any lawful evil 7th-level spellcaster who takes the Improved Familiar feat can gain a spirit oni as a familiar. The ritual to gain such a familiar requires the spellcaster to craft a particularly fiendish and fierce-looking oni mask&mdash;this does not require a Craft check or any additional expenditure of gold, and is assumed to be part of the overall ritual for securing the familiar. When the ritual is complete a raw oni spirit is lured into the mask, which immediately transforms it into the animate, living creature presented here.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>While the ritual binds the oni to its new master, it also robs the oni of its immediate chance to achieve a human form. As a result, spirit oni are foul-tempered and cantankerous creatures, even to their masters. They must be regularly reprimanded and disciplined, lest their jealousy and bitterness get the better of them. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>When a spirit oni's master dies, the spirit oni gains free will and the ability to make its own choices&mdash;but the spirit oni's innate cowardice and dishonor usually prevents it from taking its own life in hopes of returning to true spirit form and then returning as a proper oni. Rather than extinguishing themselves, such masterless spirit oni seek out more powerful oni and offer their services to their superiors, in hopes that they might someday be granted a promotion from their lowly state to something more befitting their egos and desires.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "19 (3d10+3); fast healing 2", 
-    "wisdom": "12", 
-    "creature_type": "Outsider", 
-    "special_qualities": "mask symbiosis", 
-    "name": "Oni, Spirit", 
-    "base_attack": "+3", 
-    "skills": "Acrobatics +7, Bluff +8, Fly +16, Knowledge (arcana) +7, Perception +7, Sense Motive +7, Spellcraft +4, Stealth +17", 
-    "reflex": "+7", 
-    "cmd": "13 (can't be tripped)", 
-    "cmb": "+5", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 3/Monsters/Oni/Spirit", 
-    "organization": "solitary, pair, or rack (3-12)", 
-    "creature_subtype": "native, oni"
+      ]
+    },
+    {
+      "body": "<p>Большинство о́ни, которые появляются на Материальном плане, обретают новое тело из гуманоидной плоти, но это не относится ко всем о́ни. Периодически, когда злой заклинатель желает нанять о́ни в качестве фамильяра, результатом является нечто относительно необычное — о́ни обретает плоть непосредственно из своей духовной формы, а не принимая черты гуманоида.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Любой принципиальный злой заклинатель 7 уровня с чертой Улучшенный фамильяр может получить дух о́ни в качестве фамильяра. Ритуал для получения такого фамильяра требует, чтобы заклинатель создал особенно похожую на бестию и свирепо выглядящую маску о́ни — это не требует проверки Ремесла или каких-либо дополнительных затрат золота и считается частью общего ритуала для получения фамильяра. Когда ритуал завершён, в маску заманивается первозданный дух о́ни, который сразу же превращает её в одушевлённое, живое существо, представленное здесь.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя ритуал привязывает о́ни к его новому хозяину, он также лишает о́ни немедленного шанса обрести человеческую форму. В результате духи о́ни — злые и сварливые существа даже по отношению к своим хозяевам. Их нужно регулярно ругать и наказывать, чтобы их зависть и озлобленность не взяли над ними верх.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Когда хозяин духа о́ни умирает, тот обретает свободу воли и способность делать свой собственный выбор, но врожденная трусость и бесчестье обычно не позволяют ему покончить с собой в надежде вернуться в истинную форму духа, а затем вернуться как правильный о́ни. Вместо того, чтобы уничтожить себя, такие бесхозные духи о́ни ищут более могущественных о́ни и предлагают свои услуги вышестоящим в надежде, что когда-нибудь им будет даровано повышение от их низкого положения до чего-то более подходящего их эго и желаниям.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "19 (3d10+3); быстрое исцеление 2",
+  "wisdom": "12",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "симбиоз с маской",
+  "name": "Дух они",
+  "base_attack": "+3",
+  "skills": "Акробатика +7, Блеф +8, Внимание +7, Знание (магия) +7, Колдовство +4, Полёт +16, Проницательность +7, Скрытность +17",
+  "reflex": "+7",
+  "cmd": "13 (нельзя сбить с ног)",
+  "cmb": "+5",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 3/Monsters/Oni/Spirit",
+  "organization": "Одиночка, пара или мучение (3-12)",
+  "creature_subtype": "местный, oni"
 }

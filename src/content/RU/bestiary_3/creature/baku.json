@@ -1,102 +1,102 @@
 {
-    "dexterity": "21", 
-    "ac": "15, touch 15, flat-footed 10 (+5 Dex)", 
-    "special_attacks": "mental drain", 
-    "intelligence": "15", 
-    "melee": "2 claws +15 (1d4+2), gore +15 (1d6+2)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "30 ft., fly 60 ft. (perfect)", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "languages": "Aklo, Celestial, Common", 
-    "strength": "14", 
-    "constitution": "18", 
-    "immune": "mind-affecting effects, sleep", 
-    "treasure": "standard", 
-    "init": "+9", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "25", 
-    "fortitude": "+11", 
-    "spells": [
+  "dexterity": "21",
+  "ac": "15, касание 15, врасплох 10 (+5 Лвк)",
+  "special_attacks": "потеря разума",
+  "intelligence": "15",
+  "melee": "2 удара когтями +15 (1d4+2), бивни +15 (1d6+2)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "30 футов, полёт 60 футов (безупречная маневренность)",
+  "alignment": "Н",
+  "size": "Средний",
+  "languages": "акло, всеобщий, небесный",
+  "strength": "14",
+  "constitution": "18",
+  "immune": "воздействующие на разум эффекты, сон",
+  "treasure": "обычные",
+  "init": "+9",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "25",
+  "fortitude": "+11",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 10; концентрация +17):</p>\n<ul>\n<li>Неограниченно — <i>колыбельная</i>, <i>невидимость</i>, <i>сон</i> (СЛ 18).</li>\n<li>3/день — <i>глубокий сон</i> (СЛ 20), <i>сновидение</i>.</li>\n<li>1/день — <i>манипуляция памятью</i> (СЛ 21), <i>эфирная прогулка</i>.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Атака в полете, Бдительность, Стальная воля, Улучшенная инициатива, Фехтование",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +16",
+  "description": "У этого парящего существа длинный коричневый мех. На морде у него пара длинных клыков и любопытный удлинённый хобот вместо рыло.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Baku/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 10th; concentration +17)<p class=\"stat-block-2\">At will-<i>invisibility</i>, <i>lullaby</i>, <i>sleep</i> (DC 18)</p><p class=\"stat-block-2\">3/day-<i>deep slumber</i> (DC 20), <i>dream</i></p><p class=\"stat-block-2\">1/day-<i>ethereal jaunt</i>, <i>modify memory</i> (DC 21)</p>"
+          "body": "когти баку считаюся эквивалентом холодного железа и магического оружия, если речь идёт о преодолении СУ.",
+          "name": "Когти сновидений (Dream Claws) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Baku/Special Abilities/Dream Claws",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "баку может питаться снами любого спящего существа в радиусе 100 футов. Кроме того, баку может питаться снами существа, с которым связался с помощью псевдозаклинания <i>сновидение</i>. Существо может сопротивляться этому эффекту, пройдя испытание Воли со СЛ 22. Когда баку питается таким образом, он может выбрать только ночные кошмары или все сны. Если он уничтожает только кошмары, то целевое существо становится невосприимчивым к эффектам заклинания кошмар, способности ночной карги вторжение в сон и другим подобным атакам на этот период сна. Если баку вместо этого питается всеми снами существа, то при пробуждении оно утомлено и не получает никаких преимуществ, которые могло бы получить во сне, таких как естественное исцеление или восстановление заклинаний после отдыха. Это эффект сна, влияющий на разум. СЛ испытания основана на Харизме.",
+          "name": "Поедающий сны (Dream Eating) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Baku/Special Abilities/Dream Eating",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "когда баку атакует когтями, он может выбрать в качестве быстрого действия нанести при попадании 1d4 урона Интеллекту. Испытание Воли со СЛ 22 позволяет предотвратить урон характеристике в случае успеха. СЛ испытания основана Харизме.",
+          "name": "Потеря разума (Mental Drain) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Baku/Special Abilities/Mental Drain",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Flyby Attack, Improved Initiative, Iron Will, Weapon Finesse", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +16", 
-    "description": "This floating creature has long brown fur. Its face features a pair of long tusks and a curious elongated trunk for a snout.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Baku/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A baku's claws are treated as cold iron and magic for purposes of overcoming damage reduction.", 
-                    "name": "Dream Claws", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Baku/Special Abilities/Dream Claws", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A baku can feed upon the dreams of any single sleeping creature within 100 feet. Alternatively, the baku can feed upon the dreams of a creature that it manages to contact with its dream spell-like ability. A creature can resist this effect with a DC 22 Will save. When a baku feeds in this way, it can elect to consume only nightmares or all dreams. If it only consumes nightmares, the target creature is immune to the effects of the nightmare spell, the dream haunting ability of the night hag, and other similar attacks for that period of sleep. If the baku instead feeds on all of the creature's dreams, that creature is fatigued upon waking and does not gain any benefits it would have received from sleep, such as natural healing or the ability to regain spells after resting. This is a mind-affecting sleep effect. The save DC is Charisma-based.", 
-                    "name": "Dream Eating", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Baku/Special Abilities/Dream Eating", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When a baku attacks with a claw, it can choose, as a swift action, to deal 1d4 points of Intelligence damage on that attack. A DC 22 Will save negates this ability damage. The save DC is Charisma-based.", 
-                    "name": "Mental Drain", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Baku/Special Abilities/Mental Drain", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Bizarre creatures that feed on thoughts, bakus stay hidden from humanoids and feed on their creativity and dreams as well as their fears and nightmares. Bakus rarely encounter others of their kind, living largely solitary lives. Some sages speculate the creatures are not born, but rather spontaneously manifest as if spun from dreams, nightmares, and creative thoughts. Bakus are about 5 feet long and weigh 100 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Bakus dislike feeding on thoughts concerning themselves, and tend to cease when their target begins thinking of the baku. For this reason, bakus keep hidden in settlements, floating in the evening air above bedrooms and boarding houses, siphoning sustenance from the dreaming populace. Bakus themselves do not sleep. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Given their connection to dreams and nightmares, bakus are mortal enemies of night hags. Though usually calm and gentle creatures, bakus that encounter night hags dedicate themselves to hunting them down and ridding the world of their dark influence. A baku uses its <i>ethereal jaunt</i> spell-like ability to fight night hags as they inflict nightmares on their victims.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "95 (10d10+40)", 
-    "wisdom": "16", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "dream claws", 
-    "dr": "10/cold iron", 
-    "name": "Baku", 
-    "base_attack": "+10", 
-    "skills": "Diplomacy +15, Fly +18, Perception +16, Sense Motive +13, Spellcraft +8, Stealth +16", 
-    "reflex": "+12", 
-    "cmd": "27 (31 vs. trip)", 
-    "cmb": "+12", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 3/Monsters/Baku", 
-    "sr": "19", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Баку — причудливые существа, питающиеся мыслями — прячутся от гуманоидов и питаются их творчеством и снами, а также их страхами и ночными кошмарами. Баку редко встречаются с себе подобными, живя в основном в одиночестве. Некоторые мудрецы полагают, что эти существа не рождаются, а проявляются спонтанно, как будто сотканы из снов, кошмаров и творческих мыслей. Баку около 5 футов в длину и весят 100 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Баку не любят питаться мыслями, касающимися их самих, и, как правило, прекращают, когда цель начинает думать о баку. По этой причине баку не показываются в поселениях, паря в вечернем воздухе над спальнями и пансионами, высасывая энергию из спящих жителей. Сами баку не спят.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Учитывая связь со снами и кошмарами, баку являются смертельными врагами ночных карг. Обычно баку — спокойные и ласковые создания, но, столкнувшись с ночными каргами, они посвящают себя охоте на них и избавлению мира от их тёмного влияния. Баку использует псевдозаклинание <i>эфирная прогулка</i>, чтобы сражаться с ночными каргами, насылающими кошмары на своих жертв.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "95 (10d10+40)",
+  "wisdom": "16",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "когти сновидений",
+  "dr": "10/холодное железо",
+  "name": "Баку",
+  "base_attack": "+10",
+  "skills": "Внимание +16, Дипломатия +15, Колдовство +8, Полёт +18, Проницательность +13, Скрытность +16",
+  "reflex": "+12",
+  "cmd": "27 (31 против сбивания с ног)",
+  "cmb": "+12",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 3/Monsters/Baku",
+  "sr": "19",
+  "organization": "одиночка"
 }

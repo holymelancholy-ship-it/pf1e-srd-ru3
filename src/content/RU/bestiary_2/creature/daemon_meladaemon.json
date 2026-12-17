@@ -1,115 +1,115 @@
 {
-    "dexterity": "22", 
-    "ac": "25, touch 15, flat-footed 19 (+6 Dex, +10 natural, -1 size)", 
-    "intelligence": "21", 
-    "resist": "cold 10, electricity 10, fire 10", 
-    "melee": "bite +20 (2d8+6/19-20 plus disease), 2 claws +19 (2d6+6 plus hunger)", 
-    "cr": "11", 
-    "xp": "12,800", 
-    "speed": "30 ft., fly 60 ft. (average)", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Abyssal, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "22", 
-    "constitution": "21", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+6", 
-    "environment": "any (Abaddon)", 
-    "source": "Bestiary 2", 
-    "charisma": "18", 
-    "immune": "acid, critical hits, death effects, disease, poison, sneak attack", 
-    "fortitude": "+11", 
-    "spells": [
+  "dexterity": "22",
+  "ac": "26, касание 16, врасплох 20 (+6 Лвк, +10 естественная)",
+  "intelligence": "21",
+  "resist": "огонь 10, холод 10, электричество 10",
+  "melee": "укус +20 (2d8+6/19-20 плюс болезнь), 2 удара когтями +19 (2d6+6 плюс голод)",
+  "cr": "11",
+  "xp": "12800",
+  "speed": "30 футов, полет 60 футов (средняя)",
+  "alignment": "НЗ",
+  "size": "Крупный (высокий)",
+  "languages": "демонический, драконий, дьявольский; телепатия 100 футов",
+  "strength": "22",
+  "constitution": "21",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+6",
+  "environment": "любая (Абаддон)",
+  "source": "Bestiary 2",
+  "charisma": "18",
+  "immune": "кислота, критические удары, смертельные эффекты, болезнь, яд, атака исподтишка",
+  "fortitude": "+11",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 11; Концентрация +15):</b></p>\n<ul>\n   <li>Постоянные - определение мировоззрения (добро), обнаружение магии, увидеть невидимое.</li>\n   <li>Неограниченно - устрашение (СЛ 15), кромешная тьма, высшая телепортация (на себя и плюс 50 фунтов только предметы).</li>\n   <li>3/день - увядание (СЛ 19), угнетение растений, быстрая волшебная стрела.</li>\n   <li>1/день - жуткое иссушение (СЛ 22), волна усталости.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бой Вслепую, Боевые Рефлексы, Внушительная Стойкость, Улучшенный Критический Удар (Укус), Стальная Воля, Быстрое Псевдозаклинание (волшебная стрела), Уверенное Владение Оружием (Укус)",
+  "senses": "ночное зрение 60 футов, определение мировоззрения (добро), обнаружение магии; Внимание +20",
+  "description": "Это грязное существо выглядит как истощенный гуманоид с головой шакала.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Daemon/Meladaemon/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 11th; concentration +15)<p class=\"stat-block-2\">Constant-<i>detect good</i>, <i>detect magic</i>, <i>see invisibility</i></p><p class=\"stat-block-2\">At will-<i>cause fear</i> (DC 15), <i>deeper darkness</i>, <i>greater teleport</i> (self plus 50 lbs. of objects only)</p><p class=\"stat-block-2\">3/day-<i>blight </i>(DC 19), <i>diminish plants</i>, quickened <i>magic missile</i></p><p class=\"stat-block-2\">1/day-<i>horrid wilting</i> (DC 22), <i>waves of fatigue</i></p>"
+          "body": "Меладаймон излучает ауру голода в радиусе 20 футов. Каждый раунд если существо начинает свой ход в этой ауре, оно должно пройти испытание Стойкости СЛ 22 или получить 1d6 несмертельного урона и устать от сильного голода. Существа, которым не нужно есть, невосприимчивы к этому эффекту. Проверка СЛ основана на Выносливости.",
+          "name": "Потребляющая Аура (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Meladaemon/Special Abilities/Consumptive Aura",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "<dfn>Даймоническое Истощение</dfn>: укус - ранение; Испытание: Стойкости со СЛ 22; Скрытый период: 1 день; Частота: 1/день; Действие: 1d4 урона Выносливости и 1d4 урона Харизмы; Лечение: 2 испытания подряд. Проверка СЛ основана на Выносливости.",
+          "name": "Болезнь (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Meladaemon/Special Abilities/Disease",
+          "sections": [
+            {
+              "name": "Daemonic wasting",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Daemon/Meladaemon/Special Abilities/Disease/Daemonic wasting",
+              "contracted": "ранение",
+              "effect": "1d4 Constitution damage and 1d4 Charisma damage",
+              "onset": "1 day",
+              "subtype": "disease",
+              "cure": "2 consecutive saves",
+              "frequency": "1/day",
+              "save": "Fortitude DC 22",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "атака когтями меладаймона наносит дополнительно 1d6 пунктов несмертельного урона, поскольку вызывает у противника внезапные муки ужасного голода. Существа, которым не нужно есть, невосприимчивы к этому эффекту.",
+          "name": "Голод (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Meladaemon/Special Abilities/Hunger",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Blind-Fight, Combat Reflexes, Great Fortitude, Improved Critical (bite), Iron Will, Quicken Spell-Like Ability (magic missile), Weapon Focus (bite)", 
-    "senses": "darkvision 60 ft., detect good, detect magic; Perception +20", 
-    "description": "This foul creature looks like an emaciated humanoid with the head of a jackal.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Daemon/Meladaemon/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A meladaemon radiates an aura of hunger to a radius of 20 feet. Every round a creature begins its turn within this aura, it must succeed at a DC 22 Fortitude save or take 1d6 nonlethal damage and become fatigued from extreme hunger. Creatures that do not need to eat are immune to this effect. The save DC is Constitution-based.", 
-                    "name": "Consumptive Aura", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Meladaemon/Special Abilities/Consumptive Aura", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The save DC is Constitution-based. Bite:", 
-                    "name": "Disease", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Meladaemon/Special Abilities/Disease", 
-                    "sections": [
-                        {
-                            "name": "Daemonic wasting", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Daemon/Meladaemon/Special Abilities/Disease/Daemonic wasting", 
-                            "contracted": "injury", 
-                            "effect": "1d4 Constitution damage and 1d4 Charisma damage", 
-                            "onset": "1 day", 
-                            "subtype": "disease", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/day", 
-                            "save": "Fortitude DC 22", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A meladaemon's claw attack deals an additional 1d6 points of nonlethal damage as it causes sudden pangs of horrific hunger in its foe. Creatures that do not need to eat are immune to this effect.", 
-                    "name": "Hunger", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Meladaemon/Special Abilities/Hunger", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>As personifications of death from starvation and thirst, these withered fiends spend their time destroying resources and spreading hunger. Deacons of the Horseman of Famine, these creatures visit worlds throughout the planes, destroying acres of crops and slaughtering livestock in order to harvest souls for their honored master. Meladaemons delight in the slow death of starvation, going so far as to experiment with various bodily deficiencies and mortal weaknesses. Arrogant and utterly bound to their patron, meladaemons rarely work with others of their kind and never serve any of the other three Horsemen except in the rarest of circumstances.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Meladaemons stand approximately 12 feet tall and weigh 350 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "147 (14d10+70)", 
-    "reach": "10 ft.", 
-    "wisdom": "17", 
-    "creature_type": "Outsider", 
-    "dr": "10/good", 
-    "name": "Daemon, Meladaemon", 
-    "base_attack": "+14", 
-    "skills": "Bluff +21, Fly +17, Heal +11, Intimidate +21, Knowledge (planes) +22, Knowledge (religion) +22, Perception +20, Sense Motive +20, Spellcraft +22, Stealth +19, Survival +20, Use Magic Device +14", 
-    "reflex": "+15", 
-    "cmd": "37", 
-    "cmb": "+21", 
-    "will": "+14", 
-    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Meladaemon", 
-    "aura": "consumptive aura (20 ft.)", 
-    "sr": "22", 
-    "organization": "solitary, pack (2-5), or cabal (6-12)", 
-    "creature_subtype": "daemon, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Будучи олицетворением смерти от голода и жажды, эти увядшие бестии тратят свое время на уничтожение ресурсов и распространение голода. Дьяконы Всадника Голода, эти существа посещают миры на всех планах, уничтожая гектары посевов и убивая скот, чтобы собрать души для своего уважаемого хозяина. Меладаймоны наслаждаются медленной смертью от голода, доходя до того, что экспериментируют с различными телесными недостатками и смертными слабостями. Высокомерные и крайне привязанные к своему покровителю, меладаймоны редко работают с другими в своем роде и никогда не служат ни одному из трех других всадников, за исключением редких обстоятельств.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Меладаймон достигает в высоту около 12 футов и весит 350 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "147 (14d10+70)",
+  "reach": "10 футов",
+  "wisdom": "17",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/добро",
+  "name": "Меладаймон",
+  "base_attack": "+14",
+  "skills": "Блеф +21, Полет +17, Лечение +11, Запугивание +21, Знание (планы) +22, Знание (религия) +22, Внимание +20, Проницательность +20, Колдовство +22, Скрытность +19, Выживание +20, Использование Магический Устройств +14",
+  "reflex": "+15",
+  "cmd": "37",
+  "cmb": "+21",
+  "will": "+14",
+  "url": "pfsrd://Bestiary 2/Monsters/Daemon/Meladaemon",
+  "aura": "потребляющая аура (20 футов)",
+  "sr": "22",
+  "organization": "одиночка, стая (2-5), или группа (6-12)",
+  "creature_subtype": "даймон, злой, экстрапланарный"
 }

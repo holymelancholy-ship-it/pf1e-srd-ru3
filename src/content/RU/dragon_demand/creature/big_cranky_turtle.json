@@ -1,0 +1,91 @@
+{
+  "name": "Большая злобная черепаха",
+  "engName": "Big cranky turtle",
+  "type": "creature",
+  "source": "Dragon's Demand",
+  "url": "https://pathfinder.family/bestiary/beast/bigCrankyTurtle",
+  "cr": "0.5",
+  "xp": "200",
+  "alignment": "",
+  "size": "Маленький",
+  "creature_type": "Животное",
+  "creature_subtype": "",
+  "super_race": "Усиленная каймановая черепаха. Нейтральное маленькое животное.",
+  "init": "+1",
+  "senses": "нюх, сумеречное зрение:; Внимание +7",
+  "aura": "",
+  "ac": "14, касание 11, врасплох 13 (+1 Лвк, +3 естественная)",
+  "hp": "7 (1d8+3)",
+  "fortitude": "+5",
+  "reflex": "+3",
+  "will": "+3",
+  "defensive_abilities": "",
+  "dr": "",
+  "immune": "",
+  "resist": "",
+  "sr": "",
+  "weaknesses": "",
+  "speed": "10 футов, плавание 20 футов",
+  "melee": "укус +3 (1d3-1)",
+  "ranged": "",
+  "space": "2,5 фута",
+  "reach": "0 футов",
+  "special_attacks": "",
+  "spells": [],
+  "base_attack": "+0",
+  "cmb": "-1",
+  "cmd": "8 (12 против сбивания с ног)",
+  "strength": "8",
+  "dexterity": "12",
+  "constitution": "17",
+  "intelligence": "1",
+  "wisdom": "17",
+  "charisma": "10",
+  "feats": "Фехтование",
+  "skills": "Внимание +7, Плавание +7",
+  "racial_modifiers": "",
+  "languages": "",
+  "special_qualities": "задержка дыхания, панцирь",
+  "gear": "",
+  "combat_gear": "",
+  "other_gear": "",
+  "environment": "",
+  "organization": "",
+  "treasure": "",
+  "description": "",
+  "body": "",
+  "sections": [
+    {
+      "type": "section",
+      "name": "Особые способности",
+      "sections": [
+        {
+          "type": "ability",
+          "name": "Панцирь (Экс)",
+          "body": "в качестве сопутствующего действия каймановая черепаха может втянуть голову и конечности в панцирь. Пока она находится в таком положении, черепаха не может двигаться или атаковать, но её бонус естественной брони увеличивается на 4."
+        },
+        {
+          "type": "ability",
+          "name": "Задержка дыхания (Экс)",
+          "body": "количество минут, в течение которых каймановая черепаха может не дышать, не рискуя захлебнуться, равно значению её Выносливости, умноженному на 6."
+        }
+      ]
+    }
+  ],
+  "api_extra": {
+    "isUnique": false,
+    "names": "Большая злобная черепаха",
+    "climate": {
+      "name": "Умеренный",
+      "alias": "temperate"
+    },
+    "terrain": {
+      "name": "Вода",
+      "alias": "water"
+    },
+    "parent": {
+      "name": "Каймановая черепаха",
+      "alias": "snappingTurtle"
+    }
+  }
+}

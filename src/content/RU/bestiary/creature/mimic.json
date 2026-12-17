@@ -1,87 +1,87 @@
 {
-    "dexterity": "12", 
-    "ac": "16, touch 11, flat-footed 15 (+1 Dex, +5 natural)", 
-    "special_attacks": "constrict (slam, 1d8+6)", 
-    "intelligence": "10", 
-    "racial_modifiers": "+20 Disguise when mimicking objects", 
-    "melee": "slam +10 (1d8+6 plus adhesive)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "10 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "languages": "Common", 
-    "strength": "19", 
-    "constitution": "17", 
-    "immune": "acid", 
-    "treasure": "incidental", 
-    "init": "+5", 
-    "environment": "any", 
-    "source": "Bestiary", 
-    "charisma": "10", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Lightning Reflexes, Skill Focus (Perception), Weapon Focus (slam)", 
-    "senses": "darkvision 60 ft.; Perception +11", 
-    "description": "What appeared to be a chest filled with treasure comes to life as it grows long, glistening tentacles and a number of sharp teeth.", 
-    "sections": [
+  "dexterity": "12",
+  "ac": "16, касание 11, врасплох 15 (+1 Лвк, +5 естественная)",
+  "special_attacks": "сдавливание (крушащий удар, 1d8+6)",
+  "intelligence": "10",
+  "racial_modifiers": "+20 к Маскировке при имитации предметов",
+  "melee": "крушащий удар +10 (1d8+6 и вязкая слизь)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "10 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "languages": "всеобщий",
+  "strength": "19",
+  "constitution": "17",
+  "immune": "кислота",
+  "treasure": "скудные",
+  "init": "+5",
+  "environment": "любая",
+  "source": "Bestiary",
+  "charisma": "10",
+  "fortitude": "+5",
+  "type": "creature",
+  "feats": "Молниеносная реакция, Уверенное владение оружием (крушащий удар), Улучшенная инициатива, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов; Внимание +14",
+  "description": "Наполненный сокровищами сундук вдруг оживает, выпуская длинные блестящие щупальца и ощериваясь множеством острых зубов.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Mimic/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Mimic/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A mimic exudes a thick slime that acts as a powerful adhesive, holding fast any creatures or items that touch it. An adhesive-covered mimic automatically grapples any creature it hits with its slam attack. Opponents so grappled cannot get free while the mimic is alive without removing the adhesive first. A weapon that strikes an adhesive-coated mimic is stuck fast unless the wielder succeeds on a DC 17 Reflex save. A successful DC 17 Strength check is needed to pry off a stuck weapon. Strong alcohol or universal solvent dissolves the adhesive, but the mimic can still grapple normally. A mimic can dissolve its adhesive at will, and the substance breaks down 5 rounds after the creature dies. The save DC is Strength-based.", 
-                    "name": "Adhesive", 
-                    "url": "pfsrd://Bestiary/Monsters/Mimic/Special Abilities/Adhesive", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A mimic can assume the general shape of any Medium object, such as a massive chest, a stout bed, or a door. The creature cannot substantially alter its size, though. A mimic's body is hard and has a rough texture, no matter what appearance it might present. A mimic gains a +20 racial bonus on Disguise checks when imitating an object in this manner. Disguise is always a class skill for a mimic.", 
-                    "name": "Mimic Object", 
-                    "url": "pfsrd://Bestiary/Monsters/Mimic/Special Abilities/Mimic Object", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "мимик выделяет очень густую и клейкую слизь, к которой накрепко прилипают предметы и существа, коснувшиеся его. Если покрытый слизью мимик успешно попал по существу своим крушащим ударом, оно автоматически прилипает к нему и считается схваченным. Прилипшие существа не могут освободиться, пока мимик жив, если не растворят клейкую слизь. Оружие, которым мимику был нанесён удар, также прилипает, если его обладатель провалил испытание Реакции со СЛ 17. Чтобы высвободить прилипшее оружие, необходимо пройти проверку Силы со СЛ 17. Крепкий алкоголь или универсальный растворитель растворяет слизь, но мимик всё еще может хватать противников обычным способом. Слизь мимика растворяется либо им самим по желанию, либо через 5 раундов после его смерти. СЛ испытания зависит от Силы мимика.",
+          "name": "Вязкая слизь (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Mimic/Special Abilities/Adhesive",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Mimics are thought to be the result of an alchemist's attempt to grant life to an inanimate object through the application of an eldritch reagent, the recipe for which is long lost. Over time, these strange but clever creatures have learned the ability to transform themselves into simulacra of man-made objects, particularly in locations that have infrequent traffic by small numbers of creatures, thus increasing their odds of successfully attacking their victims. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though mimics are not inherently evil, some sages believe that mimics attack humans and other intelligent creatures for sport rather than merely for sustenance. The desire to completely fool others is thought to be a part of their being, and their surprise attacks against others are a culmination of those desires. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical mimic has a volume of 150 cubic feet (5 feet by 5 feet by 6 feet) and weighs about 900 pounds. Legends and tales speak of mimics of much greater sizes, with the ability to assume the form of houses, ships, or entire dungeon complexes that they festoon with treasure (both real and false) to lure unsuspecting food within.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "мимик может принять форму любого среднего предмета, например большого сундука, крепкой кровати или двери, но при этом не способен существенно изменить свой размер. Тело мимика твёрдое и грубое на ощупь вне зависимости от принятого им вида. Мимики получают +20 (народ) к проверкам Маскировки, если имитируют предмет таким образом. Маскировка - всегда классовый навык для мимика.",
+          "name": "Имитация предмета (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Mimic/Special Abilities/Mimic Object",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "52 (7d8+21)", 
-    "wisdom": "13", 
-    "creature_type": "Aberration", 
-    "special_qualities": "mimic object", 
-    "name": "Mimic", 
-    "base_attack": "+5", 
-    "skills": "Climb +14, Disguise +10 (+30 when mimicking objects), Knowledge (dungeoneering) +10, Perception +14", 
-    "reflex": "+5", 
-    "cmd": "20 (can't be tripped)", 
-    "cmb": "+9", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary/Monsters/Mimic", 
-    "organization": "solitary", 
-    "creature_subtype": "shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Считается, что мимики - результат алхимического эксперимента по оживлению предметов при помощи таинственной субстанции, рецепт которой давно утерян. С течением времени эти странные, но разумные существа научились принимать форму рукотворных предметов, предпочитая обитать в местах, где лишь изредка встречаются небольшие группы существ, что увеличивает шансы на успешное нападение.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>По своей природе мимики не злые, но некоторые учёные полагают, что они атакуют людей и других разумных существ не только ради пищи, но и для развлечения. Считается, что желание одурачить кого-то - основополагающее в жизни мимика, и внезапные атаки - лишь реализация его естественной потребности.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Объём обычного мимика - 150 кубических футов (5×5×6 футов), а вес - около 900 фунтов. В легендах упоминаются мимики гигантских размеров, способные копировать дома, корабли и даже целые подземелья, наполненные сокровищами (в том числе и настоящими) для приманивания ничего не подозревающих жертв.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "52 (7d8+21)",
+  "wisdom": "13",
+  "creature_type": "Аберрация",
+  "special_qualities": "имитация предмета",
+  "name": "Мимик",
+  "base_attack": "+5",
+  "skills": "Внимание +14, Знание (подземелья) +10, Лазание +14, Маскировка +10 (+30 при имитации предметов)",
+  "reflex": "+5",
+  "cmd": "20 (нельзя сбить с ног)",
+  "cmb": "+9",
+  "will": "+6",
+  "url": "pfsrd://Bestiary/Monsters/Mimic",
+  "organization": "одиночка",
+  "creature_subtype": "перевёртыш"
 }

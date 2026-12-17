@@ -1,103 +1,103 @@
 {
-    "dexterity": "17", 
-    "ac": "17, touch 16, flat-footed 13 (+3 Dex, +1 dodge, +1 natural, +2 size)", 
-    "intelligence": "13", 
-    "resist": "acid 10, cold 10", 
-    "melee": "sting +8 (1d4 plus poison)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "20 ft., fly 50 ft. (perfect)", 
-    "alignment": "LE", 
-    "size": "Tiny", 
-    "languages": "Common, Infernal", 
-    "strength": "10", 
-    "constitution": "10", 
-    "space": "2-1/2 ft.", 
-    "treasure": "standard", 
-    "init": "+3", 
-    "environment": "any (Hell)", 
-    "source": "Bestiary", 
-    "charisma": "14", 
-    "immune": "fire, poison", 
-    "fortitude": "+1", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "15, касание 14, врасплох 11 (+3 Лвк, +1 естественная, +1 уклонение)",
+  "intelligence": "13",
+  "resist": "кислота 10, холод 10",
+  "melee": "жало +8 (1d4 и яд)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "20 футов, полёт 50 футов (безупречная маневренность)",
+  "alignment": "ПЗ",
+  "size": "Маленький",
+  "languages": "всеобщий, дьявольский",
+  "strength": "10",
+  "constitution": "10",
+  "space": "2,5 фута",
+  "treasure": "обычные",
+  "init": "+3",
+  "environment": "любая (Преисподняя)",
+  "source": "Bestiary",
+  "charisma": "14",
+  "immune": "огонь, яд",
+  "fortitude": "+1",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 6):</b></p>\n<ul>\n    <li>Постоянные - обнаружение магии, определение мировоззрения (добро).</li>\n    <li>Неограниченно - невидимость (только на себя).</li>\n    <li>1/день - внушение (СЛ 15), предвидение.</li>\n    <li>1/неделя - божественное откровение (6 вопросов, УЗ 12).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Уворот, Фехтование",
+  "senses": "ночное зрение 60 футов, обнаружение магии, определение мировоззрения (добро), темновидение; Внимание +7",
+  "description": "За спиной этой краснокожей бестии хлопают два кожистых крыла и покачивается скорпионий хвост.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Devil/Imp/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th)<p class=\"stat-block-2\">Constant-<i>detect good, detect magic</i></p><p class=\"stat-block-2\">At will-<i>invisibility</i> (self only)</p><p class=\"stat-block-2\">1/day-<i>augury</i>, <i>suggestion</i> (DC 15)</p><p class=\"stat-block-2\">1/week-<i>commune</i> (6 questions, CL 12th)</p>"
+          "body": "жало - ранение; Испытание: Стойкости со СЛ 13; Частота: 1/раунд до 6 раундов; Действие: 1d2 урона Лвк; Лечение: 1 испытание. СЛ испытания зависит от Выносливости беса и включает бонус +2 (народ).",
+          "name": "Яд (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Devil/Imp/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Imp Venom",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Devil/Imp/Special Abilities/Poison/Imp Venom",
+              "contracted": "ранение",
+              "effect": "1d2 Dexterity",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 13, ",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Weapon Finesse", 
-    "senses": "darkvision 60 ft., detect good, detect magic, see in darkness; Perception +7", 
-    "description": "Fiendish wings and a whipping scorpion-like tail lash behind this diminutive, red-skinned nuisance.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Devil/Imp/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "The save DC is Constitution-based, and includes a +2 racial bonus. Sting:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary/Monsters/Devil/Imp/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Imp Venom", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Devil/Imp/Special Abilities/Poison/Imp Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d2 Dexterity", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 13, ", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Born directly from the pits of Hell, imps are among the least of the true devils; these vicious, manipulative fiends, however, hold an important role in the corruption of mortal souls. Unfettered from the ranks and duties of diabolical armies, imps delight in any opportunity to travel to the Material Plane and subtly tempt mortals toward acts of ever-greater depravity. Willingly serving spellcasters as familiars, imps play the role of dutiful servants, often granting their masters cunning advice and infernal insights. In truth, though, an imp works to deliver souls to Hell, assuring that its master's soul&mdash;and as many collateral souls as possible&mdash;faces damnation upon death.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Imps vary widely in appearance, ranging through a spectrum of bestial traits and grotesque body shapes, though most take the forms of red-skinned, winged humanoids with bulbous features. Such a typical imp stands a mere 2 feet tall, has a 3-foot wingspan, and weighs 10 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>One in every thousand imps possesses the ability to communicate telepathically with creatures within 50 feet and the power to change its form into that of any Small or Tiny animal, as per the spell <i>beast shape II</i>. These imp consulars are highly prized by powerful devils, who send them to serve their favored minions or to corrupt mortals with great destinies. An imp consular can be summoned via the Improved Familiar feat, but only by a spellcaster of 8th level or higher. Diabolists tell of other breeds of imps with similarly specialized abilities, but if such creatures truly exist they are an especially rare lot.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Unlike most devils, imps often find themselves free and alone on the Material Plane, particularly after they've been summoned to serve as familiars and their masters have perished (often indirectly due to the machinations of the imp itself). With no way to return home, these imps, freed of their bonds to arcane masters, can become dangerous pests or even leaders of small tribes of savage humanoids like goblins or kobolds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "16 (3d10); fast healing 2", 
-    "reach": "0 ft.", 
-    "wisdom": "12", 
-    "creature_type": "Outsider", 
-    "special_qualities": "change shape (boar, giant spider, rat, or raven, beast shape I)", 
-    "dr": "5/good or silver", 
-    "name": "Devil, Imp", 
-    "base_attack": "+3", 
-    "skills": "Acrobatics +9, Bluff +8, Fly +21, Knowledge (arcana) +7, Knowledge (planes) +7, Perception +7, Spellcraft +7", 
-    "reflex": "+6", 
-    "cmd": "15", 
-    "cmb": "+1", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary/Monsters/Devil/Imp", 
-    "organization": "solitary, pair, or flock (3-10)", 
-    "creature_subtype": "devil, evil, extraplanar, lawful"
+      ]
+    },
+    {
+      "body": "<p>Бесы, рождённые в глубинах Преисподней, - одни из ничтожнейших истинных дьяволов, но эти злобные мелкие интриганы играют важную роль в развращении душ смертных. Освобождённые от тягот служения в адских легионах, бесы охотно используют каждую возможность оказаться на Материальном плане и медленно, но верно подталкивать смертных ко всё более мерзостным деяниям. Бесы часто добровольно служат заклинателям как фамильяры: они преданные и исполнительные слуги, часто помогающие своим хозяевам советами и поистине дьявольской проницательностью. На самом же деле задача беса - отправлять души в Преисподнюю, поэтому он делает всё возможное, чтобы душа его хозяина (и все души, которые удастся прихватить) после смерти оказалась в пекле.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Бесы разительно отличаются друг от друга, принимая множество разных форм, сочетающих в себе звериные и гротескные образы, но большинство имеет облик краснокожих крылатых гуманоидов с округлыми формами. Рост такого беса - 2 фута, размах крыльев - 3 фута, а вес - 10 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Один из тысячи бесов обладает способностью телепатически общаться с существами в радиусе 50 футов и может превращаться в небольшое или маленькое животное (аналогично заклинанию облик зверя II). Такие бесы-советники высоко ценятся могущественными дьяволами, которые отправляют их прислуживать своим наиболее ценным приспешникам или обращать великих смертных во зло. Бесасоветника можно призвать при помощи черты Улучшенный фамильяр, но это может сделать лишь заклинатель 8 уровня или выше. Дьяволопоклонники рассказывают и о других особых разновидностях бесов, но если такие существа и есть на самом деле, они встречаются крайне редко.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>В отличие от прочих дьяволов, бесы на Материальном плане зачастую остаются в одиночестве и обретают свободу, обычно после того, как были вызваны в качестве фамильяра и их хозяин умер (обычно не без опосредованного участия самого беса). Бесы не могут самостоятельно вернуться домой, и их больше не сдерживает магия хозяина, поэтому они становятся опасными вредителями или даже подчиняют себе небольшое племя диких гуманоидов вроде гоблинов или кобольдов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "16 (3d10); быстрое исцеление 2",
+  "reach": "0 футов",
+  "wisdom": "12",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "смена формы (ворон, гигантский паук, кабан или крыса, облик зверя I)",
+  "dr": "5/добро или серебро",
+  "name": "Бес",
+  "base_attack": "+3",
+  "skills": "Акробатика +9, Блеф +8, Внимание +7, Знание (магия) +7, Знание (планы) +7, Колдовство +7, Полёт +21",
+  "reflex": "+6",
+  "cmd": "15",
+  "cmb": "+4",
+  "will": "+4",
+  "url": "pfsrd://Bestiary/Monsters/Devil/Imp",
+  "organization": "одиночка, пара или стая (3-10)",
+  "creature_subtype": "дьявол, злой, экстрапланарный, принципиальный"
 }

@@ -1,111 +1,111 @@
 {
-    "dexterity": "16", 
-    "ac": "19, touch 13, flat-footed 16 (+3 Dex, +6 natural)", 
-    "special_attacks": "engulf (DC 17, 1d6+3 bludgeoning and smother), smother", 
-    "intelligence": "10", 
-    "melee": "2 slams +13 (2d6+3 plus grab)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "30 ft., swim 40 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "languages": "Terran", 
-    "strength": "17", 
-    "constitution": "14", 
-    "immune": "elemental traits", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "temperate or warm marshes or underground", 
-    "source": "Bestiary 4", 
-    "charisma": "7", 
-    "fortitude": "+8", 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Improved Initiative, Lunge, Skill Focus (Stealth), Weapon Focus (slam)", 
-    "senses": "darkvision 60 ft., tremorsense 30 ft.; Perception +13", 
-    "description": "This fluid creature's roughly humanoid form is composed entirely of thick gobbets of soggy, brown mud.", 
-    "sections": [
+  "dexterity": "16",
+  "ac": "19, касание 13, врасплох 16 (+3 Лвк, +6 естественная броня)",
+  "special_attacks": "поглощение (СЛ 17, 1d6+3 дробящего урона и удушение), удушение",
+  "intelligence": "10",
+  "melee": "2 крушащих удара +13 (2d6+3 плюс захват)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "30 футов, плавание 40 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "languages": "терран",
+  "strength": "17",
+  "constitution": "14",
+  "immune": "elemental traits",
+  "treasure": "стандарт",
+  "init": "+7",
+  "environment": "умеренные или тёплые болота или подземелья",
+  "source": "Bestiary 4",
+  "charisma": "7",
+  "fortitude": "+8",
+  "type": "creature",
+  "feats": "Боевые рефлексы, Улучшенная инициатива, Эксперт (Скрытность), Выпад, Уверенное владение оружием (крушащий удар)",
+  "senses": "ночное зрение 60 футов, виброчувствительность 30 футов; Внимание +13",
+  "description": "Это текучее существо, похожее на гуманоида, полностью состоит из толстых комков сырой коричневой грязи.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Mudlord/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Mudlord/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A mudlord can engulf no more than one Medium or two Small or smaller creatures at a time.", 
-                    "name": "Engulf", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Mudlord/Special Abilities/Engulf", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A mudlord can throw a ball of sticky mud up to 30 feet at an opponent's face as a ranged touch attack. It if hits, the target is blinded. Each round on its turn, the target can attempt a DC 16 Reflex save as a free action; if successful, the target shakes off the mud. The target or an adjacent creature can wipe off the mud as a standard action. The save DC is Constitution-based.", 
-                    "name": "Mudball", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Mudlord/Special Abilities/Mudball", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A transmute mud to rock spell deals 1d6 points of damage per caster level to any mudlord in the area and automatically staggers it for 2d6 rounds.", 
-                    "name": "Vulnerable to Magic", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Mudlord/Special Abilities/Vulnerable to Magic", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "повелитель грязи может поглощать не более одного среднего или двух маленьких существ одновременно.",
+          "name": "Поглощение (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Mudlord/Special Abilities/Engulf",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Mudlords are agile creatures made of living mud. Some are natural elemental creatures, and others were created by long-term mixing of earth and magical water, such as by an enchanted fountain or pool leaking into the surrounding soil.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
+          "body": "повелитель грязи может метнуть шар из липкой грязи на расстояние до 30 футов в лицо противника в качестве дальней атаки касанием. Если он попадает, цель ослепляется. В каждом раунде, в свой ход, цель может пройти испытание Реакции СЛ 16 в качестве свободного действия; в случае успеха цель стряхивает грязь. Цель или соседнее существо могут вытереть грязь в качестве стандартного действия. Сложность испытания зависит от Выносливости.",
+          "name": "Грязевой шар (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Mudlord/Special Abilities/Mudball",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Regardless of their origin, mudlords are xenophobic and highly territorial. They avoid contact with humanoid creatures, and go to great lengths to ensure their mud-filled lairs are far from any humanoid settlements. If a group of humanoids settles too close to a mudlord enclave, the mudlords aggressively attempt to eradicate the humanoid infestation from their lands.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Because its natural form is a loose pile of mud and it can flatten itself even further, a common mudlord tactic is to blend in with a swamp, quicksand, or other depression in the earth (using its freeze ability to resemble a mud puddle) and wait for intruders to approach.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Among their own kind, mudlords are rambunctious and playful, engaging in wrestling matches, mud-throwing contests, and races. They have been known to ally with earth, mud, and water elementals, but consider themselves the superiors in these alliances because of their greater intelligence. Exceptional mudlords often become druids, oracles, or rangers, and are more tolerant of humanoids, often accepting tribute from tribes of boggards, goblins, or lizardfolk in exchange for truces. Some arise from contaminated sources (such as a demon imprisoned in water) and these might ally themselves with fiends, slimes, or other strange creatures.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical mudlord stands 7 feet tall and weighs 250 pounds.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
+          "body": "заклинание Превращение грязи в камень наносит 1d6 единиц урона за уровень заклинателя любому повелителю грязи в области и автоматически ошеломляет их на 2d6 раундов.",
+          "name": "Уязвимость для магии (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Mudlord/Special Abilities/Vulnerable to Magic",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "hp": "67 (9d10+18)", 
-    "weaknesses": "vulnerable to magic", 
-    "wisdom": "13", 
-    "defensive_abilities": "amorphous", 
-    "creature_type": "Outsider", 
-    "special_qualities": "compression, freeze (mud puddle)", 
-    "dr": "10/magic", 
-    "ranged": "mudball +12 touch (blindness)", 
-    "name": "Mudlord", 
-    "base_attack": "+9", 
-    "skills": "Acrobatics +15, Climb +9, Escape Artist +15, Intimidate +10, Knowledge (planes) +6, Perception +13, Stealth +18, Swim +17", 
-    "reflex": "+9", 
-    "cmd": "25 (can't be tripped)", 
-    "cmb": "+12", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 4/Monsters/Mudlord", 
-    "sr": "17", 
-    "organization": "solitary, pair, or gang (3\u201312)", 
-    "creature_subtype": "earth, elemental, water"
+      ]
+    },
+    {
+      "body": "<p>Повелители грязи — проворные существа, созданные из живой грязи. Некоторые из них являются природными элементальными созданиями, а другие были созданы путём длительного смешивания земли и магической воды, например из зачарованного фонтана или бассейна, просачивающегося в окружающую почву.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Независимо от своего происхождения, грязелюды отличаются ксенофобией и большой территориальностью. Они избегают контактов с гуманоидными существами и делают всё возможное, чтобы их заполненные грязью логова находились подальше от любых поселений гуманоидов. Если группа гуманоидов поселяется слишком близко к анклаву мадлордов, мадлорды агрессивно пытаются искоренить гуманоидную инвазию на своих землях.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Поскольку его естественная форма — рыхлая куча грязи и он может ещё больше расплющиться, обычная тактика повелителей грязи заключается в том, чтобы слиться с болотом, зыбучими песками или другими углублениями в земле (используя свою способность Неподвижность, чтобы походить на грязевую лужу) и ждать приближения незваных гостей.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Среди себе подобных мадлорды неугомонны и игривы, они участвуют в борцовских поединках, соревнованиях по метанию грязи и скачках. Известно, что они заключают союзы с элементалями земли, грязи и воды, но считают себя главными в этих союзах из-за своего более высокого интеллекта. Исключительные повелители грязи часто становятся друидами, оракулами или следопытами и более терпимы к гуманоидам, часто принимая дань от племён боггардов, гоблинов или ящеролюдов в обмен на перемирие. Некоторые вырастают из загрязнённых источников (например, демоны, заключённые в воде), и они могут вступать в союз с демонами, слизняками или другими странными существами.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Типичный повелитель грязи достигает 7 футов в высоту и весит 250 фунтов.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "67 (9d10+18)",
+  "weaknesses": "уязвимость для магии",
+  "wisdom": "13",
+  "defensive_abilities": "аморфность, защитные особенности элементаля",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "сжатие, неподвижность (грязевая лужа)",
+  "dr": "10/магия",
+  "ranged": "грязевой шар +12 касание (слепота)",
+  "name": "Повелитель грязи",
+  "base_attack": "+9",
+  "skills": "Внимание +13, Скрытность +18, Плавание +17, Акробатика +15, Лазание +9, Изворотливость +15, Знание (планы) +6, Запугивание +10",
+  "reflex": "+9",
+  "cmd": "25 (нельзя сбить с ног)",
+  "cmb": "+12",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 4/Monsters/Mudlord",
+  "sr": "17",
+  "organization": "одиночка, пара или банда (3–12)",
+  "creature_subtype": "земляной, элементаль, водный"
 }

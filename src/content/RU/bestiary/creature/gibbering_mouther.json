@@ -1,127 +1,127 @@
 {
-    "dexterity": "17", 
-    "ac": "19, touch 13, flat-footed 16 (+3 Dex, +6 natural)", 
-    "special_attacks": "blood drain, engulf (6d4 damage plus 2 Con damage, AC 13, hp 4), gibbering, ground manipulation, spittle (+6 ranged touch)", 
-    "intelligence": "4", 
-    "racial_modifiers": "+4 Perception", 
-    "melee": "6 bites +7 (1d4 plus grab)", 
-    "cr": "5", 
-    "xp": "1,600", 
-    "speed": "10 ft., swim 20 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "languages": "Aklo", 
-    "strength": "10", 
-    "constitution": "24", 
-    "immune": "critical hits, precision damage", 
-    "treasure": "standard", 
-    "init": "+3", 
-    "environment": "any underground", 
-    "source": "Bestiary", 
-    "charisma": "12", 
-    "fortitude": "+8", 
-    "type": "creature", 
-    "feats": "Weapon Finesse, Weapon Focus (bite)", 
-    "senses": "all-around vision, darkvision 60 ft.; Perception +12", 
-    "description": "This horrid mass of eyes, mouths, and formless flesh stares in all directions, its countless maws yammering ceaselessly.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "19, касание 13, врасплох 16 (+3 Лвк, +6 естественная)",
+  "special_attacks": "бормотание, едкая слюна +6 (дистанционная атака касанием), кровопийца, поглощение (6d4 урона и 2 урона Вын, КБ 13, 4 ПЗ), управление твердью",
+  "intelligence": "4",
+  "racial_modifiers": "+4 к Вниманию",
+  "melee": "6 укусов +7 (1d4 и захват)",
+  "cr": "5",
+  "xp": "1600",
+  "speed": "10 футов, плавание 20 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "languages": "акло",
+  "strength": "10",
+  "constitution": "24",
+  "immune": "critical hits, precision damage",
+  "treasure": "обычные",
+  "init": "+3",
+  "environment": "любые подземелья (пещеры)",
+  "source": "Bestiary",
+  "charisma": "12",
+  "fortitude": "+8",
+  "type": "creature",
+  "feats": "Уверенное владение оружием (укус), Фехтование",
+  "senses": "круговой обзор, ночное зрение 60 футов; Внимание +12",
+  "description": "Ужасное месиво из плоти, ртов и глаз смотрит сразу во все стороны, а его бесчисленные рты ни на секунду не прекращают бормотать.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A gibbering mouther sees in all directions at once. It cannot be flanked.", 
-                    "name": "All-Around Vision", 
-                    "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/All-Around Vision", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A gibbering mouther's body is malleable and shapeless. It is immune to precision damage (like sneak attacks) and critical hits, and can move through an area as small as one-quarter its space without squeezing or one-eighth its space when squeezing.", 
-                    "name": "Amorphous", 
-                    "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/Amorphous", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "On a successful grapple check after grabbing, several of the creature's mouths attach to its target. Each round it maintains its grapple, its mouths automatically deal 1d4 points of bite damage and 1 point of Constitution damage as it drains its victim's blood.", 
-                    "name": "Blood Drain", 
-                    "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/Blood Drain", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This ability functions as swallow whole, except for the following changes. An engulfed creature is trapped in the gibbering mouther's body, where several of its mouths continue to feed and drain blood. A gibbering mouther can engulf only one foe of its size or smaller at a time. If an engulfed creature cuts its way free (the mouther's damage reduction still applies to those inside), the mouther simply flows together again and can still use its engulf attack.", 
-                    "name": "Engulf", 
-                    "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/Engulf", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a free action, a gibbering mouther can emit a cacophony of maddening sound. All creatures other than gibbering mouthers within 60 feet must succeed on a DC 13 Will save or be confused for 1 round. This is a mind-affecting compulsion insanity effect. A creature that saves cannot be affected by the same mouther's gibbering for 24 hours. The save DC is Constitution-based.", 
-                    "name": "Gibbering", 
-                    "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/Gibbering", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "At will as a standard action, a gibbering mouther can cause stone and earth under its body to grow soft and muddy. The ground remains muddy for 1 minute after the mouther moves off of the location. A gibbering mouther can move through these areas with ease, but other creatures treat them as difficult terrain.", 
-                    "name": "Ground Manipulation", 
-                    "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/Ground Manipulation", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Each round as a free action, a gibbering mouther can emit a stream of acidic spittle at one target within 30 feet. On a successful attack, the target is blinded for 1d4 rounds unless he succeeds on a DC 18 Fortitude save. The save DC is Constitution-based.", 
-                    "name": "Spittle", 
-                    "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/Spittle", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "тело многоротого бормотуна пластично и не имеет чётко выраженной формы, поэтому он невосприимчив к урону за точность (например, атакам исподтишка), критическим ударам и может проходить через область в четыре раза меньше занимаемого им пространства, если не протискивается, и в восемь раз меньше - если протискивается.",
+          "name": "Аморфный (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/All-Around Vision",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Disgusting, loathsome, and hungry&mdash;these are the only words that properly describe the gibbering mouther. A foul beast that lurks in underground caves, sewers, and nightmares, mouthers have no societal, ecological or religious significance other than their ability to drive those that listen to them mad. Some scholars believe that gibbering mouthers are a lesser variant of the much more dangerous shoggoth, while others theorize they are a punishment by some powerful being or deity inflicted on those who have offended it.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "в качестве свободного действия многоротый бормотун может произвести неописуемую, сводящую с ума какофонию. Все существа, кроме многоротых бормотунов, находящиеся в пределах 60 футов, должны пройти испытание Воли со СЛ 13 и при провале впадают в замешательство на 1 раунд. Это эффект принуждения и безумия, воздействующий на разум. Существо, успешно прошедшее испытание, невосприимчиво к бормотанию этого бормотуна на следующие 24 часа. СЛ испытания зависит от Харизмы многоротого бормотуна.",
+          "name": "Бормотание (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/Amorphous",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "каждый раунд в качестве свободного действия многоротый бормотун может выпустить струю едкой слюны в одну цель на расстоянии до 30 футов. При успешном попадании цель ослепляется на 1d4 раунда, если провалит испытание Стойкости со СЛ 19. СЛ испытания зависит от Выносливости многоротого бормотуна.",
+          "name": "Едкая слюна (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/Blood Drain",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "при успешной проверке захвата после проведения захвата несколько ртов этого существа вцепляются в противника. При условии сохранения захвата рты пьют кровь существа каждый раунд, нанося 1d4 урона укусом и 1 урон Выносливости.",
+          "name": "Кровопийца (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/Engulf",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "многоротый бормотун видит сразу во всех направлениях, поэтому его нельзя взять в тиски.",
+          "name": "Круговой обзор (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/Gibbering",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "действие этой способности аналогично проглатыванию, но со следующими изменениями. Поглощённое существо попадает внутрь тела бормотуна, где каждый ход получает урон. Многоротый бормотун может поглотить только одного врага равного или меньшего размера. Если поглощённое существо прорежет себе путь наружу (СУ бормотуна действует и для поглощённых существ), бормотун просто соединяется обратно и не теряет возможности использовать поглощение.",
+          "name": "Поглощение (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/Ground Manipulation",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "неограниченно в качестве основного действия многоротый бормотун может сделать камень и почву под своим телом мягкими и вязкими, подобно грязи. Поверхность остаётся вязкой на протяжении 1 минуты после того, как бормотун сошёл с этого места. Бормотун не получает штрафов за перемещение по этой грязи, но для остальных существ это пересечённая местность.",
+          "name": "Управление твердью (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther/Special Abilities/Spittle",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "46 (4d8+28)", 
-    "wisdom": "13", 
-    "defensive_abilities": "amorphous", 
-    "creature_type": "Aberration", 
-    "dr": "5/bludgeoning", 
-    "name": "Gibbering Mouther", 
-    "base_attack": "+3", 
-    "skills": "Perception +12, Swim +8", 
-    "reflex": "+4", 
-    "cmd": "16 (can't be tripped)", 
-    "cmb": "+3 (+7 grapple)", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Единственные слова, которые могут более-менее точно описать многоротого бормотуна, - омерзительный, тошнотворный и голодный. Это гадкое создание обитает в подземных пещерах, канализации и ночных кошмарах, не имея ни общественной, ни экологической, ни религиозной значимости, если не считать способности сводить слушателей с ума. Некоторые учёные полагают, что бормотуны - низшая форма гораздо более опасных существ, шогготов, в то время как другие выдвигают теории, что превращение в бормотунов - наказание, которому могущественное существо или божество подвергло своих обидчиков.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "46 (4d8+28)",
+  "wisdom": "13",
+  "defensive_abilities": "аморфный; <b>СУ:</b> 5/дробящее; <b>Невосприимчивость:</b> критические удары, урон за точность",
+  "creature_type": "Аберрация",
+  "dr": "5/bludgeoning",
+  "name": "Многоротый бормотун",
+  "base_attack": "+3",
+  "skills": "Внимание +12, Плавание +8",
+  "reflex": "+4",
+  "cmd": "16 (нельзя сбить с ног)",
+  "cmb": "+3 (+7 при захвате)",
+  "will": "+5",
+  "url": "pfsrd://Bestiary/Monsters/Gibbering Mouther",
+  "organization": "одиночка"
 }

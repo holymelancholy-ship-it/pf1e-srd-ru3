@@ -1,96 +1,96 @@
 {
-    "dexterity": "16", 
-    "ac": "29, touch 10, flat-footed 28 (+8 armor, +1 Dex, +11 natural, -1 size)", 
-    "special_attacks": "burn (2d6, DC 26), smoke form", 
-    "intelligence": "14", 
-    "melee": "+1 katana* +27/+22/+17/+12 (2d6+16/18-20) or 2 slams +26 (1d10+10)", 
-    "cr": "15", 
-    "xp": "51,200", 
-    "speed": "40 ft., fly 60 ft. (good); 30 ft., fly 40 ft. (good) in armor", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Common, Giant", 
-    "strength": "31", 
-    "constitution": "26", 
-    "space": "10 ft.", 
-    "treasure": "standard (+1 banded mail, +1 katana, other treasure)", 
-    "init": "+7", 
-    "environment": "temperate or warm hills or mountains", 
-    "source": "Bestiary 3", 
-    "charisma": "15", 
-    "immune": "fire", 
-    "fortitude": "+18", 
-    "spells": [
+  "dexterity": "16",
+  "ac": "30, касание 11, врасплох 29 (+1 Лвк, +8 броня, +11 естественная)",
+  "special_attacks": "поджигание (2d6, СЛ 26), дымообразность",
+  "intelligence": "14",
+  "melee": "+1 катана +27/+22/+17/+12 (2d6+16/18-20) или 2 крушащих удара +26 (1d10+10)",
+  "cr": "15",
+  "xp": "51200",
+  "speed": "40 футов, полёт 60 футов (хорошая манёвренность); 30 футов, полёт 40 футов (хорошая манёвренность) в броне",
+  "alignment": "НЗ",
+  "size": "Крупный (высокий)",
+  "languages": "всеобщий, великаний",
+  "strength": "31",
+  "constitution": "26",
+  "space": "10 футов",
+  "treasure": "обычные (+1 ламинарный доспех, +1 катана, другие сокровища)",
+  "init": "+7",
+  "environment": "холмы или горы с умеренным или тёплым климатом",
+  "source": "Bestiary 3",
+  "charisma": "15",
+  "immune": "огонь",
+  "fortitude": "+18",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 15; концентрация +17):</b></p>\n<ul>\n    <li>Постоянно - полет.</li>\n    <li>Неограниченно - тьма, невидимость (только на себя), опаляющий луч.</li>\n    <li>3/день - приворот (чудовище) (СЛ 16), глубокий сон (СЛ 15), огненный шар (СЛ 15), огненный щит (только горячий щит), огненная стена.</li>\n    <li>1/день - горючее облако (СЛ 20).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бойня, Боевые рефлексы, Бойня+, Улучшенная инициатива, Вторжение+, Стальная воля, Молниеносная реакция, Сокрушительный удар, Жестокий удар",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +23",
+  "description": "Этот клыкастый трёхглазый великан в искусно сделанных доспехах в ярости, а его кожа красна, как тлеющий уголь.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Oni/Fire Yai/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 15th; concentration +17)<p class=\"stat-block-2\">Constant-<i>fly</i></p><p class=\"stat-block-2\">At will-<i>darkness</i>, <i>invisibility</i> (self only), <i>scorching ray</i></p><p class=\"stat-block-2\">3/day-<i>charm monster</i> (DC 16), <i>deep slumber</i> (DC 15), <i>fireball</i> (DC 15), <i>fire shield</i> (warm shield only), <i>wall of fire</i></p><p class=\"stat-block-2\">1/day-<i>incendiary cloud</i> (DC 20)</p>"
+          "body": "в качестве основного действия огненный яй может превратиться в облако дыма. Это действует аналогично заклинанию газообразность, за исключением того, что у облака есть свойства облака дыма заклинания пиротехника (испытание Стойкости со СЛ 26 отменяет эффекты облака дыма). Огненный яй может завершить эту способность в качестве основного действия.",
+          "name": "Дымообразность (Smoke Form) (Пс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Oni/Fire Yai/Special Abilities/Fiery Missile",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве быстрого действия огненный яй может выпустить огненную заряд из своего третьего глаза. У этой атаки дальность 180 футов без приращения.",
+          "name": "Пламенная стрела (Fiery Missile) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Oni/Fire Yai/Special Abilities/Smoke Form",
+          "ability_types": {
+            "ability_type": "Пс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Cleave, Combat Reflexes, Great Cleave, Improved Initiative, Improved Overrun, Iron Will, Lightning Reflexes, Power Attack, Vital Strike", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +23", 
-    "description": "This fanged, three-eyed giant rages in its finely crafted armor, its skin as red as a smoldering ember.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Oni/Fire Yai/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a swift action, a fire yai can launch a bolt of fire from its third eye. This attack has a range of 180 feet with no range increment.", 
-                    "name": "Fiery Missile", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Oni/Fire Yai/Special Abilities/Fiery Missile", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a standard action, a fire yai can turn into a cloud of smoke. This functions like gaseous form, except the cloud has the properties of the smoke cloud from a pyrotechnics spell (Fort DC 26 negates the effects of the smoke cloud). The fire yai can end this ability as a standard action.", 
-                    "name": "Smoke Form", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Oni/Fire Yai/Special Abilities/Smoke Form", 
-                    "ability_types": {
-                        "ability_type": "Spell-Like"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Fire yai prefer to live in luxury&mdash;an orderly and well-built abode is essential. Even a lone fire yai prefers to build or inhabit a fortified stone dwelling in its territory, and surrounds itself with as many luxuries as it can acquire. Vain, greedy, and brutal, fire yai are the most impulsive of their kind&mdash;several tales tell of clever heroes taunting fire yai to act rashly. They rarely let challenges pass uncontested and react quickly to squelch any threat to their rule.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>While many fire yai seek out tribes of fire giants to infiltrate and rule, not all follow this compulsion. Capable of assuming the form of many types of humanoid, some fire yai seek to subtly invade and eventually rule entire nations of humanoids from within.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A fire yai is 16 feet tall and weighs 7,000 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "229 (17d10+136); regeneration 5 (acid or cold)", 
-    "weaknesses": "vulnerability to cold", 
-    "reach": "10 ft.", 
-    "wisdom": "17", 
-    "creature_type": "Outsider", 
-    "special_qualities": "change shape (Medium or Large humanoid; alter self or giant form I)", 
-    "ranged": "fiery missile +19 touch (4d6 fire plus burn)", 
-    "name": "Oni, Fire Yai", 
-    "base_attack": "+17", 
-    "skills": "Bluff +22, Craft (weapons) +12, Craft (armor) +12, Diplomacy +11, Disguise +11, Fly +19, Intimidate +22, Knowledge (arcana) +14, Perception +23, Sense Motive +23, Spellcraft +11, Use Magic Device +14", 
-    "reflex": "+10", 
-    "cmd": "41", 
-    "cmb": "+28", 
-    "will": "+15", 
-    "url": "pfsrd://Bestiary 3/Monsters/Oni/Fire Yai", 
-    "sr": "26", 
-    "organization": "solitary, band (1 plus 4-8 fire giants), tribe (1 plus 20-30 fire giants), or dynasty (1 plus 2-20 other oni)", 
-    "creature_subtype": "fire, giant, native, oni, shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Огненные яи предпочитают жить в роскоши - упорядоченная и хорошо построенная обитель обязательна. Даже огненный яй-одиночка предпочитает строить или обитать в укреплённом каменном жилище на своей территории и окружает себя всеми предметами роскоши, какие только может раздобыть. Тщеславные, жадные и жестокие огненные яи - самые импульсивные в своем роде - в нескольких историях рассказывается об умных героях, дразнящих огненных яй, чтобы те действовали опрометчиво. Они редко оставляют вызовы без ответа и быстро реагируют, чтобы подавить любую угрозу своему правлению.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя многие огненные яи ищут племена огненных великанов, чтобы проникнуть и править ими, не все следуют этому побуждению. Способные принимать форму многих типов гуманоидов, некоторые огненные яи стремятся незаметно вторгнуться и в конечном итоге управлять целыми странами гуманоидов изнутри.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рост огненного яя 16 футов, вес - 7000 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "229 (17d10+136); регенерация 5 (кислота или холод",
+  "weaknesses": "уязвимость к холоду",
+  "reach": "10 футов",
+  "wisdom": "17",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "смена формы (средний или крупный гуманоид; иной облик или облик великана I)",
+  "ranged": "пламенная стрела +19 касательная (4d6 огненного урона и поджигание)",
+  "name": "Огненный яй",
+  "base_attack": "+17",
+  "skills": "Блеф +22, Ремесло (оружие) +12, Ремесло (броня) +12, Дипломатия +11, Маскировка +11, Полет +19, Запугивание +22, Знание (магия) +14, Внимание +23, Проницательность +23, Колдовство +11, Использование магических устройств +14",
+  "reflex": "+10",
+  "cmd": "41",
+  "cmb": "+28",
+  "will": "+15",
+  "url": "pfsrd://Bestiary 3/Monsters/Oni/Fire Yai",
+  "sr": "26",
+  "organization": "одиночка, банда (1 и 4-8 огненных великана), племя (1 и 20-30 огненных великана) или династия (1 и 2-20 других они)",
+  "creature_subtype": "огненный, великан, местный, oni, перевёртыш"
 }

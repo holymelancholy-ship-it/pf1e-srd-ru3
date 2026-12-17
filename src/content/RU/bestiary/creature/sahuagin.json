@@ -1,81 +1,81 @@
 {
-    "dexterity": "13", 
-    "ac": "16, touch 11, flat-footed 15 (+1 Dex, +5 natural)", 
-    "special_attacks": "blood frenzy", 
-    "intelligence": "14", 
-    "melee": "trident +4 (1d8+3), bite -1 (1d4+1) or 2 claws +4 (1d4+2), bite +4 (1d4+2)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "30 ft., swim 60 ft.", 
-    "alignment": "LE", 
-    "size": "Medium", 
-    "languages": "Aquan, Common; speak with sharks", 
-    "strength": "14", 
-    "constitution": "14", 
-    "treasure": "NPC gear (trident, heavy crossbow with 10 bolts, other treasure)", 
-    "init": "+1", 
-    "environment": "temperate or warm ocean", 
-    "source": "Bestiary", 
-    "charisma": "9", 
-    "fortitude": "+4", 
-    "type": "creature", 
-    "feats": "Great Fortitude", 
-    "senses": "blindsense 30 ft., darkvision 60 ft.; Perception +6", 
-    "description": "This scaly humanoid has a long, fish-like tail. Its arms and legs end in webbed claws, and its piscine head features a toothy maw.", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "16, касание 11, врасплох 15 (+1 Лвк, +5 естественная)",
+  "special_attacks": "кровавое неистовство",
+  "intelligence": "14",
+  "melee": "трезубец +4 (1d8+3), укус -1 (1d4+1) или 2 удара когтями +4 (1d4+2), укус +4 (1d4+2)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "30 футов, плавание 60 футов",
+  "alignment": "ПЗ",
+  "size": "Средний",
+  "languages": "акван, всеобщий, сахваджинский; разговор с акулами",
+  "strength": "14",
+  "constitution": "14",
+  "treasure": "снаряжение ПВ (трезубец, тяжёлый арбалет с 10 болтами, другие сокровища)",
+  "init": "+1",
+  "environment": "океаны с умеренным или тёплым климатом",
+  "source": "Bestiary",
+  "charisma": "9",
+  "fortitude": "+4",
+  "type": "creature",
+  "feats": "Внушительная стойкость",
+  "senses": "слепое чутьё 30 футов, ночное зрение 60 футов; Внимание +6",
+  "description": "У  этого покрытого чешуёй гуманоида длинный рыбий хвост и рыбья же голова с зубастой пастью, а между когтей на руках и ногах - перепонки.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Sahuagin/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Sahuagin/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per day, a sahuagin that takes damage in combat can fly into a frenzy in the following round. It gains +2 Constitution and +2 Strength, but takes a &ndash;2 penalty to its AC. The frenzy lasts as long as the battle or 1 minute, whichever is shorter.", 
-                    "name": "Blood Frenzy", 
-                    "url": "pfsrd://Bestiary/Monsters/Sahuagin/Special Abilities/Blood Frenzy", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A sahuagin can communicate telepathically with sharks to a distance of 150 feet. This communication is limited to simple concepts, such as &ldquo;come here,&rdquo; &ldquo;defend me,&rdquo; or &ldquo;attack this target.&rdquo;", 
-                    "name": "Speak with Sharks", 
-                    "url": "pfsrd://Bestiary/Monsters/Sahuagin/Special Abilities/Speak with Sharks", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "будучи раненым в бою, сахваджин может раз в день впасть в неистовство в следующем после получения урона раунде. Он получает +2 к Выносливости, +2 к Силе и штраф -2 к КБ. Длительность неистовства - 1 минута или до конца боя, если тот закончится раньше.",
+          "name": "Кровавое неистовство (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Sahuagin/Special Abilities/Blood Frenzy",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Ravenous and cruel, the sahuagin are, unfortunately, among the most prosperous oceanic races. Great cities raised by these creatures darken the deep ocean trenches, and many are the near-coastal fortresses where they launch endless raids against their air-breathing enemies who dwell in close proximity to the shore. Warlike and proud, the sahuagin rarely ally with others, and view most other aquatic races such as the aboleths, the merfolk, and their ilk as competitors. The only creatures they seem to respect and adore apart from their own kind are sharks, for in these relentless predators the sahuagin see much of themselves. A sahuagin stands 7 feet tall and weighs about 250 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Sahuagin are prone to beneficial mutations, and when a mutant is born it almost always rises to the society's nobility or rulership. The most common sahuagin mutation is an extra pair of arms (granting two additional claw attacks or the opportunity to wield more weapons). Rumors speak of the rare malenti&mdash;sahuagin who look not like sharkmen but aquatic elves, yet who share their kin's bloodlusts and cruel natures. Malenti often serve as spies and assassins for sahuagin rulers, but rumors of all-malenti tribes in isolated reaches of the sea persist.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "сахваджин может телепатически общаться с акулами на расстоянии до 150 футов. Общение ограничивается простыми понятиями, такими как «плыви сюда», «защищай меня» или «атакуй эту цель»",
+          "name": "Разговор с акулами (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Sahuagin/Special Abilities/Speak with Sharks",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "15 (2d10+4)", 
-    "weaknesses": "light blindness", 
-    "wisdom": "13", 
-    "creature_type": "Monstrous Humanoid", 
-    "ranged": "heavy crossbow +3 (1d10/19-20)", 
-    "name": "Sahuagin", 
-    "base_attack": "+2", 
-    "skills": "Handle Animal +1, Perception +6, Ride +6, Stealth +6, Survival +6, Swim +15", 
-    "reflex": "+4", 
-    "cmd": "15", 
-    "cmb": "+4", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary/Monsters/Sahuagin", 
-    "organization": "Solitary, pair, team (5-8), patrol (11-20 plus 1 lieutenant of 3rd level and 1-2 sharks), band (20-80 plus 100% noncombatants, 1 lieutenant of 3rd level and 1 chieftain of 4th level per 20 adults, and 1-2 sharks), or tribe (70-160 plus 100% noncombatants, 1 lieutenant of 3rd level per 20 adults, 1 chieftain of 4th level per 40 adults, 9 guards of 4th level, 1-4 underpriestesses of 3rd-6th level, 1 priestess of 7th level, 1 baron of 6th-8th level, and 5-8 sharks)", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>К сожалению, ненасытные и жестокие сахваджины - один из наиболее процветающих морских народов. Их огромные города заполняют глубокие океанские впадины, а вблизи берегов расположено множество крепостей, откуда они совершают бесконечные набеги на врагов, живущих на побережье. Сахваджины горделивы и воинственны и редко заключают союзы с кем бы то ни было, рассматривая прочие морские народы (аболетов, мерфолков и им подобных) как соперников. Единственные существа, к которым они относятся с уважением и обожанием, - акулы, поскольку сахваджины склонны отождествлять себя с этими неутомимыми хищниками. Средний рост сахваджина - 7 футов, а вес - около 250 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>У сахваджинов часто встречаются полезные мутации, и мутанты почти всегда занимают правящие должности или место в верхушке общества. Самая частая мутация - дополнительная пара рук (что позволяет существу держать больше оружия или совершать две дополнительных атаки когтями). По слухам, существует редкая разновидность сахваджинов, называемая маленти, которая выглядит не как рыболюди, а как морские эльфы, сохраняя при этом жестокость и кровожадность сородичей. Маленти состоят при дворе сахваджинских правителей в роли шпионов и убийц, но говорят, что в глубинах моря существуют и целые их племена.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "15 (2d10+4)",
+  "weaknesses": "световая слепота",
+  "wisdom": "13",
+  "creature_type": "Гуманоидное чудовище",
+  "ranged": "тяжёлый арбалет +3 (1d10/19-20)",
+  "name": "Сахваджин",
+  "base_attack": "+2",
+  "skills": "Верховая езда +6, Внимание +6, Выживание +6, Дрессировка +1, Плавание +15, Скрытность +6",
+  "reflex": "+4",
+  "cmd": "15",
+  "cmb": "+4",
+  "will": "+4",
+  "url": "pfsrd://Bestiary/Monsters/Sahuagin",
+  "organization": "одиночка, пара, команда (5-8), патруль (11-20, 1 лейтенант 3 уровня и 1-2 акулы), группа (20-80 и 100% не участвующих в бою, 1 лейтенант 3 уровня и 1 вождь 4 уровня на 20 взрослых и 1-2 акулы) или племя (70-160 и 100% не участвующих в бою, 1 лейтенант 3 уровня на 20 взрослых, 1 вождь 4 уровня на 40 взрослых, 9 стражей 4 уровня, 1-4 служки 3-6 уровня, 1 священница 7 уровня, 1 барон 6-8 уровня и 5-8 акул)",
+  "creature_subtype": "подводный"
 }

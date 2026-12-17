@@ -1,0 +1,96 @@
+{
+  "name": "Вождь гоблинов",
+  "engName": "Goblin warchief",
+  "type": "creature",
+  "source": "Starter",
+  "url": "https://pathfinder.family/bestiary/beast/goblinWarchief",
+  "cr": "1",
+  "xp": "400",
+  "alignment": "",
+  "size": "Небольшой",
+  "creature_type": "Гуманоид",
+  "creature_subtype": "",
+  "super_race": "Нейтральный злой небольшой гуманоид (гоблиноид).",
+  "init": "+5",
+  "senses": "ночное зрение 60 футов; Внимание +4",
+  "aura": "",
+  "ac": "14, касание 12, врасплох 12 (+1 Лвк, +2 броня, +1 уклонение)",
+  "hp": "16",
+  "fortitude": "+1",
+  "reflex": "+2",
+  "will": "+4",
+  "defensive_abilities": "",
+  "dr": "",
+  "immune": "",
+  "resist": "",
+  "sr": "",
+  "weaknesses": "",
+  "speed": "30 футов",
+  "melee": "длинный меч +2 (1d6)",
+  "ranged": "пилум +3 (1d4)",
+  "space": "",
+  "reach": "",
+  "special_attacks": "",
+  "spells": [
+    {
+      "spells prepared": "<p class=\"indent\"><b>Подготовленные заклинания (УЗ 3):</b></p>\n<ul>\n    <li>1 - пылающие руки (СЛ 12), исцеление легких ранений, сон (СЛ 12).</li>\n    <li>0 (неограниченно) - обнаружение магии, свет, чтение магических текстов, первая помощь.</li>\n</ul>"
+    }
+  ],
+  "base_attack": "",
+  "cmb": "",
+  "cmd": "",
+  "strength": "10",
+  "dexterity": "12",
+  "constitution": "10",
+  "intelligence": "10",
+  "wisdom": "12",
+  "charisma": "6",
+  "feats": "",
+  "skills": "Внимание +4, Скрытность +11, Плавание +1",
+  "racial_modifiers": "",
+  "languages": "гоблинский",
+  "special_qualities": "",
+  "gear": "кожаный доспех, длинный меч, пилумы (2), зелье исцеления легких ранений",
+  "combat_gear": "",
+  "other_gear": "",
+  "environment": "",
+  "organization": "",
+  "treasure": "",
+  "description": "Вожаки гоблинов мало отличаются от своих подданных - разве что они куда более заносчивы и любят злоупотреблять своей властью. Некоторые из них владеют магией, с помощью которой наказывают провинившихся и издеваются над собственными прислужниками. Гоблин-вождь может называть себя «королем», «вожаком» или «вождем».",
+  "body": "",
+  "sections": [
+    {
+      "type": "section",
+      "name": "Особые способности",
+      "sections": [
+        {
+          "type": "ability",
+          "name": "Мистическая связь",
+          "body": "раз в день гоблин-вождь может использовать её, чтобы сотворить одно из своих заклинаний первого круга, даже если сегодня он его уже применял."
+        }
+      ]
+    }
+  ],
+  "api_extra": {
+    "isUnique": true,
+    "names": "Вождь гоблинов",
+    "climate": {
+      "name": "Умеренный",
+      "alias": "temperate"
+    },
+    "terrain": {
+      "name": "Лес/джунгли",
+      "alias": "forestJungle"
+    },
+    "parent": {
+      "name": "Гоблин",
+      "alias": "goblin"
+    },
+    "roles": [
+      {
+        "name": "Любая роль",
+        "alias": "any"
+      }
+    ]
+  }
+}

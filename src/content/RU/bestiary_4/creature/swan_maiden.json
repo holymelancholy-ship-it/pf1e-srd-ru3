@@ -1,84 +1,84 @@
 {
-    "dexterity": "20", 
-    "ac": "20, touch 15, flat-footed 15 (+4 armor, +4 Dex, +1 dodge, +1 natural)", 
-    "intelligence": "10", 
-    "racial_modifiers": "+4 Stealth", 
-    "resist": "cold 10, electricity 10", 
-    "melee": "mwk rapier +11 (1d6+1/18\u201320)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "30 ft., fly 40 ft. (good)", 
-    "alignment": "CG", 
-    "size": "Medium", 
-    "languages": "Common, Sylvan", 
-    "strength": "13", 
-    "constitution": "15", 
-    "treasure": "standard (chain shirt, mwk longsword, longbow with 20 arrows, other treasure)", 
-    "init": "+5", 
-    "environment": "temperate lakes or swamps", 
-    "source": "Bestiary 4", 
-    "charisma": "15", 
-    "fortitude": "+5", 
-    "spells": [
+  "dexterity": "20",
+  "ac": "20, касание 15, врасплох 15 (+4 броня, +4 Лвк, +1 уклонение, +1 естественная броня)",
+  "intelligence": "10",
+  "racial_modifiers": "+4 Скрытность",
+  "resist": "холод 10, электричество 10",
+  "melee": "искусно сделанная рапира +11 (1d6+1/18–20)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "30 футов, полёт 40 футов (хорошая маневренность)",
+  "alignment": "ХД",
+  "size": "Средний",
+  "languages": "всеобщий, сильван",
+  "strength": "13",
+  "constitution": "15",
+  "treasure": "обычные (Кольчужная рубаха, искусно сделанный длинный меч, длинный лук при атаке 20 стрелами, прочие сокровища)",
+  "init": "+5",
+  "environment": "умеренные озёра или болота",
+  "source": "Bestiary 4",
+  "charisma": "15",
+  "fortitude": "+5",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\">Псевдозаклинания (УЗ 10; концентрация +12)<br>Неограниченно — пляшущие огоньки<br>1/день — замешательство (СЛ 16), глубокий сон (СЛ 15), опутывание (СЛ 13), блестки (СЛ 14), полноценный образ (СЛ 15)</p>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Ловкий маневр, Уворот, Атака в полете, Эксперт (Внимание), Фехтование",
+  "senses": "сумеречное зрение; Внимание +14",
+  "description": "Эта высокая, царственная женщина одета в длинный плащ из девственно белых лебединых перьев и серебристые доспехи с крылатым шлемом.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Swan Maiden/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 10th; concentration +12)<p class=\"stat-block-2\">At will-<i>dancing lights</i></p><p class=\"stat-block-2\">1/day-<i>confusion</i> (DC 16), <i>deep slumber</i> (DC 15), <i>entangle</i> (DC 13), <i>glitterdust</i> (DC 14), <i>major image</i> (DC 15)</p>"
+          "body": ": без плаща из перьев дева-лебедь не сможет использовать свою способность смена формы.",
+          "name": "Плащ из перьев (Feather Cloak) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Swan Maiden/Special Abilities/Feather Cloak",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
+        {
+          "body": ": дева-лебедь может превратить согласную добрую гуманоидную женщину в деву-лебедя с помощью ритуала, занимающего 24 часа. Гуманоид теряет класс и особенности народа.",
+          "name": "Ритуал превращения (Transformation Ritual) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Swan Maiden/Special Abilities/Transformation Ritual",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Agile Maneuvers, Dodge, Flyby Attack, Skill Focus (Perception), Weapon Finesse", 
-    "senses": "low-light vision; Perception +14", 
-    "description": "This tall, regal woman is clad in a long cloak of pristine white swan feathers and silvery armor with a winged helm.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Swan Maiden/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Without her feather cloak, a swan maiden can't use her change shape ability.", 
-                    "name": "Feather Cloak", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Swan Maiden/Special Abilities/Feather Cloak", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A swan maiden can transform a willing good female humanoid into a swan maiden via a ritual that takes 24 hours. The humanoid loses her class and racial abilities.", 
-                    "name": "Transformation Ritual", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Swan Maiden/Special Abilities/Transformation Ritual", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Swan maidens are fey shapechangers who vow to protect unspoiled wilds from the encroachment of civilization or evil. They live in small flocks along secluded lakeshores. Because stealing a swan maiden's cloak robs her of her shapechanging ability, most maidens avoid humanoids and take up armor and weapons to defend themselves.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }
-    ], 
-    "hp": "55 (10d6+20)", 
-    "wisdom": "12", 
-    "creature_type": "Fey", 
-    "special_qualities": "change shape (trumpeter swan, beast shape I), feather cloak, trackless step, transformation ritual", 
-    "dr": "5/cold iron", 
-    "ranged": "longbow +10 (1d8/\u00d73)", 
-    "name": "Swan Maiden", 
-    "base_attack": "+5", 
-    "skills": "Acrobatics +11, Bluff +10, Fly +20, Knowledge (nature) +8, Perception +14, Sense Motive +9, Stealth +20", 
-    "reflex": "+12", 
-    "cmd": "22", 
-    "cmb": "+10", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 4/Monsters/Swan Maiden", 
-    "sr": "17", 
-    "organization": "solitary, pair, or flock (3\u201310)", 
-    "creature_subtype": "shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Девы-лебеди — это феи-перевёртыши, которые клянутся защищать нетронутую дикую природу от вторжения цивилизации или зла. Они живут небольшими стаями вдоль укромных берегов озёр. Поскольку кража плаща девы-лебедя лишает её способности менять форму, большинство дев избегают гуманоидов и берут в руки доспехи и оружие, чтобы защитить себя.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "55 (10d6+20)",
+  "wisdom": "12",
+  "creature_type": "Фея",
+  "special_qualities": "смена облика (лебедь-трубач, облик зверя I), плащ из перьев, бесследный шаг, ритуал превращения",
+  "dr": "5/холодное железо",
+  "ranged": "длинный лук +10 (1d8/×3)",
+  "name": "Дева-лебедь",
+  "base_attack": "+5",
+  "skills": "Акробатика +11, Блеф +10, Полет +20, Знание (природа) +8, Внимание +14, Проницательность +9, Скрытность +20",
+  "reflex": "+12",
+  "cmd": "22",
+  "cmb": "+10",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 4/Monsters/Swan Maiden",
+  "sr": "17",
+  "organization": "одиночка, пара, или стая (3–10)",
+  "creature_subtype": "перевёртыш"
 }

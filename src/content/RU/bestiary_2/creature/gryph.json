@@ -1,82 +1,82 @@
 {
-    "dexterity": "15", 
-    "ac": "13, touch 13, flat-footed 11 (+2 Dex, +1 size)", 
-    "special_attacks": "implant eggs", 
-    "intelligence": "2", 
-    "melee": "bite +5 (1d6/&times;3), claw +5 (grab)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "30 ft., fly 50 ft. (good)", 
-    "alignment": "NE", 
-    "size": "Small", 
-    "strength": "11", 
-    "constitution": "14", 
-    "treasure": "incidental", 
-    "init": "+2", 
-    "environment": "temperate forests or underground", 
-    "source": "Bestiary 2", 
-    "charisma": "7", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "feats": "Weapon Finesse", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +5", 
-    "description": "This hawk-sized avian looks much like a six-legged stork. Its feathers are unkempt and greasy, and its beak is razor-sharp.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "12, касание 12, врасплох 10 (+2 Лвк)",
+  "special_attacks": "имплантация яиц",
+  "intelligence": "2",
+  "melee": "укус +5 (1d6/x3), коготь +5 (захват)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "30 футов, полет 50 футов (хорошая маневренность)",
+  "alignment": "НЗ",
+  "size": "Небольшой",
+  "strength": "11",
+  "constitution": "14",
+  "treasure": "скудные",
+  "init": "+2",
+  "environment": "леса с умеренным климатом или подземелья",
+  "source": "Bestiary 2",
+  "charisma": "7",
+  "fortitude": "+5",
+  "type": "creature",
+  "feats": "Фехтование",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +5",
+  "description": "Эта птица размером с ястреба очень похожа на шестиногого аиста. Её перья неопрятные и сальные, а клюв острый как бритва.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Gryph/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Gryph/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A gryph can use its grab attack on a creature of up to Medium size. It has a +4 racial bonus on grapple checks to maintain a grapple (in addition to the +4 from the grab ability).", 
-                    "name": "Grab", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Gryph/Special Abilities/Grab", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per day, a gryph can implant eggs into a helpless target or a target it is grappling. As a full-round action, the gryph extends an ovipositor from its abdomen and penetrates the victim's flesh by making a successful sting attack (+5 melee). On a hit, the ovipositor deals 1 point of damage and implants 1d4 eggs in the victim. The eggs draw nutrients from the target's flesh, and give the target the sickened condition. The eggs grow swiftly, hatching in a mere 1d4 minutes into ravenous gryph chicks that immediately burrow out of the victim's body. This deals 2 points of Constitution damage per gryph chick, after which the hatchlings immediately take wing and fly away (if needed, use game statistics for a bat familiar to represent a hatchling). Removing implanted eggs requires a DC 20 Heal check (a full-round action); each attempt deals 1 hit point of damage. Although immunity to disease offers no special protection against gryph egg implantation, remove disease, heal, or similar effects automatically destroy any implanted gryph eggs.", 
-                    "name": "Implant Eggs", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Gryph/Special Abilities/Implant Eggs", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "грейф может использовать захват на существе до среднего размера. Он обладает бонусом народа +4 к проверкам захвата для поддержания захвата (в дополнение к +4 от способности захват",
+          "name": "Захват (Grab) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Gryph/Special Abilities/Grab",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Gryphs are bird-like creatures usually found underground, but they also favor dark and tangled forests. Gryphs normally survive on carrion and small animals, but take on larger game when driven by hunger or if they feel threatened. Most disturbing is their means of reproduction. Gryphs are hermaphroditic and mate frequently, such that their egg pouches are rarely empty. When they encounter a suitable host&mdash;a warm-blooded creature of size Small or larger, ideally alone&mdash;the gryphs swoop down, latch on to the target, and implant their eggs directly into its flesh. As long as the target is conscious, the flock continues its assault, though if the target flees the area, the gryphs return to their nest. The eggs quicken swiftly once implanted, and gryph chicks hatch forth mere minutes later in a bloody birth that is often fatal to the host.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Gryphs have a strange affinity for vermin, often lairing in close proximity to one or more insect swarms or vermin of Medium size or smaller. The insects avoid the gryphs instinctively, feeding off the remains of the flock's meals and on creatures too small for the gryphs to bother with.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Most gryphs have six legs, but some have four or even eight. Individual flocks are always made up of gryphs with the same number of limbs. A gryph is 3 feet tall and weighs 45 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "один раз в день грейф может имплантировать яйца в беспомощную цель или цель, которую он держит в захвате. В качестве действия полного хода грейф вытягивает яйцеклад из брюшка и пронзает плоть жертвы, совершая успешную атаку жалом (+5 в ближнем бою). При попадании яйцеклад наносит 1 пункт урона и имплантирует в жертву 1d4 яйца. Яйца вытягивают питательные вещества из плоти цели и вызывают у неё дезориентацию. Яйца растут быстро, из них всего за 1d4 минуты вылупляются хищные птенцы грейфов, которые немедленно выкапываются из тела жертвы. Это наносит 2 пункта урона Выносливости за каждого птенца грейфа, после чего птенцы немедленно взлетают и улетают (при необходимости используйте игровую статистику для фамильяра летучей мыши, представляющей птенца). Удаление имплантированных яиц требует проверки Лечения со СЛ 20 (действие полного хода); каждая попытка наносит 1 пункт урона. Хотя невосприимчивость к болезням не обеспечивает особой защиты от имплантации яйца грейфов, исцеление от болезней, излечение или нечто подобное автоматически уничтожает все имплантированные яйца грейфов.",
+          "name": "Имплантация яиц (Implant Eggs) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Gryph/Special Abilities/Implant Eggs",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "15 (2d10+4)", 
-    "wisdom": "12", 
-    "creature_type": "Magical Beast", 
-    "name": "Gryph", 
-    "base_attack": "+2", 
-    "skills": "Fly +8, Perception +5, Stealth +10", 
-    "reflex": "+5", 
-    "cmd": "13 (21 vs. trip)", 
-    "cmb": "+1 (+5 start grapple, +9 maintain grapple)", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary 2/Monsters/Gryph", 
-    "organization": "solitary, flock (2-8), or throng (9-20)"
+      ]
+    },
+    {
+      "body": "<p>Грейфы - птицеподобные существа, обычно живущие под землёй, но они также предпочитают тёмные и труднопроходимые леса. Грейфы обычно питаются падалью и мелкими животными, но охотятся на более крупную дичь, когда их преследует голод или если чувствуют угрозу. Больше всего беспокоит их способ размножения. Грейфы гермафродиты и часто спариваются, так что их мешки для яиц редко бывают пустыми. Когда они сталкиваются с подходящим хозяином - теплокровным существом небольшого размера или больше, в идеале в одиночку, - грейфы пикируют, цепляются за цель и внедряют яйца прямо в её плоть. Пока цель находится в сознании, стая продолжает нападение, хотя, если цель убегает из области, грейфы возвращаются в гнездо. Яйца быстро проклёвываются после имплантации, и всего через несколько минут вылупляются птенцы грейфов в кровавых родах, которые часто бывают фатальными для хозяина.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Грейфы имеют странную склонность к паразитам, часто устраивая логовища в непосредственной близости от одного или нескольких роёв насекомых или вредителей среднего размера или меньше. Насекомые инстинктивно избегают грейфов, питаясь остатками трапезы стаи и существами, слишком маленькими для грейфов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>У большинства грейфов шесть ног, но у некоторых четыре или даже восемь. Отдельные стаи всегда состоят из грейфов с одинаковым количеством конечностей. Рост грейфа составляет 3 фута, вес - 45 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "15 (2d10+4)",
+  "wisdom": "12",
+  "creature_type": "Волшебный зверь",
+  "name": "Грейф",
+  "base_attack": "+2",
+  "skills": "Полет +8, Внимание +5, Скрытность +10",
+  "reflex": "+5",
+  "cmd": "13 (21 против сбивания с ног)",
+  "cmb": "+1 (+5 при начале захвата, +9 для поддержания захвата)",
+  "will": "+1",
+  "url": "pfsrd://Bestiary 2/Monsters/Gryph",
+  "organization": "одиночка, стая (2-8) или толпа (9-20)"
 }

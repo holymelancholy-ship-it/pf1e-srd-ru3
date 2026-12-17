@@ -1,98 +1,98 @@
 {
-    "dexterity": "22", 
-    "ac": "21, touch 21, flat-footed 14 (+6 Dex, +1 dodge, +4 size)", 
-    "special_attacks": "distraction (DC 18), inhabit", 
-    "intelligence": "6", 
-    "resist": "fire 10", 
-    "melee": "swarm (3d6 plus distraction and poison)", 
-    "cr": "8", 
-    "xp": "4,800 each", 
-    "speed": "5 ft., fly 40 ft. (good)", 
-    "alignment": "LE", 
-    "size": "Diminutive", 
-    "languages": "Infernal", 
-    "strength": "1", 
-    "constitution": "14", 
-    "space": "10 ft.", 
-    "treasure": "incidental", 
-    "init": "+10", 
-    "environment": "any (Hell)", 
-    "source": "Bestiary 3", 
-    "charisma": "9", 
-    "immune": "swarm traits, weapon damage", 
-    "fortitude": "+10", 
-    "type": "creature", 
-    "feats": "Ability Focus (poison), Dodge, Improved Initiative, Iron Will, Skill Focus (Perception), Toughness", 
-    "senses": "darkvision 60 ft.; Perception +4", 
-    "description": "This hideous, buzzing cloud of insects is comprised of black and yellow wasps with hungry red eyes. ", 
-    "sections": [
+  "dexterity": "22",
+  "ac": "17, касание 17, врасплох 10 (+6 Лвк, +1 уклонение)",
+  "special_attacks": "тошнотворность (СЛ 18), заселение",
+  "intelligence": "6",
+  "resist": "огонь 10",
+  "melee": "стая (3d6, тошнотворность и яд)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "5 футов, полёт 40 футов (хорошая маневренность)",
+  "alignment": "ПЗ",
+  "size": "Миниатюрный",
+  "languages": "дьявольский",
+  "strength": "1",
+  "constitution": "14",
+  "space": "10 футов",
+  "treasure": "скудные",
+  "init": "+10",
+  "environment": "среда любая (Ад)",
+  "source": "Bestiary 3",
+  "charisma": "9",
+  "immune": "особенности стаи, урон от оружия",
+  "fortitude": "+10",
+  "type": "creature",
+  "feats": "Усиленная способность (яд), Уворот, Улучшенная инициатива, Стальная воля, Эксперт (Внимание), Живучесть",
+  "senses": "ночное зрение 60 футов; Внимание +4",
+  "description": "Это ужасное жужжащее облако насекомых состоит из чёрных и жёлтых ос с голодными красными глазами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Swarm/Hellwasp/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Swarm/Hellwasp/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "<p>A hellwasp swarm can enter the body of a helpless or dead creature by crawling into its mouth and other orifices. Inhabiting a body requires 1 minute, and the victim must be Small, Medium, or Large. The swarm can abandon the body at any time as a full-round action. Any attack against the host deals half damage to the hellwasp swarm as well, although the swarm's DR, resistances, and immunities may negate some or all of this damage.When a hellwasp swarm inhabits a dead body, it effectively transforms the corpse into a zombie of the appropriate size under the swarm's control. If a hellwasp swarm inhabits a living victim, it can neutralize the effects of its own poison and control the victim's movement and actions as if using dominate monster. Hellwasps quickly consume a living victim, dealing 2d4 points of Constitution damage per hour.</p><p>A hellwasp-inhabited creature is easy to spot, since its skin crawls with the forms of the insects inside. A swarm can attempt a Disguise check to conceal its inhabitation of a host, with a &ndash;4 penalty if currently inhabiting a Small host.</p><p>A remove disease or heal spell cast on an inhabited victim forces the hellwasp swarm to abandon its host.</p>", 
-                    "name": "Inhabit", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Swarm/Hellwasp/Special Abilities/Inhabit", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Swarm:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Swarm/Hellwasp/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Hellwasp Swarm Venom", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Swarm/Hellwasp/Special Abilities/Poison/Hellwasp Swarm Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d6 Dexterity", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 20", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "рой ос Преисподней может проникнуть в тело беспомощного или мёртвого существа через рот или другие отверстия. Заселение тела занимает 1 минуту, цель должна быть небольшого, среднего или крупного размера. Рой может в любой момент покинуть тело переносчика в качестве действия полного хода. Все атаки по переносчику наносят также половину урона рою ос Преисподней, однако СУ, устойчивость и невосприимчивость роя могут снизить или полностью поглотить этот урон. <p>Когда рой ос Преисподней заселяет мёртвое тело, он фактически превращает это тело в зомби соответствующего размера, который подчиняется рою. Если рой заселяет живое существо, то может нейтрализовать собственный яд и управлять движениями и действиями жертвы, как если бы использовал подчинение чудовища. Живую жертву рой ос Преисподней быстро пожирает, нанося ей по 2d4 урона Выносливости в час.</p> <p>Заселённое осами существо узнать нетрудно: его кожа шевелится из-за ползающих внутри насекомых. Рой может пройти проверку Маскировки, чтобы скрыть своё присутствие в теле жертвы, но если жертва небольшая, он получает штраф -4 к этой проверке.</p> <p>Заклинание исцеление от болезней или излечение, сотворённое на поражённое существо, заставляет рой покинуть переносчика.</p>",
+          "name": "Заселение (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Swarm/Hellwasp/Special Abilities/Inhabit",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Even Hell's fiendish inhabitants know to stay clear of the maddening buzz of hellwasp swarms. While individual hellwasps are mindless, when swarmed together they gain a hive mind that torments the living and the dead alike. Sages and diabolists argue as to why this happens, but a favored explanation is that all hellwasps contain the dispersed soul of some greater devil, scattered and imprisoned by his rivals for infractions lost to mortal knowledge. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though intelligent, these swarms are often difficult to understand and reason with. A hellwasp swarm can speak in a fashion with its myriad droning wings. The chatter is often little more than repetitive mantras of insults and the voicing of the twisted and base desires of the swarm. A hellwasp swarm has little use for reason, diplomacy, or discourse in other circumstances, for its desires are as savage as its home plane.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "стая - ранение; Испытание: Стойкости со СЛ 20; Частота: 1/раунд до 6 раундов; Действие: 1d6 урона Лвк; Лечение: 2 испытания подряд.",
+          "name": "Яд (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Swarm/Hellwasp/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Hellwasp Swarm Venom",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Swarm/Hellwasp/Special Abilities/Poison/Hellwasp Swarm Venom",
+              "contracted": "ранение",
+              "effect": "1d6 Dexterity",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 20",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "90 (12d8+36)", 
-    "reach": "0 ft.", 
-    "wisdom": "13", 
-    "creature_type": "Vermin", 
-    "dr": "10/good", 
-    "name": "Swarm, Hellwasp", 
-    "base_attack": "+9", 
-    "skills": "Fly +25, Perception +4, Stealth +24", 
-    "reflex": "+10", 
-    "cmd": "&mdash", 
-    "cmb": "-", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 3/Monsters/Swarm/Hellwasp", 
-    "organization": "solitary, pair, or infestation (3-6)", 
-    "creature_subtype": "extraplanar, swarm"
+      ]
+    },
+    {
+      "body": "<p>Даже злобные обитатели Преисподней знают, что нужно держаться подальше от сводящего с ума роя ос Преисподней. В то время как отдельные осы Преисподней лишены разума, когда они собираются вместе, они обретают коллективный разум, который одинаково мучает как живых, так и мёртвых. Мудрецы и дьяволисты спорят о том, почему это происходит, но излюбленное объяснение состоит в том, что все осы Преисподней содержат рассеянную душу некоего великого дьявола, рассеянную и скованную его соперниками за нарушения, о которых смертные уже не помнят.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя эти стаи разумны, их часто трудно понять и договориться. Рой ос Преисподней может как-то говорить своими бесчисленными гудящими крыльями. Болтовня часто представляет собой не что иное, как повторяющиеся мантры оскорблений и высказывание извращенных и низменных желаний роя. Рой ос Преисподней мало пригоден для убеждений, дипломатии или дискурса в других обстоятельствах, поскольку его желания столь же дики, как и его родной план.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "90 (12d8+36)",
+  "reach": "0 футов",
+  "wisdom": "13",
+  "creature_type": "Вредитель",
+  "dr": "10/добро",
+  "name": "Рой ос Преисподней",
+  "base_attack": "+9",
+  "skills": "Полёт +25, Внимание +4, Скрытность +24",
+  "reflex": "+10",
+  "cmd": "&mdash",
+  "cmb": "-",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 3/Monsters/Swarm/Hellwasp",
+  "organization": "одиночка, пара, заражение (3-6)",
+  "creature_subtype": "экстрапланарный, рой"
 }

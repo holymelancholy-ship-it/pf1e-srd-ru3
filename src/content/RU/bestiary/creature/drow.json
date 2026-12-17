@@ -1,206 +1,206 @@
 {
-    "dexterity": "15", 
-    "ac": "15, touch 12, flat-footed 13 (+2 armor, +2 Dex, +1 shield)", 
-    "intelligence": "10", 
-    "racial_modifiers": "+2 Perception", 
-    "melee": "rapier +2 (1d6/18-20)", 
-    "cr": "1/3", 
-    "xp": "135", 
-    "speed": "30 ft.", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "languages": "Elven, Undercommon", 
-    "strength": "11", 
-    "constitution": "10", 
-    "immune": "sleep", 
-    "treasure": "NPC Gear (leather armor, light steel shield, rapier, hand crossbow with 20 bolts, drow poison [2 doses], 3d6 gp, other treasure)", 
-    "init": "+2", 
-    "environment": "underground", 
-    "source": "Bestiary", 
-    "charisma": "10", 
-    "fortitude": "+2", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "15, касание 12, врасплох 13 (+2 Лвк, +2 броня, +1 щит)",
+  "intelligence": "10",
+  "racial_modifiers": "+2 к Вниманию",
+  "melee": "рапира +2 (1d6/18-20)",
+  "cr": "1/3",
+  "xp": "135",
+  "speed": "30 футов",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "languages": "подземный, эльфийский",
+  "strength": "11",
+  "constitution": "10",
+  "immune": "сон",
+  "treasure": "снаряжение ПВ (кожаный доспех, лёгкий стальной щит, рапира, ручной арбалет с 20 болтами, яд дроу [2 дозы], 3d6 зм, другие сокровища)",
+  "init": "+2",
+  "environment": "подземелья (пещеры)",
+  "source": "Bestiary",
+  "charisma": "10",
+  "fortitude": "+2",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 1):</b></p>\n<ul>\n    <li>1/день - пляшущие огоньки, тьма, фейское сияние.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Фехтование",
+  "senses": "ночное зрение 120 футов; Внимание +2",
+  "description": "Эта темнокожая эльфийка приготовилась к бою. У неё серебристые волосы, а глаза абсолютно белые и лишены зрачков.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 1st)<p class=\"stat-block-2\">1/day-<i>dancing lights, darkness, faerie fire</i></p>"
+          "body": "Дроу умеют обращаться с ядами и не могут случайно отравить себя. Они предпочитают особый токсин, вызывающий потерю сознания, - это позволяет захватывать рабов без особых усилий. Яд дроу - ранение; Испытание: Стойкости со СЛ 13; Частота: 1/минута до 2 минут; Первичное действие: потеря сознания на 1 минуту; Вторичное действие: потеря сознания на 2d4 часа; Лечение: 1 испытание.",
+          "name": "Специалист по ядам (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Special Abilities/Poison Use",
+          "sections": [
+            {
+              "name": "Яд дроу",
+              "secondary_effect": "потеря сознания на 2d4 часа",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Special Abilities/Poison Use/Drow Poison",
+              "contracted": "ранение",
+              "subtype": "poison",
+              "cure": "1 испытание",
+              "frequency": "1/минута до 2 минут",
+              "initial_effect": "потеря сознания на 1 минуту",
+              "save": "Стойкости со СЛ 13",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Weapon Finesse", 
-    "senses": "darkvision 120 ft.; Perception +2", 
-    "description": "This dark-skinned elf stands in a battle-ready pose, her hair silver and eyes white and pupilless.", 
-    "sections": [
+      ]
+    },
+    {
+      "body": "<p>Хоть дроу и состоят с эльфами в родстве, их в лучшем случае можно считать злыми и подлыми дальними родственниками. Эти хитрые существа, иногда называемые тёмными эльфами, обитают в пещерах и тоннелях глубоко под землёй, где правят огромными городами при помощи силы и страха. Дроу поклоняются демонам и порабощают большинство встреченных народов, поэтому мало кого из подземных обитателей боятся и ненавидят так же сильно, как их.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Дроу ниже и стройнее обычных эльфов, но в остальном их телосложение мало отличается. У дроу тёмная кожа, чей цвет варьируется от чёрного до дымчато-лилового. У большинства дроу белые или серебристые волосы, а глаза белые или красные, хотя встречаются и другие цвета.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Общество дроу управляется высокорожденными, а они, в свою очередь, находятся под пятой жестоких и опасных матриархов, которые постоянно плетут интриги и стараются уничтожить соперников как в других благородных домах, так и в собственной семье. Большая часть дроу - обычные солдаты и горожане (их параметры и представлены выше), но высокорожденные более сильны и опасны и подробно описаны на следующей странице.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>В бою дроу абсолютно беспощадны и сражаются без намёка на честь и жалость. Они предпочитают нападать из засады или заманить противника в место, где будут иметь явное преимущество. Если что-то пойдёт не так, дроу немедленно сбегут, оставив рабов и приспешников прикрывать отступление.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Drow are defined by their class levels&mdash;they do not possess racial Hit Dice. All drow have the following racial traits.</p>",
+      "name": "Drow",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow",
+      "type": "race",
+      "subtype": "monster_race",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Drow are skilled in the use of poison and never risk accidentally poisoning themselves. Drow favor an insidious toxin that causes its victims to lapse into unconsciousness&mdash;this poison allows drow to capture slaves with great ease.", 
-                    "name": "Poison Use", 
-                    "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Special Abilities/Poison Use", 
-                    "sections": [
-                        {
-                            "name": "Drow Poison", 
-                            "secondary_effect": "unconsciousness for 2d4 hours", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Special Abilities/Poison Use/Drow Poison", 
-                            "contracted": "injury", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/minute for 2 minutes", 
-                            "initial_effect": "unconsciousness for 1 minute", 
-                            "save": "Fortitude DC 13", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "<p>Drow are nimble and manipulative.</p>",
+          "source": "Bestiary",
+          "type": "section",
+          "name": "+2 Dexterity, +2 Charisma, -2 Constitution"
+        },
         {
-            "body": "<p>Although related to the elves, the drow are a vile and evil cousin at best. Sometimes called dark elves, these cunning creatures prowl the caves and tunnels of the world below, ruling vast subterranean cities through fear and might. Worshiping demons and enslaving most races they encounter, the drow are among the underworld's most feared and hated denizens.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
+          "body": "<p>Drow are Medium creatures, and have no bonuses or penalties due to their size.</p>",
+          "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Medium",
+          "type": "section",
+          "name": "Medium",
+          "source": "Bestiary"
+        },
         {
-            "body": "<p>Drow are shorter and a bit more slender than their surface-dwelling kin, but they are otherwise physically similar. Drow have dark skin, ranging from black to a hazy purple hue. Most drow have white or silver hair and white or red eyes, but other colors are not unheard of.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
+          "body": "<p>Drow have a base speed of 30 feet.</p>",
+          "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Normal Speed",
+          "type": "section",
+          "name": "Обычная скорость",
+          "source": "Bestiary"
+        },
         {
-            "body": "<p>Drow society is ruled over by powerful nobility, themselves governed by sadistic and dangerous matriarchs who constantly plot and scheme against rival houses and lesser kin within their own families. The majority of drow are the common soldiers and decadent citizenry, with base stats as presented here&mdash;drow nobles are more powerful and dangerous, and are detailed below.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
+          "body": "<p>Drow can see in the dark up to 120 feet.</p>",
+          "source": "Bestiary",
+          "type": "section",
+          "name": "Ночное зрение"
+        },
         {
-            "body": "<p>In combat, drow are thoroughly ruthless, with little regard for fairness or mercy. They prefer to attack from ambush or to lure enemies into situations where they clearly have the upper hand. If things turn against them, drow are quick to flee, leaving slaves and minions to cover their escape.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
+          "body": "<p>Drow are immune to magic sleep effects and get a +2 racial bonus to saves against enchantment spells.</p>",
+          "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Drow Immunities",
+          "type": "section",
+          "name": "Drow Immunities",
+          "source": "Bestiary"
+        },
         {
-            "body": "<p>Drow are defined by their class levels&mdash;they do not possess racial Hit Dice. All drow have the following racial traits.</p>", 
-            "name": "Drow", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow", 
-            "type": "race", 
-            "subtype": "monster_race", 
-            "sections": [
-                {
-                    "body": "<p>Drow are nimble and manipulative.</p>", 
-                    "source": "Bestiary", 
-                    "type": "section", 
-                    "name": "+2 Dexterity, +2 Charisma, -2 Constitution"
-                }, 
-                {
-                    "body": "<p>Drow are Medium creatures, and have no bonuses or penalties due to their size.</p>", 
-                    "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Medium", 
-                    "type": "section", 
-                    "name": "Medium", 
-                    "source": "Bestiary"
-                }, 
-                {
-                    "body": "<p>Drow have a base speed of 30 feet.</p>", 
-                    "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Normal Speed", 
-                    "type": "section", 
-                    "name": "Normal Speed", 
-                    "source": "Bestiary"
-                }, 
-                {
-                    "body": "<p>Drow can see in the dark up to 120 feet.</p>", 
-                    "source": "Bestiary", 
-                    "type": "section", 
-                    "name": "Darkvision"
-                }, 
-                {
-                    "body": "<p>Drow are immune to magic sleep effects and get a +2 racial bonus to saves against enchantment spells.</p>", 
-                    "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Drow Immunities", 
-                    "type": "section", 
-                    "name": "Drow Immunities", 
-                    "source": "Bestiary"
-                }, 
-                {
-                    "body": "<p>Drow receive a +2 racial bonus on Perception checks.</p>", 
-                    "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Keen Senses", 
-                    "type": "section", 
-                    "name": "Keen Senses", 
-                    "source": "Bestiary"
-                }, 
-                {
-                    "body": "<p>Drow possess spell resistance equal to 6 plus their class levels.</p>", 
-                    "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Spell Resistance", 
-                    "type": "section", 
-                    "name": "Spell Resistance", 
-                    "source": "Bestiary"
-                }, 
-                {
-                    "body": "<p>A drow can cast <i>dancing lights</i>, <i>darkness</i>, and <i>faerie fire</i> each once per day, using his total character level as his caster level.</p>", 
-                    "source": "Bestiary", 
-                    "type": "section", 
-                    "name": "Spell-Like Abilities"
-                }, 
-                {
-                    "body": "<p>Abrupt exposure to bright light blinds drow for 1 round; on subsequent rounds, they are dazzled as long as they remain in the affected area.</p>", 
-                    "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Light Blindness", 
-                    "type": "section", 
-                    "name": "Light Blindness", 
-                    "source": "Bestiary"
-                }, 
-                {
-                    "body": "See Drow/Special Abilities/Poison Use</p>", 
-                    "source": "Bestiary", 
-                    "type": "link", 
-                    "name": "Poison Use"
-                }, 
-                {
-                    "body": "<p>Drow are proficient with the hand crossbow, rapier, and short sword.</p>", 
-                    "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Weapon Familiarity", 
-                    "type": "section", 
-                    "name": "Weapon Familiarity", 
-                    "source": "Bestiary"
-                }, 
-                {
-                    "body": "<p>Drow begin play speaking Elven and Undercommon. Drow with high Intelligence can choose bonus languages from the following: Abyssal, Aklo, Aquan, Common, Draconic, Drow Sign Language, Gnome, or Goblin.</p>", 
-                    "source": "Bestiary", 
-                    "type": "section", 
-                    "name": "Languages"
-                }, 
-                {
-                    "type": "section", 
-                    "sections": [
-                        {
-                            "body": "Drow Monster Entry", 
-                            "source": "Bestiary", 
-                            "type": "link"
-                        }
-                    ], 
-                    "name": "See Also", 
-                    "source": "Bestiary"
-                }
-            ]
+          "body": "<p>Drow receive a +2 racial bonus on Perception checks.</p>",
+          "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Keen Senses",
+          "type": "section",
+          "name": "Keen Senses",
+          "source": "Bestiary"
+        },
+        {
+          "body": "<p>Drow possess spell resistance equal to 6 plus their class levels.</p>",
+          "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Spell Resistance",
+          "type": "section",
+          "name": "Spell Resistance",
+          "source": "Bestiary"
+        },
+        {
+          "body": "<p>A drow can cast <i>dancing lights</i>, <i>darkness</i>, and <i>faerie fire</i> each once per day, using his total character level as his caster level.</p>",
+          "source": "Bestiary",
+          "type": "section",
+          "name": "Псевдозаклинания"
+        },
+        {
+          "body": "<p>Abrupt exposure to bright light blinds drow for 1 round; on subsequent rounds, they are dazzled as long as they remain in the affected area.</p>",
+          "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Light Blindness",
+          "type": "section",
+          "name": "Светобоязнь",
+          "source": "Bestiary"
+        },
+        {
+          "body": "See Drow/Special Abilities/Poison Use</p>",
+          "source": "Bestiary",
+          "type": "link",
+          "name": "Poison Use"
+        },
+        {
+          "body": "<p>Drow are proficient with the hand crossbow, rapier, and short sword.</p>",
+          "url": "pfsrd://Bestiary/Monsters/Drow/Drow/Drow/Weapon Familiarity",
+          "type": "section",
+          "name": "Знакомство с оружием",
+          "source": "Bestiary"
+        },
+        {
+          "body": "<p>Drow begin play speaking Elven and Undercommon. Drow with high Intelligence can choose bonus languages from the following: Abyssal, Aklo, Aquan, Common, Draconic, Drow Sign Language, Gnome, or Goblin.</p>",
+          "source": "Bestiary",
+          "type": "section",
+          "name": "Языки"
+        },
+        {
+          "type": "section",
+          "sections": [
+            {
+              "body": "Drow Monster Entry",
+              "source": "Bestiary",
+              "type": "link"
+            }
+          ],
+          "name": "См. также",
+          "source": "Bestiary"
         }
-    ], 
-    "hp": "5 (1d10)", 
-    "weaknesses": "light blindness", 
-    "wisdom": "9", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "poison use", 
-    "ranged": "hand crossbow +3 (1d4/19-20 plus poison)", 
-    "name": "Drow", 
-    "base_attack": "+1", 
-    "level": "warrior 1", 
-    "skills": "Perception +2, Stealth +2", 
-    "reflex": "+2", 
-    "cmd": "13", 
-    "cmb": "+1", 
-    "will": "-1; +2 vs. enchantment", 
-    "url": "pfsrd://Bestiary/Monsters/Drow/Drow", 
-    "sr": "7", 
-    "organization": "pair, squad (3-4), patrol (5-8), or war party (10-40)", 
-    "creature_subtype": "elf"
+      ]
+    }
+  ],
+  "hp": "5 (1d10)",
+  "weaknesses": "световая слепота",
+  "wisdom": "9",
+  "creature_type": "Гуманоид",
+  "special_qualities": "специалист по ядам",
+  "ranged": "ручной арбалет +3 (1d4/19-20 и яд)",
+  "name": "Дроу",
+  "base_attack": "+1",
+  "level": "warrior 1",
+  "skills": "Внимание +2, Скрытность +2",
+  "reflex": "+2",
+  "cmd": "13",
+  "cmb": "+1",
+  "will": "-1 (+2 против очарования)",
+  "url": "pfsrd://Bestiary/Monsters/Drow/Drow",
+  "sr": "7",
+  "organization": "пара, отряд (3-4), патруль (5-8) или взвод (10-40)",
+  "creature_subtype": "эльф"
 }

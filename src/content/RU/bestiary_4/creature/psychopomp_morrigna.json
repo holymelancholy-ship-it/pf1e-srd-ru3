@@ -1,100 +1,100 @@
 {
-    "dexterity": "19", 
-    "ac": "28, touch 13, flat-footed 25 (+8 armor, +3 Dex, +5 natural, +2 shield)", 
-    "special_attacks": "wrappings", 
-    "intelligence": "13", 
-    "resist": "cold 10, electricity 10", 
-    "melee": "2 slams +24 (2d6+6), 2 wrappings +19 (1d6+3 plus grab)", 
-    "cr": "13", 
-    "xp": "25,600", 
-    "speed": "40 ft. (30 ft. in armor), climb 15 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "languages": "Abyssal, Celestial, Infernal; speak with animals (including vermin), tongues", 
-    "strength": "22", 
-    "constitution": "18", 
-    "space": "5 ft.", 
-    "treasure": "standard (+2 glamered breastplate, other treasure)", 
-    "init": "+8", 
-    "environment": "any (Purgatory)", 
-    "source": "Bestiary 4", 
-    "charisma": "16", 
-    "immune": "death effects, disease, poison", 
-    "fortitude": "+10", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "28, касание 13, врасплох 25 (+3 Лвк, +8 броня, +2 щит, +5 естественная)",
+  "special_attacks": "обёртывание",
+  "intelligence": "13",
+  "resist": "холод 10, электричество 10",
+  "melee": "2 крушащих удара +24 (2d6+6), 2 обёртывания +19 (1d6+3 и захват)",
+  "cr": "13",
+  "xp": "25600",
+  "speed": "40 футов (30 футов в броне), лазание 15 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "languages": "демонический, небесный, дьявольский; разговор с животными (включая вредителей), полиглот",
+  "strength": "22",
+  "constitution": "18",
+  "space": "5 футов",
+  "treasure": "обычные (+2 обманчивый нагрудник, другие сокровища)",
+  "init": "+8",
+  "environment": "любая (Чистилище)",
+  "source": "Bestiary 4",
+  "charisma": "16",
+  "immune": "смертельные эффекты, болезни, яд",
+  "fortitude": "+10",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 12; концентрация +15):</b></p>\n<ul>\n\t<li>Неограниченно - обнаружение нежити, разговор с камнями.</li>\n\t<li>5/день - разговор с мертвым.</li>\n\t<li>3/день - призыв (7 круг, 1d4 гигантских тарантулов с шансом 75% или 1d4 стай пауков с шансом 100%).</li>\n</ul>"
+    },
+    {
+      "inquisitor spells known": "<p class=\"indent\"><b>Известные заклинания инквизитора (УЗ 12; концентрация +15):</b></p>\n<ul>\n\t<li>4 (3) - исцеление критических ранений, прорицание, свобода движений, невосприимчивость к заклинаниям.</li>\n\t<li>3 (5) - биография крови (СЛ 16), пространственный якорь, рассеивание магии, удержание нежити (СЛ 16).</li>\n\t<li>2 (6) - исповедь (СЛ 15), чтение мыслей (СЛ 15), паралич (гуманоид) (СЛ 15), невидимость, увидеть невидимое.</li>\n\t<li>1 (6) - отповедь (СЛ 14), приказ (СЛ 14), понимание языков, поспешное отступление, убежище (СЛ 14), гнев.</li>\n\t<li>0 - кровотечение (СЛ 13), обнаружение магии, разрушение нежити, чтение магических текстов, просеять, первая помощь.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Защитная стойка, Боевые рефлексы, Отбивание стрел<sup>Д</sup>, Заклинания без реагентов<sup>Д</sup>, Следующий шаг, Улучшенная инициатива, Стальная воля, Убедительность, Преграда, Шаг вперед и удар",
+  "senses": "ночное зрение 60 футов, сумеречное зрение, духовное чутьё; Внимание +28",
+  "description": "Эта красивая женщина носит маску и полностью обёрнута паучьим шёлком. Волшебные фетиши украшают её одежду и посох.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Psychopomp/Morrigna/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th; concentration +15)<p class=\"stat-block-2\">At will-<i>detect undead</i>, <i>stone tell</i></p><p class=\"stat-block-2\">5/day-<i>speak with dead</i></p><p class=\"stat-block-2\">3/day-summon (level 7, 1d4 giant tarantulas [<i>Pathfinder RPG Bestiary 2</i> 256] 75% or 1d4 spider swarms 100%)</p>"
-        }, 
+          "body": "A morrigna casts spells as a 12th-level inquisitor.",
+          "source": "Bestiary 4",
+          "type": "section",
+          "name": "Spells"
+        },
         {
-            "inquisitor spells known": "(CL 12th; concentration +15)<p class=\"stat-block-2\">4th (3/day)-<i>cure critical wounds</i>, <i>divination</i>, <i>freedom of movement</i>, <i>spell immunity</i></p><p class=\"stat-block-2\">3rd (5/day)-<i>blood biography</i> (DC 16), <i>dimensional anchor</i>, <i>dispel magic</i>, <i>halt undead</i> (DC 16)</p><p class=\"stat-block-2\">2nd (6/day)-<i>confess</i> (DC 15), <i>detect thoughts</i> (DC 15), <i>hold person</i> (DC 15), <i>invisibility</i>, <i>see invisibility</i></p><p class=\"stat-block-2\">1st (6/day)-<i>bane</i> (DC 14), <i>command</i> (DC 14), <i>comprehend languages</i>, <i>expeditious retreat</i>, <i>sanctuary</i> (DC 14), <i>wrath</i></p><p class=\"stat-block-2\">0-<i>bleed</i> (DC 13), <i>detect magic</i>, <i>disrupt undead</i>, <i>read magic</i>, <i>sift</i>, <i>stabilize</i></p>"
+          "body": "морринья творит заклинания как инквизитор 12 уровня.",
+          "name": "Заклинания (Spells)",
+          "url": "pfsrd://Bestiary 4/Monsters/Psychopomp/Morrigna/Special Abilities/Spider Sight",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
+        {
+          "body": "обертывание паутиной морриньи даёт ей бонус щита +2 к КБ и позволяют совершать вторичные естественные атаки.",
+          "name": "Обёртывание (Wrappings) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Psychopomp/Morrigna/Special Abilities/Wrappings",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Combat Expertise, Combat Reflexes, Deflect ArrowsB, Eschew MaterialsB, Following Step, Improved Initiative, Iron Will, Persuasive, Step Up, Step Up and Strike", 
-    "senses": "darkvision 60 ft., low-light vision, spiritsense; Perception +28", 
-    "description": "This beautiful woman wears a mask and is completely wrapped in spider silk. Magical fetishes adorn her clothing and staff.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Psychopomp/Morrigna/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A morrigna casts spells as a 12th-level inquisitor.", 
-                    "source": "Bestiary 4", 
-                    "type": "section", 
-                    "name": "Spells"
-                }, 
-                {
-                    "body": "A morrigna can see through the eyes of a spider swarm she summons as though it were the sensor of an arcane eye spell. She does not have to concentrate to use this ability.", 
-                    "name": "Spider Sight", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Psychopomp/Morrigna/Special Abilities/Spider Sight", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A morrigna's web wrappings grant her a +2 shield bonus to AC and can make secondary natural attacks.", 
-                    "name": "Wrappings", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Psychopomp/Morrigna/Special Abilities/Wrappings", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Morrignas are Purgatory's investigators, bounty hunters, and assassins, tracking down those who flout the natural cycle of death and judgment. They stand 7 to 8 feet tall and weigh 200 to 250 pounds.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Many morrignas prefer to assume the appearances of those who have died. They ensure the smooth operation of death's bureaucratic machine by eliminating complications, dedicating their existence to wiping out any forces that circumvent or corrupt the natural cycle of death and judgment.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }
-    ], 
-    "hp": "171 (18d10+72); regeneration 5 (acid or fire)", 
-    "reach": "5 ft. (10 ft. with wrappings)", 
-    "wisdom": "17", 
-    "creature_type": "Outsider", 
-    "special_qualities": "change shape (any animal or humanoid), spirit touch", 
-    "dr": "10/adamantine", 
-    "name": "Psychopomp, Morrigna", 
-    "base_attack": "+18", 
-    "skills": "Bluff +15, Climb +11, Diplomacy +25, Disguise +15, Intimidate +17, Knowledge (planes) +13, Perception +28, Sense Motive +25, Sleight of Hand +10, Stealth +22, Survival +15, Swim +6", 
-    "reflex": "+15", 
-    "cmd": "38", 
-    "cmb": "+24 (+28 grapple)", 
-    "will": "+16", 
-    "url": "pfsrd://Bestiary 4/Monsters/Psychopomp/Morrigna", 
-    "sr": "24", 
-    "organization": "solitary of group (3\u201315)", 
-    "creature_subtype": "extraplanar, psychopomp"
+      ]
+    },
+    {
+      "body": "<p>Морриньи - следователи Чистилища, охотники за головами и убийцы, выслеживающие тех, кто пренебрегает естественным циклом смерти и суда. Ростом они от 7 до 8 футов и весят от 200 до 250 фунтов.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Многие морриньи предпочитают принимать облик умерших. Они обеспечивают бесперебойную работу бюрократической машины смерти, устраняя сложности, посвящая своё существование уничтожению любых сил, которые обходят или искажают естественный цикл смерти и суда.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "171 (18d10+72); регенерация 5 (кислота или огонь)",
+  "reach": "5 футов (10 футов с обёртыванием)",
+  "wisdom": "17",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "смена формы (любое животное или гуманоид), духовное касание",
+  "dr": "10/адамантин",
+  "name": "Морринья",
+  "base_attack": "+18",
+  "skills": "Блеф +15, Лазание +11, Дипломатия +25, Маскировка +15, Запугивание +17, Знание (планы) +13, Внимание +28, Проницательность +25, Ловкость рук +10, Скрытность +22, Выживание +15, Плавание +6",
+  "reflex": "+15",
+  "cmd": "38",
+  "cmb": "+24 (+28 к захвату)",
+  "will": "+16",
+  "url": "pfsrd://Bestiary 4/Monsters/Psychopomp/Morrigna",
+  "sr": "24",
+  "organization": "одиночка или группа (3-15)",
+  "creature_subtype": "экстрапланарный, psychopomp"
 }

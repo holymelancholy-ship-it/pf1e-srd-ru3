@@ -1,85 +1,85 @@
 {
-    "dexterity": "13", 
-    "ac": "18, touch 11, flat-footed 17 (+1 Dex, +7 natural)", 
-    "special_attacks": "constrict (2d6+4 plus 1d6 fire), heat", 
-    "intelligence": "14", 
-    "racial_modifiers": "+4 Craft (armorsmithing, blacksmithing, and weaponsmithing)", 
-    "melee": "spear +11/+6 (1d8+4/&times;3 plus 1d6 fire), tail slap +6 (2d6+1 plus 1d6 fire and grab)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "20 ft.", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "languages": "Common, Ignan", 
-    "strength": "16", 
-    "constitution": "18", 
-    "space": "5 ft.", 
-    "treasure": "standard (spear, other nonflammable treasure)", 
-    "init": "+1", 
-    "environment": "any (Plane of Fire)", 
-    "source": "Bestiary", 
-    "charisma": "13", 
-    "immune": "fire", 
-    "fortitude": "+10", 
-    "type": "creature", 
-    "feats": "Cleave, Iron Will, Power Attack, Skill Focus (Perception)", 
-    "senses": "darkvision 60 ft.; Perception +16", 
-    "description": "This snake-bodied humanoid hisses with anger. Spines of crackling flame dance along the creature's blackened, fiery-red scales.", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "18, касание 11, врасплох 17 (+1 Лвк, +7 естественная)",
+  "special_attacks": "жар, сдавливание (2d6+4 и 1d6 урона огнём)",
+  "intelligence": "14",
+  "racial_modifiers": "+4 к Ремеслу (бронник, кузнец и оружейник)",
+  "melee": "копьё +11/+6 (1d8+4/×3 и 1d6 урона огнём), удар хвостом +6 (2d6+1, 1d6 урона огнём и захват)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "20 футов",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "languages": "всеобщий, игнан",
+  "strength": "16",
+  "constitution": "18",
+  "space": "5 футов",
+  "treasure": "обычные (копьё, другие негорючие сокровища)",
+  "init": "+1",
+  "environment": "любая (план Огня)",
+  "source": "Bestiary",
+  "charisma": "13",
+  "immune": "огонь",
+  "fortitude": "+10",
+  "type": "creature",
+  "feats": "Бойня, Сокрушительный удар, Стальная воля, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов; Внимание +16",
+  "description": "Этот змееподобный гуманоид гневно шипит. На его огненнокрасной чешуе, покрытой копотью, пляшут потрескивающие язычки пламени.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Salamander/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Salamander/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A salamander generates so much heat that its mere touch deals an additional 1d6 points of fire damage. A salamander's metallic weapons also conduct this heat.", 
-                    "name": "Heat", 
-                    "url": "pfsrd://Bestiary/Monsters/Salamander/Special Abilities/Heat", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Salamanders are native to the Plane of Fire, where their legions of fierce warriors are much feared by the other inhabitants of the plane. Because some of the stronger elemental fire races enslave salamanders for their metalworking skill and fighting prowess, the salamanders hate the efreet and other inhabitants with a passion.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though their lairs typically hover in temperatures of 500 degrees F or more, salamanders can tolerate lower temperatures. They generally do so only when forced, and are even surlier and more short-tempered than normal in such environments. Although they hail from the Plane of Fire, the salamander race identifies more with the Abyss, and they hold demons (particularly those associated with fire, like balors and certain fire-themed demon lords) in great esteem. It's not unusual to encounter large groups of salamanders in the Abyss as a result.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Salamanders are often conjured to the Material Plane to serve as guardians or, more commonly, to craft weapons, armor, and other metalwork, for their skill in these areas is legendary. Salamanders also infest areas of the Material Plane where the boundaries between this world and the Plane of Fire have worn thin, such as in and near volcanoes.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Because their habitat is so extreme, salamanders only save treasure that can withstand high temperatures, such as swords, armor, jewels, rods, and other items made from high-melting-point metals. Salamander society is a cruel one based on power and the ability to subjugate those beneath oneself. Beings beneath a salamander that cause it discomfort are dealt a slow and painful death. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "саламандра производит так много жара, что каждое её прикосновение дополнительно наносит 1d6 урона огнём. Металлическое оружие саламандры тоже служит проводником этого жара.",
+          "name": "Жар (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Salamander/Special Abilities/Heat",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "76 (8d10+32)", 
-    "weaknesses": "vulnerability to cold", 
-    "reach": "5 ft. (10 ft. with tail)", 
-    "wisdom": "15", 
-    "creature_type": "Outsider", 
-    "dr": "10/magic", 
-    "name": "Salamander", 
-    "base_attack": "+8", 
-    "skills": "Acrobatics +12, Bluff +12, Craft (weaponsmithing) +17, Intimidate +12, Knowledge (planes) +13, Perception +16, Sense Motive +13, Stealth +12", 
-    "reflex": "+7", 
-    "cmd": "22 (can&apos;t be tripped)", 
-    "cmb": "+11 (+15 grapple)", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary/Monsters/Salamander", 
-    "organization": "solitary, pair, or cluster (3-5)", 
-    "creature_subtype": "extraplanar, fire"
+      ]
+    },
+    {
+      "body": "<p>Саламандры - коренные обитатели плана Огня, где легионы этих яростных воителей держат в страхе прочих существ. Некоторые из более сильных огненных народов стремятся поработить саламандр из-за их кузнечного мастерства и боевых умений, поэтому саламандры люто ненавидят ифритов и других местных обитателей.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>В логовах саламандр обычно поддерживается температура в 260 и более градусов. Они могут переносить и более низкие температуры, но делают это лишь вынужденно и становятся при этом гораздо более вспыльчивыми и сердитыми. Несмотря на то, что саламандры родом с плана Огня, им куда ближе по духу Бездна, и они питают глубокое уважение к демонам (особенно к тем, которые связаны с огнём, вроде балоров и некоторых огненных демонических владык). В результате в Бездне нередко встречаются большие группы саламандр.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Эти существа часто призываются на Материальный план, где служат стражами или, чаще, кузнецами, создающими оружие, броню и прочие металлические изделия, поскольку мастерство саламандр в этой области поистине легендарно. Саламандры также населяют Материальный план в тех местах, где грань между этим миром и планом Огня особенно тонка, например возле вулканов и даже в их жерлах.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Поскольку условия обитания саламандр столь экстремальны, они хранят лишь сокровища, способные выдерживать сильный жар: драгоценные камни, мечи, доспехи и прочие предметы из тугоплавких металлов. Общество саламандр отличается жестокостью и основывается на подчинении слабых сильным. Более слабые существа, причиняющие беспокойство саламандре, обречены на медленную и болезненную смерть.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "76 (8d10+32)",
+  "weaknesses": "уязвимость к холоду",
+  "reach": "5 футов (10 футов для удара хвостом)",
+  "wisdom": "15",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/магия",
+  "name": "Саламандра",
+  "base_attack": "+8",
+  "skills": "Акробатика +12, Блеф +12, Внимание +16, Запугивание +12, Знание (планы) +13, Проницательность +13, Ремесло (оружейник) +17, Скрытность +12",
+  "reflex": "+7",
+  "cmd": "22 (нельзя сбить с ног)",
+  "cmb": "+11 (+15 при захвате)",
+  "will": "+6",
+  "url": "pfsrd://Bestiary/Monsters/Salamander",
+  "organization": "одиночка, пара или гнездо (3-5)",
+  "creature_subtype": "экстрапланарный, огненный"
 }

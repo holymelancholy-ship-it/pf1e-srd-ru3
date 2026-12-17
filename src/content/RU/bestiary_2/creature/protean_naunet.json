@@ -1,102 +1,102 @@
 {
-    "dexterity": "17", 
-    "ac": "20, touch 12, flat-footed 17 (+3 Dex, +8 natural, -1 size)", 
-    "special_attacks": "adaptive strike, coalesce chaos, constrict (1d6+5)", 
-    "intelligence": "11", 
-    "resist": "electricity 10, sonic 10", 
-    "melee": "bite +14 (1d8+5) , tail slap +11 (1d6+2 plus grab), 2 tentacles +11 (1d6+2 plus confusion)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "30 ft., fly 30 ft. (perfect), swim 30 ft.", 
-    "alignment": "CN", 
-    "size": "Large", 
-    "languages": "Abyssal, Protean", 
-    "strength": "20", 
-    "constitution": "20", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+7", 
-    "environment": "any (Limbo)", 
-    "source": "Bestiary 2", 
-    "charisma": "15", 
-    "immune": "acid, polymorph", 
-    "fortitude": "+11", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "21, касание 13, врасплох 18 (+3 Лвк, +8 естественная)",
+  "special_attacks": "адаптивный удар, сгущающийся хаос, сдавливание (1d6+5)",
+  "intelligence": "11",
+  "resist": "звук 10, электричество 10",
+  "melee": "укус +14 (1d8+5), удар хвостом +11 (1d6+2 и захват), 2 щупальца +11 (1d6+2 и замешательство)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "30 футов, плавание 30 футов, полёт 30 футов (безупречная маневренность)",
+  "alignment": "ХН",
+  "size": "Крупный (высокий)",
+  "languages": "демонический, протеанский",
+  "strength": "20",
+  "constitution": "20",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "+7",
+  "environment": "любая (Лимб)",
+  "source": "Bestiary 2",
+  "charisma": "15",
+  "immune": "кислота, полиморфизм",
+  "fortitude": "+11",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 7; концентрация +9):</b></p>\n<ul>\n    <li>постоянные - определение мировоззрения (принципиальность).</li>\n    <li>неограниченно - дверь в пространстве (только сам заклинатель и 50 фунтов предметов), кислотная стрела, облако тумана, разбивающий звук (СЛ 14).</li>\n    <li>1/день - молот хаоса (СЛ 16).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Молниеносная реакция, Мультиатака, Уверенное владение оружием (укус), Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов, слепое чутьё 30 футов, определение мировоззрения (принципиальность); Внимание +15",
+  "description": "Щупальца с щелкающими челюстями выходят из спины этого змеевидного существа, дополняя злобную пасть на его рептилоидном лице.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Protean/Naunet/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 7th; concentration +9)<p class=\"stat-block-2\">Constant-<i>detect law</i></p><p class=\"stat-block-2\">At will-<i>acid arrow</i>, <i>fog cloud</i>, <i>dimension door</i> (self plus 50 lbs. of objects only), <i>shatter</i> (DC 14)</p><p class=\"stat-block-2\">1/day-<i>chaos hammer</i> (DC 16)</p>"
+          "body": "естественное оружие нонета считается волшебным и хаотичным для преодоления СУ. Один раз за раунд в качестве свободного действия нонет может наделить своё естественное оружие свойствами адамантина, серебра или холодного железа, чтобы преодолевать и соответствующее СУ.",
+          "name": "Адаптивный удар (Adaptive Strike) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Protean/Naunet/Special Abilities/Adaptive Strike",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "когда нонет успешно поражает существо щупальцем, цель наполняется первозданным хаосом и должна пройти испытание Воли со СЛ 19. При провале цель впадает в замешательство на 1 раунд. При повторных успешных атаках щупальцем длительность замешательства увеличивается. Существа с хаотичным мировоззрением получают бонус +4 к этому испытанию, а существа с подтипом «хаотичный» невосприимчивы к действию данной способности. Это эффект, воздействующий на разум. СЛ испытания зависит от Выносливости нонета.",
+          "name": "Замешательство (Confusion) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Protean/Naunet/Special Abilities/Coalesce Chaos",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "один раз в день в качестве основного действия три и более нонетов могут объединить усилия, чтобы создать клубящееся облако разноцветного хаоса. Этот эффект аналогичен плотному туману (УЗ 12) и длится 2d6 раундов. При участии шести и более нонетов эта способность создаёт эффект кислотного тумана (УЗ 12).",
+          "name": "Сгущающийся хаос (Coalesce Chaos) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Protean/Naunet/Special Abilities/Confusion",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Improved Initiative, Lightning Reflexes, Multiattack, Weapon Focus (bite)", 
-    "senses": "blindsense 30 ft., darkvision 60 ft., detect law; Perception +15", 
-    "description": "Tentacles tipped with snapping jaws emerge from this serpentine creature's back, complementing the vicious maw in its reptilian face.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Protean/Naunet/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A naunet's natural weapons count as magical and chaotic for the purposes of overcoming damage reduction. As a free action once per round, a naunet may infuse all of its natural attacks with adamantine, silver, or cold iron, thereby allowing it to overcome damage reduction of those types as well.", 
-                    "name": "Adaptive Strike", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Protean/Naunet/Special Abilities/Adaptive Strike", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per day as a standard action, three or more naunets working together can create a roiling cloud of multicolored chaos matter. This effect is identical to solid fog (CL 12th) and lasts for 2d6 rounds. If six or more naunets are present, the coalesced chaos instead functions as acid fog (CL 12th).", 
-                    "name": "Coalesce Chaos", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Protean/Naunet/Special Abilities/Coalesce Chaos", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A creature struck by a naunet's tentacle attack is infused with raw chaos, and must make a DC 19 Will save or be confused for 1 round. Rounds of confusion dealt in this manner stack. A creature with a chaotic component to its alignment gains a +4 bonus on saves against this effect, and creatures with the chaotic subtype are immune. This is a mind-affecting effect. The save DC is Constitution-based.", 
-                    "name": "Confusion", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Protean/Naunet/Special Abilities/Confusion", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Far more bestial than their kin, naunets are the lowest caste of the true proteans, the shock troops of their race and roving marauders in the cause of chaos. Primarily found in the shifting borderlands between Limbo and other planes, naunets are driven half-insane by the stability and stasis of such areas, and frequently rampage through the edges of other planes, tearing up the very fabric of reality itself and returning vast swaths of land to the beautiful, formless potentiality of their home.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A naunet is 12 feet long and weighs 900 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "94 (9d10+45)", 
-    "reach": "10 ft.", 
-    "wisdom": "16", 
-    "defensive_abilities": "amorphous anatomy, freedom of movement", 
-    "creature_type": "Outsider", 
-    "special_qualities": "change shape (polymorph)", 
-    "dr": "5/lawful", 
-    "name": "Protean, Naunet", 
-    "base_attack": "+9", 
-    "skills": "Acrobatics +15, Fly +9, Intimidate +14, Perception +15, Stealth +11, Survival +15, Swim +25", 
-    "reflex": "+11", 
-    "cmd": "28", 
-    "cmb": "+15", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary 2/Monsters/Protean/Naunet", 
-    "sr": "18", 
-    "organization": "solitary, pair, or cacophony (3-12)", 
-    "creature_subtype": "chaotic, extraplanar, protean, shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Нонеты, намного более звериные, чем их сородичи, являются низшей кастой истинных протеан, ударными войсками своего народа и бродячими мародёрами, ведущими дело хаоса. Нонеты, в основном находящиеся в изменчивых пограничных областях между Лимбом и другими планами, сводят с ума стабильность и застой этих областей, и часто бушуют через границы других планов, разрывая саму ткань реальности и возвращая обширные полосы земли к прекрасному, бесформенному потенциалу своего дома.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Нонет в длину 12 футов и весит 900 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "94 (9d10+45)",
+  "reach": "10 футов",
+  "wisdom": "16",
+  "defensive_abilities": "аморфная анатомия, свобода движений",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "смена формы (полиморф)",
+  "dr": "5/принципиальность",
+  "name": "Нонет",
+  "base_attack": "+9",
+  "skills": "Акробатика +15, Внимание +15, Выживание +15, Запугивание +14, Плавание +25, Полёт +9, Скрытность +11",
+  "reflex": "+11",
+  "cmd": "28",
+  "cmb": "+15",
+  "will": "+6",
+  "url": "pfsrd://Bestiary 2/Monsters/Protean/Naunet",
+  "sr": "18",
+  "organization": "одиночка, пара или какофония (3-12)",
+  "creature_subtype": "хаотичный, экстрапланарный, protean, перевёртыш"
 }

@@ -1,80 +1,80 @@
 {
-    "dexterity": "11", 
-    "ac": "30, touch 6, flat-footed 30 (+24 natural, -4 size)", 
-    "special_attacks": "capsize, dooming gaze (60 ft., DC 27)", 
-    "intelligence": "13", 
-    "racial_modifiers": "+4 Swim", 
-    "resist": "acid 10, fire 10", 
-    "melee": "2 slams +22 (4d10+10)", 
-    "cr": "15", 
-    "xp": "51,200", 
-    "speed": "40 ft., swim 80 ft.", 
-    "alignment": "NE", 
-    "size": "Gargantuan", 
-    "languages": "Aquan, Common", 
-    "strength": "30", 
-    "constitution": "-", 
-    "space": "20 ft.", 
-    "treasure": "standard", 
-    "init": "+4", 
-    "environment": "any oceans", 
-    "source": "Bestiary 3", 
-    "charisma": "23", 
-    "immune": "cold, electricity, undead traits", 
-    "fortitude": "+13", 
-    "type": "creature", 
-    "feats": "Alertness, Combat Reflexes, Critical Focus, Improved Initiative, Improved Iron Will, Intimidating Prowess, Iron Will, Lightning Reflexes, Power Attack, Stand Still, Vital Strike", 
-    "senses": "blindsight 120 ft.; Perception +33", 
-    "description": "Massive and blacker than the darkest depths of the sea, this colossal watery form glares with two immense, hate-filled eyes.", 
-    "sections": [
+  "dexterity": "11",
+  "ac": "34, касание 10, врасплох 34 (+24 естественная)",
+  "special_attacks": "гибельный взгляд (60 футов, СЛ 27), опрокидывание",
+  "intelligence": "13",
+  "racial_modifiers": "+4 к Плаванию",
+  "resist": "кислота 10, огонь 10",
+  "melee": "2 крушащих удара +22 (4d10+10)",
+  "cr": "15",
+  "xp": "51200",
+  "speed": "40 футов, плавание 80 футов",
+  "alignment": "НЗ",
+  "size": "Гигантский (высокий)",
+  "languages": "акван, всеобщий",
+  "strength": "30",
+  "constitution": "-",
+  "space": "20 футов",
+  "treasure": "обычные",
+  "init": "+4",
+  "environment": "любые океаны",
+  "source": "Bestiary 3",
+  "charisma": "23",
+  "immune": "особенности нежити, холод, электричество",
+  "fortitude": "+13",
+  "type": "creature",
+  "feats": "Бдительность, Боевые рефлексы, Внушительный вид, Жестокий удар, Задержание, Критическая точность, Молниеносная реакция, Сокрушительный удар, Стальная воля, Стальная воля&#043;, Улучшенная инициатива",
+  "senses": "слепозрение 120 футов; Внимание +33",
+  "description": "Эта колоссальная водянистая фигура с двумя огромными, наполненными ненавистью глазами, массивнее и чернее, чем самые тёмные морские глубины.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Sea Bonze/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Sea Bonze/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Paralyzed with fear for 1 round, 60 feet, Will DC 27 negates. A creature that is already paralyzed by this gaze attack and fails a saving throw to resist being paralyzed for 1 more round gains 1 negative level (Fortitude DC 27 to remove after 24 hours). The paralysis effect of this gaze is a mind-affecting fear effect, but the negative level is not. The save DC is Charisma-based.", 
-                    "name": "Dooming Gaze", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Sea Bonze/Special Abilities/Dooming Gaze", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The ocean knows few terrors as unnatural and horrific as the sea bonze. This undead goliath dwells near established shipping lanes or offshore from coastal settlements, where it lurks just beneath the surface of the water until it can strike unsuspecting boats in the dead of night. Sailors often advise launching ocean voyages only during the day on the assumption that doing so might protect them from the sea bonze's attention, but such tactics make little difference to the creature itself, which will trail a particular ship until after dusk, sometimes for hundreds of miles, only to lurch out of the water and lay waste to an entire ship.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Sea bonzes are formed from the combined despair and horror of death at sea, such as when a ship sinks and its entire crew drowns. No single restless soul empowers a sea bonze&mdash;it combines the anger and doom of all who die in such close proximity. Reawakened as mammoth ship-wreckers, these angry spirits have no memory of their past lives, and seek to inflict the doom they suffered on others who ply the seas. Their hatred does not make them mindless, however, and more than one lucky crew member has talked her entire ship's way out of total annihilation. Sea bonzes have an unusual respect for those with wit and guile, and will sometimes consider sparing those they deem worthy of their esteem. Those who try to defend themselves with brawn and weapons, however, receive no mercy from the enormous monsters.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A sea bonze's flesh is black and leathery like that of a squid, and appears at first glance to be made out of the black waters of the ocean itself. The entire creature is featureless and smooth, making its empty visage all the more horrifying.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "паралич из-за ужаса на 1 раунд, 60 футов, испытание Воли со СЛ 27 отменяет. Уже парализованное этим взглядом существо при повторном провале испытания становится парализовано ещё на 1 раунд и получает 1 отрицательный уровень (испытание Стойкости со СЛ 27, чтобы снять через 24 часа). Эффект паралича от этого взгляда — это эффект ужаса, воздействующий на разум, но отрицательный уровень — нет. СЛ испытания основана на Харизме.",
+          "name": "Гибельный взгляд (Dooming Gaze) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Sea Bonze/Special Abilities/Dooming Gaze",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "231 (22d8+132)", 
-    "reach": "20 ft.", 
-    "wisdom": "18", 
-    "creature_type": "Undead", 
-    "dr": "10/magic and slashing", 
-    "name": "Sea Bonze", 
-    "base_attack": "+16", 
-    "skills": "Intimidate +41, Perception +33, Sense Motive +33, Stealth +13, Swim +47", 
-    "reflex": "+9", 
-    "cmd": "40 (can't be tripped)", 
-    "cmb": "+30", 
-    "will": "+19", 
-    "url": "pfsrd://Bestiary 3/Monsters/Sea Bonze", 
-    "organization": "solitary", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Океан знает всего несколько настолько неестественных и ужасных кошмаров, как морской бонза. Этот голиаф среди нежити обитает недалеко от установленных судоходных маршрутов или у берегов близ прибрежных поселений, где он прячется прямо под поверхностью воды, пока не сможет поразить ничего не подозревающие лодки глубокой ночью. Моряки часто советуют отправляться в путешествия по океану только в течение дня, предполагая, что это может защитить их от внимания морского бонзы, но такая тактика мало что меняет для самого существа, которое будет следить за конкретным кораблём до заката, иногда продвигаясь на сотни миль, только для того, чтобы вырваться из воды и опустошить весь корабль.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Морские бонзы формируются из объединённого отчаяния и ужаса смерти на море, например, когда утонула вся команда подбитого корабля. Ни одна беспокойная душа не населяет морского бонзу — он сочетает в себе гнев и погибель всех, кто умирает в непосредственной близости друг от друга. Пробудившись как гигантские разрушители кораблей, эти разгневанные духи не помнят своих прошлых жизней и стремятся нести свою участь другим ходящим по морям. Однако их ненависть не делает их неразумными, и более чем один счастливчик смог отболтаться за целый корабль и весь экипаж, массы их от полного уничтожения. Морские бонзы необычайно уважают остроумных и лукавых, и иногда считают возможным пощадить достойных их уважения. Однако те, кто пытается защитить себя с помощью мускулов и оружия, не получат милосердия от огромных чудовищ.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>A sea bonze's flesh is black and leathery like that of a squid, and appears at first glance to be made out of the black waters of the ocean itself. The entire creature is featureless and smooth, making its empty visage all the more horrifying.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "231 (22d8+132)",
+  "reach": "20 футов",
+  "wisdom": "18",
+  "creature_type": "Нежить",
+  "dr": "10/магия и режущий",
+  "name": "Морской бонза",
+  "base_attack": "+16",
+  "skills": "Внимание +33, Запугивание +41, Плавание +47, Проницательность +33, Скрытность +13",
+  "reflex": "+9",
+  "cmd": "40 (нельзя сбить с ног)",
+  "cmb": "+30",
+  "will": "+19",
+  "url": "pfsrd://Bestiary 3/Monsters/Sea Bonze",
+  "organization": "одиночка",
+  "creature_subtype": "подводный"
 }

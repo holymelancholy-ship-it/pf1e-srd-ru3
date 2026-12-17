@@ -1,104 +1,104 @@
 {
-    "dexterity": "17", 
-    "ac": "17, touch 13, flat-footed 14 (+4 armor, +3 Dex)", 
-    "special_attacks": "merope consumption", 
-    "intelligence": "12", 
-    "melee": "sting +10 (1d8+7 plus poison)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "30 ft., fly 60 ft. (good)", 
-    "alignment": "LN", 
-    "size": "Medium", 
-    "languages": "Common, Thriae", 
-    "strength": "20", 
-    "constitution": "16", 
-    "immune": "poison, sonic", 
-    "treasure": "standard (chain shirt, composite longbow [+5 Str] with 20 arrows, 1 dose of merope, other treasure)", 
-    "init": "+3", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "15", 
-    "fortitude": "+4", 
-    "type": "creature", 
-    "feats": "Point-Blank Shot, Precise Shot, Rapid Shot", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +9", 
-    "description": "This creature has the upper body of a woman and the lower body of a bee. She wields a longbow with uncanny skill.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "17, касание 13, врасплох 14 (+3 Лвк, +4 броня)",
+  "special_attacks": "поглощение меропы",
+  "intelligence": "12",
+  "melee": "жало +10 (1d8+7 и яд)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "30 футов, полёт 60 футов (хорошая маневренность)",
+  "alignment": "ПН",
+  "size": "Средний",
+  "languages": "всеобщий, сильван, фрии",
+  "strength": "20",
+  "constitution": "16",
+  "immune": "звук, яд",
+  "treasure": "обычные (кольчужная рубаха, композитный длинный лук [+5 Сил] и 20 стрел, 1 порция меропы, другие сокровища)",
+  "init": "+3",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "15",
+  "fortitude": "+4",
+  "type": "creature",
+  "feats": "Быстрый выстрел, Прицельная стрельба, Стрельба вблизи",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +9",
+  "description": "У этого существа верхняя часть тела представляет женщину, а нижняя — пчелу. Она держится с длинным луком с невероятным мастерством.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Soldier/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Soldier/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per day as a standard action, a thriae soldier can consume a dose of merope in order to enhance her combat abilities for 1d6+3 rounds. Starting on the round after the merope is consumed, the thriae soldier gains a +2 insight bonus on attack rolls and saving throws, and gains fast healing 3.", 
-                    "name": "Merope Consumption", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Soldier/Special Abilities/Merope Consumption", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a free action, a thriae soldier can apply her venom to an arrow as she fires the shot. The save DC is Constitution-based. Sting or arrow:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Soldier/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Thriae Soldier Venom", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Soldier/Special Abilities/Poison/Thriae Soldier Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d3 Strength", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 15", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "раз в день в качестве основного действия фрии-солдат может принять порцию меропы, чтобы усилить свои боевые умения на 1d6+3 раунда. Начиная с раунда, следующего за приёмом меропы, она получает бонус +2 (интуитивный) на проверки атаки и испытания и быстрое исцеление 3.",
+          "name": "Поглощение меропы (Merope Consumption) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Soldier/Special Abilities/Merope Consumption",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>The guardians of the thriae colony and its treasures, thriae soldiers make up the backbone of a hive's defenses. Whether patrolling the perimeter of the hive or protecting its queen and seers from attackers, soldiers are a crucial asset ensuring a colony's survival, and so it makes sense that they compose the majority of thriae populations. While not as spiritually powerful as their seer and queen kin, soldiers possess remarkable agility and skill with the bow. Guards remain stationed in pairs outside doors to important areas, such as the meditation chambers of seers and the enormous private quarters of the queen, and when their duties take them outside the walls of the hive, they travel in large convoys. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A thriae soldier's stinger carries within it especially potent venom similar to that of giant bees, and the soldier can easily apply this poison to her weapons. While most soldiers carry bows, they are also trained at an early age with a multitude of both melee and ranged weapons, and some prefer the feel of a sword or hammer. Regardless of the type, all thriae weapons and armors are expertly crafted, made of steel and gilded with intricate decorations of gold and amber-hued gems. Thriae soldiers are often talented artisans as well as warriors, and most create their own weapons to bear in combat.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Since there are exponentially more soldiers than seers in any given colony, thriae queens ration merope sparingly to soldiers, whose use of it doesn't provoke the divine insight cherished by thriae culture, but rather inspires courage and brute strength on the battlefield. When a thriae soldier consumes merope, her reflexes quicken, her wits sharpen, and she gains a second wind, so most individuals save their rationed doses for times of dire need. When circumstances are especially grim, commanders of thriae militias will order all of their troops to consume their merope at once, giving the company the final burst of strength it needs to turn the tide of battle.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Thriae soldiers are heavier-set than most of their slender thriae sisters, and average individuals weigh about 200 pounds and measure 6 feet from head to toe.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "жало или стрела — ранение; <i>Испытание:</i> Стойкости со СЛ 15; <i>Частота:</i> 1/раунд до 6 раундов; <i>Действие:</i> 1d2 Сил; <i>Лечение:</i> 1 испытание. В качестве свободного действия фрии-солдат может нанести свой яд на стрелу во время выстрела. СЛ испытания основана на Выносливости.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Soldier/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Thriae Soldier Venom",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Soldier/Special Abilities/Poison/Thriae Soldier Venom",
+              "contracted": "ранение",
+              "effect": "1d3 Strength",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 15",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "42 (5d10+15)", 
-    "wisdom": "13", 
-    "creature_type": "Monstrous Humanoid", 
-    "ranged": "composite longbow +8 (1d8+5/&times;3 plus poison) or Rapid Shot +6/+6 (1d8+5/&times;3 plus poison)", 
-    "name": "Thriae Soldier", 
-    "base_attack": "+5", 
-    "skills": "Fly +13, Intimidate +10, Perception +9, Stealth +9, Survival +9", 
-    "reflex": "+7", 
-    "cmd": "23", 
-    "cmb": "+10", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Soldier", 
-    "organization": "pair, troop (3-8), or company (9-20 soldiers, 2-4 rangers of 3-5th level, 1-2 rogues of 4-6th level, and 1 fighter commander of 5-8th level)"
+      ]
+    },
+    {
+      "body": "<p>Фрии-солдаты, охраняющие колонию и её сокровища, составляют основу обороны улья. Будь то патрулирование периметра или защита королевы и провидиц от врагов, солдаты играют ключевую роль в выживании колонии, поэтому неудивительно, что они составляют бо́льшую часть популяции фрий. Хотя они не обладают такой духовной силой, как их провидицы и королева, солдаты отличаются поразительной ловкостью и мастерским владения луком. Стражи дежурят парами у входов в важные помещения — например, у залов для медитаций провидиц или обширных личных покоев королевы, — а покидая стены улья, передвигаются большими отрядами.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Жало фрии-солдата содержит особо сильный яд, подобный яду гигантских пчёл и они могут легко наносить его на своё оружие. Хотя большинство солдат вооружены луками, с ранних лет их обучают обращению с самыми разными видами оружия ближнего и дальнего боя, и некоторые предпочитают мечи или молоты. Каким бы ни был тип вооружения, всё оружие и доспехи фрий выполнены мастерски: они сделаны из стали и украшены искусной позолотой и самоцветами янтарного оттенка. Фрии-солдаты часто бывают не только воительницами, но и талантливыми ремесленниками, поэтому многие сами изготавливают оружие, с которым выходят на бой.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Поскольку в любой колонии солдат несоизмеримо больше, чем провидиц, королевы выдают им меропу весьма экономно. Её употребление не дарует божественного озарения, столь ценимого в культуре фрий, а лишь наделяет воительниц храбростью и грубой силой на поле боя. При употреблении меропы у солдат фрий обостряются рефлексы и ум, открывается второе дыхание, поэтому большинство из них берегут свои скудные запасы для критических ситуаций. В особо тяжёлые моменты командиры ополчения могут приказать всем бойцам принять меропу одновременно, давая отряду последний прилив сил, необходимый для перелома хода битвы.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Фрии-солдаты сложены более массивно, чем большинство их стройных сестер: средний вес такой особи составляет около 200 фунтов, а рост — 6 футов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "42 (5d10+15)",
+  "wisdom": "13",
+  "creature_type": "Гуманоидное чудовище",
+  "ranged": "композитный длинный лук +8 (1d8+5/×3 и яд) или</p>\n<p class=\"indent\">Быстрый выстрел +6/+6 (1d8+5/×3 и яд)",
+  "name": "Фрии-солдат",
+  "base_attack": "+5",
+  "skills": "Внимание +9, Выживание +9, Запугивание +10, Полёт +13, Скрытность +9",
+  "reflex": "+7",
+  "cmd": "23",
+  "cmb": "+10",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Soldier",
+  "organization": "пара, отряд (3–8) или компания (9-20 солдат, 2-4 следопыта 3-5 уровня, 1-2 плута 4-6 уровня и 1 командир [воин 5-8 уровня])"
 }

@@ -1,111 +1,111 @@
 {
-    "dexterity": "17", 
-    "ac": "20, touch 13, flat-footed 17 (+4 armor, +3 Dex, +3 natural)", 
-    "special_attacks": "web (+8 ranged, DC 14, hp 5)", 
-    "intelligence": "14", 
-    "racial_modifiers": "+2 Acrobatics, +2 Perception", 
-    "melee": "bite +8 (1d6 plus poison)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "50 ft., climb 30 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "languages": "Common, Sylvan", 
-    "strength": "11", 
-    "constitution": "14", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "tropical forests", 
-    "source": "Bestiary 2", 
-    "charisma": "16", 
-    "fortitude": "+6", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "20, касание 13, врасплох 17 (+3 Лвк, +4 броня, +3 естественная)",
+  "special_attacks": "паутина (+8 дистанционная атака, СЛ 14, ПЗ 5)",
+  "intelligence": "14",
+  "racial_modifiers": "+2 к Акробатике, +2 к Вниманию",
+  "melee": "укус +8 (1d6 плюс яд)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "50 футов, лазание 30 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "languages": "всеобщий, сильван",
+  "strength": "11",
+  "constitution": "14",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "тропики леса",
+  "source": "Bestiary 2",
+  "charisma": "16",
+  "fortitude": "+6",
+  "spells": [
+    {
+      "sorcerer spells known": "<p class=\"indent\"><b>Известные заклинания чародея (УЗ 5; Концентрация +8):</b></p>\n<ul>\n   <li>2 (5/день) - невидимость, зеркальное отражение.</li>\n   <li>1 (7/день) - приворот (гуманоид) (СЛ 14), магический доспех (1 наложено всегда), немой образ (СЛ 14), сон (СЛ 14).</li>\n   <li>0 (неограниченно) - ступор (СЛ 13), обнаружение магии, призрачный звук (СЛ 13), свет, магическая рука, сопротивляемость.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Заклинания Без Реагентов, Улучшенная Инициатива, Стальная Воля, Фехтование",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +9",
+  "description": "У этого раздутого паука горбатое тело и проблеск интеллекта в его многочисленных глазах.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Aranea/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "sorcerer spells known": "(CL 5th; concentration +8)<p class=\"stat-block-2\">2nd (5/day)-<i>invisibility</i>, <i>mirror image</i></p><p class=\"stat-block-2\">1st (7/day)-<i>charm person</i> (DC 14), <i>mage armor</i> (1 already cast), <i>silent image</i> (DC 14), <i>sleep</i> (DC 14)</p><p class=\"stat-block-2\">0 (at will)-<i>daze</i> (DC 13), <i>detect magic</i>, <i>ghost sound</i> (DC 13), <i>light</i>, <i>mage hand</i>, <i>resistance</i></p>"
+          "body": "Аранея может принимать форму маленького или среднего гуманоидного или пауко-гуманоидного гибрида. В гуманоидной форме аранея не может использовать свой укус, паутину или яд. В форме гибрида паука и гуманоида аранея похожа на гуманоида с паукообразными клыками и прядильными головками, причем последние обычно располагаются на пояснице. Аранея сохраняет свою атаку укуса, паутину и яд в этой форме и может владеть оружием и носить доспехи. В гуманоидной или гибридной форме скорость аранеи составляет 30 футов, и у нее нет скорости лазания.",
+          "name": "Смена Формы (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Aranea/Special Abilities/Change Shape",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Тип: укус, ранение; Испытание: Стойкости со СЛ 14; Частота: 1/раунд до 6 раундов; Действие: 1d3 урона Силе; Лечение: 1 испытание.",
+          "name": "Яд Аранеи (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Aranea/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Aranea Venom",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Aranea/Special Abilities/Poison/Aranea Venom",
+              "contracted": "ранение",
+              "effect": "1d3 Strength",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 14",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "An aranea casts spells as a 5th-level sorcerer, but does not gain any additional abilities, such as a sorcerous bloodline.",
+          "source": "Bestiary 2",
+          "type": "section",
+          "name": "Spells"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Eschew MaterialsB, Improved Initiative, Iron Will, Weapon Finesse", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +9", 
-    "description": "This bloated spider has a hunchbacked body and a gleam of intelligence in its multiple eyes.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Aranea/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "An aranea can take the form of a Small or Medium humanoid or spider-humanoid hybrid. In humanoid form, an aranea cannot use its bite, web, or poison. In spider-humanoid hybrid form, an aranea looks like a humanoid with spidery fangs and spinnerets, with the latter typically located at the small of its back. The aranea retains its bite attack, webs, and poison in this form, and can wield weapons and wear armor. When in humanoid or hybrid form, an aranea's speed is 30 feet and it has no climb speed.", 
-                    "name": "Change Shape", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Aranea/Special Abilities/Change Shape", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Aranea/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Aranea Venom", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Aranea/Special Abilities/Poison/Aranea Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d3 Strength", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 14", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An aranea casts spells as a 5th-level sorcerer, but does not gain any additional abilities, such as a sorcerous bloodline.", 
-                    "source": "Bestiary 2", 
-                    "type": "section", 
-                    "name": "Spells"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>An aranea is an intelligent, shapechanging spider with sorcerous powers. In its natural form, an aranea resembles a humpbacked spider a little bigger than a human, and weighs about 150 pounds. The hump on its back houses the aranea's brain. All araneas have a single alternate form as well&mdash;this alternate form is that of a Small or Medium humanoid. Although an aranea can assume a spider-hybrid variant of this form, it cannot use its change shape ability to assume multiple humanoid forms&mdash;this additional shape is locked into one unique appearance.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Araneas typically gather in small colonies of two to six individuals, making webbed nests high in trees. These colonies work together to research magic, and may change membership many times over as individuals leave to pursue their own studies and are replaced by newer members. A single aranea may take on humanoid form and live for years in a humanoid community, never revealing its true nature. Though araneas generally prefer to be left alone, they often prove quite knowledgeable about the ways of magic, and if approached peacefully may be willing to share their expertise for the right price (typically a magic item or some service).</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Skilled spellcasters, araneas try to avoid physical combat and use their webs and spells when they can. Rather than kill their enemies, araneas often subdue opponents and hold them for ransom.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "37 (5d10+10)", 
-    "wisdom": "13", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "change shape (humanoid; alter self)", 
-    "name": "Aranea", 
-    "base_attack": "+5", 
-    "skills": "Acrobatics +9 (+17 jump), Climb +14, Escape Artist +8, Knowledge (arcana) +7, Perception +9, Stealth +9", 
-    "reflex": "+7", 
-    "cmd": "18", 
-    "cmb": "+5", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 2/Monsters/Aranea", 
-    "organization": "solitary or colony (2-6)", 
-    "creature_subtype": "shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Аранея - это умный паук, изменяющий форму, обладающий магическими способностями. В своей естественной форме аранея напоминает горбатого паука, немного больше человека, и весит около 150 фунтов. Горб на спине содержит мозг аранеи. Все аранеи также имеют одну альтернативную форму - это форма Малого или Среднего гуманоида. Хотя аранея может принять гибридный вариант этой формы, она не может использовать свою способность изменять форму, чтобы принять несколько гуманоидных форм - эта дополнительная форма зафиксирована в одном уникальном облике.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Аранеи обычно собираются в маленьких колониях от двух до шести особей, образуя гнезда высоко на деревьях. Эти колонии работают вместе, чтобы исследовать магию, и могут многократно менять членство, когда некоторые из них уходят заниматься своими исследованиями и заменяются новыми членами. Одна аранея может принимать гуманоидную форму и годами жить в гуманоидном сообществе, никогда не раскрывая свою истинную природу. Хотя аранеи обычно предпочитают оставаться в одиночестве, они часто оказываются достаточно осведомленными о способах магии, и при мирном подходе могут поделиться своим опытом за разумную цену (обычно это магический предмет или некоторая услуга).</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Опытные заклинатели-аранеи стараются избегать физического боя и используют свои сети и заклинания, когда могут. Вместо того, чтобы убивать своих врагов, аранеи часто подчиняют противников и удерживают их для выкупа.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "37 (5d10+10)",
+  "wisdom": "13",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "смена формы (гуманоид; иной облик)",
+  "name": "Аранея",
+  "base_attack": "+5",
+  "skills": "Акробатика +9 (+17 при прыжках), Лазание +14, Изворотливость +8, Знание (магия) +7, Внимание +9, Скрытность +9",
+  "reflex": "+7",
+  "cmd": "18",
+  "cmb": "+5",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 2/Monsters/Aranea",
+  "organization": "одиночка или колония (2-6)",
+  "creature_subtype": "перевёртыш"
 }

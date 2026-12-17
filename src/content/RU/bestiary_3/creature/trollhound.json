@@ -1,97 +1,97 @@
 {
-    "dexterity": "13", 
-    "ac": "15, touch 11, flat-footed 14 (+1 Dex, +4 natural)", 
-    "intelligence": "2", 
-    "racial_modifiers": "+4 Survival while scent tracking", 
-    "melee": "bite +8 (1d10+6 plus disease and trip)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "40 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "18", 
-    "constitution": "15", 
-    "treasure": "incidental", 
-    "init": "+5", 
-    "environment": "cold mountains", 
-    "source": "Bestiary 3", 
-    "charisma": "6", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Skill Focus (Perception)", 
-    "senses": "darkvision 60 ft., low-light vision, scent; Perception +8", 
-    "description": "Foul-smelling fluids ooze from weeping sores across the scaly skin of this squat, powerful, and vaguely canine beast.", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "15, касание 11, врасплох 14 (+1 Лвк, +4 естественная)",
+  "intelligence": "2",
+  "racial_modifiers": "+4 к Выживанию при выслеживании по запаху",
+  "melee": "укус +8 (1d10+6, болезнь и сбивание с ног)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "40 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "18",
+  "constitution": "15",
+  "treasure": "скудные",
+  "init": "+5",
+  "environment": "холодные горы",
+  "source": "Bestiary 3",
+  "charisma": "6",
+  "fortitude": "+6",
+  "type": "creature",
+  "feats": "Улучшенная инициатива, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение, нюх; Внимание +8",
+  "description": "Зловонная жидкость сочится из гнойных язв на чешуйчатой ​​коже этого приземистого, мощного и смутно напоминающего собаку зверя.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Trollhound/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Trollhound/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A trollhound's saliva is an infectious brew of contagion. Creatures bitten by a trollhound are often afflicted with bloodfire fever, a disease characterized by deep internal pain, as if the victim's blood were on fire. Additional symptoms include loss of muscular coordination, pus-filled blisters, and overall lethargy and fatigue. Trolls and trollhounds alike are immune to bloodfire fever, even though trollhounds often exhibit the pus-filled blisters that come with the disease. The save DC is Constitution-based. Bite:", 
-                    "name": "Disease", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Trollhound/Special Abilities/Disease", 
-                    "sections": [
-                        {
-                            "name": "Bloodfire fever", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Trollhound/Special Abilities/Disease/Bloodfire fever", 
-                            "contracted": "injury", 
-                            "effect": "1d3 Strength damage, 1d3 Dexterity damage, and target is fatigued", 
-                            "onset": "1 day", 
-                            "subtype": "disease", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/day", 
-                            "save": "Fortitude DC 14", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Slavering and voracious, trollhounds seem to be trolls in smaller canine form, and indeed, are often found as pets among gangs and tribes of trolls. Requiring vast amounts of food to fuel their regenerative metabolisms, packs of wild trollhounds range far and wide through the mountains of the north, their ravenous hunger driving them to hunt and consume any prey they can track down and kill.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical trollhound stands 4 feet tall at the shoulder, has short but powerful legs, and weighs around 350 pounds. A trollhound's skin is somewhat scaly, with patches of rough, greenish-black fur. It has oversized jaws with a pronounced underbite, and its eyes are normally a dull, hateful orange.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Trollhounds are believed to be the outcome of infusing particularly ferocious worgs with alchemically prepared troll blood. The resulting beast loses the worg's wicked intelligence but gains the ability to regenerate even the most grievous wounds, except those inflicted by fire or acid. Whatever their origin, trollhounds breed true and are often raised by trolls.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Trollhounds are fearless on the hunt and in combat, relying on their ability to regenerate to carry them through. Not even the threat of fire is enough to repel them, as the beasts are too dull to recognize the danger it poses. Nevertheless, fire is one of the most effective tools in combating trollhounds, and canny hunters know to burn every last remnant of a slain trollhound, for as is true of trolls, even the smallest piece of trollhound flesh can eventually regrow back into a full-sized beast.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Trollhounds are most often found in the company of trolls, who breed the beasts as hunters, guards, pets, and food. Trollhounds seem to have an affinity for their savage masters, and tamed trollhounds always regard trolls as alpha members of the pack. A trollhound will never attack a troll without cause&mdash;although trolls often enjoy violent roughhousing with these creatures nonetheless.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "слюна пса троллей - заразная смесь всякой мерзости. Существа, укушенные псом троллей, часто страдают лихорадкой горящей крови - болезнью, характеризующейся глубокой внутренней болью, как будто кровь жертвы горит. Дополнительные симптомы включают потерю мышечной координации, заполненные гноем волдыри, общую вялость и утомляемость. И тролли, и их псы невосприимчивы к лихорадке кровавого огня, хотя у псов часто появляются гнойные волдыри, сопровождающие болезнь. <p><dfn>Лихорадка горящей крови (Bloodfire fever):</dfn> Укус - ранение; Испытание: Стойкости со СЛ 14; Скрытый период: 1 день; Частота 1/день; Эффект: 1d3 урона Силы, 1d3 урона Ловкости и цель утомлена; Лечение: 2 испытания подряд. СЛ основана на Выносливости.</p>",
+          "name": "Болезнь (Disease) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Trollhound/Special Abilities/Disease",
+          "sections": [
+            {
+              "name": "Лихорадка горящей крови",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Trollhound/Special Abilities/Disease/Bloodfire fever",
+              "contracted": "ранение",
+              "effect": "1d3 урона Силы, 1d3 урона Ловкости и цель утомлена",
+              "onset": "1 день",
+              "subtype": "disease",
+              "cure": "2 испытания подряд",
+              "frequency": "1/день",
+              "save": "Стойкости со СЛ 14",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "30 (4d10+8); regeneration 3 (acid or fire)", 
-    "wisdom": "11", 
-    "creature_type": "Magical Beast", 
-    "name": "Trollhound", 
-    "base_attack": "+4", 
-    "skills": "Perception +8, Stealth +5, Survival +1 (+5 scent tracking)", 
-    "reflex": "+5", 
-    "cmd": "19 (23 vs. trip)", 
-    "cmb": "+8", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary 3/Monsters/Trollhound", 
-    "organization": "solitary, pair, or pack (3-8)"
+      ]
+    },
+    {
+      "body": "<p>Прожорливые псы троллей кажутся троллями в более мелкой собачьей форме, и действительно, их часто можно найти в качестве домашних животных среди банд и племён троллей. Требуя огромного количества пищи для подпитки регенеративного метаболизма, стаи диких псов троллей бродят повсюду в горах на севере, ненасытный голод заставляет их охотиться и поедать любую добычу, которую они могут выследить и убить.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Типичный пёс троллей высотой 4 фута в плечах, с короткими, но мощными лапами, и весит около 350 фунтов. Кожа пса троллей несколько чешуйчатая, с участками грубого зеленовато-чёрного меха. У него огромные челюсти с выступающей вперёд нижней челюстью, а глаза обычно тускло-оранжевого цвета смотрят с ненавистью.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Считается, что псы троллей появились в результате вливания особо свирепым варгам алхимически приготовленной крови троллей. Получившийся в результате зверь теряет злобный разум варга, но получает способность регенерировать даже самые тяжёлые раны, кроме нанесённых огнем или кислотой. Каким бы ни было их происхождение, псы троллей размножаются естественным образом и часто дрессируются троллями.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Псы троллей бесстрашны на охоте и в бою, полагаясь на регенерацию, чтобы пройти через что угодно. Даже угрозы огня недостаточно, чтобы отогнать их, так как звери слишком тупы, чтобы распознать опасность, которую он представляет. Тем не менее, огонь - одно из самых эффективных средств борьбы с псами троллей, и хитрые охотники знают, что нужно сжечь все останки убитого пса, поскольку, как и в случае с троллями, даже из самого маленького кусочка плоти может в конечном итоге снова вырасти полноценный зверь.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Псы троллей чаще всего встречаются в компании троллей, которые разводят зверей как охотников, охранников, домашних животных и пищу. Псы троллей, кажется, испытывают симпатию к своим диким хозяевам, а прирученные псы всегда считают троллей вожаками стаи. Пёс троллей никогда не нападёт на тролля без причины, хотя тролли, тем не менее, часто любят жестокие драки с этими существами.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "30 (4d10+8); регенерация 3 (кислота или огонь)",
+  "wisdom": "11",
+  "creature_type": "Волшебный зверь",
+  "name": "Пёс троллей",
+  "base_attack": "+4",
+  "skills": "Внимание +8, Скрытность +5, Выживание +1 (+5 при выслеживании по запаху)",
+  "reflex": "+5",
+  "cmd": "19 (23 против сбивания с ног)",
+  "cmb": "+8",
+  "will": "+1",
+  "url": "pfsrd://Bestiary 3/Monsters/Trollhound",
+  "organization": "одиночка, пара или стая (3-8)"
 }

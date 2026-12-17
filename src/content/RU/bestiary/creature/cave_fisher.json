@@ -1,88 +1,88 @@
 {
-    "dexterity": "12", 
-    "ac": "15, touch 11, flat-footed 14 (+1 Dex, +4 natural)", 
-    "special_attacks": "pull (filament, 10 feet)", 
-    "intelligence": "-", 
-    "melee": "2 claws +5 (1d4+3)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "20 ft., climb 20 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "17", 
-    "constitution": "17", 
-    "immune": "mind-affecting effects", 
-    "treasure": "none", 
-    "init": "+1", 
-    "environment": "any underground", 
-    "source": "Bestiary", 
-    "charisma": "4", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "senses": "darkvision 60 ft.; Perception +0", 
-    "description": "This man-sized, crab-like monstrosity clings tenaciously to the rough stone, its enormous pincers held out menacingly before it.", 
-    "sections": [
+  "dexterity": "12",
+  "ac": "15, касание 11, врасплох 14 (+1 Лвк, +4 естественная)",
+  "special_attacks": "притягивание (нить, 10 футов)",
+  "intelligence": "-",
+  "melee": "2 удара когтями +5 (1d4+3)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "20 футов, лазание 20 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "17",
+  "constitution": "17",
+  "immune": "эффекты, воздействующие на разум",
+  "treasure": "нет",
+  "init": "+1",
+  "environment": "любые подземелья (пещеры)",
+  "source": "Bestiary",
+  "charisma": "4",
+  "fortitude": "+6",
+  "type": "creature",
+  "senses": "ночное зрение 60 футов; Внимание +0",
+  "description": "Это крабовидное чудище размером с человека намертво вцепилось ногами в камень и угрожающе выставило огромные клешни.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Cave Fisher/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Cave Fisher/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A cave fisher can fire a thin filament of sticky silk as a standard action. This touch attack has a range of 60 feet and no range increment. A creature struck by a cave fisher's filament becomes attached to the sticky thread. As a standard action, a creature can rip the filament free with a DC 20 Strength check. A caught creature can also attempt to escape a filament by making a DC 25 Escape Artist check. A filament is AC 14 (touch 12), has 5 hit points, and has DR 15/slashing. An application of liquid with high alcohol content (or a dose of universal solvent) dissolves the adhesive and releases the creature caught by the filament. A cave fisher can have only one filament active at a time.", 
-                    "name": "Filament", 
-                    "url": "pfsrd://Bestiary/Monsters/Cave Fisher/Special Abilities/Filament", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A cave fisher has a +4 racial bonus on CMB checks made using its pull special attack.", 
-                    "name": "Pull", 
-                    "url": "pfsrd://Bestiary/Monsters/Cave Fisher/Special Abilities/Pull", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "пещерный удильщик может выпустить тонкую липкую шёлковую нить, совершив основное действие. Эта атака касанием имеет максимальную дальнобойность 60 футов (нет шага дистанции). Существо, в которое попала нить, прилипает к ней и может попытаться высвободиться, пройдя проверку Изворотливости со СЛ 25, или основным действием попробовать разорвать её, пройдя проверку Силы со СЛ 20. У нити КБ 14 (касание 12), 5 пунктов прочности и СУ 15/режущее. Чтобы освободить существо, нить можно растворить жидкостью с высоким содержанием спирта или дозой универсального растворителя. Одновременно пещерный удильщик может использовать только одну нить.",
+          "name": "Нить (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Cave Fisher/Special Abilities/Filament",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>The cave fisher is a highly specialized predator that dwells in caves. The creature's mode of hunting is unique&mdash;it clambers up a cave wall to settle on a ledge or in a crack, typically at a height of at least 30 feet. Ledges overlooking bridges and lower ledges overlooking chasms are favored hunting grounds for the cave fisher. The creature lies in wait until prey approaches within 60 feet, at which point it extrudes a thin cord of silk at blinding speed, lashing at the target as with a whip. The filament is incredibly sticky, and once the fisher strikes food with it, it reels in its meal to feed, trusting its position on a higher ledge to prevent any allies the meal may have from molesting it as it eats. Collections of bones and lengths of discarded filaments are sure signs of cave fisher habitation.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A cave fisher produces its filament from glands in its body; when it reels in a victim, it generally eats the filament along with its meal. It's impossible to harvest new filaments from a dead cave fisher, but filaments harvested from living ones are incredibly light and strong, functioning as silk rope once the sticky adhesive on a length decomposes (which generally takes 3d6 minutes). A cave fisher's filament glands are useful in constructing <i>sovereign glue</i> and similar sticky magical items. A single cave fisher's glands count as 100 gp worth of raw materials, offsetting the total cost of the item's final creation.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although cave fishers have many superficial similarities to crabs, they do not fare well in water and aren't very good swimmers. Nevertheless, many cave fishers lair upon ledges overlooking swift-flowing subterranean rivers, giving them a relatively steady stream of food, especially in cases where such rivers are used as trade routes. Those who ply these rivers frequently travel with a few spare slaves or some unwanted livestock, and when they approach a known cave fisher haunt, they send down the unfortunate animal or slave on a raft to distract the monster's hunger.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A cave fisher is 7 feet long and weighs 400 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "пещерный удильщик получает +4 (народ) к проверкам боевого маневра при притягивании.",
+          "name": "Притягивание (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Cave Fisher/Special Abilities/Pull",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "22 (3d8+9)", 
-    "wisdom": "10", 
-    "creature_type": "Vermin", 
-    "ranged": "filament +3 (drag)", 
-    "name": "Cave Fisher", 
-    "base_attack": "+2", 
-    "skills": "Climb +11", 
-    "reflex": "+2", 
-    "cmd": "16 (28 vs. trip)", 
-    "cmb": "+5 (+9 with pull)", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary/Monsters/Cave Fisher", 
-    "organization": "solitary, pair, or tangle (3-6)"
+      ]
+    },
+    {
+      "body": "<p>Пещерный удильщик получил своё название из-за обычного места обитания и уникального способа охоты: он забирается на стену пещеры и устраивается на выступе или в расселине на высоте не менее 30 футов над поверхностью, предпочитая находиться над мостами и пропастями. Заняв удобную позицию, этот хищник выжидает, и как только добыча оказывается на расстоянии 60 футов, он выпускает в неё тонкую шёлковую нить, ударяющую цель подобно кнуту. Нить невероятно липкая, поэтому, как только она коснулась добычи, удильщик начинает притягивать улов к себе на возвышение, чтобы спокойно сожрать вместе с нитью, находясь вне досягаемости возможных спутников жертвы. Россыпь костей и куски шёлковой нити - верный признак того, что этот хищник обитает где-то неподалёку.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Нить - секрет желёз удильщика, который после выделения моментально застывает и превращается в невероятно лёгкую и прочную шёлковую верёвку, которую можно использовать, когда она перестанет быть липкой (обычно в течение 3d6 минут). Из тел мёртвых удильщиков нить извлечь невозможно, но сами железы используются при производстве абсолютного клея и прочих липких магических предметов: для целей создания подобного предмета комплект желёз одного удильщика считается волшебным материалом стоимостью 100 золотых.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Несмотря на внешнее сходство с крабами, пещерные удильщики не очень любят воду и плохо плавают, но могут забираться на уступы возле подземных рек, поскольку это обеспечивает их достаточным количеством пищи, особенно в пещерных массивах, где реки используются как торговые пути. Путешествующие по рекам существа обычно берут с собой рабов или скот, которых при приближении к известному месту обитания удильщика отправляют на плоту вниз по течению, чтобы отвлечь чудовище.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Длина пещерного удильщика составляет 7 футов, а вес - 400 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "22 (3d8+9)",
+  "wisdom": "10",
+  "creature_type": "Вредитель",
+  "ranged": "нить +3 (притягивание)",
+  "name": "Пещерный удильщик",
+  "base_attack": "+2",
+  "skills": "Лазание +11",
+  "reflex": "+2",
+  "cmd": "16 (28 против сбивания с ног)",
+  "cmb": "+5 (+9 при притягивании)",
+  "will": "+1",
+  "url": "pfsrd://Bestiary/Monsters/Cave Fisher",
+  "organization": "одиночка, пара или группа (3-6)"
 }

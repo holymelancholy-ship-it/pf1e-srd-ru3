@@ -1,120 +1,120 @@
 {
-    "dexterity": "21", 
-    "ac": "23, touch 23, flat-footed 17 (+7 deflection, +5 Dex, +1 dodge)", 
-    "special_attacks": "stunning glance", 
-    "intelligence": "16", 
-    "melee": "mwk dagger +10 (1d4/19-20)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "30 ft., swim 20 ft.", 
-    "alignment": "CG", 
-    "size": "Medium", 
-    "languages": "Common, Sylvan", 
-    "strength": "10", 
-    "constitution": "18", 
-    "treasure": "standard (dagger, other treasure)", 
-    "init": "+5", 
-    "environment": "temperate forest", 
-    "source": "Bestiary", 
-    "charisma": "25", 
-    "fortitude": "+13", 
-    "spells": [
+  "dexterity": "21",
+  "ac": "23, касание 23, врасплох 17 (+5 Лвк, +1 уклонение, +7 отклонение)",
+  "special_attacks": "шокирующий взгляд",
+  "intelligence": "16",
+  "melee": "искусно сделанный кинжал +10 (1d4/19-20)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "30 футов, плавание 20 футов",
+  "alignment": "ХД",
+  "size": "Средний",
+  "languages": "всеобщий, сильван",
+  "strength": "10",
+  "constitution": "18",
+  "treasure": "обычные (искусно сделанный кинжал, другие сокровища)",
+  "init": "+5",
+  "environment": "умеренные леса",
+  "source": "Bestiary",
+  "charisma": "25",
+  "fortitude": "+13",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 8):</b></p>\n<ul>\n    <li>1/день - дверь в пространстве.</li>\n</ul>"
+    },
+    {
+      "spells prepared": "<p class=\"indent\"><b>Подготовленные заклинания (УЗ 7):</b></p>\n<ul>\n    <li>4 - призыв природного союзника IV.</li>\n    <li>3 - вызов молний (СЛ 16), дыхание под водой, исцеление серьёзных ранений.</li>\n    <li>2 - дубовая кожа, облик дерева, огненный клинок, устойчивость к стихии.</li>\n    <li>1 - защита от непогоды, непроглядный туман, опутывание (СЛ 14), приворот (животное) (СЛ 14), сотворить пламя.</li>\n    <li>0 - божественное наставление, обнаружение магии, первая помощь, свет.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевая магия, Ловкий маневр, Уворот, Фехтование",
+  "senses": "сумеречное зрение; Внимание +14",
+  "description": "Из  воды медленно поднимается изящная женщина. Кончики её длинных ушей возвышаются над головой, а сама она настолько красива, что даже больно смотреть.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Nymph/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 8th); 1/day-dimension door"
-        }, 
+          "body": "нимфа может вдохновить разумное существо и стать его музой, даровав ему что-либо в знак расположения (обычно - локон своих волос). До тех пор пока существо пользуется её расположением и имеет при себе дар, оно получает бонус +4 (интуитивный) ко всем испытаниям Воли, а также проверкам Ремесла и Исполнения. Если нимфа - муза барда, он может использовать выступление барда дополнительно X раундов в день, где Х равно модификатору Харизмы нимфымузы. Нимфа сохраняет со своим даром и его носителем связь, аналогичную эффекту заклинания состояние. Нимфа в любой момент может в качестве свободного действия отменить этот эффект. Единовременно каждая нимфа может вдохновлять лишь одно существо.",
+          "name": "Вдохновение (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Nymph/Special Abilities/Blinding Beauty",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "spells prepared": "(CL 7th)<p class=\"stat-block-2\">4th-<i>summon nature's ally IV</i></p><p class=\"stat-block-2\">3rd-<i>call lightning</i> (DC 16), <i>cure moderate wounds, water breathing</i></p><p class=\"stat-block-2\">2nd-<i>barkskin, flame blade, resist energy, tree shape</i></p><p class=\"stat-block-2\">1st-<i>charm animal</i> (DC 14), <i>endure elements, entangle</i> (DC 14), <i>obscuring mist, produce flame</i></p><p class=\"stat-block-2\">0-<i>detect magic, guidance, light, stabilize</i></p>"
+          "body": "нимфа творит заклинания как друид 7 уровня, но не может превращать подготовленные заклинания в заклинания призыва.",
+          "name": "Заклинания",
+          "url": "pfsrd://Bestiary/Monsters/Nymph/Special Abilities/Inspiration",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "A nymph casts spells as a 7th-level druid, but cannot swap out prepared spells to cast summon spells.",
+          "source": "Bestiary",
+          "type": "section",
+          "name": "Spells"
+        },
+        {
+          "body": "нимфа добавляет модификатор Харизмы ко всем своим испытаниям как бонус народа и к КБ - как бонус отражения.",
+          "name": "Неземная грация (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Nymph/Special Abilities/Stunning Glance",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "эта способность влияет на всех гуманоидов в радиусе 30 футов от нимфы. Любой взглянувший прямо на нимфу должен пройти испытание Стойкости со СЛ 21 и при провале навсегда слепнет. Нимфа может в качестве свободного действия приостановить или возобновить действие этой способности. СЛ испытания зависит от Харизмы нимфы.",
+          "name": "Ослепительная красота (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Nymph/Special Abilities/Unearthly Grace",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "способность работает аналогично классовой особенности друидов, но нимфа получает бонус +6 (народ) к этим проверкам. При определении общего модификатора этой проверки уровень друида для нимфы равен её КЗ.",
+          "name": "Понимание животных (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Nymph/Special Abilities/Wild Empathy",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Agile Maneuvers, Combat Casting, Dodge, Weapon Finesse", 
-    "senses": "low-light vision; Perception +14", 
-    "description": "A delicate figure rises from the water, her long ears tapering to points above her head, her beauty painful in its perfection.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Nymph/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "This ability affects all humanoids within 30 feet of a nymph. Those who look directly at a nymph must succeed on a DC 21 Fortitude save or be blinded permanently. A nymph can suppress or resume this ability as a free action. The save DC is Charisma-based.", 
-                    "name": "Blinding Beauty", 
-                    "url": "pfsrd://Bestiary/Monsters/Nymph/Special Abilities/Blinding Beauty", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A nymph can choose an intelligent creature to inspire and serve as a muse by giving that creature some token of her affection (typically a lock of her hair). As long as the nymph retains her favor for this creature and as long as the creature carries the nymph's token, the creature gains a +4 insight bonus on all Will saving throws, Craft checks, and Perform checks. A bard who has a nymph for a muse in this way can use his bardic performance for an additional number of rounds per day equal to his nymph muse's Charisma modifier. The nymph retains a link to her token and its carrier as if she had cast a status spell on the carrier. The nymph can end this effect at any time as a free action. A single nymph may only inspire one creature at a time in this manner.", 
-                    "name": "Inspiration", 
-                    "url": "pfsrd://Bestiary/Monsters/Nymph/Special Abilities/Inspiration", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A nymph casts spells as a 7th-level druid, but cannot swap out prepared spells to cast summon spells.", 
-                    "source": "Bestiary", 
-                    "type": "section", 
-                    "name": "Spells"
-                }, 
-                {
-                    "body": "As a standard action, a nymph can stun a creature within 30 feet with a look. The target must succeed on a DC 21 Fortitude save or be stunned for 2d4 rounds. The save DC is Charisma-based.", 
-                    "name": "Stunning Glance", 
-                    "url": "pfsrd://Bestiary/Monsters/Nymph/Special Abilities/Stunning Glance", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A nymph adds her Charisma modifier as a racial bonus on all her saving throws, and as a deflection bonus to her Armor Class.", 
-                    "name": "Unearthly Grace", 
-                    "url": "pfsrd://Bestiary/Monsters/Nymph/Special Abilities/Unearthly Grace", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This works like the druid's wild empathy class feature, except the nymph has a +6 racial bonus on the check. The nymph's effective druid level is equal to her HD for determining her total modifer to the check.", 
-                    "name": "Wild Empathy", 
-                    "url": "pfsrd://Bestiary/Monsters/Nymph/Special Abilities/Wild Empathy", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Many have lost their lives in vain search of the beauty of the nymph, and many more to the madness and obsession their grace has upon minds and bodies unprepared for their companionship. Yet the nymph herself is not a cruel creature&mdash;a guardian of nature's purest places and most beautiful realms, she treats those who respect her and her abode with kindness, and may even favor someone who takes her fancy with magical gifts. Yet those who would seek to abuse or harm her or her home quickly find that behind her beauty is a fierce protector more than capable of defending her charge.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "60 (8d6+32)", 
-    "wisdom": "17", 
-    "creature_type": "Fey", 
-    "special_qualities": "inspiration, unearthly grace, wild empathy +21", 
-    "dr": "10/cold iron", 
-    "name": "Nymph", 
-    "base_attack": "+4", 
-    "skills": "Diplomacy +18, Escape Artist +16, Handle Animal +15, Heal +11, Knowledge (nature) +14, Perception +14, Sense Motive +14, Stealth +16, Swim +19", 
-    "reflex": "+18", 
-    "cmd": "27", 
-    "cmb": "+9", 
-    "will": "+16", 
-    "url": "pfsrd://Bestiary/Monsters/Nymph", 
-    "aura": "blinding beauty (30 ft., DC 21)", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Многие расстались с жизнью, отправившись на поиски нимф, но ещё больше тех, кто пал жертвами безумия и одержимости, узрев их красоту. Нимфы ни в коем случае не жестоки - будучи хранителями чистейших природных уголков и прекраснейших миров, они гостеприимны ко всякому, кто относится к ним и их дому с уважением, а если гостю удалось заинтересовать нимфу, он может даже заслужить магический дар. Те же, чьи помыслы темны, а намерения - жестоки, быстро обнаружат, что за красотой скрывается сила, которой вполне хватит, чтобы дать достойный отпор.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "60 (8d6+32)",
+  "wisdom": "17",
+  "creature_type": "Фея",
+  "special_qualities": "вдохновение, неземная грация, понимание животных +21",
+  "dr": "10/холодное железо",
+  "name": "Нимфа",
+  "base_attack": "+4",
+  "skills": "Внимание +14, Дипломатия +18, Дрессировка +15, Знание (природа) +14, Изворотливость +16, Лечение +11, Плавание +19, Проницательность +14, Скрытность +16",
+  "reflex": "+18",
+  "cmd": "27",
+  "cmb": "+9",
+  "will": "+16",
+  "url": "pfsrd://Bestiary/Monsters/Nymph",
+  "aura": "ослепительная красота (30 футов, СЛ 21)",
+  "organization": "одиночка"
 }

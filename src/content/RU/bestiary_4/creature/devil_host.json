@@ -1,99 +1,99 @@
 {
-    "dexterity": "19", 
-    "ac": "23, touch 15, flat-footed 18 (+4 Dex, +1 dodge, +8 natural)", 
-    "special_attacks": "noxious breath, rend (2 claws, 1d6+6 plus 2 bleed)", 
-    "intelligence": "10", 
-    "resist": "acid 10, cold 10", 
-    "melee": "mwk ranseur +12/+7 (2d4+6/\u00d73) or<p class=\"stat-block-2\">2 claws +11 (1d6+4 plus 2 bleed)</p>", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "20 ft., fly 50 ft. (average)", 
-    "alignment": "LE", 
-    "size": "Medium", 
-    "languages": "Celestial, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "18", 
-    "constitution": "16", 
-    "immune": "fire, poison", 
-    "treasure": "standard (mwk ranseur, other treasure)", 
-    "init": "+4", 
-    "environment": "any (Hell)", 
-    "source": "Bestiary 4", 
-    "charisma": "11", 
-    "fortitude": "+8", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "23, касание 15, врасплох 18 (+4 Лвк, +1 уклонение, +8 естественная броня)",
+  "special_attacks": "вредоносное дыхание, раздирание (2 удара когтями, 1d6+6 и кровотечение 2)",
+  "intelligence": "10",
+  "resist": "кислота 10, холод 10",
+  "melee": "искусно сделанная рунка +12/+7 (2d4+6/×3) или</p>\n<p class=\"indent\">2 удара когтями +11 (1d6+4 и кровотечение 2)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "20 футов, полёт 50 футов (средняя манёвренность)",
+  "alignment": "ПЗ",
+  "size": "Средний",
+  "languages": "драконий, дьявольский, небесный; телепатия 100 футов",
+  "strength": "18",
+  "constitution": "16",
+  "immune": "огонь, яд",
+  "treasure": "стандартные (искусно сделанная рунка, прочие сокровища)",
+  "init": "+4",
+  "environment": "любая (Преисподняя)",
+  "source": "Bestiary 4",
+  "charisma": "11",
+  "fortitude": "+8",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 12; концентрация +12):</p>\n<ul>\n<li>Постоянные — <i>обнаружение магии</i>;</li>\n<li>Неограниченно — <i>высшая телепортация</i> (только сам заклинатель и 50 фунтов предметов);</li>\n<li>1/день — призыв (УЗ 3, 1 магаав с шансом 40%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Парение, Подвижность, Уворот",
+  "senses": "ночное зрение 60 футов, <i>обнаружение магии</i>, темновидение; Внимание +11",
+  "description": "Из голой головы этого крылатого существа вырастают скрученные рога, а из-под его пожелтевших клыков вырываются ядовитые испарения.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Devil/Host/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th; concentration +12)<p class=\"stat-block-2\">Constant-<i>detect magic</i></p><p class=\"stat-block-2\">At will-<i>greater teleport</i> (self plus 50 lbs. of objects only)</p><p class=\"stat-block-2\">1/day-summon (CL 3rd, 1 magaav 40%)</p>"
+          "body": "три раза в день в качестве основного действия магаав может исторгнуть изо рта вонь чистого разложения на существо в пределах 5 футов. Цель должна пройти испытание Стойкости со СЛ 16 и при провале оказаться дезориентированной на 1d4 раунда. При успехе испытания существо становится невосприимчивым к вредоносному дыханию того же магаава на 24 часа. Это эффект яда. СЛ испытания основана на Выносливости.",
+          "name": "Вредоносное дыхание (Noxious Breath) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Devil/Host/Special Abilities/Master Grappler",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
+        {
+          "body": "магаав может держать оружие и при этом выполнять проверки захвата. Без оружия в руках магаав получает +4 к проверкам захвата.",
+          "name": "Мастер захвата (Master Grappler) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Devil/Host/Special Abilities/Noxious Breath",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
+        {
+          "body": "все магаавы в пределах 100 футов друг от друга делят между собой одни и те же способы восприятия. Таким образом, если одна особь что-то замечает (например, с помощью успешной проверки Внимания), все остальные в пределах дистанции немедленно узнают об этом. Восприятие мгновенно передаётся от одного магаава к другому, что позволяет одному дьяволу потенциально распространить информацию и мгновенно оповестить всю стаю. Магаав всё ещё может оказаться застигнутым врасплох по другим причинам, даже если других магаавов поблизости нет.",
+          "name": "Общее восприятие (Shared Senses) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Devil/Host/Special Abilities/Shared Senses",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Dodge, Hover, Mobility", 
-    "senses": "darkvision 60 ft., detect magic, see in darkness; Perception +11", 
-    "description": "Twisted horns rise from the skinless head of this winged creature, and noxious fumes leak from between its yellowed fangs.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Devil/Host/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A magaav can wield a weapon and still attempt grapple checks. While not wielding a weapon, a magaav gains a +4 bonus on grapple checks.", 
-                    "name": "Master Grappler", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Devil/Host/Special Abilities/Master Grappler", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Three times per day, as a standard action a magaav can exhale a breath that reeks of pure corruption upon a creature within 5 feet. The target must succeed at a DC 16 Fortitude save or be sickened for 1d4 rounds. Creatures that successfully save cannot be affected by the same magaav's noxious breath for 24 hours. This is a poison effect. The save DC is Constitution-based.", 
-                    "name": "Noxious Breath", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Devil/Host/Special Abilities/Noxious Breath", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "All magaavs within 100 feet of one another share the same senses. Thus, if one individual perceives something (for example, with a successful Perception check), all others within range are immediately aware of it. Senses are instantly relayed from one magaav to the next, allowing for the senses of a single devil to potentially spread through and inform an entire swarm instantly. It is still possible for a magaav to be flat-footed for other reasons even if other magaavs nearby are not.", 
-                    "name": "Shared Senses", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Devil/Host/Special Abilities/Shared Senses", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Hunters of souls, host devils retrieve Hell's most elusive property. Whether souls that have long evaded capture upon the plains of Avernus, damned beings who have somehow managed to escape Hell, or creatures that have reneged upon infernal contracts, vast flocks of these winged fiends fly from the Pit to recover their prey. Rarely seen alone, host devils travel in great swarms that often number in the thousands. These four-winged mockeries of the angelic form swarm in enormous columns, moving in tandem as though they were one colossal, infernal beast controlled by a single brain.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Magaavs stand 5-1/2 feet tall and weigh 150 pounds, with wingspans reaching 10 feet across. Their fetid breath draws flies that swarm over their bodies.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }
-    ], 
-    "hp": "59 (7d10+21)", 
-    "wisdom": "12", 
-    "creature_type": "Outsider", 
-    "special_qualities": "master grappler, shared senses", 
-    "dr": "5/good", 
-    "name": "Devil, Host", 
-    "base_attack": "+7", 
-    "skills": "Acrobatics +14 (+10 when jumping), Escape Artist +14, Fly +14, Intimidate +10, Perception +11, Stealth +14", 
-    "reflex": "+9", 
-    "cmd": "26", 
-    "cmb": "+11", 
-    "will": "+3", 
-    "url": "pfsrd://Bestiary 4/Monsters/Devil/Host", 
-    "sr": "17", 
-    "organization": "solitary, pair, or flock (2\u20136)", 
-    "creature_subtype": "devil, evil, extraplanar, lawful"
+      ]
+    },
+    {
+      "body": "<p>Ратные дьяволы — охотники за душами, добывающие самое неуловимое имущество Преисподней. Будь то души, которые долго избегали плена на равнинах Авернуса, проклятые, которым каким-то образом удалось сбежать из Преисподней, или существа, которые отказались от адских контрактов, огромные стаи этих крылатых бестий вылетают из Ямы, чтобы вернуть свою добычу. Ратные дьяволы редко встречаются в одиночку, преимущественно путешествуют большими стаями, часто насчитывающими тысячи особей. Эти четырёхкрылые насмешки над ангельской формой роятся огромными колоннами, двигаясь в тандеме, как будто они являются одним колоссальным адским зверем, управляемым одним мозгом.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Магаавы достигают 5,5 футов в высоту и весят 150 фунтов, а размах крыльев достигает 10 футов. Их зловонное дыхание привлекает мух, которые роятся над ними.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "59 (7d10+21)",
+  "wisdom": "12",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "мастер захвата, общее восприятие",
+  "dr": "5/добро",
+  "name": "Ратный дьявол (Магаав)",
+  "base_attack": "+7",
+  "skills": "Акробатика +14 (+10 при прыжках), Внимание +11, Запугивание +10, Изворотливость +14, Полёт +14, Скрытность +14",
+  "reflex": "+9",
+  "cmd": "26",
+  "cmb": "+11",
+  "will": "+3",
+  "url": "pfsrd://Bestiary 4/Monsters/Devil/Host",
+  "sr": "17",
+  "organization": "одиночка, пара или стая (2–6)",
+  "creature_subtype": "дьявол, злой, экстрапланарный, принципиальный"
 }

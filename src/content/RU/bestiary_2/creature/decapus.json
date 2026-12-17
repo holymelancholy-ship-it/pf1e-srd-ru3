@@ -1,92 +1,92 @@
 {
-    "dexterity": "13", 
-    "ac": "16, touch 11, flat-footed 15 (+1 Dex, +5 natural)", 
-    "special_attacks": "constrict (2d4+4)", 
-    "intelligence": "10", 
-    "racial_modifiers": "+4 Perception", 
-    "melee": "bite +7 (1d6+3), tentacles +8 (2d4+3 plus grab)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "10 ft., climb 30 ft.", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "languages": "Aklo", 
-    "strength": "16", 
-    "constitution": "15", 
-    "space": "5 ft.", 
-    "treasure": "standard", 
-    "init": "+1", 
-    "environment": "temperate forests or underground", 
-    "source": "Bestiary 2", 
-    "charisma": "12", 
-    "fortitude": "+4", 
-    "spells": [
+  "dexterity": "13",
+  "ac": "16, касание 11, врасплох 15 (+1 Лвк, +5 естественная)",
+  "special_attacks": "сдавливание (2d4+4)",
+  "intelligence": "10",
+  "racial_modifiers": "+4 к Вниманию",
+  "melee": "укус +7 (1d6+3), щупальца +8 (2d4+3 и захват)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "10 футов, лазание 30 футов",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "languages": "акло",
+  "strength": "16",
+  "constitution": "15",
+  "space": "5 футов",
+  "treasure": "обычные",
+  "init": "+1",
+  "environment": "леса или подземелья с умеренным климатом",
+  "source": "Bestiary 2",
+  "charisma": "12",
+  "fortitude": "+4",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 6; концентрация +7):</b></p>\n<ul>\n    <li>Неограниченно - малый образ (СЛ 13).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Эксперт (Блеф), Живучесть, Уверенное владение оружием (щупальца)",
+  "senses": "ночное зрение 60 футов; Внимание +11",
+  "description": "У этого раздутого головоногого моллюска десять извивающихся щупалец и ужасно чудовищное лицо с бледными молочными глазами на выпуклом теле.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Decapus/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th; concentration +7)<p class=\"stat-block-2\">At will-<i>minor image</i> (DC 13)</p>"
+          "body": "Все щупальца головоногого должны ударить по одной цели, но они делают это в качестве основной атаки.",
+          "name": "Щупальца (Tentacles) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Decapus/Special Abilities/Tentacles",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Skill Focus (Bluff), Toughness, Weapon Focus (tentacles)", 
-    "senses": "darkvision 60 ft.; Perception +11", 
-    "description": "This swollen cephalopod has ten writhing tentacles and a hideously monstrous face with pale, milky eyes on its bulbous body.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Decapus/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A decapus's tentacles must all strike at a single target, but they do so as a primary attack.", 
-                    "name": "Tentacles", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Decapus/Special Abilities/Tentacles", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Named for its resemblance to a 10-armed octopus, the strange decapus is one of many bizarre creatures that hail from the deepest caverns of the world. When they are encountered aboveground, their affinity for forests (they particularly enjoy clambering around in tangled canopies) suggests that their original source might be some strange, deep underground cavern wherein magical jungles grow.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The decapus is a fairly intelligent creature&mdash;an ambush predator that makes excellent use of its ability to weave magical visual illusions and to imitate the voices of other creatures it has heard speaking. Typical decapuses know only the Aklo tongue, but when they use their sound mimicry ability to imitate creatures speaking in other languages, they can typically form short (up to three words long) sentences even when imitating a language they don't actually know.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The decapus's physical structure most resembles that of a bloated octopus with 10 tentacles. It lacks bones and takes its shape from its rubbery, muscular flesh. Most have sickly, olive skin patched with scraggly tangles of hair, with darker blue or purple coloration around their faces and crimson or orange tips to their tentacles. These tentacles are covered with tiny suction cups and hooks, affording them great skill at climbing or clutching prey. On the ground, though, they are slow, plodding creatures that flop and wriggle relatively inefficiently. As a result, they prefer regions like forest canopies, narrow fissures, stalactite forests, or other regions where they can use their climb speed.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The decapus favors humanoid flesh over all other food; most are quite fond of gnome flesh in particular. This creature has an enormous appetite that often drives it to consume whatever food is available&mdash;the decapus is not above cannibalism when other food sources are scarce. For this reason, these monsters are largely solitary creatures, except when the urge to mate overwhelms their urge to feed. Females give birth to small litters of 2&ndash;4 live offspring. The females often need to defend them from the males, which, if left unsupervised, typically eat the newborn decapuses. The young mature rapidly, growing to full size after a mere 7 to 11 months, after which they depart to claim their own territories. Once a decapus reaches maturity, it can live to 100 years old&mdash;although their violent natures usually result in much shorter lifespans.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical decapus has a legspan of 8 feet and weighs 200 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "45 (6d8+18)", 
-    "reach": "5 ft.", 
-    "wisdom": "11", 
-    "creature_type": "Aberration", 
-    "special_qualities": "sound mimicry (voices), tentacles", 
-    "name": "Decapus", 
-    "base_attack": "+4", 
-    "skills": "Acrobatics +7 (-1 jump), Bluff +7, Climb +16, Escape Artist +5, Intimidate +7, Perception +11, Spellcraft +6, Stealth +9", 
-    "reflex": "+3", 
-    "cmd": "18 (can't be tripped)", 
-    "cmb": "+7 (+11 grapple)", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary 2/Monsters/Decapus", 
-    "organization": "solitary or mated pair"
+      ]
+    },
+    {
+      "body": "<p>Странный головоногий, названный так за его сходство с 10-ногим осьминогом, является одним из многих причудливых существ, родом из самых глубоких пещер мира. Когда они встречаются на поверхности земли, их близость к лесам (им особенно нравится лазать по запутанным пологам) предполагает, что их изначальным происхождением может быть какая-то странная глубокая подземная пещера, в которой растут волшебные джунгли.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Головоногий - довольно умное существо - хищник, устраивающий засаду, который отлично использует свою способность создавать магические визуальные иллюзии и имитировать голоса других существ, которых он слышал. Типичные головоногие знают только язык акло, но когда они используют свою способность к звукоподражанию, чтобы подражать существам, говорящим на других языках, они обычно могут составлять короткие (до трёх слов) предложения, даже если имитируют язык, которого они на самом деле не знают.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>По своей физической структуре головоногий больше всего напоминает раздутого осьминога с 10 щупальцами. У него нет костей, а его форма формируется из эластичной мускулистой плоти. Большинство из них имеют болезненную оливковую кожу, испещренную неряшливыми спутанными волосами, с тёмно-синим или пурпурным окрасом вокруг лица и малиновыми или оранжевыми кончиками щупалец. Эти щупальца покрыты крошечными присосками и крючками, что позволяет им лазать или хватать добычу. Однако на земле они медленные, тяжеловесные существа, которые с трудом переваливаются и извиваются относительно неэффективно. В результате они предпочитают такие регионы, как лесные навесы, узкие трещины, сталактитовые леса или другие регионы, где они могут использовать свою скорость лазания.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Головоногий предпочитает гуманоидную плоть всей остальной пище; большинство из них, в частности, очень любят плоть гномов. У этого существа огромный аппетит, который часто заставляет его потреблять любую доступную пищу - головоногий не выше каннибализма, когда других источников пищи не хватает. По этой причине эти чудовища в основном одиночные существа, за исключением тех случаев, когда желание спариться пересиливает их желание кормиться. Самки рожают небольшие помёты из 2-4 живых детёнышей. Самкам часто приходится защищать их от самцов, которые, если их оставить без присмотра, обычно поедают новорожденных. Молодняк быстро созревает, вырастая до полного размера всего за 7-11 месяцев, после чего уходит, чтобы найти свои территории. Когда головоногий достигает зрелости, он может дожить до 100 лет, хотя их агрессивный характер обычно приводит к гораздо более короткой продолжительности жизни.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Типичный головоногий имеет размах ног 8 футов и весит 200 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "45 (6d8+18)",
+  "reach": "5 футов",
+  "wisdom": "11",
+  "creature_type": "Аберрация",
+  "special_qualities": "звукоподражание (голоса), щупальца",
+  "name": "Головоногий",
+  "base_attack": "+4",
+  "skills": "Акробатика +7 (-1 при прыжках), Блеф +7, Лазание +16, Изворотливость +5, Запугивание +7, Внимание +11, Колдовство +6, Скрытность +9",
+  "reflex": "+3",
+  "cmd": "18 (не может быть сбит с ног)",
+  "cmb": "+7 (+11 к захвату)",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 2/Monsters/Decapus",
+  "organization": "одиночка или брачная пара"
 }

@@ -1,95 +1,95 @@
 {
-    "dexterity": "13", 
-    "ac": "15, touch 10, flat-footed 14 (+1 Dex, +5 natural, -1 size)", 
-    "special_attacks": "lunge, mandibles, sudden strike", 
-    "intelligence": "-", 
-    "racial_modifiers": "+4 Perception, +4 Stealth (+12 in forests)", 
-    "melee": "2 claws +5 (1d6+3 plus grab)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "30 ft., climb 30 ft. fly 40 ft. (poor)", 
-    "alignment": "N", 
-    "size": "Large", 
-    "strength": "16", 
-    "constitution": "16", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+1", 
-    "environment": "temperate forests", 
-    "source": "Bestiary", 
-    "charisma": "11", 
-    "immune": "mind-affecting effects", 
-    "fortitude": "+7", 
-    "type": "creature", 
-    "senses": "darkvision 60 ft.; Perception +6", 
-    "description": "This towering insect walks on its back four legs. Its head is triangular and its front legs sport razor-sharp edges and claws.", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "16, касание 11, врасплох 15 (+1 Лвк, +5 естественная)",
+  "special_attacks": "внезапный удар, выпад, жвалы",
+  "intelligence": "-",
+  "racial_modifiers": "+4 к Вниманию, +4 к Скрытности (+12 в лесах)",
+  "melee": "2 удара когтями +5 (1d6+3 и захват)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "30 футов, лазание 30 футов, полёт 40 футов (плохая маневренность)",
+  "alignment": "Н",
+  "size": "Крупный (высокий)",
+  "strength": "16",
+  "constitution": "16",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "+1",
+  "environment": "леса с умеренным климатом",
+  "source": "Bestiary",
+  "charisma": "11",
+  "immune": "эффекты, воздействующие на разум",
+  "fortitude": "+7",
+  "type": "creature",
+  "senses": "ночное зрение 60 футов; Внимание +6",
+  "description": "Это огромное насекомое передвигается на четырёх задних ногах. У него треугольная голова, а передняя пара ног напоминает скорее покрытые острыми шипами бритвы.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Mantis/Giant/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Mantis/Giant/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A giant mantis's limbs are capable of reaching much farther than normal for a creature of its size. As a full-attack action, it can make a single attack with its claws at double its normal reach. When a giant mantis attacks with a claw in this manner, it gains a +4 bonus on its attack roll. A giant mantis cannot make attacks of opportunity with its lunge.", 
-                    "name": "Lunge", 
-                    "url": "pfsrd://Bestiary/Monsters/Mantis/Giant/Special Abilities/Lunge", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A giant mantis that grabs a foe can make a bite attack against that foe as a secondary attack. The mantis's bite is a +0 attack that inflicts 1d6+1 points of damage on a hit.", 
-                    "name": "Mandibles", 
-                    "url": "pfsrd://Bestiary/Monsters/Mantis/Giant/Special Abilities/Mandibles", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A giant mantis is particularly adept at moving quickly when its foes are surprised. During a surprise round, a giant mantis may act as if it had a full round to act, rather than just one standard action.", 
-                    "name": "Sudden Strike", 
-                    "url": "pfsrd://Bestiary/Monsters/Mantis/Giant/Special Abilities/Sudden Strike", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "гигантский богомол действует крайне быстро, если застал врага врасплох. В предбоевом раунде считается, что у гигантского богомола в распоряжении есть полноценный ход, а не одно основное действие.",
+          "name": "Внезапный удар (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Mantis/Giant/Special Abilities/Lunge",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Known to many as the giant praying mantis for the way the creature's deadly front limbs fold under its head as it lies in wait for food, this creature is well feared along caravan tracks that pass through dense woodlands. The giant mantis, a master of hiding in dense undergrowth, is almost unnaturally patient as it lies in wait, striking with unsettling speed as unsuspecting meals wander by.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
+          "body": "конечности гигантского богомола могут вытягиваться дальше, чем у других существ такого же размера. В качестве полной атаки он может провести одну атаку когтями на расстоянии вдвое больше обычной зоны досягаемости с бонусом +4 к проверке атаки. Эту способность нельзя использовать для проведения внеочередных атак.",
+          "name": "Выпад (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Mantis/Giant/Special Abilities/Mandibles",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>In many savage societies, the giant mantis is particularly feared&mdash;in regions where these vermin are common, they are often regarded as messengers of death sent to the world by angry gods. Their swift speed, alien appearance, and near-invisibility in forests give rise to many legends&mdash;that the giant mantis can become invisible, that it can smell fear, and that the souls of those who it slays and eats are digested and kept from moving on to the afterlife. While the giant mantis is nothing more than an efficient and deadly vermin, the numerous legends and whispers regarding its supposed powers and alien intellect have inspired some spellcasters to work such features into their constructs as a way to make them even more fearsome. There are even stories of entire societies of assassins who worship an immense mantis as a god, and who have taken to heart the mantis's style of murderous ambush, fighting with twin serrated rapiers.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The giant mantis presented here stands 7 feet tall and 15 feet long, and weighs 650 pounds. Larger giant mantises exist in the deepest, darkest forests of the world, where they might prey upon things as mighty as giants or dragons. Known by various names, such as the drake-eating mantis, the treebender mantis, or simply the deadly mantis, these immense behemoths average more than 60 feet in height and have a terrifying habit of destroying entire villages or towns in order to satiate their ravenous appetites. A deadly mantis is a giant mantis advanced to Colossal size, 16 Hit Dice, and <span class=\"stat-block-cr\">CR 14</span>.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "гигантский богомол, схвативший противника, может провести вспомогательную атаку укусом. Эта атака имеет модификатор +0 и при попадании наносит 1d6+1 урона.",
+          "name": "Жвалы (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Mantis/Giant/Special Abilities/Sudden Strike",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "30 (4d8+12)", 
-    "reach": "10 ft.", 
-    "wisdom": "14", 
-    "creature_type": "Vermin", 
-    "name": "Mantis, Giant", 
-    "base_attack": "+3", 
-    "skills": "Climb +11, Fly -5, Perception +6, Stealth +1 (+13 in forests)", 
-    "reflex": "+2", 
-    "cmd": "18 (22 vs. trip)", 
-    "cmb": "+7 (+11 grapple)", 
-    "will": "+3", 
-    "url": "pfsrd://Bestiary/Monsters/Mantis/Giant", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Богомол получил название благодаря передним конечностям, которые будто бы сложены на груди для молитвы, когда он поджидает добычу. Богомолы представляют угрозу для всех, кто следует караванными путями через густые леса: эти насекомые отлично прячутся в густом подлеске, где неподвижно могут сидеть часами, чтобы молниеносно наброситься на добычу, когда она будет идти мимо.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Многие дикие племена опасаются богомолов, считая этих насекомых вестниками смерти, посланными в наш мир злыми божествами. Их скорость, чужеродная внешность и умение быть незаметными в лесу порождают множество легенд, согласно которым богомолы могут становиться невидимыми, чуять страх и пожирать души убитых и съеденных существ, не давая им отправиться в загробный мир. Само собой, гигантский богомол - не более чем насекомое, пусть и крайне опасное, но сказки об их необычных способностях и интеллекте вдохновляют некоторых заклинателей, которые делают свои конструкции похожими на богомолов, чтобы они выглядели более грозно. Ходят истории о целых сектах ассассинов, которые поклоняются огромному богомолу как богу и в бою используют парные зазубренные рапиры, имитируя его стиль охоты.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Описанный гигантский богомол имеет 7 футов в высоту, 15 - в длину и весит 650 фунтов. В тёмных и глубоких дебрях лесов водятся и более крупные богомолы, охотящиеся на великанов и драконов. У этих насекомых много имён: богомол-драконожор, богомол-лесовал или просто гибельный богомол. Эти чудовищные исполины в среднем превышают 60 футов в высоту и часто разрушают целые деревни или города, чтобы утолить свой голод. Гибельный богомол - гигантский богомол, усиленный до колоссального размера, 16 КЗ и КО 14.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "30 (4d8+12)",
+  "reach": "10 футов",
+  "wisdom": "14",
+  "creature_type": "Вредитель",
+  "name": "Гигантский богомол",
+  "base_attack": "+3",
+  "skills": "Внимание +6, Лазание +11, Полёт -5, Скрытность +1 (+9 в лесах)",
+  "reflex": "+2",
+  "cmd": "18 (22 против сбивания с ног)",
+  "cmb": "+7 (+11 при захвате)",
+  "will": "+3",
+  "url": "pfsrd://Bestiary/Monsters/Mantis/Giant",
+  "organization": "одиночка"
 }

@@ -1,113 +1,113 @@
 {
-    "dexterity": "18", 
-    "ac": "21, touch 21, flat-footed 16 (+6 deflection, +4 Dex, +1 dodge)", 
-    "special_attacks": "chilling touch, fascinating gaze", 
-    "intelligence": "17", 
-    "melee": "2 touches +10 (4d6 cold plus chilling touch)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "fly 30 ft. (perfect)", 
-    "alignment": "LE", 
-    "size": "Medium", 
-    "languages": "Common", 
-    "strength": "-", 
-    "constitution": "-", 
-    "immune": "cold, undead traits", 
-    "treasure": "standard", 
-    "init": "+8", 
-    "environment": "any cold", 
-    "source": "Bestiary 3", 
-    "charisma": "22", 
-    "fortitude": "+9", 
-    "spells": [
+  "dexterity": "18",
+  "ac": "21, касание 21, врасплох 16 (+4 Лвк, +1 уклонение, +6 отклонение)",
+  "special_attacks": "леденящее прикосновение, завораживающий взгляд",
+  "intelligence": "17",
+  "melee": "2 касания +10 (4d6 холодом и леденящее прикосновение)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "полёт 30 футов (безупречная манёвренность)",
+  "alignment": "ПЗ",
+  "size": "Средний",
+  "languages": "всеобщий",
+  "strength": "-",
+  "constitution": "-",
+  "immune": "холод, особенности нежити",
+  "treasure": "обычные",
+  "init": "+8",
+  "environment": "любая холодная",
+  "source": "Bestiary 3",
+  "charisma": "22",
+  "fortitude": "+9",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 10; концентрация +16):</b></p>\n<ul>\n    <li>Постоянно - расплывчатость.</li>\n    <li>3/день - конус холода (СЛ 21), грозные очи (только кома и паника, СЛ 22), ледяная буря.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевая магия, Уворот, Улучшенная инициатива, Подвижность, Удар на проходе",
+  "senses": "ночное зрение 60 футов; Внимание +17",
+  "description": "Эта красивая, но грустная женщина одета в богато украшенную одежду и окружена кружащейся массой снега.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Yuki-Onna/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 10th; concentration +16)<p class=\"stat-block-2\">Constant-<i>blur</i></p><p class=\"stat-block-2\">3/day-<i>cone of cold</i> (DC 21), <i>eyebite</i> (comatose and panicked only, DC 22), <i>ice storm</i></p>"
+          "body": "юки-онна ошеломлена, если находится в зоне без снега, пока метель подавлена ​​или не действует иным образом.",
+          "name": "Зависимость от снега (Snow Dependency) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Yuki-Onna/Special Abilities/Chilling Touch",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "завороженность на 1d4 раунда, 30 футов, испытание Воли со СЛ 20 отменяет. СЛ испытания основана на Харизме.",
+          "name": "Завораживающий взгляд (Fascinating Gaze) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Yuki-Onna/Special Abilities/Fascinating Gaze",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "прикосновение юки-онны наносит 4d6 урона холодом. Всякий раз, когда существо получает урон холодом таким образом, оно должно пройти испытание Стойкости со СЛ 20 и при провале получить ошеломление от сверхъестественного холода на 1 раунд. Эта продолжительность складывается. СЛ испытания основана на Харизме.",
+          "name": "Леденящее прикосновение (Chilling Touch) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Yuki-Onna/Special Abilities/Snow Dependency",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "в радиусе 200 футов юки-онна окружена кружащимися снежными вихрями, даже в зонах, не допускающих такой погоды. В этой области снегопад и порывы ветра дают штраф -4 к проверкам Внимания и дистанционным атакам. Крепкий ветер дует по часовой стрелке вокруг юки-онны. На юки-онну не действуют метели и вьюги любого рода. Любой эффект, который ослабляет крепкий ветер (например, управление погодой или управление ветрами), полностью отменяет эффект метели.",
+          "name": "Метель (Snowstorm) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Yuki-Onna/Special Abilities/Snowstorm",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Casting, Dodge, Improved Initiative, Mobility, Spring Attack", 
-    "senses": "darkvision 60 ft.; Perception +17", 
-    "description": "This beautiful but sad-looking woman wears an ornate robe and is surrounded by a whirling mass of snow.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Yuki-Onna/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A yuki-onna's touch causes 4d6 cold damage. Whenever a creature takes cold damage in this manner, it must make a DC 20 Fortitude save to avoid being staggered by the supernatural cold for 1 round. This duration stacks. The save DC is Charisma-based.", 
-                    "name": "Chilling Touch", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Yuki-Onna/Special Abilities/Chilling Touch", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Fascinated for 1d4 rounds, 30 feet, Will DC 20 negates. The save DC is Charisma-based.", 
-                    "name": "Fascinating Gaze", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Yuki-Onna/Special Abilities/Fascinating Gaze", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A yuki-onna is staggered if she is ever in an area without snow while her snowstorm aura is suppressed or otherwise not functioning.", 
-                    "name": "Snow Dependency", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Yuki-Onna/Special Abilities/Snow Dependency", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A yuki-onna is surrounded by whirling blasts of snow, even in areas that wouldn't allow for such weather, that comprise a 200-foot-radius spread. Within this area, the snowfall and wind gusts cause a &ndash;4 penalty on Perception checks and ranged attacks. The wind itself blows in a clockwise rotation around the yuki-onna, and functions as severe wind (Core Rulebook 439). A yuki-onna is unaffected by snowstorms or blizzards of any kind. Any effect that causes these winds to drop below severe (such as control weather or control winds) cancels the snowstorm effect entirely.", 
-                    "name": "Snowstorm", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Yuki-Onna/Special Abilities/Snowstorm", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>A yuki-onna is the restless spirit of a woman who froze to death in the snow and was never given a proper burial. She roams the wilderness, constantly searching for intelligent creatures to kill and always appearing surrounded by swirling mists of snow and ice. Eternally jaded by her unjust departure to the afterlife, a yuki-onna seeks to impose the same cruel fate upon those who still live, particularly men and those who sympathize or cooperate with them. Many foolish individuals are lured to their deaths by a yuki-onna's unparalleled beauty, which remains even as the evil spirit steadily freezes and kills her victims with her powers over frost.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The transition from life to undeath corrupts a yuki-onna's soul, and even a well-intentioned, good-hearted individual who freezes in the snow may become a treacherous yuki-onna. Most yuki-onnas immediately seek out those who wronged them in life, after which they reside in an area near what was their home, haunting and killing anyone who dares to come near. Yuki-onnas hardly ever make their presences known in rural areas with larger populations, and they prefer inhabiting the countryside and wilderness. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>When a yuki-onna is destroyed, her body melts as though ice, leaving only a small pool of water in its stead. A yuki-onna is 5-1/2 feet tall.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "94 (9d8+54)", 
-    "weaknesses": "vulnerable to fire, snow dependency", 
-    "wisdom": "21", 
-    "defensive_abilities": "incorporeal", 
-    "creature_type": "Undead", 
-    "name": "Yuki-Onna", 
-    "base_attack": "+6", 
-    "skills": "Bluff +15, Fly +12, Intimidate +18, Perception +17, Sense Motive +17,Spellcraft +15, Stealth +16, Survival +14", 
-    "reflex": "+7", 
-    "cmd": "27", 
-    "cmb": "+10", 
-    "will": "+11", 
-    "url": "pfsrd://Bestiary 3/Monsters/Yuki-Onna", 
-    "aura": "snowstorm (200 ft.)", 
-    "organization": "solitary", 
-    "creature_subtype": "cold, incorporeal"
+      ]
+    },
+    {
+      "body": "<p>Юки-онна - беспокойный дух женщины, которая замёрзла насмерть в снегу и так и не была похоронена должным образом. Она бродит по дикой местности, постоянно ищет разумных существ, которых можно убить, и всегда появляется в окружении клубящегося тумана из снега и льда. Вечно измученная несправедливым уходом в загробную жизнь, юки-онна стремится навязать ту же жестокую судьбу тем, кто ещё жив, особенно мужчинам и тем, кто сочувствует им или сотрудничает с ними. Многих глупцов тянет к смерти несравненная красота юки-онны, которая остаётся даже когда злой дух неумолимо замораживает и убивает жертв, используя власть над морозом.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Переход от жизни к нежизни развращает душу юки-онны, и даже благонамеренный, добросердечный человек, который замерзает в снегу, может стать вероломным юки-онной. Большинство юки-онна сразу же разыскивают тех, кто причинил им зло в жизни, после чего поселяются в районе, бывшим их домом, преследуя и убивая любого, осмелившегося приблизиться. Юки-онны почти никогда не заявляют о присутствии в густонаселённых сельских районах и предпочитают обитать на окраинах и в дикой местности.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Когда юки-онну уничтожают, её тело тает, как лед, оставляя вместо себя лишь небольшую лужу воды. Рост юки-онны 5,5 футов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "94 (9d8+54)",
+  "weaknesses": "уязвимость к огню, зависимость от снега",
+  "wisdom": "21",
+  "defensive_abilities": "бестелесность",
+  "creature_type": "Нежить",
+  "name": "Юки-Онна",
+  "base_attack": "+6",
+  "skills": "Блеф +15, Полет +12, Запугивание +18, Внимание +17, Проницательность +17, Колдовство +15, Скрытность +16, Выживание +14",
+  "reflex": "+7",
+  "cmd": "27",
+  "cmb": "+10",
+  "will": "+11",
+  "url": "pfsrd://Bestiary 3/Monsters/Yuki-Onna",
+  "aura": "метель (200 футов)",
+  "organization": "одиночка",
+  "creature_subtype": "холодный, бесплотный"
 }

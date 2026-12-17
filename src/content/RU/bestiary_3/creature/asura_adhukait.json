@@ -1,100 +1,100 @@
 {
-    "dexterity": "17", 
-    "ac": "20, touch 14, flat-footed 16 (+3 Dex, +1 dodge, +6 natural)", 
-    "special_attacks": "dance of disaster", 
-    "intelligence": "13", 
-    "racial_modifiers": "+6 Escape Artist, +4 Perception", 
-    "resist": "acid 10, electricity 10", 
-    "melee": "2 mwk kukris +15/+10 (1d4+5/18-20), 2 claws +9 (1d4+2)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "40 ft.", 
-    "alignment": "LE", 
-    "size": "Medium", 
-    "languages": "Common, Infernal; telepathy 100 ft.", 
-    "strength": "20", 
-    "constitution": "17", 
-    "immune": "curse effects, disease, flanking, poison", 
-    "treasure": "standard (2 masterwork kukris, other treasure)", 
-    "init": "+3", 
-    "environment": "any (Hell)", 
-    "source": "Bestiary 3", 
-    "charisma": "16", 
-    "fortitude": "+6", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "20, касание 14, врасплох 16 (+3 Лвк, +6 естественная, +1 уклонение)",
+  "special_attacks": "танец катастрофы",
+  "intelligence": "13",
+  "racial_modifiers": "+6 к Изворотливости, +4 к Вниманию",
+  "resist": "кислота 10, электричество 10",
+  "melee": "2 искусно сделанных кукри +15/+10 (1d4+5/18-20), 2 удара когтями +9 (1d4+2)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "40 футов",
+  "alignment": "ПЗ",
+  "size": "Средний",
+  "languages": "всеобщий, дьявольский; телепатия 100 футов",
+  "strength": "20",
+  "constitution": "17",
+  "immune": "эффекты проклятья, болезни, взятие в тиски, яд",
+  "treasure": "обычные (2 искусно сделанных кукри, другие сокровища)",
+  "init": "+3",
+  "environment": "любая (Преисподняя)",
+  "source": "Bestiary 3",
+  "charisma": "16",
+  "fortitude": "+6",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 6; концентрация +9):</b></p>\n<ul>\n    <li>Неограниченно -  плавное падение, высшая телепортация (только сам заклинатель и 50 фунтов предметов), паучьи лапы.</li>\n    <li>3/день - мерцание, расплывчатость, зеркальное отражение, шипастая поросль.</li>\n    <li>1/день - призыв (4 круг, 1 адхукаит с шансом 35%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Уворот, Молниеносная реакция, Подвижность, Легкая поступь",
+  "senses": "круговой обзор, ночное зрение 60 футов; Внимание +19",
+  "description": "Пара шипастых бестий связаны цепью, пронизывающей полости тела и пронзающей конечности, кружатся в танце с двумя изогнутыми ножами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Asura/Adhukait/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th; concentration +9)<p class=\"stat-block-2\">At will- <i>feather fall, greater teleport</i> (self plus 50 lbs. of objects only), <i>spider climb</i></p><p class=\"stat-block-2\">3/day-<i>blink, blur, mirror image, spike growth</i></p><p class=\"stat-block-2\">1/day-summon (level 4, 1 adhukait 35%)</p>"
+          "body": "Каждый раз, когда адхукаит попадает рукопашной атакой во время действия полной атаки, он может переместиться на 10 футов перед следующей атакой. Обычная скорость адхукаита не ограничивает это движение - он может перемещаться на 10 футов после любого успешного попадания из четырёх своих атак, если ему нужно совершить еще одну атаку.",
+          "name": "Танец катастрофы (Dance of Disaster) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Asura/Adhukait/Special Abilities/Dance of Disaster",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "Адхукаит - это одиночное существо с двумя разными разумами, поэтому оно может проходить два испытания от воздействующих на разум эффектов. Если любое из испытаний успешно, эффект, воздействующий на разум, не действует на адхукаита.",
+          "name": "Двойной разум (Dual Mind) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Asura/Adhukait/Special Abilities/Dual Mind",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Dodge, Lightning Reflexes, Mobility, Nimble Moves", 
-    "senses": "all-around vision, darkvision 60 ft.; Perception +19", 
-    "description": "A pair of spiked fiends, interwoven through bodily cavities and impaling limbs, spin in a dance with their twin curved knives.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Asura/Adhukait/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Whenever an adhukait hits with a melee attack during a full-attack action, it can move 10 feet before making its next attack. The adhukait's normal speed does not limit this movement&mdash;it can move 10 feet after any successful hit among its four attacks, as long as it has another attack to make.", 
-                    "name": "Dance of Disaster", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Asura/Adhukait/Special Abilities/Dance of Disaster", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An adhukait is a single creature with two distinct minds, so it can attempt two saving throws against mind-affecting effects. If either saving throw succeeds, the mind-affecting effect fails to affect the adhukait.", 
-                    "name": "Dual Mind", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Asura/Adhukait/Special Abilities/Dual Mind", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Known also as the twinned ones, adhukaits are warrior asuras, specialized at quick raids designed for theft, assassination, or kidnapping. An adhukait is adept at infiltration and escape. In killing, the fiend is brutally efficient unless it wishes to prolong pain to demoralize or enrage its enemies.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although an adhukait appears to be two connected creatures, it is one entity with two minds. The creature's personality and purpose is as unified as its bizarre form. An adhukait is 6 feet tall. It weighs 330 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Adhukaits prefer desolate spots as lairs, especially those that recall past terror or sorrow. In such dens, they keep trophies from their engagements as focuses for meditation and objects of study. Adhukaits also keep treasures stolen from temples and holy places. While at rest, adhukaits remain near any ill-gotten items to ensure no meddling magician can locate the lost objects.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Legend holds that the first adhukaits emerged from the shattered remains of two godlike brigands. These burglars, their names long since lost to history, attempted to raid a celestial hall. The resident deity and his or her servants slew the thieves, crushed their bodies together into one, and hurled their remains to the earth. As their crumbling, entwined bodies struck the world, they caused terrible earthquakes and tsunamis that slew thousands of innocents&mdash;including many worshipers of the headstrong deity who accidentally caused the devastation. The first adhukaits grew from the shattered, mingled remains of these brigands, rising from the blasted crater to serve the asuras as elite soldiers.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "76 (9d10+27); regeneration 5 (good weapons, good spells)", 
-    "wisdom": "16", 
-    "creature_type": "Outsider", 
-    "dr": "5/good", 
-    "name": "Asura, Adhukait", 
-    "base_attack": "+9", 
-    "skills": "Acrobatics +15 (+19 when jumping), Bluff +15, Escape Artist +21, Intimidate +11, Knowledge (planes) +9, Perception +19, Perform (dance) +14, Stealth +15", 
-    "reflex": "+11", 
-    "cmd": "28", 
-    "cmb": "+14", 
-    "will": "+9; dual mind, +2 vs. enchantments", 
-    "url": "pfsrd://Bestiary 3/Monsters/Asura/Adhukait", 
-    "aura": "elusive (30 ft.)", 
-    "sr": "18", 
-    "organization": "solitary, pair, or band (3-12)", 
-    "creature_subtype": "asura, evil, extraplanar, lawful"
+      ]
+    },
+    {
+      "body": "<p>Известные также как близнецы, адхукаиты - это асуры-воины, специализирующиеся на быстрых набегах, предназначенных для воровства, убийства или похищения. Адхукаит искусен в проникновении и побеге. Убивая, бестия чрезвычайно эффективна, если только он не хочет продлить боль, чтобы деморализовать или разозлить своих врагов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя адхукаит кажется двумя связанными существами, это одно существо с двумя умами. Личность и цель существа так же едины, как и его причудливая форма. Адхукаит ростом 6 футов, и весит 330 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Адхукаиты предпочитают в качестве логова пустынные места, особенно те, которые напоминают прошлый ужас или печаль. В таких берлогах они хранят трофеи от своих занятий в качестве центров медитации и объектов изучения. Адхукаиты также хранят сокровища, украденные из храмов и святых мест. Находясь в состоянии покоя, адхукаиты остаются рядом с любыми предметами, добытыми нечестным путем, чтобы ни один маг не мог найти потерянные предметы.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Легенда гласит, что первые адхукаиты возникли из расколотых останков двух богоподобных разбойников. Эти грабители, имена которых давно утрачены, пытались совершить набег на небесный зал. Местное божество и его или её слуги убили воров, сокрушили их тела в одно и бросили их останки на землю. Когда их осыпающиеся, переплетенные тела обрушились на мир, они вызвали ужасные землетрясения и цунами, унесшие жизни тысяч невинных людей, в том числе многих прихожан упрямого божества, которое случайно вызвало разрушения. Первые адхукаиты выросли из разбитых, смешанных останков этих разбойников, поднявшись из образовавшегося кратера, чтобы служить асурам в качестве элитных солдат.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "76 (9d10+27); регенерация 5 (доброе оружие, добрые заклинания)",
+  "wisdom": "16",
+  "creature_type": "Потустороннее существо",
+  "dr": "5/добро",
+  "name": "Адхукаит",
+  "base_attack": "+9",
+  "skills": "Акробатика +15 (+19 при прыжках), Блеф +15, Изворотливость +21, Запугивание +11, Знание (планы) +9, Внимание +19, Исполнение (танец) +14, Скрытность +15",
+  "reflex": "+11",
+  "cmd": "28",
+  "cmb": "+14",
+  "will": "+9 (двойной разум, +2 против очарования)",
+  "url": "pfsrd://Bestiary 3/Monsters/Asura/Adhukait",
+  "aura": "неуловимая аура (30 футов)",
+  "sr": "18",
+  "organization": "одиночка, пара или отряд (3-12)",
+  "creature_subtype": "asura, злой, экстрапланарный, принципиальный"
 }

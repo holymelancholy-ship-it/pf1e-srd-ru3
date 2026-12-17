@@ -1,126 +1,126 @@
 {
-    "dexterity": "12", 
-    "ac": "15, touch 11, flat-footed 14 (+1 Dex, +4 natural)", 
-    "special_attacks": "create spawn, energy drain (1 level, DC 14)", 
-    "intelligence": "11", 
-    "racial_modifiers": "+8 Stealth", 
-    "melee": "slam +4 (1d4+1 plus energy drain)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "30 ft.", 
-    "alignment": "LE", 
-    "size": "Medium", 
-    "languages": "Common", 
-    "strength": "12", 
-    "constitution": "-", 
-    "treasure": "standard", 
-    "init": "+1", 
-    "environment": "any", 
-    "source": "Bestiary", 
-    "charisma": "15", 
-    "fortitude": "+3", 
-    "type": "creature", 
-    "feats": "Blind-Fight, Skill Focus (Perception)", 
-    "senses": "darkvision 60 ft.; Perception +11", 
-    "description": "The flesh of this walking corpse is rotting and putrid, its body skeletal in places and its eye sockets glowing with red light.", 
-    "sections": [
+  "dexterity": "12",
+  "ac": "15, касание 11, врасплох 14 (+1 Лвк, +4 естественная)",
+  "special_attacks": "вытягивание жизни (1 уровень, СЛ 14), создание отродья",
+  "intelligence": "11",
+  "racial_modifiers": "+8 к Скрытности",
+  "melee": "крушащий удар +4 (1d4+1 и вытягивание жизни)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "30 футов",
+  "alignment": "ПЗ",
+  "size": "Средний",
+  "languages": "всеобщий",
+  "strength": "12",
+  "constitution": "-",
+  "treasure": "обычные",
+  "init": "+1",
+  "environment": "любая",
+  "source": "Bestiary",
+  "charisma": "15",
+  "fortitude": "+3",
+  "type": "creature",
+  "feats": "Бой вслепую, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов; Внимание +11",
+  "description": "Гнилая плоть этого ходячего мертвеца местами свисает, обнажая кости, а его глазницы светятся красным.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Wight/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Wight/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Any humanoid creature that is slain by a wight becomes a wight itself in only 1d4 rounds. Spawn so created are less powerful than typical wights, and suffer a &ndash;2 penalty on all d20 rolls and checks, as well as &ndash;2 hp per HD. Spawn are under the command of the wight that created them and remain enslaved until its death, at which point they lose their spawn penalties and become full-fledged and free-willed wights. They do not possess any of the abilities they had in life.", 
-                    "name": "Create Spawn", 
-                    "url": "pfsrd://Bestiary/Monsters/Wight/Special Abilities/Create Spawn", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A raise dead or similar spell cast on a wight destroys it (Will negates). Using the spell in this way does not require a material component.", 
-                    "name": "Resurrection Vulnerability", 
-                    "url": "pfsrd://Bestiary/Monsters/Wight/Special Abilities/Resurrection Vulnerability", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "гуманоидные существа, убитые умертвием, через 1d4 раунда сами становятся умертвиями. Созданные отродья слабее обычных умертвий: они получают штраф -2 ко всем проверкам и броскам d20 и -2 ПЗ за каждую КЗ. Отродья находятся под полным контролем создавшего их умертвия до момента его смерти, после чего теряют все штрафы, становясь полноценными умертвиями и обретая свободу воли. Отродья не сохраняют способностей, которыми владели при жизни.",
+          "name": "Создание отродья (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Wight/Special Abilities/Create Spawn",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Wights are humanoids who rise as undead due to necromancy, a violent death, or an extremely malevolent personality. In some cases, a wight arises when an evil undead spirit permanently bonds with a corpse, often the corpse of a slain warrior. They are barely recognizable to those who knew them in life; their flesh is twisted by evil and undeath, the eyes burn with hatred, and the teeth become beast-like. In some ways, a wight bridges the gap between a ghoul and a spectre&mdash;a warped animated corpse whose touch steals living energy.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>As undead, wights do not need to breathe, so they are sometimes found underwater, though they are not particularly good swimmers unless they were originally swimming creatures such as aquatic elves or merfolk. Underwater wights prefer low-ceilinged caves where their limited swimming isn't as much of a liability.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The wight presented here is a typical example of its kind, but sometimes when a wight creates spawn from particularly unusual humanoids, the resulting wights are quite different in power, such as the following three variants.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "url": "pfsrd://Bestiary/Monsters/Wight/Brute Wight (CR 5)", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p>Giants that are killed by wights become hunchbacked, simple-minded undead. Brute wights are giant advanced wights, but cannot create spawn of their own.</p>", 
-                    "source": "Bestiary", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Brute Wight (CR 5)", 
-            "source": "Bestiary"
-        }, 
-        {
-            "url": "pfsrd://Bestiary/Monsters/Wight/Cairn Wight (CR 4)", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p>Some societies deliberately create these specialized wights to serve as guardians for barrows or other burial sites. A cairn wight is an advanced wight that fights with a weapon, typically a sword, that channels its energy drain attack and affects creatures damaged by the weapon as if they had been struck by the wight's slam attack.</p>", 
-                    "source": "Bestiary", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Cairn Wight (CR 4)", 
-            "source": "Bestiary"
-        }, 
-        {
-            "url": "pfsrd://Bestiary/Monsters/Wight/Frost Wight (CR 4)", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p>Wights created in cold environments sometimes become pale undead with blue-white eyes and ice in their hair. Frost wights have the cold subtype and their slam attacks deal 1d6 cold damage in addition to the normal effects. A creature touching a frost wight with natural weapons or unarmed strikes takes 1d6 cold damage.</p>", 
-                    "source": "Bestiary", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Frost Wight (CR 4)", 
-            "source": "Bestiary"
+          "body": "возвращение к жизни или аналогичное заклинание способно уничтожить умертвие (успешное испытание Воли отменяет эффект). Заклинание, применяемое таким образом, не требует реагентов.",
+          "name": "Уязвимость к воскрешению (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Wight/Special Abilities/Resurrection Vulnerability",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "26 (4d8+8)", 
-    "weaknesses": "resurrection vulnerability", 
-    "wisdom": "13", 
-    "defensive_abilities": "undead traits", 
-    "creature_type": "Undead", 
-    "special_qualities": "create spawn", 
-    "name": "Wight", 
-    "base_attack": "+3", 
-    "skills": "Intimidate +9, Knowledge (religion) +7, Perception +11, Stealth +16", 
-    "reflex": "+2", 
-    "cmd": "15", 
-    "cmb": "+4", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary/Monsters/Wight", 
-    "organization": "solitary, pair, gang (3-6), or pack (7-12)"
+      ]
+    },
+    {
+      "body": "<p>Умертвия - гуманоиды, ставшие нежитью из-за некромантии, насильственной смерти или переполнявшей их злобы. В ряде случаев умертвие получается, когда злой дух навсегда вселяется в труп (обычно это павший воин). Облик этих существ искажается практически до неузнаваемости: лицо и тело перекошены смертью и злобой, во взгляде горит ненависть, а зубы напоминают звериные клыки. Можно сказать, что умертвие, будучи ожившим трупом, способным вытягивать энергию живых, является промежуточным звеном между упырем и призраком.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Им не нужно дышать, поэтому они могут встретиться и под водой. Плавают умертвия плоховато, если только при жизни они не были подводными существами вроде водных эльфов или мерфолков, поэтому они предпочитают пещеры с низкими сводами, ограничивающими передвижения пловцов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Описанное умертвие - типичный представитель своего вида, но порой оно может создать отродье из необычных гуманоидов, порождая умертвий с особыми способностями.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "url": "pfsrd://Bestiary/Monsters/Wight/Brute Wight (CR 5)",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p>Giants that are killed by wights become hunchbacked, simple-minded undead. Brute wights are giant advanced wights, but cannot create spawn of their own.</p>",
+          "source": "Bestiary",
+          "type": "section"
+        }
+      ],
+      "name": "Brute Wight (CR 5)",
+      "source": "Bestiary"
+    },
+    {
+      "url": "pfsrd://Bestiary/Monsters/Wight/Cairn Wight (CR 4)",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p>Some societies deliberately create these specialized wights to serve as guardians for barrows or other burial sites. A cairn wight is an advanced wight that fights with a weapon, typically a sword, that channels its energy drain attack and affects creatures damaged by the weapon as if they had been struck by the wight's slam attack.</p>",
+          "source": "Bestiary",
+          "type": "section"
+        }
+      ],
+      "name": "Cairn Wight (CR 4)",
+      "source": "Bestiary"
+    },
+    {
+      "url": "pfsrd://Bestiary/Monsters/Wight/Frost Wight (CR 4)",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p>Wights created in cold environments sometimes become pale undead with blue-white eyes and ice in their hair. Frost wights have the cold subtype and their slam attacks deal 1d6 cold damage in addition to the normal effects. A creature touching a frost wight with natural weapons or unarmed strikes takes 1d6 cold damage.</p>",
+          "source": "Bestiary",
+          "type": "section"
+        }
+      ],
+      "name": "Frost Wight (CR 4)",
+      "source": "Bestiary"
+    }
+  ],
+  "hp": "26 (4d8+8)",
+  "weaknesses": "уязвимость к воскрешению",
+  "wisdom": "13",
+  "defensive_abilities": "undead traits",
+  "creature_type": "Нежить",
+  "special_qualities": "create spawn",
+  "name": "Умертвие",
+  "base_attack": "+3",
+  "skills": "Внимание +11, Запугивание +9, Знание (религия) +7, Скрытность +16",
+  "reflex": "+2",
+  "cmd": "15",
+  "cmb": "+4",
+  "will": "+5",
+  "url": "pfsrd://Bestiary/Monsters/Wight",
+  "organization": "одиночка, пара, группа (3-6) или толпа (7-12)"
 }

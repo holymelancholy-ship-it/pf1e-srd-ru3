@@ -1,82 +1,82 @@
 {
-    "dexterity": "16", 
-    "ac": "17, touch 14, flat-footed 14 (+3 Dex, +3 natural, +1 size)", 
-    "special_attacks": "blood-freezing howl, pounce", 
-    "intelligence": "5", 
-    "melee": "bite +8 (1d6+1 plus trip), 4 claws +7 (1d3+1)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "30 ft., swim 50 ft.", 
-    "alignment": "CN", 
-    "size": "Small", 
-    "languages": "Aklo", 
-    "strength": "13", 
-    "constitution": "14", 
-    "space": "5 ft.", 
-    "treasure": "standard", 
-    "init": "+3", 
-    "environment": "any rivers or marshes", 
-    "source": "Bestiary 3", 
-    "charisma": "13", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "feats": "Ability Focus (blood-freezing howl), Skill Focus (Perception), Weapon Focus (bite)", 
-    "senses": "darkvision 60 ft., low-light vision, scent; Perception +8", 
-    "description": "This brightly colored, long-necked amphibian has six legs, a fanged snout, and numerous finlets running down its spine.", 
-    "sections": [
+  "dexterity": "16",
+  "ac": "16, касание 13, врасплох 13 (+3 Лвк, +3 естественная)",
+  "special_attacks": "леденящий вой, наскок",
+  "intelligence": "5",
+  "melee": "укус +8 (1d6+1 и сбивание с ног), 4 удара когтями +7 (1d3+1)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "30 футов, плавание 50 футов",
+  "alignment": "ХН",
+  "size": "Небольшой",
+  "languages": "акло",
+  "strength": "13",
+  "constitution": "14",
+  "space": "5 футов",
+  "treasure": "обычные",
+  "init": "+3",
+  "environment": "любые реки и болота",
+  "source": "Bestiary 3",
+  "charisma": "13",
+  "fortitude": "+6",
+  "type": "creature",
+  "feats": "Уверенное владение оружием (укус), Усиленная способность (леденящий вой), Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов, нюх, сумеречное зрение; Внимание +8",
+  "description": "У этой ярко окрашенной амфибии с длинной шеей шесть ног, клыкастая морда и многочисленные плавники, идущие вдоль позвоночника.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Voonith/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Voonith/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a standard action, a voonith can unleash a bloodcurdling howl. All creatures within a 30-foot-radius burst must succeed at a DC 15 Will save or become dazed for 1 round and then shaken for an additional 1d6 rounds. Any creature that makes a successful save against a voonith's howl is immune to the same voonith's howl for 24 hours. This is a sonic mind-affecting fear effect. The save DC is Charisma-based.", 
-                    "name": "Blood-Freezing Howl", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Voonith/Special Abilities/Blood-Freezing Howl", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Cunning and aggressive, vooniths are amphibious nocturnal predators with voracious appetites and mild intelligence. A voonith's howl is said to freeze the blood and is more than capable of stopping a creature in its tracks. Vooniths usually howl when they see prey too far away from the water's edge to ambush. While the vooniths are native to the strange Dimension of Dream, many have found their way out of that realm and into the waking world to take up lairs in the swampy fens and remote coastlines of the world. How the vooniths originally managed to make this transition between worlds is unclear.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although they look like little more than wild beasts, vooniths are actually rather intelligent. While certainly not as sharp as the average human, a voonith is smart enough to know how to speak and often does so with others of its kind. Vooniths do not often choose to communicate with other creatures, giving rise to the misconception that they're little more than dumb animals, but on occasion, travelers in swampy regions tell tales of overhearing strange piping voices speaking among the reeds. Those few who know the secrets of the Aklo tongue can understand these words, although understanding of what the vooniths whisper in the night when they think no one else can hear is not always for the best.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>While not evil, vooniths have a decidedly dark sense of humor, and take great pleasure in concocting violent poems or grisly jokes. Punch lines in which non-voonith creatures&mdash;particularly humans, cats, and gnomes&mdash;meet gory and ironic fates are the most entertaining to vooniths. Some tales speak of canny travelers who, with the ability to speak Aklo, manage to strike up unlikely conversations with lurking vooniths. In truth, vooniths are quite social, and when one breeches the awkwardness arising from interspecies conflict, a friendship with a voonith can be an unexpected reward. Vooniths who befriend travelers often escort them, quietly and unseen, through dangerous bogs, and when such travelers fall prey to other dangers of the swamp, a friendly voonith will provide what aid it can.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Vooniths are 4 feet long and weigh 70 pounds, yet rumors tell of vooniths that have grown to much larger sizes than this.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "в качестве основного действия вунит может издать леденящие душу завывания. Все существа в пределах взрыва радиусом 30 футов должны пройти испытание Воли со СЛ 15. При провале они впадают в ступор на 1 раунд, а потом потрясены ещё на 1d6 раундов. Любое существо, преуспевшее в испытании против леденящего воя вунита, невосприимчиво к вою того же вунита на 24 часа. Это звуковой эффект ужаса, воздействующий на разум. СЛ испытания зависит от Харизмы вунита.",
+          "name": "Леденящий вой (Blood-Freezing Howl) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Voonith/Special Abilities/Blood-Freezing Howl",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "37 (5d10+10)", 
-    "reach": "5 ft. (10 ft. with bite)", 
-    "wisdom": "12", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "amphibious", 
-    "name": "Voonith", 
-    "base_attack": "+5", 
-    "skills": "Perception +8, Stealth +12, Swim +14", 
-    "reflex": "+7", 
-    "cmd": "18 (26 vs. trip)", 
-    "cmb": "+5", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary 3/Monsters/Voonith", 
-    "organization": "solitary, pair, or clutch (3-6)", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Хитрые и агрессивные вуниты - ночные хищники-амфибии с ненасытным аппетитом и умеренным интеллектом. Говорят, что вой вунитов замораживает кровь и более чем способен остановить существо на своем пути. Вуниты обычно воют, когда видят добычу слишком далеко от кромки воды, чтобы устроить засаду. В то время как вуниты являются коренными жителями странного Измерения Снов, многие из них нашли выход из этого царства в мир бодрствования, чтобы устроиться в болотистых топях и ​​на отдаленных побережьях мира. Как вунитам изначально удалось совершить этот переход между мирами, неясно.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя они выглядят не более чем дикими зверями, вуниты на самом деле довольно умны. Хотя вунит, конечно, не так сообразителен, как средний человек, он достаточно умен, чтобы знать, как говорить, и часто делает это с другими представителями своего вида. Вуниты не часто предпочитают общаться с другими существами, что порождает неправильное представление о том, что они немногим больше, чем тупые животные, но иногда путешественники в болотистых местностях рассказывают истории о том, как они слышат странные свистящие голоса, говорящие среди тростника. Те немногие, кто знает секреты языка акло, могут понять эти слова, хотя понимание того, что шепчут вуниты в ночи, когда они думают, что никто другой не слышит, не всегда к лучшему.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя вуниты и не злые, они обладают определенно черным чувством юмора и получают огромное удовольствие, сочиняя жестокие стихи или жуткие шутки. Изюминки, в которых существа, не являющиеся вунитами, - особенно люди, кошки и гномы - встречаются с кровавой и ироничной судьбой, больше всего интересны вунитам. В некоторых историях рассказывается о хитрых путешественниках, которые, обладая способностью говорить на языке акло, ухитряются завязать неожиданные разговоры с затаившимися вунитами. По правде говоря, вуниты весьма общительны, и если преодолеть неловкость, возникающую из-за межвидового конфликта, дружба с вунитами может оказаться неожиданной наградой. Вуниты, которые дружат с путешественниками, часто сопровождают их, тихо и незаметно, через опасные болота, и когда такие путешественники становятся жертвами других болотных опасностей, дружелюбный вунит окажет всю возможную помощь.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Вуниты имеют длину 4 фута и весят 70 фунтов, однако ходят слухи, что вуниты вырастают до гораздо больших размеров.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "37 (5d10+10)",
+  "reach": "5 футов (10 футов при укусе)",
+  "wisdom": "12",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "амфибия",
+  "name": "Вунит",
+  "base_attack": "+5",
+  "skills": "Внимание +8, Плавание +14, Скрытность +12",
+  "reflex": "+7",
+  "cmd": "18 (26 против сбивания с ног)",
+  "cmb": "+5",
+  "will": "+2",
+  "url": "pfsrd://Bestiary 3/Monsters/Voonith",
+  "organization": "одиночка, пара или выводок (3-6)",
+  "creature_subtype": "подводный"
 }

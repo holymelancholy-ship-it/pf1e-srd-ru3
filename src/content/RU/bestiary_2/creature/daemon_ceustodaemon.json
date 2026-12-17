@@ -1,106 +1,106 @@
 {
-    "dexterity": "13", 
-    "ac": "20, touch 10, flat-footed 19 (+1 Dex, +10 natural, -1 size)", 
-    "special_attacks": "breath weapon (30-ft. cone; 6d6 fire damage; Reflex DC 17 for half; usable once every 1d4 rounds)", 
-    "intelligence": "11", 
-    "resist": "cold 10, electricity 10, fire 10", 
-    "melee": "bite +11 (2d6+4), 2 claws +11 (1d6+4)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "30 ft.", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Abyssal, Infernal; telepathy 100 ft.", 
-    "strength": "18", 
-    "constitution": "16", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+1", 
-    "environment": "any (Abaddon)", 
-    "source": "Bestiary 2", 
-    "charisma": "15", 
-    "immune": "acid, death effects, disease, mind-affecting effects, paralysis, poison, polymorph effects, sleep effects", 
-    "fortitude": "+9", 
-    "spells": [
+  "dexterity": "13",
+  "ac": "21, касание 11, врасплох 20 (+1 Лвк, +10 естественная)",
+  "special_attacks": "дыхание (30-ти футовый конус; 6d6 урона кислотой; Реакция СЛ 17 уменьшает на половину; используется каждые 1d4 раунда)",
+  "intelligence": "11",
+  "resist": "огонь 10, холод 10, электричество 10",
+  "melee": "укус +11 (2d6+4), 2 когтя +11 (1d6+4)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "30 футов",
+  "alignment": "НЗ",
+  "size": "Крупный (высокий)",
+  "languages": "демонический, дьявольский; телепатия 100 футов",
+  "strength": "18",
+  "constitution": "16",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "+1",
+  "environment": "любая (Абаддон)",
+  "source": "Bestiary 2",
+  "charisma": "15",
+  "immune": "болезнь, воздействующие на разум эффекты, кислота, паралич, сон, эффекты полиморфа, эффекты смерти, яд",
+  "fortitude": "+9",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\">Псевдозаклинания (УЗ 8; концентрация +10):</p>\n<ul>\n    <li>Постоянные - определение мировоззрения (добро), обнаружение магии, увидеть невидимое</li>\n    <li>Неограниченно - дверь в пространстве</li>\n    <li>3/день - рассеивание магии, полёт</li>\n    <li>1/день - паралич (чудовище) (СЛ 17), замедление (СЛ 15)</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Бой вслепую, Сокрушительный удар, Преграда",
+  "senses": "ночное зрение 60 футов, определение мировоззрения (добро), обнаружение магии, увидеть невидимое; Внимание +15",
+  "description": "Это коричневое, косматое, покрытое шерстью животное стоит на серых копытах. Его голова напоминает голову маниакальной рогатой обезьяны.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Daemon/Ceustodaemon/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 8th; concentration +10)<p class=\"stat-block-2\">Constant-<i>detect good, detect magic, see invisibility</i></p><p class=\"stat-block-2\">At will-<i>dimension door</i></p><p class=\"stat-block-2\">3/day-<i>dispel magic</i>, <i>fly</i></p><p class=\"stat-block-2\">1/day-<i>hold monster</i> (DC 17), <i>slow</i> (DC 15)</p>"
+          "body": "Когда попадает на другой план с помощью заклинания потусторонний слуга или потусторонний союзник (или любой подобный эффект воззвания) кейстодаймон получает штраф -5 на изначальное испытание Воли и проверку Харизмы, чтобы отказаться служить. Кейстодаймон также получает штраф -5 на испытания против заклинаний сковывание, потусторонний слуга и других заклинаний, предназначенных для связывания существ с определённым планом, пока даймону приказано служить стражем отдельной области или маленького комплекса.",
+          "name": "Вызванный служить (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Ceustodaemon/Special Abilities/Drawn to Service",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Blind-Fight, Power Attack, Step Up", 
-    "senses": "darkvision 60 ft., detect good, detect magic, see invisibility; Perception +15", 
-    "description": "This brown, shaggy-furred beast stands on slate grey hooves. Its head resembles that of a maniacal horned ape.", 
-    "sections": [
+      ]
+    },
+    {
+      "body": "<p>Некоторые утверждают, что Четыре Всадника создали этих существ, чтобы они служили кормом для призыва. Другие считают, что они образуются из нейтральных злых душ, совершающих самоубийство. Где бы ни крылась правда, кейстодаймоны оказываются на Материальном плане чаще, чем любой другой даймон, поскольку их легко заставить служить - в результате многие называют этих существ «даймонами-хранителями». Тем не менее, в глубине своего нечестивого ума кейстодаймоны всегда думают о том, чтобы вырваться из своих оков и разорвать в клочья тех, кто их вызвал.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Greater and lesser versions of these creatures exist. These variants can be represented by applying either the young creature or advanced creature simple templates, along with the following adjustments.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "url": "pfsrd://Bestiary 2/Monsters/Daemon/Ceustodaemon/Lesser Ceustodaemon",
+      "type": "section",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Daemon/Ceustodaemon/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "When brought to another plane with a planar binding or planar ally spell (or any similar calling effect), ceustodaemons take a &ndash;5 penalty on the initial Will save and on their Charisma check to refuse service. Ceustodaemons also take a &ndash;5 penalty on saves against binding, planar binding, and other spells designed to bind a creature to a particular plane as long as the daemon is commanded to serve as a guardian for a single area or small complex.", 
-                    "name": "Drawn to Service", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Ceustodaemon/Special Abilities/Drawn to Service", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Some claim the Four Horsemen created these creatures to serve as summoning fodder. Others believe that they form from neutral evil souls who commit suicide. Wherever the truth lies, ceustodaemons find themselves on the Material Plane more often than any other daemon, as they are easily pressured into service&mdash;many call these creatures &ldquo;guardian daemons&rdquo; as a result. Yet in the back of their wicked minds, ceustodaemons always think about escaping their bonds and ripping to shreds the ones who summoned them.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Greater and lesser versions of these creatures exist. These variants can be represented by applying either the young creature or advanced creature simple templates, along with the following adjustments.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "url": "pfsrd://Bestiary 2/Monsters/Daemon/Ceustodaemon/Lesser Ceustodaemon", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p id=\"lesser-ceustodaemon\">This Medium daemon looks like a horned frog with a wide, toothy mouth. Its breath weapon is a chilling cone of ice that deals cold damage.</p>", 
-                    "source": "Bestiary 2", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Lesser Ceustodaemon", 
-            "source": "Bestiary 2"
-        }, 
-        {
-            "url": "pfsrd://Bestiary 2/Monsters/Daemon/Ceustodaemon/Greater Ceustodaemon", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p id=\"greater-ceustodaemon\">This daemon resembles a gigantic humanoid bear with the talons of an eagle and curling ram horns sprouting from its head. Its breath weapon is a fan of sparks that deals electricity damage.</p>", 
-                    "source": "Bestiary 2", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Greater Ceustodaemon", 
-            "source": "Bestiary 2"
+          "body": "<p id=\"lesser-ceustodaemon\">This Medium daemon looks like a horned frog with a wide, toothy mouth. Its breath weapon is a chilling cone of ice that deals cold damage.</p>",
+          "source": "Bestiary 2",
+          "type": "section"
         }
-    ], 
-    "hp": "68 (8d10+24)", 
-    "reach": "10 ft.", 
-    "wisdom": "14", 
-    "creature_type": "Outsider", 
-    "special_qualities": "drawn to service", 
-    "dr": "10/good or silver", 
-    "name": "Daemon, Ceustodaemon", 
-    "base_attack": "+8", 
-    "skills": "Bluff +13, Intimidate +11, Knowledge (planes) +9, Perception +15, Sense Motive +15, Stealth +8, Survival +9", 
-    "reflex": "+3", 
-    "cmd": "24", 
-    "cmb": "+13", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Ceustodaemon", 
-    "organization": "solitary", 
-    "creature_subtype": "daemon, evil, extraplanar"
+      ],
+      "name": "Lesser Ceustodaemon",
+      "source": "Bestiary 2"
+    },
+    {
+      "url": "pfsrd://Bestiary 2/Monsters/Daemon/Ceustodaemon/Greater Ceustodaemon",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p id=\"greater-ceustodaemon\">This daemon resembles a gigantic humanoid bear with the talons of an eagle and curling ram horns sprouting from its head. Its breath weapon is a fan of sparks that deals electricity damage.</p>",
+          "source": "Bestiary 2",
+          "type": "section"
+        }
+      ],
+      "name": "Greater Ceustodaemon",
+      "source": "Bestiary 2"
+    }
+  ],
+  "hp": "68 (8d10+24)",
+  "reach": "10 футов",
+  "wisdom": "14",
+  "creature_type": "Аберрация",
+  "special_qualities": "вызванный служить",
+  "dr": "10/добро или серебро",
+  "name": "Кейстодаймон",
+  "base_attack": "+8",
+  "skills": "Блеф +13, Внимание +15, Выживание +9, Запугивание +11, Знание (планы) +9, Проницательность +15, Скрытность +8",
+  "reflex": "+3",
+  "cmd": "24",
+  "cmb": "+13",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 2/Monsters/Daemon/Ceustodaemon",
+  "organization": "одиночка",
+  "creature_subtype": "даймон, злой, экстрапланарный"
 }

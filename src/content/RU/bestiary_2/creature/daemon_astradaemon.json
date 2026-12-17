@@ -1,87 +1,87 @@
 {
-    "dexterity": "25", 
-    "ac": "29, touch 17, flat-footed 21 (+7 Dex, +1 dodge, +12 natural, -1 size)", 
-    "special_attacks": "devour soul, energy drain (1 level, DC 25)", 
-    "intelligence": "14", 
-    "resist": "cold 10, electricity 10, fire 10", 
-    "melee": "bite +23 (2d6+5 plus energy drain and grab), 2 claws +23 (1d8+5 plus energy drain), tail slap +18 (1d12+2 plus energy drain)", 
-    "cr": "16", 
-    "xp": "76,800", 
-    "speed": "90 ft., fly 90 ft. (good)", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Abyssal, Infernal; telepathy 100 ft.", 
-    "strength": "21", 
-    "constitution": "24", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "any (Abaddon or Astral Plane)", 
-    "source": "Bestiary 2", 
-    "charisma": "24", 
-    "immune": "acid, death effects, disease, poison", 
-    "fortitude": "+12", 
-    "spells": [
+  "dexterity": "25",
+  "ac": "30, касание 18, врасплох 22 (+7 Лвк, +12 естественная, +1 уклонение)",
+  "special_attacks": "вытягивание жизни (1 уровень, СЛ 25), поглощение души",
+  "intelligence": "14",
+  "resist": "огонь 10, холод 10, электричество 10",
+  "melee": "укус +23 (2d6+5, вытягивание жизни и захват), 2 удара когтями +23 (1d8+5 и вытягивание жизни), удар хвостом +18 (1d12+2 и вытягивание жизни)",
+  "cr": "16",
+  "xp": "76800",
+  "speed": "90 футов, полёт 90 футов (хорошая маневренность)",
+  "alignment": "НЗ",
+  "size": "Крупный (высокий)",
+  "languages": "демонический, дьявольский; телепатия 100 футов",
+  "strength": "21",
+  "constitution": "24",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "любая (Абаддон или Астральный план)",
+  "source": "Bestiary 2",
+  "charisma": "24",
+  "immune": "болезнь, кислота, смертельные эффекты, яд",
+  "fortitude": "+12",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 17; концентрация +20):</b></p>\n<ul>\n    <li>Постоянные - зрение некроманта, истинное зрение, марево.</li>\n    <li>Неограниченно - высшая телепортация (только сам заклинатель и 50 фунтов предметов), истощение, касание вампира, ужас (СЛ 21).</li>\n    <li>3/день - планарный переход (СЛ 24), поиск существа.</li>\n    <li>1/день - вытягивание жизни (СЛ 26), палец смерти (СЛ 24), призыв (6 круг, 1d3 дергодаймонов с шансом 50%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Атака в полёте, Боевые рефлексы, Лёгкая поступь, Сокрушительный удар, Стальная воля, Уворот, Удар на проходе, Подвижность, Фехтование",
+  "senses": "ночное зрение 60 футов, зрение некроманта, истинное зрение; Внимание +22",
+  "description": "У этой напоминающей гуманоида изможденной бестии лицо отвратительной рыбы и тело с длинными конечностями и извивающимися усиками.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Daemon/Astradaemon/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 17th; concentration +24)<p class=\"stat-block-2\">Constant-<i>deathwatch</i>, <i>displacement, true seeing</i></p><p class=\"stat-block-2\">At will-<i>enervation</i>, <i>fear</i> (DC21), <i>greater teleport </i>(self plus 50 lbs. of objects only), <i>vampiric touch</i></p><p class=\"stat-block-2\">3/day-<i>locate creature</i>, <i>plane shift</i> (DC 24)</p><p class=\"stat-block-2\">1/day-<i>energy drain</i> (DC 24), <i>finger of death</i> (DC 24), summon (level 6, 1d3 derghodaemons 50%)</p>"
+          "body": "если существо размером не менее небольшого умирает в пределах 10 футов от астрадаймона. он получает 1d8 временных ПЗ и бонус +2 к Силе на 10 минут. Эти бонусы складываются. Бестелесная нежить и души живых, путешествующие вне тела (например, если персонаж использует астральную проекцию или колдовской сосуд), получают 1d8 урона каждый раунд, пока находятся в области действия ауры даймона.",
+          "name": "Вытягивание души (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Astradaemon/Special Abilities/Devour Soul",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве основного действия астрадаймон, который вначале хода держит в захвате противника, может попытаться вытянуть и поглотить душу жертвы, мгновенно её убивая. Эта способность действует только на живых существ, которые могут сопротивляться ей, пройдя испытание Стойкости со СЛ 27. СЛ испытания зависит от Выносливости астрадаймона. За каждые 5 КЗ убитого существа даймон получает нечистый бонус +1 ко всем испытаниям, проверкам навыков, характеристик и атаки на 24 часа. Эта способность не поглощает всю душу, и части её продолжают существовать - этих крох достаточно, чтобы воскресить убитую жертву.",
+          "name": "Поглощение души (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Astradaemon/Special Abilities/Soul Siphon",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Dodge, Flyby Attack, Iron Will, Mobility, Nimble Moves, Power Attack, Spring Attack, Weapon Finesse", 
-    "senses": "darkvision 60 ft., deathwatch, true seeing; Perception +22", 
-    "description": "Vaguely humanoid in shape, this gaunt fiend has the face of a hideous fish and a body of lanky limbs and writhing tendrils. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Daemon/Astradaemon/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a standard action, an astradaemon that begins its turn with a grappled opponent can attempt to draw out and consume the soul of its victim, killing it instantly. This ability only works on living creatures, which may resist with a DC 25 Fortitude saving throw. The save is Constitution-based. For every 5 HD of the slain creature, the daemon gains a +1 profane bonus on attacks, saving throws, and checks for 24 hours. This ability does not consume all of the soul, and pieces of it still exist after the daemon completes its feast (enough to be able to resurrect the slain victim normally).", 
-                    "name": "Devour Soul", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Astradaemon/Special Abilities/Devour Soul", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "If a Small or larger living creature dies within 10 feet of an astradaemon, the daemon gains 1d8 temporary hit points and a +2 bonus to Strength for 10 minutes. These bonuses stack with themselves. Incorporeal undead and living spirits traveling outside the body (such as a person using astral projection or magic jar) take 1d8 points of damage each round within the daemon's aura.", 
-                    "name": "Soul Siphon", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Astradaemon/Special Abilities/Soul Siphon", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Believed to be creations of the Four Horsemen, astradaemons live out their existence in search of souls to harvest. These deadly creatures are ravening planar predators, openly hunting throughout the void for souls on which to feed. These voracious creatures are the personifications of death resulting from negative energy or level drain. Their vile touch drains life force from their enemies, and even perishing near them sates their thirst for life and souls. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "212 (17d10+119)", 
-    "reach": "10 ft. (15 ft. with tail)", 
-    "wisdom": "15", 
-    "defensive_abilities": "displacement", 
-    "creature_type": "Outsider", 
-    "dr": "10/good and silver", 
-    "name": "Daemon, Astradaemon", 
-    "base_attack": "+17", 
-    "skills": "Acrobatics +24 (+48 jump), Escape Artist +27, Fly +9, Intimidate +27, Knowledge (planes) +22, Perception +22, Sense Motive +22, Stealth +23, Survival +22", 
-    "reflex": "+17", 
-    "cmd": "41", 
-    "cmb": "+23", 
-    "will": "+14", 
-    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Astradaemon", 
-    "aura": "soul siphon (10 ft.)", 
-    "sr": "27", 
-    "organization": "solitary, pair, or pack (3-6)", 
-    "creature_subtype": "daemon, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Считается, что их создали Четыре Всадника, астрадаймоны живут в поисках душ для сбора урожая. Эти смертоносные существа - планарные хищники, открыто охотящиеся по всей пустоте за душами, которыми они могли бы питаться. Эти прожорливые существа олицетворяют смерть в результате отрицательной энергии или потери уровня. Их гнусное прикосновение истощает жизненную силу врагов, и даже гибель рядом с ними утоляет их жажду жизни и душ.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "212 (17d10+119)",
+  "reach": "10 футов (15 футов для удара хвостом)",
+  "wisdom": "15",
+  "defensive_abilities": "марево",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/добро и серебро",
+  "name": "Астрадаймон",
+  "base_attack": "+17",
+  "skills": "Акробатика +24 (+48 при прыжках), Внимание +22, Выживание +22, Запугивание +27, Знание (планы) +22, Изворотливость +27, Полёт +11, Проницательность +22, Скрытность +23",
+  "reflex": "+17",
+  "cmd": "41",
+  "cmb": "+23",
+  "will": "+14",
+  "url": "pfsrd://Bestiary 2/Monsters/Daemon/Astradaemon",
+  "aura": "вытягивание души (10 футов)",
+  "sr": "27",
+  "organization": "одиночка, пара или стая (3-6)",
+  "creature_subtype": "даймон, злой, экстрапланарный"
 }

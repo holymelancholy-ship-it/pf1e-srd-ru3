@@ -1,86 +1,86 @@
 {
-    "dexterity": "16", 
-    "ac": "24, touch 11, flat-footed 21 (+3 Dex, +13 natural, -2 size)", 
-    "special_attacks": "swallow whole (3d6+12 bludgeoning damage, AC 16, 13 hp)", 
-    "intelligence": "4", 
-    "racial_modifiers": "+4 Perception", 
-    "resist": "fire 20", 
-    "melee": "bite +19 (4d6+8/19-20 plus grab), tail slap +14 (2d8+4)", 
-    "cr": "10", 
-    "xp": "9,600", 
-    "speed": "20 ft., swim 50 ft.", 
-    "alignment": "N", 
-    "size": "Huge", 
-    "languages": "Aquan (cannot speak)", 
-    "strength": "26", 
-    "constitution": "21", 
-    "space": "15 ft.", 
-    "treasure": "none", 
-    "init": "+7", 
-    "environment": "any lakes", 
-    "source": "Bestiary 2", 
-    "charisma": "11", 
-    "immune": "cold", 
-    "fortitude": "+13", 
-    "type": "creature", 
-    "feats": "Improved Critical (bite), Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Power Attack, Skill Focus (Stealth)", 
-    "senses": "darkvision 120 ft., low-light vision; Perception +11", 
-    "description": "A reptilian head on a serpentine neck slowly surfaces. Shadows beneath the water hint at a body of considerable size.", 
-    "sections": [
+  "dexterity": "16",
+  "ac": "26, касание 13, врасплох 23 (+3 Лвк, +13 естественная)",
+  "special_attacks": "проглатывание (3d6+12 дробящего урона, КБ 16, 13 ПЗ)",
+  "intelligence": "4",
+  "racial_modifiers": "+4 к Вниманию",
+  "resist": "огонь 20",
+  "melee": "укус +19 (4d6+8/19-20 и захват), удар хвоста +14 (2d8+4)",
+  "cr": "10",
+  "xp": "9600",
+  "speed": "20 футов, плавание 50 футов",
+  "alignment": "Н",
+  "size": "Огромный (высокий)",
+  "languages": "акван (не может говорить)",
+  "strength": "26",
+  "constitution": "21",
+  "space": "15 футов",
+  "treasure": "нет",
+  "init": "+7",
+  "environment": "любые озера",
+  "source": "Bestiary 2",
+  "charisma": "11",
+  "immune": "холод",
+  "fortitude": "+13",
+  "type": "creature",
+  "feats": "Улучшенный критический удар (укус), Улучшенная инициатива, Стальная воля+, Стальная воля, Молниеносная реакция, Сокрушительный удар, Эксперт (Скрытность)",
+  "senses": "ночное зрение 120 футов, сумеречное зрение; Внимание +11",
+  "description": "Голова рептилии на змеиной шее медленно всплывает. Тени под водой намекают на тело значительных размеров.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Water Orm/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Water Orm/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Water orms are rarely discovered except by their own choice. As a full-round action while in water, a water orm can move up to its run speed (200 ft.) without leaving any trace of its passage (identical in effect to pass without trace). An elusive water orm gains a +40 circumstance bonus to its Stealth check. In addition, when not in combat, a water orm is considered to be under the effects of a nondetection spell. These effects function at caster level 20th and cannot be dispelled.", 
-                    "name": "Elusive", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Water Orm/Special Abilities/Elusive", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a full-round action once per day, a water orm can dissolve into water, appearing only as a long, dark, serpentine stretch of water that looks similar to the passage of a school of fish when viewed from above the water. While in this form, the water orm swims at a speed of 600 feet per round (60 mph) and gains a +40 bonus on all Swim checks. It cannot attack or take any action other than swimming in this form, and can remain in this form for up to 8 hours at a time. A water orm can revert to its solid form from this state as a free action. Water orms are unable to pass into or through salt water when using this ability.", 
-                    "name": "Water Travel", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Water Orm/Special Abilities/Water Travel", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "в качестве действия полного хода один раз в день водяной орм может раствориться в воде, проявляясь только как длинный, тёмный, змеевидный участок воды, который выглядит как косяк рыб, если смотреть сверху. Находясь в этой форме водяной орм может плыть со скоростью 600 футов в раунд (60 миль в час) и получает бонус +40 ко всем проверкам Плавания. Он не может атаковать или предпринимать какие-либо действия, кроме плавания в этой форме, и может оставаться в этой форме до 8 часов за раз. Водяной орм может вернуться в твёрдую форму из этого состояния в качестве свободного действия. Водяные ормы не могут входить в солёную воду или проходить сквозь неё при использовании этой способности.",
+          "name": "Водное путешествие (Water Travel) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Water Orm/Special Abilities/Elusive",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Just as sailors tell stories of sea serpents, so do denizens on the shores of remote lakes whisper of strange, secretive monsters lurking in the depths of these large bodies of water. Like sea serpents, proof of their existence is as elusive as the beasts themselves. Known as water orms and believed by some to be a strange link between linnorms and sea serpents, most locals refer to any such local monster (real or imagined) by a pet name or the name of the lake it calls home. Water orms are craftier than sea serpents, and generally inclined toward curiosity rather than violence. Nevertheless, a water orm does not hesitate to attack any creature it views as a threat to itself or its lake.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Water orms are extremely long-lived. Several different variants have been reported. With sightings rare and unverifiable, it is unclear whether these are variations within a single species, or several unrelated creatures. Some are described as long-necked aquatic reptiles, some as fresh-water sea serpents, others as bizarrely elongated seals or whales, and still others as impossibly large sea horses. Most are 40 to 45 feet in length, and weigh 2,000 to 3,000 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "водные ормы редко обнаруживаются, если не пожелаю этого сами. Находясь в воде, в качестве действия полного хода, водяной орм может переместиться на расстояние, равное скорости его «бега» (200 футов), не оставив за собой и следа (эффект аналогичен заклинанию бесследный шаг). Неуловимый водный орм получает ситуативный бонус +40 к проверкам Скрытности. Кроме этого, если водный орм не находится в бою, считается, что он под действием заклинания необнаружимость. Оба этих эффекта заклинаний имеют УЗ 20 и не могут быть рассеяны.",
+          "name": "Неуловимый (Elusive) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Water Orm/Special Abilities/Water Travel",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "136 (13d10+65)", 
-    "reach": "15 ft. (20 ft. with bite)", 
-    "wisdom": "13", 
-    "defensive_abilities": "elusive", 
-    "creature_type": "Magical Beast", 
-    "special_qualities": "water travel", 
-    "name": "Water Orm", 
-    "base_attack": "+13", 
-    "skills": "Perception +11, Stealth +14, Swim +16", 
-    "reflex": "+13", 
-    "cmd": "36 (40 vs. trip)", 
-    "cmb": "+23 (+27 grapple)", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 2/Monsters/Water Orm", 
-    "organization": "solitary", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Как моряки рассказывают истории о морских змеях, так и обитатели берегов отдалённых озёр шепчутся о странных, скрытных чудовищах, скрывающихся в глубинах этих больших водоёмов. Подобно морским змеям, доказательство их существования столь же неуловимо, как и сами звери. Известные как водяные ормы и, по мнению некоторых, являющиеся странным связующим звеном между линнормами и морскими змеями, большинство местных жителей называют любое такое местное чудовище (настоящее или воображаемое) ласковым именем или названием озера, которое оно называет домом. Водяные ормы более хитры, чем морские змеи, и обычно склонны к любопытству, а не к насилию. Тем не менее, водяной орм, не колеблясь, атакует любое существо, которое посчитает угрозой для себя или озера.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Водяные ормы чрезвычайно долгоживущие. Сообщалось о нескольких различных вариантах. Поскольку наблюдения редки и не поддаются проверке, неясно, являются ли они вариациями внутри одного вида или несколькими неродственными существами. Одни описываются как длинношеие водные рептилии, другие - как пресноводные морские змеи, третьи - как причудливо вытянутые тюлени или киты, четвёртые - как невероятно большие морские коньки. Большинство из них имеют длину от 40 до 45 футов и весят от 2000 до 3000 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "136 (13d10+65)",
+  "reach": "15 футов (20 футов с укусом)",
+  "wisdom": "13",
+  "defensive_abilities": "неуловимый",
+  "creature_type": "Волшебный зверь",
+  "special_qualities": "водное путешествие",
+  "name": "Водяной орм",
+  "base_attack": "+13",
+  "skills": "Внимание +11, Скрытность +14, Плавание +16",
+  "reflex": "+13",
+  "cmd": "36 (40 против сбивания с ног)",
+  "cmb": "+23 (+27 к захвату)",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 2/Monsters/Water Orm",
+  "organization": "одиночка",
+  "creature_subtype": "подводный"
 }

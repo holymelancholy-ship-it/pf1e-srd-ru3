@@ -1,98 +1,98 @@
 {
-    "dexterity": "15", 
-    "ac": "21, touch 13, flat-footed 18 (+2 Dex, +1 dodge, +8 natural)", 
-    "special_attacks": "death gaze", 
-    "intelligence": "6", 
-    "resist": "acid 10, fire 10", 
-    "melee": "2 slams +9 (1d8+1)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "20 ft.", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "languages": "Common", 
-    "strength": "13", 
-    "constitution": "-", 
-    "immune": "electricity, undead traits", 
-    "treasure": "none", 
-    "init": "+6", 
-    "environment": "any land (evil Outer Plane)", 
-    "source": "Bestiary 2", 
-    "charisma": "16", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "feats": "Dodge, Improved Initiative, Mobility, Toughness, Weapon Focus (slam)", 
-    "senses": "darkvision 60 ft.; Perception +14", 
-    "description": "The flesh of this emaciated creature appears charred or dried, and its empty eye sockets seep trails of smoke.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "21, касание 13, врасплох 18 (+2 Лвк, +8 естественная, +1 уклонение)",
+  "special_attacks": "смертельный взгляд",
+  "intelligence": "6",
+  "resist": "кислота 10, огонь 10",
+  "melee": "2 крушащих удара +9 (1d8+1)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "20 футов",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "languages": "всеобщий",
+  "strength": "13",
+  "constitution": "-",
+  "immune": "электричество, особенности нежити",
+  "treasure": "отсутствует",
+  "init": "+6",
+  "environment": "любая суша (злые Внешние планы)",
+  "source": "Bestiary 2",
+  "charisma": "16",
+  "fortitude": "+6",
+  "type": "creature",
+  "feats": "Уворот, Улучшенная Инициатива, Подвижность, Живучесть, Уверенное Владение Оружием (Крушащий Удар)",
+  "senses": "ночное зрение 60 футов; Внимание +14",
+  "description": "Плоть этого истощенного существа кажется обугленной или высохшей, а из его пустых глазниц просачиваются следы дыма.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Bodak/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Bodak/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "1d4 negative levels, 30 feet; Fortitude DC 18 negates. The save DC is Charisma-based. A humanoid slain by a bodak's death gaze rises as a bodak 24 hours later. This is a death effect.", 
-                    "name": "Death Gaze", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Bodak/Special Abilities/Death Gaze", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Bodaks loathe sunlight, for its merest touch burns their impure flesh. Each round of exposure to direct sunlight deals 2d6 points of damage to a bodak.", 
-                    "name": "Vulnerability to Sunlight", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Bodak/Special Abilities/Vulnerability to Sunlight", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "1d4 отрицательных уровня, 30 футов; испытание Стойкости со СЛ 18 отменяет эффект. Гуманоид, погибший от смертоносного взгляда бодака, через 24 часа восстаёт из мёртвых в виде бодака. Это смертельный эффект. СЛ испытания зависит от Харизмы бодака.",
+          "name": "Смертоносный взгляд (Death Gaze) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Bodak/Special Abilities/Death Gaze",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>When mortal humanoids find themselves exposed to profound, supernatural evil, a horrific, occult transformation can strip them of their souls and damn them to the tortured existence of a bodak. Changed into a twisted, misanthropic husk, a bodak wanders the endless tracts of evil-aligned planes, periodically stumbling into other realms by passing through portals or otherwise being conjured elsewhere. Possessing only fragmented memories of its former existence, the bodak is driven by profound emptiness, sorrowful longing, and vengeful hatred of all life. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A bodak's appearance is profoundly disturbing. Its flesh looks dried, taut, and desiccated, though it possesses a strange, otherworldly sheen. Its body is disproportionate and distinctly androgynous. Hairless and with only vague hints of facial structure, the bodak's eyes are deep set in their sockets and constantly weep foul-smelling smoky vapors. A planes-wise traveler who recognizes its shape knows to flee, for most travelers can outrun the relatively slow bodak.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Bodaks vehemently despise all living creatures and immediately seek to destroy any they encounter. A bodak retains the ability to speak one language it knew in life (typically Common), but it rarely engages in conversation, instead spitting out an incomprehensible stream of vile accusations, curses, and threats. On occasion, a bodak might wield weapons, but most rely primarily upon the effects of their deadly gaze. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Bodaks are rarely encountered outside of the Abyss. As they are slow-witted, powerful evil creatures such as liches and nabasu demons sometimes use bodaks as thralls, assassins, or guardians. Bodaks encountered on the Material Plane exude extreme malevolence when forced to confront the realization of their abhorrent transformations. So great is their desire to inflict their fate upon others that many attempt to drag off the bodies of their slain victims and guard them until they rise as undead.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A 20th-level spellcaster can use <i>create greater undead</i> to create a bodak, but only if the spell is cast while the spellcaster is located on one of the evil outer planes (traditionally the Abyss). </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "бодаки презирают солнце, ибо его лучи испепеляют их нечистую плоть. Бодак получает 2d6 урона за каждый раунд, проведённый под прямым солнечным светом.",
+          "name": "Уязвимость к солнечному свету (Vulnerability to Sunlight) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Bodak/Special Abilities/Vulnerability to Sunlight",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "85 (10d8+40)", 
-    "weaknesses": "vulnerability to sunlight", 
-    "wisdom": "13", 
-    "creature_type": "Undead", 
-    "dr": "10/cold iron", 
-    "name": "Bodak", 
-    "base_attack": "+7", 
-    "skills": "Intimidate +11, Perception +14, Stealth +10", 
-    "reflex": "+5", 
-    "cmd": "21", 
-    "cmb": "+8", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 2/Monsters/Bodak", 
-    "organization": "solitary, pair, or gang (3-4)", 
-    "creature_subtype": "extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Когда смертные гуманоиды обнаруживают, что подвергаются глубокому, сверхъестественному злу, ужасающая оккультная трансформация может лишить их душ и проклясть их к мучительному существованию бодака. Превратившись в извращенную, человеконенавистническую оболочку, бодак бродит по бесконечным дорогам планов злого мировоззрения, периодически натыкаясь на другие миры, проходя через порталы или иным образом вызываемые. Обладая лишь фрагментарными воспоминаниями о своём прошлом существовании, бодака ведут лишь глубокая пустота, печальная тоска и мстительная ненависть ко всему живому.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Внешний вид бодака вызывает глубокое беспокойство. Его плоть выглядит высушенной, тугой и иссохшейся, хотя она обладает странным потусторонним блеском. Его тело непропорционально и явно андрогинно. Они лишены волос и с лишь смутными намеками на структуру лица; глаза бодака глубоко посажены в глазницы и постоянно источают дурно пахнущие дымные пары. Путешественник, разбирающийся в планах, и ​​узнавший его форму, знает, что ему следует бежать, поскольку большинство путешественников могут обогнать относительно медленного бодака.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Бодаки яростно презирают всех живых существ и немедленно стремятся уничтожить всё, что им встретится. Бодак сохраняет способность говорить на одном языке, который он знал при жизни (обычно общем), но он редко вступает в разговор, вместо этого выплевывая непонятный поток гнусных обвинений, проклятий и угроз. Иногда бодак может владеть оружием, но большинство полагается в первую очередь на эффект своего смертоносного взгляда.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Бодаки редко встречаются за пределами Бездны. Поскольку они непонятливы, могущественные злые существа, такие как личи и демоны набасу, иногда используют бодаков в качестве рабов, убийц или стражей. Бодаки, встреченные на Материальном плане, источают крайнюю злобу, когда встречают противищихся реализации их отвратительных преобразований. Их желание навлечь свою судьбу на других настолько велико, что многие пытаются утащить тела своих убитых жертв и охранять их, пока они не восстанут как нежить.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Заклинатель 20-го уровня может использовать создание высшей нежити для создания бодака, но только если заклинание произносится, когда заклинатель находится на одном из злых внешних планов (традиционно в Бездне).</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "85 (10d8+40)",
+  "weaknesses": "уязвимость к солнечному свету",
+  "wisdom": "13",
+  "creature_type": "Нежить",
+  "dr": "10/холодное железо",
+  "name": "Бодак",
+  "base_attack": "+7",
+  "skills": "Запугивание +11, Внимание +14, Скрытность +10",
+  "reflex": "+5",
+  "cmd": "21",
+  "cmb": "+8",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 2/Monsters/Bodak",
+  "organization": "одиночка, пара, или несколько (3-4)",
+  "creature_subtype": "экстрапланарный"
 }

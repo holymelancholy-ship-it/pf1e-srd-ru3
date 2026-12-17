@@ -1,90 +1,90 @@
 {
-    "dexterity": "18", 
-    "ac": "20, touch 14, flat-footed 16 (+4 Dex, +6 natural)", 
-    "special_attacks": "whirlwind blast", 
-    "intelligence": "13", 
-    "resist": "cold 10, fire 10", 
-    "melee": "+1 scimitar +13/+8 (1d6+8/18-20) or slam +12 (1d6+7)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "40 ft., fly 100 ft. (perfect)", 
-    "alignment": "CG", 
-    "size": "Medium", 
-    "languages": "Celestial, Draconic, Infernal; truespeech", 
-    "strength": "20", 
-    "constitution": "19", 
-    "immune": "electricity, petrification", 
-    "treasure": "double (+1 scimitar, +1 composite longbow [+5 Str])", 
-    "init": "+8", 
-    "environment": "any (Elysium)", 
-    "source": "Bestiary", 
-    "charisma": "15", 
-    "fortitude": "+9", 
-    "spells": [
+  "dexterity": "18",
+  "ac": "20, касание 14, врасплох 16 (+4 Лвк, +6 естественная)",
+  "special_attacks": "шквальный ветер",
+  "intelligence": "13",
+  "resist": "огонь 10, холод 10",
+  "melee": "+1 скимитар +13/+8 (1d6+8/18-20) или крушащий удар +12 (1d6+7)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "40 футов, полёт 100 футов (безупречная маневренность)",
+  "alignment": "ХД",
+  "size": "Средний",
+  "languages": "драконий, дьявольский, небесный; истинная речь",
+  "strength": "20",
+  "constitution": "19",
+  "immune": "окаменение, электричество",
+  "treasure": "удвоенные (+1 скимитар, +1 композитный длинный лук (рейтинг силы +5)",
+  "init": "+8",
+  "environment": "любая (Элизиум)",
+  "source": "Bestiary",
+  "charisma": "15",
+  "fortitude": "+9",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 6):</b></p>\n<ul>\n    <li>Неограниченно - зеркальное отражение, порыв ветра (СЛ 14), приворот (гуманоид) (СЛ 13), расплывчатость, стена ветра.</li>\n    <li>2/день - исцеление тяжёлых ранений, удар молнии (СЛ 15).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бой вслепую, Стальная воля, Улучшенная инициатива, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +15",
+  "description": "Глаза этого эльфоподобного лучника переливаются всеми цветами радуги, а белоснежные волосы с серебристым отливом развеваются, как при сильном ветре.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Azata/Bralani/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th)<p class=\"stat-block-2\">At Will-<i>blur</i>, <i>charm person</i> (DC 13), <i>gust of wind</i> (DC 14), <i>mirror image</i>, <i>wind wall</i></p><p class=\"stat-block-2\">2/day-<i>lightning bolt</i> (DC 15), <i>cure serious wounds</i></p>"
+          "body": "бралани может перевоплощаться из своей гуманоидной формы в форму ветра и обратно в качестве основного действия. Приняв форму гуманоида, он не может летать или использовать шквальный ветер. Форма ветра действует аналогично заклинанию путешествие с ветром. Бралани может использовать псевдозаклинания и крушащий удар, находясь в любой из форм. Бралани остаётся в одной из форм до тех пор, пока не сменит её на другую. Форма бралани не может быть рассеяна и не изменяется после смерти бралани (обе формы - истинные). Истинное зрение показывает обе формы бралани одновременно.",
+          "name": "Форма ветра (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Azata/Bralani/Special Abilities/Whirlwind Blast",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "приняв форму ветра, бралани может атаковать ураганным порывом ветра, нанося 3d6 урона на линии 20 футов (испытание Реакции со СЛ 17 уменьшает этот урон вдвое). СЛ испытания зависит от Выносливости бралани. Бралани считаются самыми яростными и своенравными из азат. Они живут одним днём и постоянно ищут повод продемонстрировать боевые умения. В  дополнение к  своему эльфоподобному облику они могут принимать вид пыльного, снежного или песчаного смерча, из-за чего на Материальном плане их зачастую путают с  джиннами. Они любят бури и  ураганы, но не за их разрушительную силу, а за ту энергию и мощь, что они собой олицетворяют. Во многих сказаниях бралани описываются как духи, которые смеются, отправляясь навстречу сильнейшим из штормов.",
+          "name": "Шквальный ветер (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Azata/Bralani/Special Abilities/Wind Form",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Blind-Fight, Improved Initiative, Iron Will, Skill Focus (Perception)", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +15", 
-    "description": "Silver-white hair the color of a lightning strike whips about this poised elf-like archer, his eyes swirling with vibrant colors.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Azata/Bralani/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "When in wind form, a bralani can attack with a scouring blast of wind, dealing 3d6 points of damage in a 20-foot line (Reflex DC 17 half). The save DC is Constitution-based.", 
-                    "name": "Whirlwind Blast", 
-                    "url": "pfsrd://Bestiary/Monsters/Azata/Bralani/Special Abilities/Whirlwind Blast", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A bralani can shift between its humanoid body and a body made of wind and mist as a standard action. In humanoid form, it cannot fly or use its whirlwind blast. In wind form, it functions as if under the effects of a wind walk spell. It can make slam attacks and use spell-like abilities in either form. A bralani remains in one form until it chooses to assume its other form. A change in form cannot be dispelled, nor does the bralani revert to any particular form when killed (both shapes are its true form). A true seeing spell reveals both forms simultaneously.", 
-                    "name": "Wind Form", 
-                    "url": "pfsrd://Bestiary/Monsters/Azata/Bralani/Special Abilities/Wind Form", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Bralanis are among the fiercest and wildest of the azatas, living from moment to moment and always on the lookout for chances to test their skill in battle. In addition to their elf-like forms, they can take the shape of whirlwinds of dust, snow, or sand. In the mortal realm, they are often mistaken for djinn. They delight in violent weather, not for the destructive qualities of such events, but for the intensity and energy, and many tales describe bralani as spirits who laugh as they sail amid the strongest storms.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Bralanis do not need to eat, but they enjoy doing so. Most prefer elven food, fiery human dishes, and spiced wine. Because of their similarities to elementals and fey, they sometimes act as intermediaries between mortals, elementals, and fey, though they prefer to arrange temporary truces that allow the interested parties to conduct their own negotiations on neutral ground. When taking the role of mediators&mdash;or whenever else such opportunities present themselves&mdash;bralani are quick to suggest friendly competitions or games to end disputes and enjoy creating challenges or complicated contests to test both physical and mental mortal prowess.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "66 (7d10+28)", 
-    "wisdom": "14", 
-    "creature_type": "Outsider", 
-    "special_qualities": "wind form", 
-    "dr": "10/cold iron or evil", 
-    "ranged": "+1 composite longbow +12/+7 (1d8+6/&times;3)", 
-    "name": "Azata, Bralani", 
-    "base_attack": "+7", 
-    "skills": "Bluff +12, Fly +22, Handle Animal +12, Perception +15, Ride +14, Sense Motive +12, Stealth +14", 
-    "reflex": "+9", 
-    "cmd": "26", 
-    "cmb": "+12", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary/Monsters/Azata/Bralani", 
-    "sr": "17", 
-    "organization": "solitary, pair, or squad (3-6)", 
-    "creature_subtype": "azata, chaotic, extraplanar, good, shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Бралани не нуждаются в  пище, но сам процесс еды доставляет им удовольствие. Предпочтение обычно отдаётся эльфийским яствам, острым блюдам человеческой кухни и  вину с  пряностями. Из-за схожести с  элементалями и  феями бралани часто выступают в  роли посредников между этими существами и смертными, хотя сами они предпочитают заключить временное перемирие и  организовать встречу на  нейтральной территории, чтобы стороны сами обо всём договорились. Выступая в  качестве примирителей (а  скорее  - при любом удобном случае), бралани стремятся организовать дружеские состязания или игры, чтобы положить конец спорам и проверить силу и сообразительность смертных в хитроумных испытаниях.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Bralanis do not need to eat, but they enjoy doing so. Most prefer elven food, fiery human dishes, and spiced wine. Because of their similarities to elementals and fey, they sometimes act as intermediaries between mortals, elementals, and fey, though they prefer to arrange temporary truces that allow the interested parties to conduct their own negotiations on neutral ground. When taking the role of mediators&mdash;or whenever else such opportunities present themselves&mdash;bralani are quick to suggest friendly competitions or games to end disputes and enjoy creating challenges or complicated contests to test both physical and mental mortal prowess.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "66 (7d10+28)",
+  "wisdom": "14",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "форма ветра",
+  "dr": "10/зло или холодное железо",
+  "ranged": "+1 композитный длинный лук +12/+7 (1d8+6/×3)",
+  "name": "Бралани",
+  "base_attack": "+7",
+  "skills": "Блеф +12, Верховая езда +14, Внимание +15, Дрессировка +12, Полёт +22, Проницательность +12, Скрытность +14",
+  "reflex": "+9",
+  "cmd": "26",
+  "cmb": "+12",
+  "will": "+6",
+  "url": "pfsrd://Bestiary/Monsters/Azata/Bralani",
+  "sr": "17",
+  "organization": "одиночка, пара или отряд (3-6)",
+  "creature_subtype": "азата, хаотичный, экстрапланарный, добрый, перевёртыш"
 }

@@ -1,81 +1,81 @@
 {
-    "dexterity": "10", 
-    "ac": "17, touch 10, flat-footed 17 (+5 natural, +2 shield)", 
-    "intelligence": "9", 
-    "racial_modifiers": "+4 Acrobatics", 
-    "melee": "morningstar +2 (1d8+1),  bite +0 (1d4), or claw +2 (1d4+1), bite +2 (1d4+1)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "30 ft., swim 15 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "languages": "Draconic", 
-    "strength": "13", 
-    "constitution": "13", 
-    "treasure": "NPC gear (heavy wooden shield, morningstar, 3 javelins)", 
-    "init": "+0", 
-    "environment": "temperate swamps", 
-    "source": "Bestiary", 
-    "charisma": "10", 
-    "fortitude": "+4", 
-    "type": "creature", 
-    "feats": "Multiattack", 
-    "senses": "Perception +1", 
-    "description": "This reptilian humanoid has green scales, a short and toothy snout, and a thick alligator-like tail.", 
-    "sections": [
+  "dexterity": "10",
+  "ac": "17, касание 10, врасплох 17 (+2 щит, +5 естественная)",
+  "intelligence": "9",
+  "racial_modifiers": "+4 к Акробатике",
+  "melee": "моргенштерн +2 (1d8+1), укус +0 (1d4) или удар когтями +2 (1d4+1), укус +2 (1d4+1)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "30 футов, плавание 15 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "languages": "драконий",
+  "strength": "13",
+  "constitution": "13",
+  "treasure": "снаряжение ПВ (тяжёлый деревянный щит, моргенштерн, 3 пилума)",
+  "init": "+0",
+  "environment": "трясины с умеренным климатом",
+  "source": "Bestiary",
+  "charisma": "10",
+  "fortitude": "+4",
+  "type": "creature",
+  "feats": "Мультиатака",
+  "senses": "Внимание +1",
+  "description": "У этого ящероподобного гуманоида толстый крокодилий хвост, зелёная чешуйчатая кожа и короткая морда с зубастой пастью.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Lizardfolk/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Lizardfolk/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A lizardfolk can hold its breath for a number of rounds equal to 4 times its Constitution score before it risks drowning.", 
-                    "name": "Hold Breath", 
-                    "url": "pfsrd://Bestiary/Monsters/Lizardfolk/Special Abilities/Hold Breath", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Lizardfolk are proud and powerful reptilian predators that make their communal homes in scattered villages deep within swamps and marshes. Uninterested in colonization of the dry lands and content with the simple weapons and rituals that have served them well for millennia, lizardfolk are viewed by many other races as backwater savages, but within their isolated communities lizardfolk are actually a vibrant people filled with tradition and an oral history stretching back to before humans walked upright.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Most lizardfolk stand 6 to 7 feet tall and weigh 200 to 250 pounds, their powerful muscles covered in scales of gray, green, or brown. Some breeds have short dorsal spikes or brightly colored frills, and all swim well by moving with flicks of their powerful 4-foot-long tails. While completely at home in the water, they breathe air and return to their clustered mound-dwellings to breed and sleep. As their reptilian blood makes them sluggish in the cold, most lizardfolk hunt and work during the day and retreat to their homes at night to curl up with other tribesmen in the shared warmth of large peat fires.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though generally neutral, lizardfolks' standoffish demeanor, staunch rejection of civilization's &ldquo;gifts,&rdquo; and legendary ferocity in battle cause them to be viewed negatively by most humanoids. These traits stem from good reasons, however, as their own slow rate of reproduction is no match for warm-blooded humanoids, and those tribes who don't defend their wetland territories to the last breath quickly find themselves overwhelmed by the mammalian hordes. As for their tendency to consume the bodies of dead friends and enemies alike, the practical lizardfolk are quick to point out that life is hard in the swamp, and nothing should go to waste.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The lizardfolk presented here dwell in a swampy environment. Lizardfolk tribes can exist in other environments as well, but they lose their swim speed and instead gain a climb speed of 15 feet.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "количество раундов, в течение которых людоящер может непрерывно задерживать дыхание, не рискуя захлебнуться, равно значению его Выносливости, умноженному на 4.",
+          "name": "Задержка дыхания (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Lizardfolk/Special Abilities/Hold Breath",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "11 (2d8+2)", 
-    "wisdom": "10", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "hold breath", 
-    "ranged": "javelin +1 (1d6+1)", 
-    "name": "Lizardfolk", 
-    "base_attack": "+1", 
-    "skills": "Acrobatics +2, Perception +1, Swim +8", 
-    "reflex": "+0", 
-    "cmd": "12", 
-    "cmb": "+2", 
-    "will": "+0", 
-    "url": "pfsrd://Bestiary/Monsters/Lizardfolk", 
-    "organization": "solitary, pair, band (3-12), or tribe (13-60)", 
-    "creature_subtype": "reptilian"
+      ]
+    },
+    {
+      "body": "<p>Людоящеры - гордые и сильные хищные рептилии, обитающие в деревнях, раскиданных по глубинам болот и топей. Эти существа довольствуются простым оружием и примитивными ритуалами, которые верно служат им уже тысячи лет, и совершенно не заинтересованы в освоении соседних земель, поэтому в глазах многих народов они просто захолустные дикари. На самом же деле людоящеры - колоритный народ с богатыми традициями и устными преданиями, уходящими корнями в глубокую древность, когда предки людей ещё не спустились с деревьев.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рост большинства людоящеров от 6 до 7 футов, а вес - от 200 до 250 фунтов. Они очень мускулисты и покрыты чешуйчатой кожей серого, зелёного или коричневого цвета. У некоторых разновидностей вдоль позвоночника есть короткие шипы или яркие гребни. Все людоящеры хорошо плавают, для передвижения используя свой сильный 4-футовый хвост. В воде они чувствуют себя превосходно, но дышат воздухом и возвращаются в свои скученные невзрачные жилища для сна и размножения. Эти существа холоднокровны, поэтому на холоде достаточно неповоротливы и предпочитают охотиться и работать днём, чтобы ночью вернуться домой к соплеменникам и вместе с ними свернуться в тепле у больших торфяных костров.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Людоящеры обычно нейтральны, но их отчуждённость, стойкое неприятие «благ» цивилизации и легендарная свирепость, проявляемая в бою, приводят к тому, что большинство гуманоидов относятся к ним достаточно негативно. У такого поведения есть разумное объяснение - темпы воспроизводства этих существ не идут ни в какое сравнение с быстро плодящимися теплокровными, поэтому племена, не готовые защищать свои земли до последней капли крови, быстро стираются с лица земли ордами млекопитающих захватчиков. На вопрос о привычке поедать тела погибших друзей и врагов людоящеры справедливо замечают, что жизнь на болоте достаточно сурова и поэтому разбрасываться едой просто немыслимо.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Описанные выше людоящеры обитают в болотистой местности. Племена людоящеров встречаются и в других регионах, они не умеют плавать, но зато обладают скоростью лазания 15 футов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "11 (2d8+2)",
+  "wisdom": "10",
+  "creature_type": "Гуманоид",
+  "special_qualities": "задержка дыхания",
+  "ranged": "пилум +1 (1d6+1)",
+  "name": "Людоящер",
+  "base_attack": "+1",
+  "skills": "Акробатика +2, Внимание +1, Плавание +8",
+  "reflex": "+0",
+  "cmd": "12",
+  "cmb": "+2",
+  "will": "+0",
+  "url": "pfsrd://Bestiary/Monsters/Lizardfolk",
+  "organization": "одиночка, пара, группа (3-12) или племя (13-60)",
+  "creature_subtype": "рептилоид"
 }

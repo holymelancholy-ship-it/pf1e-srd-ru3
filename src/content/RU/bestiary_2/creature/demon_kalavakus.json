@@ -1,89 +1,89 @@
 {
-    "dexterity": "13", 
-    "ac": "25, touch 11, flat-footed 24 (+1 Dex, +14 natural)", 
-    "special_attacks": "enslave soul, horns, powerful charge (gore, 4d6+12)", 
-    "intelligence": "15", 
-    "racial_modifiers": "+8 Perception", 
-    "resist": "acid 10, cold 10, fire 10", 
-    "melee": "bite +16 (1d6+6), 2 claws +16 (1d8+6), gore +16 (2d6+6)", 
-    "cr": "10", 
-    "xp": "9,600", 
-    "speed": "30 ft.", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "languages": "Abyssal, Celestial, Common, Draconic; telepathy 100 ft.", 
-    "strength": "22", 
-    "constitution": "24", 
-    "immune": "electricity, poison", 
-    "treasure": "standard", 
-    "init": "+1", 
-    "environment": "any (the Abyss)", 
-    "source": "Bestiary 2", 
-    "charisma": "16", 
-    "fortitude": "+10", 
-    "spells": [
+  "dexterity": "13",
+  "ac": "25, касание 11, врасплох 24 (+1 Лвк, +14 естественная)",
+  "special_attacks": "порабощенная душа, шипы, мощный рывок (рога, 4d6+12)",
+  "intelligence": "15",
+  "racial_modifiers": "+8 к Вниманию",
+  "resist": "кислота 10, огонь 10, холод 10",
+  "melee": "укус +16 (1d6+6), 2 когтя +16 (1d8+6), рога +16 (2d6+6)",
+  "cr": "10",
+  "xp": "9600",
+  "speed": "30 футов",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "languages": "демонический, небесный, всеобщий, драконий; телепатия 100 футов",
+  "strength": "22",
+  "constitution": "24",
+  "immune": "электричество, яд",
+  "treasure": "обычные",
+  "init": "+1",
+  "environment": "любая (Бездна)",
+  "source": "Bestiary 2",
+  "charisma": "16",
+  "fortitude": "+10",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\">Псевдозаклинания (УЗ 12; концентрация +15):</p>\n<ul>\n    <li>Неограниченно - приказ (СЛ 14), высшая телепортация (заклинатель плюс 50 фунтов предметов), телекинез (СЛ 18).</li>\n    <li>3/день - хождение по воздуху, подчинение гуманоида (СЛ 18), ускорение.</li>\n    <li>1/день - высший приказ (СЛ 18), вызов (4 круг, 1 калавакус 40%), символ обольщения (СЛ 19)</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Защитная стойка, Таран+, Разоружение+, Сбивание с ног+, Сокрушительный удар",
+  "senses": "ночное зрение 60 футов; Внимание +24",
+  "description": "Этот мускулистый фиолетовый демон ходит на слоновьих ногах. Его тело покрыто большими, острыми, как бритва, рогами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Demon/Kalavakus/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th; concentration +15)<p class=\"stat-block-2\">At will-<i>command</i> (DC 14), <i>greater teleport</i> (self plus 50 lbs. of objects only), <i>telekinesis</i> (DC 18)</p><p class=\"stat-block-2\">3/day-<i>air walk</i>, <i>dominate person</i> (DC 18), <i>haste</i></p><p class=\"stat-block-2\">1/day-<i>greater command</i> (DC 18), summon (level 4, 1 kalavakus 40%), <i>symbol of persuasion</i> (DC 19)</p>"
+          "body": "Калавакус может попытаться поработить душу любого смертного существа в пределах 60 футов быстрым действием. Калавакус должен находиться в прямой видимости от цели. Цель может противостоять этой специальной атаке с помощью испытания Воли со СЛ 18, но становится ошеломленным на 1 раунд, даже если испытание успешно. Если испытание успешно, существо невосприимчиво к этой способности на 24 часа. Если испытание провалено, душа цели порабощается - это существо получает штраф -6 ко всем броскам атаки и испытаниям против этого калавакуса. Если существо с порабощенной душой убито этим калавакусом, душа немедленно наполняет тело демона, воздействуя на него заклинанием излечение (УЗ 12). У калавакуса одновременно может быть порабощена только одна смертная душа - если он порабощает вторую душу, первая освобождается. Это смертельный эффект, влияющий на разум. СЛ испытания основана на Харизме.",
+          "name": "Порабощение души (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Demon/Kalavakus/Special Abilities/Enslave Soul",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Многочисленные наросты калавакуса могут легко захватить оружие и оторвать его у противников. В результате демон получает расовый бонус +4 на все попытки обезоруживания.",
+          "name": "Шипы (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Demon/Kalavakus/Special Abilities/Horns",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Expertise, Improved Bull Rush, Improved Disarm, Improved Trip, Power Attack", 
-    "senses": "darkvision 60 ft.; Perception +24", 
-    "description": "This muscular, violet demon walks upon elephantine feet. Large, razor-sharp horns cover its body.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Demon/Kalavakus/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A kalavakus can attempt to enslave the soul of any mortal creature within 60 feet as a swift action. The kalavakus must have line of sight to the target. The target can resist this special attack with a DC 18 Will save, but is staggered for 1 round even if the save is successful. If the save is successful, the creature is immune to this ability for 24 hours. If the save is a failure, the target's soul is enslaved&mdash;this creature takes a &ndash;6 penalty on all attack rolls and saving throws against that kalavakus. If a creature with an enslaved soul is slain by that kalavakus, the soul immediately infuses the demon's body, affecting it with a heal spell (CL 12th). A kalavakus can have only one mortal soul enslaved at a time&mdash;if it enslaves a second soul, the first is released. This is a mind-affecting death effect. The save DC is Charisma-based.", 
-                    "name": "Enslave Soul", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Demon/Kalavakus/Special Abilities/Enslave Soul", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The kalavakus's numerous horns can easily catch weapons and yank them away from opponents. The demon gains a +4 racial bonus on all disarm attempts as a result.", 
-                    "name": "Horns", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Demon/Kalavakus/Special Abilities/Horns", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Known to some as &ldquo;horned demons,&rdquo; the kalavakus demons are hulking, muscled beasts. They work as slavers on the Abyss, sometimes as harem keepers or captains of the guard for a more powerful demon, and at other times as mercenaries who sell their captured victims for profit to anyone with the funds to pay.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A kalavakus is 7 feet tall and weighs 450 pounds. They form from the souls of evil mortals who were slavers in their mortal lives.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "125 (10d10+70)", 
-    "wisdom": "17", 
-    "creature_type": "Outsider", 
-    "dr": "10/good", 
-    "name": "Demon, Kalavakus", 
-    "base_attack": "+10", 
-    "skills": "Acrobatics +14, Climb +19, Intimidate +16, Knowledge (planes) +15, Perception +24, Sense Motive +16, Stealth +14, Use Magic Device +16", 
-    "reflex": "+8", 
-    "cmd": "27", 
-    "cmb": "+16 (+22 disarm)", 
-    "will": "+10", 
-    "url": "pfsrd://Bestiary 2/Monsters/Demon/Kalavakus", 
-    "sr": "21", 
-    "organization": "solitary, pair, or slaver gang (3-6 kalavakuses plus 10-20 slaves)", 
-    "creature_subtype": "chaotic, demon, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Известные некоторым как «рогатые демоны», демоны калавакусы - огромные мускулистые звери. Они работают работорговцами в Бездне, иногда хранителями гаремов или капитанами стражи более могущественного демона, а в других случаях - наемниками, которые продают своих захваченных жертв ради прибыли любому, у кого есть средства для оплаты.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Калавакус ростом 7 футов и весом 450 фунтов. Они формируются из душ злых смертных, которые в своей смертной жизни были работорговцами.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "125 (10d10+70)",
+  "wisdom": "17",
+  "creature_type": "Аберрация",
+  "dr": "10/добро",
+  "name": "Калавакус",
+  "base_attack": "+10",
+  "skills": "Акробатика +14, Лазание +19, Запугивание +16, Знание (планы) +15, Внимание +24, Проницательность +16, Скрытность +14, Использование магических устройств +16",
+  "reflex": "+8",
+  "cmd": "27",
+  "cmb": "+16 (+22 обезоружение)",
+  "will": "+10",
+  "url": "pfsrd://Bestiary 2/Monsters/Demon/Kalavakus",
+  "sr": "21",
+  "organization": "одиночка, пара или банда работорговцев (3-6 калавакусов плюс 10-20 рабов)",
+  "creature_subtype": "хаотичный, демон, злой, экстрапланарный"
 }

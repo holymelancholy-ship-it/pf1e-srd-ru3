@@ -1,58 +1,58 @@
 {
-    "dexterity": "8", 
-    "ac": "38, touch 5, flat-footed 38 (-1 Dex, +33 natural, -4 size)", 
-    "special_attacks": "breath weapon (60-ft. cone, DC 29, 20d8 cold), crush, paralyzing breath, tail sweep", 
-    "intelligence": "24", 
-    "melee": "bite +34 (4d6+18/19-20), 2 claws +33 (2d8+12), 2 wings +31 (2d6+6), tail slap +31 (2d8+18)", 
-    "cr": "19", 
-    "xp": "204,800", 
-    "speed": "40 ft., fly 250 ft. (poor); cloudwalking, graceful flight", 
-    "alignment": "LG", 
-    "size": "Gargantuan", 
-    "strength": "35", 
-    "constitution": "25", 
-    "space": "20 ft.", 
-    "init": "+3", 
-    "languages": "Auran, Common, Draconic, Dwarven, Elven, Halfling, Giant, Terran", 
-    "source": "Bestiary", 
-    "charisma": "24", 
-    "immune": "acid, cold, paralysis, sleep", 
-    "fortitude": "+21", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 25th)<p class=\"stat-block-2\">At will-<i>control weather, control winds, detect evil, feather fall, fog cloud</i></p>"
-        }, 
-        {
-            "spells known": "(CL 15th)<p class=\"stat-block-2\">7th (5/day)-<i>holy word</i> (DC 24), <i>repulsion</i> (DC 24)</p><p class=\"stat-block-2\">6th (7/day)-<i>banishment</i> (DC 23), <i>greater dispel magic, heal</i></p><p class=\"stat-block-2\">5th (7/day)-<i>break enchantment, flame strike</i> (DC 22)<i>, plane shift, wall of force</i></p><p class=\"stat-block-2\">4th (7/day)-<i>dimension door, freedom of movement, restoration, solid fog</i></p><p class=\"stat-block-2\">3rd (7/day)-<i>cure serious wounds, dispel magic, hold person</i> (DC 20), <i>wind wall</i></p><p class=\"stat-block-2\">2nd (8/day)-<i>augury, calm emotions</i> (DC 19), <i>cure moderate wounds, invisibility, web</i></p><p class=\"stat-block-2\">1st (8/day)-<i>bless, divine favor, protection from evil, shield, true strike</i></p><p class=\"stat-block-2\">0 (at will)-<i>detect magic, flare</i> (DC 17), <i>light, message, prestidigitation, read magic, stabilize, resistance, virtue</i></p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Critical Focus, Flyby Attack, Hover, Improved Critical (bite), Improved Initiative, Iron Will, Lighting Reflexes, Multiattack, Power Attack, Quicken Spell, Skill Focus (Fly), Vital Strike, Weapon Focus (bite)", 
-    "senses": "dragon senses, fog vision; Perception +35", 
-    "sections": [
-        {
-            "body": "<p>Of all the dragons, silvers are the most courageous, holding themselves to a chivalrous code to help the weak, defeat evil, and behave in an honorable manner.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "337 (25d12+175)", 
-    "weaknesses": "vulnerability to fire", 
-    "reach": "15 ft. (20 ft. with bite)", 
-    "wisdom": "25", 
-    "defensive_abilities": "reflective scales", 
-    "creature_type": "Dragon", 
-    "special_qualities": "change shape", 
-    "dr": "15/magic", 
-    "name": "Dragon, Metallic, Silver, Ancient", 
-    "base_attack": "+25", 
-    "skills": "Acrobatics +24, Diplomacy +35, Fly +21, Heal +35, Intimidate +35, Knowledge (arcana, history, local, nobility, planes) +35, Perception +35, Sense Motive +35, Spellcraft +35", 
-    "reflex": "+15", 
-    "cmd": "50 (54 vs. trip)", 
-    "cmb": "+41", 
-    "will": "+23", 
-    "url": "pfsrd://Bestiary/Monsters/Dragon/Metallic/Silver/Ancient", 
-    "aura": "cold, frightful presence (300 ft., DC 29)", 
-    "sr": "30", 
-    "creature_subtype": "cold"
+  "dexterity": "8",
+  "ac": "42, касание 9, врасплох 42 (-1 Лвк, +33 естественная)",
+  "special_attacks": "взмах хвостом, губительное дыхание (60-футовый конус, СЛ 29, 20d8 урона холодом), парализующее дыхание, сокрушение",
+  "intelligence": "24",
+  "melee": "укус +34 (4d6+18/19-20), 2 удара когтями +33 (2d8+12), 2 удара крыльями +31 (2d6+6), удар хвостом +31 (2d8+18)",
+  "cr": "19",
+  "xp": "204800",
+  "speed": "40 футов, полёт 250 футов (плохая маневренность); грациозный полёт, хождение по облакам",
+  "alignment": "ПД",
+  "size": "Гигантский (длинный)",
+  "strength": "35",
+  "constitution": "25",
+  "space": "20 футов",
+  "init": "+3",
+  "languages": "ауран, великаний, всеобщий, дварфийский, драконий, полуросличий, терран, эльфийский",
+  "source": "Bestiary",
+  "charisma": "24",
+  "immune": "кислота, паралич, сон, холод",
+  "fortitude": "+21",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 25):</b></p>\n<ul>\n    <li>Неограниченно - облако тумана, определение мировоззрения (зло), плавное падение, управление ветрами, управление погодой.</li>\n</ul>"
+    },
+    {
+      "spells known": "<p class=\"indent\"><b>Известные заклинания (УЗ 15):</b></p>\n<ul>\n    <li>7 (5/день) - отторжение (СЛ 24), святое слово (СЛ 24).</li>\n    <li>6 (7/день) - высшее рассеивание магии, изгнание (СЛ 23), излечение.</li>\n    <li>5 (7/день) - огненный столп (СЛ 22), планарный переход, разрушение чар, силовая стена.</li>\n    <li>4 (7/день) - восстановление, дверь в пространстве, плотный туман, свобода движений.</li>\n    <li>3 (7/день) - исцеление тяжёлых ранений, паралич (гуманоид) (СЛ 20), рассеивание магии, стена ветра.</li>\n    <li>2 (8/день) - исцеление серьёзных ранений, невидимость, паутина, предвидение, спокойствие (СЛ 19).</li>\n    <li>1 (8/день) - благословение, верный удар, защита от зла, милость божества, щит.</li>\n    <li>0 (неограниченно) - благо, вспышка (СЛ 17), мелкие фокусы, обнаружение магии, первая помощь, свет, сообщение, сопротивляемость, чтение магических текстов.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Атака в полёте, Быстрое заклинание, Жестокий удар, Критическая точность, Молниеносная реакция, Мультиатака, Парение, Сокрушительный удар, Стальная воля, Уверенное владение оружием (укус), Улучшенная инициатива, Улучшенный критический удар (укус), Эксперт (Полёт)",
+  "senses": "драконье чутьё, туманное зрение; Внимание +35",
+  "sections": [
+    {
+      "body": "<p>Из всех драконов серебряные - самые храбрые. Они придерживаются кодекса рыцарской чести, защищая слабых, побеждая зло и ведя себя исключительно достойно.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "337 (25d12+175)",
+  "weaknesses": "уязвимость к огню",
+  "reach": "15 футов (20 футов для укуса)",
+  "wisdom": "25",
+  "defensive_abilities": "зеркальная чешуя",
+  "creature_type": "Дракон",
+  "special_qualities": "смена формы",
+  "dr": "15/магия",
+  "name": "Древний серебряный дракон",
+  "base_attack": "+25",
+  "skills": "Акробатика +24, Внимание +35, Дипломатия +35, Запугивание +35, Знание (высший свет, история, краеведение, магия, планы) +35, Колдовство +35, Лечение +35, Полёт +21, Проницательность +35",
+  "reflex": "+15",
+  "cmd": "50 (54 против сбивания с ног)",
+  "cmb": "+41",
+  "will": "+23",
+  "url": "pfsrd://Bestiary/Monsters/Dragon/Metallic/Silver/Ancient",
+  "aura": "пугающее присутствие (300 футов, СЛ 29), холодная аура",
+  "sr": "30",
+  "creature_subtype": "холодный"
 }

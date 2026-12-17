@@ -1,0 +1,86 @@
+{
+  "name": "Золотой Скелет",
+  "engName": "Golden Skeleton",
+  "type": "creature",
+  "source": "City of Golden Death",
+  "url": "https://pathfinder.family/bestiary/beast/goldenSkeleton",
+  "cr": "1",
+  "xp": "400",
+  "alignment": "",
+  "size": "Средний",
+  "creature_type": "Нежить",
+  "creature_subtype": "",
+  "super_race": "Золотокожий огненный скелет человека. Нейтральная злая средняя нежить.",
+  "init": "+3",
+  "senses": "ночное зрение 60 футов; Внимание -1",
+  "aura": "",
+  "ac": "15, касание 9, врасплох 15 (-1 Лвк, +2 броня, +4 естественная)",
+  "hp": "8 (1d8+4)",
+  "fortitude": "+4",
+  "reflex": "-1",
+  "will": "+1",
+  "defensive_abilities": "легко укреплённый",
+  "dr": "5/дробящее",
+  "immune": "огонь, особенности нежити",
+  "resist": "",
+  "sr": "",
+  "weaknesses": "уязвимость к холоду и электричеству",
+  "speed": "20 футов",
+  "melee": "сломанный скимитар +0 (1d6 и 1d6 урона огнём), удар когтями -3 (1d4+1 и 1d6 урона огнём)",
+  "ranged": "",
+  "space": "",
+  "reach": "",
+  "special_attacks": "аура пламени",
+  "spells": [],
+  "base_attack": "+0",
+  "cmb": "+2",
+  "cmd": "11",
+  "strength": "15",
+  "dexterity": "8",
+  "constitution": "",
+  "intelligence": "",
+  "wisdom": "8",
+  "charisma": "18",
+  "feats": "Улучшенная инициатива",
+  "skills": "",
+  "racial_modifiers": "",
+  "languages": "",
+  "special_qualities": "огненная смерть (1d6 урона огнём, испытание Реакции со СЛ 14 снижает урон вдвое)",
+  "gear": "сломанный скимитар, сломанная кольчужная рубаха, шлем",
+  "combat_gear": "",
+  "other_gear": "",
+  "environment": "",
+  "organization": "",
+  "treasure": "",
+  "description": "",
+  "body": "<p class=\"indent\">Эти павшие воины уже много раз подвергались воздействию золотого потопа. Их, а также их древние и давно уже сломанные оружие и доспехи теперь покрывает золото и окружает жёлтое пламя.</p>",
+  "sections": [
+    {
+      "type": "section",
+      "name": "Особые способности",
+      "sections": [
+        {
+          "type": "ability",
+          "name": "Легко укреплённый (Экс)",
+          "body": "каждый раз, когда против золотого скелета проводится атака исподтишка или критический удар, есть шанс 25%, что дополнительный урон не будет нанесён."
+        }
+      ]
+    }
+  ],
+  "api_extra": {
+    "isUnique": false,
+    "names": "Золотой Скелет",
+    "climate": {
+      "name": "Умеренный",
+      "alias": "temperate"
+    },
+    "terrain": {
+      "name": "Руины/катакомбы",
+      "alias": "ruinsDungeon"
+    },
+    "parent": {
+      "name": "Огненный скелет",
+      "alias": "burningSkeleton"
+    }
+  }
+}

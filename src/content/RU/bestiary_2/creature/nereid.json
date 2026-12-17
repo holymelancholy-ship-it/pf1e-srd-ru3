@@ -1,141 +1,141 @@
 {
-    "dexterity": "29", 
-    "ac": "25, touch 25, flat-footed 15 (+5 deflection, +9 Dex, +1 dodge)", 
-    "special_attacks": "drowning kiss", 
-    "intelligence": "14", 
-    "melee": "touch +10 (poison)", 
-    "cr": "10", 
-    "xp": "9,600", 
-    "speed": "30 ft., swim 60 ft.", 
-    "alignment": "CN", 
-    "size": "Medium", 
-    "languages": "Aquan, Common, Sylvan", 
-    "strength": "11", 
-    "constitution": "24", 
-    "immune": "cold, poison", 
-    "treasure": "standard", 
-    "init": "+9", 
-    "environment": "any aquatic", 
-    "source": "Bestiary 2", 
-    "charisma": "21", 
-    "fortitude": "+11", 
-    "spells": [
+  "dexterity": "29",
+  "ac": "25, касание 25, врасплох 15 (+9 Лвк, +1 уклонение, +5 отклонение)",
+  "special_attacks": "затопляющий поцелуй",
+  "intelligence": "14",
+  "melee": "атака касанием +10 (яд)",
+  "cr": "10",
+  "xp": "9600",
+  "speed": "30 футов, плавание 60 футов",
+  "alignment": "ХН",
+  "size": "Средний",
+  "languages": "акван, всеобщий, сильван",
+  "strength": "11",
+  "constitution": "24",
+  "immune": "холод, яд",
+  "treasure": "обычные",
+  "init": "+9",
+  "environment": "любая водная",
+  "source": "Bestiary 2",
+  "charisma": "21",
+  "fortitude": "+11",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 12; концентрация +17):</b></p>\n<ul>\n    <li>Неограниченно - власть над водой, внушение (СЛ 18; только против существ, заворожённых её аурой обольщения).</li>\n    <li>1/день - призыв чудовища VI (только элементали воды).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Ловкий маневр, Подвижность, Самооборона, Уворот, Усиленная способность (аура обольщения), Фехтование",
+  "senses": "сумеречное зрение; Внимание +21",
+  "description": "У этой прекрасной женщины с тёмными длинными волосами кожа переливается перламутром. Её нагота едва прикрыта прозрачным мокрым платком.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th; concentration +17)<p class=\"stat-block-2\">At will-<i>control water</i>, <i>suggestion</i> (DC 18; only against creatures that are currently fascinated by her beguiling aura)</p><p class=\"stat-block-2\">1/day-<i>summon monster VI</i> (water elementals only)</p>"
+          "body": "любое существо, испытывающее сексуальное влечение к женщинам, может быть обольщено нереидой, если увидит её красоту, находясь на расстоянии в 30 футов или меньше. Если существо провалит испытание Воли со СЛ 23, оно немедленно становится заворожённым. Нереида может неограниченно использовать своё псевдозаклинание внушение против заворожённых её аурой существ. Это воздействующий на разум эффект принуждения. СЛ испытания зависит от Харизмы нереиды.",
+          "name": "Аура обольщения (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Beguiling Aura",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "нереида может залить лёгкие добровольца либо беспомощной или заворожённой жертвы, коснувшись её (обычно поцеловав в губы). Если жертва не может дышать под водой, то она не может задержать дыхание и немедленно начинает захлёбываться. В свой ход жертва может попытаться пройти испытание Стойкости со СЛ 23, чтобы выкашлять воду; в противном случае жертва оказывается без сознания с 0 ПЗ. На следующий ход жертва должна вновь пройти испытание или её ПЗ снизятся до -1 и она окажется при смерти. Если жертва не проходит испытание в третий раунд, она умирает. СЛ испытания зависит от Выносливости нереиды.",
+          "name": "Затопляющий поцелуй (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Drowning Kiss",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "если нереида не носит брони, она добавляет модификатор Харизмы к своему ЗБМ и КБ в качестве бонуса отражения.",
+          "name": "Неземная грация (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Nereid Poison",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Poison/Nereid Poison",
+              "contracted": "контакт",
+              "effect": "1d2 Constitution plus blindness",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 23",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "в платке нереиды (твёрдость 2, прочность 6) заключена часть её жизненной силы. Если платок уничтожить, нереида теряет 1d6 Вын каждый час, пока не умрёт. Нереида может создать новый платок из воды, пройдя испытание Воли со СЛ 25, но на каждую попытку требуется 1d4 часа. Для того чтобы уничтожить или украсть платок нереиды, необходимо совершить попытку разрушения или разоружения.",
+          "name": "Платок (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Shawl",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "когда нереида находится под водой, её тело становится прозрачным, благодаря чему она практически невидима. Нереида может неограниченно становиться прозрачной или видимой в качестве свободного действия.",
+          "name": "Прозрачность (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Transparency",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "атака касанием или брызги - контакт; Испытание: Стойкости со СЛ 23; Частота: 1/раунд до 6 раундов; Действие: 1d2 урона Вын и слепота; Лечение: 2 испытания подряд.",
+          "name": "Яд (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Unearthly Grace",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Ability Focus (beguiling aura), Agile Maneuvers, Defensive Combat Training, Dodge, Mobility, Weapon Finesse", 
-    "senses": "low-light vision; Perception +21", 
-    "description": "This beautiful woman has pearlescent skin and long, dark hair. Her nudity is barely hidden by a diaphanous, wet shawl.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Any creature sexually attracted to women runs the risk of being beguiled by a nereid if it looks upon her beauty from a distance of 30 feet or less. If the creature fails a DC 23 Will save, it is immediately fascinated. A nereid may use her suggestion spell-like ability at will against creatures that are fascinated by her beguiling aura. This is a mind-affecting compulsion effect. The save DC is Charisma-based.", 
-                    "name": "Beguiling Aura", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Beguiling Aura", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A nereid can flood the lungs of a willing, helpless, or fascinated creature by touching it (traditionally by kissing the creature on the lips). If the target cannot breathe water, it cannot hold its breath and immediately begins to drown. On its turn, the target can attempt a DC 23 Fortitude save to cough up this water; otherwise it falls unconscious at 0 hp. On the next round, the target must save again or drop to &ndash;1 hit points and be dying; on the third round it must save again or die. The save DC is Constitution-based.", 
-                    "name": "Drowning Kiss", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Drowning Kiss", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Touch or spray (range 30-ft.):", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Nereid Poison", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Poison/Nereid Poison", 
-                            "contracted": "contact", 
-                            "effect": "1d2 Constitution plus blindness", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 23", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A nereid's shawl (hardness 2, hp 6) contains a portion of her life force. If the shawl is ever destroyed, the nereid takes 1d6 points of Constitution drain per hour until she dies. A nereid can craft a new shawl from water by making a DC 25 Will save, but each attempt takes 1d4 hours to complete. Attempts to destroy or steal a nereid's shawl require the sunder or disarm attempts.", 
-                    "name": "Shawl", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Shawl", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When underwater, a nereid's body becomes transparent, effectively rendering her invisible. She can become visible or transparent at will as a free action.", 
-                    "name": "Transparency", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Transparency", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A nereid adds her Charisma bonus as a deflection bonus to her Armor Class and CMD if she wears no armor.", 
-                    "name": "Unearthly Grace", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Nereid/Special Abilities/Unearthly Grace", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Nereids are capricious and often dangerous aquatic fey that appear as strikingly beautiful women, often seen bathing unclothed in the water. Many sailors have met their doom following a nereid, for though a nereid's beauty is otherworldly, her watery kiss is death. Others seek out nereids, for if one can secure control over the creature's shawl, the cloth can be used to force the nereid's compliance. A nereid forced to obey in this manner immediately attempts to slay her master as soon as she can secure her shawl's safety.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "126 (12d6+84)", 
-    "weaknesses": "shawl", 
-    "wisdom": "22", 
-    "defensive_abilities": "transparency", 
-    "creature_type": "Fey", 
-    "special_qualities": "change shape (medium water elemental, elemental body II), unearthly grace", 
-    "dr": "10/cold iron", 
-    "ranged": "spray +15 touch (poison)", 
-    "name": "Nereid", 
-    "base_attack": "+6", 
-    "skills": "Bluff +20, Escape Artist +24, Knowledge (nature) +17, Perception +21, Perform (sing) +20, Sense Motive +21, Stealth +24, Swim +23", 
-    "reflex": "+17", 
-    "cmd": "37", 
-    "cmb": "+15", 
-    "will": "+14", 
-    "url": "pfsrd://Bestiary 2/Monsters/Nereid", 
-    "aura": "beguiling aura (30-ft., DC 23)", 
-    "sr": "21", 
-    "organization": "solitary or troupe (1 nereid plus 1 giant squid, 1 giant octopus, 1 giant moray eel, or an orca)", 
-    "creature_subtype": "water"
+      ]
+    },
+    {
+      "body": "<p>Нереиды - капризные и часто опасные водные феи, выглядящие как поразительно красивые женщины, которых часто можно увидеть купающимися в воде без одежды. Многие моряки встретили свою гибель вслед за нереидой, потому что, хотя красота нереиды потусторонняя, ее водный поцелуй - смерть. Другие ищут нереид, потому что, если получится взять контроль над платком существа, ткань можно использовать, чтобы заставить нереиду подчиняться. Нереида, вынужденная подчиняться таким образом, немедленно пытается убить своего хозяина, как только сможет обезопасить свой платок.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "126 (12d6+84)",
+  "weaknesses": "платок",
+  "wisdom": "22",
+  "defensive_abilities": "прозрачность",
+  "creature_type": "Фея",
+  "special_qualities": "неземная грация, смена формы (средний элементаль воды, стихийная форма II)",
+  "dr": "10/холодное железо",
+  "ranged": "брызги +15 (дистанционная атака касанием, дистанция 30 футов, яд)",
+  "name": "Нереида",
+  "base_attack": "+6",
+  "skills": "Блеф +20, Внимание +21, Знание (природа) +17, Изворотливость +24, Исполнение (пение) +20, Плавание +23, Проницательность +21, Скрытность +24",
+  "reflex": "+17",
+  "cmd": "37",
+  "cmb": "+15",
+  "will": "+14",
+  "url": "pfsrd://Bestiary 2/Monsters/Nereid",
+  "aura": "аура обольщения (30 футов, СЛ 23)",
+  "sr": "21",
+  "organization": "одиночка или труппа (1 нереида, 1 гигантский кальмар, 1 гигантский осьминог, 1 гигантская мурена или косатка)",
+  "creature_subtype": "водный"
 }

@@ -1,97 +1,97 @@
 {
-    "dexterity": "14", 
-    "ac": "31, touch 10, flat-footed 29 (+2 Dex, +21 natural, -2 size)", 
-    "special_attacks": "channel energy (8d6, DC 29, 8/day), fear gaze, swift sundering", 
-    "intelligence": "20", 
-    "racial_modifiers": "+8 Stealth in dim light and darkness", 
-    "melee": "2 claws +28 (3d6+15/19-20 plus 4d6 cold)", 
-    "cr": "16", 
-    "xp": "76,800", 
-    "speed": "40 ft.", 
-    "alignment": "CE", 
-    "size": "Huge", 
-    "languages": "Abyssal, Common, Infernal; telepathy 100 ft.", 
-    "strength": "35", 
-    "constitution": "-", 
-    "space": "15 ft.", 
-    "treasure": "standard", 
-    "init": "+2", 
-    "environment": "any (Negative Energy Plane)", 
-    "source": "Bestiary 2", 
-    "charisma": "21", 
-    "immune": "cold, undead traits", 
-    "fortitude": "+14", 
-    "spells": [
+  "dexterity": "14",
+  "ac": "33, касание 12, врасплох 31 (+2 Лвк, +21 естественная)",
+  "special_attacks": "проведение энергии (8d6, СЛ 29, 8/день), взгляд страха, быстрое разрушение",
+  "intelligence": "20",
+  "racial_modifiers": "+8 к Скрытности в темноте и при тусклом свете",
+  "melee": "2 удара когтями +28 (3d6+15/19-20 и 4d6 урона холодом)",
+  "cr": "16",
+  "xp": "76800",
+  "speed": "40 футов",
+  "alignment": "ХЗ",
+  "size": "Огромный (высокий)",
+  "languages": "дьявольский, всеобщий, демонический; телепатия 100 футов",
+  "strength": "35",
+  "constitution": "-",
+  "space": "15 футов",
+  "treasure": "обычные",
+  "init": "+2",
+  "environment": "любая (План негативной энергии)",
+  "source": "Bestiary 2",
+  "charisma": "21",
+  "immune": "холод, особенности нежити",
+  "fortitude": "+14",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 16; концентрация +21):</b></p>\n<ul>\n    <li>Постоянно - хождение по воздуху, обнаружение магии, волшебный клык.</li>\n    <li>Неограниченно - болезнь (СЛ 19), кромешная тьма, высшее рассеивание магии, нечестивая погибель (СЛ 19).</li>\n    <li>3/день - замешательство (СЛ 19), ускорение, паралич (чудовище) (СЛ 20), невидимость, быстрая нечестивая погибель (СЛ 19).</li>\n    <li>1/день - конус холода (СЛ 20), палец смерти (СЛ 22), планарный переход (СЛ 22), призыв (7 круг, 4 высших теней).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Защитная стойка, Подчинение нежити, Разрушение++, Жестокий удар++,  (когти), <a href=\"/feat/improvedDisarm\" class=\"link\">Разоружение+, Разрушение+, Жестокий удар+, Сокрушительный удар, Быстрое псевдозаклинание (нечестивая погибель), Жестокий удар",
+  "senses": "тёмное зрение, ночное зрение 60 футов, обнаружение магии, сумеречное зрение; Внимание +29",
+  "description": "Этот возвышающейся великан цвета ночи являет демонические особенности, в том числе огромную пару бараньих рогов. Его руки заканчиваются массивными лезвиями.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightwalker/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 16th; concentration +21)<p class=\"stat-block-2\">Constant-<i>air walk</i>, <i>detect magic</i>, <i>magic fang</i></p><p class=\"stat-block-2\">At will-<i>contagion</i> (DC 19), <i>deeper darkness</i>, <i>greater dispel magic</i>, <i>unholy blight</i> (DC 19)</p><p class=\"stat-block-2\">3/day-<i>confusion</i> (DC 19), <i>haste</i>, <i>hold monster</i> (DC 20), <i>invisibility</i>, quickened<i> unholy blight</i> (DC 19)</p><p class=\"stat-block-2\">1/day-<i>cone of cold</i> (DC 20), <i>finger of death</i> (DC 22), <i>plane shift</i> (DC 22), summon (level 7, 4 greater shadows)</p>"
+          "body": "ночной ходок может сделать попытку боевого манёвра разрушения в качестве быстрого действия одним из когтей.",
+          "name": "Быстрое разрушение (Swift Sundering) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightwalker/Special Abilities/Swift Sundering",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "оцепенение от страха на 1 раунд, 30 футов, испытание Воли со СЛ 25 отменяет. Это эффект страха, влияющий на разум. СЛ испытания основана на Харизме.",
+          "name": "Взгляд страха (Fear Gaze) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightwalker/Special Abilities/Fear Gaze",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Expertise, Command Undead, Greater Sunder, Greater Vital Strike, Improved Critical (claws), Improved Disarm, Improved Sunder, Improved Vital Strike, Power Attack, Quicken Spell-Like Ability (unholy blight), Vital Strike", 
-    "senses": "darksense, darkvision 60 ft., detect magic, low-light vision; Perception +29", 
-    "description": "This towering, night-black giant has demonic features, including a huge pair of ram-like horns. Its arms end in massive blades.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightwalker/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A nightwalker can make a sunder attempt as a swift action with one of its claws.", 
-                    "name": "Swift Sundering", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightwalker/Special Abilities/Swift Sundering", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p> Cower in fear for 1 round, 30 feet, Will DC 25 negates. This is a mind-affecting fear effect. The save DC is Charisma-based.</p>", 
-                    "name": "Fear Gaze", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightwalker/Special Abilities/Fear Gaze", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The most commonly encountered nightshade is the giant-like nightwalker. This powerful foe leads armies of undead against the living, but unlike most mortal generals the nightwalker is not content to stand back and observe the battles from safety. The undead creature is ever eager to put its tactics and plans to the test itself, and takes part in battles in every possible occurrence save for those that the creature has determined are self-destructive. This is not to say that the nightwalker never sacrifices its troops to gain a tactical advantage&mdash;just that these attacks are the only ones the monster feels no urge to participate in directly.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Nightwalkers enjoy inflicting despair before death, particularly by destroying valued objects or murdering loved ones before delivering the final blow to a foe.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A nightwalker is 20 feet tall and weighs 5,000 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "241 (21d8+147)", 
-    "weaknesses": "light aversion", 
-    "reach": "15 ft.", 
-    "wisdom": "21", 
-    "creature_type": "Undead", 
-    "dr": "15/good and silver", 
-    "name": "Nightshade, Nightwalker", 
-    "base_attack": "+15", 
-    "skills": "Intimidate +29, Knowledge (arcana) +29, Knowledge (planes) +26, Knowledge (religion) +29, Perception +29, Sense Motive +29, Spellcraft +29, Stealth +18 (+26 in darkness), Swim +33", 
-    "reflex": "+11", 
-    "cmd": "41", 
-    "cmb": "+29", 
-    "will": "+19", 
-    "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightwalker", 
-    "aura": "desecrating aura (30 ft.)", 
-    "sr": "27", 
-    "organization": "solitary, pair, or gang (3-4)", 
-    "creature_subtype": "extraplanar, nightshade"
+      ]
+    },
+    {
+      "body": "<p>Наиболее часто встречающаяся ночная тень - великаноподобный ночной ходок. Этот могущественный противник ведёт армии нежити против живых, но в отличие от большинства смертных генералов, ночной ходок не довольствуется наблюдением битвы с безопасностного расстояния. Эта нежить всегда стремится составить тактику и планы на проверку самого себя, и принимает участие в битвах при каждом возможном случае, за исключением тех, которые существо определяет как самоубийственные. Это не значит, что ночной ходок никогда не жертвует своими войсками, чтобы получить тактическое преимущество - только то, что эти атаки являются единственными, в которых это чудовище не испытывает желания участвовать лично.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ночные ходоки наслаждаются отчаянием жертв перед смертью, особенно путём уничтожения ценных предметов или убийства любимых, прежде чем нанести последний удар врагу.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ночной ходок возвышается на 20 футов в высоту и весит 5000 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "241 (21d8+147)",
+  "weaknesses": "светонепереносимость",
+  "reach": "15 футов",
+  "wisdom": "21",
+  "creature_type": "Нежить",
+  "dr": "15/добро и серебро",
+  "name": "Ночной ходок",
+  "base_attack": "+15",
+  "skills": "Запугивание +29, Знание (магия) +29, Знание (планы) +26, Знание (религия) +29, Внимание +29, Проницательность +29, Колдовство +29, Скрытность +18 (+26 в темноте), Плавание +33",
+  "reflex": "+11",
+  "cmd": "41",
+  "cmb": "+29",
+  "will": "+19",
+  "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightwalker",
+  "aura": "оскверняющая аура (30 футов)",
+  "sr": "27",
+  "organization": "одиночка, пара или группа (3-4)",
+  "creature_subtype": "экстрапланарный, nightshade"
 }

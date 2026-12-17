@@ -1,101 +1,101 @@
 {
-    "dexterity": "18", 
-    "ac": "18, touch 18, flat-footed 14 (+4 deflection, +4 Dex)", 
-    "special_attacks": "pounce, sprint, shadow blend", 
-    "intelligence": "14", 
-    "racial_modifiers": "+8 Perception", 
-    "resist": "acid 10, fire 10", 
-    "melee": "2 claws +11 touch (1d6 plus 1d6 cold), bite +11 touch (1d8 plus 1d6 cold)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "fly 40 ft. (perfect)", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "languages": "Abyssal, Common; telepathy 100 ft.", 
-    "strength": "-", 
-    "constitution": "17", 
-    "immune": "cold, electricity, poison", 
-    "treasure": "standard", 
-    "init": "+8", 
-    "environment": "any (Abyss)", 
-    "source": "Bestiary", 
-    "charisma": "19", 
-    "fortitude": "+5", 
-    "spells": [
+  "dexterity": "18",
+  "ac": "18, касание 18, врасплох 14 (+4 Лвк, +4 отклонение)",
+  "special_attacks": "бег, наскок, слияние с тенями",
+  "intelligence": "14",
+  "racial_modifiers": "+8 к Вниманию",
+  "resist": "кислота 10, огонь 10",
+  "melee": "2 удара когтями +11 (атака касанием, 1d6 и 1d6 урона холодом), укус +11 (атака касанием, 1d8 и 1d6 урона холодом)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "полёт 40 футов (безупречная маневренность)",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "languages": "всеобщий, демонический; телепатия 100 футов",
+  "strength": "-",
+  "constitution": "17",
+  "immune": "холод, электричество, яд",
+  "treasure": "обычные",
+  "init": "+8",
+  "environment": "любая (Бездна)",
+  "source": "Bestiary",
+  "charisma": "19",
+  "fortitude": "+5",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 10):</b></p>\n<ul>\n    <li>Неограниченно - высшая телепортация (только на себя), кромешная тьма, телекинез (СЛ 19), ужас (СЛ 18).</li>\n    <li>3/день - теневое воплощение (СЛ 18), теневое разрушение (СЛ 19).</li>\n    <li>1/день - колдовской сосуд (СЛ 19), призыв (3 круг, 1 теневой демон с шансом 50%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Бой вслепую, Молниеносная реакция, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов; Внимание +20",
+  "description": "Лишь когти и зубы этого покрытого тенью демона кажутся настоящими - всё остальное будто растворено во тьме.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Demon/Shadow/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 10th)<p class=\"stat-block-2\">At will-<i>deeper darkness, fear</i> (DC 18), <i>greater teleport</i> (self only), <i>telekinesis</i> (DC 19)</p><p class=\"stat-block-2\">3/day-<i>shadow conjuration</i> (DC 18), <i>shadow evocation</i> (DC 19)</p><p class=\"stat-block-2\">1/day-<i>magic jar</i> (DC 19), summon (level 3, 1 shadow demon 50%)</p>"
+          "body": "один раз в минуту теневой демон может увеличить свою скорость полёта до 240 футов на 1 раунд.",
+          "name": "Бег (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Demon/Shadow/Special Abilities/Sprint",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "теневой демон совершенно беспомощен при ярком или солнечном свете и пытается скрыться от него: он не может атаковать и может лишь совершить одно сопутствующее действие или одно основное действие. Теневому демону, вселившемуся в существо посредством заклинания колдовской сосуд, солнечный свет не страшен, но если он получит урон от заклинаний солнечный луч или солнечная вспышка, то автоматически покинет занимаемое тело.",
+          "name": "Светобоязнь (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Demon/Shadow/Special Abilities/Shadow Blend",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "при любом освещении, кроме яркого, теневой демон может укрыться в тенях, потратив на это сопутствующее действие и становясь невидимым. Искусственное освещение или заклинания света 2 круга или ниже не влияют на эту способность.",
+          "name": "Слияние с тенями (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Demon/Shadow/Special Abilities/Sunlight Powerlessness",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Blind-Fight, Combat Reflexes, Improved Initiative, Lightning Reflexes", 
-    "senses": "darkvision 60 ft.; Perception +20", 
-    "description": "Only this shadowy bat-winged demon's teeth and claws have any sense of physicality to them&mdash;the rest is lost in darkness.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Demon/Shadow/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per minute, a shadow demon increase its fly speed to 240 feet for 1 round.", 
-                    "name": "Sprint", 
-                    "url": "pfsrd://Bestiary/Monsters/Demon/Shadow/Special Abilities/Sprint", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "During any conditions other than bright light, a shadow demon can disappear into the shadows as a move-equivalent action, effectively becoming invisible. Artificial illumination or light spells of 2nd level or lower do not negate this ability.", 
-                    "name": "Shadow Blend", 
-                    "url": "pfsrd://Bestiary/Monsters/Demon/Shadow/Special Abilities/Shadow Blend", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A shadow demon is utterly powerless in bright light or natural sunlight and flees from it. A shadow demon caught in such light cannot attack and can take only a single move or standard action. A shadow demon that is possessing a creature using magic jar is not harmed by sunlight, but if it is struck by a sunbeam or sunburst spell while possessing a creature, the shadow demon is driven out of its host automatically.", 
-                    "name": "Sunlight Powerlessness", 
-                    "url": "pfsrd://Bestiary/Monsters/Demon/Shadow/Special Abilities/Sunlight Powerlessness", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Tales of demonic possession are common, used often by the ignorant to explain strange or violent behavior. While the majority of such cases are merely manifestations of madness or derangement, those that are legitimate possessions are often the work of shadow demons.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Unlike many demons, shadow demons are incorporeal. When a particularly envious and evil mortal soul is pulled into the Abyss, it is transformed, split apart, and combined with other souls until what emerges is little more than jealous malevolence without the impediment of a physical body.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "59 (7d10+21)", 
-    "weaknesses": "sunlight powerlessness", 
-    "wisdom": "14", 
-    "defensive_abilities": "incorporeal", 
-    "creature_type": "Outsider", 
-    "dr": "10/cold iron or good", 
-    "name": "Demon, Shadow", 
-    "base_attack": "+7", 
-    "skills": "Acrobatics +14, Bluff +14, Fly +22, Knowledge (local) +12, Knowledge (planes) +12, Perception +20, Sense Motive +12, Stealth +14", 
-    "reflex": "+11", 
-    "cmd": "25", 
-    "cmb": "+11", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary/Monsters/Demon/Shadow", 
-    "sr": "17", 
-    "organization": "solitary, pair, or haunt (3-8)", 
-    "creature_subtype": "chaotic, demon, evil, extraplanar, incorporeal"
+      ]
+    },
+    {
+      "body": "<p>В мире ходит множество историй об одержимости демонами, зачастую рассказываемых невеждами в попытках объяснить странное или буйное поведение. Большая часть этих случаев - проявление безумия или умопомрачения, но если одержимость действительно имела место быть - в ней, скорее всего, повинен теневой демон.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>В отличие от большинства своих собратьев, теневые демоны бестелесны. Когда в Бездну попадает душа завистливого и злого смертного, она извращается, разрывается на части и соединяется с другими душами, пока от неё не останется ничего, кроме квинтэссенции ревности и злобы, не ограниченной телесной формой.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "59 (7d10+21)",
+  "weaknesses": "светобоязнь",
+  "wisdom": "14",
+  "defensive_abilities": "бестелесность",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/добро или холодное железо",
+  "name": "Теневой демон",
+  "base_attack": "+7",
+  "skills": "Акробатика +14, Блеф +14, Внимание +20, Знание (краеведение) +12, Знание (планы) +12, Полёт +22, Проницательность +12, Скрытность +14",
+  "reflex": "+11",
+  "cmd": "25",
+  "cmb": "+11",
+  "will": "+7",
+  "url": "pfsrd://Bestiary/Monsters/Demon/Shadow",
+  "sr": "17",
+  "organization": "одиночка, пара или стая (3-8)",
+  "creature_subtype": "хаотичный, демон, злой, экстрапланарный, бесплотный"
 }

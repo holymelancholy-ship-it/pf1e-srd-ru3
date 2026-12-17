@@ -1,87 +1,87 @@
 {
-    "dexterity": "15", 
-    "ac": "14, touch 14, flat-footed 12 (+2 Dex, +2 size)", 
-    "special_attacks": "disease, distraction (DC 12)", 
-    "intelligence": "2", 
-    "racial_modifiers": "uses Dex to modify Climb and Swim", 
-    "melee": "swarm (1d6 plus disease)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "15 ft., climb 15 ft., swim 15 ft.", 
-    "alignment": "N", 
-    "size": "Tiny", 
-    "strength": "2", 
-    "constitution": "13", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+6", 
-    "environment": "any", 
-    "source": "Bestiary", 
-    "charisma": "2", 
-    "fortitude": "+4", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Skill Focus (Perception)", 
-    "senses": "low-light vision, scent; Perception +8", 
-    "description": "A squirming, roiling mass of squeaking rats draws closer, teeth flashing and claws scratching everything in its path.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "12, касание 12, врасплох 10 (+2 Лвк)",
+  "special_attacks": "болезнь, тошнотворность (СЛ 12)",
+  "intelligence": "2",
+  "racial_modifiers": "добавляет к Лазанию и Плаванию модификатор Лвк вместо Сил",
+  "melee": "стая (1d6 и болезнь)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "15 футов, лазание 15 футов, плавание 15 футов",
+  "alignment": "Н",
+  "size": "Маленький",
+  "strength": "2",
+  "constitution": "13",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "+6",
+  "environment": "любая",
+  "source": "Bestiary",
+  "charisma": "2",
+  "fortitude": "+4",
+  "type": "creature",
+  "feats": "Улучшенная инициатива, Эксперт (Внимание)",
+  "senses": "нюх, сумеречное зрение; Внимание +8",
+  "description": "Бесчисленная стая пищащих крыс приближается, щёлкая зубами и царапая когтями всё, что попадается на пути.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Swarm/Rat/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Swarm/Rat/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "The save DC is Constitution-based. Swarm:", 
-                    "name": "Disease", 
-                    "url": "pfsrd://Bestiary/Monsters/Swarm/Rat/Special Abilities/Disease", 
-                    "sections": [
-                        {
-                            "name": "Filth Fever, Rat Swarm", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Swarm/Rat/Special Abilities/Disease/Filth Fever/Rat Swarm", 
-                            "contracted": "injury", 
-                            "effect": "1d3 Dexterity damage and 1d3 Constitution damage", 
-                            "onset": "1d3 days", 
-                            "subtype": "disease", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/day", 
-                            "save": "Fortitude DC 12", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>A rat swarm typically consists of a biting, roiling mass of hundreds of disease-ridden rats driven to uncharacteristic heights of aggression by fantastic and overwhelming hunger. In such numbers, they become voracious hunters, capable of killing a full-grown human with hundreds of bites. Rat swarms are often found in the sewers of large human settlements.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Rat swarms surround and attack any warm-blooded prey in their path.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "Заражение крови: стая - ранение; Испытание: Стойкости со СЛ 12; Скрытый период: 1d3 дня; Частота: 1/день; Действие: 1d3 урона Вын и 1d3 урона Лвк; Лечение: 2 испытания подряд. СЛ испытания зависит от Выносливости крысиной стаи.",
+          "name": "Болезнь (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Swarm/Rat/Special Abilities/Disease",
+          "sections": [
+            {
+              "name": "Filth Fever, Rat Swarm",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Swarm/Rat/Special Abilities/Disease/Filth Fever/Rat Swarm",
+              "contracted": "ранение",
+              "effect": "1d3 Dexterity damage and 1d3 Constitution damage",
+              "onset": "1d3 days",
+              "subtype": "disease",
+              "cure": "2 consecutive saves",
+              "frequency": "1/day",
+              "save": "Fortitude DC 12",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "16 (3d8+3)", 
-    "reach": "0 ft.", 
-    "wisdom": "13", 
-    "defensive_abilities": "swarm traits", 
-    "creature_type": "Animal", 
-    "name": "Swarm, Rat", 
-    "base_attack": "+2", 
-    "skills": "Acrobatics +6, Climb +10, Perception +8, Stealth +14, Swim +10", 
-    "reflex": "+5", 
-    "cmd": "&mdash", 
-    "cmb": "-", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary/Monsters/Swarm/Rat", 
-    "organization": "solitary, pack (2-5 swarms), or infestation (6-12 swarms)", 
-    "creature_subtype": "swarm"
+      ]
+    },
+    {
+      "body": "<p>Эта стая - бурлящая масса сотен заразных кусачих крыс, которые настолько оголодали, что стали крайне агрессивными и отчаянно бросаются на всё, что хоть немного напоминает еду. Столь многочисленная стая способна запросто убить человека, закусав его до смерти. Крысиные стаи обычно встречаются в канализации крупных человеческих поселений. Они пытаются окружить и атаковать любое теплокровное существо, вставшее на пути.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Rat swarms surround and attack any warm-blooded prey in their path.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "16 (3d8+3)",
+  "reach": "0 футов",
+  "wisdom": "13",
+  "defensive_abilities": "особенности стаи",
+  "creature_type": "Животное",
+  "name": "Крысиная стая",
+  "base_attack": "+2",
+  "skills": "Акробатика +6, Внимание +8, Лазание +10, Плавание +10, Скрытность +14",
+  "reflex": "+5",
+  "cmd": "&mdash",
+  "cmb": "-",
+  "will": "+2",
+  "url": "pfsrd://Bestiary/Monsters/Swarm/Rat",
+  "organization": "одиночка, туча (2-5 стай) или тьма (6-12 стай)",
+  "creature_subtype": "рой"
 }

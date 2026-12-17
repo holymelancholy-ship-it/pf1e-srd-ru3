@@ -1,107 +1,107 @@
 {
-    "dexterity": "9", 
-    "ac": "28, touch 8, flat-footed 28 (-1 Dex, +20 natural, -1 size)", 
-    "special_attacks": "breath weapon, powerful blows", 
-    "intelligence": "-", 
-    "melee": "2 slams +28 (2d10+16/19-20)", 
-    "cr": "13", 
-    "xp": "25,600", 
-    "speed": "20 ft.", 
-    "alignment": "N", 
-    "size": "Large", 
-    "strength": "32", 
-    "constitution": "-", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "-1", 
-    "environment": "any", 
-    "source": "Bestiary", 
-    "charisma": "1", 
-    "immune": "construct traits, magic", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +0", 
-    "sections": [
+  "dexterity": "9",
+  "ac": "29, касание 9, врасплох 29 (-1 Лвк, +20 естественная)",
+  "special_attacks": "губительное дыхание, мощные удары",
+  "intelligence": "-",
+  "melee": "2 крушащих удара +28 (2d10+16/19-20)",
+  "cr": "13",
+  "xp": "25600",
+  "speed": "20 футов",
+  "alignment": "Н",
+  "size": "Крупный (высокий)",
+  "strength": "32",
+  "constitution": "-",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "-1",
+  "environment": "любая",
+  "source": "Bestiary",
+  "charisma": "1",
+  "immune": "магия, особенности конструкций",
+  "fortitude": "+6",
+  "type": "creature",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +0",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Golem/Iron/Golem/Iron/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Golem/Iron/Golem/Iron/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a free action once every 1d4+1 rounds, an iron golem can exhale a 10-foot cube of poisonous gas. This gas cloud persists for 1 round; any creature within the area when the golem creates it (as well as any creature that passes through the cloud during the remainder of that round) is exposed to the cloud's poisonous effects. This poison is magically created each time the golem uses this power. The save DC is Constitution-based.", 
-                    "name": "Breath Weapon", 
-                    "url": "pfsrd://Bestiary/Monsters/Golem/Iron/Golem/Iron/Special Abilities/Breath Weapon", 
-                    "sections": [
-                        {
-                            "name": "Breath weapon, Iron Golem", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Golem/Iron/Golem/Iron/Special Abilities/Breath Weapon/Breath weapon/Iron Golem", 
-                            "contracted": "inhaled", 
-                            "effect": "1d4 Constitution damage", 
-                            "subtype": "poison", 
-                            "cure": "2 saves", 
-                            "frequency": "1/round for 4 rounds", 
-                            "save": "Fortitude DC 19. ", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An iron golem is immune to spells or spell-like abilities that allow spell resistance. Certain spells and effects function differently against it, as noted below.<p class=\"stat-block-2\">A magical attack that deals electricity damage slows an iron golem (as the <i>slow</i> spell) for 3 rounds, with no saving throw.</p><p class=\"stat-block-2\"> A magical attack that deals fire damage breaks any <i>slow</i> effect on the golem and heals 1 point of damage for each 3 points of damage the attack would otherwise deal. If the amount of healing would cause the golem to exceed its full normal hit points, it gains any excess as temporary hit points. An iron golem gets no saving throw against fire effects.</p><p class=\"stat-block-2\"> An iron golem is affected normally by rust attacks, such as those of a rust monster or a <i>rusting grasp</i> spell.</p>", 
-                    "name": "Immunity to Magic", 
-                    "url": "pfsrd://Bestiary/Monsters/Golem/Iron/Golem/Iron/Special Abilities/Immunity to Magic", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An iron golem inflicts one and a half times its Strength modifier and threatens a critical hit on a 19&ndash;20 with its slam attacks.", 
-                    "name": "Powerful Blows", 
-                    "url": "pfsrd://Bestiary/Monsters/Golem/Iron/Golem/Iron/Special Abilities/Powerful Blows", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "в качестве свободного действия один раз за каждые 1d4+1 раундов железный голем может выдохнуть 10-футовый куб ядовитого газа. Газовое облако существует 1 раунд, и любое существо, находившееся в зоне действия облака, когда голем создал его (или любое существо, прошедшее сквозь облако в этот раунд), подвергается воздействию ядовитого газа. Этот яд магически создаётся всякий раз, когда голем использует способность.",
+          "name": "Губительное дыхание (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Golem/Iron/Golem/Iron/Special Abilities/Breath Weapon",
+          "sections": [
+            {
+              "name": "Breath weapon, Iron Golem",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Golem/Iron/Golem/Iron/Special Abilities/Breath Weapon/Breath weapon/Iron Golem",
+              "contracted": "вдыхание",
+              "effect": "1d4 Constitution damage",
+              "subtype": "poison",
+              "cure": "2 saves",
+              "frequency": "1/round for 4 rounds",
+              "save": "Fortitude DC 19. ",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>An iron golem has a humanoid body made from iron. It can be sculpted into any shape its creator desires, but it almost always displays armor of some sort, from simple and utilitarian to ceremonial and ornate. Its features are much smoother than those of a stone golem. Iron golems sometimes carry a weapon in one hand, though they rarely use these, relying instead on their slam attacks. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
+          "body": "крушащие удары железного голема добавляют 1,5 модификатора Силы к урону и имеют критический диапазон 19-20.",
+          "name": "Мощные удары (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Golem/Iron/Golem/Iron/Special Abilities/Immunity to Magic",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>An iron golem is 12 feet tall and weighs about 5,000 pounds. An iron golem cannot speak or make any vocal noise, nor does it have any distinguishable odor.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although the practice has fallen out of favor in modern times, the ancients of certain powerful civilizations once took great pride in crafting iron golems of tremendous size and strength. These golems, which are never smaller than Huge, still exist in remote parts of the world, mindlessly following the orders of a long-dead empire.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "железный голем невосприимчив к любым заклинаниям и псевдозаклинаниям, от которых защищает УкМ. Кроме того, некоторые заклинания и эффекты иначе действуют на существо:",
+          "name": "Невосприимчивость к магии (Immunity to Magic) (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Golem/Iron/Golem/Iron/Special Abilities/Powerful Blows",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "129 (18d10+30)", 
-    "reach": "10 ft.", 
-    "wisdom": "11", 
-    "creature_type": "Construct", 
-    "dr": "15/adamantine", 
-    "name": "Golem, Iron", 
-    "base_attack": "+18", 
-    "url": "pfsrd://Bestiary/Monsters/Golem/Iron/Golem/Iron", 
-    "reflex": "+5", 
-    "cmd": "39", 
-    "cmb": "+30", 
-    "will": "+6", 
-    "organization": "solitary or gang (2-4)"
+      ]
+    },
+    {
+      "body": "<p>Железное тело голема по форме похоже на гуманоида. Внешний вид определяется его создателем, но чаще всего напоминает какие-либо доспехи, от самых простых до богато изукрашенных. Железные големы, в отличие от каменных, имеют более гладкие поверхности. Иногда в одной руке железного голема есть оружие, но он редко им пользуется, полагаясь на крушащие удары.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Высота железного голема - 12 футов, а вес - около 5 000 фунтов. Железный голем не может говорить или издавать подобные голосу звуки и не обладает различимым запахом. Представители могущественных цивилизаций древности нередко создавали железных големов неимоверных размеров и силы. В наши дни эта практика вышла из употребления, но древние големы, размером не меньше огромного, всё ещё встречаются в удалённых уголках мира, где бездумно следуют приказам давно исчезнувшей империи.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Although the practice has fallen out of favor in modern times, the ancients of certain powerful civilizations once took great pride in crafting iron golems of tremendous size and strength. These golems, which are never smaller than Huge, still exist in remote parts of the world, mindlessly following the orders of a long-dead empire.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "129 (18d10+30)",
+  "reach": "10 футов",
+  "wisdom": "11",
+  "creature_type": "Конструкция",
+  "dr": "15/адамантин",
+  "name": "Железный голем",
+  "base_attack": "+18",
+  "url": "pfsrd://Bestiary/Monsters/Golem/Iron/Golem/Iron",
+  "reflex": "+5",
+  "cmd": "39",
+  "cmb": "+30",
+  "will": "+6",
+  "organization": "одиночка или группа (2-4)"
 }

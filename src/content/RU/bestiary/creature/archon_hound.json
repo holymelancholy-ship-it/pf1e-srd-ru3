@@ -1,84 +1,84 @@
 {
-    "dexterity": "10", 
-    "ac": "19, touch 10, flat-footed 19 (+9 natural; +2 deflection vs. evil)", 
-    "intelligence": "10", 
-    "racial_modifiers": "+4 Stealth, +4 Survival", 
-    "melee": "bite +8 (1d8+3), slam +8 (1d4+1) or mwk greatsword +9/+4 (2d6+3), bite +3 (1d8+2)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "40 ft.", 
-    "alignment": "LG", 
-    "size": "Medium", 
-    "languages": "Celestial, Draconic, Infernal; truespeech", 
-    "strength": "15", 
-    "constitution": "13", 
-    "immune": "electricity, petrification", 
-    "treasure": "standard (masterwork greatsword, other treasure)", 
-    "init": "+4", 
-    "environment": "any (Heaven)", 
-    "source": "Bestiary", 
-    "charisma": "12", 
-    "fortitude": "+6", 
-    "spells": [
+  "dexterity": "10",
+  "ac": "19, касание 10, врасплох 19 (+9 естественная); +2 (отражение) против зла",
+  "intelligence": "10",
+  "racial_modifiers": "+4 Stealth, +4 Survival",
+  "melee": "укус +8 (1d8+3), крушащий удар +8 (1d4+1) или искусно сделанный двуручный меч +9/+4 (2d6+3), укус +3 (1d8+2)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "40 футов",
+  "alignment": "ПД",
+  "size": "Средний",
+  "languages": "драконий, дьявольский, небесный; истинная речь",
+  "strength": "15",
+  "constitution": "13",
+  "immune": "окаменение, электричество",
+  "treasure": "обычные (искусно сделанный двуручный меч, другие сокровища)",
+  "init": "+4",
+  "environment": "любая (Небеса)",
+  "source": "Bestiary",
+  "charisma": "12",
+  "fortitude": "+6",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 6):</b></p>\n<ul>\n    <li>Постоянные - магический круг против зла, определение мировоззрения (зло).</li>\n    <li>Неограниченно - вечный свет, высшая телепортация (только сам заклинатель и 50 фунтов предметов), помощь, сообщение.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Сокрушительный удар, Стальная воля, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов, нюх, определение мировоззрения (зло), сумеречное зрение; Внимание +10",
+  "description": "Ухоженный внешний вид и блестящий двуручный меч говорят о том, что этот собакоглавый гуманоид - крайне необычное существо",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Archon/Hound/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th)<p class=\"stat-block-2\">Constant-<i>detect evil, magic circle against evil</i></p><p class=\"stat-block-2\">At Will-<i>aid</i>, <i>continual flame</i>, <i>greater teleport</i> (self plus 50 lbs. of objects only), <i>message</i> </p>"
+          "body": "архон-гончая может принимать форму любого представителя семейства псовых от небольшого до крупного размера, как если бы он применял облик зверя II. Находясь в таком облике, архон-гончая теряет свои атаки укусом, крушащим ударом и двуручным мечом, но получает атаку укусом выбранного облика. При применении данной особенности представителем семейства псовых считается любое собакоили волкоподобное животное.",
+          "name": "Смена формы (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Archon/Hound/Special Abilities/Change Shape",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Improved Initiative, Iron Will, Power Attack", 
-    "senses": "darkvision 60 ft., detect evil, low-light vision, scent; Perception +10", 
-    "description": "This canine-headed humanoid's well-groomed appearance and polished greatsword show it to be more than a common beast.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Archon/Hound/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A hound archon can assume any canine form of Small to Large size, as if using beast shape II. While in canine form, the hound archon loses its bite, slam, and greatsword attacks, but gains the bite attack of the form it chooses. For the purposes of this ability, canines include any dog-like or wolf-like creature of the animal type.", 
-                    "name": "Change Shape", 
-                    "url": "pfsrd://Bestiary/Monsters/Archon/Hound/Special Abilities/Change Shape", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Hound archons look like well-muscled humans with canine heads typically resembling those of noble-looking wolves or dogs. Well trained, they prefer to make use of their greatswords in battle, though they are equally adept with their natural weapons. Hound archons loathe killing mortals and prefer to disarm or incapacitate even evil individuals when they can. Against fiends and the irredeemably corrupt, though, they show no mercy.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Hound archons are disciplined soldiers and sentinels. Occasionally good-aligned deities send them to watch over specific places and individuals they take a particular interest in. Under the guise of unassuming but friendly strays, such secret defenders might follow their ward or guard their post subtly for years. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>In Heaven's armies, exceptional hound archon paladins lead their fellows into combat, taking on roles as captains and knights. They lead incursions against fiendish holdings, whether that entails strikes against daemonic fortresses or liberating the captives of night hag soul collectors. Such missions make hound archons perhaps the most likely celestials one might encounter upon the Lower Planes, and packs of swift-moving wolves occasionally reveal themselves to be welcome saviors to those lost within such realms. Regardless of their orders, hound archons universally exhibit a particular hatred of canine fiends, abandoning all mercy and going out of their way to put an end to the evils of barghests, glabrezus, yeth hounds, and similar depraved outsiders.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "39 (6d10+6)", 
-    "wisdom": "13", 
-    "creature_type": "Outsider", 
-    "special_qualities": "change shape (beast shape II)", 
-    "dr": "10/evil", 
-    "name": "Archon, Hound", 
-    "base_attack": "+6", 
-    "skills": "Acrobatics +9, Intimidate +10, Perception +10, Sense Motive +10, Stealth +13, Survival +14", 
-    "reflex": "+5", 
-    "cmd": "18", 
-    "cmb": "+8", 
-    "will": "+5; +4 vs. poison, +2 resistance vs. evil", 
-    "url": "pfsrd://Bestiary/Monsters/Archon/Hound", 
-    "aura": "aura of menace (DC 16), magic circle against evil", 
-    "sr": "15", 
-    "organization": "solitary, pair, or squad (3-5)", 
-    "creature_subtype": "archon, extraplanar, good, lawful"
+      ]
+    },
+    {
+      "body": "<p>Архоны-гончие выглядят как мускулистые люди с головами волков или собак. Они крайне хорошо подготовлены и в бою обычно полагаются на двуручный меч, хотя своим естественным оружием они владеют ничуть не хуже. Эти архоны ненавидят убивать смертных и по возможности стремятся обезоружить и обездвижить даже злодеев, но к бестиям и безнадёжно злым существам не проявляют ни малейшей жалости.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Архоны-гончие - дисциплинированные солдаты и стражи. Добрые божества периодически приставляют их к охране мест и существ, представляющих для богов особый интерес. Эти тайные защитники в облике невзрачной, но дружелюбной дворняги могут следовать за подопечным или находиться на посту годами, ничем не выдавая себя.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>В армиях Небес гончие-паладины обычно занимают посты капитанов и рыцарей. Они возглавляют вылазки на территории бестий, нанося удары по демоническим крепостям или освобождая пленённых ночными каргами. Участие в подобных миссиях - причина того, что на Нижних планах архоны-гончие встречаются чаще прочих небожителей, и стаи быстроногих волков периодически приходят на помощь путешественникам, заблудившимся в этих мирах. Архоны-гончие люто ненавидят бестий, напоминающих собак (пусть и отдалённо), и могут даже нарушить приказ, чтобы безжалостно расправиться с баргестом, глабрезу, йет-гончей и прочими подобными существами.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "39 (6d10+6)",
+  "wisdom": "13",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "смена формы (облик зверя II)",
+  "dr": "10/зло",
+  "name": "Архон-гончая",
+  "base_attack": "+6",
+  "skills": "Акробатика +9, Внимание +10, Выживание +14, Запугивание +10, Проницательность +10, Скрытность +13; <b>Модификаторы народа:</b> +4 к Скрытности, +4 к Выживанию",
+  "reflex": "+5",
+  "cmd": "18",
+  "cmb": "+8",
+  "will": "+5 (+4 против яда, +2 (сопротивляемость) против зла)",
+  "url": "pfsrd://Bestiary/Monsters/Archon/Hound",
+  "aura": "аура угрозы (СЛ 16), магический круг против зла",
+  "sr": "15",
+  "organization": "одиночка, пара или отряд (3-5)",
+  "creature_subtype": "архон, экстрапланарный, добрый, принципиальный"
 }

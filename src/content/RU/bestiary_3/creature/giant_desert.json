@@ -1,90 +1,90 @@
 {
-    "dexterity": "17", 
-    "ac": "24, touch 13, flat-footed 20 (+2 armor, +3 Dex, +1 dodge, +9 natural, -1 size)", 
-    "special_attacks": "rock throwing (100 ft.), scimitar training", 
-    "intelligence": "13", 
-    "melee": "mwk scimitars +16/+16/+11/+11 (1d8+8/15-20) or 2 slams +16 (1d8+8)", 
-    "cr": "9", 
-    "xp": "6,400", 
-    "speed": "50 ft.", 
-    "alignment": "LN", 
-    "size": "Large", 
-    "languages": "Common, Giant", 
-    "strength": "26", 
-    "constitution": "21", 
-    "space": "10 ft.", 
-    "treasure": "standard (2 masterwork scimitars, leather armor, other treasure)", 
-    "init": "+3", 
-    "environment": "warm desert", 
-    "source": "Bestiary 3", 
-    "charisma": "10", 
-    "immune": "fire", 
-    "fortitude": "+9", 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Dodge, Improved Critical (scimitar), Improved Two-Weapon Fighting, Mobility, Two-Weapon Fighting, Weapon Focus (scimitar)", 
-    "senses": "low-light vision; Perception +9", 
-    "description": "Loose robes conceal the sand-etched features of this lanky giant. In each hand he grips a scimitar nearly the length of a human.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "25, касание 14, врасплох 21 (+3 Лвк, +2 броня, +9 естественная, +1 уклонение)",
+  "special_attacks": "камнемёт (100 футов), тренировка со скимитарами",
+  "intelligence": "13",
+  "melee": "искуссно сделанные скимитары +16/+16/+11/+11 (1d8+8/15-20) или 2 крушащих удара +16 (1d8+8)",
+  "cr": "9",
+  "xp": "6400",
+  "speed": "50 футов",
+  "alignment": "ПН",
+  "size": "Крупный (высокий)",
+  "languages": "всеобщий, великаний",
+  "strength": "26",
+  "constitution": "21",
+  "space": "10 футов",
+  "treasure": "обычные (2 искуссно сделанных скимитара, кожаный доспех, другие сокровища)",
+  "init": "+3",
+  "environment": "тёплые пустыни",
+  "source": "Bestiary 3",
+  "charisma": "10",
+  "immune": "огонь",
+  "fortitude": "+9",
+  "type": "creature",
+  "feats": "Боевые рефлексы, Уворот, Улучшенный критический удар (скимитар), Парное оружие+, Подвижность, Парное оружие, Уверенное владение оружием (скимитар)",
+  "senses": "сумеречное зрение; Внимание +9",
+  "description": "Свободные одежды скрывают вытравленные песком черты этого долговязого великана. В каждой руке он держит по скимитару длиной почти с человека.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Giant/Desert/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Giant/Desert/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A desert giant travels at full speed across sand, rocky ground, or dust, and leaves no trail behind unless it chooses to.", 
-                    "name": "Sandwalking", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Giant/Desert/Special Abilities/Sandwalking", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "All desert giants are proficient with scimitars, and can wield them as if they were light weapons. A desert giant adds its full Strength bonus to attacks made with a scimitar wielded in its off hand, and gains a +4 bonus to CMD versus disarm and sunder attempts when fighting with a scimitar in each hand.", 
-                    "name": "Scimitar Training", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Giant/Desert/Special Abilities/Scimitar Training", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "все пустынные великаны опытны в обращении со скимитарами и могут пользоваться ими так, как если бы они были одноручным оружием. Пустынный великан добавляет полный модификатор Силы к атакам скимитаром в неведущей руке, и получает бонус +4 к ЗБМ против попыток разоружения и разрушения, держа по скимитару в каждой руке.",
+          "name": "Тренировка со скимитарами (Scimitar Training) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Giant/Desert/Special Abilities/Sandwalking",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Desert giants rove the stark and majestic sands, rarely dwelling in permanent camps. They roam from oasis to oasis, sleeping beneath the stars or in easily dismantled yurts, breaking camp as whim strikes or when food sources grow scarce.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Desert giants stand 15 feet tall on average, but have slender builds and rarely weigh more than 2,000 pounds, a fact that greatly contributes to their grace and speed. The giants favor loose robes with keffiyehs for protection from the scouring desert winds, as well as traveling leathers worn beneath the robes. They require little water, and are able to survive for as long as 2 weeks on food alone. When such goods are available, they drink water, milk, and juices in prodigious amounts, but they spurn beer, wine, and stronger spirits. The bulk of their diet comes from figs, olives, and similar bounty of the oases, supplemented by meat if required. The eldest desert giants live as long as 300 years.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Despite their nomadic ways, desert giants guard their territory fiercely, driving away all interlopers, whether intelligent or bestial.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "пустынный великан перемещается с полной скоростью по песку, каменистой земле или пыли и не оставляет следов, если только сам не захочет.",
+          "name": "Ходьба по песку (Sandwalking) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Giant/Desert/Special Abilities/Scimitar Training",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "123 (13d8+65)", 
-    "reach": "10 ft.", 
-    "wisdom": "12", 
-    "defensive_abilities": "rock catching", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "sandwalking", 
-    "ranged": "rock +12 (1d8+12)", 
-    "name": "Giant, Desert", 
-    "base_attack": "+9", 
-    "skills": "Acrobatics +16 (+24 when jumping), Intimidate +11, Perception +9, Survival +17", 
-    "reflex": "+11", 
-    "cmd": "32 (36 vs. disarm and sunder)", 
-    "cmb": "+18", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary 3/Monsters/Giant/Desert", 
-    "organization": "solitary, gang (2-4), band (5-8), raiding party (9-12 plus 1 fighter of 1st-3rd level), or tribe (10-30 plus 35% noncombatants, 1-3 clerics of 2nd-4th level, 2-4 fighters of 1st-3rd level, and 1 fighter sheik of 4th-6th level, 50% chance of 10-20 human slaves)", 
-    "creature_subtype": "giant"
+      ]
+    },
+    {
+      "body": "<p>Пустынные великаны бродят по голым и величественным пескам, редко живя в постоянных лагерях. Они бродят от оазиса к оазису, спят под звёздами или в легко разбираемых юртах, разбивают лагерь по прихоти или когда источники пищи становятся скудными.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рост пустынных великанов, в среднем, 15 футов, но у них стройное телосложение и поэтому они редко весят более 2000 фунтов, что в значительной степени способствует грации и скорости. Великаны предпочитают просторные мантии с куфиями для защиты от пронизывающих ветров пустыни, а также дорожные кожаные плащи, которые носят под мантиями. Им требуется мало воды, и они могут прожить до 2 недель только на пище. Когда такие товары доступны, они пьют воду, молоко и соки в огромных количествах, но отвергают пиво, вино и более крепкие спиртные напитки. Основную часть их рациона составляют инжир, оливки и тому подобные плоды оазисов, при необходимости дополняемые мясом. Самые старые пустынные великаны живут до 300 лет.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Несмотря на кочевой образ жизни пустынные великаны яростно охраняют свою территорию, отгоняя всех незваных гостей, будь то разумные или звероподобные.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "123 (13d8+65)",
+  "reach": "10 футов",
+  "wisdom": "12",
+  "defensive_abilities": "камнелов",
+  "creature_type": "Гуманоид",
+  "special_qualities": "ходьба по песку",
+  "ranged": "камень +12 (1d8+12)",
+  "name": "Пустынный великан",
+  "base_attack": "+9",
+  "skills": "Акробатика +16 (+24 при прыжках), Запугивание +11, Внимание +9, Выживание +17",
+  "reflex": "+11",
+  "cmd": "32 (36 против разоружения и разрушения)",
+  "cmb": "+18",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 3/Monsters/Giant/Desert",
+  "organization": "одиночка, шайка (2-4), банда (5-8), рейдовая группа (9-12 и 1 воин 1-3 уровня) или племя (10-30 и 35% не участвующих в бою, 1-3 жрецов 2-4 уровня, 2-4 воинов 1-3 уровня и 1 воин-шейх 4-6 уровня, с шансом 50% 10-20 рабов людей)",
+  "creature_subtype": "великан"
 }

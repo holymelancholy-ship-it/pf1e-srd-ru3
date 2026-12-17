@@ -1,108 +1,108 @@
 {
-    "dexterity": "19", 
-    "ac": "25, touch 14, flat-footed 21 (+4 Dex, +11 natural)", 
-    "special_attacks": "dream haunting", 
-    "intelligence": "18", 
-    "melee": "2 claws +13 (1d4+5), bite +13 (2d6+5 plus disease)", 
-    "cr": "9", 
-    "xp": "6,400", 
-    "speed": "30 ft.", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Abyssal, Celestial, Common, Infernal", 
-    "strength": "21", 
-    "constitution": "22", 
-    "immune": "charm, cold, fear, fire, sleep", 
-    "treasure": "standard", 
-    "init": "+4", 
-    "environment": "any evil-aligned plane", 
-    "source": "Bestiary", 
-    "charisma": "17", 
-    "fortitude": "+14", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "25, касание 14, врасплох 21 (+4 Лвк, +11 естественная)",
+  "special_attacks": "вторжение в сон",
+  "intelligence": "18",
+  "melee": "2 удара когтями +13 (1d4+5), укус +13 (2d6+5 и болезнь)",
+  "cr": "9",
+  "xp": "6400",
+  "speed": "30 футов",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "всеобщий, демонический, дьявольский, небесный",
+  "strength": "21",
+  "constitution": "22",
+  "immune": "обольщение, огонь, сон, ужас, холод",
+  "treasure": "обычные",
+  "init": "+4",
+  "environment": "любой злой план",
+  "source": "Bestiary",
+  "charisma": "17",
+  "fortitude": "+14",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 8):</p>\n<ul>\n    <li>Постоянные — <i>обнаружение магии</i>, <i>определение мировоззрения (добро)</i>, <i>определение мировоззрения (зло)</i>, <i>определение мировоззрения (принципиальность)</i>, <i>определение мировоззрения (хаос)</i>.</li>\n    <li>Неограниченно — <i>волшебная стрела</i>, <i>глубокий сон</i> (СЛ 16), <i>невидимость</i>, <i>ослабляющий луч</i> (СЛ 14).</li>\n    <li>Неограниченно (с оберегом) — <i>вместилище для души</i>, <i>выход в Эфир</i>.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Боевая магия, Бой верхом, Обманщик",
+  "senses": "ночное зрение 60 футов; Внимание +16",
+  "description": "Эта страшная клыкастая старуха худа, как мертвец. Она облачена в изодранные лохмотья и увешана ужасными амулетами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Night Hag/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 8th)<p class=\"stat-block-2\">Constant-<i>detect chaos, detect evil, detect good, detect law, detect magic</i></p><p class=\"stat-block-2\">At will-<i>deep slumber</i> (DC 16), <i>invisibility, magic missile, ray of enfeeblement</i> (DC 14)</p><p class=\"stat-block-2\">At will (with heartstone)-<i>etherealness</i>, <i>soul bind</i></p>"
+          "body": "Демоническая лихорадка: укус - ранение; Испытание: Стойкости со СЛ 20; Скрытый период: немедленно; Частота: 1 / день; Действие: 1d6 урона Вын (цель должна немедленно пройти еще одно испытание Стойкости, в случае провала 1 пункт урона окажется постоянной потерей); Лечение: 2 испытания подряд. СЛ испытания зависит от Выносливости ночной карги.",
+          "name": "Болезнь (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Night Hag/Special Abilities/Disease",
+          "sections": [
+            {
+              "name": "Demon Fever, Night Hag",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Night Hag/Special Abilities/Disease/Demon Fever/Night Hag",
+              "contracted": "ранение",
+              "effect": "1d6 Constitution damage (target must save a 2nd time or 1 point of the damage is drain instead)",
+              "onset": "immediate",
+              "subtype": "disease",
+              "cure": "2 consecutive saves",
+              "frequency": "1/day",
+              "save": "Fortitude DC 20, The save DC is Constitution-based.",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "ночная карга может появляться во снах хаотичных или злых существ, используя свой оберег, чтобы выйти в Эфир и зависнуть над существом и таким образом следовать за ним до утра. Спящему снятся мучительные кошмары, и по пробуждении он теряет 1 пункт Выносливости. Лишь другое эфирное существо может прекратить такие ночные вторжения, победив ночную каргу.",
+          "name": "Вторжение в сон (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Night Hag/Special Abilities/Dream Haunting",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "у каждой ночной карги есть оберег - особый драгоценный камень стоимостью не менее 1800 зм, который она носит как амулет. Магия оберега подпитывается духом карги, когда он находится при ней, - будучи взятым у владелицы (или после её смерти), оберег сохраняет свои магические свойства на протяжении 24 часов, после чего становится обычным драгоценным камнем. Оберег немедленно исцеляет любую болезнь своего носителя. Кроме того, оберег даёт бонус +2 (сопротивляемость) ко всем испытаниям (бонус учитывается в приведённом ранее блоке параметров). Карга, потерявшая свой оберег, не может использовать выход в Эфир или вместилище для души, пока не найдёт ему замену.",
+          "name": "Оберег (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Night Hag/Special Abilities/Heartstone",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Combat Casting, Deceitful, Mounted Combat", 
-    "senses": "darkvision 60 ft.; Perception +16", 
-    "description": "Grisly fetishes and the rags of once fine clothes hang off the corpse-thin frame of this horrifying, sharp-fanged crone.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Night Hag/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Bite:", 
-                    "name": "Disease", 
-                    "url": "pfsrd://Bestiary/Monsters/Night Hag/Special Abilities/Disease", 
-                    "sections": [
-                        {
-                            "name": "Demon Fever, Night Hag", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Night Hag/Special Abilities/Disease/Demon Fever/Night Hag", 
-                            "contracted": "injury", 
-                            "effect": "1d6 Constitution damage (target must save a 2nd time or 1 point of the damage is drain instead)", 
-                            "onset": "immediate", 
-                            "subtype": "disease", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/day", 
-                            "save": "Fortitude DC 20, The save DC is Constitution-based.", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A night hag can visit the dreams of chaotic or evil targets by using a special periapt known as a heartstone to become ethereal, then hovering over the creature. Once it does so, it rides on the victim's back until dawn. The sleeper suffers tormenting dreams and takes 1 point of Constitution drain upon awakening. Only another ethereal being can stop these nocturnal intrusions by confronting and defeating the night hag.", 
-                    "name": "Dream Haunting", 
-                    "url": "pfsrd://Bestiary/Monsters/Night Hag/Special Abilities/Dream Haunting", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "All night hags carry a heartstone&mdash;a special gemstone worth at least 1,800 gp that is worn as a periapt. A heartstone's magic is fueled by the hag's spirit and proximity&mdash;once separated from its owner (or upon the hag's death), a heartstone retains its magic for only 24 hours before becoming a nonmagical gem again. The heartstone instantly cures any disease contracted by the holder. In addition, a heartstone provides a +2 resistance bonus on all saving throws (this bonus is included in the statistics block above). A night hag that loses this charm can no longer use etherealness or soul bind until it finds a replacement gemstone.", 
-                    "name": "Heartstone", 
-                    "url": "pfsrd://Bestiary/Monsters/Night Hag/Special Abilities/Heartstone", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Terrifying murderesses and greedy soul brokers, night hags prey upon mortals while they're most vulnerable. Preferring to kill their prey slowly, haunting their dreams night after night, these hags trap the tormented souls of their victims within dark gems so they might be sold in the infernal markets of the outer planes. Night hags vary widely in appearance, standing between 5-1/2 and 7 feet tall, and weighing from 150 to 300 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "92 (8d10+48)", 
-    "wisdom": "16", 
-    "creature_type": "Outsider", 
-    "special_qualities": "change shape (any humanoid, alter self), heartstone", 
-    "dr": "10/cold iron and magic", 
-    "name": "Night Hag", 
-    "base_attack": "+8", 
-    "skills": "Bluff +16, Diplomacy +11, Disguise +16, Intimidate +14, Knowledge (arcana) +12, Knowledge (planes) +15, Perception +16, Ride +15, Sense Motive +16, Spellcraft +15", 
-    "reflex": "+8", 
-    "cmd": "27", 
-    "cmb": "+13", 
-    "will": "+11", 
-    "url": "pfsrd://Bestiary/Monsters/Night Hag", 
-    "sr": "24", 
-    "organization": "solitary, mounted (1 and 1 nightmare), or coven (3 hags of any type)", 
-    "creature_subtype": "evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Ночные карги - ужасные убийцы и торговки душами, нападающие на смертных во сне, когда те наиболее уязвимы. Они любят медленно убивать жертв, являясь им ночь за ночью, а затем заключают их души в тёмные камни, которые продают на адских рынках Внешних планов. Рост этих существ варьируется от 5,5 до 7 футов, а вес - от 150 до 300 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "92 (8d10+48)",
+  "wisdom": "16",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "смена формы (любой гуманоид, иной облик), оберег",
+  "dr": "10/холодное железо и магия",
+  "name": "Ночная карга",
+  "base_attack": "+8",
+  "skills": "Блеф +16, Верховая езда +15, Внимание +16, Дипломатия +11, Запугивание +14, Знание (магия) +12, Знание (планы) +15, Колдовство +15, Маскировка +16, Проницательность +16",
+  "reflex": "+8",
+  "cmd": "27",
+  "cmb": "+13",
+  "will": "+11",
+  "url": "pfsrd://Bestiary/Monsters/Night Hag",
+  "sr": "24",
+  "organization": "одиночка, наездница (1 и 1 мара) или ковен (3 любые карги)",
+  "creature_subtype": "злой, экстрапланарный"
 }

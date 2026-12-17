@@ -1,101 +1,101 @@
 {
-    "dexterity": "9", 
-    "ac": "14, touch 9, flat-footed 14 (+2 armor, -1 Dex, +3 natural)", 
-    "special_attacks": "terrifying croak", 
-    "intelligence": "8", 
-    "racial_modifiers": "+16 Acrobatics when jumping, +4 Perception, +8 Stealth in swamps", 
-    "melee": "morningstar +5 (1d8+3), tongue -1 touch (sticky tongue)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "20 ft., swim 30 ft.", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "languages": "Boggard", 
-    "strength": "15", 
-    "constitution": "14", 
-    "treasure": "NPC gear (leather armor, morningstar, other treasure)", 
-    "init": "-1", 
-    "environment": "temperate marshes", 
-    "source": "Bestiary", 
-    "charisma": "10", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "feats": "Toughness, Weapon Focus (morningstar)", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +4", 
-    "description": "Bulbous eyes glare atop this creature's decidedly toad-like head. A multitude of warts and bumps decorate its greenish skin.", 
-    "sections": [
+  "dexterity": "9",
+  "ac": "14, касание 9, врасплох 14 (-1 Лвк, +2 броня, +3 естественная)",
+  "special_attacks": "жуткое кваканье",
+  "intelligence": "8",
+  "racial_modifiers": "+16 к Акробатике при прыжках, +4 к Вниманию, +8 к Скрытности в трясинах",
+  "melee": "моргенштерн +5 (1d8+3), язык -1 (атака касанием, липкий язык)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "20 футов, плавание 30 футов",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "languages": "боггардский",
+  "strength": "15",
+  "constitution": "14",
+  "treasure": "снаряжение ПВ (кожаный доспех, моргенштерн, другие сокровища)",
+  "init": "-1",
+  "environment": "болота с умеренным климатом",
+  "source": "Bestiary",
+  "charisma": "10",
+  "fortitude": "+5",
+  "type": "creature",
+  "feats": "Живучесть, Уверенное владение оружием (моргенштерн)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +4",
+  "description": "На жабоподобной голове этого существа расположены два выпученных глаза, а его бугристая зеленоватая кожа покрыта множеством бородавок.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Boggard/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Boggard/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A boggard can hold its breath for a number of rounds equal to four times its Constitution score before it risks drowning or suffocating.", 
-                    "name": "Hold Breath", 
-                    "url": "pfsrd://Bestiary/Monsters/Boggard/Special Abilities/Hold Breath", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A creature hit by a boggard's tongue attack cannot move more than 10 feet away from the boggard and takes a &ndash;2 penalty to AC as long as the tongue is attached (this penalty does not stack if multiple tongues are attached). The tongue can be removed by making an opposed Strength check as a standard action or by dealing 2 points of slashing damage to the tongue (AC 11, damage does not deplete the boggard's actual hit points). The boggard cannot move more than 10 feet away from the target, but the boggard can release its tongue as a free action. Unlike a giant frog, a boggard cannot pull targets toward it with its tongue.", 
-                    "name": "Sticky Tongue", 
-                    "url": "pfsrd://Bestiary/Monsters/Boggard/Special Abilities/Sticky Tongue", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A boggard can move through any sort of natural difficult terrain at its normal speed while within a swamp. Magically altered terrain affects a boggard normally.", 
-                    "name": "Swamp Stride", 
-                    "url": "pfsrd://Bestiary/Monsters/Boggard/Special Abilities/Swamp Stride", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per hour, a boggard can, as a standard action, emit a loud and horrifying croak. Any non-boggard creature within 30 feet of the boggard must make a DC 13 Will save or become shaken for 1d4 rounds. Creatures that succeed at this save cannot be affected again by the same boggard's croak for 24 hours. Creatures that are already shaken become frightened for 1d4 rounds instead. The save DC is Charisma-based and includes a +2 racial bonus.", 
-                    "name": "Terrifying Croak", 
-                    "url": "pfsrd://Bestiary/Monsters/Boggard/Special Abilities/Terrifying Croak", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "боггард не снижает скорости, двигаясь по естественной пересечённой местности в трясине. Магически изменённая местность влияет на скорость боггарда как обычно.",
+          "name": "В трясине как дома (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Boggard/Special Abilities/Hold Breath",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Boggards resemble anthropomorphic frogs or toads, complete with webbed hands and feet, large eyes, and overly wide mouths. These creatures make their homes near large rivers or deep in marshes. There they make small villages composed of mud mounds on the banks. Boggards start out life as tadpoles in breeding ponds, eventually growing to a length of 3 feet before sprouting arms and legs and becoming capable of terrestrial living. Acceptance into the clan then depends on the young boggard's successful hunt to kill a sentient humanoid. Those who fail are exiled from the clan. As boggards age, they continue to grow and lose their coloration. Exceptionally old boggards bear completely white skin covering massive corpulent bodies. Some of these boggards rank among the caste of priest-kings and enjoy a life of grotesque pleasures ruling their clans.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
+          "body": "один раз в час в качестве основного действия боггард может громко и жутко квакнуть. Все существа в радиусе 30 футов, кроме боггардов, должны пройти испытание Воли со СЛ 13 или при провале оказаться потрясенными на 1d4 раунда. Уже потрясённые существа становятся напуганными на 1d4 раунда. Существо, успешно прошедшее испытание, невосприимчиво к кваканью этого боггарда на следующие 24 часа. СЛ этого испытания зависит от Харизмы боггарда и включает бонус +2 (народ).",
+          "name": "Жуткое кваканье (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Boggard/Special Abilities/Sticky Tongue",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Though often hunched over, boggards stand 5 feet tall and weigh close to 200 pounds. These creatures live for 50 years, though the harsh swamps and infighting usually cut these years short.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "количество раундов, в течение которых боггард может непрерывно задерживать дыхание, не рискуя задохнуться или захлебнуться, равно значению его Выносливости, умноженному на 4.",
+          "name": "Задержка дыхания (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Boggard/Special Abilities/Swamp Stride",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "существо, по которому боггард попадает атакой языком, не может отойти от боггарда дальше чем на 10 футов и получает штраф −2 к КБ, пока язык прилип к нему (если языков несколько, штрафы к КБ не суммируются). Язык можно отлепить, потратив основное действие на встречную проверку Силы или нанеся ему 2 режущего урона (КБ 11, сам боггард урона не получает). Боггард не может отойти от цели дальше чем на 10 футов, но может отлепить свой язык, потратив на это свободное действие. В отличие от гигантской лягушки, боггард не способен притягивать к себе противников при помощи языка.",
+          "name": "Липкий язык (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Boggard/Special Abilities/Terrifying Croak",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "22 (3d8+9)", 
-    "wisdom": "11", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "hold breath, swamp stride", 
-    "name": "Boggard", 
-    "base_attack": "+2", 
-    "skills": "Acrobatics +2 (+14 jumping), Stealth -1 (+7 in swamps), Swim +10", 
-    "reflex": "+0", 
-    "cmd": "13", 
-    "cmb": "+4", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary/Monsters/Boggard", 
-    "organization": "solitary, pair, or army (3-12)", 
-    "creature_subtype": "boggard"
+      ]
+    },
+    {
+      "body": "<p>Боггарды похожи на антропоморфных лягушек или жаб, у них такие же перепончатые ладони и ступни ног, выпученные глаза и огромные рты. Эти существа живут небольшими сообществами рядом с крупными реками и болотными топями, где строят дома из грязи. Боггарды начинают свою жизнь головастиками в нерестовом пруду, где вырастают до 3 футов, отращивают конечности и переселяются на сушу. Чтобы быть принятым в клан, молодой боггард должен выследить и убить разумного гуманоида, тех, кто с этой задачей не справился, с позором изгоняют. С возрастом боггард становится всё крупнее, а его кожа обесцвечивается. Самые старые боггарды, чьё жирное тело покрыто абсолютно белой кожей, входят в касту королей-жрецов и управляют своими кланами, не отказывая себе в извращённых удовольствиях.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Обычно сгорбленный боггард имеет рост до 5 футов и весит порядка 200 фунтов. Продолжительность жизни этих существ составляет 50 лет, но суровые условия жизни на болоте и внутренние распри изрядно её сокращают.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "22 (3d8+9)",
+  "wisdom": "11",
+  "creature_type": "Гуманоид",
+  "special_qualities": "в трясине как дома, задержка дыхания",
+  "name": "Боггард",
+  "base_attack": "+2",
+  "skills": "Акробатика +2 (+14 при прыжках), Плавание +10, Скрытность -1 (+7 в трясинах)",
+  "reflex": "+0",
+  "cmd": "13",
+  "cmb": "+4",
+  "will": "+1",
+  "url": "pfsrd://Bestiary/Monsters/Boggard",
+  "organization": "одиночка, пара или армия (3-12)",
+  "creature_subtype": "boggard"
 }

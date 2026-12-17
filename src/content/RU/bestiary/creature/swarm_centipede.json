@@ -1,77 +1,77 @@
 {
-    "dexterity": "19", 
-    "ac": "18, touch 18, flat-footed 14 (+4 Dex, +4 size)", 
-    "special_attacks": "distraction (DC 13), poison", 
-    "intelligence": "-", 
-    "racial_modifiers": "+4 Perception", 
-    "melee": "swarm (2d6 plus poison)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "30 ft., climb 30 ft.", 
-    "alignment": "N", 
-    "size": "Diminutive", 
-    "strength": "1", 
-    "constitution": "8", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+4", 
-    "environment": "temperate or warm forest or underground", 
-    "source": "Bestiary", 
-    "charisma": "2", 
-    "immune": "weapon damage", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "feats": "Weapon FinesseB", 
-    "senses": "darkvision 60 ft., tremorsense 30 ft.; Perception +4", 
-    "description": "A writhing mass of legs and poisonous pincers swarms across the ground in a deadly, undulating wave.", 
-    "sections": [
+  "dexterity": "19",
+  "ac": "14, касание 14, врасплох 10 (+4 Лвк)",
+  "special_attacks": "тошнотворность (СЛ 13), яд",
+  "intelligence": "-",
+  "racial_modifiers": "+4 к Вниманию",
+  "melee": "стая (2d6 и яд)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "30 футов, лазание 30 футов",
+  "alignment": "Н",
+  "size": "Миниатюрный",
+  "strength": "1",
+  "constitution": "8",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "+4",
+  "environment": "умеренные или тёплые леса или подземелья (пещеры)",
+  "source": "Bestiary",
+  "charisma": "2",
+  "immune": "урон от оружия",
+  "fortitude": "+5",
+  "type": "creature",
+  "feats": "Фехтование<sup>Д</sup>",
+  "senses": "виброчувствительность 30 футов, ночное зрение 60 футов; Внимание +4",
+  "description": "Бурлящая масса многоногих ядовитых насекомых движется по земле подобно приливной волне.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Swarm/Centipede/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Swarm/Centipede/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "The save DC is Constitution-based and includes a +2 racial bonus. Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary/Monsters/Swarm/Centipede/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Centipede Swarm Venom", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Swarm/Centipede/Special Abilities/Poison/Centipede Swarm Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d4 Dexterity damage", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 13, ", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
+          "body": "укус - ранение; Испытание: Стойкости со СЛ 15; Частота: 1/раунд до 6 раундов; Действие: 1d4 урона Лвк; Лечение: 1 испытание. СЛ испытания зависит от Выносливости стаи многоножек и включает бонус +2 (народ).",
+          "name": "Яд (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Swarm/Centipede/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Centipede Swarm Venom",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Swarm/Centipede/Special Abilities/Poison/Centipede Swarm Venom",
+              "contracted": "ранение",
+              "effect": "1d4 Dexterity damage",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 13, ",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "31 (9d8-9)", 
-    "reach": "0 ft.", 
-    "wisdom": "10", 
-    "defensive_abilities": "swarm traits", 
-    "creature_type": "Vermin", 
-    "name": "Swarm, Centipede", 
-    "base_attack": "+6", 
-    "skills": "Climb +12, Perception +4", 
-    "reflex": "+7", 
-    "cmd": "&mdash", 
-    "cmb": "-", 
-    "will": "+3", 
-    "url": "pfsrd://Bestiary/Monsters/Swarm/Centipede", 
-    "organization": "solitary, pair, or tangle (3-6 swarms)", 
-    "creature_subtype": "swarm"
+      ]
+    }
+  ],
+  "hp": "31 (9d8-9)",
+  "reach": "0 футов",
+  "wisdom": "10",
+  "defensive_abilities": "особенности стаи",
+  "creature_type": "Вредитель",
+  "name": "Стая многоножек",
+  "base_attack": "+6",
+  "skills": "Внимание +4, Лазание +12",
+  "reflex": "+7",
+  "cmd": "&mdash",
+  "cmb": "-",
+  "will": "+3",
+  "url": "pfsrd://Bestiary/Monsters/Swarm/Centipede",
+  "organization": "одиночка, пара или масса (3-6 стай)",
+  "creature_subtype": "рой"
 }

@@ -1,96 +1,96 @@
 {
-    "dexterity": "13", 
-    "ac": "12, touch 12, flat-footed 11 (+1 deflection, +1 Dex)", 
-    "special_attacks": "frightener, telekinesis", 
-    "intelligence": "5", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "fly 20 ft. (perfect)", 
-    "alignment": "LE", 
-    "size": "Medium", 
-    "languages": "Common", 
-    "strength": "-", 
-    "constitution": "-", 
-    "immune": "undead traits", 
-    "treasure": "incidental", 
-    "init": "+1", 
-    "environment": "any", 
-    "source": "Bestiary 2", 
-    "charisma": "12", 
-    "fortitude": "+2", 
-    "type": "creature", 
-    "feats": "Ability Focus (fear), Alertness", 
-    "senses": "darkvision 60 ft.; Perception +9", 
-    "description": "A ghostly, skeletal figure rises up amid a whirling cyclone of tools, plates, utensils, and other loose objects. ", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "12, касание 12, врасплох 11 (+1 Лвк, +1 отклонение)",
+  "special_attacks": "пугающий вид, телекинез",
+  "intelligence": "5",
+  "cr": "2",
+  "xp": "600",
+  "speed": "полёт 20 футов (безупречная маневренность)",
+  "alignment": "ПЗ",
+  "size": "Средний",
+  "languages": "всеобщий",
+  "strength": "-",
+  "constitution": "-",
+  "immune": "особенности нежити",
+  "treasure": "скудные",
+  "init": "+1",
+  "environment": "любая",
+  "source": "Bestiary 2",
+  "charisma": "12",
+  "fortitude": "+2",
+  "type": "creature",
+  "feats": "Бдительность, Усиленная способность (пугающий вид)",
+  "senses": "ночное зрение 60 футов; Внимание +9",
+  "description": "Призрачная фигура скелета поднимается среди вихря инструментов, тарелок, посуды и других незакрепленных предметов.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Poltergeist/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Poltergeist/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per minute as a standard action, a poltergeist can temporarily drop its natural invisibility, revealing itself to be a skeletal, ghost-like humanoid. All creatures within 30 feet when a poltergeist uses this ability must make a DC 14 Will save to avoid becoming frightened for 1d4 rounds. The poltergeist then resumes its invisibility at the end of its turn as a free action. A creature that successfully saves is immune to the fear effect of that poltergeist for 24 hours. If the poltergeist's natural invisibility is negated via other methods, it cannot use this ability. Likewise, those that can see invisible creatures are immune to this special attack. This is a mind-affecting fear effect. The save DC is Charisma-based.", 
-                    "name": "Frightener", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Poltergeist/Special Abilities/Frightener", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When a poltergeist is destroyed, it only remains destroyed for 2d4 days. After this time, the undead spirit reforms where it was destroyed, fully healed. The only way to permanently destroy a poltergeist is to determine the reason for its existence and set right whatever prevents it from resting in peace. The exact means varies with each spirit and may require a good deal of research, and should be created specifically for each different poltergeist or group of poltergeists by the GM.", 
-                    "name": "Rejuvenation", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Poltergeist/Special Abilities/Rejuvenation", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A poltergeist cannot travel more than 120 feet from the point at which it was created or formed.", 
-                    "name": "Site Bound", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Poltergeist/Special Abilities/Site Bound", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A poltergeist has no method of attacking apart from telekinesis. This ability functions as the spell telekinesis, with a CL equal to the poltergeist's Hit Dice (CL 3rd for most poltergeists). A typical poltergeist has a ranged attack roll of +3 when using telekinesis to hurl objects or creatures, and can use the ability on objects or creatures of up to 75 pounds. If a poltergeist attempts to hurl a creature with this ability, that creature can resist the effect with a successful DC 12 Will save. The save DC is Charisma-based.", 
-                    "name": "Telekinesis", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Poltergeist/Special Abilities/Telekinesis", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "если полтергейст уничтожить, он через 2d4 дня снова воплотится на том же месте, где его уничтожили, полностью восстановив ПЗ. Единственный способ окончательно истребить полтергейст — выяснить причину, по которой он появился, и исправить то, что не даёт ему упокоиться. Конкретные методы упокоения различаются в зависимости от духа. Ведущий должен продумать их отдельно для каждого полтергейста или группы полтергейстов.",
+          "name": "Возрождение (Rejuvenation) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Poltergeist/Special Abilities/Frightener",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>A poltergeist is an angry spirit that forms from the soul of a creature that, for whatever reason, becomes unable to leave the site of its death. Sometimes, this might be due to an unfinished task&mdash;other times, it might be due to a powerful necromantic effect. Desecrating a grave site by building a structure over the body below is the most common method of accidentally creating a poltergeist. The poltergeist experiences great trauma over its condition; this trauma twists its psyche to evil and fosters an overall hatred of the living expressed in outbursts of rage. A poltergeist is bound to a specific place, usually a building, room, or recognizable area (a section of a cemetery, a stretch of lonely road, and so on). This place typically corresponds to its place of death or the resting place of its mortal remains.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "полтергейст не может удаляться более чем на 120 футов от места, где возник или был создан.",
+          "name": "Привязка к месту (Site Bound) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Poltergeist/Special Abilities/Rejuvenation",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "один раз в минуту в качестве основного действия полтергейст может на время стать видимым. При этом он выглядит как тощий, похожий на привидение гуманоид. Когда полтергейст применяет эту способность, все существа в пределах 30 футов должны пройти испытание Воли со СЛ 14. При провале они напуганы на 1d4 раунда. В конце своего хода в качестве свободного действия полтергейст снова становится невидимым. Существо, успешно прошедшее испытание, невосприимчиво к эффектам пугающего вида данного полтергейста на следующие 24 часа. Если естественная невидимость полтергейста отменяется другим путём, он не может воспользоваться этой способностью. Те, кто способен видеть невидимое, невосприимчивы к данной атаке. Это эффект ужаса, воздействующий на разум. СЛ испытания зависит от Харизмы полтергейста.",
+          "name": "Пугающий вид (Frightener) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Poltergeist/Special Abilities/Site Bound",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "полтергейст атакует исключительно телекинезом. Эта способность действует аналогично заклинанию <i>телекинез</i> с УЗ, равным числу КЗ полтергейста (УЗ 3 для большинства полтергейстов). Обычный полтергейст швыряет предметы или существ, совершив проверку дистанционной атаки с бонусом +3. Эту способность можно применять к предметам или существам весом не более 75 фунтов. Если полтергейст пытается с помощью этой способности швырнуть существо, это существо может отменить эффект успешным испытанием Воли со СЛ 12. СЛ испытания зависит от Харизмы полтергейста.",
+          "name": "Телекинез (Telekinesis) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Poltergeist/Special Abilities/Telekinesis",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "16 (3d8+3)", 
-    "wisdom": "12", 
-    "defensive_abilities": "incorporeal, natural invisibility, rejuvenation", 
-    "creature_type": "Undead", 
-    "special_qualities": "site bound", 
-    "name": "Poltergeist", 
-    "base_attack": "+2", 
-    "skills": "Fly +9, Perception +9, Sense Motive +3", 
-    "reflex": "+2", 
-    "cmd": "14", 
-    "cmb": "+3", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 2/Monsters/Poltergeist", 
-    "organization": "solitary or haunting (2-7)", 
-    "creature_subtype": "incorporeal"
+      ]
+    },
+    {
+      "body": "<p>Полтергейст - это злой дух, который формируется из души существа, которое по какой-либо причине не может покинуть место своей смерти. Иногда это может быть из-за незавершенного задания, а иногда из-за мощного некромантического эффекта. Осквернение могилы путём строительства чего-либо над телом - наиболее распространённый метод случайного создания полтергейста. Полтергейст переживает огромную травму из-за своего состояния; эта травма искажает его психику во зло и разжигает всеобщую ненависть к живым, выражающуюся во вспышках гнева. Полтергейст привязан к определенному месту, обычно к зданию, комнате или узнаваемой области (участок кладбища, участок уединенной дороги и т.д.). Это место обычно соответствует месту его смерти или месту упокоения его останков.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "16 (3d8+3)",
+  "wisdom": "12",
+  "defensive_abilities": "бестелесность, возрождение, естественная невидимость",
+  "creature_type": "Нежить",
+  "special_qualities": "привязка к месту",
+  "name": "Полтергейст",
+  "base_attack": "+2",
+  "skills": "Внимание +9, Полёт +9, Проницательность +3",
+  "reflex": "+2",
+  "cmd": "14",
+  "cmb": "+3",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 2/Monsters/Poltergeist",
+  "organization": "одиночка или нашествие (2-7)",
+  "creature_subtype": "бесплотный"
 }

@@ -1,108 +1,108 @@
 {
-    "dexterity": "19", 
-    "ac": "25, touch 12, flat-footed 21 (+4 Dex, +13 natural, -2 size)", 
-    "special_attacks": "capsize (DC 25), digest magic, dispelling bite", 
-    "intelligence": "2", 
-    "melee": "bite +22 (4d10+15/19-20 plus grab)", 
-    "cr": "11", 
-    "xp": "12,800", 
-    "speed": "swim 40 ft.", 
-    "alignment": "N", 
-    "size": "Huge", 
-    "strength": "30", 
-    "constitution": "20", 
-    "space": "15 ft.", 
-    "treasure": "standard", 
-    "init": "+4", 
-    "environment": "warm rivers, lakes, and swamps", 
-    "source": "Bestiary 3", 
-    "charisma": "11", 
-    "fortitude": "+14", 
-    "type": "creature", 
-    "feats": "Awesome Blow, Bleeding Critical, Critical Focus, Improved Bull Rush, Improved Critical (bite), Iron Will, Power Attack", 
-    "senses": "darkvision 60 ft., low-light vision, scent; Perception +9", 
-    "description": "A long, spiny fin runs down the length of the dolphinlike body of this eel-headed predator.", 
-    "sections": [
+  "dexterity": "19",
+  "ac": "27, касание 14, врасплох 23 (+4 Лвк, +13 естественная)",
+  "special_attacks": "опрокидывание (СЛ 25), переваривание магии, рассеивающий укус",
+  "intelligence": "2",
+  "melee": "кус +22 (4d10+15/19–20 и захват)",
+  "cr": "11",
+  "xp": "12800",
+  "speed": "плавание 40 футов",
+  "alignment": "Н",
+  "size": "Огромный (длинный)",
+  "strength": "30",
+  "constitution": "20",
+  "space": "15 футов",
+  "treasure": "обычные",
+  "init": "+4",
+  "environment": "реки, озёра и болота в тёплом климате",
+  "source": "Bestiary 3",
+  "charisma": "11",
+  "fortitude": "+14",
+  "type": "creature",
+  "feats": "Критическая точность, Критическое кровотечение, Сметающий удар, Сокрушительный удар, Стальная воля, Таран&#43;, Улучшенный критический удар (укус)",
+  "senses": "ночное зрение 60 футов, нюх, сумеречное зрение; Внимание +9",
+  "description": "Вдоль всего тела этого напоминающего дельфина хищника с головой угря, тянется длинный, колючий плавник.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Lukwata/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Lukwata/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A lukwata's damage reduction is penetrated only by nonmagical weapons (temporary magical weapons, such as those created by the spell magic weapon and similar effects, count as magical weapons).", 
-                    "name": "Damage Reduction", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Lukwata/Special Abilities/Damage Reduction", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A magic item swallowed by a lukwata must make a DC 22 Fortitude save after an hour or become permanently nonmagical. Artifacts are immune to this effect. The save DC is Constitution-based.", 
-                    "name": "Digest Magic", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Lukwata/Special Abilities/Digest Magic", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When a lukwata scores a critical hit with its bite, the victim is affected as if targeted by a greater dispel magic spell. The caster level for this effect is equal to the lukwata's Hit Dice (CL 14th for most lukwatas).", 
-                    "name": "Dispelling Bite", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Lukwata/Special Abilities/Dispelling Bite", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Crystalline growths along the lukwata's digestive tract contain large deposits of magical energy. These nodes are responsible for the magical feedback that surrounds each lukwata, granting it its spell resistance, damage reduction, dispelling bite, and digest magic abilities. Dispel magic cast on a lukwata can negate these powers for 1 minute&mdash;the CL of the effect is treated as the lukwata's Hit Dice (CL 14th for most lukwatas).", 
-                    "name": "Eldritch Encrustation", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Lukwata/Special Abilities/Eldritch Encrustation", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "проглоченный лукватой волшебный предмет должен пройти испытание Стойкости со СЛ 22 через час и при провале навсегда перестанет быть волшебным. Артефакты невосприимчивы к этому эффекту. СЛ испытания основана на Выносливости.",
+          "name": "Переваривание магии (Digest Magic) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Lukwata/Special Abilities/Damage Reduction",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Lukwatas slip through dark tropical waters, preying upon all who dare enter their deep jungle rivers and pools, including beasts typically considered apex predators. While scholars say the beasts favor the dark, light doesn't deter them in their relentless pursuit of prey. Their long, flat bodies are reminiscent of those of dolphins or large fish, but lukwatas' heads are distinctively eel-like. A lukwata's unusual ability to disrupt magical effects rises from the strange crystalline growths that line its throat and stomach&mdash;crystals that allow the lukwata to gain nutrients from magical items as efficiently as from flesh and blood. These same growths give the lukwata an unusually strong resistance to all manner of magic attacks.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "когда луквата наносит критический удар своим укусом, жертва подвергается воздействию прицельной версии заклинания <i>высшее рассеивание магии</i>. УЗ для этого эффекта равен КЗ лукваты (УЗ 14 для большинства лукват).",
+          "name": "Рассеивающий укус (Dispelling Bite) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Lukwata/Special Abilities/Digest Magic",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Lukwatas hate crocodiles, their chief predatory rivals, and attack them on sight, even if the lukwata has recently fed. Most crocodilians are not large enough to pose a significant threat; however, some accounts exist of lukwatas and dire crocodiles crossing paths. These fights are renowned for inflicting great destruction, with the embattled creatures smashing to bits piers, flotillas, and even dams in their fury.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "снижение урона лукваты пробивается только неволшебным оружием (волшебное оружие, ставшее таковым лишь на какое-то время, например, под воздействием заклинания <i>волшебное оружие</i> и аналогичных эффектов, считается волшебным оружием).",
+          "name": "Снижение урона (Damage Reduction) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Lukwata/Special Abilities/Dispelling Bite",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>A lukwata is 20 feet long and weighs 4,000 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "кристаллические наросты вдоль пищеварительного тракта лукваты содержат большие залежи магической энергии. Эти узлы отвечают за магическую обратную связь, окружающую каждую луквату, наделяя её устойчивостью к магии, снижением урона, рассеивающим укусом и способностью переваривать магию. Сотворённое на луквату <i>рассеивание магии</i> может нейтрализовать эти способности на 1 минуту — УЗ эффекта считается равным КЗ лукваты (УЗ 14 для большинства лукват).",
+          "name": "Таинственные отложения (Eldritch Encrustation) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Lukwata/Special Abilities/Eldritch Encrustation",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "147 (14d10+70)", 
-    "weaknesses": "eldritch encrustation", 
-    "reach": "15 ft.", 
-    "wisdom": "15", 
-    "creature_type": "Magical Beast", 
-    "dr": "10/nonmagical weapons", 
-    "name": "Lukwata", 
-    "base_attack": "+14", 
-    "skills": "Perception +9, Stealth +0, Swim +30", 
-    "reflex": "+13", 
-    "cmd": "40", 
-    "cmb": "+26 (+30 grapple)", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 3/Monsters/Lukwata", 
-    "sr": "27", 
-    "organization": "solitary, pair, or school (3-8)", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Лукваты скользят по тёмным тропическим водам, охотясь на всех, кто осмеливается войти в их реки и водоёмы, расположенные глубоко в джунглях, включая зверей, обычно считающихся высшими хищниками. Хотя учёные говорят, что эти звери предпочитают тьму, свет не останавливает их в неустанном преследовании добычи. Их длинные, плоские тела напоминают тела дельфинов или крупных рыб, но головы лукват отличаются характерной формой угря. Необычная способность лукват разрушать магические эффекты обусловлена странными кристаллическими наростами, покрывающими их горло и желудок — кристаллами, которые позволяют лукватам получать питательные вещества из волшебных предметов так же эффективно, как и из плоти и крови. Эти же наросты обеспечивают лукватам необычайно сильную устойчивость ко всем видам магических атак.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Лукваты ненавидят крокодилов — своих главных соперников по хищнечеству, и нападают на них при первой же возможности, даже если луквата недавно питался. Большинство крокодилов недостаточно велики, чтобы представлять значительную угрозу, однако существуют свидетельства о встречах лукват и свирепых крокодилов. Эти схватки известны тем, что причиняют огромные разрушения: в ярости сражающиеся существа разбивают вдребезги пирсы, флотилии и даже плотины.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Длина лукваты составляет 20 футов, а вес — 4000 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "147 (14d10+70)",
+  "weaknesses": "таинственные отложения",
+  "reach": "15 футов",
+  "wisdom": "15",
+  "creature_type": "Волшебный зверь",
+  "dr": "5",
+  "name": "Луквата",
+  "base_attack": "+14",
+  "skills": "Внимание +9, Плавание +30, Скрытность +0",
+  "reflex": "+13",
+  "cmd": "40",
+  "cmb": "+26 (+30 при захвате)",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 3/Monsters/Lukwata",
+  "sr": "27",
+  "organization": "одиночка, пара или косяк (3-8)",
+  "creature_subtype": "подводный"
 }

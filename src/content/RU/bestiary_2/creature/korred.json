@@ -1,97 +1,97 @@
 {
-    "dexterity": "17", 
-    "ac": "17, touch 15, flat-footed 13 (+3 Dex, +1 dodge, +2 natural, +1 size)", 
-    "special_attacks": "animated hair, stunning laugh, rock throwing (100 ft.)", 
-    "intelligence": "12", 
-    "melee": "club +8 (1d4+6)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "30 ft.", 
-    "alignment": "CN", 
-    "size": "Small", 
-    "languages": "Common, Sylvan", 
-    "strength": "19", 
-    "constitution": "14", 
-    "treasure": "standard (club, rope, shears, other treasure)", 
-    "init": "+3", 
-    "environment": "temperate forests", 
-    "source": "Bestiary 2", 
-    "charisma": "13", 
-    "fortitude": "+4", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "16, касание 14, врасплох 12 (+3 Лвк, +2 естественная, +1 уклонение)",
+  "special_attacks": "оживить волосы, оглушительный смех, камнемёт (100 футов)",
+  "intelligence": "12",
+  "melee": "дубинка +8 (1d4+6)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "30 футов",
+  "alignment": "ХН",
+  "size": "Небольшой",
+  "languages": "всеобщий, сильван",
+  "strength": "19",
+  "constitution": "14",
+  "treasure": "обычные (дубинка, веревка, ножницы, другие сокровища)",
+  "init": "+2",
+  "environment": "леса с умеренным климатом",
+  "source": "Bestiary 2",
+  "charisma": "13",
+  "fortitude": "+4",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 6; Концентрация +7):</b></p>\n<ul>\n    <li>Неограниченно - оживить веревку, разбивающий звук (СЛ 13), преображение камня.</li>\n    <li>1/день - разговор с камнями.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Уворот, Подвижность, Эксперт (Внимание)",
+  "senses": "сумеречное зрение; Внимание +14",
+  "description": "У этого низкорослого гуманоида с узловатыми коленями особенно густая борода и пышная грива волос, скрывающие большую часть тела из поля зрения.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Korred/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th; concentration +7)<p class=\"stat-block-2\">At will-<i>animate rope</i>, <i>shatter</i> (DC 13), <i>stone shape</i></p><p class=\"stat-block-2\">1/day-<i>stone tell</i></p>"
+          "body": "волосы корреда постоянно извиваются и дергаются. В качестве свободного действия корред может заставить свои длинные волосы вытягиваться и мешать соседним существам - тащить за одежду и оружие, спутывать ноги и руки, щекотать и вообще причинять неприятности. Корред может выбрать, на какие соседние цели воздействуют его живые волосы. Эти цели должны делать проверки Реакции со СЛ 16 каждый раунд, чтобы не стать опутанными на 1 раунд.",
+          "name": "Оживить волосы (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Korred/Special Abilities/Animated Hair",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "эта способность работает как древесный путь, за исключением того, что для нее требуются свободные валуны, по крайней мере размером с корреда, и радиус действия всего 30 футов. Корред может использовать эту способность один раз за раунд в качестве основного действия.",
+          "name": "Каменный путь (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Korred/Special Abilities/Stone Stride",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "три раза в день в качестве основного действия корред может издать странный смех, который оглушает всех существ в пределах 30 футов на 1d2 раунда (Стойкость СЛ 14 отрицает). Это звуковой, воздействующий на разум эффект. Феи невосприимчивы к этой способности. СЛ основана на Харизме.",
+          "name": "Оглушительный смех (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Korred/Special Abilities/Stunning Laugh",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Mobility, Skill Focus (Perception)", 
-    "senses": "low-light vision; Perception +14", 
-    "description": "This knobby-kneed, stunted humanoid, has a particularly thick beard and wild mane of hair, hiding most of its body from view.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Korred/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A korred's hair is constantly writhing and twitching. As a free action, a korred can cause its long hair to reach out and interfere with adjacent creatures&mdash;tugging at clothes and weapons, tangling feet and arms, tickling, and generally making a nuisance of itself. The korred can select which adjacent targets are affected by its animated hair. These targets must make a successful DC 16 Reflex save each round to avoid becoming entangled for 1 round. The save DC is Dexterity-based.", 
-                    "name": "Animated Hair", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Korred/Special Abilities/Animated Hair", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This ability works like tree stride, except it requires loose boulders at least as large as the korred, and only has a range of 30 feet. The korred can use this ability once per round as a standard action.", 
-                    "name": "Stone Stride", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Korred/Special Abilities/Stone Stride", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Three times per day as a standard action, a korred can unleash a strange laugh that stuns all creatures within a 30-foot burst for 1d2 rounds (Fortitude DC 14 negates). This is a sonic, mind-affecting effect. Fey are immune to this ability. The save DC is Charisma-based.", 
-                    "name": "Stunning Laugh", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Korred/Special Abilities/Stunning Laugh", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Korreds are an ancient fey race who like forested areas with nice, rocky ground. They resemble small, wild-haired humanoids with wild, knotted hair. Korreds especially like to dance in ancient stone circles within forest glades, often led by satyrs with panpipes. They are a shy race and do not take kindly to outsiders discovering them, even by accident. They almost always attack non-korreds who stumble into their territory, seeking to kill them or at least drive them off.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Korred clothing normally consists of a simple leather apron, jerkin, or kilt, leaving their legs uncovered and their feet bare. Their clothes usually have a large pocket or pouch to hold their belongings. A korred's hair and beard grow quickly, sometimes an inch a day, and the korred trims its hair when the locks become too unruly, saving the trimmings in its pocket so it can weave them into ropes for its <i>animate rope</i> spell-like ability.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "33 (6d6+12)", 
-    "wisdom": "14", 
-    "creature_type": "Fey", 
-    "special_qualities": "stone stride", 
-    "dr": "5/cold iron", 
-    "ranged": "rock +8 (1d6+4)", 
-    "name": "Korred", 
-    "base_attack": "+3", 
-    "skills": "Acrobatics +12, Bluff +10, Craft (rope) +10, Craft (sculpture) +10, Perception +14, Perform (dance) +10, Stealth +16", 
-    "reflex": "+8", 
-    "cmd": "20", 
-    "cmb": "+6", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 2/Monsters/Korred", 
-    "sr": "15", 
-    "organization": "solitary, pair, or gang (3-6)"
+      ]
+    },
+    {
+      "body": "<p>Корреды - древний народ фей, которая любит лесные районы с хорошим, каменистым грунтом. Они напоминают маленьких гуманоидов с дикими прическами, и запутанными волосами. Корредам особенно нравится танцевать в древних каменных кругах на лесных полянах, часто во главе с сатирами со свирелью. Они - застенчивый народ и не любят, когда посторонние обнаруживают их, даже случайно. Они почти всегда нападают на некорредов, которые натыкаются на их территорию, пытаясь убить их или, по крайней мере, прогнать их.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Одежда корредов обычно состоит из простого кожаного фартука, или трикотажного килта, оставляя их ноги открытыми, а стопы босыми. Их одежда обычно имеет большой карман или мешочек для вещей. Волосы и борода у корредов растут быстро, иногда по дюйму в день, и корреды срезают их, когда они становятся слишком непослушным, сохраняя обрезки в своем кармане, чтобы потом сплести их в веревку для псевдозаклинания оживить веревку.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "33 (6d6+12)",
+  "wisdom": "14",
+  "creature_type": "Фея",
+  "special_qualities": "каменный путь",
+  "dr": "5/холодное железо",
+  "ranged": "камень +8 (1d6+4)",
+  "name": "Корред",
+  "base_attack": "+3",
+  "skills": "Акробатика +12, Блеф +10, Ремесло (веревочник) +10, Ремесло (скульптор) +10, Внимание +14, Исполнение (танец) +10, Скрытность +16",
+  "reflex": "+8",
+  "cmd": "20",
+  "cmb": "+6",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 2/Monsters/Korred",
+  "sr": "15",
+  "organization": "одиночка, пара или несколько (3-6)"
 }

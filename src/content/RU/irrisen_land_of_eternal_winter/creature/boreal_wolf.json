@@ -1,0 +1,87 @@
+{
+  "name": "Волк, арктический",
+  "engName": "Boreal wolf",
+  "type": "creature",
+  "source": "Irrisen - Land of Eternal Winter",
+  "url": "https://pathfinder.family/bestiary/beast/borealWolf",
+  "cr": "2",
+  "xp": "600",
+  "alignment": "",
+  "size": "Средний",
+  "creature_type": "Волшебный зверь",
+  "creature_subtype": "",
+  "super_race": "Нейтральный средний волшебный зверь (холод).",
+  "init": "+2",
+  "senses": "сумеречное зрение, нюх; Внимание +8",
+  "aura": "",
+  "ac": "14, касание 12, врасплох 12 (+2 Лвк, +2 естественная)",
+  "hp": "15 (2d8+6)",
+  "fortitude": "+6",
+  "reflex": "+5",
+  "will": "+1",
+  "defensive_abilities": "",
+  "dr": "",
+  "immune": "холод",
+  "resist": "",
+  "sr": "",
+  "weaknesses": "уязвим к огню",
+  "speed": "50 футо",
+  "melee": "укус +3 (1d6+3 плюс 1d6 холодом и сбивание с ног",
+  "ranged": "",
+  "space": "",
+  "reach": "",
+  "special_attacks": "",
+  "spells": [],
+  "base_attack": "+1",
+  "cmb": "+3",
+  "cmd": "13 (17 при сбивании с ног)",
+  "strength": "15",
+  "dexterity": "15",
+  "constitution": "17",
+  "intelligence": "2",
+  "wisdom": "12",
+  "charisma": "6",
+  "feats": "Эксперт (Внимание",
+  "skills": "Внимание +8, Скрытность +6 (+10 в снегу), Выживание +1 (+5 в снегу или при выслеживании с помощью нюха)",
+  "racial_modifiers": "+4 к Вниманию, +4 к Скрытности (в снегу), +4 к Выживанию (в снегу или при выслеживании с помощью нюха",
+  "languages": "",
+  "special_qualities": "бесследная ходьба",
+  "gear": "",
+  "combat_gear": "",
+  "other_gear": "",
+  "environment": "холодные леса",
+  "organization": "одиночка, пара или стая (3-12)",
+  "treasure": "нет",
+  "description": "Этот могучий волк с белым мехом наблюдает за своей добычей своими пронзительными светло-голубыми глазами, проводя своим языком по острым белоснежным зубам.",
+  "body": "",
+  "sections": [
+    {
+      "type": "section",
+      "name": "Особые способности",
+      "sections": [
+        {
+          "type": "ability",
+          "name": "Бесследная ходьба (Экс)",
+          "body": "арктическое существо не оставляет следов на снегу и его нельзя выследить. Он может решить оставлять следы, если захочет."
+        }
+      ]
+    }
+  ],
+  "translator": "Drauglin, Джеймс Мэдрокс",
+  "api_extra": {
+    "isUnique": false,
+    "names": "Волк, арктический",
+    "climate": {
+      "name": "Холодный",
+      "alias": "cold"
+    },
+    "terrain": {
+      "name": "Лес/джунгли",
+      "alias": "forestJungle"
+    },
+    "parent": {
+      "name": "Арктическое существо",
+      "alias": "boreal"
+    }
+  }
+}

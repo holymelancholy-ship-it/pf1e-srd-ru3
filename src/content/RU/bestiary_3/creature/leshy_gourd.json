@@ -1,103 +1,103 @@
 {
-    "dexterity": "15", 
-    "ac": "13, touch 13, flat-footed 11 (+2 Dex, +1 size)", 
-    "special_attacks": "sneak attack +1d6", 
-    "intelligence": "6", 
-    "racial_modifiers": "+4 Stealth and Survival in plains and undergrowth", 
-    "melee": "slam -1 (1d3-2 plus ensnare)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "20 ft.", 
-    "alignment": "N", 
-    "size": "Small", 
-    "languages": "Druidic, Sylvan; plantspeech (gourds)", 
-    "strength": "6", 
-    "constitution": "14", 
-    "immune": "electricity, sonic, plant traits", 
-    "treasure": "standard", 
-    "init": "+2", 
-    "environment": "any hills or plains", 
-    "source": "Bestiary 3", 
-    "charisma": "15", 
-    "fortitude": "+4", 
-    "spells": [
+  "dexterity": "15",
+  "ac": "12, касание 12, врасплох 10 (+2 Лвк)",
+  "special_attacks": "атака исподтишка +1d6",
+  "intelligence": "6",
+  "racial_modifiers": "+4 к Скрытности",
+  "melee": "крушащий удар -1 (1d3-2 и стреноживание)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "20 футов",
+  "alignment": "Н",
+  "size": "Небольшой",
+  "languages": "друидический, сильван; растительная речь (тыквы)",
+  "strength": "6",
+  "constitution": "14",
+  "immune": "электричество, звук, особенности растений",
+  "treasure": "обычные",
+  "init": "+2",
+  "environment": "любые холмы и равнины",
+  "source": "Bestiary 3",
+  "charisma": "15",
+  "fortitude": "+4",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 2; концентрация +4):</b></p>\n<ul>\n    <li>Постоянно - бесследный шаг.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Живучесть",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +4",
+  "description": "Этот маленький растительный человек ходит на ногах, похожих на спутанные лианы, а вместо головы у него тыква с вырезанными глазами и ртом.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Leshy/Gourd/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 2nd; concentration +4)<p class=\"stat-block-2\">Constant-<i>pass without trace</i></p>"
+          "body": "тыквенный леший может метать семена в качестве дистанционной атаки. Если он попадает, эта атака наносит 1 урон (этот урон не зависит от Силы) и может стреножить цель. У этой атаки шаг дистанции 10 футов.",
+          "name": "Семена (Seed) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Leshy/Gourd/Special Abilities/Ensnare",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "семена и крушащий удар тыквенного лешего опутывают цель лианами на 2d4 раунда, если цель провалит испытание Реакции со СЛ 12. Цель может попытаться разорвать опутывающие лианы до истечения времени действия пройдя проверку Силы со СЛ 12 в качестве действия полного хода. СЛ испытания и разрывания основаны на Выносливости.",
+          "name": "Стреноживание (Ensnare) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Leshy/Gourd/Special Abilities/Keepsake",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "тыквенные лешие могут вытащить за хвостик макушку и хранить внутри один предмет крошечного размера, такой как кинжал или зелье. Предмет в голове лешего находится под необнаружимостью. Кроме того, через 24 часа предмет внутри очищается и полируется, а в случае повреждения восстанавливается, как будто заклинанием починка. У обоих эффектов заклинаний уровень заклинателя равен удвоенному количеству КЗ лешего (УЗ 2 для большинства тыквенных леших).",
+          "name": "Сувенир (Keepsake) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Leshy/Gourd/Special Abilities/Seed",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Toughness", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +4", 
-    "description": "This little plant man walks on legs like tangled vines and has a pumpkin carved with eyes and a mouth for a head.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Leshy/Gourd/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "The seeds and slam attack of a gourd leshy entangle the target in vines for 2d4 rounds unless the target makes a DC 12 Reflex save. The target can attempt to burst these entangling vines before the duration expires with a DC 12 Strength check as a full-round action. The save and burst DCs are Constitution-based.", 
-                    "name": "Ensnare", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Leshy/Gourd/Special Abilities/Ensnare", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Gourd leshys can pop off the top of their heads and store a single Fine-sized object such as a dagger or potion inside. While within the leshy's head, the item is warded by nondetection. In addition, after 24 hours, the item within is cleaned and polished, and, if damaged, repaired as if by a mending spell. Both spell effects have a caster level equal to twice the leshy's Hit Dice (CL 2nd for most gourd leshys).", 
-                    "name": "Keepsake", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Leshy/Gourd/Special Abilities/Keepsake", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A gourd leshy can hurl its seeds as a ranged attack. If it hits, this attack deals 1 point of damage (this damage is not modified by Strength) and affects the target with the gourd leshy's ensnare ability. This attack has a 10-foot range increment.", 
-                    "name": "Seed", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Leshy/Gourd/Special Abilities/Seed", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>With tangles of leafy vines for limbs and a carved gourd for a head, gourd leshys present a rather comical appearance. Intimately connected with the harvest season, gourd leshys see to the health and sustainable harvest of crops, especially vegetables and grains.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Superstition and love of rituals run deep in gourd leshys. They do their best to exactly reproduce what worked before with every trivial activity, and change seemingly random details when attempting tasks they previously failed. Gourd leshys collect random odds and ends as good luck charms, ranging from polished stones to bird feathers to tarnished coins. Credulous to a fault, gourd leshys believe nearly anything they hear from those they trust. However, their admittedly hollow heads still hold memories, and a gourd leshy betrayed rarely forgets.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>As gourd leshys aren't particularly strong, they often fight dirty. One favorite trick is to wait for an enemy to come within striking distance while in gourd form so that they can assume their true form and make a sneak attack in the same round. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "9 (1d8+5)", 
-    "wisdom": "11", 
-    "creature_type": "Plant", 
-    "special_qualities": "change shape (Small gourd; tree shape), keepsake, verdant burst", 
-    "ranged": "seed +3 (1 plus ensnare)", 
-    "name": "Leshy, Gourd", 
-    "base_attack": "+0", 
-    "skills": "Perception +4, Stealth +6 (+10 in plains and undergrowth), Survival +0 (+4 in plains and undergrowth)", 
-    "reflex": "+2", 
-    "cmd": "9", 
-    "cmb": "-3", 
-    "will": "+0", 
-    "url": "pfsrd://Bestiary 3/Monsters/Leshy/Gourd", 
-    "organization": "solitary or patch (2-16)", 
-    "creature_subtype": "leshy, shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Тыквенные лешие с переплетениями лиственных лиан вместо конечностей и резной тыквой вместо головы выглядят довольно комично. Тесно связанные с сезоном сбора урожая, тыквенные лешие заботятся о здоровье и устойчивой плодовитости сельскохозяйственных культур, особенно овощей и зерновых.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Суеверие и любовь к обрядам глубоко укоренены в тыквенных леших. Они делают всё возможное, чтобы точно воспроизвести то, что работало раньше, с каждым тривиальным действием, и меняют, казалось бы, случайные детали при выполнении задач, которые ранее не смогли выполнить. Тыквенные лешие собирают всякую всячину в качестве талисманов на удачу, начиная от полированных камней и птичьих перьев и заканчивая потускневшими монетами. Легковерные донельзя, тыквенные лешие верят почти всему, что слышат от тех, кому доверяют. Однако в их заведомо пустых головах всё ещё сохраняются воспоминания, а преданный тыквенный леший редко забывает обиду.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Поскольку тыквенные лешие не особо сильны, они часто дерутся грязно. Один из любимых трюков - ждать, пока враг подойдёт на расстояние удара, находясь в форме тыквы, чтобы принять истинную форму и совершить атаку исподтишка в том же раунде.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "9 (1d8+5)",
+  "wisdom": "11",
+  "creature_type": "Растение",
+  "special_qualities": "смена формы (небольшая тыква; облик дерева), сувенир, зелёный взрыв",
+  "ranged": "семена +3 (1 и стреноживание)",
+  "name": "Тыквенный леший",
+  "base_attack": "+0",
+  "skills": "Внимание +4, Скрытность +6 (+10 на равнинах и в подземельях), Выживание +0 (+4 на равнинах и в подземельях)",
+  "reflex": "+2",
+  "cmd": "9",
+  "cmb": "-3",
+  "will": "+0",
+  "url": "pfsrd://Bestiary 3/Monsters/Leshy/Gourd",
+  "organization": "одиночка или небольшой участок земли (2-16)",
+  "creature_subtype": "leshy, перевёртыш"
 }

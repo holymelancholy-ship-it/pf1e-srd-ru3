@@ -1,90 +1,90 @@
 {
-    "dexterity": "22", 
-    "ac": "24, touch 17, flat-footed 17 (+6 Dex, +1 dodge, +7 natural)", 
-    "special_attacks": "devour soul, dread howl, infused arrows", 
-    "intelligence": "11", 
-    "melee": "2 claws +14 (1d6+3)", 
-    "cr": "9", 
-    "xp": "6,400", 
-    "speed": "30 ft., fly 60 ft. (good)", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Common", 
-    "strength": "17", 
-    "constitution": "-", 
-    "immune": "undead traits", 
-    "treasure": "standard (+1 composite longbow [+3 Str], other treasure)", 
-    "init": "+10", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "15", 
-    "fortitude": "+7", 
-    "type": "creature", 
-    "feats": "Dodge, Improved Critical (composite longbow), Improved Initiative, Mobility, Point-Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (composite longbow)", 
-    "senses": "darkvision 60 ft.; Perception +18", 
-    "description": "This howling corpse swoops through the air with hideously elongated legs and a bow made of bone.", 
-    "sections": [
+  "dexterity": "22",
+  "ac": "24, касание 17, врасплох 17 (+6 Лвк, +7 естественная, +1 уклонение)",
+  "special_attacks": "негативные стрелы, поглощение души, ужасный вой",
+  "intelligence": "11",
+  "melee": "2 удара когтями +14 (1d6+3)",
+  "cr": "9",
+  "xp": "6400",
+  "speed": "30 футов, полёт 60 футов (хорошая маневренность)",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "всеобщий",
+  "strength": "17",
+  "constitution": "-",
+  "immune": "особенности нежити",
+  "treasure": "обычные (+1 композитный длинный лук (рейтинг силы +3) и другие сокровища)",
+  "init": "+10",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "15",
+  "fortitude": "+7",
+  "type": "creature",
+  "feats": "Быстрый выстрел, Подвижность, Прицельная стрельба, Стрельба вблизи, Уверенное владение оружием (композитный длинный лук), Уворот, Улучшенная инициатива, Улучшенный критический удар (композитный длинный лук)",
+  "senses": "ночное зрение 60 футов; Внимание +18",
+  "description": "Этот воющий труп парит в воздухе с ужасно вытянутыми ногами и костяным луком.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Baykok/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Baykok/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A baykok can take a standard action to devour the soul of an adjacent dead or dying creature. A dying creature can resist this attack with a DC 19 Fortitude save. If it fails, the target is instantly slain. If the creature is already dead, it does not make a saving throw, although the body cannot be more than 1 hour dead. A creature subjected to this attack cannot be brought back to life via raise dead (resurrection and more powerful effects work normally). When a baykok devours a soul in this way, it heals 5d6+10 points of damage and becomes hasted for 4 rounds (as if affected by haste). This is a death effect. The save DC is Charisma-based.", 
-                    "name": "Devour Soul", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Baykok/Special Abilities/Devour Soul", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per day, a baykok can unleash a blood-curdling howl. Any living creature within a 30-foot-radius burst becomes paralyzed with fear for 1 round unless it resists with a DC 19 Will save. Any creature that makes this saving throw is instead shaken for 1 round. This is a fear effect. The DC is Charisma-based.", 
-                    "name": "Dread Howl", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Baykok/Special Abilities/Dread Howl", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A baykok creates arrows of bone as it fires its bow&mdash;it need not carry arrows as ammunition. These bone arrows do normal damage for arrows fired from the bow, but gain a +1 enhancement bonus on attack and damage rolls. In addition, each arrow deals an additional 1d6 points of negative energy on a hit. Further, the first creature struck in a round by a baykok's arrow must make a DC 19 Fortitude save to avoid being paralyzed for 1d3 rounds. A baykok can fire normal arrows from its bow if it wishes&mdash;such arrows, however, do not gain the special negative energy damage or paralysis effects. The DC is Charisma-based.", 
-                    "name": "Infused Arrows", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Baykok/Special Abilities/Infused Arrows", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "байкок создаёт костяные стрелы прямо во время стрельбы из лука - колчан с боеприпасами ему ни к чему. Костяные стрелы наносят обычный для лука урон, но получают бонус усиления +1 к проверкам атаки и урона. Кроме того, при попадании каждая стрела дополнительно наносит 1d6 урона негативной энергией. Первое за раунд существо, поражённое такой стрелой, должно пройти испытание Стойкости со СЛ 19. При провале оно парализовано на 1d3 раунда. При желании байкок может стрелять и обычными стрелами, но при этом не получает описанных преимуществ. СЛ испытания зависит от Харизмы байкока.",
+          "name": "Негативные стрелы (Infused Arrows) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Baykok/Special Abilities/Devour Soul",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>When hunters become utterly obsessed with the chase and indulge excessively in the savagery of the kill, their souls become progressively tainted. When such remorseless hunters perish before they can capture and kill their quarry, they sometimes rise from death as baykoks&mdash;flying undead horrors that kill purely for the ecstasy that only murder can bring them. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "в качестве основного действия байкок может поглотить душу мёртвого или умирающего существа, находящегося на соседней клетке. Умирающее существо может избежать этой атаки, пройдя испытание Стойкости со СЛ 19. При провале существо немедленно погибает. Мёртвое существо не может проходить испытание, но с момента его смерти должно пройти не более 1 часа. Жертву этой способности нельзя воскресить возвращением к жизни (хотя воскрешение и более мощные эффекты действуют как обычно). Поглотив душу, байкок восстанавливает 5d6+10 ПЗ и на 4 раунда получает ускорение (аналогично одноимённому заклинанию). Это смертельный эффект. СЛ испытания зависит от Харизмы байкока.",
+          "name": "Поглощение души (Devour Soul) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Baykok/Special Abilities/Dread Howl",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Unlike many undead who feed on and hate all living things, a baykok seeks always to prove its mastery of the hunt. Though thoroughly wicked, baykoks often ignore all but the most powerful-looking foe in a group, only picking off lesser creatures if they dare to get between the baykok and its true prey. When it finally lays low its quarry, the baykok swoops down on the victim to devour the creature's soul in an attempt to make sure the creature never returns to seek revenge.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "один раз в день байкок может издать леденящий душу вой. Все живые существа в области взрыва радиусом 30 футов должны пройти испытание Воли со СЛ 19 и при провале парализованы от ужаса на 1 раунд. В случае успеха существо вместо этого потрясено на 1 раунд. Это эффект ужаса. СЛ испытания зависит от Харизмы байкока.",
+          "name": "Ужасный вой (Dread Howl) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Baykok/Special Abilities/Infused Arrows",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "97 (15d8+30)", 
-    "wisdom": "10", 
-    "creature_type": "Undead", 
-    "ranged": "+1 composite longbow +19/+14/+9 (1d8+4/19-20/&times;3 plus 1d6 negative energy and paralysis)", 
-    "name": "Baykok", 
-    "base_attack": "+11", 
-    "skills": "Fly +28, Intimidate +20, Perception +18, Stealth +24", 
-    "reflex": "+11", 
-    "cmd": "31", 
-    "cmb": "+14", 
-    "will": "+9", 
-    "url": "pfsrd://Bestiary 3/Monsters/Baykok", 
-    "organization": "solitary, gang (2-5), or flight (6-12)"
+      ]
+    },
+    {
+      "body": "<p>Когда охотники становятся полностью одержимы погоней и чрезмерно предаются жестокости убийства, их души становятся все более испорченными. Когда такие безжалостные охотники гибнут, не успев поймать и убить свою добычу, они иногда восстают из мертвых в виде байкоков - летающей ужасной нежити, которая убивает исключительно ради экстаза, который может принести им только убийство.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>В отличие от многих видов нежити, которые питаются и ненавидят все живое, байкок всегда стремится доказать свое мастерство в охоте. Несмотря на то, что байкоки совершенно злые, они часто игнорируют всех, кроме самых сильных противников в группе, убивая меньших существ только в том случае, если они осмеливаются встать между байкоком и его истинной добычей. Когда он, наконец, убивает свою добычу, байкок набрасывается на жертву, чтобы поглотить душу существа, пытаясь убедиться, что существо никогда не вернется, чтобы отомстить.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "97 (15d8+30)",
+  "wisdom": "10",
+  "creature_type": "Нежить",
+  "ranged": "+1 композитный длинный лук +19/+14/+9 (1d8+4/19-20/x3 и 1d6 урона негативной энергией и паралич)",
+  "name": "Байкок",
+  "base_attack": "+11",
+  "skills": "Внимание +18, Запугивание +20, Полёт +28, Скрытность +24",
+  "reflex": "+11",
+  "cmd": "31",
+  "cmb": "+14",
+  "will": "+9",
+  "url": "pfsrd://Bestiary 3/Monsters/Baykok",
+  "organization": "одиночка, банда (2-5) или стая (6-12)"
 }

@@ -1,84 +1,84 @@
 {
-    "dexterity": "13", 
-    "ac": "21, touch 9, flat-footed 20 (+1 Dex, +12 natural, -2 size)", 
-    "special_attacks": "swallow whole (2d8+12 bludgeoning damage, AC 16, 8 hp)", 
-    "intelligence": "2", 
-    "racial_modifiers": "+4 Stealth (+8 in rocks or undergrowth)", 
-    "melee": "bite +14 (2d8+12 plus grab and poison)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "30 ft., swim 30 ft.", 
-    "alignment": "N", 
-    "size": "Huge", 
-    "strength": "27", 
-    "constitution": "19", 
-    "space": "15 ft.", 
-    "treasure": "none", 
-    "init": "+1", 
-    "environment": "warm forests or plains", 
-    "source": "Bestiary 3", 
-    "charisma": "6", 
-    "fortitude": "+11", 
-    "type": "creature", 
-    "feats": "Iron Will, Lunge, Skill Focus (Perception), Skill Focus (Stealth), Weapon Focus (bite)", 
-    "senses": "low-light vision, scent; Perception +10", 
-    "description": "This gigantic lizard has short but powerful limbs, a muscular tail, and a spiny crest that runs the length of its body.", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "23, касание 11, врасплох 22 (+1 Лвк, +12 естественная)",
+  "special_attacks": "проглатывание (2d8+12 дробящего урона, КБ 16, 8 ПЗ)",
+  "intelligence": "2",
+  "racial_modifiers": "+4 к Скрытности (+8 в скалах или подлеске)",
+  "melee": "укус +14 (2d8+12 и захват и яд)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "30 футов, плавание 30 футов",
+  "alignment": "Н",
+  "size": "Огромный (длинный)",
+  "strength": "27",
+  "constitution": "19",
+  "space": "15 футов",
+  "treasure": "нет",
+  "init": "+1",
+  "environment": "тёплые леса или равнины",
+  "source": "Bestiary 3",
+  "charisma": "6",
+  "fortitude": "+11",
+  "type": "creature",
+  "feats": "Стальная воля, Выпад, Эксперт (Внимание), Эксперт (Скрытность), Уверенное владение оружием (укус)",
+  "senses": "сумеречное зрение, нюх; Внимание +10",
+  "description": "У этой гигантской ящерицы короткие, но мощные конечности, мускулистый хвост и колючий гребень, идущий по всей длине тела.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Megafauna/Megalania/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Megafauna/Megalania/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Megafauna/Megalania/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Megalania Venom", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Megafauna/Megalania/Special Abilities/Poison/Megalania Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d4 Dexterity damage", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 19", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The immense megalania is often mistaken for a dragon or dinosaur. Certainly the lizard's aggressive attitude and deep, rumbling roars only encourage such misidentifications. Large enough to catch and eat rhinos and elephants, a megalania prefers hunting much smaller prey that it can gulp down in one greedy swallow. Humanoids are among its favorite meals. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A megalania is 20 feet long and weighs 2,000 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "Укус; Испытание: Стойкости со СЛ 19; Частота: 1/раунд до 6 раундов; Действие: 1d4 урона Лвк; Лечение: 2 испытания подряд.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Megafauna/Megalania/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Megalania Venom",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Megafauna/Megalania/Special Abilities/Poison/Megalania Venom",
+              "contracted": "ранение",
+              "effect": "1d4 Dexterity damage",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 19",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "85 (10d8+40)", 
-    "reach": "10 ft.", 
-    "wisdom": "14", 
-    "creature_type": "Animal", 
-    "name": "Megafauna, Megalania", 
-    "base_attack": "+7", 
-    "skills": "Climb +12, Perception +10, Stealth +10 (+14 in rocks or undergrowth), Swim +16", 
-    "reflex": "+8", 
-    "cmd": "28 (32 vs. trip)", 
-    "cmb": "+17", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 3/Monsters/Megafauna/Megalania", 
-    "organization": "solitary, pair, or pack (3-12)"
+      ]
+    },
+    {
+      "body": "<p>Необъятную мегаланию часто принимают за дракона или динозавра. Конечно, агрессивное поведение ящерицы и её глубокий рокочущий рык только поощряют такую ​​ошибочную идентификацию. Достаточно большие, чтобы ловить и есть носорогов и слонов, мегалания предпочитает охотиться на гораздо более мелкую добычу, которую может проглотить одним жадным глотком. Гуманоиды - одно из любимых блюд.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Мегалания в длину 20 футов и весит 2000 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "85 (10d8+40)",
+  "reach": "10 футов",
+  "wisdom": "14",
+  "creature_type": "Животное",
+  "name": "Мегалания",
+  "base_attack": "+7",
+  "skills": "Лазание +12, Внимание +10, Скрытность +10 (+14 в скалах или подлеске), Плавание +16",
+  "reflex": "+8",
+  "cmd": "28 (32 против сбивания с ног)",
+  "cmb": "+17",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 3/Monsters/Megafauna/Megalania",
+  "organization": "одиночка, пара или стая (3-12)"
 }

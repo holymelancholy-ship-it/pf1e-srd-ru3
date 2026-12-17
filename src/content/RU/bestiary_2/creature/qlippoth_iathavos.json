@@ -1,142 +1,142 @@
 {
-    "dexterity": "8", 
-    "ac": "37, touch 7, flat-footed 37 (+4 deflection, -1 Dex, +2 insight, +30 natural, -8 size)", 
-    "special_attacks": "abyssal transformation, entropic beams, horrific appearance (DC 30)", 
-    "intelligence": "29", 
-    "resist": "acid 30, electricity 10, fire 10", 
-    "melee": "2 claws +31 (4d6+15/19-20 plus grab), 4 wings +26 (2d8+7)", 
-    "cr": "20", 
-    "xp": "307,200", 
-    "speed": "20 ft., fly 50 ft. (perfect)", 
-    "alignment": "CE", 
-    "size": "Colossal", 
-    "languages": "Abyssal; telepathy 300 ft.", 
-    "strength": "40", 
-    "constitution": "31", 
-    "space": "30 ft.", 
-    "treasure": "double", 
-    "init": "-1", 
-    "environment": "any (Abyss)", 
-    "source": "Bestiary 2", 
-    "charisma": "27", 
-    "immune": "cold, poison, mind-affecting effects", 
-    "fortitude": "+28", 
-    "spells": [
+  "dexterity": "8",
+  "ac": "45, касание 15, врасплох 45 (-1 Лвк, +30 естественная, +4 отклонение, +2 проницательность)",
+  "special_attacks": "преобразование Бездны, энтропические лучи, жуткий облик (СЛ 30)",
+  "intelligence": "29",
+  "resist": "кислота 30, электричество 10, огонь 10",
+  "melee": "2 удара когтями +31 (4d6+15/19-20 и захват), 4 крыла +26 (2d8+7)",
+  "cr": "20",
+  "xp": "307200",
+  "speed": "20 футов, полет 50 футов (безупречная маневренность)",
+  "alignment": "ХЗ",
+  "size": "Колоссальный (высокий)",
+  "languages": "демонический; телепатия 300 футов",
+  "strength": "40",
+  "constitution": "31",
+  "space": "30 футов",
+  "treasure": "удвоенные",
+  "init": "-1",
+  "environment": "любая (Бездна)",
+  "source": "Bestiary 2",
+  "charisma": "27",
+  "immune": "холод, яд, воздействующие на разум эффекты",
+  "fortitude": "+28",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 20; концентрация +28):</b></p>\n<ul>\n    <li>Постоянно - покров хаоса (СЛ 26), видение будущего, свобода движений, истинное зрение.</li>\n    <li>Неограниченно - дверь в пространстве, рассеивание принципиальности, высшее рассеивание магии, волшебная стрела, планарный переход (СЛ 25), путешествие с ветром, слово возвращения.</li>\n    <li>3/день - черные щупальца, пространственная преграда, жуткое иссушение (СЛ 26), безумие (СЛ 25), слово хаоса (СЛ 25).</li>\n    <li>1/день - быстрое излечение, заключение (СЛ 27).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Сметающий удар, Критическая точность, Жестокий удар++, Таран+, Улучшенный критический удар (удар когтями), Жестокий удар+, Молниеносная реакция, Сокрушительный удар, Быстрое псевдозаклинание (излечение), Преодолевающая магия, Критическое ошеломление, Жестокий удар",
+  "senses": "круговой обзор, ночное зрение 60 футов, сумеречное зрение; Внимание +37",
+  "description": "У этого огромного существа четыре крыла, как у летучей мыши, и сферическое тело. Красные глаза смотрят со всех сторон, а внизу болтаются две огромные клешни.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 20th; concentration +28)<p class=\"stat-block-2\">Constant-<i>cloak of chaos</i> (DC 26), <i>foresight</i>, <i>freedom of movement</i>, <i>true seeing</i></p><p class=\"stat-block-2\">At will-<i>dimension door</i>, <i>dispel law</i>, <i>greater dispel magic</i>, <i>magic missile</i>, <i>plane shift</i> (DC 25), <i>wind walk</i>, <i>word of recall</i></p><p class=\"stat-block-2\">3/day-<i>black tentacles</i>, <i>dimensional lock</i>, <i>horrid wilting</i> (DC 26), <i>insanity</i> (DC 25), <i>word of chaos</i> (DC 25)</p><p class=\"stat-block-2\">1/day-quickened <i>heal</i>, <i>imprisonment</i> (DC 27)</p>"
+          "body": "существа, подпавшие под действие жуткого облика ятавоса, подвергаются эффекту слабоумия и навсегда слепнут.",
+          "name": "Жуткий облик (Horrific Appearance) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos/Special Abilities/Abyssal Transformation",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "до тех пор, пока у ятавос есть какой-либо урон ПЗ, толстые и волокнистые верёвки чёрного ихора вытекают из трещин и складок его щетинистой шкуры. Этот ихор выдавливается из тела существа в виде извивающегося ореола нитей со скоростью 5 футов в раунд, на максимальное расстояние, равное его досягаемости (30 футов). В начале хода ятавоса все существа в пределах досягаемости этих нитей ихора должны пройти испытание Реакции со СЛ 32 или будут опутаны. В начале хода ятавоса все существа, опутанные ихором, получают 4d6 урона кислотой. Если клипот заканчивает свой ход без урона ПЗ, ихор растворяется в безвредном тумане, освобождая всех опутанных существ. СЛ испытания основана на Выносливости.",
+          "name": "Ихор (Ichor) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos/Special Abilities/Entropic Beams",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "если ятавос удерживает существо крупного или меньшего размера, он может поместить это существо глубоко в колючие складки своей плоти. Рассматривайте это как поглощение, за исключением того, что в начале хода ятавоса поглощённое существо должно пройти испытание Стойкости со СЛ 30 или превратиться в клипот ньогота, который немедленно извивается из тела ятавоса, чтобы служить новому хозяину. Существа, превращенные в ньоготов, не контролируются ятавосом, но действуют и ведут себя так, как если бы они были типичными представителями этого вида - они не сохраняют никаких воспоминаний или способностей, которыми могли обладать в своих предыдущих жизнях. Предметы, которые держала или носила несчастная жертва, остаются в складках тела ятавоса и могут быть извлечены только в том случае, если ятавос беспомощен или мёртв. Существо, преобразованное таким образом в ньогота, может быть возвращено к своей истинной форме с помощью разрушения чар, чуда или желания. В противном случае убийство ньогота позволяет бедной душе вернуться к жизни посредством реинкарнации, воскрешения или истинного воскрешения. СЛ испытания основана на Харизме.",
+          "name": "Преобразование Бездны (Abyssal Transformation) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos/Special Abilities/Horrific Appearance",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "способность ятавоса вонять сверхъестественно отвратительна - существа, которые подвергаются этой способности, испытывают тошноту, в то время как те, кто избегает эффекта, всё ещё дезориентированы.",
+          "name": "Смрад (Stench) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos/Special Abilities/Ichor",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве основного действия раз в минуту ятавос может стрелять лучами энтропийной энергии из своих 10 глаз. Каждый из этих лучей энергии может быть направлен на одну цель в пределах 300 футов от ятавоса, но не более одного луча может быть направлено на любое одно существо. Лучи, не направленные на существо, тратятся впустую. Клипот должен совершить дистанционную атаку касанием с модификатором +15, чтобы попасть каждым лучом. Каждый луч имеет тот же эффект, что и дезинтеграция 20-го УЗ (урон 40d6, Стойкость со СЛ 32 снижает урон до 5d6), за исключением того, что существо, убитое этим уроном, взрывается 5-футовым взрывом из энергии, плоти, тени и дыма вместо того, чтобы обратиться в пыль. Любое существо в этом радиусе должно пройти испытание Воли со СЛ 32 или будет ошеломлено на 1 раунд. СЛ испытания основана на Выносливости.",
+          "name": "Энтропические лучи (Entropic Beams) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos/Special Abilities/Stench",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Awesome Blow, Critical Focus, Greater Vital Strike, Improved Bull Rush, Improved Critical (claw), Improved Vital Strike, Lightning Reflexes, Power Attack, Quicken Spell-Like Ability (heal), Spell Penetration, Staggering Critical, Vital Strike", 
-    "senses": "all-around vision, darkvision 60 ft., low-light vision; Perception +37", 
-    "description": "This immense creature has four bat-like wings and a spherical body. Red eyes peer from all sides, and two huge claws dangle below.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "If an iathavos establishes a hold on a creature of Large or smaller size, it can place that creature deep within the bristly folds of its flesh. Treat this as an engulf attack, except that at the start of the iathavos's turn, an engulfed creature must make a DC 30 Fortitude save or be transformed into a nyogoth qlippoth that immediately squirms out of the iathavos's body to serve its new master. Creatures transformed into nyogoths are not controlled by the iathavos, but function and behave as if they were typical members of that species&mdash;they retain no memories or abilities they may have possessed in their previous lives. Items held or worn by the unfortunate victim remain lodged within the folds of the iathavos's body and can only be retrieved if the iathavos is helpless or dead. A creature transformed into a nyogoth in this manner can be restored to its true shape via break enchantment, miracle, or wish. Otherwise, slaying the nyogoth allows the poor soul to be restored to life via reincarnation, resurrection, or true resurrection. The save DC is Charisma-based.", 
-                    "name": "Abyssal Transformation", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos/Special Abilities/Abyssal Transformation", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a standard action once every minute, an iathavos can fire beams of entropic energy from its 10 eyes. Each of these beams of energy can be directed at a single target within 300 feet of the iathavos, but no more than one beam may be directed at any one creature. Beams that are not directed at a creature are wasted. The qlippoth must make a +15 ranged touch attack to hit with each beam. Each beam has the same effect as a CL 20th disintegrate (40d6 damage, DC 32 Fortitude partial for 5d6 damage), except a creature killed by this damage explodes in a 5-foot burst of energy, flesh, shadow, and smoke instead of turning into dust. Any creature in this burst must make a DC 32 Will save or be staggered for 1 round. The save DCs are Constitution-based.", 
-                    "name": "Entropic Beams", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos/Special Abilities/Entropic Beams", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Creatures that succumb to the iathavos's horrific appearance are affected by a feeblemind effect and permanently blinded.", 
-                    "name": "Horrific Appearance", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos/Special Abilities/Horrific Appearance", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As long as the iathavos has taken any hit point damage, thick and stringy ropes of black ichor weep from the fissures and folds in its bristly hide. This ichor extrudes from the creature's body in a writhing nimbus of filaments at a rate of 5 feet per round, to a maximum range equal to its reach (30 feet). At the start the iathavos's turn, all creatures in reach of these strands of ichor must make a DC 32 Reflex save or become entangled. At the start the iathavos's turn, all creatures entangled by the ichor take 4d6 points of acid damage. If the qlippoth ends its turn with no hit point damage, the ichor melts away into harmless mist, releasing all entangled creatures. The save DC is Constitution-based.", 
-                    "name": "Ichor", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos/Special Abilities/Ichor", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The iathavos's stench ability is supernaturally disgusting&mdash;creatures that succumb to this ability are nauseated, while those that save are still sickened.", 
-                    "name": "Stench", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos/Special Abilities/Stench", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The most terrible of the qlippoth, with the exception of the qlippoth lords, is doubtless the immense iathavos. Believed by many to be a singular entity, a unique qlippoth so abhorrent that even the Abyss cannot bear to allow more than one to exist at any one time, the iathavos is often encountered attended by numerous nyogoth qlippoth that squirm over its body or under its bulk, feeding upon the wastes and fragments left behind by its shuddersome passing. These nyogoths are invariably other creatures that the iathavos has absorbed and remade&mdash;they represent one of the most heinous fates that could await would-be explorers of the deepest Abyssal rifts.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The iathavos crusades against the demonic scourge, but the monster does not limit its attentions to seeking out and destroying demons in preparation for the return of the Abyss to qlippoth rule. Indeed, the iathavos has the ability to shift among the various planes of the multiverse, and often travels to Material Plane worlds to systematically scour realms clean of mortal life, thus ensuring that these worlds can no longer provide the raw materials&mdash;sinful mortal souls&mdash;the Abyss relies upon to create new demons. Worlds visited by the iathavos are notable for the widespread devastation and the unusually large populations of nyogoths that remain behind to consume every last speck of decay the iathavos leaves behind.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The iathavos can be called via the most powerful spells, such as <i>gate</i>, but its immunity to mind-affecting effects and its vast size ensure that only the most desperate or most insane ever attempt such a self-destructive act. In all known cases, the deliberate conjuration of the iathavos to another world has done little more than draw the attention of the powerful creature to that world, so that even if it is banished back to the Abyss before it can cause too much devastation, the iathavos remembers the visit. It often returns under its own power at a later date to pursue its own goals on the newly discovered world. Only if the iathavos is presented with defenders that prevent it from achieving its destructive ruin does it flee back to the Abyss via <i>plane shift</i>&mdash;in such cases, the qlippoth often waits for centuries or even millennia before returning to that world, for there are always easier realms to destroy.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The iathavos is a powerful and horrifying monster made all the more devastating by its incredible intellect. The creature takes care to plan its major assaults on demonic enclaves or mortal cities, even though it is powerful enough that few creatures in the multiverse can give it pause. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>When the iathavos is slain, the multiverse typically has only a relatively short time before the Abyss births a replacement monstrosity for the defeated qlippoth. This newly born iathavos is an entirely new creature&mdash;it does not share the memories of the previous incarnation, nor does it possess any advanced hit dice or class levels the previous monster may have gained, yet its appetite and hatred for demonic life and the sins that create such life remain constant and unending.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>To call such an iathavos a &ldquo;newborn&rdquo; is somewhat misleading. Although technically a freshly created creature, newborn iathavoses do not undergo a &ldquo;childhood.&rdquo; They form fully grown, as presented here. Yet with each new incarnation of the qlippoth monstrosity, changes can occur. A new iathavos might have slightly different spell-like abilities, for example, or the nature of its horrific appearance might change from that presented here. As an iathavos continues to hunt and destroy, it grows more powerful&mdash;an advanced iathavos typically gains more racial Hit Dice as a result. An iathavos that gains power by taking class levels is not unheard of, but it is quite rare&mdash;most who do take levels in sorcerer.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "372 (24d10+240); fast healing 15", 
-    "reach": "30 ft.", 
-    "wisdom": "30", 
-    "defensive_abilities": "ichor, never surprised or flat-footed", 
-    "creature_type": "Outsider", 
-    "dr": "15/cold iron and lawful", 
-    "name": "Qlippoth, Iathavos", 
-    "base_attack": "+24", 
-    "skills": "Bluff +35, Escape Artist +23, Fly +26, Intimidate +35, Knowledge (arcana) +36, Knowledge (dungeoneering) +33, Knowledge (geography) +33, Knowledge (history) +33, Knowledge (planes) +36, Knowledge (religion) +33, Perception +37, Sense Motive +37, Spellcraft +36, Stealth +10, Use Magic Device +35", 
-    "reflex": "+15", 
-    "cmd": "62 (can't be tripped)", 
-    "cmb": "+47 (+51 grapple)", 
-    "will": "+28", 
-    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos", 
-    "aura": "stench (DC 32, 10 rounds), cloak of chaos (DC 26)", 
-    "sr": "31", 
-    "organization": "solitary", 
-    "creature_subtype": "chaotic, evil, extraplanar, qlippoth"
+      ]
+    },
+    {
+      "body": "<p>Самым ужасным из клипот, за исключением владык клипот, несомненно, является огромный ятавос. Многие считают его единственным существом, уникальным клипот, настолько отвратительным, что даже Бездна не может допустить, чтобы в любой момент времени существовало более одного, ятавос часто встречается в сопровождении многочисленных клипот ньоготов, которые извиваются над или под массой его тела, питаясь отходами и фрагментами, оставшимися после его ужасающего прохождения. Эти ньоготы неизменно являются другими существами, которых ятавос поглотил и переделал - они олицетворяют одну из самых отвратительных судеб, которые могут ожидать потенциальных исследователей самых глубоких разломов Бездны.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ятавос ведёт крестовый поход против демонического бедствия, но чудовище не ограничивает внимание поиском и уничтожением демонов в рамках подготовки к возвращению Бездны под власть клипот. На самом деле, ятавос обладает способностью перемещаться между различными планами мультивселенной и часто путешествует в миры Материального Плана, чтобы систематически очищать царства от смертной жизни, тем самым гарантируя, что эти миры больше не смогут поставлять сырьё - грешные смертные души - на которое Бездна полагается в создании новых демонов. Миры, которые посещают ятавос, отличаются широкомасштабным опустошением и необычайно большими популяциями ньоготов, которые остаются, чтобы поглотить каждую крупицу разложения, оставленную ятавосом.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ятавоса можно вызвать с помощью самых мощных заклинаний, таких как врата, но его невосприимчивость к эффектам, влияющим на разум, и огромные размеры гарантируют, что только самые отчаянные или самые безумные когда-либо попытаются совершить такой саморазрушительный поступок. Во всех известных случаях преднамеренное призывание ятавоса в другой мир лишь привлекло внимание могущественного существа к этому миру, так что даже если оно будет изгнано обратно в Бездну до того, как причинит слишком много опустошения, ятавос запомнит этот визит. Позже он часто возвращается сам по себе, чтобы преследовать собственные цели в недавно открытом мире. Только в том случае, если ятавос встречает защитников, которые не позволяют ему достичь разрушительной цели, он бежит обратно в Бездну посредством планарного перехода - в таких случаях клипот часто ждёт столетия или даже тысячелетия, прежде чем вернуться в этот мир, потому что всегда есть миры, которые легче разрушить.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ятавос - могущественное и ужасающее чудовище, ещё более опустошительное благодаря невероятному интеллекту. Существо тщательно планирует крупные нападения на анклавы демонов или города смертных, даже если оно настолько могущественно, что немногие существа в мультивселенной могут заставить его остановиться.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Когда ятавос убит, у мультивселенной обычно остаётся относительно короткое время, прежде чем Бездна родит чудовище, заменяющее побежденного клипот. Этот новорождённый ятавос является совершенно новым существом - он не разделяет воспоминаний о предыдущем воплощении, не обладает дополнительными КЗ или уровнями класса, которые могло получить предыдущее чудовище, но его аппетит и ненависть к демонической жизни и грехам которые создают такую ​​жизнь, остаются постоянными и бесконечными.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Называть такого ятавоса «новорожденным» несколько неправильно. Хотя технически это только что созданное существо, новорожденные ятавосы не переживают «детство». Они формируются полностью взрослыми, как показано здесь. Однако с каждым новым воплощением чудовищного клипот могут происходить изменения. Например, новый ятавос может иметь немного другие псевдозаклинания, или характер жуткого облика может отличаться от представленного здесь. По мере того, как ятавос продолжает охотиться и разрушать, он становится всё более могущественным - в результате продвинутый ятавос обычно получает больше КЗ народа. Ятавос, который набирает силу, получая уровни класса, не является чем-то неслыханным, но довольно редким - большинство из тех, кто получает уровни предпочитают класс чародея.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "372 (24d10+240); быстрое исцеление 15",
+  "reach": "30 футов",
+  "wisdom": "30",
+  "defensive_abilities": "ихор, нельзя застать врасплох",
+  "creature_type": "Потустороннее существо",
+  "dr": "15/холодное железо и принципиальность",
+  "name": "Ятавос",
+  "base_attack": "+24",
+  "skills": "Блеф +35, Изворотливость +23, Полет +26, Запугивание +35, Знание (магия) +36, Знание (подземелья) +33, Знание (география) +33, Знание (история) +33, Знание (планы) +36, Знание (религия) +33, Внимание +37, Проницательность +37, Колдовство +36, Скрытность +10, Использование магических устройств +35",
+  "reflex": "+15",
+  "cmd": "62 (не может быть сбит с ног)",
+  "cmb": "+47 (+51 к захвату)",
+  "will": "+28",
+  "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Iathavos",
+  "aura": "смрад (СЛ 32, 10 раундов), покров хаоса (СЛ 26)",
+  "sr": "31",
+  "organization": "одиночка",
+  "creature_subtype": "хаотичный, злой, экстрапланарный, qlippoth"
 }

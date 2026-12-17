@@ -1,91 +1,91 @@
 {
-    "dexterity": "18", 
-    "ac": "15, touch 15, flat-footed 11 (+4 Dex, +1 size)", 
-    "special_attacks": "blood drain (1d2 Constitution), grab (Colossal)", 
-    "intelligence": "11", 
-    "racial_modifiers": "+8 Stealth", 
-    "melee": "2 slams +7 (1d6+3 plus grab and paralysis)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "10 ft., climb 10 ft.", 
-    "alignment": "N", 
-    "size": "Small", 
-    "languages": "Undercommon (cannot speak)", 
-    "strength": "16", 
-    "constitution": "23", 
-    "immune": "mind-affecting effects, ooze traits", 
-    "treasure": "incidental", 
-    "init": "+4", 
-    "environment": "any ruins or underground", 
-    "source": "Bestiary 2", 
-    "charisma": "1", 
-    "fortitude": "+7", 
-    "type": "creature", 
-    "feats": "Skill Focus (Perception), Skill Focus (Stealth)", 
-    "senses": "blindsense 60 ft.; Perception +7", 
-    "description": "A long, moist streak along the dark stone suddenly undulates like a serpent and then rises up to attack.", 
-    "sections": [
+  "dexterity": "18",
+  "ac": "14, касание 14, врасплох 10 (+4 Лвк)",
+  "special_attacks": "кровопийца (1d2 урона Выносливости), захват (колоссальный)",
+  "intelligence": "11",
+  "racial_modifiers": "+8 к Скрытности",
+  "melee": "2 крушащих удара +7 (1d6+3, и захват, и паралич)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "10 футов, лазание 10 футов",
+  "alignment": "Н",
+  "size": "Небольшой",
+  "languages": "подземный (не может говорить)",
+  "strength": "16",
+  "constitution": "23",
+  "immune": "воздействующие на разум эффекты, особенности жиж",
+  "treasure": "скудные",
+  "init": "+4",
+  "environment": "любые руины и подземелья",
+  "source": "Bestiary 2",
+  "charisma": "1",
+  "fortitude": "+7",
+  "type": "creature",
+  "feats": "Эксперт (Внимание), Эксперт (Скрытность)",
+  "senses": "слепое чутьё 60 футов; Внимание +7",
+  "description": "Длинная влажная полоса на тёмном камне вдруг изгибается, как змея, а затем поднимается для атаки.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Slithering Tracker/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Slithering Tracker/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Any creature that is hit by a slithering tracker's slam attack comes into contact with the anesthetizing slime it secretes. The opponent must succeed on a DC 18 Fortitude save or be paralyzed&mdash;at the end of each round thereafter, the paralyzed victim can attempt a new Fortitude save to recover from this paralysis. When a victim recovers from a slithering tracker's paralysis, the victim is staggered for 1d6 rounds. This DC is Constitution-based.", 
-                    "name": "Paralysis", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Slithering Tracker/Special Abilities/Paralysis", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Because of its lack of coloration, a slithering tracker is difficult to discern from its surroundings in most environments. The slithering tracker gains a +8 racial bonus on Stealth checks as a result, and can move at full speed without taking a penalty on Stealth checks. A creature that fails to notice a slithering tracker and walks into it automatically takes damage as if struck by the slithering tracker's slam attack and is immediately subject to a grab attempt and paralysis by the ooze.", 
-                    "name": "Transparent", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Slithering Tracker/Special Abilities/Transparent", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "любое существо, по которому скользящий отслеживатель попадает крушащим ударом, вступает в контакт с выделяемой им анестезирующей слизью. Противник должен преуспеть в испытании Стойкости со СЛ 18, иначе будет парализован - в конце каждого последующего раунда парализованная жертва может совершить новую попытку испытания Стойкости, чтобы оправиться от этого паралича. Когда жертва отходит от паралича скользящего отслеживателя, она ошеломлена на 1d6 раундов. СЛ испытания основана на Выносливости.",
+          "name": "Паралич (Paralysis) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Slithering Tracker/Special Abilities/Paralysis",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>An alien inhabitant of the dark underworld, the slithering tracker is a glistening creature of transparent ooze, typically about 3 inches thick and at least 3 feet in diameter. When still, it looks like a wet patch of stone or a patch of condensation on a wall. Comparatively slow moving, the slithering tracker relies on its transparency and knack for ambushing to surprise prey.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Once a slithering tracker has paralyzed a living creature, it flows over an exposed patch of flesh, grabbing on and draining blood from the victim. A slithering tracker can drain a human-sized creature of its blood with shocking swiftness, leaving only a desiccated carcass behind. A slithering tracker can go some time between meals, but never turns down easy prey. The larger a slithering tracker grows, the more voracious its appetite becomes, until, after a particularly large feeding, the creature splits into two smaller slithering trackers that eventually go their separate ways in search of feeding territory.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Slithering trackers are not harmed by bright light, but still prefer to avoid areas of intense illumination or natural sunlight, and so only venture aboveground at night. They prefer the cool, damp environment of their native caves and tunnels.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although intelligent and cunning, slithering trackers are entirely alien creatures. They do not possess any language of their own, although they can usually understand the dominant language of the region they dwell in&mdash;usually Undercommon. Some underworld inhabitants do manage to forge alliances with slithering trackers, or at least exist with them in symbiosis by providing the creatures with easy and regular prey, but as one can never truly know a slithering tracker's desires or motivations, such alliances are dangerous to rely upon.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "из-за отсутствия окраски скользящего отслеживателя трудно отличить от окружения в большинстве сред. В результате скользящий отслеживатель получает бонус народа +8 к проверкам Скрытности и может двигаться на полной скорости, не получая штрафа на проверки Скрытности. Существо, которое не замечает скользящего отслеживателя и входит в него, автоматически получает урон, как если бы скользящий отслеживатель по нему попал крушащим ударом, и сразу же подвергается попытке захвата и паралича жижи.",
+          "name": "Прозрачность (Transparent) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Slithering Tracker/Special Abilities/Transparent",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "42 (4d8+24)", 
-    "wisdom": "10", 
-    "creature_type": "Ooze", 
-    "special_qualities": "transparent", 
-    "name": "Slithering Tracker", 
-    "base_attack": "+3", 
-    "skills": "Climb +11, Perception +7, Stealth +20", 
-    "reflex": "+5", 
-    "cmd": "19 (can't be tripped)", 
-    "cmb": "+5 (+9 grapple)", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary 2/Monsters/Slithering Tracker", 
-    "organization": "solitary or pair"
+      ]
+    },
+    {
+      "body": "<p>Чуждый обитатель тёмного подземного мира, скользящий отслеживатель представляет собой блестящее существо из прозрачной жижи, обычно около 3 дюймов в толщину и не менее 3 футов в диаметре. В неподвижном состоянии он выглядит как мокрое пятно на камне или пятно конденсата на стене. Сравнительно медлительный ползучий отслеживатель полагается на прозрачность и умение устраивать засады, чтобы застать добычу врасплох.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Как только ползучий отслеживатель парализует живое существо, он скользит по открытому участку плоти, цепляясь за жертву и высасывая из неё кровь. Скользящий отслеживатель может с поразительной быстротой высосать кровь из существа размером с человека, оставив после себя лишь иссохший труп. Скользящий отслеживатель может прожить какое-то время между приёмами пищи, но никогда не откажется от лёгкой добычи. Чем крупнее вырастает скользящий отслеживатель, тем более ненасытным становится его аппетит, пока после особенно большого кормления существо не разделяется на двух меньших скользящих отслеживателей, которые в конечном итоге расходятся в поисках кормовой территории.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Скользящим отслеживателям не вредит яркий свет, но они всё же предпочитают избегать мест с интенсивным освещением или естественным солнечным светом, поэтому выходят на поверхность только ночью. Они предпочитают прохладную, влажную среду родных пещер и туннелей.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя скользящие отслеживатели умны и хитры, они совершенно чуждые существа. У них нет собственного языка, хотя обычно они могут понимать доминирующий язык региона, в котором живут - обычно Подземный. Некоторым обитателям подземного мира удаётся заключать союзы со скользящими отслеживателями или, по крайней мере, существовать с ними в симбиозе, предоставляя существам лёгкую и постоянную добычу, но, поскольку никто никогда не может по-настоящему узнать желания или мотивы скользящих отслеживателей, на такие союзы опасно полагаться.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "42 (4d8+24)",
+  "wisdom": "10",
+  "creature_type": "Жижа",
+  "special_qualities": "прозрачный",
+  "name": "Скользящий отслеживатель",
+  "base_attack": "+3",
+  "skills": "Лазание +11, Внимание +7, Скрытность +20",
+  "reflex": "+5",
+  "cmd": "19 (не может быть сбит с ног)",
+  "cmb": "+5 (+9 к захвату)",
+  "will": "+1",
+  "url": "pfsrd://Bestiary 2/Monsters/Slithering Tracker",
+  "organization": "одиночка или пара"
 }

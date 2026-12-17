@@ -1,94 +1,94 @@
 {
-    "dexterity": "14", 
-    "ac": "28, touch 10, flat-footed 26 (+6 armor, +2 Dex, +12 natural, -2 size)", 
-    "intelligence": "16", 
-    "melee": "mwk greatsword +27/+22/+17 (4d6+21/17-20) or 2 slams +26 (2d6+14)", 
-    "cr": "13", 
-    "xp": "25,600", 
-    "speed": "50 ft., swim 40 ft. (35 ft., swim 30 ft. in armor)", 
-    "alignment": "CG", 
-    "size": "Huge", 
-    "languages": "Auran, Common, Draconic, Giant", 
-    "strength": "39", 
-    "constitution": "23", 
-    "space": "15 ft.", 
-    "treasure": "standard (mwk breastplate, mwk composite longbow [+14 Str bonus] with 20 arrows, mwk greatsword, other treasure)", 
-    "init": "+2", 
-    "environment": "any warm", 
-    "source": "Bestiary", 
-    "charisma": "15", 
-    "immune": "electricity", 
-    "fortitude": "+17", 
-    "spells": [
+  "dexterity": "14",
+  "ac": "30, касание 12, врасплох 28 (+2 Лвк, +6 броня, +12 естественная)",
+  "intelligence": "16",
+  "melee": "искусно сделанный двуручный меч +27/+22/+17 (4d6+21/17-20) или 2 крушащих удара +26 (2d6+14)",
+  "cr": "13",
+  "xp": "25600",
+  "speed": "50 футов, плавание 40 футов (35 футов, плавание 30 футов в доспехах)",
+  "alignment": "ХД",
+  "size": "Огромный (высокий)",
+  "languages": "ауран, великаний, всеобщий, драконий",
+  "strength": "39",
+  "constitution": "23",
+  "space": "15 футов",
+  "treasure": "обычные (искусно сделанный нагрудник, искусно сделанный композитный длинный лук [рейтинг силы +14] с 20 стрелами, искусно сделанный двуручный меч, другие сокровища)",
+  "init": "+2",
+  "environment": "любая тёплая местность",
+  "source": "Bestiary",
+  "charisma": "15",
+  "immune": "электричество",
+  "fortitude": "+17",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 15):</b></p>\n<ul>\n    <li>Постоянные - свобода движений.</li>\n    <li>2/день - левитация, управление погодой.</li>\n    <li>1/день - вызов молний (СЛ 15), цепь молний (СЛ 18).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Бойня, Жестокий удар, Жестокий удар+, Разрушение+, Сметающий удар, Сокрушительный удар, Стальная воля, Таран+, Улучшенный критический удар (двуручный меч)",
+  "senses": "сумеречное зрение; Внимание +27",
+  "description": "Этот великан похож на мускулистого человека исполинских размеров. У него загорелая кожа, тёмные волосы и блестящие зелёные глаза.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Giant/Storm/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 15th)<p class=\"stat-block-2\">Constant-<i>freedom of movement</i></p><p class=\"stat-block-2\">2/day-<i>control weather</i>, <i>levitate</i></p><p class=\"stat-block-2\">1/day-<i>call lightning</i> (DC 15), <i>chain lightning</i> (DC 18)</p>"
+          "body": "штормовые великаны умеют обращаться со всем простым и особым оружием.",
+          "name": "Боеготовность (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Giant/Storm/Special Abilities/Militant",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "штормовые великаны могут свободно дышать как воздухом, так и водой.",
+          "name": "Дыхание под водой (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Giant/Storm/Special Abilities/Water Breathing",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Awesome Blow, Cleave, Combat Reflexes, Improved Bull Rush, Improved Critical (greatsword), Improved Sunder, Improved Vital Strike, Iron Will, Power Attack, Vital Strike", 
-    "senses": "low-light vision; Perception +27", 
-    "description": "This giant is a towering, muscular human of heroic proportions, with bronze skin, dark hair, and sparkling green eyes.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Giant/Storm/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Storm giants are proficient with all simple and all martial weapons.", 
-                    "name": "Militant", 
-                    "url": "pfsrd://Bestiary/Monsters/Giant/Storm/Special Abilities/Militant", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Storm giants can breathe water as well as air.", 
-                    "name": "Water Breathing", 
-                    "url": "pfsrd://Bestiary/Monsters/Giant/Storm/Special Abilities/Water Breathing", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Storm giants tend toward tanned complexions, though some rare specimens have violet skin, deep violet or blue-black hair, and silvery gray or purple eyes. Such violet coloration is considered to be good luck among storm giants, and those possessing it tend to become leaders among their kind. Adults are typically 21 feet tall and weigh 12,000 pounds. Storm giants can live to be 600 years old. When at rest, they prefer to wear short, loose tunics belted at the waist, sandals or bare feet, and headbands. They wear a few pieces of simple but finely crafted jewelry, with anklets (favored by barefoot giants), rings, or circlets being most common. Yet when they outfit themselves for battle, they don shimmering breastplates and wield enormous greatswords and bows.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Storm giants tend to be reclusive, prefering to dwell along remote coastlines or on tropical islands. Yet like their namesakes, they are prone to violent mood swings. Storm giants are quick to anger in the face of evil and can be brutal, dangerous foes when insulted. In battle, they prefer to send a hail of arrows to rain down on their foes, only drawing their greatswords after opponents get inside their bow range.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Storm giants live in well-constructed towers, castles, or walled settlements, and prefer to live off the land. They maintain enormous, well-tended gardens and manage hundreds of acres of farmland per group. They often hire other humanoids, such as elves or humans, to help them run their massive farms. A storm giant enclave often takes responsibility for the safety of an entire island or stretch of coastline. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "199 (19d8+114)", 
-    "reach": "15 ft.", 
-    "wisdom": "20", 
-    "defensive_abilities": "rock catching", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "militant, water breathing", 
-    "ranged": "mwk composite longbow +15/+10/+5 (3d6+14/&times;3)", 
-    "name": "Giant, Storm", 
-    "base_attack": "+14", 
-    "skills": "Acrobatics +18, Climb +17, Craft (any one) +13, Intimidate +20, Perception +27, Perform (sing) +12, Sense Motive +24, Swim +22", 
-    "reflex": "+8", 
-    "cmd": "42", 
-    "cmb": "+30", 
-    "will": "+13", 
-    "url": "pfsrd://Bestiary/Monsters/Giant/Storm", 
-    "organization": "solitary or family (2-5 plus 1 sorcerer or cleric of 7th-10th level, 1-2 rocs, 2-6 griffons, and 2-8 sharks)", 
-    "creature_subtype": "giant"
+      ]
+    },
+    {
+      "body": "<p>Обычно штормовые великаны смуглые, но иногда у них бывает фиолетовая кожа, тёмно-фиолетовые или иссинячёрные волосы и серебристо-серые или фиолетовые глаза. Фиолетовая кожа считается символом удачи среди штормовых великанов, и её обладатели, как правило, становятся лидерами. Рост взрослых великанов в среднем 21 фут, вес - 12 000 фунтов, а продолжительность жизни достигает 600 лет. В повседневной жизни они носят короткие свободные туники, повязав их поясом, на голову надевают повязки, а на ноги - сандалии, хотя многие ходят и босиком. Эти великаны предпочитают простые, но искусно сделанные украшения; обычно это кольца и различные браслеты, в том числе ножные (босоногие великаны носят их на щиколотке). Когда штормовой великан готовится к битве, он облачается в сверкающий нагрудник и берёт с собой лук и огромный двуручный меч.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Эти великаны предпочитают жить в уединении на отдалённых побережьях и тропических островах. Своё имя они получили не зря: этим существам свойственны резкие перепады настроения, любое проявление зла сильно их раздражает, а оскорблённый великан может быть свирепым и крайне опасным противником. В битве они осыпают противника тучами стрел, берясь за мечи лишь в последний момент.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Штормовые великаны селятся в башнях, замках или укреплённых поселениях и предпочитают питаться дарами земли. Они ухаживают за огромными роскошными садами и возделывают сотни акров земли. Они часто прибегают к помощи других гуманоидов, например эльфов или людей, нанимая их для работы на фермах. Анклав штормовых великанов обычно обеспечивает безопасность целого острова или прибрежной области.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "199 (19d8+114)",
+  "reach": "15 футов",
+  "wisdom": "20",
+  "defensive_abilities": "камнелов",
+  "creature_type": "Гуманоид",
+  "special_qualities": "боеготовность, дыхание под водой",
+  "ranged": "искусно сделанный композитный длинный лук +15/+10/+5 (3d6+14/×3)",
+  "name": "Штормовой великан",
+  "base_attack": "+14",
+  "skills": "Акробатика +18, Внимание +27, Запугивание +20, Исполнение (пение) +12, Лазание +17, Плавание +22, Проницательность +24, Ремесло (одно любое) +13",
+  "reflex": "+8",
+  "cmd": "42",
+  "cmb": "+30",
+  "will": "+13",
+  "url": "pfsrd://Bestiary/Monsters/Giant/Storm",
+  "organization": "одиночка или семья (2-5 плюс 1 чародей или жрец 7-10 уровня, 1-2 птицы Рух, 2-6 грифонов и 2-8 акул)",
+  "creature_subtype": "великан"
 }

@@ -1,106 +1,106 @@
 {
-    "dexterity": "26", 
-    "ac": "38, touch 18, flat-footed 30 (+4 deflection, +8 Dex, +20 natural, -4 size)", 
-    "special_attacks": "drain soul, soul-drained breath, trample (2d8+18, DC 32)", 
-    "intelligence": "12", 
-    "resist": "cold 10, electricity 10, fire 10", 
-    "melee": "2 bites +28 (2d8+12/19-20 plus grab), 4 claws +28 (2d6+12 plus grab), gore +28 (2d8+12)", 
-    "cr": "20", 
-    "xp": "307,200", 
-    "speed": "40 ft., burrow 50 ft.", 
-    "alignment": "NE", 
-    "size": "Gargantuan", 
-    "languages": "Abyssal, Infernal; telepathy 100 ft.", 
-    "strength": "35", 
-    "constitution": "37", 
-    "space": "20 ft.", 
-    "treasure": "standard", 
-    "init": "+12", 
-    "environment": "any (Abaddon)", 
-    "source": "Bestiary 2", 
-    "charisma": "25", 
-    "immune": "acid, death effects, disease, poison", 
-    "fortitude": "+29", 
-    "spells": [
+  "dexterity": "26",
+  "ac": "42, касание 22, врасплох 34 (+8 Лвк, +20 естественная, +4 отклонение)",
+  "special_attacks": "вытягивание души, губительное дыхание вытянутых душ, затаптывание (2d8+18, СЛ 32)",
+  "intelligence": "12",
+  "resist": "холод 10, электричество 10, огонь 10",
+  "melee": "2 укуса +28 (2d8+12/19-20 и захват), 4 удара когтями +28 (2d6+12 и захват), рога +28 (2d8+12)",
+  "cr": "20",
+  "xp": "307200",
+  "speed": "40 футов, рытьё 50 футов",
+  "alignment": "НЗ",
+  "size": "Гигантский (высокий)",
+  "languages": "демонический, дьявольский; телепатия 100 футов",
+  "strength": "35",
+  "constitution": "37",
+  "space": "20 футов",
+  "treasure": "обычные",
+  "init": "+12",
+  "environment": "любая (Абаддон)",
+  "source": "Bestiary 2",
+  "charisma": "25",
+  "immune": "кислота, смертельные эффекты, болезни, яд",
+  "fortitude": "+29",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 20; концентрация +27):</b></p>\n<ul>\n    <li>Постоянные - хождение по воздуху, истинное зрение, нечестивая аура (СЛ 25).</li>\n    <li>Неограниченно - высшая телепортация (только сам заклинатель и 50 фунтов предметов), телекинез, огненная стена, стена льда.</li>\n    <li>3/день - быстрая дезинтеграция (СЛ 23), силовая стена.</li>\n    <li>1/день - святотатство (СЛ 24), призыв (9 круг любого одного даймона с КО 19 или ниже с шансом 100%), вой баньши (СЛ 26).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Сметающий удар, Бойня, Бойня+, Таран+, Улучшенный критический удар (укус), Улучшенная инициатива, Разрушение+, Стальная воля, Сокрушительный удар, Быстрое псевдозаклинание (дезинтеграция)",
+  "senses": "ночное зрение 60 футов, истинное зрение; Внимание +31",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Daemon/Olethrodaemon/Olethrodaemon/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 20th; concentration +27)<p class=\"stat-block-2\">Constant-<i>air walk</i>, <i>true seeing, unholy aura</i> (DC 25)</p><p class=\"stat-block-2\">At will-<i>greater teleport</i> (self plus 50 lbs. objects only), <i>telekinesis</i>, <i>wall of fire, wall of ice</i></p><p class=\"stat-block-2\">3/day-quickened<i> disintegrate </i>(DC 23), <i>wall of force</i></p><p class=\"stat-block-2\">1/day-<i>blasphemy</i> (DC 24), summon (level 9 any 1 CR 19 or lower daemon, 100%), <i>wail of the banshee</i> (DC 26)</p>"
+          "body": "Когти олетродаймона способны рвать камень и считаются как адамантиновые. Эта способность также позволяет олетродаймону использовать скорость рытья сквозь камень.",
+          "name": "Адамантиновые когти (Adamantine Claws) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Olethrodaemon/Olethrodaemon/Special Abilities/Adamantine Claws",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Существо, попавшее в захват при одноимённой атаке когтями олетродаймона, может быть перенесено в его пасть в качестве сопутствующего действия, не требуя проверки боевого манёвра. В качестве основного действия олетродаймон, который начинает свой ход с противником, находящимся в захвате, в любой из пастей, может проглотить противника, успешно пройдя ещё одну проверку захвата. В случае успеха существо проглатывается в один из многочисленных желудков олетродаймона. Эти желудки перемалывают содержимое и высасывают жизненную силу из живых существ. Каждый раунд, пока существо остаётся в желудке олетродаймона, оно получает 4d8+18 единиц урона и 1d4 отрицательных уровня. Существо может попытаться вырваться из желудка олетродаймона, но у него есть шанс просто попасть в другую полость желудка. У желудка олетродаймона имеет КБ 20 и 40 ПЗ. Как только существо нанесёт достаточно урона, чтобы сбежать, оно с вероятностью 50% вместо побега окажется в другой камере желудка. Из-за нескольких камер желудка олетродаймон может вмещать и высасывать до четырёх существ среднего размера одновременно. В противном случае эта способность действует как особая атака проглатывание. Для снятия отрицательных уровней, полученных таким образом, требуется пройти испытание Стойкости со СЛ 33. Это испытание основано на Выносливости.",
+          "name": "Вытягивание души (Drain Soul) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Olethrodaemon/Olethrodaemon/Special Abilities/Drain Soul",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Олетродаймон может преобразовывать поглощённую им жизненную энергию в мощное губительное дыхание. До трёх раз в день, но не чаще, чем раз в 1d4 раунда, олетродаймон может выпустить 120 футовую линию или 60 футовый конус вопящего чёрного дыма и ветра из одного из ртов в качестве основного действия. Любое живое существо в области этой атаки получает 20d10 единиц урона негативной энергией или половину при успешном испытании Реакции со СЛ 27. Существа-нежить в зоне действия этой негативной энергии исцеляются на ту же величину, а не получают урон. СЛ испытания для этого эффекта основана на Харизме.",
+          "name": "Губительное дыхание вытянутых душ (Soul-Drained Breath) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Olethrodaemon/Olethrodaemon/Special Abilities/Soul-Drained Breath",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Improved Sunder, Iron Will, Power Attack, Quicken Spell-Like Ability (disintegrate)", 
-    "senses": "darkvision 60 ft., true seeing; Perception +31", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Daemon/Olethrodaemon/Olethrodaemon/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Able to tear through stone, an olethrodaemon's claws are treated as though they were adamantine. This ability also allows an olethrodaemon to make use of its burrow speed through stone.", 
-                    "name": "Adamantine Claws", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Olethrodaemon/Olethrodaemon/Special Abilities/Adamantine Claws", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A creature grappled by an olethrodaemon's grab attack from its claws can be transferred to its mouth as a move action requiring no combat maneuver check. As a standard action, an olethrodaemon that begins its turn with an opponent grappled in either of its mouths can swallow the opponent by succeeding on another grapple check. If successful, the creature is swallowed into one of the olethrodaemon's many stomachs. These stomachs grind their contents and drain the life force from living creatures. Every round a creature remains in an olethrodaemon's stomach, it takes 4d8+18 points of damage and gains 1d4 negative levels. The creature can attempt to cut its way out of the olethrodaemon's stomach, but it suffers the chance of just cutting into another stomach chamber. An olethrodaemon's stomach is AC 20 and has 40 hit points. Once a creature deals enough damage to allow escape, it has a 50% chance to end up in another stomach chamber instead of escaping. Due to the multiple stomach chambers, an olethrodaemon can house and drain up to four medium creatures at one time. This ability otherwise functions as the swallow whole special attack. It is a DC 33 Fortitude save to remove negative levels gained in this fashion. This save is Constitution-based.", 
-                    "name": "Drain Soul", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Olethrodaemon/Olethrodaemon/Special Abilities/Drain Soul", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An olethrodaemon can convert life energy it has consumed into a potent breath weapon. Up to three times per day, but no more often than once every 1d4 rounds, an olethrodaemon can expel a 120-foot line or a 60-foot cone of shrieking black smoke and wind from one of its mouths as a standard action. Any living creature in the area of this attack takes 20d10 points of damage from negative energy, or half on a successful DC 27 Reflex save. Undead creatures caught in this negative energy are healed for the same amount instead of damaged. The save DC for this effect is Charisma-based.", 
-                    "name": "Soul-Drained Breath", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Olethrodaemon/Olethrodaemon/Special Abilities/Soul-Drained Breath", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>While some of the more powerful daemons are servitors to one of the Four Horsemen, olethrodaemons serve as juggernauts for all of the Four. These massive creatures are the embodiment of death and destruction&mdash;the very vessels of apocalypse that daemons wish to see wrought upon the multiverse. These nihilistic behemoths roam the gray expanses of Abaddon, feasting on the souls of evil mortals damned to their realm. When on the Material Plane, olethrodaemons act as agents of destruction, spreading ruin and devouring mortal souls as they plow through cities and countrysides, bent on devastation. It's rare for a mortal to be able to control such a potent force, but sometimes mad spellcasters utilize effects like <i>gate</i> to urge an olethrodaemon to visit a devastating holocaust upon an enemy region&mdash;the olethrodaemon generally does not hold a grudge against a mortal that asks such a service from it. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>These immense creatures stand over 25 feet tall and weigh close to 12,000 pounds, their powerful, muscular bodies covered by durable plates and head thronged with dangerous, twisted horns. Olethrodaemons stand on four stout legs, and possess an equal number of arms, each ending in wickedly sharp claws able to tear through stone as easily as flesh. The creature's eyes, as well as its two mouths, glow like coals in a kiln. The creature feeds on souls and has multiple stomachs to digest mortal essences. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>While not as intelligent or scheming as many other powerful daemons (or other fiends who match their power, for that matter), olethrodaemons remain dangerous foes. They do not generally wish to lead armies and gain power by control, but rather to revel in the evil purity of annihilation. Among olethrodaemons, the greatest desire is to be the one to devour the very last mortal soul. They angle and shove for this honor, often ceding a city or group of victims to a rival if they believe that, in so doing, they might gain the advantage of positioning to consume the final soul once the multiverse has been devoured.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "370 (20d10+260)", 
-    "reach": "20 ft.", 
-    "wisdom": "26", 
-    "creature_type": "Outsider", 
-    "special_qualities": "adamantine claws", 
-    "dr": "10/good and silver", 
-    "name": "Olethrodaemon", 
-    "base_attack": "+20", 
-    "skills": "Climb +35, Intimidate +30, Knowledge (planes) +24, Perception +31, Sense Motive +31, Stealth +19, Survival +31", 
-    "reflex": "+18", 
-    "cmd": "54 (58 vs. trip)", 
-    "cmb": "+36 (+40 grapple)", 
-    "will": "+26", 
-    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Olethrodaemon/Olethrodaemon", 
-    "aura": "unholy aura", 
-    "sr": "31", 
-    "organization": "solitary, pair, or apocalypse (3-5)", 
-    "creature_subtype": "daemon, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>В то время как некоторые из наиболее могущественных даймонов являются слугами одного из Четырёх Всадников, олетродаймоны служат джаггернаутами для всех Четырёх. Эти массивные существа являются воплощением смерти и разрушения - теми самыми сосудами апокалипсиса, которые даймоны желают видеть воплощенными в мультивселенной. Эти нигилистические громадины бродят по серым просторам Абаддона, пожирая души злых смертных, обреченных на это царство. На Материальном Плане олетродаймоны действуют как агенты разрушения, сея разруху и пожирая смертные души, продираясь через города и деревни, стремясь к опустошению. Смертные редко могут контролировать такую мощную силу, но иногда безумные заклинатели используют такие эффекты, как врата, чтобы побудить олетродаймона посетить регион противника с разрушительным холокостом - олетродаймон обычно не держит зла на смертного, который просит его о такой услуге.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Эти огромные существа ростом более 25 футов и весят около 12 000 фунтов, их мощные, мускулистые тела покрыты прочными пластинами, а голова усеяна опасными искривлёнными рогами. Олетродаймоны стоят на четырёх крепких ногах и имеют такое же количество рук, каждая из которых заканчивается ужасно острыми когтями, способными порвать камень так же легко, как и плоть. Глаза существа, а также его два рта светятся, как угли в печи. Существо питается душами и имеет несколько желудков, чтобы переваривать смертные сущности.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Несмотря на то, что олетродаймоны не так умны и коварны, как многие другие могущественные даймоны (или другие бестии, не уступающие им по силе, если уж на то пошло), они остаются опасными врагами. Как правило, они не хотят руководить армиями и получать власть путём контроля, а скорее упиваются порочной чистотой уничтожения. Среди олетродаймонов самое большое желание - поглотить самую последнюю смертную душу. Они борются за эту честь, часто уступая город или группу жертв сопернику, если считают, что таким образом они могут получить преимущество в расположении для поглощения последней души после того, как мультивселенная будет сожрана.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "370 (20d10+260)",
+  "reach": "20 футов",
+  "wisdom": "26",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "адамантиновые когти",
+  "dr": "10/добро и серебро",
+  "name": "Олетродаймон",
+  "base_attack": "+20",
+  "skills": "Лазание +35, Запугивание +30, Знание (планы) +24, Внимание +31, Проницательность +31, Скрытность +19, Выживание +31",
+  "reflex": "+18",
+  "cmd": "54 (58 против сбивания с ног)",
+  "cmb": "+36 (+40 к захвату)",
+  "will": "+26",
+  "url": "pfsrd://Bestiary 2/Monsters/Daemon/Olethrodaemon/Olethrodaemon",
+  "aura": "нечестивая аура",
+  "sr": "31",
+  "organization": "одиночка, пара или апокалипсис (3-5)",
+  "creature_subtype": "даймон, злой, экстрапланарный"
 }

@@ -7,10 +7,27 @@ interface Props {
 
 const { title } = Astro.props;
 
-const pathname = Astro.url.pathname.toUpperCase();
+const rawPathname = Astro.url.pathname;
+const pathname = rawPathname.toUpperCase();
 const isRu = pathname.includes('/RU/') || pathname.endsWith('/RU');
 const isEng = pathname.includes('/ENG/') || pathname.endsWith('/ENG');
 const defaultLang = isEng ? 'ENG' : 'RU';
+
+const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
+const activePrefix = basePrefix && rawPathname.startsWith(basePrefix) ? basePrefix : '';
+const relPath = rawPathname.slice(activePrefix.length).replace(/^\/+|\/+$/g, '');
+const segs = relPath.split('/').filter(Boolean);
+const langIdx = segs.findIndex((s) => s.toUpperCase() === 'RU' || s.toUpperCase() === 'ENG');
+
+let editorHref = '';
+if (langIdx !== -1 && segs.length - langIdx >= 4) {
+  const rest = segs
+    .slice(langIdx + 1)
+    .map((s) => decodeURIComponent(s))
+    .join('/');
+  const jsonRel = `RU/${rest.endsWith('.json') ? rest : `${rest}.json`}`;
+  editorHref = `${activePrefix}/editor?path=${encodeURIComponent(jsonRel)}`;
+}
 ---
 
 <!doctype html>
@@ -149,6 +166,14 @@ const defaultLang = isEng ? 'ENG' : 'RU';
         color: var(--accent);
         box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
       }
+      .header-nav a.editor-nav-btn {
+        background: #faf6ef;
+        color: var(--accent);
+      }
+      .header-nav a.editor-nav-btn:hover {
+        background: #ffffff;
+        color: var(--accent);
+      }
       main {
         max-width: 1100px;
         margin: 1.75rem auto;
@@ -195,6 +220,9 @@ const defaultLang = isEng ? 'ENG' : 'RU';
         <AppLink href="/RU" class={isRu ? 'active' : ''}>Русский (RU)</AppLink>
         <AppLink href="/ENG" class={isEng ? 'active' : ''}>English (ENG)</AppLink>
         <AppLink href="/status" class={pathname.endsWith('/STATUS') ? 'active' : ''}>Статус</AppLink>
+        {editorHref && (
+          <a href={editorHref} class="editor-nav-btn">Редактировать JSON</a>
+        )}
       </nav>
     </header>
     <main>
@@ -293,7 +321,6 @@ const defaultLang = isEng ? 'ENG' : 'RU';
             <a href="${prefix}${d.u}">
               <div class="hd-title">${escapeHtml(d.t)}${d.e ? ` (${escapeHtml(d.e)})` : ''}</div>
               <div class="hd-meta">${escapeHtml(d.l)} · ${escapeHtml(d.b.replace(/_/g, ' '))} · ${escapeHtml(CAT_LABELS[d.c] || d.c)}</div>
-
             </a>`
           )
           .join('');

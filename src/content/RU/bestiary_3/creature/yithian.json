@@ -1,108 +1,108 @@
 {
-    "dexterity": "13", 
-    "ac": "23, touch 10, flat-footed 22 (+1 Dex, +13 natural, -1 size)", 
-    "special_attacks": "amnesia, deadly pincers, mind swap", 
-    "intelligence": "24", 
-    "resist": "acid 10, cold 10, fire 10", 
-    "melee": "2 pincers +15 (2d8+9/&times;3)", 
-    "cr": "9", 
-    "xp": "6,400", 
-    "speed": "20 ft., climb 10 ft.", 
-    "alignment": "LN", 
-    "size": "Large", 
-    "languages": "Aklo, Common, Yithian, 20 other languages; telepathy 100 ft.", 
-    "strength": "22", 
-    "constitution": "17", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+1", 
-    "environment": "Any", 
-    "source": "Bestiary 3", 
-    "charisma": "18", 
-    "fortitude": "+9", 
-    "spells": [
+  "dexterity": "13",
+  "ac": "24, касание 11, врасплох 23 (+1 Лвк, +13 естественная)",
+  "special_attacks": "амнезия, обмен сознаниями, смертоносные клешни",
+  "intelligence": "24",
+  "resist": "кислота 10, огонь 10, холод 10",
+  "melee": "2 клешни +15 (2d8+9/×3)",
+  "cr": "9",
+  "xp": "6400",
+  "speed": "20 футов, лазание 10 футов",
+  "alignment": "ПН",
+  "size": "Крупный (высокий)",
+  "languages": "акло, всеобщий, йитианский, 20 других языков; телепатия 100 футов",
+  "strength": "22",
+  "constitution": "17",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+1",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "18",
+  "fortitude": "+9",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 15; концентрация +19):</p>\n<ul>\n<li>неограниченно — <i>астральная проекция</i> (только сам заклинатель), <i>манипуляция памятью</i> (СЛ 18), <i>паралич (чудовище)</i> (СЛ 19), <i>чтение мыслей</i> (СЛ 16).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Внушительная стойкость, Внушительная стойкость&#43;, Жестокий удар, Защитная стойка, Стальная воля, Стальная воля&#43;",
+  "senses": "круговой обзор, ночное зрение 60 футов, слепое чутьё 60 футов; Внимание +25",
+  "description": "У этого причудливого существа коническое тело, увенчанное четырьмя щупальцами с клешнями и трубками на концах, а также сферическая голову с щупальцами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Yithian/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 15th; concentration +19)<p class=\"stat-block-2\">At will-<i>astral projection</i> (self only), <i>detect thoughts</i> (DC 16), <i>hold monster</i> (DC 19), <i>modify memory</i> (DC 18)</p>"
+          "body": "раз в день в качестве основного действия йитианец может попытаться вызвать амнезию у цели, с которой он способен общаться телепатически. Цель может сопротивляться этой атаке, пройдя испытание Воли со СЛ 21. При провале она получает постоянный штраф –4 на испытания Воли и все проверки навыков, а также теряет все воспоминания, кроме тех, которые йитианец решил оставить нетронутыми. Этот эффект можно снять с помощью <i>излечения</i> или <i>высшего восстановления</i>. Это эффект безумия, воздействующий на разум. СЛ испытания зависит от Харизмы.",
+          "name": "Амнезия (Amnesia) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Yithian/Special Abilities/Amnesia",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве действия полного хода йитианец может обменяться сознаниями с другим живым существом, с которым он способен общаться телепатически. Это работает как <i>колдовской сосуд</i>, за исключением того, что два сознания меняются телами. Не желающая этого цель может сопротивляться обмену сознаниями, пройдя испытание Воли со СЛ 21, после чего этот йитианец не может пытаться снова обменяться сознаниями с этим существом в течение 24 часов. Йитианец может прекратить обмен сознаниями в любое время и на любом расстоянии в качестве действия полного хода, мгновенно вернув оба сознания в соответствующие тела. Если йитианец пожелает, он может использовать свою способность амнезия на другом сознании в качестве свободного действия, когда прекратит обмен сознаниями. Это эффект, воздействующий на разум. СЛ испытания зависит от Харизмы.",
+          "name": "Обмен сознаниями (Mind Swap) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Yithian/Special Abilities/Deadly Pincers",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "йитианец всегда добавляет 1,5 модификатора Силы к наносимому клешнями урону и наносит тройной урон при критическом ударе. Клешни — основная атака для йитианцев.",
+          "name": "Смертоносные клешни (Deadly Pincers) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Yithian/Special Abilities/Mind Swap",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "для йитианцев все навыки знания считаются классовыми.",
+          "name": "Учёный (Scholar) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Yithian/Special Abilities/Scholar",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Combat Expertise, Great Fortitude, Improved Great Fortitude, Improved Iron Will, Iron Will, Vital Strike", 
-    "senses": "all-around vision, blindsense 60 ft., darkvision 60 ft.; Perception +25", 
-    "description": "This bizarre creature has a conical body topped with four tentacles tipped with pincers, tubes, and a tentacled, spherical head.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Yithian/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per day as a standard action, a yithian can attempt to inflict amnesia on a target it is able to communicate telepathically with. A target can resist this attack with a DC 21 Will save. If the target fails its save, it takes a permanent &ndash;4 penalty on Will saving throws and all skill checks, and loses all memories save for those the yithian chooses to leave intact. This effect can be cured by heal or greater restoration. This is a mind-affecting insanity effect. The save DC is Charisma-based.", 
-                    "name": "Amnesia", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Yithian/Special Abilities/Amnesia", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A yithian always applies 1-1/2 times its Strength modifier to damage dealt by its pincer attacks, and deals triple damage on a critical hit. Pincers are primary attacks for yithians.", 
-                    "name": "Deadly Pincers", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Yithian/Special Abilities/Deadly Pincers", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a full-round action, a yithian can trade minds with another living creature it is able to communicate telepathically with. This functions as magic jar, except the two minds trade bodies. An unwilling target can resist the mind swap with a DC 21 Will save, after which that particular yithian cannot attempt to swap minds with that creature again for 24 hours. The yithian can end the effect of this mind swap at any time and over any distance as a full-round action, instantly returning both minds to the proper bodies&mdash;if the yithian wishes, it may attempt to use its amnesia power on the other mind as a free action when it ends the mind swap in this way. This is a mind-affecting effect. The save DC is Charisma-based.", 
-                    "name": "Mind Swap", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Yithian/Special Abilities/Mind Swap", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Yithians treat all knowledge skills as class skills.", 
-                    "name": "Scholar", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Yithian/Special Abilities/Scholar", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Untold eons ago, the yithians inhabited a dying world. To escape their doomed planet, they cast their minds through time and space, eventually coming to rest in the strange, alien bodies they possess today. While these strange beings now reside in a distant galaxy, the yithians make use of their ability to astrally project to explore other planets, eager to find new worlds to explore.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>When a yithian arrives upon a new world, it often swaps minds with the creatures it encounters there so as to experience that world as if it were a native. Those who spend time in a yithian's body rarely tell of the strange times they have experienced, for yithians guard themselves well, and leave those they use in this manner amnesiacs who remember the truth only as fragmentary nightmares.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "105 (14d8+42); fast healing 5", 
-    "reach": "10 ft.", 
-    "wisdom": "19", 
-    "creature_type": "Aberration", 
-    "special_qualities": "scholar", 
-    "dr": "10/magic", 
-    "name": "Yithian", 
-    "base_attack": "+10", 
-    "skills": "Climb +14, Diplomacy +18, Heal +18, Knowledge (arcana, engineering, geography, history) +21, Knowledge (planes) +24, Linguistics +21, Perception +25, Sense Motive +22, Use Magic Device +18", 
-    "reflex": "+5", 
-    "cmd": "28", 
-    "cmb": "+17", 
-    "will": "+15", 
-    "url": "pfsrd://Bestiary 3/Monsters/Yithian", 
-    "organization": "solitary, pair, band (3-9), or enclave (10-100)"
+      ]
+    },
+    {
+      "body": "<p>Множество эонов назад йитианцы населяли умирающий мир. Чтобы спастись со своей обречённой планеты, они отправили свои сознания сквозь время и пространство, в конце концов обретя покой в странных, чужеродных телах, которыми обладают сегодня. Хотя эти странные существа теперь обитают в далёкой галактике, йитианцы используют свою способность к астральной проекции для исследования других планет, стремясь найти новые миры для изучения.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Когда йитианец прибывает в новый мир, он часто обменивается сознанием с существами, которых встречает там, чтобы воспринимать этот мир как местный житель. Те, кто проводит время в теле йитианца, редко рассказывают о странных событиях, которые они пережили, потому что йитианцы хорошо защищают себя и оставляют тех, кого используют таким образом, страдающими амнезией, помнящими правду лишь в виде отрывочных кошмаров.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "105 (14d8+42); быстрое исцеление 5",
+  "reach": "10 футов",
+  "wisdom": "19",
+  "creature_type": "Аберрация",
+  "special_qualities": "учёный",
+  "dr": "10/магия",
+  "name": "Йитианец",
+  "base_attack": "+10",
+  "skills": "Внимание +25, Дипломатия +18, Знание (география, инженерное дело, история, магия) +21, Знание (планы) +24, Использование магических устройств +18, Лазание +14, Лечение +18, Проницательность +22, Языкознание +21",
+  "reflex": "+5",
+  "cmd": "28",
+  "cmb": "+17",
+  "will": "+15",
+  "url": "pfsrd://Bestiary 3/Monsters/Yithian",
+  "organization": "одиночка, пара, банда (3-9) или анклав (10-100)"
 }

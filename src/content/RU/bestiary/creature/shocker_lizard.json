@@ -1,89 +1,89 @@
 {
-    "dexterity": "15", 
-    "ac": "16, touch 13, flat-footed 14 (+2 Dex, +3 natural, +1 size)", 
-    "special_attacks": "shock", 
-    "intelligence": "2", 
-    "racial_modifiers": "+2 Perception, +4 Stealth", 
-    "melee": "bite +4 (1d4)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "40 ft., climb 20 ft., swim 20 ft.", 
-    "alignment": "N", 
-    "size": "Small", 
-    "strength": "10", 
-    "constitution": "13", 
-    "immune": "electricity", 
-    "treasure": "incidental", 
-    "init": "+6", 
-    "environment": "warm marshes", 
-    "source": "Bestiary", 
-    "charisma": "6", 
-    "fortitude": "+4", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Skill Focus (Stealth)", 
-    "senses": "darkvision 60 ft., electricity sense, low-light vision; Perception +8", 
-    "description": "This dog-sized lizard has two horns, one on either side of its head, and green scales that crackle with sparks of lightning.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "15, касание 12, врасплох 13 (+2 Лвк, +3 естественная)",
+  "special_attacks": "разряд",
+  "intelligence": "2",
+  "racial_modifiers": "+2 к Вниманию, +4 к Скрытности",
+  "melee": "укус +4 (1d4)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "40 футов, лазание 20 футов, плавание 20 футов",
+  "alignment": "Н",
+  "size": "Небольшой",
+  "strength": "10",
+  "constitution": "13",
+  "immune": "электричество",
+  "treasure": "скудные",
+  "init": "+6",
+  "environment": "тёплые болота",
+  "source": "Bestiary",
+  "charisma": "6",
+  "fortitude": "+4",
+  "type": "creature",
+  "feats": "Улучшенная инициатива, Эксперт (Скрытность)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение, чутьё на электричество; Внимание +8",
+  "description": "Эта рептилия размером примерно с собаку. У неё два рога, расположенных по сторонам головы, и зелёная чешуя, потрескивающая от электрических разрядов.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Shocker Lizard/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Shocker Lizard/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Shocker lizards automatically detect any electrical discharges within 100 feet.", 
-                    "name": "Electricity Sense", 
-                    "url": "pfsrd://Bestiary/Monsters/Shocker Lizard/Special Abilities/Electricity Sense", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Shocker lizards can deliver an electrical shock to a single opponent within 5 feet. This attack deals 1d8 points of nonlethal electricity damage to living opponents (Reflex DC 12 half). This save DC is Constitution-based. Additionally, if two or more shocker lizards are within 20 feet of each other, they can work together to create a lethal shock once every 1d4 rounds. This effect has a radius of 20 feet, centered on any one contributing lizard. All creatures within that radius take 2d8 points of lethal electricity damage for each lizard contributing to the shock, to a maximum of 12d8. A Reflex save (DC 10 + the number of lizards contributing) halves the damage.", 
-                    "name": "Shock", 
-                    "url": "pfsrd://Bestiary/Monsters/Shocker Lizard/Special Abilities/Shock", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "электрические ящеры способны нанести удар током одному противнику, находящемуся в пределах 5 футов. Эта атака наносит 1d8 несмертельного урона электричеством живым существам (испытание Реакции со СЛ 12 уменьшает этот урон вдвое). СЛ этого испытания зависит от Выносливости электрического ящера. Кроме этого, если два или более ящера находятся в пределах 20 футов друг от друга, они могут генерировать смертельный разряд один раз за каждые 1d4 раунда. Этот эффект действует в радиусе 20 футов вокруг любого из участвующих ящеров. Все существа в области действия получают 2d8 смертельного урона электричеством за каждого из участвующих ящеров вплоть до максимального урона 12d8. Испытание Реакции (СЛ 10 + количество участвующих ящеров) уменьшает этот урон вдвое.",
+          "name": "Разряд (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Shocker Lizard/Special Abilities/Electricity Sense",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>A shocker lizard has a pale yellow underside, with bright green scales elsewhere on its 3-foot-long body, and weighs about 25 pounds. Shocker lizards tend toward group living, as their electrical abilities grow in power when they are close to another lizard. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A shocker lizard colony is usually located near a source of water. Once the colony has settled on a location, the lizards become very territorial and attack anything that intrudes on them. A solitary shocker lizard is a timid and hesitant creature&mdash;but when several of them gather they become formidable and fearsome opponents capable of killing creatures several times their own size.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A shocker lizard relies on its electricity abilities in combat, and a lizard tends to bite only after its shock has rendered an opponent unconscious, or when the shock seems to have no effect at all. A solitary lizard flees once it delivers its shocks, but if other shocker lizards are nearby, they all hone in on their comrade's discharges and attempt to administer lethal shocks to their foe.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Many have attempted to capture and tame shocker lizards, but this often proves a difficult and painful task. Alone and in captivity, shocker lizards tend to wither and die swiftly unless their keepers spend a lot of time grooming and playing with the lizards to keep them company. Kept in pairs or larger numbers, captive shocker lizards thrive, but their increasing electrical ability makes them more difficult to manage for keepers who aren't themselves immune to electricity.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "электрический ящер автоматически обнаруживает любые электрические разряды в пределах 100 футов.",
+          "name": "Чутьё на электричество (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Shocker Lizard/Special Abilities/Shock",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "19 (3d10+3)", 
-    "wisdom": "13", 
-    "creature_type": "Magical Beast", 
-    "name": "Shocker Lizard", 
-    "base_attack": "+3", 
-    "skills": "Climb +8, Perception +8, Stealth +17, Swim +8", 
-    "reflex": "+5", 
-    "cmd": "14 (18 vs. trip)", 
-    "cmb": "+2", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary/Monsters/Shocker Lizard", 
-    "organization": "solitary, pair, clutch (3-6), or colony (7-12)"
+      ]
+    },
+    {
+      "body": "<p>Ярко-зелёная чешуя покрывает всё тело электрического ящера за исключением бледно-жёлтого брюха. Длина этой рептилии - 3 фута, а вес - около 25 фунтов. Электрические ящеры предпочитают обитать группами, поскольку их электрические способности усиливаются вблизи от сородичей.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Колония этих существ обычно находится недалеко от источника воды. Когда ящеры окончательно поселились в определённом месте, они становятся крайне территориальными и нападают на всех нарушителей. Одинокий электрический ящер боязлив и осторожен, но группа из нескольких рептилий представляет серьёзную угрозу и способна убить существо в несколько раз больше их самих по размеру.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>В бою ящеры полагаются на свои электрические способности, кусаясь лишь в случае, когда противник потерял сознание или невосприимчив к электричеству. Одинокий ящер старается сбежать, ударив противника током, но если поблизости находятся другие электрические ящеры, они замечают его разряды и стараются объединиться и убить противника смертельным разрядом.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Многие пытались поймать и приручить этих существ, но это очень сложная и болезненная задача. Оказавшись в неволе и одиночестве, электрические ящеры быстро слабеют и умирают, если хозяин не проводит достаточно много времени, ухаживая за ящером и играя с ним. При проживании в неволе парами или группами электрические ящеры чувствуют себя превосходно, но их возросшие электрические способности значительно осложняют содержание, если у хозяина нет невосприимчивости к электричеству.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "19 (3d10+3)",
+  "wisdom": "13",
+  "creature_type": "Волшебный зверь",
+  "name": "Электрический ящер",
+  "base_attack": "+3",
+  "skills": "Внимание +8, Лазание +8, Плавание +8, Скрытность +17",
+  "reflex": "+5",
+  "cmd": "14 (18 против сбивания с ног)",
+  "cmb": "+2",
+  "will": "+2",
+  "url": "pfsrd://Bestiary/Monsters/Shocker Lizard",
+  "organization": "одиночка, пара, выводок (3-6) или колония (7-12)"
 }

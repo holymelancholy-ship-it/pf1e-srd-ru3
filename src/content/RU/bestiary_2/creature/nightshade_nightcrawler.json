@@ -1,111 +1,111 @@
 {
-    "dexterity": "10", 
-    "ac": "33, touch 6, flat-footed 33 (+27 natural, -4 size)", 
-    "special_attacks": "channel negative energy (9d6, DC 31, 9/day), energy drain (1 level, DC 28), swallow whole (4d10+22 bludgeoning plus energy drain, AC 23, 31 hp)", 
-    "intelligence": "20", 
-    "racial_modifiers": "+8 Stealth in dim light and darkness", 
-    "melee": "bite +32 (4d10+18/19-20 plus 4d6 cold and grab), sting +32 (4d6+18/19-20 plus 4d6 cold and poison)", 
-    "cr": "18", 
-    "xp": "153,600", 
-    "speed": "30 ft., burrow 60 ft.", 
-    "alignment": "CE", 
-    "size": "Gargantuan", 
-    "languages": "Abyssal, Common, Infernal; telepathy 100 ft.", 
-    "strength": "41", 
-    "constitution": "-", 
-    "space": "20 ft.", 
-    "treasure": "standard", 
-    "init": "+4", 
-    "environment": "any (Negative Energy Plane)", 
-    "source": "Bestiary 2", 
-    "charisma": "23", 
-    "immune": "cold, undead traits", 
-    "fortitude": "+16", 
-    "spells": [
+  "dexterity": "10",
+  "ac": "37, касание 10, врасплох 37 (+27 естественная)",
+  "special_attacks": "проведение негативной энергии (9d6, СЛ 31, 9/день), вытягивание жизни (1 уровень, СЛ 28), проглатывание (4d10+22 дробящего урона и вытягивание жизни, КБ 23, 31 ПЗ)",
+  "intelligence": "20",
+  "racial_modifiers": "+8 к Скрытности в темноте и при тусклом свете",
+  "melee": "укус +32 (4d10+18/19-20 и 4d6 урона холодом и захват), жало +32 (4d6+18/19-20 и 4d6 урона холодом и яд)",
+  "cr": "18",
+  "xp": "153600",
+  "speed": "30 футов, рытье 60 футов",
+  "alignment": "ХЗ",
+  "size": "Гигантский (высокий)",
+  "languages": "дьявольский, всеобщий, демонический; телепатия 100 футов",
+  "strength": "41",
+  "constitution": "-",
+  "space": "20 футов",
+  "treasure": "обычные",
+  "init": "+4",
+  "environment": "любая (План негативной энергии)",
+  "source": "Bestiary 2",
+  "charisma": "23",
+  "immune": "холод, особенности нежити",
+  "fortitude": "+16",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 18; концентрация +24):</b></p>\n<ul>\n    <li>Постоянно - хождение по воздуху, обнаружение магии, волшебный клык.</li>\n    <li>Неограниченно - болезнь (СЛ 20), кромешная тьма, высшее рассеивание магии, невидимость, нечестивая погибель (СЛ 20).</li>\n    <li>3/день - быстрый конус холода (СЛ 21), замешательство (СЛ 20), ускорение, паралич (чудовище) (СЛ 21).</li>\n    <li>1/день - палец смерти (СЛ 23), массовый паралич (чудовище) (СЛ 25), планарный переход (СЛ 23), призыв (8 круг, 6 высших теней).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Защитная стойка, Подчинение нежити, Критическая точность, Жестокий удар++, Улучшенный критический удар (укус), Улучшенный критический удар (жало), Улучшенная инициатива, Жестокий удар+, Стальная воля, Сокрушительный удар, Быстрое псевдозаклинание (конус холода), Критическое ошеломление, Жестокий удар",
+  "senses": "тёмное зрение, ночное зрение 120 футов, обнаружение магии, сумеречное зрение, виброчувствительность 120 футов; Внимание +33",
+  "description": "Этот огромный червь покрыт панцирями мёртвенно-чёрной хитиновой брони. Его зубастая пасть зияет, как пещера.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightcrawler/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 18th; concentration +24)<p class=\"stat-block-2\">Constant-<i>air walk</i>, <i>detect magic</i>, <i>magic fang</i></p><p class=\"stat-block-2\">At will-<i>contagion</i> (DC 20), <i>deeper darkness</i>, <i>greater dispel magic</i>, <i>invisibility</i>, <i>unholy blight</i> (DC 20)</p><p class=\"stat-block-2\">3/day-quickened <i>cone of cold</i> (DC 21), <i>confusion</i> (DC 20), <i>haste</i>, <i>hold monster</i> (DC 21)</p><p class=\"stat-block-2\">1/day-<i>finger of death</i> (DC 23), <i>mass hold monster</i> (DC 25), <i>plane shift</i> (DC 23), summon (level 8, 6 greater shadows)</p>"
+          "body": "существо, проглоченное ночным ползуном, получает 1 отрицательный уровень каждый раунд.",
+          "name": "Вытягивание жизни (Energy Drain) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightcrawler/Special Abilities/Energy Drain",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "жало - ранение; Испытание: Стойкости со СЛ 28; Частота: 1/раунд до 6 раундов; Действие: вытягивание 1d4 Вын и 1 отрицательный уровень; Лечение: 3 испытания подряд. СЛ испытания основана на Харизме.",
+          "name": "Яд (Poison) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightcrawler/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Nightshade Venom",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightcrawler/Special Abilities/Poison/Nightshade Venom",
+              "contracted": "ранение",
+              "effect": "1d4 Constitution drain and 1 negative level",
+              "subtype": "poison",
+              "cure": "3 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 28",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Expertise, Command Undead, Critical Focus, Greater Vital Strike, Improved Critical (bite), Improved Critical (sting), Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, Quicken Spell-Like Ability (cone of cold), Staggering Critical, Vital Strike", 
-    "senses": "darksense, darkvision 120 ft., detect magic, low-light vision, tremorsense 120 ft.; Perception +33", 
-    "description": "This immense worm is covered with plates of dead-black, chitinous armor. Its toothy maw yawns like a cave.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightcrawler/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A creature that has been swallowed whole by a nightcrawler gains 1 negative level each round.", 
-                    "name": "Energy Drain", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightcrawler/Special Abilities/Energy Drain", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The save DC is Charisma-based. Sting:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightcrawler/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Nightshade Venom", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightcrawler/Special Abilities/Poison/Nightshade Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d4 Constitution drain and 1 negative level", 
-                            "subtype": "poison", 
-                            "cure": "3 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 28", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Although the nightcrawler might appear to be little more than an immense and frightening vermin, with its centipede-like body and numerous glowing eyes, it is actually incredibly intelligent. When not cleansing the deep caverns of life, the nightcrawler spends its time plotting how best to carry out its own private stages of the overall nightshade plan to expunge life from all worlds, conferring with its undead minions and, when necessary, observing living creatures from afar while invisible to learn about hidden enclaves that its depredations might otherwise have missed.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>It would be one thing if the nightcrawlers remained in the deep caverns, for these regions are rife with foul life the world is better off without. Yet unfortunately for those who dwell upon the surface, nightcrawlers often crawl up through the tunnels to bring their devastation to the night above. Although they always retreat underground before the first tentative rays of dawn color the eastern skies, they can spread an incredible amount of ruin in the span of a few short hours each night.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A nightcrawler is 60 feet long and weighs 10,000 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "312 (25d8+200)", 
-    "weaknesses": "light aversion", 
-    "reach": "20 ft.", 
-    "wisdom": "21", 
-    "creature_type": "Undead", 
-    "dr": "15/good and silver", 
-    "name": "Nightshade, Nightcrawler", 
-    "base_attack": "+18", 
-    "skills": "Intimidate +34, Knowledge (arcana) +33, Knowledge (planes) +30, Knowledge (religion) +33, Perception +33, Sense Motive +33, Spellcraft +33, Stealth +16 (+24 in darkness), Swim +40", 
-    "reflex": "+10", 
-    "cmd": "47 (can't be tripped)", 
-    "cmb": "+37 (+41 grapple)", 
-    "will": "+23", 
-    "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightcrawler", 
-    "aura": "desecrating aura (30 ft.)", 
-    "sr": "29", 
-    "organization": "solitary or pair", 
-    "creature_subtype": "extraplanar, nightshade"
+      ]
+    },
+    {
+      "body": "<p>Хотя ночной ползун может показаться не более, чем огромным и пугающим паразитом, с телом, похожим на многоножку, и многочисленными светящимися глазами, на самом деле он невероятно умён. Когда он не очищает глубокие пещеры от жизни, ночной ползун тратит время на планирование того, как лучше всего выполнить свои частные этапы общего плана ночных теней по искоренению жизни во всех мирах, совещаясь со своими приспешниками-нежитью и, при необходимости, наблюдая за живыми существами издалека, будучи невидимым, чтобы узнать о скрытых анклавах, которые в противном случае мог бы не заметить при нападениях.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ещё бы ничего, если бы ночные ползуны оставались в глубоких пещерах, потому что эти регионы кишат отвратительным и формами жизни, без которой миру было бы лучше. И всё же, к несчастью для тех, кто живет на поверхности, ночные ползуны ползают по туннелям, чтобы принести опустошение в ночь наверху. Хотя они всегда уходят под землю до того, как первые робкие лучи рассвета окрашивают небеса востока, они успевают посеять невероятное количество разрушения всего за несколько коротких часов каждую ночь.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ночной ползун имеет длину 60 футов и весит 10 000 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "312 (25d8+200)",
+  "weaknesses": "светонепереносимость",
+  "reach": "20 футов",
+  "wisdom": "21",
+  "creature_type": "Нежить",
+  "dr": "15/добро и серебро",
+  "name": "Ночной ползун",
+  "base_attack": "+18",
+  "skills": "Запугивание +34, Знание (магия) +33, Знание (планы) +30, Знание (религия) +33, Внимание +33, Проницательность +33, Колдовство +33, Скрытность +16 (+24 в темноте), Плавание +40",
+  "reflex": "+10",
+  "cmd": "47 (не может быть сбит с ног)",
+  "cmb": "+37 (+41 к захвату)",
+  "will": "+23",
+  "url": "pfsrd://Bestiary 2/Monsters/Nightshade/Nightcrawler",
+  "aura": "оскверняющая аура (30 футов)",
+  "sr": "29",
+  "organization": "одиночка или пара",
+  "creature_subtype": "экстрапланарный, nightshade"
 }

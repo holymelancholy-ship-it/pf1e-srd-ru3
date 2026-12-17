@@ -1,84 +1,84 @@
 {
-    "dexterity": "13", 
-    "ac": "21, touch 7, flat-footed 20 (+1 Dex, +14 natural, -4 size)", 
-    "intelligence": "-", 
-    "racial_modifiers": "+8 Climb+4 Perception+4 Stealth (+8 in webs)", 
-    "melee": "bite +15 (3d6+18 plus poison)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "30 ft., climb 30 ft.", 
-    "alignment": "N", 
-    "size": "Gargantuan", 
-    "strength": "35", 
-    "constitution": "24", 
-    "space": "20 ft.; Reach 20 ft.", 
-    "treasure": "incidental", 
-    "init": "+1", 
-    "environment": "any forests", 
-    "source": "Bestiary 2", 
-    "charisma": "2", 
-    "immune": "mind-affecting effects", 
-    "fortitude": "+14", 
-    "type": "creature", 
-    "senses": "darkvision 60 ft., tremorsense 60 ft.; Perception +4", 
-    "description": "A massive tarantula covered in bristly hairs strides forward with deliberate steps, its eight eyes scanning for prey.", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "25, касание 11, врасплох 24 (+1 Лвк, +14 естественная)",
+  "intelligence": "-",
+  "racial_modifiers": "+4 к Вниманию, +8 к Лазанию, +4 к Скрытности (+8 в паутине)",
+  "melee": "укус +15 (3d6+18 и яд)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "30 футов, лазание 30 футов",
+  "alignment": "Н",
+  "size": "Гигантский (высокий)",
+  "strength": "35",
+  "constitution": "24",
+  "space": "20 футов",
+  "treasure": "скудные",
+  "init": "+1",
+  "environment": "любые леса",
+  "source": "Bestiary 2",
+  "charisma": "2",
+  "immune": "воздействующие на разум эффекты",
+  "fortitude": "+14",
+  "type": "creature",
+  "senses": "виброчувствительность 60 футов, ночное зрение 60 футов; Внимание +4",
+  "description": "Покрытый жёсткими волосками гигантский тарантул неторопливо ползёт вперёд, всеми восемью глазами выискивая добычу.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Tarantula/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Tarantula/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A tarantula can throw barbed hairs from its back at a creature as a ranged touch attack (range increment 20 feet). A creature struck by these hairs must make a DC 22 Fort save or be nauseated for 1d6 rounds. A creature that attacks a giant tarantula with a non-reach melee weapon must make a DC 22 Reflex save to avoid being struck by these hairs. The save DC is Con-based.", 
-                    "name": "Barbed Hairs", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Tarantula/Special Abilities/Barbed Hairs", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Save DC is Con-based with a +2 racial bonus. Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Tarantula/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Giant Tarantula Venom", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Tarantula/Special Abilities/Poison/Giant Tarantula Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d6 Strength", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 24", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
+          "body": "тарантул способен выстреливать в противников зазубренными щетинками в качестве дистанционной атаки касанием (шаг дистанции 20 футов). В случае успешной атаки цель проходит испытание Стойкости со СЛ 22 и при провале становится мучима тошнотой на 1d6 раундов. Существо, атакующее гигантского тарантула в ближнем бою оружием без свойства «длинное», должно пройти испытание Реакции со СЛ 22, чтобы не уколоться о щетинки. СЛ испытания зависит от Выносливости гигантского тарантула.",
+          "name": "Зазубренные щетинки (Barbed Hairs) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Tarantula/Special Abilities/Barbed Hairs",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "укус - ранение; Испытание: Стойкости со СЛ 24; Частота: 1/раунд до 6 раундов; Действие: 1d6 урона Сил; Лечение: два испытания подряд. СЛ испытания зависит от Выносливости гигантского тарантула и получает модификатор народа +2.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Tarantula/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Giant Tarantula Venom",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Tarantula/Special Abilities/Poison/Giant Tarantula Venom",
+              "contracted": "ранение",
+              "effect": "1d6 Strength",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 24",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "115 (10d8+70)", 
-    "wisdom": "10", 
-    "defensive_abilities": "barbed hairs", 
-    "creature_type": "Vermin", 
-    "ranged": "barbed hairs +4 touch (nausea)", 
-    "name": "Spider, Giant Tarantula", 
-    "base_attack": "+7", 
-    "skills": "Climb +28, Perception +4, Stealth -7 (-3 in webs)", 
-    "reflex": "+4", 
-    "cmd": "34 (46 vs. trip)", 
-    "cmb": "+23", 
-    "will": "+3", 
-    "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Tarantula", 
-    "organization": "solitary, pair, or colony (3-8)"
+      ]
+    }
+  ],
+  "hp": "115 (10d8+70)",
+  "wisdom": "10",
+  "defensive_abilities": "зазубренные щетинки",
+  "creature_type": "Вредитель",
+  "ranged": "зазубренные щетинки +4 (дистанционная атака касанием, тошнота)",
+  "name": "Гигантский Тарантул",
+  "base_attack": "+7",
+  "skills": "Внимание +4, Лазание +28, Скрытность -7 (-3 в паутине)",
+  "reflex": "+4",
+  "cmd": "34 (46 против сбивания с ног)",
+  "cmb": "+23",
+  "will": "+3",
+  "url": "pfsrd://Bestiary 2/Monsters/Spider/Giant Tarantula",
+  "organization": "одиночка, пара или колония (3-8)"
 }

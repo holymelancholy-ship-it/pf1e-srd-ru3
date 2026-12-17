@@ -1,91 +1,91 @@
 {
-    "dexterity": "17", 
-    "ac": "26, touch 12, flat-footed 23 (+3 Dex, +14 natural, -1 size)", 
-    "special_attacks": "blood drain (1d4 Con), bloodspray", 
-    "intelligence": "15", 
-    "melee": "bite +16 (2d6+6), 2 claws +16 (1d8+6), 4 tentacles +14 (1d6+3 and grab)", 
-    "cr": "13", 
-    "xp": "25,600", 
-    "speed": "40 ft., climb 40 ft., fly 40 ft. (perfect)", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Aklo; chemical communication", 
-    "strength": "22", 
-    "constitution": "26", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+3", 
-    "environment": "any underground", 
-    "source": "Bestiary 3", 
-    "charisma": "16", 
-    "fortitude": "+15", 
-    "type": "creature", 
-    "feats": "Bleeding Critical, Critical Focus, Flyby Attack, Great Fortitude, Improved Bull Rush, Lightning Reflexes, Multiattack, Power Attack", 
-    "senses": "bloodsense, darkvision 30 ft.; Perception +21", 
-    "description": "With an armored spherical body, numerous tentacular legs,  and a multi-eyed visage, this creature is truly hideous.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "27, касание 13, врасплох 24 (+3 Лвк, +14 естественная)",
+  "special_attacks": "брызги крови, кровопийца (1d4 Выносливости)",
+  "intelligence": "15",
+  "melee": "укус +16 (2d6+6), 2 удара когтями +16 (1d8+6), 4 щупальца +14 (1d6+3 и захват)",
+  "cr": "13",
+  "xp": "25600",
+  "speed": "40 футов, лазание 40 футов, полёт 40 футов (безупречная маневренность)",
+  "alignment": "НЗ",
+  "size": "Крупный (высокий)",
+  "languages": "акло; химическое общение",
+  "strength": "22",
+  "constitution": "26",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+3",
+  "environment": "любые подземелья",
+  "source": "Bestiary 3",
+  "charisma": "16",
+  "fortitude": "+15",
+  "type": "creature",
+  "feats": "Атака в полёте, Внушительная стойкость, Критическая точность, Критическое кровотечение, Молниеносная реакция, Мультиатака, Сокрушительный удар, Таран&#43;",
+  "senses": "ночное зрение 30 футов, чутьё крови; Внимание +21",
+  "description": "Это существо с бронированным сферическим телом, многочисленными щупальцевыми ногами и многоглазым лицом поистине отвратительно.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Ghorazagh/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Ghorazagh/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A ghorazagh notices living creatures within 60 feet just as if it possessed the blindsight ability.", 
-                    "name": "Bloodsense", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Ghorazagh/Special Abilities/Bloodsense", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once every 1d4 rounds, a ghorazagh can unleash a 20-foot cone of blood and eldritch enzymes. Any living creature struck by a ghorazagh's bloodspray must make a DC 25 Fortitude save or be affected as by the spell slow. A slowed creature struck by a ghorazagh's bloodspray a second time must make an additional save or be paralyzed. These effects last for 2d6 rounds. A ghorazagh can also consciously alter its enzymes, producing a spray that removes all effects of this ability. The save DC is Constitution-based.", 
-                    "name": "Bloodspray", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Ghorazagh/Special Abilities/Bloodspray", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Ghorazaghs can communicate with other ghorazaghs within 60 feet via pheromone transmission. In a ghorazagh hive, this range extends to cover the entire hive. This is a silent and instantaneous mode of communication that only ghorazaghs can understand.", 
-                    "name": "Chemical Communication", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Ghorazagh/Special Abilities/Chemical Communication", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "раз в 1d4 раунда гхоразах может выпустить 20-футовый конус крови и жутких ферментов. Любое живое существо, поражённое брызгами крови гхоразаха, должно пройти испытание Стойкости со СЛ 25 и при провале на него действует эффект заклинания <i>замедление</i>. Если замедленное существо попадает под брызги крови гхоразаха во второй раз, оно должно пройти дополнительное испытание и при провале окажется парализовано. Эти эффекты длятся 2d6 раундов. Гхоразах также может сознательно изменять свои ферменты, производя брызги, способные устранить все эффекты этой способности. СЛ испытания основана на Выносливости.",
+          "name": "Брызги крови (Bloodspray) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Ghorazagh/Special Abilities/Bloodsense",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Ghorazaghs&mdash;or gore weavers&mdash;float like tumorous specters through the deepest, most alien cavities of the lightless underground, preying upon the wretched vermin of those horrid places. Cunning, with minds and drives unknowable and obscene to those of lands above, the gore weavers only recently became aware of the fertility and bounty of the surface world and are now slowly turning their ebon eyes upward.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "гхоразахи могут общаться друг с другом в пределах 60 футов посредством передачи феромонов. В пределах своего улья гхоразахи могут общаться без ограничений дальности. Это безшумный и мгновенный способ общения, который могут понять только гхоразахи.",
+          "name": "Химическое общение (Chemical Communication) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Ghorazagh/Special Abilities/Bloodspray",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>While ghorazaghs can digest nearly anything, they are incapable of digesting blood. Their digestive systems process flesh, bone, and all other organic material, filtering out blood and storing it in large reservoirs within their bodies, whereupon the blood is mixed internally with mucus and other strange fluids to form a thick, gluelike substance. While a ghorazagh can spray this fluid as an attack to impede prey, the primary use of the foul substance is as a building material. Ghorazagh hives are constructed entirely of this material, which when it dries has the strength of metal while retaining a dark red resinlike appearance. A ghorazagh hive is a nightmare place as a result&mdash;twisting tunnels with an eerily organic appearance that can wind for miles on end.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "гхоразах замечает живых существ в пределах 60 футов, как если бы обладал слепозрением.",
+          "name": "Чутьё крови (Bloodsense) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Ghorazagh/Special Abilities/Chemical Communication",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "187 (15d8+120)", 
-    "weaknesses": "vulnerable to sonic", 
-    "reach": "10 ft.", 
-    "wisdom": "17", 
-    "creature_type": "Aberration", 
-    "name": "Ghorazagh", 
-    "base_attack": "+11", 
-    "skills": "Bluff +18, Climb +14, Fly +27, Knowledge (dungeoneering) +17, Perception +21, Stealth +17, Survival +21", 
-    "reflex": "+10", 
-    "cmd": "31", 
-    "cmb": "+18", 
-    "will": "+12", 
-    "url": "pfsrd://Bestiary 3/Monsters/Ghorazagh", 
-    "organization": "solitary, pair, colony (3-9), or hive (10-40, including 6 brood guards of 17 HD and 1 hive lord of 21 HD)"
+      ]
+    },
+    {
+      "body": "<p>Гхоразахи — или ткачи крови — плывут, как опухолевые призраки, в самых глубоких и чуждых полостях не знавших света подземелий, охотясь на жалких паразитов этих ужасных мест. Хитрые, наделённые разумом и стремлениями, непостижимыми и непристойными для жителей верхних земель, ткачи крови лишь недавно осознали плодородие и щедрость поверхностного мира и теперь медленно обращают чёрные глаза вверх.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Гхоразахи могут переваривать практически всё, но не способны переваривать кровь. Их пищеварительная система перерабатывает плоть, кости и другие органические материалы, фильтруя кровь и сохраняя её в больших резервуарах внутри тела, после чего кровь смешивается внутри со слизью и другими странными жидкостями, образуя густую клейкую субстанцию. Хотя гхоразах может распылять эту жидкость для нападения, чтобы замедлить добычу, в основном это отвратительное вещество используется в качестве строительного материала. Ульи гхоразахов полностью построены из этого материала, который при высыхании приобретает прочность металла, сохраняя при этом тёмно-красный смолоподобный вид. В результате улей гхоразахов является кошмарным местом: извилистые туннели устрашающе органического вида, которые могут виться многие мили.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "187 (15d8+120)",
+  "weaknesses": "уязвимость к звуку",
+  "reach": "10 футов",
+  "wisdom": "17",
+  "creature_type": "Аберрация",
+  "name": "Гхоразах",
+  "base_attack": "+11",
+  "skills": "Блеф +18, Внимание +21, Выживание +21, Знание (подземелья) +17, Лазание +14, Полёт +27, Скрытность +17",
+  "reflex": "+10",
+  "cmd": "31",
+  "cmb": "+18",
+  "will": "+12",
+  "url": "pfsrd://Bestiary 3/Monsters/Ghorazagh",
+  "organization": "одиночка, пара, колония (3-9) или улей (10-40 включая 6 стражей выводка с 17 КЗ и 1 владыку улья с 21 КЗ)"
 }

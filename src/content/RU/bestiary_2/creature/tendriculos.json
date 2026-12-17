@@ -1,68 +1,68 @@
 {
-    "dexterity": "9", 
-    "ac": "19, touch 7, flat-footed 19 (-1 Dex, +12 natural, -2 size)", 
-    "special_attacks": "paralysis (3d6 rounds, DC 18), swallow whole (2d6 acid damage plus paralysis, AC 15, 7 hp)", 
-    "intelligence": "3", 
-    "racial_modifiers": "+8 Stealth in undergrowth", 
-    "melee": "bite +11 (2d6+7 plus grab), 2 tentacles +6 (1d6+3 plus grab)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "20 ft.", 
-    "alignment": "N", 
-    "size": "Huge", 
-    "languages": "Sylvan (cannot speak)", 
-    "strength": "24", 
-    "constitution": "18", 
-    "space": "15 ft.", 
-    "treasure": "standard", 
-    "init": "+3", 
-    "environment": "temperate or warm forests", 
-    "source": "Bestiary 2", 
-    "charisma": "3", 
-    "immune": "acid, plant traits", 
-    "fortitude": "+10", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Skill Focus (Stealth)", 
-    "senses": "low-light vision; Perception +7", 
-    "description": "This plant's thick trunk is capped by a crown of wide leaves, whipping vines, mushrooms, and a ravenous purple maw.", 
-    "sections": [
-        {
-            "body": "<p>A tendriculos is a creature brought into being through a corruption of nature, often where foul magic has seeped into the environs for many years, or where the boundaries between the Material Plane and the mysterious realm of the fey have worn thin. Tales and myths speak of arcane manipulation from other planes, while others speak of a tendriculos as being the manifestation of an angered spirit of nature. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A voracious carnivore, the tendriculos is an active hunter when it needs to be but it prefers to rely on ambush tactics, choosing well-traveled areas in the forest where it can lie in wait in the undergrowth. The creature is quick to swallow any prey it happens to catch in its vines, relying upon the acid-filled reservoir in its trunk to finish off prey that may still have a bit of fight left in it. This acid not only consumes organic material with shocking ease, but also contains a powerful paralytic enzyme that further reduces a creature's chance of escape once it's been gulped down by the plant.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although incapable of speech itself, the tendriculos generally understands a handful of words in a single language (usually Sylvan). While they tend to see all smaller creatures as nothing more than food, tales exist of certain creatures, particularly fey or druids, having secured a sort of alliance with local tendriculoses. In such cases, the tendriculos is more than willing to serve its ally as a guardian, so long as the ally is diligent at providing the plant with a regular supply of food.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The fact that a tendriculos displays a curious mix of plant, fungal, and even animal traits (in the form of its almost fleshy, toothed maw) has long intrigued sages. That the creature is a plant is firmly established, yet it lays egg-like spheres when the need to reproduce strikes. These &ldquo;eggs&rdquo; are in fact massive, puffball-like fungi filled with spores&mdash;when jostled, the cloud of spores that is released can carry for miles, ensuring that a single tendriculos can seed a huge territory.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A tendriculos is 20 feet tall and weighs 3,500 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "76 (9d8+36); regeneration 10 (bludgeoning or fire)", 
-    "reach": "15 ft.", 
-    "wisdom": "8", 
-    "creature_type": "Plant", 
-    "name": "Tendriculos", 
-    "base_attack": "+6", 
-    "skills": "Perception +7, Stealth +1 (+9 in undergrowth)", 
-    "reflex": "+4", 
-    "cmd": "24 (can't be tripped)", 
-    "cmb": "+15 (+19 grapple)", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 2/Monsters/Tendriculos", 
-    "organization": "solitary, pair, or grove (3-6)"
+  "dexterity": "9",
+  "ac": "21, касание 9, врасплох 21 (-1 Лвк, +12 естественная)",
+  "special_attacks": "паралич (3d6 раундов, СЛ 18), проглатывание (2d6 урона кислотой и паралич, КБ 16, 7 ПЗ)",
+  "intelligence": "3",
+  "racial_modifiers": "+8 к Скрытности в подлеске",
+  "melee": "укус +11 (2d6+7 и захват), 2 удара щупальцами +6 (1d6+3 и захват)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "20 футов",
+  "alignment": "Н",
+  "size": "Огромный (высокий)",
+  "languages": "сильван (не может говорить)",
+  "strength": "24",
+  "constitution": "18",
+  "space": "15 футов",
+  "treasure": "обычные",
+  "init": "+3",
+  "environment": "умеренные или теплые леса",
+  "source": "Bestiary 2",
+  "charisma": "3",
+  "immune": "кислота, особенности растений",
+  "fortitude": "+10",
+  "type": "creature",
+  "feats": "Молниеносная реакция, Сокрушительный удар, Стальная воля, Улучшенная инициатива, Эксперт (Скрытность)",
+  "senses": "сумеречное зрение; Внимание +7",
+  "description": "Толстый ствол этого растения увенчан кроной из широких листьев, увенчанной лозами, грибами и хищной пурпурной пастью.",
+  "sections": [
+    {
+      "body": "<p>Тендрикулос - это существо, появившееся в результате искажения природы, чаще всего там, где грязная магия просачивается в окрестности в течение многих лет, или где границы между Материальным Планом и таинственным царством фей стали тонкими. Сказания и мифы говорят о тайных манипуляциях с других планов, в то время как другие источники говорят о тендрикулосе как о проявлении разгневанного духа природы.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Прожорливое плотоядное растение, тендрикулос является активным охотником, когда это необходимо, но предпочитает полагаться на тактику засад, выбирая хорошо проходимые участки в лесу, где он может подстерегать в зарослях. Существо быстро глотает любую добычу, которую ему удается поймать своими лозами, полагаясь на заполненный кислотой резервуар в стволе, чтобы прикончить добычу, которая может еще немного драться внутри. Эта кислота не только с поразительной легкостью перерабатывает органические вещества, но также содержит мощный паралитический фермент, который ещё больше снижает вероятность побега существа, которое было проглочено растением.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя тендрикулос сам по себе не может говорить, он обычно понимает несколько слов на одном языке (обычно сильванский). Хотя они склонны рассматривать все более мелкие существа не более чем пищу, существуют рассказы об определенных существах, особенно феях или друидах, которые заключили своего рода союз с местными тендрикулосами. В таких случаях тендрикулос более чем готов служить своему союзнику в качестве опекуна, пока союзник усердно обеспечивает растение регулярным запасом пищи.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Тот факт, что тендрикулос демонстрирует любопытное сочетание растительных, грибных и даже животных черт (в виде почти мясистой зубастой пасти), давно интересовал мудрецов. Твёрдо установлено, что это существо является растением, но оно откладывает яйца, похожие на шары, когда возникает необходимость размножаться. Эти «яйца» на самом деле являются массивными, похожими на клубок грибами, наполненными спорами - при столкновении облако спор может разнестись на многие мили, гарантируя, что один-единственный тендрикулос сможет засеять огромную территорию.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Тендрикулос 20 футов в высоту и весит 3500 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "76 (9d8+36); регенерация 10 (дробящее или огонь)",
+  "reach": "15 футов",
+  "wisdom": "8",
+  "creature_type": "Растение",
+  "name": "Тендрикулос",
+  "base_attack": "+6",
+  "skills": "Внимание +7, Скрытность +1 (+9 в подлеске)",
+  "reflex": "+4",
+  "cmd": "24 (нельзя сбить с ног)",
+  "cmb": "+15 (+19 при захвате)",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 2/Monsters/Tendriculos",
+  "organization": "одиночка, пара или роща (3-6)"
 }

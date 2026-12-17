@@ -1,109 +1,109 @@
 {
-    "dexterity": "16", 
-    "ac": "22, touch 13, flat-footed 18 (+3 Dex, +1 dodge, +9 natural, -1 size)", 
-    "special_attacks": "constrict (1d8+7)", 
-    "intelligence": "17", 
-    "melee": "bite +16 (1d8+7 plus grab and poison)", 
-    "cr": "10", 
-    "xp": "9,600", 
-    "speed": "20 ft., fly 60 ft. (good)", 
-    "alignment": "LG", 
-    "size": "Large", 
-    "languages": "Celestial, Common, Draconic; telepathy 100 ft.", 
-    "strength": "20", 
-    "constitution": "20", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "warm forests", 
-    "source": "Bestiary", 
-    "charisma": "17", 
-    "fortitude": "+9", 
-    "spells": [
+  "dexterity": "16",
+  "ac": "23, касание 14, врасплох 19 (+3 Лвк, +9 естественная, +1 уклонение)",
+  "special_attacks": "сдавливание (1d8+7)",
+  "intelligence": "17",
+  "melee": "укус +16 (1d8+7, захват и яд)",
+  "cr": "10",
+  "xp": "9600",
+  "speed": "20 футов, полёт 60 футов (хорошая маневренность)",
+  "alignment": "ПД",
+  "size": "Крупный (длинный)",
+  "languages": "всеобщий, драконий, небесный; телепатия 100 футов",
+  "strength": "20",
+  "constitution": "20",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "тёплые леса",
+  "source": "Bestiary",
+  "charisma": "17",
+  "fortitude": "+9",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 9):</b></p>\n<ul>\n    <li>Постоянные - определение мировоззрения (добро), определение мировоззрения (зло), определение мировоззрения (принципиальность), определение мировоззрения (хаос).</li>\n    <li>Неограниченно - невидимость, планарный переход (СЛ 20), чтение мыслей (СЛ 15), эфирная прогулка (УЗ 16).</li>\n</ul>"
+    },
+    {
+      "spells known": "<p class=\"indent\"><b>Известные заклинания (УЗ 9):</b></p>\n<ul>\n    <li>4 (4 / день) - приворот (чудовище) (СЛ 17), свобода движений.</li>\n    <li>3 (7 / день) - газообразность, магический круг против зла, призыв чудовища III.</li>\n    <li>2 (7 / день) - исцеление серьёзных ранений, опаляющий луч, орлиное великолепие, тишина (СЛ 15).</li>\n    <li>1 (7 / день) - верный удар, защита от непогоды, защита от хаоса, магический доспех, непроглядный туман.</li>\n    <li>0 (неограниченно) - ледяной луч, первая помощь, разрушение нежити, свет, сопротивляемость, ступор, чтение магических текстов.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Заклинания без реагентов<sup>Д</sup>, Молниеносная реакция, Мощное заклинание, Стальная воля, Уворот, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов, определение мировоззрения (добро, зло, принципиальность, хаос); Внимание +23",
+  "description": "У этого крылатого змея разноцветное оперение, а взгляд его полон мудрости.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Couatl/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 9th)<p class=\"stat-block-2\">Constant-<i>detect chaos</i>, <i>detect evil</i>, <i>detect good</i>, <i>detect law</i></p><p class=\"stat-block-2\">At will-<i>detect thoughts</i> (DC 15), <i>ethereal jaunt</i> (CL 16th), <i>invisibility</i>, <i>plane shift</i> (DC 20)</p>"
-        }, 
+          "body": "A couatl casts spells as a 9th-level sorcerer, and can cast spells from the cleric list as well as those normally available to a sorcerer. Cleric spells are considered arcane spells for a couatl, meaning that the creature does not need a divine focus to cast them.",
+          "source": "Bestiary",
+          "type": "section",
+          "name": "Spells"
+        },
         {
-            "spells known": "(CL 9th)<p class=\"stat-block-2\">4th (4/day)-<i>charm monster</i> (DC 17), <i>freedom of movement</i></p><p class=\"stat-block-2\">3rd (7/day)-<i>gaseous form</i>, <i>magic circle against evil</i>, <i>summon monster III</i></p><p class=\"stat-block-2\">2nd (7/day)-<i>cure moderate wounds</i>, <i>eagle's splendor</i>, <i>scorching ray</i>, <i>silence</i> (DC 15)</p><p class=\"stat-block-2\">1st (7/day)-<i>endure elements</i>, <i>mage armor</i>, <i>obscuring mist</i>, <i>protection from chaos</i>, <i>true strike</i></p><p class=\"stat-block-2\">0 (at will)-<i>daze, disrupt undead, light, ray of frost, read magic, resistance, stabiliz</i>e</p>"
+          "body": "коатль творит заклинания как чародей 9 уровня и может использовать как заклинания чародея, так и жреца, которые для коатля считаются мистическими (ему не нужен символ религии, чтобы их творить).",
+          "name": "Заклинания",
+          "url": "pfsrd://Bestiary/Monsters/Couatl/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Couatl Venom",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Couatl/Special Abilities/Poison/Couatl Venom",
+              "contracted": "ранение",
+              "effect": "1d4 Strength",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/minute for 10 minutes",
+              "save": "Fortitude DC 16",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Dodge, Empower Spell, Eschew MaterialsB, Improved Initiative, Iron Will, Lightning Reflexes", 
-    "senses": "darkvision 60 ft., detect chaos/evil/good/law; Perception +23", 
-    "description": "This great serpent has multicolored wings and eyes that glimmer with intense awareness.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Couatl/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A couatl casts spells as a 9th-level sorcerer, and can cast spells from the cleric list as well as those normally available to a sorcerer. Cleric spells are considered arcane spells for a couatl, meaning that the creature does not need a divine focus to cast them.", 
-                    "source": "Bestiary", 
-                    "type": "section", 
-                    "name": "Spells"
-                }, 
-                {
-                    "body": "The save DC is Constitution-based. Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary/Monsters/Couatl/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Couatl Venom", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Couatl/Special Abilities/Poison/Couatl Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d4 Strength", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/minute for 10 minutes", 
-                            "save": "Fortitude DC 16", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Couatls are servants of lawful and good deities, though some operate independently of any greater being. Respected and admired for their wisdom and beauty, they try to steer mortals onto the right path and use their powers to fight evil, particularly those known to shift between the planes. Some couatls are viewed as benevolent gods by isolated societies, and while most couatls cringe at the thought of pretending to be a god, they allow such misconceptions to continue since they allow the couatls to guide and coax these societies onto paths of peace and cooperation with their neighbors. A couatl is about 12 feet long, with a wingspan of about 15 feet. It weighs 1,800 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>As native outsiders, couatls must eat. They prefer the same foods as true snakes, such as mammals and birds, though they have been known to eat evil humanoids.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>As they would rather spend their time promoting their agenda than hunting, couatls appreciate offers of food, particularly small boars and large game fowl.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A couatl sometimes shows its favor to an adventurer or party that has done it a service by gifting the group with 1d4 of its brightly colored feathers. Such a freely given feather, if used as an additional material component, allows a spellcaster to cast <i>planar ally</i> to conjure that specific couatl without expending the typical payment of gold or other valuables&mdash;provided the the couatl approves of the service asked for by the spellcaster.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "126 (12d10+60)", 
-    "reach": "5 ft.", 
-    "wisdom": "19", 
-    "creature_type": "Outsider", 
-    "name": "Couatl", 
-    "base_attack": "+12", 
-    "skills": "Acrobatics +18, Bluff +9, Diplomacy +18, Fly +20, Knowledge (arcana) +9, Knowledge (religion) +12, Perception +23, Sense Motive +15, Spellcraft +15, Survival +16, Use Magic Device +18", 
-    "reflex": "+13", 
-    "cmd": "32 (can't be tripped)", 
-    "cmb": "+18 (+22 grapple)", 
-    "will": "+14", 
-    "url": "pfsrd://Bestiary/Monsters/Couatl", 
-    "organization": "solitary, pair, or flight (3-6)", 
-    "creature_subtype": "native"
+      ]
+    },
+    {
+      "body": "<p>Обычно коатли служат принципиальным и добрым божествам, но некоторые предпочитают действовать самостоятельно. Коатлей уважают и ценят за их красоту, мудрость и стремление направлять смертных на путь истинный и помогать бороться со злом (особенно тем, что путешествует по планам). Некоторые изолированные племена считают коатлей божествами, и хоть этим созданиям и неприятно притворяться богами, они поддерживают подобные заблуждения, поскольку так им проще заставить племена дружить с соседями и вести мирный образ жизни. Длина коатля - примерно 12 футов, размах крыльев - 15 футов, а вес - 1 800 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя эти существа - потусторонние, им всё же нужна еда. Коатли питаются тем же, чем и обычные змеи: млекопитающими и птицами, но некоторые едят и злых гуманоидов. Коатли не очень любят тратить время на охоту: это отвлекает их от достижения высших целей, поэтому они благосклонно принимают пищу в дар, особенно если это маленький кабан или крупная пернатая дичь.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Иногда в знак особого расположения коатль может даровать персонажу или группе 1d4 ярких пера в награду за их услуги. Если дарованное перо использовать как дополнительный реагент при сотворении заклинания потусторонний союзник, то будет призван именно этот коатль, который не потребует платы за свои услуги, если, конечно, согласится оказать их.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>A couatl sometimes shows its favor to an adventurer or party that has done it a service by gifting the group with 1d4 of its brightly colored feathers. Such a freely given feather, if used as an additional material component, allows a spellcaster to cast <i>planar ally</i> to conjure that specific couatl without expending the typical payment of gold or other valuables&mdash;provided the the couatl approves of the service asked for by the spellcaster.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "126 (12d10+60)",
+  "reach": "5 футов",
+  "wisdom": "19",
+  "creature_type": "Потустороннее существо",
+  "name": "Коатль",
+  "base_attack": "+12",
+  "skills": "Акробатика +18, Блеф +9, Внимание +23, Выживание +16, Дипломатия +18, Знание (магия) +9, Знание (религия) +12, Использование магических устройств +18, Колдовство +15, Полёт +20, Проницательность +15",
+  "reflex": "+13",
+  "cmd": "32 (нельзя сбить с ног)",
+  "cmb": "+18 (+22 при захвате)",
+  "will": "+14",
+  "url": "pfsrd://Bestiary/Monsters/Couatl",
+  "organization": "одиночка, пара или выводок (3-6)",
+  "creature_subtype": "местный"
 }

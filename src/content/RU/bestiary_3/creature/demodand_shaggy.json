@@ -1,60 +1,60 @@
 {
-    "dexterity": "24", 
-    "ac": "32, touch 17, flat-footed 25 (+7 Dex, +15 natural)", 
-    "special_attacks": "faith-stealing strike (DC 27)", 
-    "intelligence": "19", 
-    "resist": "cold 10, fire 10", 
-    "melee": "+2 unholy morningstar +36/+31/+26/+21 (1d8+11), bite +32 (2d6+4), claw +32 (1d6+4) or bite +34 (2d6+9), 2 claws +34 (1d6+9)", 
-    "cr": "18", 
-    "xp": "153,600", 
-    "speed": "40 ft., fly 50 ft. (average)", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "languages": "Abyssal, Celestial, Common", 
-    "strength": "29", 
-    "constitution": "21", 
-    "immune": "acid, poison", 
-    "treasure": "double (+2 unholy morningstar, other treasure)", 
-    "init": "+11", 
-    "environment": "any (Abyss)", 
-    "source": "Bestiary 3", 
-    "charisma": "20", 
-    "fortitude": "+19", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 20th; concentration +25)<p class=\"stat-block-2\">Constant-<i>detect good</i>, <i>detect magic</i>, <i>see invisibility</i></p><p class=\"stat-block-2\">At will-<i>detect thoughts</i> (DC 17), <i>fear</i> (DC 19), <i>gaseous form</i>, <i>greater dispel magic</i>, <i>invisibility</i> (self only), <i>magic circle against good</i></p><p class=\"stat-block-2\">3/day-empowered <i>cloudkill</i> (DC 20), <i>fog cloud</i>, quickened <i>ray of enfeeblement</i> (DC 16), <i>stinking cloud</i> (DC 18)</p><p class=\"stat-block-2\">1/day-<i>blasphemy</i> (DC 22), <i>chaos hammer</i> (DC 19), <i>mass charm monster</i> (DC 23), summon (level 6, 1d6 tarry demodands or 1d4 slimy demodands 60%)</p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Cleave, Combat Casting, Combat Reflexes, Empower Spell-Like Ability (cloudkill), Flyby Attack, Great Cleave, Improved Initiative, Intimidating Prowess, Lightning Reflexes, Multiattack, Power Attack, Quicken Spell-Like Ability (ray of enfeeblement)", 
-    "senses": "blindsense 30 ft., darkvision 60 ft., detect good, detect magic, see invisibility; Perception +36", 
-    "description": "This toad-faced humanoid is bloated and swollen, with folds of obsidian skin hanging down beneath two immense bat wings.", 
-    "sections": [
-        {
-            "body": "<p>Shaggy demodands are obese outsiders that occupy the highest status within demodand society. The fleshy tyrants stand just under 7 feet tall and have huge bat wings capable of supporting their 600-pound weight. Their faces have the broad-set eyes of a toad and toothy underbites.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although they still answer to their titanic masters, shaggy demodands are the masters of their kind, and serve the thanatotic titans as advisors, covert agents, or battlefield generals. In the Abyss, shaggy demodands command great armies, leading them against demonic hordes as the balance of Abyssal power ebbs and flows. Often underestimated due to their shape, these demodands are both intelligent and cunning, and approach battle with an effective mixture of strategy and ruthless detachment.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "262 (25d10+125)", 
-    "wisdom": "18", 
-    "creature_type": "Outsider", 
-    "special_qualities": "heretical soul", 
-    "dr": "15/good and magic", 
-    "name": "Demodand, Shaggy", 
-    "base_attack": "+25", 
-    "skills": "Acrobatics +35 (+39 when jumping), Bluff +28, Diplomacy +28, Fly +35, Intimidate +42, Knowledge (arcana) +23, Knowledge (planes) +15, Knowledge (religion) +15, Perception +36, Sense Motive +36, Spellcraft +29, Use Magic Device +30", 
-    "reflex": "+17", 
-    "cmd": "51", 
-    "cmb": "+34", 
-    "will": "+18; +4 vs. divine spells", 
-    "url": "pfsrd://Bestiary 3/Monsters/Demodand/Shaggy", 
-    "sr": "29", 
-    "organization": "solitary or warband (1 shaggy demodand plus 2-5 tarry demodands)", 
-    "creature_subtype": "chaotic, demodand, evil, extraplanar"
+  "dexterity": "24",
+  "ac": "32, касание 17, врасплох 25 (+7 Лвк, +15 естественная)",
+  "special_attacks": "похищающий веру удар (СЛ 27)",
+  "intelligence": "19",
+  "resist": "огонь 10, холод 10",
+  "melee": "<i>+2 нечестивый моргенштерн</i> +36/+31/+26/+21 (1d8+11), укус +32 (2d6+4), удар когтями +32 (1d6+4) или</p>\n<p class=\"indent\">укус +34 (2d6+9), 2 удара когтями +34 (1d6+9)",
+  "cr": "18",
+  "xp": "153600",
+  "speed": "40 футов, полёт 50 футов (средняя маневренность)",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "languages": "всеобщий, демонический, небесный",
+  "strength": "29",
+  "constitution": "21",
+  "immune": "кислота, яд",
+  "treasure": "удвоенные (<i>+2 нечестивый моргенштерн</i>, другие сокровища)",
+  "init": "+11",
+  "environment": "любая (Бездна)",
+  "source": "Bestiary 3",
+  "charisma": "20",
+  "fortitude": "+19",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 20; концентрация +25):</p>\n<ul>\n<li>Постоянные — <i>обнаружение магии</i>, <i>определение мировоззрения (добро)</i>, <i>увидеть невидимое</i>.</li>\n<li>Неограниченно — <i>высшее рассеивание магии</i>, <i>газообразность</i>, <i>магический круг против добра</i>, <i>невидимость</i> (только на себя), <i>ужас</i> (СЛ 19), <i>чтение мыслей</i> (СЛ 17).</li>\n<li>3/день — быстрый <i>ослабляющий луч</i> (СЛ 16), мощное <i>смертельное облако</i> (СЛ 20), <i>облако тумана</i>, <i>смрадное облако</i> (СЛ 18).</li>\n<li>1/день — массовый приворот (чудовище)</i> (СЛ 23), <i>молот хаоса</i> (СЛ 19), призыв (6 круг, 1d6 смолистых демодандов или 1d4 слизистых демоданда с шансом 60%), <i>святотатство</i> (СЛ 22).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Атака в полёте, Бдительность, Боевая магия, Боевые рефлексы, Бойня, Бойня&#43;, Быстрое псевдозаклинание (<i>ослабляющий луч</i>), Внушительный вид, Молниеносная реакция, Мощное псевдозаклинание (<i>смертельное облако</i>), Мультиатака, Сокрушительный удар, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов, <i>обнаружение магии</i>, <i>определение мировоззрения (добро)</i>, слепое чутьё 30 футов, <i>увидеть невидимое</i>; Внимание +36",
+  "description": "Этот гуманоид с лицом жабы обрюзг; складки обсидиановой кожи свисают под двумя огромными крыльями летучей мыши.",
+  "sections": [
+    {
+      "body": "<p>Косматые демоданды — это страдающие ожирением потусторонние существа, занимающие самое высокое положение в обществе демодандов. Мясистые тираны достигают чуть менее 7 футов в высоту и обладают огромными крыльями летучей мыши, способными выдержать их 600-фунтовый вес. На их лицах широко расставленные жабьи глаза и зубастая пасть.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя они по-прежнему подчиняются своим хозяевам-титанам, косматые демоданды являются хозяевами своего рода и служат танатотическим титанам в качестве советников, тайных агентов или полевых генералов. В Бездне косматые демоданды командуют огромными армиями, ведя их против орд демонов, в то время как баланс сил в Бездне колеблется. Часто недооцениваемые из-за своего облика, эти демоданды одновременно умны и хитры, и подходят к битве с эффективным сочетанием стратегии и безжалостной отстранённости.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "262 (25d10+125)",
+  "wisdom": "18",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "еретическая душа",
+  "dr": "15/добро и магия",
+  "name": "Косматый демоданд",
+  "base_attack": "+25",
+  "skills": "Акробатика +35 (+39 при прыжке), Блеф +28, Внимание +36, Дипломатия +28, Запугивание +42, Знание (магия) +23, Знание (планы) +15, Знание (религия) +15, Использование магических устройств +30, Колдовство +29, Полёт +35, Проницательность +36",
+  "reflex": "+17",
+  "cmd": "51",
+  "cmb": "+34",
+  "will": "+18 (+4 против сакральных заклинаний)",
+  "url": "pfsrd://Bestiary 3/Monsters/Demodand/Shaggy",
+  "sr": "29",
+  "organization": "одиночка или отряд (1 косматый демоданд и 2-5 смолистых демодандов)",
+  "creature_subtype": "хаотичный, demodand, злой, экстрапланарный"
 }

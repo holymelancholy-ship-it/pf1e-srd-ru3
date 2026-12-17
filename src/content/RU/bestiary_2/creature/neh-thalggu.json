@@ -1,119 +1,119 @@
 {
-    "dexterity": "16", 
-    "ac": "21, touch 19, flat-footed 18 (+3 Dex, +2 natural, +7 insight, -1 size)", 
-    "special_attacks": "rend (2 claws, 2d6+7)", 
-    "intelligence": "19", 
-    "melee": "bite +13 (1d8+7 plus poison), 2 claws +13 (1d6+7)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "10 ft., fly 40 ft. (perfect)", 
-    "alignment": "CE", 
-    "size": "Large", 
-    "languages": "Abyssal, Aklo, Common, Draconic, Protean, Undercommon; telepathy (100 feet)", 
-    "strength": "24", 
-    "constitution": "23", 
-    "space": "10 ft.", 
-    "treasure": "double", 
-    "init": "+7", 
-    "environment": "any", 
-    "source": "Bestiary 2", 
-    "charisma": "17", 
-    "immune": "confusion effects", 
-    "fortitude": "+9", 
-    "spells": [
+  "dexterity": "16",
+  "ac": "22, касание 20, врасплох 19 (+3 Лвк, +2 естественная, +7 проницательность)",
+  "special_attacks": "раздирание (2 удара когтями, 2d6+7)",
+  "intelligence": "19",
+  "melee": "укус +13 (1d8+7 и яд), 2 удара когтями +13 (1d6+7)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "10 футов, полет 40 футов (безупречная маневренность)",
+  "alignment": "ХЗ",
+  "size": "Крупный (длинный)",
+  "languages": "демонический, акло, всеобщий, драконий, протеанский, подземный; телепатия (100 футов)",
+  "strength": "24",
+  "constitution": "23",
+  "space": "10 футов",
+  "treasure": "удвоенные",
+  "init": "+7",
+  "environment": "любая",
+  "source": "Bestiary 2",
+  "charisma": "17",
+  "immune": "эффекты замешательста",
+  "fortitude": "+9",
+  "spells": [
+    {
+      "sorcerer spells known": "<p class=\"indent\"><b>Известные заклинания чародея (УЗ 7; концентрация +17):</b></p>\n<ul>\n    <li>3 (5/день) - удар молнии (DC16), паралич (гуманоид) (СЛ 16).</li>\n    <li>2 (7/день) - кислотная стрела, иной облик, невидимость.</li>\n    <li>1 (7/день) - масло (СЛ 14), волшебная стрела, ослабляющий луч (СЛ 14), щит, невидимый слуга.</li>\n    <li>0 (неограничено) - всплеск кислоты, пляшущие огоньки, обнаружение магии, магическая рука, открывание/закрывание, мелкие фокусы, чтение магических текстов.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Волшебный удар, Длительное заклинание, Боевые рефлексы, Заклинания без реагентов<sup>Д</sup>, Улучшенная инициатива, Сокрушительный удар",
+  "senses": "ночное зрение 60 футов; Внимание +17",
+  "description": "У этого крабоподобного кошмара рот миноги, подергивающиеся глаза на ногах и несколько волдырей на спине, в которых виднеются человеческие мозги.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Neh-Thalggu/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "sorcerer spells known": "(CL 7th; concentration +17)<p class=\"stat-block-2\">3rd (5/day)-<i>lightning bolt</i> (DC16), <i>hold person</i> (DC 16)</p><p class=\"stat-block-2\">2nd (7/day)-<i>acid arrow, alter self, invisibility</i></p><p class=\"stat-block-2\">1st (7/day)-<i>grease</i> (DC 14), <i>magic missile</i>, <i>ray of enfeeblement</i> (DC 14), <i>shield</i>, <i>unseen servant</i></p><p class=\"stat-block-2\">0 (at will)-<i>acid splash, dancing lights, detect magic, mage hand, open/close, prestidigitation, read magic</i></p>"
+          "body": "Не-тальггу может хранить до семи человекоподобных мозгов и использовать их для расширения своих знаний и силы. Каждый хранимый мозг даёт не-тальггу накапливающийся бонус +1 к КЗ, проверкам концентрации и проверкам Знаний. Не-тальггу может извлечь мозг из беспомощного противника с помощью добивающего удара или основным действием из тела, которое было мертво не более 1 минуты. Не-тальггу, у которого меньше семи мозгов, получает по одному отрицательному уровню за каждый недостающий мозг. Эти отрицательные уровни никогда не могут стать постоянными, но их можно удалить, только заменив один из собранных в нём мозгов. Представленная здесь статистика предполагает монстра с полной коллекцией.",
+          "name": "Сбор мозгов (Brain Collection) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Neh-Thalggu/Special Abilities/Brain Collection",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Укус - ранение; Испытание: Стойкости СЛ 21; Частота: 1/раунд до 6 раундов; Действие: 1d2 урона Силы и ошеломление; Лечение: 2 испытания подряд. СЛ испытания основана на Выносливости.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Neh-Thalggu/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Neh-thalggu Venom",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Neh-Thalggu/Special Abilities/Poison/Neh-thalggu Venom",
+              "contracted": "ранение",
+              "effect": "1d2 Strength damage and staggered",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 21",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "A neh-thalggu casts spells as a 7th-level sorcerer. For each negative level it takes from missing brains, its caster level is reduced by 1. A neh-thalggu with no collected brains cannot cast any of its spells.",
+          "source": "Bestiary 2",
+          "type": "section",
+          "name": "Spells"
+        },
+        {
+          "body": "Не-тальггу накладывает заклинания как чародей 7-го уровня. За каждый отрицательный уровень, который он получает от недостающих мозгов, его уровень заклинателя уменьшается на 1. Не-тальггу без собранных мозгов не может накладывать ни одно из своих заклинаний.",
+          "name": "Заклинания (Spells)",
+          "url": "pfsrd://Bestiary 2/Monsters/Neh-Thalggu/Special Abilities/Strange Knowledge",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Arcane Strike, Extend Spell, Combat Reflexes, Eschew MaterialsB, Improved Initiative, Power Attack", 
-    "senses": "darkvision 60 ft.; Perception +17", 
-    "description": "This crab-like nightmare has a lamprey mouth, twitching eyes on its legs, and several blisters along its back that hold human brains. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Neh-Thalggu/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A neh-thalggu can store up to seven humanoid brains and use them to enhance its knowledge and power. Each stored brain grants a neh-thalggu a cumulative +1 insight bonus to AC, concentration checks, and Knowledge checks. A neh-thalggu can extract a brain from a helpless opponent with a coup de grace attack, or as a standard action from a body that has been dead for no more than 1 minute. A neh-thalggu that has fewer than seven brains gains one negative level for each missing brain. These negative levels can never become permanent, but they can only be removed by replacing one of its collected brains. The stats presented here assume a monster with a full collection.", 
-                    "name": "Brain Collection", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Neh-Thalggu/Special Abilities/Brain Collection", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The save DC is Constitution-based. Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Neh-Thalggu/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Neh-thalggu Venom", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Neh-Thalggu/Special Abilities/Poison/Neh-thalggu Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d2 Strength damage and staggered", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 21", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A neh-thalggu casts spells as a 7th-level sorcerer. For each negative level it takes from missing brains, its caster level is reduced by 1. A neh-thalggu with no collected brains cannot cast any of its spells.", 
-                    "source": "Bestiary 2", 
-                    "type": "section", 
-                    "name": "Spells"
-                }, 
-                {
-                    "body": "All Knowledge skills are class skills for neh-thalggus.", 
-                    "name": "Strange Knowledge", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Neh-Thalggu/Special Abilities/Strange Knowledge", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Known also as brain collectors, the alien neh-thalggus hail from distant worlds, traveling the gulfs of space on immense living ships that swiftly decay when they land upon a new world, leaving behind a deadly cargo of hungry monsters. Neh-thalggus are carnivores, but they do not digest humanoid brains they eat&mdash;rather, these brains lodge in one of several bulbous blisters on the creature's back and help to increase its intellect.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Some speculate that neh-thalggus encountered in this reality may merely be juveniles of their kind, perhaps exiled from their home worlds by greater kin until they can prove their worth on other worlds. Their brain collections may be a morbid form of currency in their home realm, or the thoughts in these brains may merely be fuel for a dark apotheosis into an even more sinister mature form.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "105 (10d8+60)", 
-    "reach": "5 ft.", 
-    "wisdom": "18", 
-    "creature_type": "Aberration", 
-    "special_qualities": "brain collection, strange knowledge", 
-    "dr": "10/magic", 
-    "name": "Neh-Thalggu", 
-    "base_attack": "+7", 
-    "skills": "Fly +15, Knowledge (arcana, dungeoneering, and planes) +23, Perception +17, Sense Motive +17, Spellcraft +17, Stealth +12, Use Magic Device +16", 
-    "reflex": "+6", 
-    "cmd": "35 (cannot be tripped)", 
-    "cmb": "+15", 
-    "will": "+11", 
-    "url": "pfsrd://Bestiary 2/Monsters/Neh-Thalggu", 
-    "sr": "19", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Известные также как сборщики мозгов, инопланетяне не-тальггу родом из далёких миров, путешествуя по просторам космоса на огромных живых кораблях, которые быстро разрушаются, когда они приземляются в новом мире, оставляя после себя смертоносный груз голодных монстров. Не-тальггу - плотоядные, но они не переваривают мозг гуманоидов, которые едят, - скорее, эти мозги оседают в одном из нескольких выпуклых пузырей на спине существа и помогают повысить его интеллект.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Некоторые предполагают, что не-тальггу, встреченные в этой реальности, могут быть просто подростками своего вида, возможно, изгнанными из своих родных миров более могущественными представителями их вида до тех пор, пока они не смогут доказать свою ценность в других мирах. Их коллекции мозгов могут быть отвратительной формой валюты в их родном царстве или мысли в этих мозгах могут быть просто топливом для мрачного апофеоза в ещё более зловещую зрелую форму.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "105 (10d8+60)",
+  "reach": "5 футов",
+  "wisdom": "18",
+  "creature_type": "Аберрация",
+  "special_qualities": "сбор мозгов, странное знание",
+  "dr": "10/магия",
+  "name": "Не-тальггу",
+  "base_attack": "+7",
+  "skills": "Полет +15, Знание (магия, подземелья и планы) +23, Внимание +17, Проницательность +17, Колдовство +17, Скрытность +12, Использование магических устройств +16",
+  "reflex": "+6",
+  "cmd": "35 (не может быть сбит с ног)",
+  "cmb": "+15",
+  "will": "+11",
+  "url": "pfsrd://Bestiary 2/Monsters/Neh-Thalggu",
+  "sr": "19",
+  "organization": "одиночка"
 }

@@ -1,121 +1,121 @@
 {
-    "dexterity": "10", 
-    "ac": "15, touch 10, flat-footed 15 (+5 natural)", 
-    "intelligence": "-", 
-    "racial_modifiers": "+4 Perception, +4 Survival", 
-    "melee": "bite +3 (1d6+2 plus grab), sting +3 (1d4+2 plus poison)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "50 ft., climb 20 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "14", 
-    "constitution": "17", 
-    "immune": "mind-affecting effects", 
-    "treasure": "none", 
-    "init": "+0", 
-    "environment": "any", 
-    "source": "Bestiary", 
-    "charisma": "11", 
-    "fortitude": "+6", 
-    "type": "creature", 
-    "feats": "ToughnessB", 
-    "senses": "darkvision 60 ft., scent; Perception +5", 
-    "description": "A thin, six-legged ant the size of a pony stands at the ready, its mandibles chittering and its stinger dripping with venom.", 
-    "sections": [
+  "dexterity": "10",
+  "ac": "15, касание 10, врасплох 15 (+5 естественная)",
+  "intelligence": "-",
+  "racial_modifiers": "+4 к Вниманию, +4 к Выживанию",
+  "melee": "укус +3 (1d6+2 и захват), жало +3 (1d4+2 и яд)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "50 футов, лазание 20 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "14",
+  "constitution": "17",
+  "immune": "эффекты, воздействующие на разум",
+  "treasure": "нет",
+  "init": "+0",
+  "environment": "любая",
+  "source": "Bestiary",
+  "charisma": "11",
+  "fortitude": "+6",
+  "type": "creature",
+  "feats": "Живучесть<sup>Д</sup>",
+  "senses": "ночное зрение 60 футов, нюх; Внимание +5",
+  "description": "Огромный шестиногий муравей размером с пони обнажает ядовитое жало и щёлкает жвалами, готовясь напасть.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Sting:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Giant Ant Venom", 
-                            "source": "Bestiary", 
-                            "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant/Special Abilities/Poison/Giant Ant Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d2 Strength", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 4 rounds", 
-                            "save": "Fortitude DC 14", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Giant ants are as industrious as their normal-sized kin. While their nests generally don't consist of thousands, their greatly increased size more than compensates.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The statistics given above are for soldier ants&mdash;the variety most commonly encountered. The following simple templates can be used to create variants of the standard soldier ant.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant/Worker (-1 CR)", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p> Worker ants do not have a poison sting attack or a grab special attack.</p>", 
-                    "source": "Bestiary", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Worker (-1 CR)", 
-            "source": "Bestiary"
-        }, 
-        {
-            "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant/Drone (+1 CR)", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p> Drones have the advanced simple template and a fly speed of 30 feet (average).</p>", 
-                    "source": "Bestiary", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Drone (+1 CR)", 
-            "source": "Bestiary"
-        }, 
-        {
-            "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant/Queen (+2 CR)", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p> The queen of a nest is an immense, bloated creature. She gains the advanced and the giant simple templates, but drops her speed to 10 feet and loses her climb speed entirely.</p>", 
-                    "source": "Bestiary", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Queen (+2 CR)", 
-            "source": "Bestiary"
+          "body": "жало - ранение; Испытание: Стойкости со СЛ 14; Частота: 1/раунд до 4 раундов; Действие: 1d2 урона Сил; Лечение: 1 испытание.",
+          "name": "Яд (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Giant Ant Venom",
+              "source": "Bestiary",
+              "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant/Special Abilities/Poison/Giant Ant Venom",
+              "contracted": "ранение",
+              "effect": "1d2 Strength",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 4 rounds",
+              "save": "Fortitude DC 14",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "18 (2d8+9)", 
-    "wisdom": "13", 
-    "creature_type": "Vermin", 
-    "name": "Ant, Giant", 
-    "base_attack": "+1", 
-    "skills": "Climb +10, Perception +5, Survival +5", 
-    "reflex": "+0", 
-    "cmd": "13 (21 vs. trip)", 
-    "cmb": "+3 (+7 grapple)", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant", 
-    "organization": "solitary, pair, gang (3-6), or hive (7-18 plus 10-100 workers, 2-8 drones, and 1 queen)"
+      ]
+    },
+    {
+      "body": "<p>Гигантские муравьи столь же трудолюбивы, как и их обычные собратья. Их муравейники, конечно, не столь густо населены, но количество сторицей компенсируется размером обитателей.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>В блоке параметров дано описание муравья-солдата - они встречаются чаще прочих.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant/Worker (-1 CR)",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p> Worker ants do not have a poison sting attack or a grab special attack.</p>",
+          "source": "Bestiary",
+          "type": "section"
+        }
+      ],
+      "name": "Worker (-1 CR)",
+      "source": "Bestiary"
+    },
+    {
+      "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant/Drone (+1 CR)",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p> Drones have the advanced simple template and a fly speed of 30 feet (average).</p>",
+          "source": "Bestiary",
+          "type": "section"
+        }
+      ],
+      "name": "Drone (+1 CR)",
+      "source": "Bestiary"
+    },
+    {
+      "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant/Queen (+2 CR)",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p> The queen of a nest is an immense, bloated creature. She gains the advanced and the giant simple templates, but drops her speed to 10 feet and loses her climb speed entirely.</p>",
+          "source": "Bestiary",
+          "type": "section"
+        }
+      ],
+      "name": "Queen (+2 CR)",
+      "source": "Bestiary"
+    }
+  ],
+  "hp": "18 (2d8+9)",
+  "wisdom": "13",
+  "creature_type": "Вредитель",
+  "name": "Гигантский муравей",
+  "base_attack": "+1",
+  "skills": "Внимание +5, Выживание +5, Лазание +10",
+  "reflex": "+0",
+  "cmd": "13 (21 против сбивания с ног)",
+  "cmb": "+3 (+7 при захвате)",
+  "will": "+1",
+  "url": "pfsrd://Bestiary/Monsters/Army Ant Swarm/Ant/Giant",
+  "organization": "одиночка, пара, несколько (3-6), улей (7-18 и 10-100 рабочих, 2-8 трутней и 1 матка)"
 }

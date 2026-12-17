@@ -1,96 +1,96 @@
 {
-    "dexterity": "10", 
-    "ac": "21, touch 8, flat-footed 21 (+13 natural, -2 size)", 
-    "special_attacks": "light pulse, pod prison", 
-    "intelligence": "5", 
-    "racial_modifiers": "+16 Stealth in thick vegetation", 
-    "resist": "cold 10", 
-    "melee": "bite +15 (2d6+9 plus grab), 2 tentacles +13 (1d8+4)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "20 ft.", 
-    "alignment": "N", 
-    "size": "Huge", 
-    "languages": "telepathy (1 mile, other moonflowers only)", 
-    "strength": "28", 
-    "constitution": "21", 
-    "space": "15 ft.", 
-    "treasure": "standard", 
-    "init": "+4", 
-    "environment": "any land", 
-    "source": "Bestiary 2", 
-    "charisma": "17", 
-    "immune": "electricity, plant traits", 
-    "fortitude": "+12", 
-    "type": "creature", 
-    "feats": "Blind-Fight, Improved Initiative, Improved Sunder, Multiattack, Power Attack, Skill Focus (Stealth)", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +9", 
-    "description": "A twisted trunk clustered with bulbous blossoms holds up a gaping mouth ready to swallow a victim whole.", 
-    "sections": [
+  "dexterity": "10",
+  "ac": "23, касание 10, врасплох 23 (+13 естественная)",
+  "special_attacks": "кокон неволи, световой импульс",
+  "intelligence": "5",
+  "racial_modifiers": "+16 к Скрытности в густой растительности",
+  "resist": "холод 10",
+  "melee": "укус +15 (2d6+9 и захват), 2 щупальца +13 (1d8+4)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "20 футов",
+  "alignment": "Н",
+  "size": "Огромный (высокий)",
+  "languages": "телепатия (1 миля, только другие лунные цветы)",
+  "strength": "28",
+  "constitution": "21",
+  "space": "15 футов",
+  "treasure": "обычные",
+  "init": "+4",
+  "environment": "любая суша",
+  "source": "Bestiary 2",
+  "charisma": "17",
+  "immune": "особенности растений, электричество",
+  "fortitude": "+12",
+  "type": "creature",
+  "feats": "Бой вслепую, Мультиатака, Разрушение+, Сокрушительный удар, Улучшенная инициатива, Эксперт (Скрытность)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +9",
+  "description": "Перекрученный ствол, покрытый луковичными цветами, заканчивается раскрытым ртом, готовым проглотить жертву целиком.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Moonflower/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Moonflower/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a standard action, a moonflower can release a pulse of bright light. All creatures within a 50-foot burst that can see the moonflower must make a DC 20 Fortitude save or be blinded for 1d4 rounds. Moonflowers are immune to this ability. The save DC is Constitution-based.", 
-                    "name": "Light Pulse", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Moonflower/Special Abilities/Light Pulse", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This works like the swallow whole ability, except the moonflower can only use it once every 1d4 rounds, and the swallowed creature is immediately wrapped in a tight digestive cocoon and expelled into an adjacent square, where it takes damage every round (2d6 bludgeoning and 2d6 acid, AC 15, 25 hp). The cocooned target cannot use Escape Artist to get out of the cocoon. Other creatures can aid the target by attacking the cocoon with piercing or slashing weapons, but the creature within takes half the damage from any attack against the cocoon. Once the cocoon is destroyed, it deflates and decays. Each creature swallowed by a moonflower is encased in its own cocoon.", 
-                    "name": "Pod Prison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Moonflower/Special Abilities/Pod Prison", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Should a moonflower's pod prison kill and digest a Small or larger creature, the pod transforms into an adult moonflower with full hit points after 1d4 hours. The newly formed moonflower has its own consciousness, but some aspect of its trunk or blossoms resembles the creature that died within. The dead creature's equipment remains inside the new moonflower and can be retrieved by killing it.", 
-                    "name": "Pod Spawn", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Moonflower/Special Abilities/Pod Spawn", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "эта способность действует аналогично проглатыванию, за исключением того, что лунный цветок может использовать её только один раз за 1d4 раунда, а проглоченное существо немедленно заворачивается в плотный пищеварительный кокон и перемещается в соседнюю клетку, где получает урон каждый раунд (2d6 дробящего урона и 2d6 урона кислотой, КБ 15, 25 ПЗ). Тот, кто попал в кокон, не может использовать Изворотливость, чтобы выбраться из него. Каждое существо, проглоченное лунным цветком, попадает в отдельный кокон. Другие существа могут помочь жертве, атакуя кокон колющим или режущим оружием, но заключённое внутри существо получает половину урона от любой такой атаки. Как только кокон разрушен, он сдувается и увядает.",
+          "name": "Кокон неволи (Pod Prison) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Moonflower/Special Abilities/Light Pulse",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>A fully grown moonflower easily stands 20 feet tall, its massive trunk frequently 4 feet or more in diameter. The roots extend away from the base and into the soil, making the plant seem well anchored, but the roots themselves possess an agility that belies the great size of the plant and allows the moonflower to uproot itself and move with surprising speed. The tendrils of the plant are independently prehensile and writhe around the large flytrap-like <i>&ldquo</i>;head<i>&rdquo</i>; that crowns the stem.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "если кокон неволи лунного цветка убьёт и переварит небольшое или более крупное существо, через 1d4 часа он превратится во взрослый лунный цветок с полным запасом здоровья. Новорождённый лунный цветок обладает собственным сознанием, но его стебель или цветки чем-то напоминают умершее внутри существо. Снаряжение погибшего остаётся внутри нового лунного цветка, и его можно достать, убив растение.",
+          "name": "Рождение из кокона (Pod Spawn) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Moonflower/Special Abilities/Pod Prison",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Moonflowers have never been known to communicate with other creatures, even with druids and others who regularly converse with plants. The plants do possess some manner of strange telepathy, though, and are in constant communication with their nearby brethren. Those who manage to intrude upon the creatures<i>'</i> alien thoughts face an assault of horrible visions of terrifying jungles filled with ancient, sentient, and malign plants.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "в качестве основного действия лунный цветок может выпустить импульс яркого света. Все существа в пределах 50-футового взрыва, которые видят лунный цветок, должны пройти испытание Стойкости со СЛ 20. При провале они слепнут на 1d4 раунда. Лунные цветы невосприимчивы к этой способности. СЛ испытания зависит от Выносливости лунного цветка.",
+          "name": "Световой импульс (Light Pulse) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Moonflower/Special Abilities/Pod Spawn",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "104 (11d8+55); fast healing 5", 
-    "weaknesses": "vulnerable to fire", 
-    "reach": "15 ft.", 
-    "wisdom": "12", 
-    "creature_type": "Plant", 
-    "special_qualities": "pod spawn", 
-    "dr": "10/slashing", 
-    "name": "Moonflower", 
-    "base_attack": "+8", 
-    "skills": "Perception +9, Stealth +4 (+20 in thick vegetation)", 
-    "reflex": "+3", 
-    "cmd": "29 (can't be tripped)", 
-    "cmb": "+19 (+23 grapple)", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 2/Monsters/Moonflower", 
-    "organization": "solitary or cluster (2-8)"
+      ]
+    },
+    {
+      "body": "<p>Взрослый лунный цветок легко достигает 20 футов в высоту, а его массивный ствол часто достигает 4 футов в диаметре. Корни простираются дальше от основания, погружаясь в почву, что заставляет растение выглядеть так, словно оно прочно прикреплено к земле, но сами корни обладают гибкостью, которая противоречит крупному размеру растения, и позволяют лунному цветку выкапывать себя и передвигаться с неожиданной скоростью. Цепкие усики растения двигаются независимо друг от друга и извиваются вокруг большой, похожей на мухоловку «головы», венчающей стебель.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Известно, что лунные цветки никогда не общаются с другими существами, даже с друидами и теми, кто регулярно общается с растениями. Однако растения обладают какой-то странной телепатией и постоянно общаются со своими ближайшими собратьями. Те, кому удаётся вторгнуться в чуждые мысли этих существ, сталкиваются с волной ужасных видений ужасающих джунглей, заполненных древними, разумными и зловредными растениями.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "104 (11d8+55); быстрое исцеление 5",
+  "weaknesses": "уязвимость к огню",
+  "reach": "15 футов",
+  "wisdom": "12",
+  "creature_type": "Растение",
+  "special_qualities": "рождение из кокона",
+  "dr": "10/режущий",
+  "name": "Лунный Цветок",
+  "base_attack": "+8",
+  "skills": "Внимание +9, Скрытность +4 (+20 в густой растительности)",
+  "reflex": "+3",
+  "cmd": "29 (нельзя сбить с ног)",
+  "cmb": "+19 (+23 при захвате)",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 2/Monsters/Moonflower",
+  "organization": "одиночка или скопище (2-8)"
 }

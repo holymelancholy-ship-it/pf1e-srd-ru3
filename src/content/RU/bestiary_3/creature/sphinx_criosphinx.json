@@ -1,85 +1,85 @@
 {
-    "dexterity": "10", 
-    "ac": "20, touch 9, flat-footed 20 (+11 natural, -1 size)", 
-    "special_attacks": "swooping charge (gore, 4d4+12)", 
-    "intelligence": "12", 
-    "melee": "2 claws +15 (1d6+6), gore +16 (2d4+6/19-20)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "30 ft., fly 60 ft. (poor)", 
-    "alignment": "N", 
-    "size": "Large", 
-    "languages": "Common, Sphinx; speak with animals", 
-    "strength": "23", 
-    "constitution": "17", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+0", 
-    "environment": "warm deserts or hills", 
-    "source": "Bestiary 3", 
-    "charisma": "11", 
-    "fortitude": "+10", 
-    "spells": [
+  "dexterity": "10",
+  "ac": "21, касание 10, врасплох 21 (+11 естественная)",
+  "special_attacks": "пикирующая атака с разбега (рога, 4d4+12)",
+  "intelligence": "12",
+  "melee": "2 удара когтями +15 (1d6+6), рога +16 (2d4+6/19-20)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "30 футов, полёт 60 футов (скверная манёвренность)",
+  "alignment": "Н",
+  "size": "Крупный (длинный)",
+  "languages": "всеобщий, сфинксов; разговор с животными",
+  "strength": "23",
+  "constitution": "17",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+0",
+  "environment": "тёплые пустыни или холмы",
+  "source": "Bestiary 3",
+  "charisma": "11",
+  "fortitude": "+10",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 10; концентрация +10):</b></p>\n<ul>\n    <li>Постоянно - разговор с животными.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Таран+, Улучшенный критический удар (рога), Сокрушительный удар, Эксперт (Запугивание), Уверенное владение оружием (рога)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +10",
+  "description": "У этого существа крылья птицы, тело льва и голова барана с грустными мудрыми глазами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Sphinx/Criosphinx/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 10th; concentration +10)<p class=\"stat-block-2\">Constant-<i>speak with animals</i></p>"
+          "body": "атакующий с разбега криосфинкс наносит 4d4+12 урона атакой рогами. Летающий криосфинкс, который падает с высоты не менее 20 футов при атаке с разбега, вместо этого наносит 6d4+18 урона.",
+          "name": "Пикирующая атака с разбега (Swooping Charge) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Sphinx/Criosphinx/Special Abilities/Swooping Charge",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Improved Bull Rush, Improved Critical (gore), Power Attack, Skill Focus (Intimidate), Weapon Focus (gore)", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +10", 
-    "description": "This creature has the wings of a bird, the body of a lion, and the head of a ram with sad, wise eyes.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Sphinx/Criosphinx/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A charging criosphinx deals 4d4+12 points of damage with its gore attack. A flying criosphinx who drops at least 20 feet in altitude as part of a charge deals 6d4+18 points instead.", 
-                    "name": "Swooping Charge", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Sphinx/Criosphinx/Special Abilities/Swooping Charge", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Perhaps the least leonine of all sphinxes, the ram-headed criosphinx lacks the intellect of androsphinxes and gynosphinxes, but still outmatches the dim-witted hieracosphinxes. Like hieracosphinxes and androsphinxes, criosphinxes are always male. At the start of a battle, a criosphinx lowers its horns and crashes into foes, clawing enemies it has engaged. It favors charging down on foes from great heights.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Criosphinxes crave wealth over nearly all other things, habitually extorting tolls for safe passage from any who pass their lands. Groups who cannot pay must yield one of their number or a pair of mounts for the criosphinx's meal&mdash;single travelers must fight or die. Unlike gynosphinxes, no mere riddle suffices&mdash;only the shine of metal or the gleam of jewels can satisfy a criosphinx. Little can convince a criosphinx to part with even a single coin save the lust that its kind bears for the gynosphinx. Criosphinxes crave mating with gynosphinxes above all else, and pay well for the whereabouts of a female, or better yet, a well-crafted riddle that might impress one. For their part, gynosphinxes prefer to have little to do with what they mock as the sheep of sphinxes, though they sometimes lower themselves to a brief assignation in the rare event a criosphinx manages to impress them with wealth or wit.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Some criosphinxes set themselves as soothsayers of the desert, trading upon the storied wisdom of androsphinxes and gynosphinxes to deceive gullible travelers. Like their more blustering brethren, they seek wealth from passersby, but for the purposes of dispersing information rather than in exchange for safe passage. Such reliable information as they possess usually comes from idle conversation with the creatures of the desert, with criosphinxes using their inborn ability to <i>speak with animals</i>. A criosphinx lacking in sound information usually fabricates a pleasing lie.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Criosphinxes detest hieracosphinxes, regarding them as little more than beasts and a disgrace to their noble race. They drive off their falcon-headed cousins with mock-charges and posturing, escalating to full-fledged attacks if ignored. Androsphinxes they view with mixed fear and respect, and gynosphinxes with disdain and lust.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "85 (10d10+30)", 
-    "reach": "5 ft.", 
-    "wisdom": "12", 
-    "creature_type": "Magical Beast", 
-    "name": "Sphinx, Criosphinx", 
-    "base_attack": "+10", 
-    "skills": "Bluff +10, Fly +1, Intimidate +16, Perception +10", 
-    "reflex": "+7", 
-    "cmd": "27 (31 vs. trip)", 
-    "cmb": "+17", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 3/Monsters/Sphinx/Criosphinx", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Возможно, наименее похожий на льва из всех сфинксов, криосфинкс с головой барана не обладает интеллектом андросфинксов и гиносфинксов, но всё же превосходит тупых иеракосфинксов. Как и иеракосфинксы и андросфинксы, криосфинксы всегда самцы. В начале битвы криосфинкс опускает рога и врезается в противников, царапая их когтями. Он предпочитает пикировать на врагов атакой с разбега с большой высоты.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Криосфинксы жаждут богатства больше всего на свете, обычно вымогая пошлину за безопасный проход с любого, кто проходит мимо их земель. Группы, которые не могут заплатить, должны отдать одного из своего числа или пару верховых животных в качестве еды для криосфинкса - одинокие путешественники должны сражаться или умереть. В отличие от гиносфинксов, криосфинксу не достаточно простой загадки - только блеск металла или драгоценных камней могут удовлетворить криосфинкса. Мало что может убедить криосфинкса расстаться хотя бы с одной монетой, если не считать вожделения, которое этот вид питает к гиносфинксам. Криосфинксы больше всего на свете жаждут спаривания с гиносфинксами и хорошо платят за местонахождение самки или, что ещё лучше, за хорошо придуманную загадку, которая поможет произвести впечатление. Со своей стороны, гиносфинксы предпочитают иметь мало общего с теми, над кем они насмехаются, называя овцами среди сфинксов, хотя иногда они опускаются до краткого свидания в том редком случае, когда криосфинксу удаётся произвести на них впечатление богатством или остроумием.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Некоторые криосфинксы позиционируют себя как пророки пустыни, торгуя легендарной мудростью андросфинксов и гиносфинксов, чтобы обмануть доверчивых путешественников. Как и их более буйные собратья, они ищут богатства у прохожих, но в целях распространения информации, а не в обмен на безопасный проход. Такая достоверная информация, которой они обладают, обычно исходит из праздных разговоров с существами пустыни, причём криосфинксы используют врожденную способность разговор с животными. Криосфинкс, лишённый звуковой информации, обычно создаёт приятную ложь.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Криосфинксы ненавидят иеракосфинксов, считая их не более чем зверями и позором для своего благородного народа. Они отгоняют соколиноголовых кузенов имитацией атак с разбега и позированием, переходя к полноценным атакам, если их игнорируют. На андросфинксов они смотрят со смешанными страхом и уважением, а на гиносфинксов - с презрением и похотью.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "85 (10d10+30)",
+  "reach": "5 футов",
+  "wisdom": "12",
+  "creature_type": "Волшебный зверь",
+  "name": "Криосфинкс",
+  "base_attack": "+10",
+  "skills": "Блеф +10, Полет +1, Запугивание +16, Внимание +10",
+  "reflex": "+7",
+  "cmd": "27 (31 против сбивания с ног)",
+  "cmb": "+17",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 3/Monsters/Sphinx/Criosphinx",
+  "organization": "одиночка"
 }

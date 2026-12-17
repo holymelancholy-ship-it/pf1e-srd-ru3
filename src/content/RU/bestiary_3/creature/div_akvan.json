@@ -1,176 +1,176 @@
 {
-    "dexterity": "26", 
-    "ac": "38, touch 10, flat-footed 34 (+13 armor, +4 Dex, +15 natural, -4 size)", 
-    "special_attacks": "create ghul, rend (2 claws, 2d6+18), shake faith, swallow whole (6d6+18 plus 4d6 energy damage, AC 25, 37 hp), torturous gullet, trample (2d8+18, DC 34)", 
-    "intelligence": "19", 
-    "racial_modifiers": "+8 Bluff", 
-    "resist": "acid 10, electricity 10", 
-    "melee": "bite +32 (2d8+12 plus grab/19-20), 2 claws +32 (2d6+12), tail slap +30 (2d10+6)", 
-    "cr": "20", 
-    "xp": "307,200", 
-    "speed": "50 ft., fly 120 ft. (good)", 
-    "alignment": "NE", 
-    "size": "Gargantuan", 
-    "languages": "Abyssal, Celestial, Common, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "35", 
-    "constitution": "30", 
-    "space": "20 ft.", 
-    "treasure": "standard (+5 half-plate, other treasure)", 
-    "init": "+12", 
-    "environment": "any (Abaddon)", 
-    "source": "Bestiary 3", 
-    "charisma": "27", 
-    "immune": "fire, poison", 
-    "fortitude": "+18", 
-    "spells": [
+  "dexterity": "26",
+  "ac": "42, касание 14, врасплох 38 (+4 Лвк, +13 броня, +15 естественная)",
+  "special_attacks": "затаптывание (2d8+18, СЛ 34), мучающий пищевод, поколебать веру, проглатывание (6d6+18 и 4d6 стихийного урона, КБ 25, 37 ПЗ), раздирание (2 удара когтями, 2d6+18), создание гула",
+  "intelligence": "19",
+  "racial_modifiers": "+8 к Акробатике при прыжке, +8 к Блефу",
+  "resist": "кислота 10, электричество 10",
+  "melee": "укус +32 (2d8+12 и захват/19–20), 2 удара когтями +32 (2d6+12), удар хвостом +30 (2d10+6)",
+  "cr": "20",
+  "xp": "307200",
+  "speed": "50 футов, полёт 120 футов (хорошая маневренность)",
+  "alignment": "НЗ",
+  "size": "Гигантский (высокий)",
+  "languages": "всеобщий, демонический, драконий, дьявольский, небесный; телепатия 100 футов",
+  "strength": "35",
+  "constitution": "30",
+  "space": "20 футов",
+  "treasure": "обычные (<i>+5 кольчужно-латный доспех</i>, другие сокровища)",
+  "init": "+12",
+  "environment": "любая (Бездна)",
+  "source": "Bestiary 3",
+  "charisma": "27",
+  "immune": "огонь, яд",
+  "fortitude": "+18",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 20; концентрация +28):</p>\n<ul>\n<li>Постоянные — <i>истинное зрение</i>.</li>\n<li>Неограниченно — <i>высшая телепортация</i> (только сам заклинатель и 50 фунтов предметов), <i>магический круг против добра</i>, <i>настройка оружия</i>, <i>обнаружение магии</i>, <i>телекинез</i> (СЛ 23).</li>\n<li>3/день — <i>дезинтеграция</i> (СЛ 24), <i>защита от стихии</i>, <i>рассеивание магии</i>, <i>святотатство</i> (СЛ 25), <i>силовая клетка</i> (СЛ 25).</li>\n<li>1/день — <i>гейс/миссия</i>, <i>планарный переход</i>, призыв (6 круг, 1d2 сепида с шансом 100%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Бойня, Бойня&#43;, Критическая точность, Критический шок, Критическое ошеломление, Мультиатака, Сметающий удар, Сокрушительный удар, Таран&#43;, Улучшенная инициатива, Улучшенный критический удар (укус)",
+  "senses": "<i>истинное зрение</i>, ночное зрение 60 футов, темновидение; Внимание +34",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 20th; concentration +28)<p class=\"stat-block-2\">Constant-<i>true seeing</i></p><p class=\"stat-block-2\">At will-<i>align weapon</i>, <i>detect magic</i>, <i>greater teleport</i> (self plus armor and 50 lbs. of objects only), <i>magic circle against good</i>, <i>telekinesis</i> (DC 23)</p><p class=\"stat-block-2\">3/day-<i>blasphemy</i> (DC 25), <i>disintegrate</i> (DC 24), <i>dispel magic</i>, <i>forcecage</i> (DC 25), <i>protection from energy</i></p><p class=\"stat-block-2\">1/day-<i>geas/quest</i>, <i>plane shift</i>, <i>summon</i> (level 6, 1d2 sepids 100%)</p>"
+          "body": "все существа, кроме дивов, в пределах 30 футов от аквана, должны пройти испытание Воли со СЛ 30 и при провале получить -4 на испытания, проверки атак, навыков и характеристик. Это эффект, воздействующий на разум. СЛ испытания основана на Харизме.",
+          "name": "Аура безнадёжности (Aura of Hopelessness) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Special Abilities/Armor Training",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "акван создаётся в доспехах и имеет опыт их использования. Акван обладает особенностью мастерство ношения брони воина 15 уровня.",
+          "name": "Мастерство ношения брони (Armor Training) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Special Abilities/Aura of Hopelessness",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "Будучи охотниками на потусторонних существ, акваны обладают уникальной способностью переваривать существ с различными устойчивостями. В дополнение к урону, нанесённому раздавливанием внутренними органами, проглоченные акваном существа получают 6d6+18 и 4d6 урона кислотой, холодом, электричеством или огнём в раунд. Акван выбирает, какой тип стихийного урона будут получать те, кто находится в его желудке, в каждом раунде, и может менять его от раунда к раунду. Кроме того, желудок аквана имеет утолщение, что позволяет ему использовать весь бонус естественной брони, а не только половину.",
+          "name": "Мучающий пищевод (Torturous Gullet) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Special Abilities/Create Ghul",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "когда акван попадает по сакральному заклинателю любой из атак в ближнем бою, цель должна пройти испытание Воли со СЛ 30 и при провале она будет потрясена на 1d4 раунда. При успехе цель вместо этого потрясена на 1 раунд. СЛ испытания основана на Харизме.",
+          "name": "Потрясающий веру (Shake Faith) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Special Abilities/Shake Faith",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "любой убитый акваном гений становится гулом за 1d4 раунда. Такие гулы находятся под управлением создавшего их аквана и остаются порабощёнными до его смерти, после чего становятся свободными. Они не обладают никакими способностями, которые были у них при жизни.",
+          "name": "Создание гула (Create Ghul) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Special Abilities/Torturous Gullet",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Awesome Blow, Cleave, Combat Reflexes, Critical Focus, Great Cleave, Improved Bull Rush, Improved Initiative, Improved Critical (bite), Multiattack, Power Attack,  Staggering Critical,  Stunning Critical", 
-    "senses": "darkvision 60 ft., see in darkness, true seeing; Perception +34", 
-    "sections": [
+      ]
+    },
+    {
+      "body": "<p>Акваны относятся к числу самых физически сильных и откровенно разрушительных слуг Ахримана, непосредственно осуществляющих его древние планы по забвению. Их извращённые умы склоняются к запустению, разрушению и богохульству, а их ненависть к богам-творцам и сущностям, известным своим вдохновлением искусства и чудес, не знает себе равных. Хотя большинство дивов обращают свою жестокость и мстительность исключительно на смертных, акваны расширяют сферу своей ненависти, охватывая также и род гениев.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Акваны ищут чудеса, которые нужно разрушить — памятники затерянных эпох, которые уже давно внушают трепет и гордость, или сущности и институты, которые считаются непобедимыми. В то время как дивы обычно распространяют свою порчу более тонкими способами, акваны нацелены на разрушение символов, обрушивая не только камень и скрепы, но и надежды и мечты. Кроме того, эти мастера разрушения способствуют созданию новых ужасов, превращая своих самых ненавистных жертв — гениев — в кошмары, известные как гулы. Таким образом, зло аквана не заканчивается со смертью его жертвы, поскольку убитые гении поднимаются с поля боя или извергаются из пищевода аквана как богохульные слуги-нежить. Эти неживые приспешники служат своему ужасающему хозяину и на протяжении веков собираются вокруг него как армия нечестивых рабов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ненависть к гениям и желание утолить голод их плотью и союзниками составляют принуждение народа, которому подвержены все акваны. Эти дивы всегда изо всех сил стараются охотиться, уничтожать и пожирать любого гения, с которым сталкиваются. Хотя акваны достаточно мудры, чтобы не отдавать понапрасну жизнь в бою с врагами, явно более сильными, чем они сами, они стремятся сломить любого такого противника, если не грубой силой, то хитростью.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рост акванов около 40 футов и весят более 30 000 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>As akvans go through existence slaying mortals and genies, many gravitate toward one of the races of geniekind, targeting members of that race with particular passion. Over ages of service, akvans who prove especially lethal in slaughtering genies garner the attention of Ahriman, who blesses such divs with increased power, transforming them into akvan princes.</p><p>Each akvan prince dedicates itself to extinguishing a particular type of genie and gains special abilities with which to slaughter genies of that type. An akvan prince gains an additional 4&ndash;8 Hit Dice, a +4 bonus to three ability scores, and has a CR of 22&ndash;24. The akvan prince also gains one of the following sets of abilities, depending on what type of genies it hunts.</p>",
+      "name": "Akvan Princes",
+      "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Akvan Princes",
+      "type": "section",
+      "source": "Bestiary 3",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "An akvan is created wearing armor, and is naturally experienced in its use. An akvan possesses the armor training ability of a 15th-level fighter.", 
-                    "name": "Armor Training", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Special Abilities/Armor Training", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "All creatures except divs within 30 feet of an akvan must make a successful DC 30 Will save or take a &ndash;4 penalty on attack rolls, saving throws, skill checks, and ability checks. This is a mind-affecting effect. The save DC is Charisma-based.", 
-                    "name": "Aura of Hopelessness", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Special Abilities/Aura of Hopelessness", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Any genie that is slain by an akvan becomes a ghul (see page 125) in 1d4 rounds. Such ghuls are under the command of the akvan that created them and remain enslaved until it dies, at which point they become free-willed ghuls. They do not possess any of the abilities they had in life.", 
-                    "name": "Create Ghul", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Special Abilities/Create Ghul", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Anytime an akvan strikes a divine spellcaster with any of its melee attacks, the target must make a DC 30 Will save or be shaken for 1d4 rounds. If the save is successful, the target is instead shaken for 1 round. The save DC is Charisma-based.", 
-                    "name": "Shake Faith", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Special Abilities/Shake Faith", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As hunters of otherworldly beings, akvans are uniquely drawn to digest creatures with a variety of resistances. In addition to the damage dealt by crushing internal organs, creatures swallowed by an akvan take 4d6 points of acid, cold, electricity, or fire damage per round. The akvan chooses what type of energy damage those in its stomach will take every round, and may change this from round to round. Additionally, an akvan's stomach is thickly armored, allowing it to benefit from its entire natural armor bonus instead of merely half.", 
-                    "name": "Torturous Gullet", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Special Abilities/Torturous Gullet", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "<p>A shaitan-hunting akvan prince shatters the strongest stone. It gains the stone glide ability, tremorsense 100 feet, and a burrow speed of 100 feet, and its natural attacks are treated as adamantine for the purposes of overcoming damage reduction. It also gains the following spell-like abilities: 3/day&mdash;quickened <i>stone shape</i>, <i>transmute mud to rock</i>, <i>transmute rock to mud</i>, <i>wish</i>.</p>",
+          "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Akvan Princes/Crumbling Earth",
+          "type": "section",
+          "name": "Crumbling Earth",
+          "source": "Bestiary 3"
+        },
         {
-            "body": "<p>Akvans number among the most physically powerful and openly destructive servants of Ahriman, directly carrying out his ancient plans for oblivion. Their twisted minds bend toward desolation, ruin, and blasphemy, and their hatred of the gods of creation and beings renowned for inspiring art and wonder knows few equals. Whereas most divs turn their cruelty and vengefulness exclusively upon mortals, akvans broaden the scope of their hatred to encompass geniekind as well.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "<p>An efreet-hating akvan prince holds dominion over flame. It gains an efreeti's heat special attack (1d6 when struck, 6d6 when grappling or grappled), and the following spell-like abilities: at will&mdash;quickened <i>quench</i>, <i>scorching ray</i>, <i>wall of fire</i>; 3/day&mdash;<i>wish</i>.</p>",
+          "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Akvan Princes/Dying Ember",
+          "type": "section",
+          "name": "Dying Ember",
+          "source": "Bestiary 3"
+        },
         {
-            "body": "<p>Akvans seek out wonders to destroy&mdash;monuments from lost ages that have long inspired awe and pride or beings and establishments said to be invincible. While divs typically spread their taint through more subtle ways, akvans target symbols for destruction, bringing down not just stone and mortar but hopes and dreams. Additionally, these masters of destruction promote the creation of new horrors, transforming their most hated victims, genies, into nightmares known as ghuls. Thus, an akvan's evil does not end with its victim's death, as slain genies arise from the battlefield&mdash;or are belched up from an akvan's gullet&mdash;as blasphemous undead servants. These undead minions serve their terrifying master and, over the ages, gather around it as an army of profane slaves.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "<p>A djinn-hunting akvan prince gains power over the wind. It gains resist electricity 30 and the whirlwind ability, its fly speed increases to 120 feet (perfect maneuverability), and it gains the following spell-like abilities: at will&mdash;<i>invisibility</i>; 3/day&mdash;<i>gaseous form</i>, <i>wish</i>. </p>",
+          "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Akvan Princes/Gasping Wind",
+          "type": "section",
+          "name": "Gasping Wind",
+          "source": "Bestiary 3"
+        },
         {
-            "body": "<p>Hatred and hunger for genies and those allied with them constitute the racial compulsion to which all akvans bow. These divs always go out of their way to hunt, destroy, and consume any genie they encounter. While wise enough to not waste their lives in combat against foes obviously more powerful then they, akvans seek to bring low any such opponents, if not by brute strength, then by guile. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "<p>A marid-slaying akvan prince controls and poisons water. It gains a swim speed of 100 feet, a marid's water's fury special attack (8d6 points of damage, blinds and stuns for 1d6 rounds), and the following spell-like abilities: constant&mdash;<i>water breathing</i>, <i>water walk</i>; at will&mdash;quickened <i>control water</i>; 3/day&mdash;<i>horrid wilting</i>, <i>wish</i>.</p>",
+          "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Akvan Princes/Thirsty Sea",
+          "type": "section",
+          "name": "Thirsty Sea",
+          "source": "Bestiary 3"
+        },
         {
-            "body": "<p>Akvans stand approximately 40 feet tall and weigh over 30,000 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>As akvans go through existence slaying mortals and genies, many gravitate toward one of the races of geniekind, targeting members of that race with particular passion. Over ages of service, akvans who prove especially lethal in slaughtering genies garner the attention of Ahriman, who blesses such divs with increased power, transforming them into akvan princes.</p><p>Each akvan prince dedicates itself to extinguishing a particular type of genie and gains special abilities with which to slaughter genies of that type. An akvan prince gains an additional 4&ndash;8 Hit Dice, a +4 bonus to three ability scores, and has a CR of 22&ndash;24. The akvan prince also gains one of the following sets of abilities, depending on what type of genies it hunts.</p>", 
-            "name": "Akvan Princes", 
-            "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Akvan Princes", 
-            "type": "section", 
-            "source": "Bestiary 3", 
-            "sections": [
-                {
-                    "body": "<p>A shaitan-hunting akvan prince shatters the strongest stone. It gains the stone glide ability, tremorsense 100 feet, and a burrow speed of 100 feet, and its natural attacks are treated as adamantine for the purposes of overcoming damage reduction. It also gains the following spell-like abilities: 3/day&mdash;quickened <i>stone shape</i>, <i>transmute mud to rock</i>, <i>transmute rock to mud</i>, <i>wish</i>.</p>", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Akvan Princes/Crumbling Earth", 
-                    "type": "section", 
-                    "name": "Crumbling Earth", 
-                    "source": "Bestiary 3"
-                }, 
-                {
-                    "body": "<p>An efreet-hating akvan prince holds dominion over flame. It gains an efreeti's heat special attack (1d6 when struck, 6d6 when grappling or grappled), and the following spell-like abilities: at will&mdash;quickened <i>quench</i>, <i>scorching ray</i>, <i>wall of fire</i>; 3/day&mdash;<i>wish</i>.</p>", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Akvan Princes/Dying Ember", 
-                    "type": "section", 
-                    "name": "Dying Ember", 
-                    "source": "Bestiary 3"
-                }, 
-                {
-                    "body": "<p>A djinn-hunting akvan prince gains power over the wind. It gains resist electricity 30 and the whirlwind ability, its fly speed increases to 120 feet (perfect maneuverability), and it gains the following spell-like abilities: at will&mdash;<i>invisibility</i>; 3/day&mdash;<i>gaseous form</i>, <i>wish</i>. </p>", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Akvan Princes/Gasping Wind", 
-                    "type": "section", 
-                    "name": "Gasping Wind", 
-                    "source": "Bestiary 3"
-                }, 
-                {
-                    "body": "<p>A marid-slaying akvan prince controls and poisons water. It gains a swim speed of 100 feet, a marid's water's fury special attack (8d6 points of damage, blinds and stuns for 1d6 rounds), and the following spell-like abilities: constant&mdash;<i>water breathing</i>, <i>water walk</i>; at will&mdash;quickened <i>control water</i>; 3/day&mdash;<i>horrid wilting</i>, <i>wish</i>.</p>", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Akvan Princes/Thirsty Sea", 
-                    "type": "section", 
-                    "name": "Thirsty Sea", 
-                    "source": "Bestiary 3"
-                }, 
-                {
-                    "body": "<p>A jann-killing akvan prince spreads failure and defeat. It gains resist acid, cold, and electricity 20, and the following spell-like abilities: at will&mdash;<i>ethereal jaunt</i>, <i>invisibility</i>; 3/day&mdash;<i>insanity</i>, <i>mage's disjunction</i>, <i>wish</i>.</p>", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Akvan Princes/Unbalanced Soul", 
-                    "type": "section", 
-                    "name": "Unbalanced Soul", 
-                    "source": "Bestiary 3"
-                }
-            ]
+          "body": "<p>A jann-killing akvan prince spreads failure and defeat. It gains resist acid, cold, and electricity 20, and the following spell-like abilities: at will&mdash;<i>ethereal jaunt</i>, <i>invisibility</i>; 3/day&mdash;<i>insanity</i>, <i>mage's disjunction</i>, <i>wish</i>.</p>",
+          "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan/Akvan Princes/Unbalanced Soul",
+          "type": "section",
+          "name": "Unbalanced Soul",
+          "source": "Bestiary 3"
         }
-    ], 
-    "hp": "372 (24d10+240)", 
-    "reach": "20 ft. (25 ft. with tail)", 
-    "wisdom": "24", 
-    "creature_type": "Outsider", 
-    "special_qualities": "armor training 4", 
-    "dr": "15/cold iron and good", 
-    "name": "Div, Akvan", 
-    "base_attack": "+24", 
-    "skills": "Acrobatics +28 (+36 when jumping), Bluff +43, Diplomacy +31, Fly +27, Intimidate +31, Knowledge (arcana) +31, Knowledge (planes) +31, Knowledge (religion) +19, Perception +34, Sense Motive +30, Spellcraft +19, Use Magic Device +23", 
-    "reflex": "+22", 
-    "cmd": "58", 
-    "cmb": "+40", 
-    "will": "+21", 
-    "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan", 
-    "aura": "hopelessness (30 ft., DC 30)", 
-    "sr": "31", 
-    "organization": "solitary", 
-    "creature_subtype": "div, evil, extraplanar"
+      ]
+    }
+  ],
+  "hp": "372 (24d10+240)",
+  "reach": "20 футов (25 футов для хвоста)",
+  "wisdom": "24",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "мастерство ношения брони 4",
+  "dr": "15/холодное железо и добро",
+  "name": "Акван",
+  "base_attack": "+24",
+  "skills": "Акробатика +28 (36 при прыжке), Блеф +43, Внимание +34, Дипломатия +31, Запугивание +31, Знание (магия) +31, Знание (планы) +31, Знание (религия) +19, Использование магических устройств +23, Колдовство +19, Полёт +27, Проницательность +30",
+  "reflex": "+22",
+  "cmd": "58",
+  "cmb": "+40",
+  "will": "+21",
+  "url": "pfsrd://Bestiary 3/Monsters/Div/Akvan/Div/Akvan",
+  "aura": "безнадёжность (30 футов, СЛ 30),",
+  "sr": "31",
+  "organization": "одиночка",
+  "creature_subtype": "div, злой, экстрапланарный"
 }

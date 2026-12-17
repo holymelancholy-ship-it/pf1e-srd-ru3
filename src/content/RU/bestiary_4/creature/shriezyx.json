@@ -1,97 +1,97 @@
 {
-    "dexterity": "17", 
-    "ac": "17, touch 13, flat-footed 14 (+3 Dex, +4 natural)", 
-    "special_attacks": "slowing toxin, web (+8 ranged, DC 14, 7 hp)", 
-    "intelligence": "3", 
-    "racial_modifiers": "+4 Perception", 
-    "melee": "bite +8 (1d6+1 plus poison), 4 claws +8 (1d4+1)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "30 ft., climb 30 ft.", 
-    "alignment": "CE", 
-    "size": "Medium", 
-    "languages": "Aklo", 
-    "strength": "13", 
-    "constitution": "12", 
-    "immune": "mind-affecting effects", 
-    "treasure": "incidental", 
-    "init": "+7", 
-    "environment": "any", 
-    "source": "Bestiary 4", 
-    "charisma": "2", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "feats": "Great Fortitude, Improved Initiative, Step Up, Weapon Finesse", 
-    "senses": "darkvision 60 ft., tremorsense 60 ft.; Perception +12", 
-    "description": "An oversized, eight-legged monstrosity stares ravenously from its three beady eyes, its gaping maw dripping with green venom.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "17, касание 13, врасплох 14 (+3 Лвк, +4 естественная)",
+  "special_attacks": "замедляющий токсин, паутина (дистанционная атака +8, СЛ 14, прочность 7)",
+  "intelligence": "3",
+  "racial_modifiers": "+4 к Вниманию",
+  "melee": "укус +8 (1d6+1 и яд), 4 удара когтями +8 (1d4+1)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "30 футов, лазание 30 футов",
+  "alignment": "ХЗ",
+  "size": "Средний",
+  "languages": "акло",
+  "strength": "13",
+  "constitution": "12",
+  "immune": "эффекты, воздействующие на разум",
+  "treasure": "скудные",
+  "init": "+7",
+  "environment": "любая",
+  "source": "Bestiary 4",
+  "charisma": "2",
+  "fortitude": "+5",
+  "type": "creature",
+  "feats": "Внушительная стойкость, Преграда, Улучшенная инициатива, Фехтование",
+  "senses": "ночное зрение 60 футов, виброчувствительность 60 футов; Внимание +12",
+  "description": "Громадное восьминогое чудовище жадно смотрит своими тремя глазами-бусинками, а из зияющей пасти сочится зелёный яд.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Shriezyx/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Shriezyx/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A shriezyx within 30 feet of a fire the size of a torch or larger becomes shaken as long as it remains within that range. If damaged by fire, a shriezyx must make a successful Will save (DC equals the amount of fire damage dealt) or become frightened for 1 round.", 
-                    "name": "Fear of Fire", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Shriezyx/Special Abilities/Fear of Fire", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Bite&mdash;injury; save Fort DC 14; frequency 1/round for 6 rounds; effect 1d2 Str; cure 1 save.", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Shriezyx/Special Abilities/Poison", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A shriezyx's web is coated with a supernatural toxin that numbs and deadens the nerves on contact. Any creature struck by a shriezyx's web must succeed at a DC 14 Fortitude save or become slowed (as the slow spell) for 1 minute. Each round, a victim may attempt a new DC 14 Fortitude save to end the effect early. This toxin fades quickly from spun webs&mdash;it can only affect targets on the round the web is spun. Existing webs remain sticky and tangled, but do not have this slowing effect. The save DC is Constitution-based.", 
-                    "name": "Slowing Toxin", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Shriezyx/Special Abilities/Slowing Toxin", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "паутина шризикса покрыта токсином, который при соприкосновении лишает тело чувствительности. Любое существо, поражённое паутиной шризикса, должно пройти испытание Стойкости со СЛ 14. При провале оно замедляется (как от заклинания замедление) на 1 минуту. Каждый раунд жертва может снова попытаться пройти испытание Стойкости со СЛ 14, чтобы прекратить этот эффект. Токсин быстро разлагается - он действует только на тех, кто коснётся паутины в тот раунд, когда шризикс её сплёл. Потом паутина хоть и остаётся липкой и крепкой, но теряет замедляющий эффект. СЛ испытания зависит от Выносливости шризикса.",
+          "name": "Замедляющий токсин (Slowing Toxin) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Shriezyx/Special Abilities/Fear of Fire",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Devised by a cabal of ancient wizards to serve as guardians for monuments and laboratories, shriezyx are horrific spiderlike aberrations created in arcane vats out of the flesh of many different creatures. Having outlived their creators, they continue to lurk in ruins, caves, and the deep places of the world, spreading far beyond the original city where they were created.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
+          "body": "оказавшись в пределах 30 футов от источника огня размером с факел или крупнее, шризикс становится потрясённым. Это состояние сохраняется, пока он не удалится от огня более чем на 30 футов. Если шризикс получит урон огнём, он должен успешно пройти испытание Воли (СЛ равна нанесённому урону огнём) или станет напуганным на 1 раунд.",
+          "name": "Огнебоязнь (Fear of Fire) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Shriezyx/Special Abilities/Poison",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Shriezyx have no natural place in the ecology, but easily fill the niche of any predator of comparable strength. They can subsist on rats and other vermin for long periods of time, but relish the opportunity for a more substantial meal. Derros, drow, and other subterranean races sometimes use them as guards or mounts, or subject them to torturous experimentation. These races use bribes of food and the threat of fire to keep the creatures in line.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Shriezyx can reproduce with their own kind or lay unfertilized eggs that hatch into identical copies of their parent. Eggs remain viable for years, hatching after exposure to water, fresh air, or consistent warmth. A typical shriezyx is 3 feet tall and weighs 300 pounds.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
+          "body": "укус - ранение; <dfn>Испытание:</dfn> Стойкости со СЛ 14; <dfn>Частота:</dfn> 1/раунд до 6 раундов; <dfn>Действие:</dfn> 1d2 урона Силе; <dfn>Лечение:</dfn> 1 испытание.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Shriezyx/Special Abilities/Slowing Toxin",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "hp": "38 (7d8+7); regeneration 3 (fire)", 
-    "weaknesses": "fear of fire, vulnerable to fire", 
-    "wisdom": "12", 
-    "defensive_abilities": "ferocity", 
-    "creature_type": "Aberration", 
-    "name": "Shriezyx", 
-    "base_attack": "+5", 
-    "skills": "Climb +15, Perception +12", 
-    "reflex": "+5", 
-    "cmd": "19 (31 vs. trip)", 
-    "cmb": "+6", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary 4/Monsters/Shriezyx", 
-    "organization": "solitary, pair, or hive (3\u201312)"
+      ]
+    },
+    {
+      "body": "<p>Созданные кликой древних волшебников, чтобы служить охранниками памятников и лабораторий, шризиксы представляют собой ужасные паукообразные аберрации, созданные в мистических чанах из плоти множества различных существ. Пережив своих создателей, они продолжают скрываться в руинах, пещерах и глубинах мира, распространяясь далеко за пределы первоначального города, где они были созданы.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Шризиксы не имеют естественного места в экологии, но легко заполняют нишу любого хищника сравнимой силы. Они могут питаться крысами и другими вредителями в течение длительного периода времени, но наслаждаются возможностью поесть более основательно. Дерро, дроу и другие подземные народы иногда используют их в качестве охранников или верховых животных или подвергают их мучительным экспериментам. Эти народы используют взятки в виде еды и угрозы огня, чтобы держать существ в узде.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Шризикс может размножаться с себе подобными или откладывать неоплодотворенные яйца, из которых вылупляются идентичные копии своего родителя. Яйца остаются жизнеспособными в течение многих лет, вылупляясь после воздействия воды, свежего воздуха или постоянного тепла. Типичный шризикс имеет рост 3 фута и весит 300 фунтов.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "38 (7d8+7); регенерация 3 (огонь",
+  "weaknesses": "огнебоязнь, уязвимость к огню",
+  "wisdom": "12",
+  "defensive_abilities": "свирепость",
+  "creature_type": "Аберрация",
+  "name": "Шризикс",
+  "base_attack": "+5",
+  "skills": "Внимание +12, Лазание +15",
+  "reflex": "+5",
+  "cmd": "19 (31 против сбивания с ног)",
+  "cmb": "+6",
+  "will": "+6",
+  "url": "pfsrd://Bestiary 4/Monsters/Shriezyx",
+  "organization": "одиночка, пара или рой (3-12)"
 }

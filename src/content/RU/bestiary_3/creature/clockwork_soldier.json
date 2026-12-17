@@ -1,100 +1,100 @@
 {
-    "dexterity": "15", 
-    "ac": "20, touch 14, flat-footed 16 (+2 Dex, +2 dodge, +6 natural)", 
-    "special_attacks": "latch", 
-    "intelligence": "-", 
-    "melee": "+1 halberd +18/+13 (1d10+14/&times;3)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "30 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "28", 
-    "constitution": "-", 
-    "immune": "construct traits", 
-    "treasure": "standard (+1 halberd, other treasure)", 
-    "init": "+6", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "1", 
-    "fortitude": "+2", 
-    "type": "creature", 
-    "feats": "Improved InitiativeB, Lightning ReflexesB", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +0", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "20, касание 14, врасплох 16 (+2 Лвк, +6 естественная, +2 уклонение)",
+  "special_attacks": "крепкий захват",
+  "intelligence": "-",
+  "melee": "<i>+1 алебарда</i> +18/+13 (1d10+14/x3)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "30 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "28",
+  "constitution": "-",
+  "immune": "особенности конструкций",
+  "treasure": "обычные (<i>+1 алебарда</i>, другие сокровища)",
+  "init": "+6",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "1",
+  "fortitude": "+2",
+  "type": "creature",
+  "feats": "Молниеносная реакция<sup>Д</sup>, Улучшенная инициатива<sup>Д</sup>",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +0",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Clockwork/Clockwork Soldier/Clockwork Soldier/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Clockwork/Clockwork Soldier/Clockwork Soldier/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A clockwork soldier can function for 2 days per Hit Die every time it is wound.", 
-                    "name": "Efficient Winding", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Clockwork/Clockwork Soldier/Clockwork Soldier/Special Abilities/Efficient Winding", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Clockwork soldiers have specially designed hands that easily grasp and lock onto weapons and objects. A soldier can attempt to disarm or grapple as a standard action without provoking an attack of opportunity, and it receives a +2 bonus on disarm checks. In addition, it receives a +2 bonus to CMD against attempts to disarm it.", 
-                    "name": "Latch", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Clockwork/Clockwork Soldier/Clockwork Soldier/Special Abilities/Latch", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A clockwork soldier is proficient with all simple and martial weapons.", 
-                    "name": "Proficient", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Clockwork/Clockwork Soldier/Clockwork Soldier/Special Abilities/Proficient", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A clockwork soldier can place itself on standby as a standard action. While on standby, a clockwork soldier cannot move or take any actions. It remains aware of its surroundings but takes a &ndash;4 penalty on Perception checks. Time spent on standby does not count against the soldier's wind-down duration. A clockwork soldier can exit standby as a swift action&mdash;if it does so to initiate combat, it gains a +4 racial bonus on its Initiative check.", 
-                    "name": "Standby", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Clockwork/Clockwork Soldier/Clockwork Soldier/Special Abilities/Standby", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "механические солдаты оснащены особыми кистями рук, способными намертво вцепляться в оружие и предметы. Солдат может совершать попытки разоружение или захвата в качестве основного действия, не провоцируя внеочередных атак, и получает бонус +2 к проверкам разоружения. Помимо этого, он получает бонус +2 к ЗБМ против разоружения.",
+          "name": "Крепкий захват (Latch) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Clockwork/Clockwork Soldier/Clockwork Soldier/Special Abilities/Efficient Winding",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>The clockwork soldier is a mechanical mercenary that fights to the death for its creator. With the ability to wield most weapons with full proficiency, clockwork soldiers are versatile and wholly unpredictable foes. Most are armed with magic weapons&mdash;a <i>+1 halberd</i> being the most common armament.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "механический солдат может в качестве основного действия перейти в режим ожидания. Ожидающий механический солдат не способен двигаться и совершать какие-либо действия. Он осознаёт происходящее вокруг, но получает штраф -4 к проверкам Внимания. В этом режиме завод не расходуется. Механический солдат может выйти из режима ожидания в качестве быстрого действия — если он сразу после этого начинает бой, то получает бонус +4 (народ) на проверке инициативы.",
+          "name": "Ожидание (Standby) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Clockwork/Clockwork Soldier/Clockwork Soldier/Special Abilities/Latch",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Clockwork soldiers are among the most efficient constructs of their kind. They are ideal for sentry and guard duty. Clockwork soldiers have the same basic shape as a human. They are 6 feet tall and weigh 500 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "механический солдат умеет обращаться со всеми видами простого и особого оружия.",
+          "name": "Опытный боец (Proficient) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Clockwork/Clockwork Soldier/Clockwork Soldier/Special Abilities/Proficient",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "механический солдат может действовать в течение 2 дней за каждую КЗ.",
+          "name": "Экономия завода (Efficient Winding) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Clockwork/Clockwork Soldier/Clockwork Soldier/Special Abilities/Standby",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "64 (8d10+20)", 
-    "weaknesses": "vulnerable to electricity", 
-    "wisdom": "11", 
-    "creature_type": "Construct", 
-    "special_qualities": "efficient winding, proficient, standby, swift reactions", 
-    "dr": "5/adamantine", 
-    "name": "Clockwork Soldier", 
-    "base_attack": "+8", 
-    "url": "pfsrd://Bestiary 3/Monsters/Clockwork/Clockwork Soldier/Clockwork Soldier", 
-    "reflex": "+6", 
-    "cmd": "31 (33 vs. disarm)", 
-    "cmb": "+17 (+19 disarm)", 
-    "will": "+2", 
-    "organization": "solitary, pair, trio, troop (3-8), or company (9-12 plus 1-4 clockwork servants)", 
-    "creature_subtype": "clockwork"
+      ]
+    },
+    {
+      "body": "<p>Механический солдат - механический наёмник, который сражается насмерть за своего создателя. Обладая способностью держать большинство видов оружия с полным мастерством, механические солдаты являются универсальными и совершенно непредсказуемыми противниками. Большинство из них вооружены волшебным оружием - +1 алебарда является наиболее распространённым оружием.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Механические солдаты - одни из самых эффективных конструкций в своём роде. Они идеально подходят для караульной и охранной службы. Механические солдаты, в целом, той же формы, что и человек. Ростом они 6 футов и весят 500 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "64 (8d10+20)",
+  "weaknesses": "уязвимость к электричеству",
+  "wisdom": "11",
+  "creature_type": "Конструкция",
+  "special_qualities": "быстрая реакция, ожидание, опытный боец, экономия заряда",
+  "dr": "5/адамантин",
+  "name": "Механический солдат",
+  "base_attack": "+8",
+  "url": "pfsrd://Bestiary 3/Monsters/Clockwork/Clockwork Soldier/Clockwork Soldier",
+  "reflex": "+6",
+  "cmd": "31 (33 против разоружения)",
+  "cmb": "+17 (+19 к разоружению)",
+  "will": "+2",
+  "organization": "одиночка, пара, тройка, отряд (3-8) или компания (9-12 и 1-4 механических слуги)",
+  "creature_subtype": "clockwork"
 }

@@ -1,133 +1,133 @@
 {
-    "dexterity": "29", 
-    "ac": "32, touch 18, flat-footed 23 (+9 Dex, +14 natural, -1 size)", 
-    "special_attacks": "dream haunting, howl, rend (2 claws, 1d8+13 plus 4d6 cold plus 1d4 Cha damage), wendigo psychosis", 
-    "intelligence": "26", 
-    "melee": "bite +26 (2d8+9/19-20 plus 4d6 cold and grab), 2 claws +26 (2d6+9/19-20 plus 4d6 cold)", 
-    "cr": "17", 
-    "xp": "102,400", 
-    "speed": "fly 120 ft. (perfect)", 
-    "alignment": "CE", 
-    "size": "Large", 
-    "languages": "Aklo, Common, Giant; telepathy 1 mile", 
-    "strength": "29", 
-    "constitution": "31", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+13", 
-    "environment": "any cold", 
-    "source": "Bestiary 2", 
-    "charisma": "24", 
-    "immune": "cold, fear", 
-    "fortitude": "+21", 
-    "spells": [
+  "dexterity": "29",
+  "ac": "33, касание 19, врасплох 24 (+9 Лвк, +14 естественная)",
+  "special_attacks": "вой, вторжение в сон, психоз вендиго, раздирание (2 удара когтями, 1d8+13, 4d6 урона холодом и 1d4 урона Хар)",
+  "intelligence": "26",
+  "melee": "укус +26 (2d8+9/19-20, 4d6 урона холодом и захват), 2 удара когтями +26 (2d6+9/19-20 и 4d6 урона холодом)",
+  "cr": "17",
+  "xp": "102400",
+  "speed": "полёт 120 футов (безупречная маневренность)",
+  "alignment": "ХЗ",
+  "size": "Крупный (высокий)",
+  "languages": "акло, великаний, всеобщий; телепатия 1 миля",
+  "strength": "29",
+  "constitution": "31",
+  "space": "10 футов",
+  "treasure": "нет",
+  "init": "+13",
+  "environment": "любой холод",
+  "source": "Bestiary 2",
+  "charisma": "24",
+  "immune": "холод, ужас",
+  "fortitude": "+21",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 18; концентрация +25):</b></p>\n<ul>\n    <li>1/день - кошмар (СЛ 22), управление погодой.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Атака в полёте, Критическая точность, Критическое утомление, Молниеносная реакция, Мультиатака, Убедительность, Улучшенная инициатива, Улучшенный критический удар (удар когтями), Усиленная способность (вой)",
+  "senses": "ночное зрение 60 футов, слепозрение 60 футов, сумеречное зрение; Внимание +26",
+  "description": "У этой ужаса голова дикого лося с зазубренными зубами и острыми рогами. Его гуманоидные ноги заканчиваются почерневшими обожженными обрубками.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Wendigo/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 18th; concentration +25)<p class=\"stat-block-2\">At will-<i>wind walk</i> (DC 23; see below)</p><p class=\"stat-block-2\">1/day-<i>control weather</i> (as druid), <i>nightmare</i> (DC 22)</p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Ability Focus (howl), Critical Focus, Flyby Attack, Improved Critical (bite, claws), Improved Initiative, Lightning Reflexes, Persuasive, Tiring Critical", 
-    "senses": "blindsight 60 ft., darkvision 60 ft., low-light vision; Perception +26", 
-    "description": "This hideous shape has the head of a feral elk with jagged teeth and sharp antlers. Its humanoid legs end in blackened, burnt stumps. ", 
-    "sections": [
+          "body": "три раза в день в качестве основного действия вендиго может отчаянно взвыть. Вой слышно на милю вокруг. Любое существо, услышавшее вой, должно пройти испытание Воли со СЛ 28, чтобы не впасть в потрясение. Существа в 120 футах паникуют в течение 1d4+4 раундов, а существа в 30 футах цепенеют от страха на 1d4 раунда. Это эффект, воздействующий на разум. СЛ испытания зависит от Харизмы вендиго.",
+          "name": "Вой (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Wendigo/Special Abilities/Dream Haunting",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Wendigo/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
+          "body": "когда вендиго использует псевдозаклинание кошмар, жертва также поражается психозом вендиго.",
+          "name": "Вторжение в сон (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Wendigo/Special Abilities/Howl",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "это существо не дышит и потому невосприимчиво к эффектам, требующим дыхания (например, вдыхание яда); это не даёт существу невосприимчивость к облакам или газам, не требующим дыхания.",
+          "name": "Недышащий (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Wendigo/Special Abilities/Wendigo Psychosis",
+          "sections": [
+            {
+              "name": "Wendigo Psychosis",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Wendigo/Special Abilities/Wendigo Psychosis/Wendigo Psychosis",
+              "type": "affliction",
+              "contracted": "Nightmare or wind walk",
+              "effect": "1d4 Wisdom drain (minimum Wisdom 1)",
+              "onset": "1 minute",
+              "subtype": "curse",
+              "cure": "3 consecutive saves",
+              "frequency": "1/day",
+              "save": "Will DC 26",
+              "sections": [
                 {
-                    "body": "When a wendigo uses its nightmare spell-like ability, the victim is also exposed to wendigo psychosis.", 
-                    "name": "Dream Haunting", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Wendigo/Special Abilities/Dream Haunting", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Three times per day as a standard action, a wendigo can emit a forlorn howl that can be heard up to a mile away. Any who hear the howl must make a DC 28 Will save to avoid becoming shaken for an hour. Creatures within 120 feet become panicked for 1d4+4 rounds, and those within 30 feet cower with fear for 1d4 rounds. This is a mind-affecting fear effect. The save DC is Charisma-based.", 
-                    "name": "Howl", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Wendigo/Special Abilities/Howl", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The save is Charisma-based. Curse:", 
-                    "name": "Wendigo Psychosis", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Wendigo/Special Abilities/Wendigo Psychosis", 
-                    "sections": [
-                        {
-                            "name": "Wendigo Psychosis", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Wendigo/Special Abilities/Wendigo Psychosis/Wendigo Psychosis", 
-                            "type": "affliction", 
-                            "contracted": "Nightmare or wind walk", 
-                            "effect": "1d4 Wisdom drain (minimum Wisdom 1)", 
-                            "onset": "1 minute", 
-                            "subtype": "curse", 
-                            "cure": "3 consecutive saves", 
-                            "frequency": "1/day", 
-                            "save": "Will DC 26", 
-                            "sections": [
-                                {
-                                    "body": "When a victim's Wisdom reaches 1, he seeks an individual of his race to kill and devour. After completing this act, the afflicted individual takes off at a run, and in 1d4 rounds sprints up into the sky at such a speed that his feet burn away into jagged stumps. The transformation into a wendigo takes 2d6 minutes as the victim wind walks across the sky. Once the transformation is complete, the victim is effectively dead, replaced by a new wendigo. True resurrection, miracle, or wish can restore such a victim to life, yet doing so does not harm the new wendigo.", 
-                                    "source": "Bestiary 2", 
-                                    "type": "section"
-                                }
-                            ]
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "If a wendigo pins a grappled foe, it can attempt to wind walk with the target by using its spell-like ability&mdash;it automatically succeeds on all concentration checks made to use wind walk. If the victim fails to resist the spell, the wendigo hurtles into the sky with him. Each round, a victim can make a new DC 23 Will save to turn solid again, but at this point he falls if he cannot fly. Eventually, the wendigo strands the victim in some rural area, usually miles from where \t\tit began. A creature that wind walks with a wendigo is exposed to wendigo psychosis. The save DC is Charisma-based.", 
-                    "name": "Wind Walk", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Wendigo/Special Abilities/Wind Walk", 
-                    "ability_types": {
-                        "ability_type": "Spell-Like"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
+                  "body": "<p>Существа древнего зла, вендиго преследуют умы смертных, доводя их до отчаяния и, в конечном счете, каннибалистического безумия. Им нравится мучать добычу до того, как нанести удар, преследуя жертв в течение нескольких дней, даже недель, портя их путешествия кошмарами и ненастной погодой.</p>",
+                  "source": "Bestiary 2",
+                  "type": "section"
                 }
-            ]
-        }, 
+              ]
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Beings of ancient evil, wendigos haunt the minds of mortals, driving them to desperation and, ultimately, cannibalistic madness. They enjoy whittling down prey before they strike, trailing victims for days, even weeks, while plaguing their journeys with nightmares and foul weather.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Tribal humanoids sometimes worship wendigos as gods, bringing them live sacrifices or attempting to appease the creatures by engaging in ritual cannibalism. They mark a wendigo's territory with fetishes and dress in the furs and hides of whatever animal it most closely resembles. Wendigos take little interest in the practices of their worshipers, and view them only as an ample supply of victims.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "проклятие - кошмар или путешествие с ветром; Испытание: Воли со СЛ 26; Скрытый период: 1 минута; Частота: 1/день; Действие: потеря 1d4 Мдр (минимум Мдр 1); Лечение: 3 испытания подряд. Когда Мудрость жертвы достигает 1, она разыскивает представителя своей расы, чтобы убить его и съесть. Сделав это, жертва бежит прочь и через 1d4 раунда взмывает в небо с такой скоростью, что ступни её истлевают до обгорелых обрубков. Превращение в вендиго занимает 2d6 минут, пока жертва путешествует с ветром по небу. Как только превращение завершено, жертва, по сути, умирает и замещается новым вендиго. Истинное воскрешение, чудо или желание могут вернуть жертву к жизни, однако это не уничтожает нового вендиго. СЛ испытания зависит от Харизмы вендиго.",
+          "name": "Психоз вендиго (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Wendigo/Special Abilities/Wind Walk",
+          "ability_types": {
+            "ability_type": "Пс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "279 (18d10+180); regeneration 15 (fire)", 
-    "weaknesses": "vulnerability to fire", 
-    "reach": "10 ft.", 
-    "wisdom": "20", 
-    "creature_type": "Outsider", 
-    "special_qualities": "no breath", 
-    "dr": "15/cold iron and magic", 
-    "name": "Wendigo", 
-    "base_attack": "+18", 
-    "skills": "Acrobatics +30, Bluff +28, Diplomacy +9, Fly +36, Intimidate +32, Knowledge (arcana, geography, nature, religion) +26, Knowledge (planes) +29, Perception +26, Sense Motive +26, Spellcraft +29, Stealth +26, Survival +26", 
-    "reflex": "+22", 
-    "cmd": "47", 
-    "cmb": "+28 (+32 grapple)", 
-    "will": "+11", 
-    "url": "pfsrd://Bestiary 2/Monsters/Wendigo", 
-    "sr": "28", 
-    "organization": "solitary", 
-    "creature_subtype": "cold, native"
+      ]
+    },
+    {
+      "body": "<p>Племенные гуманоиды иногда поклоняются вендиго как богам, принося им живые жертвы или пытаясь умилостивить существ, участвуя в ритуальном каннибализме. Они отмечают территорию вендиго фетишами и одеваются в меха и шкуры любого животного, на которого он больше всего похож. Вендиго мало интересуются практиками своих прихожан и рассматривают их только как достаточный запас жертв.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Tribal humanoids sometimes worship wendigos as gods, bringing them live sacrifices or attempting to appease the creatures by engaging in ritual cannibalism. They mark a wendigo's territory with fetishes and dress in the furs and hides of whatever animal it most closely resembles. Wendigos take little interest in the practices of their worshipers, and view them only as an ample supply of victims.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "279 (18d10+180); регенерация 15 (огонь)",
+  "weaknesses": "уязвимость к огню",
+  "reach": "10 футов",
+  "wisdom": "20",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "недышащий",
+  "dr": "15/холодное железо и магия",
+  "name": "Вендиго",
+  "base_attack": "+18",
+  "skills": "Акробатика +27, Блеф +28, Внимание +26, Выживание +23, Дипломатия +9, Запугивание +29, Знание (география, магия, природа, религия) +26, Знание (планы) +29, Колдовство +26, Полёт +33, Проницательность +26, Скрытность +26",
+  "reflex": "+22",
+  "cmd": "47",
+  "cmb": "+28 (+32 при захвате)",
+  "will": "+11",
+  "url": "pfsrd://Bestiary 2/Monsters/Wendigo",
+  "sr": "28",
+  "organization": "одиночка",
+  "creature_subtype": "холодный, местный"
 }

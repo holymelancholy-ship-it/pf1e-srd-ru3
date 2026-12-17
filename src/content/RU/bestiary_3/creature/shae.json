@@ -1,91 +1,91 @@
 {
-    "dexterity": "22", 
-    "ac": "16, touch 16, flat-footed 10 (+6 Dex)", 
-    "intelligence": "21", 
-    "racial_modifiers": "+10 Stealth in regions of low light or darkness", 
-    "melee": "mwk falchion +8 (2d4+4/18-20 plus 1d6 cold) or touch +7 (1d6 cold)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "30 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "languages": "Aklo, Common, Shae", 
-    "strength": "16", 
-    "constitution": "18", 
-    "immune": "cold", 
-    "treasure": "standard (masterwork falchion, other treasure)", 
-    "init": "+6", 
-    "environment": "any (Shadow Plane)", 
-    "source": "Bestiary 3", 
-    "charisma": "17", 
-    "fortitude": "+8", 
-    "spells": [
+  "dexterity": "22",
+  "ac": "16, касание 16, врасплох 10 (+6 Лвк)",
+  "intelligence": "21",
+  "racial_modifiers": "+10 к Скрытности в регионах с низкой освещенностью или темнотой",
+  "melee": "искусно сделанный фальшион +8 (2d4+4/18-20 и 1d6 урона холодом) или касание +7 (1d6 урона холодом)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "30 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "languages": "акло, всеобщий, шей",
+  "strength": "16",
+  "constitution": "18",
+  "immune": "холод",
+  "treasure": "обычные (искусно сделанный фальшион, другие сокровища)",
+  "init": "+6",
+  "environment": "любая (План Теней)",
+  "source": "Bestiary 3",
+  "charisma": "17",
+  "fortitude": "+8",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 4; концентрация +7):</b></p>\n<ul>\n    <li>Постоянные - расплывчатость.</li>\n    <li>Неограниченно - низшее теневое разрушение (СЛ 16).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Защитная стойка, Стальная воля",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +8",
+  "description": "Белая фарфоровая маска и элегантная белая одежда создают контраст неясному, сотканному из теней женскому телу.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Shae/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 4th; concentration +7)<p class=\"stat-block-2\">Constant-<i>blur</i></p><p class=\"stat-block-2\">At will-<i>lesser shadow evocation</i> (DC 16)</p>"
+          "body": "это псевдозаклинание работает так же, как заклинание теневое разрушение, но создаёт иллюзорные версии заклинаний школы разрушения из списка чародея или волшебника до 2 круга включительно. Это псевдозаклинание эквивалентно заклинанию 3 круга.",
+          "name": "Низшее теневое разрушение (Lesser Shadow Evocation) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Shae/Special Abilities/Cold",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "Прикосновение шея отнимает тепло у живых существ, оставляя пятна бесцветной плоти, а не физические раны. Шей может нанести касанием 1d6 пунктов урона холодом. Он добавляет + 1d6 пунктов урона холодом к любому урону от оружия ближнего боя, которое держит.",
+          "name": "Холод (Cold) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Shae/Special Abilities/Lesser Shadow Evocation",
+          "ability_types": {
+            "ability_type": "Пс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Expertise, Iron Will", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +8", 
-    "description": "A white porcelain mask and elegant white clothing provide form and contrast to this shadowy woman's body.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Shae/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A shae's touch saps heat from living creatures, leaving patches of colorless flesh rather than physical wounds. A shae can deal 1d6 points of cold damage with a touch. It adds +1d6 points of cold damage to any melee weapon damage it deals.", 
-                    "name": "Cold", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Shae/Special Abilities/Cold", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This spell-like ability functions identically to the spell shadow evocation, but it can only create quasi-real versions of sorcerer or wizard evocation spells of 2nd level or lower. This spell-like ability is the equivalent of a 3rd-level spell.", 
-                    "name": "Lesser Shadow Evocation", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Shae/Special Abilities/Lesser Shadow Evocation", 
-                    "ability_types": {
-                        "ability_type": "Spell-Like"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The mysterious people known as the shaes are natives of the Shadow Plane. In their own language, their name means &ldquo;unbound&rdquo; or &ldquo;unfettered.&rdquo; According to shae history, they were once humanoids who through tireless study and self-perfection managed to transcend the bonds of a definite form. Though they still bear roughly humanoid shapes, shaes' outlines are perpetually wispy and impossible for any non-shaes to focus directly on. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though shaes may engage in all the same pursuits and professions as other humanoids, their overwhelming racial pride often leads them to see all other humanoids&mdash;especially humans&mdash;as lesser beings. Ironically, this casual disdain sometimes leads individual shaes to gather harems of worshipful human consorts, and it is from these unions that fetchlings often issue. Humans involved in such relationships often hope to learn the secret of the shaes' power over shadows, and claim that only in sacred union with the creatures can one glimpse their true features. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Shaes are roughly 6 feet tall and weigh 100 pounds. They often wear masks and form-fitting clothing when around other creatures in order to give the lesser beings something to focus on (such garments do not impede their blur ability).</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "38 (4d10+16)", 
-    "wisdom": "13", 
-    "defensive_abilities": "amorphous, blur", 
-    "creature_type": "Outsider", 
-    "name": "Shae", 
-    "base_attack": "+4", 
-    "skills": "Acrobatics +13, Bluff +10, Diplomacy +10, Disguise +10, Intimidate +7, Knowledge (arcana) +9, Knowledge (planes) +12, Perception +8, Sense Motive +8, Stealth +13 (+23 in regions of low light or darkness), Use Magic Device +10", 
-    "reflex": "+7", 
-    "cmd": "23", 
-    "cmb": "+7", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 3/Monsters/Shae", 
-    "organization": "solitary, pair, or ascendance (3-12)", 
-    "creature_subtype": "extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Таинственный народ, известный как шеи, являются уроженцами Теневого Плана. На их родном языке их имя означает «свободный» или «нескованный». Согласно истории шеи, когда-то они были гуманоидами, которым благодаря неустанным исследованиям и самосовершенствованию удалось преодолеть оковы определенной формы. Хотя у них по-прежнему примерно гуманоидные формы, очертания шеев всегда тонкие, и никто из не-шеев не может сосредоточиться на них напрямую.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя шеи могут заниматься теми же занятиями и профессиями, что и другие гуманоиды, их подавляющая национальная гордость часто заставляет их рассматривать всех других гуманоидов, особенно людей, как меньших существ. По иронии судьбы, это случайное пренебрежение иногда приводит к тому, что отдельные шеи собирают гаремы почитающих супругов людей, и именно из этих союзов часто выходят фетчлинги. Люди, вовлеченные в такие отношения, часто надеются узнать секрет власти шеев над тенями и заявляют, что только в священном союзе с существами можно увидеть их истинные черты.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Шеи примерно 6 футов ростом и весят 100 фунтов. Они часто носят маски и облегающую одежду, когда находятся рядом с другими существами, чтобы дать меньшим существам что-то, на чём можно сосредоточиться (такая одежда не препятствует их способности расплывчатость).</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "38 (4d10+16)",
+  "wisdom": "13",
+  "defensive_abilities": "аморфный, расплывчатость",
+  "creature_type": "Потустороннее существо",
+  "name": "Шей",
+  "base_attack": "+4",
+  "skills": "Акробатика +13, Блеф +10, Дипломатия +10, Маскировка +10, Запугивание +7, Знание (магия) +9, Знание (планы) +12, Внимание +8, Проницательность +8, Скрытность +13 (+23 в регионах с низкой освещенностью или темнотой), Использование магических устройств +10",
+  "reflex": "+7",
+  "cmd": "23",
+  "cmb": "+7",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 3/Monsters/Shae",
+  "organization": "одиночка, пара или господство (3-12)",
+  "creature_subtype": "экстрапланарный"
 }

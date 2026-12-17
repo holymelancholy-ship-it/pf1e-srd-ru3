@@ -1,97 +1,97 @@
 {
-    "dexterity": "22", 
-    "ac": "21, touch 17, flat-footed 14 (+6 Dex, +1 dodge, +4 natural)", 
-    "special_attacks": "find target, soul drain", 
-    "intelligence": "12", 
-    "melee": "2 claws +18 (1d6+1/19-20 plus 1d6 Wisdom damage)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "30 ft., fly 100 ft. (perfect)", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Abyssal, Infernal", 
-    "strength": "13", 
-    "constitution": "14", 
-    "immune": "critical hits, paralysis, poison, sleep, stunning", 
-    "treasure": "none", 
-    "init": "+10", 
-    "environment": "any Outer Plane (Abaddon)", 
-    "source": "Bestiary 2", 
-    "charisma": "11", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "feats": "Dodge, Flyby Attack, Improved Critical (claw), Improved Initiative, Weapon Finesse, Weapon Focus (claw)", 
-    "senses": "darkvision 60 ft., all-around vision; Perception +14", 
-    "description": "Two elongated and deathly pallid arms protrude from this creature's smoky body as it slithers silently through the air.", 
-    "sections": [
+  "dexterity": "22",
+  "ac": "21, касание 17, врасплох 14 (+6 Лвк, +4 естественная, +1 уклонение)",
+  "special_attacks": "найти цель, похищение души",
+  "intelligence": "12",
+  "melee": "2 удара когтями +18 (1d6+1/19-20 и 1d6 урона Мудрости)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "30 футов, полет 100 футов (безупречная маневренность)",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "демонический, дьявольский",
+  "strength": "13",
+  "constitution": "14",
+  "immune": "критические удары, паралич, яд, сон, шок",
+  "treasure": "нет",
+  "init": "+10",
+  "environment": "любая Внешние планы (Абаддон)",
+  "source": "Bestiary 2",
+  "charisma": "11",
+  "fortitude": "+5",
+  "type": "creature",
+  "feats": "Уворот, Атака в полете, Улучшенный критический удар (удар когтями), Улучшенная инициатива, Фехтование, Уверенное владение оружием (удар когтями)",
+  "senses": "ночное зрение 60 футов, круговой обзор; Внимание +14",
+  "description": "Две продолговатые мёртвенно-бледные руки торчат из дымчатого тела этого существа, бесшумно скользящего по воздуху.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Soul Eater/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Soul Eater/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "When a soul eater is summoned, it creates a mental link between itself and its conjurer. If the soul eater's assigned target (see find target ability) dies before the soul eater can drain its soul, or if the soul eater is defeated by its target (but not slain), it returns to its conjurer at full speed and attacks her. While the soul eater and the conjurer are on the same plane (regardless of plane-traveling interruptions), it can use its find target ability to locate its conjurer.", 
-                    "name": "Caster Link", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Soul Eater/Special Abilities/Caster Link", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "When a soul eater's conjurer orders it to find a creature, it can do so unerringly, as though guided by a locate creature spell that has no maximum range and is not blocked by running water. The conjurer must have seen the desired target and must speak the target's name.", 
-                    "name": "Find Target", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Soul Eater/Special Abilities/Find Target", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "If the Wisdom damage from a soul eater's claw attacks equals or exceeds an opponent's actual Wisdom score, rendering the victim helpless, the soul eater can devour that creature's soul as a standard action that provokes an attack of opportunity. This attack kills the victim. The dead victim can resist having her soul eaten by making a (DC 17) Fortitude save; success means she is still dead, but can be restored to life normally. If she fails this save, her soul is consumed by the soul eater. A victim slain in this manner cannot be returned to life with clone, raise dead, or reincarnation. She can be restored to life via resurrection, true resurrection, miracle, or wish, but only if the caster can succeed on a DC 30 caster level check. If the soul eater is killed within 120 feet of its victim's corpse, and the victim has been dead for no longer than 1 minute, the victim's soul returns to her body and restores her to life, leaving her unconscious and at &ndash;1 hit point. This is a death effect. The save DC is Constitution-based.", 
-                    "name": "Soul Drain", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Soul Eater/Special Abilities/Soul Drain", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A creature hit by a soul eater's claw must succeed on a DC 17 Fortitude save or take 1d6 points of Wisdom damage. The save DC is Constitution-based.", 
-                    "name": "Wisdom Damage", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Soul Eater/Special Abilities/Wisdom Damage", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "Когда заклинатель пожирателя душ приказывает ему найти существо, он может сделать это безошибочно, как будто руководствуясь заклинанием поиск существа, которое не имеет максимальной дальности и не блокируется проточной водой. Вызывающий должен был видеть желаемую цель и должен произнести её имя.",
+          "name": "Найти цель (Find Target) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Soul Eater/Special Abilities/Caster Link",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Summoned forth from the inky swamps of Abaddon, a soul eater is an extraplanar entity devoid of emotion or reason and possessing a hunger that may only be sated by devouring the souls of the living. The very nature of a soul eater makes it an ideal and terrifyingly efficient tool of death, and it is for this reason they are often conjured by vile spellcasters pursuing morbid agendas. Even when not seeing to the heinous commands of a sinister magic user, the soul eater prowls and hunts, constantly seeking living souls upon which to gorge itself.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "Если урон Мудрости от атаки когтями пожирателя душ равен или превышает фактический показатель Мудрости противника, что делает жертву беспомощной, пожиратель душ может поглотить душу этого существа в качестве основного действия, которое провоцирует внеочередную атаку. Эта атака убивает жертву. Мёртвая жертва может противостоять поеданию её души, пройдя испытание Стойкости (СЛ 17); успех означает, что она всё ещё мертва, но может быть возвращена к жизни обычным образом. Если она провалит это испытание, её душу поглотит пожиратель душ. Жертва, убитая таким образом, не может быть возвращена к жизни с помощью заклинаний клон, возвращение к жизни или реинкарнация. Она может быть возвращена к жизни с помощью заклинаний воскрешение, истинное воскрешение, чудо или желание, но только если заклинатель преуспеет в проверке уровня заклинателя со СЛ 30. Если пожиратель душ убит в пределах 120 футов от трупа своей жертвы, и жертва была мертва не дольше 1 минуты, душа жертвы возвращается в её тело и возвращается к жизни, оставаясь без сознания и с -1 ПЗ. Это эффект смерти. СЛ испытания основана на Выносливости.",
+          "name": "Похищение души (Soul Drain) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Soul Eater/Special Abilities/Find Target",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Когда пожиратель душ призван, он создает ментальную связь между собой и своим заклинателем. Если назначенная цель пожирателя душ (см. способность Найти цель) умирает до того, как пожиратель душ сможет высосать её душу или если пожиратель душ побеждён целью (но не убит), он возвращается к своему заклинателю на полной скорости и атакует её. Пока пожиратель душ и заклинатель находятся на одном плане (независимо от перерывов из-за путешествий через планы), он может использовать свою способность найти цель, чтобы определить местонахождение своего заклинателя.",
+          "name": "Связь с заклинателем (Caster Link) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Soul Eater/Special Abilities/Soul Drain",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Существо, получившее урон от когтей пожирателя душ, должно преуспеть в испытании Стойкости со СЛ 17 или получить 1d6 единиц урона Мудрости. СЛ испытания основана на Выносливости.",
+          "name": "Урон Мудрости (Wisdom Damage) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Soul Eater/Special Abilities/Wisdom Damage",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "82 (11d10+22)", 
-    "wisdom": "11", 
-    "creature_type": "Outsider", 
-    "special_qualities": "caster link", 
-    "dr": "10/magic", 
-    "name": "Soul Eater", 
-    "base_attack": "+11", 
-    "skills": "Acrobatics +20 (+8 jump), Escape Artist +20, Fly +28, Intimidate +14, Knowledge (planes) +15, Perception +14, Stealth +20 (+28 darkness or smoke)", 
-    "reflex": "+13", 
-    "cmd": "29 (can't be tripped)", 
-    "cmb": "+12", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 2/Monsters/Soul Eater", 
-    "organization": "solitary", 
-    "creature_subtype": "evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Призванный из чернильных топей Абаддона, пожиратель душ - экстрапланарное существо, лишенное эмоций или мотивов и обладающее голодом, который можно утолить, только пожирая души живых. Сама природа пожирателя душ делает его идеальным и ужасающе эффективным орудием смерти, и именно по этой причине их часто вызывают мерзкие заклинатели, преследующие нездоровые цели. Даже если он не выполняет отвратительных приказов зловещего мага, пожиратель душ бродит и охотится, постоянно ища живые души, которые можно было бы пожрать.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "82 (11d10+22)",
+  "wisdom": "11",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "связь с заклинателем",
+  "dr": "10/магия",
+  "name": "Пожиратель душ",
+  "base_attack": "+11",
+  "skills": "Акробатика +20 (+8 при прыжках), Изворотливость +20, Полет +28, Запугивание +14, Знание (планы) +15, Внимание +14, Скрытность +20 (+28 в темноте или дыме)",
+  "reflex": "+13",
+  "cmd": "29 (не может быть сбит с ног)",
+  "cmb": "+12",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 2/Monsters/Soul Eater",
+  "organization": "одиночка",
+  "creature_subtype": "злой, экстрапланарный"
 }

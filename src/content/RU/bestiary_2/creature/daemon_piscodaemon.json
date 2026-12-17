@@ -1,108 +1,108 @@
 {
-    "dexterity": "18", 
-    "ac": "24, touch 14, flat-footed 20 (+4 Dex, +10 natural)", 
-    "special_attacks": "constrict (2d6+10)", 
-    "intelligence": "14", 
-    "resist": "cold 10, electricity 10, fire 10", 
-    "melee": "2 claws +18 (2d6+7/18-20/&times;3 plus grab and 1d6 bleed), tentacles +16 (1d10+3 plus poison)", 
-    "cr": "10", 
-    "xp": "9,600", 
-    "speed": "30 ft., swim 50 ft.", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Abyssal, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "25", 
-    "constitution": "24", 
-    "immune": "acid, death effects, disease, poison", 
-    "treasure": "standard", 
-    "init": "+8", 
-    "environment": "any (Abaddon)", 
-    "source": "Bestiary 2", 
-    "charisma": "17", 
-    "fortitude": "+14", 
-    "spells": [
+  "dexterity": "18",
+  "ac": "24, касание 14, врасплох 20 (+4 Лвк, +10 естественная)",
+  "special_attacks": "сдавливание (2d6+10)",
+  "intelligence": "14",
+  "resist": "холод 10, электричество 10, огонь 10",
+  "melee": "2 удара когтями +18 (2d6+7/18-20/x3 и захват, 1d6 кровотечение), щупальца +16 (1d10+3 и яд)",
+  "cr": "10",
+  "xp": "9600",
+  "speed": "30 футов, плавание 50 футов",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "демонический, драконий, дьявольский; телепатия 100 футов",
+  "strength": "25",
+  "constitution": "24",
+  "immune": "кислота, смертельные эффекты, болезни, яд",
+  "treasure": "обычные",
+  "init": "+8",
+  "environment": "любая (Абаддон)",
+  "source": "Bestiary 2",
+  "charisma": "17",
+  "fortitude": "+14",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 11; концентрация +14):</b></p>\n<ul>\n    <li>Постоянные - определение мировоззрения (добро), обнаружение магии, увидеть невидимое.</li>\n    <li>Неограниченно - рассеивание магии, высшая телепортация (только сам заклинатель и 50 фунтов предметов).</li>\n    <li>3/день - полет, смрадное облако (СЛ 16).</li>\n    <li>1/день - призыв (4 круг, 1d3 гидродаймона с шансом 35%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Критическая точность, Улучшенная инициатива, Мультиатака, Сокрушительный удар, Критическая дезориентация, Жестокий удар",
+  "senses": "ночное зрение 60 футов, определение мировоззрения (добро), обнаружение магии, увидеть невидимое; Внимание +16",
+  "description": "Эта отвратительная помесь омара, осьминога и человека угрожает врагам мощными когтями и извивающимися щупальцами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Daemon/Piscodaemon/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 11th; concentration +14)<p class=\"stat-block-2\">Constant-<i>detect good</i>, <i>detect magic</i>, <i>see invisibility</i></p><p class=\"stat-block-2\">At will-<i>dispel magic</i>, <i>greater teleport</i> (self plus 50 lbs. of objects only)</p><p class=\"stat-block-2\">3/day-<i>fly</i>, <i>stinking cloud</i> (DC 16)</p><p class=\"stat-block-2\">1/day-summon (level 4, 1d3 hydrodaemons 35%)</p>"
+          "body": "Когти пискодаймона получают угрозу критического удара при 18-20 и наносят x3 урона при успешном критическом попадании.",
+          "name": "Усиленный критический удар (Augmented Critical) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Piscodaemon/Special Abilities/Augmented Critical",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "щупальца - ранение; Испытание: Стойкости со СЛ 22; Частота: 1/раунд до 6 раундов; Действие: 1d2 урона Вын и ошеломление на 1 раунд; Лечение: 2 испытания подряд.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Daemon/Piscodaemon/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Piscodaemon Venom",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Daemon/Piscodaemon/Special Abilities/Poison/Piscodaemon Venom",
+              "contracted": "ранение",
+              "effect": "1d2 Constitution plus staggered for 1 round",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 22",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Critical Focus, Improved Initiative, Multiattack, Power Attack, Sickening Critical, Vital Strike", 
-    "senses": "darkvision 60 ft., detect good, detect magic, see invisibility; Perception +16", 
-    "description": "This hideous cross between a lobster, an octopus, and a human threatens enemies with powerful claws and writhing tentacles.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Daemon/Piscodaemon/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A piscodaemon's claws threaten a critical hit on an 18&ndash;20 and inflict &times;3 damage on a successful critical hit.", 
-                    "name": "Augmented Critical", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Piscodaemon/Special Abilities/Augmented Critical", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Tentacles:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Piscodaemon/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Piscodaemon Venom", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Daemon/Piscodaemon/Special Abilities/Poison/Piscodaemon Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d2 Constitution plus staggered for 1 round", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 22", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>These aquatic daemons roam the lower planes sowing misery and blight. They delight in drawn-out deaths, poisoning creatures or dismembering victims to watch them slowly bleed out. On their home plane of Abaddon, piscodaemons gravitate toward the same aquatic regions inhabited by hydrodaemons, and often the stronger among their ranks end up leading armies of hydrodaemons against their enemies. These creatures serve as sergeants in the hierarchy of Abaddon, and run their units with an excess of cruelty and violence. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Instead of preying on the weak, piscodaemons enjoy targeting strong, well-armored warriors, knowing the pain of their weakening poison rests poorly on shoulders accustomed to bearing heavy weights and delivering devastating blows.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Piscodaemons are 7 feet tall and weigh 400 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "137 (11d10+77)", 
-    "wisdom": "15", 
-    "creature_type": "Outsider", 
-    "special_qualities": "amphibious, augmented critical", 
-    "dr": "10/good", 
-    "name": "Daemon, Piscodaemon", 
-    "base_attack": "+11", 
-    "skills": "Escape Artist +18, Intimidate +17, Knowledge (planes) +16, Perception +16, Sense Motive +16, Stealth +18, Survival +16, Swim +29", 
-    "reflex": "+7", 
-    "cmd": "32", 
-    "cmb": "+18 (+22 grapple)", 
-    "will": "+9", 
-    "url": "pfsrd://Bestiary 2/Monsters/Daemon/Piscodaemon", 
-    "sr": "21", 
-    "organization": "solitary, pair, or knot (3-5)", 
-    "creature_subtype": "aquatic, daemon, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Эти водные даймоны бродят по нижним планам, сея страдания и упадок. Они наслаждаются затянувшейся смертью, отравлением существ или расчленением жертв, чтобы наблюдать, как те медленно истекают кровью. На своём родном плане Абаддон пискодаймоны тяготеют к тем же водным регионам, населенным гидродаймонами, и часто более сильные в их рядах заканчивают тем, что ведут армии гидродаймонов против своих врагов. Эти существа служат сержантами в иерархии Абаддона и управляют своими подразделениями с избытком жестокости и насилия.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Вместо того, чтобы охотиться на слабых, пискодаймоны любят нападать на сильных, хорошо бронированных воинов, зная, что боль от их ослабляющего яда плохо ложится на плечи, привыкшие нести тяжелый вес и наносить сокрушительные удары.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Пискодаймоны имеют рост 7 футов и весят 400 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "137 (11d10+77)",
+  "wisdom": "15",
+  "creature_type": "Аберрация",
+  "special_qualities": "амфибия, усиленный критический удар",
+  "dr": "10/добро",
+  "name": "Пискодаймон",
+  "base_attack": "+11",
+  "skills": "Изворотливость +18, Запугивание +17, Знание (планы) +16, Внимание +16, Проницательность +16, Скрытность +18, Выживание +16, Плавание +29",
+  "reflex": "+7",
+  "cmd": "32",
+  "cmb": "+18 (+22 к захвату)",
+  "will": "+9",
+  "url": "pfsrd://Bestiary 2/Monsters/Daemon/Piscodaemon",
+  "sr": "21",
+  "organization": "одиночка, пара или группа (3-5)",
+  "creature_subtype": "подводный, даймон, злой, экстрапланарный"
 }

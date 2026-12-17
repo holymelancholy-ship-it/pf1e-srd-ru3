@@ -1,62 +1,62 @@
 {
-    "dexterity": "15", 
-    "ac": "13, touch 13, flat-footed 11 (+2 Dex, +1 size)", 
-    "intelligence": "2", 
-    "melee": "bite +2 (1d4+1/19-20)", 
-    "cr": "1/2", 
-    "xp": "200", 
-    "speed": "30 ft.", 
-    "alignment": "N", 
-    "size": "Small", 
-    "strength": "12", 
-    "constitution": "16", 
-    "treasure": "none", 
-    "init": "+2", 
-    "environment": "warm hills", 
-    "source": "Bestiary 3", 
-    "charisma": "7", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "feats": "Skill Focus (Perception)", 
-    "senses": "low-light vision; Perception +8", 
-    "description": "This catlike creature has a striped pelt and whiskers that jut from a long muzzle filled with sharp teeth.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "12, касание 12, врасплох 10 (+2 Лвк)",
+  "intelligence": "2",
+  "melee": "укус +2 (1d4+1/19-20)",
+  "cr": "1/2",
+  "xp": "200",
+  "speed": "30 футов",
+  "alignment": "Н",
+  "size": "Небольшой",
+  "strength": "12",
+  "constitution": "16",
+  "treasure": "нет",
+  "init": "+2",
+  "environment": "тёплые холмы",
+  "source": "Bestiary 3",
+  "charisma": "7",
+  "fortitude": "+5",
+  "type": "creature",
+  "feats": "Эксперт (Внимание)",
+  "senses": "сумеречное зрение; Внимание +8",
+  "description": "У этого похожего на кошку существа полосатая шкура и усы, торчащие из длинной морды, полной острых зубов.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Marsupial/Thylacine/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Marsupial/Thylacine/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A thylacine's muscular jaws threaten a critical hit on a natural roll of 19 or 20.", 
-                    "name": "Powerful Jaws", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Marsupial/Thylacine/Special Abilities/Powerful Jaws", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>These carnivorous, wide-jawed marsupials typically hunt at night and have a reputation for savagery. By day, they nest in hollow trees or clusters of bushes.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "мускулистые челюсти сумчатого волка получают диапазон критической угрозы при броске натуральных 19 или 20.",
+          "name": "Мощные челюсти (Powerful Jaws) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Marsupial/Thylacine/Special Abilities/Powerful Jaws",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "7 (1d8+3)", 
-    "wisdom": "13", 
-    "creature_type": "Animal", 
-    "special_qualities": "powerful jaws", 
-    "name": "Marsupial, Thylacine", 
-    "base_attack": "+0", 
-    "skills": "Perception +8", 
-    "reflex": "+4", 
-    "cmd": "12 (16 vs. trip)", 
-    "cmb": "+0", 
-    "will": "+1", 
-    "url": "pfsrd://Bestiary 3/Monsters/Marsupial/Thylacine", 
-    "organization": "solitary or pack (2-5)"
+      ]
+    },
+    {
+      "body": "<p>Эти плотоядные сумчатые с широкой пастью обычно охотятся ночью и имеют репутацию диких животных. Днём они гнездятся в дуплах деревьев или кустах.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "7 (1d8+3)",
+  "wisdom": "13",
+  "creature_type": "Животное",
+  "special_qualities": "мощные челюсти",
+  "name": "Тилацин",
+  "base_attack": "+0",
+  "skills": "Внимание +8",
+  "reflex": "+4",
+  "cmd": "12 (16 против сбивания с ног)",
+  "cmb": "+0",
+  "will": "+1",
+  "url": "pfsrd://Bestiary 3/Monsters/Marsupial/Thylacine",
+  "organization": "одиночка или стая (2-5)"
 }

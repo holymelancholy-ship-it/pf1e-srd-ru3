@@ -1,62 +1,62 @@
 {
-    "dexterity": "16", 
-    "ac": "13, touch 12, flat-footed 10 (+3 Dex, +1 natural, -1 size)", 
-    "special_attacks": "spit (+3 ranged touch)", 
-    "intelligence": "2", 
-    "melee": "bite +4 (1d4+6)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "50 ft.", 
-    "alignment": "N", 
-    "size": "Large", 
-    "strength": "18", 
-    "constitution": "14", 
-    "treasure": "none", 
-    "init": "+3", 
-    "environment": "warm deserts", 
-    "source": "Bestiary 2", 
-    "charisma": "4", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "feats": "Endurance", 
-    "senses": "low-light vision, scent; Perception +5", 
-    "description": "This somewhat irritated-looking, one-humped camel has been outfitted with a bridle and saddle. ", 
-    "sections": [
+  "dexterity": "16",
+  "ac": "14, касание 13, врасплох 11 (+3 Лвк, +1 естественная)",
+  "special_attacks": "spit (+3 ranged touch)",
+  "intelligence": "2",
+  "melee": "укус +4 (1d4+6)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "50 футов",
+  "alignment": "Н",
+  "size": "Крупный (длинный)",
+  "strength": "18",
+  "constitution": "14",
+  "treasure": "нет",
+  "init": "+3",
+  "environment": "тёплые пустыни",
+  "source": "Bestiary 2",
+  "charisma": "4",
+  "fortitude": "+5",
+  "type": "creature",
+  "feats": "Двужильный",
+  "senses": "сумеречное зрение, нюх; Внимание +5",
+  "description": "На этом одногорбом верблюде с несколько раздраженным видом надета уздечка и седло.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Herd Animal/Camel/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Herd Animal/Camel/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per hour, a camel can regurgitate the contents of its stomach, spitting the foul material at a single target within 10 feet. The target must make a DC 13 Fortitude save or be sickened for 1d4 rounds. The save DC is Constitution-based.", 
-                    "name": "Spit", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Herd Animal/Camel/Special Abilities/Spit", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Camels are large, desert-dwelling herd animals noted for their stamina and ill tempers. A typical camel stands about 6 feet at the shoulder and 7 feet at the hump.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "Один раз в час верблюд может изрыгнуть содержимое своего желудка, выплевывая грязное вещество в единственную цель в пределах 10 футов. Цель должна пройти испытание Стойкости со СЛ 13 или стать дезориентированной на 1d4 раунда. СЛ испытания основана на Выносливости.",
+          "name": "Плевок (Spit) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Herd Animal/Camel/Special Abilities/Spit",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "13 (2d8+4)", 
-    "wisdom": "11", 
-    "creature_type": "Animal", 
-    "name": "Herd Animal, Camel", 
-    "base_attack": "+1", 
-    "skills": "Perception +5", 
-    "reflex": "+6", 
-    "cmd": "19 (23 vs. trip)", 
-    "cmb": "+6", 
-    "will": "+0", 
-    "url": "pfsrd://Bestiary 2/Monsters/Herd Animal/Camel", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Верблюды - большие, обитающие в пустыне стадные животные, известные своей выносливостью и дурным нравом. Типичный верблюд достигает около шести футов в плечах и семи футов на горбине.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "13 (2d8+4)",
+  "wisdom": "11",
+  "creature_type": "Животное",
+  "name": "Верблюд",
+  "base_attack": "+1",
+  "skills": "Внимание +5",
+  "reflex": "+6",
+  "cmd": "19 (23 против сбивания с ног)",
+  "cmb": "+6",
+  "will": "+0",
+  "url": "pfsrd://Bestiary 2/Monsters/Herd Animal/Camel",
+  "organization": "одиночка"
 }

@@ -1,83 +1,83 @@
 {
-    "dexterity": "16", 
-    "ac": "25, touch 12, flat-footed 22 (+3 Dex, +13 natural, -1 size)", 
-    "special_attacks": "devour soul, energy drain (1 level, DC 20)", 
-    "intelligence": "19", 
-    "melee": "2 claws +18 (1d8+9 plus energy drain)", 
-    "cr": "11", 
-    "xp": "12,800", 
-    "speed": "30 ft., fly 20 ft. (perfect)", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Abyssal, Celestial, Common, Infernal; telepathy 100 ft.", 
-    "strength": "28", 
-    "constitution": "-", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "any", 
-    "source": "Bestiary", 
-    "charisma": "21", 
-    "fortitude": "+9", 
-    "spells": [
+  "dexterity": "16",
+  "ac": "26, касание 13, врасплох 23 (+3 Лвк, +13 естественная)",
+  "special_attacks": "вытягивание жизни (1 уровень, СЛ 22), поглощение души",
+  "intelligence": "19",
+  "melee": "2 удара когтями +18 (1d8+9 и вытягивание жизни)",
+  "cr": "11",
+  "xp": "12800",
+  "speed": "30 футов, полёт 20 футов (безупречная маневренность)",
+  "alignment": "НЗ",
+  "size": "Крупный (высокий)",
+  "languages": "всеобщий, демонический, дьявольский, небесный; телепатия 100 футов",
+  "strength": "28",
+  "constitution": "-",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "любая",
+  "source": "Bestiary",
+  "charisma": "21",
+  "fortitude": "+9",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 18):</b></p>\n<ul>\n    <li>Неограниченно - власть над нежитью (СЛ 22), внушение (СЛ 18), замешательство (СЛ 19), истинное зрение, касание вампира (СЛ 18), касание упыря (СЛ 17), нанесение тяжёлых ранений (СЛ 18), низший потусторонний союзник, оживить мертвецов, ослабляющий луч, погребальный звон (СЛ 17), призрачная рука, проклятие (СЛ 19).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевая магия, Бой вслепую, Бойня, Защитная стойка, Разрушение+, Сокрушительный удар, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов; Внимание +20",
+  "description": "В груди этого парящего иссушенного трупа, как в тюрьме из зазубренных рёбер, заключена душа, истерзанная пытками.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Devourer/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 18th)<p class=\"stat-block-2\">At will-<i>animate dead</i><sup>4th</sup><i>, bestow curse</i><sup>4th</sup> (DC 19), <i>confusion</i><sup>4th</sup> (DC 19), <i>control undead</i><sup>7th</sup> (DC 22), <i>death knell</i><sup>2nd</sup> (DC 17)<i>, ghoul touch</i><sup>2nd</sup> (DC 17), <i>inflict serious wounds</i><sup>3rd</sup> (DC 18), <i>lesser planar ally</i><sup>4th</sup><i>, ray of enfeeblement</i><sup>1st</sup><i>, spectral hand</i><sup>2nd</sup><i>, suggestion</i><sup>3rd</sup> (DC 18), <i>true seeing</i><sup>6th</sup><i>, vampiric touch</i><sup>3rd</sup> (DC 18)</p>"
+          "body": "Если любое из перечисленных заклинаний, сотворенных против пожирателя, преодолевает его УкМ, то оно воздействует на поглощенную душу: внушение, гейс/миссия, гипноз, заключение, замешательство, изгнание, колдовской сосуд, лабиринт, ловушка для души, молот хаоса, подчинение гуманоида, рассеивание зла, святое слово, сокрушительное отчаяние, ужас, чтение мыслей или любая форма обольщения и принуждения. Ни одно из этих заклинаний не причиняет душе вреда, но заклинатель проходит проверку УЗ СЛ 25, когда заклинание отклонено, - при успехе поглощенная душа освобождается и существо, которому она принадлежала, может быть возвращено к жизни как обычно.",
+          "name": "Отклонение заклинаний (Spell Deflection) (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Devourer/Special Abilities/Devour Soul",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "Проведя атаку касанием в качестве основного действия, пожиратель может нанести цели 12d6+18 урона (аналогично заклинанию сразить живого), испытание Стойкости СЛ 22 уменьшает этот урон до 3d6+18. Если существо умерло от полученного урона, его душа заточается внутри пожирателя. Это существо нельзя вернуть к жизни до тех пор, пока его душа не освободится в результате смерти пожирателя (или отклонения заклинаний). Одновременно пожиратель может поглотить только одну душу, которая приносит ему 5 пунктов энергии за каждую ее КЗ. Для применения псевдозаклинаний пожиратель должен тратить пункты энергии в количестве, равному кругу псевдозаклинания. В начале сцены у пожирателя обычно уже есть 3d4+3 пунктов энергии. Поглощенная душа получает один постоянный отрицательный уровень за каждые 5 пунктов израсходованной пожирателем энергии, эти уровни остаются, если существо удалось воскресить (не суммируются с уровнями от воскрешения). Душа, чья энергия израсходована полностью, может быть возвращена к жизни только заклинаниями чудо или желание.",
+          "name": "Поглощение души (Devour Soul) (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Devourer/Special Abilities/Spell Deflection",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Blind-Fight, Cleave, Combat Casting, Combat Expertise, Improved Initiative, Improved Sunder, Power Attack", 
-    "senses": "darkvision 60 ft.; Perception +20", 
-    "description": "This dry, hovering corpse's chest is a prison of jagged ribs, within which is trapped a small tormented ghostly form.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Devourer/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "By making a touch attack as a standard action, a devourer can deal 12d6+18 points of damage as if using a slay living spell. A DC 22 Fortitude save reduces this damage to 3d6+18. The soul of a creature slain by this attack becomes trapped within the devourer's chest. The creature cannot be brought back to life until the devourer's destruction (or a spell deflection&mdash;see below) releases its soul. A devourer can hold only one soul at a time. The trapped essence provides a devourer with 5 essence points for each Hit Die possessed by the soul. A devourer must expend essence points when it uses a spell-like ability equal to the spell's level (for sake of ease, spell levels for its spell-like abilities are included in its stats in superscript). At the start of an encounter, a devourer generally has 3d4+3 essence points available. The trapped essence gains one permanent negative level for every 5 points of essence drained&mdash;these negative levels remain if the creature is brought back to life (but they do not stack with any negative levels imparted by being brought back to life). A soul that is completely consumed may only be restored to life by a miracle or wish. The save DC is Charisma-based.", 
-                    "name": "Devour Soul", 
-                    "url": "pfsrd://Bestiary/Monsters/Devourer/Special Abilities/Devour Soul", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "If any of the following spells are cast at the devourer and overcome its spell resistance, they instead affect a devoured soul: banishment, chaos hammer, confusion, crushing despair, detect thoughts, dispel evil, dominate person, fear, geas/quest, holy word, hypnotism, imprisonment, magic jar, maze, suggestion, trap the soul, or any form of charm or compulsion. While none of these effects harms the soul, the caster makes a DC 25 caster level check when a spell is deflected&mdash;success indicates that the trapped soul is released from its prison and the creature whose body it belonged to can now be restored to life as normal.", 
-                    "name": "Spell Deflection", 
-                    "url": "pfsrd://Bestiary/Monsters/Devourer/Special Abilities/Spell Deflection", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Devourers are the undead remnants of fiends and evil spellcasters who became lost beyond the farthest reaches of the multiverse. Returning with warped bodies, alien sentience, and a hunger for life, devourers threaten all souls with a terrifying, tormented annihilation. These withered corpses stand 10 feet tall but weigh a mere 200 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "133 (14d8+70)", 
-    "reach": "10 ft.", 
-    "wisdom": "16", 
-    "defensive_abilities": "spell deflection, undead traits", 
-    "creature_type": "Undead", 
-    "name": "Devourer", 
-    "base_attack": "+10", 
-    "skills": "Bluff +19, Diplomacy +14, Fly +19, Intimidate +19, Knowledge (arcana) +21, Knowledge (planes) +18, Perception +20, Sense Motive +17, Spellcraft +21, Stealth +6", 
-    "reflex": "+7", 
-    "cmd": "33", 
-    "cmb": "+20", 
-    "will": "+12", 
-    "url": "pfsrd://Bestiary/Monsters/Devourer", 
-    "sr": "22", 
-    "organization": "solitary", 
-    "creature_subtype": "extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Devourers are the undead remnants of fiends and evil spellcasters who became lost beyond the farthest reaches of the multiverse. Returning with warped bodies, alien sentience, and a hunger for life, devourers threaten all souls with a terrifying, tormented annihilation. These withered corpses stand 10 feet tall but weigh a mere 200 pounds.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "133 (14d8+70)",
+  "reach": "10 футов",
+  "wisdom": "16",
+  "defensive_abilities": "отклонение заклинаний, особенности нежити",
+  "creature_type": "Нежить",
+  "name": "Пожиратель",
+  "base_attack": "+10",
+  "skills": "Блеф +19, Внимание +20, Дипломатия +14, Запугивание +19, Знание (магия) +21, Знание (планы) +18, Колдовство +21, Полёт +19, Проницательность +17, Скрытность +6",
+  "reflex": "+7",
+  "cmd": "33",
+  "cmb": "+20",
+  "will": "+12",
+  "url": "pfsrd://Bestiary/Monsters/Devourer",
+  "sr": "22",
+  "organization": "одиночка",
+  "creature_subtype": "экстрапланарный"
 }

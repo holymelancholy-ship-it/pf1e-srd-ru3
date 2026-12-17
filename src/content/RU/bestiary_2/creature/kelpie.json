@@ -1,76 +1,76 @@
 {
-    "dexterity": "16", 
-    "ac": "17, touch 13, flat-footed 14 (+3 Dex, +4 natural)", 
-    "special_attacks": "captivating lure", 
-    "intelligence": "8", 
-    "resist": "fire 10", 
-    "melee": "2 slams +6 (1d6+2 plus grab)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "40 ft., swim 40 ft.", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Aquan, Common, Sylvan; telepathy (1 mile, previously touched creatures only)", 
-    "strength": "15", 
-    "constitution": "15", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "any water", 
-    "source": "Bestiary 2", 
-    "charisma": "17", 
-    "fortitude": "+4", 
-    "type": "creature", 
-    "feats": "Alertness, Deceitful, Improved Initiative, Weapon Finesse", 
-    "senses": "low-light vision; Perception +13", 
-    "description": "This hideous humanoid creature has slimy, transparent skin; webbed, humanoid hands; and a snaggletoothed, horse-like face.", 
-    "sections": [
+  "dexterity": "16",
+  "ac": "17, касание 13, врасплох 14 (+3 Лвк, +4 естественная)",
+  "special_attacks": "пленительная приманка",
+  "intelligence": "8",
+  "resist": "огонь 10",
+  "melee": "2 крушащих удара +6 (1d6+2 и захват)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "40 футов, плавание 40 футов",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "акван, всеобщий, сильван; телепатия (1 миля, только с ранее затронутыми существами)",
+  "strength": "15",
+  "constitution": "15",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "любая вода",
+  "source": "Bestiary 2",
+  "charisma": "17",
+  "fortitude": "+4",
+  "type": "creature",
+  "feats": "Бдительность, Обманщик, Улучшенная инициатива, Фехтование",
+  "senses": "сумеречное зрение; Внимание +13",
+  "description": "У этого отвратительного гуманоидного существа слизистая прозрачная кожа, перепончатые гуманоидные руки и кривозубое лошадиное лицо.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Kelpie/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Kelpie/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once per day, a kelpie can use a powerful mental attack to lure in a single creature within 60 feet. The target must make a DC 16 Will saving throw or become captivated by the kelpie, thinking it is a desirable woman in mortal danger or (if in hippocampus or horse form) a valuable steed. A victim under the effects of the captivating lure moves toward the kelpie using the most direct means available. If the path leads it into a dangerous area such as through fire or off a cliff, that creature receives a second saving throw to end the effect before moving into peril; the victim does not consider water a dangerous area, and will enter the water even if it cannot swim or breathe. A captivated creature can take no actions other than to move toward the kelpie and defend itself, even if it is drowning. A victim within 5 feet of the kelpie simply stands and offers no resistance to its attacks. This effect continues as long as the kelpie is alive and the victim is within 1 mile of the kelpie. This is a mind-affecting charm effect. The save DC is Charisma-based.", 
-                    "name": "Captivating Lure", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Kelpie/Special Abilities/Captivating Lure", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>A kelpie is a deadly shapechanging predator that, in its natural form, appears as a hideous combination of emaciated horse and sickly humanoid, with slimy, transparent skin and long, stringy hair. Its face is long and equine, with a mouth filled with jagged teeth. Few, however, ever see a kelpie in its true form, for kelpies almost always encounter other creatures while in disguise as a humanoid, horse, or hippocampus, reverting to their true form only after their targets have drowned so that they can feast on their victims, leaving behind only the heart and liver (as both of these organs are distasteful to most kelpies).</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Kelpies can be found in saltwater and freshwater environments, including fens, rivers, swamps, and underground pools and lakes. Communities living near kelpie lairs believe that folk who die on the water or are killed by a kelpie become kelpies themselves. Kelpies may serve as steeds for aquatic fey or other water monsters while in their hippocampus forms, sometimes without their riders ever knowing the truth of the steed's sinister nature.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A typical kelpie is 6 feet tall and weighs 170 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "один раз в день келпи может использовать мощную ментальную атаку, чтобы заманить одно существо в пределах 60 футов. Цель должна пройти испытание Воли со СЛ 16, иначе она будет пленена келпи, думая, что это желанная женщина в смертельной опасности или (если в форме гиппокампа или лошади) ценный скакун. Жертва под действием пленительной приманки движется к келпи, используя самые прямые доступные средства. Если путь ведёт её в опасную область, например, через огонь или с обрыва, это существо получает второй шанс пройти испытание, чтобы прекратить эффект, прежде чем отправиться в опасность; жертва не считает воду опасной зоной и войдет в воду, даже если не может плавать или дышать. Пленённое существо не может предпринимать никаких действий, кроме как двигаться к келпи и защищаться, даже если оно тонет. Жертва в пределах 5 футов от келпи просто стоит и не сопротивляется его атакам. Этот эффект продолжается до тех пор, пока келпи жив и жертва находится в пределах 1 мили от келпи. Это эффект очарования, воздействующий на разум. СЛ испытания основана на Харизме.",
+          "name": "Пленительная приманка (Captivating Lure) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Kelpie/Special Abilities/Captivating Lure",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "38 (7d6+14)", 
-    "wisdom": "12", 
-    "creature_type": "Fey", 
-    "special_qualities": "amphibious, change shape (hippocampus or horse, beast shape IV; Small or Medium humanoid, alter self)", 
-    "name": "Kelpie", 
-    "base_attack": "+3", 
-    "skills": "Bluff +15, Disguise +15, Perception +13, Sense Motive +13, Stealth +13, Swim +10", 
-    "reflex": "+8", 
-    "cmd": "18", 
-    "cmb": "+5 (+9 grapple)", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary 2/Monsters/Kelpie", 
-    "organization": "solitary or shoal (2-5)", 
-    "creature_subtype": "aquatic, shapechanger"
+      ]
+    },
+    {
+      "body": "<p>Келпи - смертоносный меняющий форму хищник, который в естественной форме выглядит как отвратительная комбинация изможденной лошади и болезненного гуманоида с слизистой прозрачной кожей и длинными жёсткими волосами. Его морда длинная и конская, с ртом, полным зазубренных зубов. Однако немногие когда-либо видели келпи в истинной форме, поскольку келпи почти всегда сталкиваются с другими существами, будучи замаскированными под гуманоидов, лошадей или гиппокампов, и возвращаются к истинной форме только после того, как их цели утонули, чтобы они могли полакомиться телами жертв, оставляя после себя только сердце и печень (поскольку оба эти органа неприятны большинству келпи).</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Келпи можно найти в солёной и пресноводной среде, включая болота, реки, топи, а также подземные бассейны и озёра. Сообщества, живущие рядом с логовами келпи, верят, что люди, которые умирают в воде или убиты келпи, сами становятся келпи. Келпи могут служить скакунами для водных фей или других водных чудовищ, находясь в форме гиппокампа, иногда так долго, что их наездники никогда не узнают правду о зловещей природе скакунов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Типичный келпи ростом 6 футов и весит 170 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "38 (7d6+14)",
+  "wisdom": "12",
+  "creature_type": "Фея",
+  "special_qualities": "амфибия, смена формы (гиппокамп или лошадь, облик зверя IV; небольшой или средний гуманоид, иной облик)",
+  "name": "Келпи",
+  "base_attack": "+3",
+  "skills": "Блеф +15, Маскировка +15, Внимание +13, Проницательность +13, Скрытность +13, Плавание +10",
+  "reflex": "+8",
+  "cmd": "18",
+  "cmb": "+5 (+9 к захвату)",
+  "will": "+6",
+  "url": "pfsrd://Bestiary 2/Monsters/Kelpie",
+  "organization": "одиночка или стая (2-5)",
+  "creature_subtype": "подводный, перевёртыш"
 }

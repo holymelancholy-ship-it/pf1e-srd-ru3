@@ -1,95 +1,95 @@
 {
-    "dexterity": "19", 
-    "ac": "24, touch 16, flat-footed 20 (+4 deflection, +4 Dex, +8 natural, -2 size)", 
-    "intelligence": "10", 
-    "racial_modifiers": "+4 Climb, +8 Stealth in forests", 
-    "melee": "2 slams +17 (2d6+8)", 
-    "cr": "10", 
-    "xp": "9,600", 
-    "speed": "40 ft.", 
-    "alignment": "N", 
-    "size": "Huge", 
-    "languages": "Common, Giant", 
-    "strength": "26", 
-    "constitution": "19", 
-    "space": "15 ft.", 
-    "treasure": "standard (masterwork composite longbow [+8 Str] with 40 arrows, other treasure)", 
-    "init": "+4", 
-    "environment": "warm forests", 
-    "source": "Bestiary 3", 
-    "charisma": "11", 
-    "immune": "disease, poison", 
-    "fortitude": "+9", 
-    "type": "creature", 
-    "feats": "Deadly Aim, Improved Critical (longbow), Improved Precise Shot, Point-Blank Shot, Precise Shot, Rapid Shot, Skill Focus (Stealth), Weapon Focus (longbow)", 
-    "senses": "low-light vision; Perception +15", 
-    "description": "This towering, plant-encrusted woman wields a massive bow, and her dark skin is decorated with numerous intricate tattoos.", 
-    "sections": [
+  "dexterity": "19",
+  "ac": "26, касание 18, врасплох 22 (+4 Лвк, +8 естественная, +4 отклонение)",
+  "intelligence": "10",
+  "racial_modifiers": "+4 к Лазанию, +8 к Скрытности в лесах",
+  "melee": "2 крушащих удара +17 (2d6+8)",
+  "cr": "10",
+  "xp": "9600",
+  "speed": "40 футов",
+  "alignment": "Н",
+  "size": "Огромный (высокий)",
+  "languages": "всеобщий, великаний",
+  "strength": "26",
+  "constitution": "19",
+  "space": "15 футов",
+  "treasure": "обычные (искуссно сделанный композитный длинный лук (+8 Сил) с 40 стрелами, другие сокровища)",
+  "init": "+4",
+  "environment": "тёплые леса",
+  "source": "Bestiary 3",
+  "charisma": "11",
+  "immune": "болезни, яд",
+  "fortitude": "+9",
+  "type": "creature",
+  "feats": "Убийственная меткость, Улучшенный критический удар (длинный лук), Прицельная стрельба+, Стрельба вблизи, Прицельная стрельба, Быстрый выстрел, Эксперт (Скрытность), Уверенное владение оружием (длинный лук)",
+  "senses": "сумеречное зрение; Внимание +15",
+  "description": "Эта высокая, покрытая растительностью женщина вооружена массивным луком, а её тёмная кожа украшена многочисленными замысловатыми татуировками.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Giant/Jungle/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Giant/Jungle/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A jungle giant is proficient with all bows, and does not provoke an attack of opportunity when firing a bow in melee combat.", 
-                    "name": "Archery Expert", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Giant/Jungle/Special Abilities/Archery Expert", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Once per day as a immediate action, a jungle giant can absorb a targeted or ranged touch spell used against it, negating the effects against it but not against any other targets. It can retain this stored power for up to 1 minute, during which time its tattoos glow with blue fire. If it damages a target with a successful hit using a melee or ranged weapon, it can cast the spell on the target as a free action, as if it were using a spell storing weapon. This spell uses the caster level and DC of the original caster. This discharges the stored spell.", 
-                    "name": "Spell Storing", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Giant/Jungle/Special Abilities/Spell Storing", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A jungle giant's magical tattoos grant it a +4 deflection bonus to Armor Class. The giant loses this bonus if it wears armor.", 
-                    "name": "Warding Tattoos", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Giant/Jungle/Special Abilities/Warding Tattoos", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "волшебные татуировки джунглевого великана дают ему бонус +4 (отражение) к классу брони. Великан теряет этот бонус, если носит доспехи.",
+          "name": "Защитные татуировки (Warding Tattoos) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Giant/Jungle/Special Abilities/Archery Expert",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Reclusive by nature, jungle giants lair deep within the rainforest. These giants distrust the ways of civilization and resent trespassers. More than one vine-covered lost city in the deep jungle owes its fall to jungle giant ire. The warrior-women of these tribes usually fight with bows, sacred weapons often passed down over generations from mother to daughter. To touch a jungle giant's bow without permission is a mortal insult.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "один раз в день в качестве прерывающего действия джунглевый великан может поглотить целевое заклинание или дистанционное заклинание касанием, применённое против него, отменяя эффекты против себя, но не против любых других целей. Он может сохранять эту накопленную силу до 1 минуты, в течение которой его татуировки светятся голубым огнём. Если он наносит урон цели при успешном попадании оружием в ближнем бою или на дистанции, он может наложить заклинание на цель в качестве свободного действия, как если бы он использовал оружие хранения чар. Это заклинание использует уровень заклинателя и СЛ первоначального заклинателя. Это разряжает хранящееся заклинание.",
+          "name": "Хранение чар (Spell Storing) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Giant/Jungle/Special Abilities/Spell Storing",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Jungle giants stand 17 feet tall and weigh 4,000 pounds. Their barklike skin bears runic brands etched into each giant as a rite of passage into adulthood. Jungle giant tribes are matriarchal, ruled by an elder female warrior. Males traditionally defend the village, gather food, tend livestock, and raise children.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "джунглевый великан опытен в обращении со всеми луками и не провоцирует внеочередную атаку при стрельбе из лука в ближнем бою.",
+          "name": "Эксперт в стрельбе из лука (Archery Expert) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Giant/Jungle/Special Abilities/Warding Tattoos",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "127 (15d8+60)", 
-    "reach": "15 ft.", 
-    "wisdom": "14", 
-    "defensive_abilities": "rock catching, spell storing, warding tattoos", 
-    "creature_type": "Humanoid", 
-    "special_qualities": "archery expert", 
-    "ranged": "mwk composite longbow +15/+10/+5 (3d6+8/19-20/&times;3)", 
-    "name": "Giant, Jungle", 
-    "base_attack": "+11", 
-    "skills": "Climb +12, Craft (bows) +8, Perception +15, Stealth +12 (+20 in forests), Survival +10", 
-    "reflex": "+13", 
-    "cmd": "39", 
-    "cmb": "+21", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 3/Monsters/Giant/Jungle", 
-    "organization": "solitary, hunting party (2-9 plus 1-3 girallons), or tribe (10-40, plus 35% noncombatants, 1-3 druids or sorcerers of 2nd-5th level, 1 ranger or barbarian of 3rd-7th level, and 2-8 girallons)", 
-    "creature_subtype": "giant"
+      ]
+    },
+    {
+      "body": "<p>Затворнические по своей природе джунглевые великаны прячутся глубоко в тропических лесах. Эти великаны не доверяют цивилизации и возмущаются нарушителями. Более чем один затерянный, увитый лианами город в густых джунглях обязан своим падением гневу джунглевого великана. Женщины-воительницы этих племён обычно пользуются в бою луками - священным оружием, часто передающимся из поколения в поколение от матери к дочери. Прикоснуться к луку джунглевого великана без разрешения - смертельное оскорбление.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рост джунглевых великанов достигает 17 футов и весят они 4000 фунтов. На похожей на кору коже есть рунические знаки, вырезанные на каждом великане в знак перехода во взрослую жизнь. Племена джунглевых великанов матриархальны, ими правит старшая женщина-воин. Мужчины традиционно защищают деревню, собирают еду, пасут скот и воспитывают детей.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "127 (15d8+60)",
+  "reach": "15 футов",
+  "wisdom": "14",
+  "defensive_abilities": "камнелов, хранение чар, защитные татуировки",
+  "creature_type": "Гуманоид",
+  "special_qualities": "эксперт в стрельбе из лука",
+  "ranged": "искуссно сделанный композитный длинный лук +15/+10/+5 (3d6+8/19-20/x3)",
+  "name": "Джунглевый великан",
+  "base_attack": "+11",
+  "skills": "Лазание +12, Ремесло (луки) +8, Внимание +15, Скрытность +12 (+20 в лесах), Выживание +10",
+  "reflex": "+13",
+  "cmd": "39",
+  "cmb": "+21",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 3/Monsters/Giant/Jungle",
+  "organization": "одиночка, охотнисья группа (2-9 и 1-3 гираллона) или племя (10-40 и 35% не участвующих в бою, 1-3 друида или чародея 2-5 уровня, 1 следопыт или варвар 3-7 уровня и 2-8 гираллона)",
+  "creature_subtype": "великан"
 }

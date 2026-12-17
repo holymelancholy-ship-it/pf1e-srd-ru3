@@ -1,56 +1,56 @@
 {
-    "dexterity": "10", 
-    "ac": "38, touch 8, flat-footed 38 (+30 natural, -2 size)", 
-    "special_attacks": "acid pool (50-ft. radius), acidic bite, breath weapon (100-ft. line, DC 28, 20d6 acid), corrupt water, crush", 
-    "intelligence": "18", 
-    "melee": "bite +32 (2d8+16 plus 4d6 acid), 2 claws +31 (2d6+11), 2 wings +29 (1d8+5), tail +29 (2d6+16)", 
-    "cr": "16", 
-    "xp": "76,800", 
-    "speed": "60 ft., fly 200 ft. (poor), swim 60 ft.", 
-    "alignment": "CE", 
-    "size": "Huge", 
-    "strength": "33", 
-    "constitution": "25", 
-    "space": "15 ft.", 
-    "init": "+4", 
-    "languages": "Common, Draconic, Giant, Goblin, Orc", 
-    "source": "Bestiary", 
-    "charisma": "18", 
-    "immune": "acid, paralysis, sleep", 
-    "fortitude": "+20", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 22nd)<p class=\"stat-block-2\">At will-<i>darkness</i> (100-ft. radius), <i>insect plague</i>, <i>plant growth</i></p>"
-        }, 
-        {
-            "spells known": "(CL 11th)<p class=\"stat-block-2\">5th (4/day)-<i>cone of cold</i> (DC 19), <i>wall of force</i></p><p class=\"stat-block-2\">4th (7/day)-<i>arcane eye, black tentacles, dimension door</i></p><p class=\"stat-block-2\">3rd (7/day)-<i>dispel magic, heroism, hold person</i> (DC 17), <i>slow</i> (DC 17)</p><p class=\"stat-block-2\">2nd (7/day)-<i>blur, glitterdust</i> (DC 16), <i>invisibility, summon swarm, whispering wind</i></p><p class=\"stat-block-2\">1st (7/day)-<i>alarm, mage armor, magic missile, obscuring mist, true strike</i></p><p class=\"stat-block-2\">0 (at will)-<i>dancing lights, detect magic, light, mage hand, mending, message, prestidigitation, read magic, resistance</i></p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Combat Expertise, Flyby Attack, Greater Vital Strike, Improved Initiative, Improved Vital Strike, Multiattack, Power Attack, Skill Focus (Stealth), Vital Strike, Weapon Focus (bite)", 
-    "senses": "dragon senses; Perception +34", 
-    "sections": [
-        {
-            "body": "<p>Lording over the darkest swamps and marshes, black dragons are the undisputed masters of their domain, ruling through cruelty and intimidation. Those who dwell within a black dragon's reach live in fear. Black dragons tend to make their lairs in remote parts of the swamp, preferably in caves at the bottom of dark and fetid pools. Inside, they pile up their filthy treasure and sleep amid the roots and muck. Black dragons prefer their food a bit rotten and will often allow a meal to sit in a pool for days before consuming it. Black dragons prefer treasures that do not rot or decay, making their hoard, full of coins, gemstones, jewelry, and other objects made from stone or metal.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "297 (22d12+154)", 
-    "reach": "10 ft. (15 ft. with bite)", 
-    "wisdom": "21", 
-    "creature_type": "Dragon", 
-    "special_qualities": "speak with reptiles, swamp stride, water breathing", 
-    "dr": "15/magic", 
-    "name": "Dragon, Chromatic, Black, Ancient", 
-    "base_attack": "+22", 
-    "skills": "Fly +17, Handle Animal +26, Intimidate +29, Knowledge (arcana) +29, Knowledge (history) +29, Knowledge (geography) +29, Perception +34, Spellcraft +29, Stealth +23, Swim +44", 
-    "reflex": "+13", 
-    "cmd": "45 (49 vs. trip)", 
-    "cmb": "+35", 
-    "will": "+18", 
-    "url": "pfsrd://Bestiary/Monsters/Dragon/Chromatic/Black/Ancient", 
-    "aura": "frightful presence (300 ft., DC 25)", 
-    "sr": "27", 
-    "creature_subtype": "water"
+  "dexterity": "10",
+  "ac": "40, касание 10, врасплох 40 (+30 естественная)",
+  "special_attacks": "губительное дыхание (100-футовая линия, СЛ 28, 20d6 урона кислотой), кислотный укус, лужа кислоты (50-футовый радиус), порча воды, сокрушение",
+  "intelligence": "18",
+  "melee": "укус +32 (2d8+16 и 4d6 урона кислотой), 2 удара когтями +31 (2d6+11), 2 удара крыльями +29 (1d8+5), удар хвостом +29 (2d6+16)",
+  "cr": "16",
+  "xp": "76800",
+  "speed": "60 футов, плавание 60 футов, полёт 200 футов (плохая маневренность)",
+  "alignment": "ХЗ",
+  "size": "Огромный (длинный)",
+  "strength": "33",
+  "constitution": "25",
+  "space": "15 футов",
+  "init": "+4",
+  "languages": "великаний, всеобщий, гоблинский, драконий, орочий",
+  "source": "Bestiary",
+  "charisma": "18",
+  "immune": "кислота, паралич, сон",
+  "fortitude": "+20",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 22):</b></p>\n<ul>\n    <li>Неограниченно - <i>призыв ос</i>, <i>рост растений</i>, <i>тьма</i> (100-футовый радиус).</li>\n</ul>"
+    },
+    {
+      "spells known": "<p class=\"indent\"><b>Известные заклинания (УЗ 11):</b></p>\n<ul>\n    <li>5 (4/день) — <i>конус холода</i> (СЛ 19), <i>силовая стена</i>.</li>\n    <li>4 (7/день) — <i>дверь в пространстве</i>, <i>мистический глаз</i>, <i>чёрные щупальца</i>.</li>\n    <li>3 (7/день) — <i>героизм</i>, <i>замедление</i> (СЛ 17), <i>паралич (гуманоид)</i> (СЛ 17), <i>рассеивание магии</i>.</li>\n    <li>2 (7/день) — <i>блёстки</i> (СЛ 16), <i>невидимость</i>, <i>призыв стаи тварей</i>, <i>расплывчатость</i>, <i>шёпот ветра</i>.</li>\n    <li>1 (7/день) — <i>верный удар</i>, <i>волшебная стрела</i>, <i>магический доспех</i>, <i>непроглядный туман</i>, <i>сигнал тревоги</i>.</li>\n    <li>0 (неограниченно) — <i>магическая рука</i>, <i>мелкие фокусы</i>, <i>обнаружение магии</i>, <i>пляшущие огоньки</i>, <i>починка</i>, <i>свет</i>, <i>сообщение</i>, <i>сопротивляемость</i>, <i>чтение магических текстов</i>.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Атака в полёте, Бдительность, Жестокий удар, Жестокий удар+, Жестокий удар++, Защитная стойка, Мультиатака, Сокрушительный удар, Уверенное владение оружием (укус), Улучшенная инициатива, Эксперт (Скрытность)",
+  "senses": "драконье чутьё; Внимание +34",
+  "sections": [
+    {
+      "body": "<p>Чёрные драконы повелевают болотами и трясинами, с помощью жестокости и запугивания получив над ними абсолютную власть. Все, кто обитает в пределах досягаемости дракона, живут в постоянном страхе. Чёрные драконы обычно обустраивают своё логово в труднодоступном уголке болота, предпочитая пещеры на дне тёмных и зловонных омутов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "297 (22d12+154)",
+  "reach": "10 футов (15 футов для укуса)",
+  "wisdom": "21",
+  "creature_type": "Дракон",
+  "special_qualities": "в трясине как дома, дыхание под водой, разговор с рептилиями",
+  "dr": "15/магия",
+  "name": "Древний чёрный дракон",
+  "base_attack": "+22",
+  "skills": "Внимание +34, Дрессировка +26, Запугивание +29, Знание (география) +29, Знание (история) +29, Знание (магия) +29, Колдовство +29, Плавание +44, Полёт +17, Скрытность +23",
+  "reflex": "+13",
+  "cmd": "45 (49 против сбивания с ног)",
+  "cmb": "+35",
+  "will": "+18",
+  "url": "pfsrd://Bestiary/Monsters/Dragon/Chromatic/Black/Ancient",
+  "aura": "пугающее присутствие (300 футов, СЛ 25)",
+  "sr": "27",
+  "creature_subtype": "водный"
 }

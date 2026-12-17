@@ -1,72 +1,72 @@
 {
-    "dexterity": "12", 
-    "ac": "19, touch 10, flat-footed 18 (+1 Dex, +9 natural, -1 size)", 
-    "special_attacks": "rend (2 claws, 1d6+9)", 
-    "intelligence": "5", 
-    "melee": "bite +11 (1d8+7), 2 claw +12 (1d6+7)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "30 ft.", 
-    "alignment": "CE", 
-    "size": "Large", 
-    "languages": "Giant", 
-    "strength": "25", 
-    "constitution": "24", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+1", 
-    "environment": "any underground", 
-    "source": "Bestiary 2", 
-    "charisma": "6", 
-    "fortitude": "+12", 
-    "type": "creature", 
-    "feats": "Intimidating Prowess, Iron Will, Power Attack, Weapon Focus (claw)", 
-    "senses": "darkvision 60 ft., low-light vision, scent; Perception +6", 
-    "description": "This bulky creature has beady eyes, and rocky skin studded with small crystals. Its jutting underbite holds large, crystalline teeth.", 
-    "sections": [
+  "dexterity": "12",
+  "ac": "20, касание 11, врасплох 19 (+1 Лвк, +9 естественная)",
+  "special_attacks": "раздирание (2 удара когтями, 1d6+9)",
+  "intelligence": "5",
+  "melee": "укус +11 (1d8+7), 2 удара когтями +12 (1d6+7)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "30 футов",
+  "alignment": "ХЗ",
+  "size": "Крупный (высокий)",
+  "languages": "великаний",
+  "strength": "25",
+  "constitution": "24",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+1",
+  "environment": "любые подземелья",
+  "source": "Bestiary 2",
+  "charisma": "6",
+  "fortitude": "+12",
+  "type": "creature",
+  "feats": "Внушительный вид, Стальная воля, Сокрушительный удар, Уверенное владение оружием (удар когтями)",
+  "senses": "ночное зрение 60 футов, сумеречное зрение, нюх; Внимание +6",
+  "description": "У этого громоздкого существа глаза-бусинки и каменистая кожа, усыпанная мелкими кристаллами. Его выступающая нижняя челюсть унизана крупными кристаллическими зубами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Troll/Rock/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Troll/Rock/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A rock troll that is exposed to natural sunlight is staggered and must make a DC 20 Fortitude save each round to resist permanently turning to stone. A stone to flesh spell (or similar effect) restores a petrified rock troll, but if it remains exposed to sunlight, it must immediately start making new Fortitude saves to avoid petrification. Spells like sunray or sunburst that create powerful natural sunlight cannot petrify a rock troll, but the troll is staggered for 1d4 rounds after being exposed to such an effect.", 
-                    "name": "Sunlight Petrification", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Troll/Rock/Special Abilities/Sunlight Petrification", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Rock trolls are relatives of normal trolls and ice trolls, but make their lairs far beneath the earth in underground caverns. They rarely venture forth from their subterranean lairs, for they have a weakness unknown in other troll subspecies&mdash;the light of the sun turns them to solid stone. Rock trolls have stony skin studded with crystals, but otherwise display typical troll characteristics&mdash;hunched posture, long arms, a large underbite, and powerful regenerative abilities. Because of the crystalline nature of their skin, however, rock trolls prove more susceptible to sonic damage than other trolls, but they are able to regenerate even wounds dealt by fire. Rock trolls are larger and stronger than normal trolls, typically standing 15 to 16 feet tall in height, and weighing upward of 1,200 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Rock trolls are fond of humanoid flesh, but eat whatever food they can get their claws on. Most underground creatures go out of their way to avoid rock trolls, as the ravenous creatures will eat anything that passes through their territory, as long as it is at least marginally edible. Rock trolls also occasionally eat rocks and minerals, though such fare seems to do little to soothe their voracious hungers. Instead, these minerals supplement the trolls' diet, strengthening their skin, teeth, and claws. Deposits of certain crystals seem especially tasty to rock trolls, and a rock troll who finds such a collection will often gorge himself on the crystalline delicacies.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "Каменный тролль, который подвергается воздействию естественного солнечного света, ошеломлен и должен проходить испытание Стойкости со СЛ 20 каждый раунд, чтобы сопротивляться постоянному превращению в камень. Заклинание превращение камня в плоть (или аналогичный эффект) восстанавливает окаменевшего каменного тролля, но если он остаётся под воздействием солнечного света, то должен немедленно начать проходить новые испытания Стойкости, чтобы избежать окаменения. Заклинания, такие как солнечный луч или солнечная вспышка, которые создают мощный естественный солнечный свет, не могут вызвать окаменение у каменного тролля, но тролль ошеломлён на 1d4 раунда после воздействия такого эффекта.",
+          "name": "Окаменение при солнечном свете (Sunlight Petrification) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Troll/Rock/Special Abilities/Sunlight Petrification",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "80 (7d8+49); regeneration 5 (acid or sonic)", 
-    "weaknesses": "sunlight petrification", 
-    "reach": "10 ft.", 
-    "wisdom": "9", 
-    "creature_type": "Humanoid", 
-    "name": "Troll, Rock", 
-    "base_attack": "+5", 
-    "skills": "Climb +11, Intimidate +10, Perception +6", 
-    "reflex": "+3", 
-    "cmd": "24", 
-    "cmb": "+13", 
-    "will": "+3", 
-    "url": "pfsrd://Bestiary 2/Monsters/Troll/Rock", 
-    "organization": "solitary or gang (2-5)", 
-    "creature_subtype": "earth, giant"
+      ]
+    },
+    {
+      "body": "<p>Каменные тролли - родственники обычных троллей и ледяных троллей, но свои логовища прячут глубоко под землёй в подземных пещерах. Они редко выходят из своих подземных логовищ, поскольку обладают слабостью, неизвестной другим подвидам троллей - солнечный свет превращает их в твёрдый камень. Каменные тролли имеют каменную кожу, усыпанную кристаллами, но в остальном демонстрируют типичные тролльские характеристики - сутулость, длинные руки, большую нижнюю челюсть и мощные регенерирующие способности. Однако из-за кристаллической природы кожи каменные тролли более восприимчивы к урону звуком, чем другие тролли, но способны восстанавливать раны, нанесенные даже огнём. Каменные тролли крупнее и сильнее обычных троллей, обычно от 15 до 16 футов в высоту и весом более 1200 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Каменные тролли любят гуманоидную плоть, но едят любую пищу, до которой могут добраться своими когтями. Большинство подземных существ стараются изо всех сил избегать каменных троллей, поскольку хищные существа будут есть всё, что проходит через их территорию, если это хотя бы частично съедобно. Каменные тролли также иногда едят камни и минералы, хотя такая еда, похоже, мало помогает утолить их ненасытный голод. Вместо этого эти минералы дополняют рацион троллей, укрепляя кожу, зубы и когти. Отложения некоторых кристаллов кажутся особенно вкусными каменным троллям, и тролль, который находит такую формацию, часто объедается кристаллическими деликатесами.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "80 (7d8+49); регенерация 5 (кислота или звук)",
+  "weaknesses": "окаменение при солнечном свете",
+  "reach": "10 футов",
+  "wisdom": "9",
+  "creature_type": "Гуманоид",
+  "name": "Каменный тролль",
+  "base_attack": "+5",
+  "skills": "Лазание +11, Запугивание +10, Внимание +6",
+  "reflex": "+3",
+  "cmd": "24",
+  "cmb": "+13",
+  "will": "+3",
+  "url": "pfsrd://Bestiary 2/Monsters/Troll/Rock",
+  "organization": "одиночка или группа (2-5)",
+  "creature_subtype": "земляной, великан"
 }

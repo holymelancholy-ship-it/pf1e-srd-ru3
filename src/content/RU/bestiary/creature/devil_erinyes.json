@@ -1,83 +1,83 @@
 {
-    "dexterity": "23", 
-    "ac": "23, touch 17, flat-footed 16 (+6 Dex, +1 dodge, +6 natural)", 
-    "intelligence": "14", 
-    "resist": "acid 10, cold 10", 
-    "melee": "+1 longsword +15/+10 (1d8+8/19-20)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "30 ft., fly 50 ft. (good)", 
-    "alignment": "LE", 
-    "size": "Medium", 
-    "languages": "Celestial, Common, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "20", 
-    "constitution": "21", 
-    "immune": "fire, poison", 
-    "treasure": "triple (+1 longsword, +1 flaming composite longbow [+5 Str bonus], rope)", 
-    "init": "+6", 
-    "environment": "any (Hell)", 
-    "source": "Bestiary", 
-    "charisma": "21", 
-    "fortitude": "+11", 
-    "spells": [
+  "dexterity": "23",
+  "ac": "23, касание 17, врасплох 16 (+6 Лвк, +6 естественная, +1 уклонение)",
+  "intelligence": "14",
+  "resist": "кислота 10, холод 10",
+  "melee": "+1 длинный меч +15/+10 (1d8+8/19-20)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "30 футов, полёт 50 футов (хорошая маневренность)",
+  "alignment": "ПЗ",
+  "size": "Средний",
+  "languages": "всеобщий, драконий, дьявольский, небесный; телепатия 100 футов",
+  "strength": "20",
+  "constitution": "21",
+  "immune": "огонь, яд",
+  "treasure": "утроенные (+1 длинный меч, +1 огненный композитный длинный лук (рейтинг силы +5), верёвка)",
+  "init": "+6",
+  "environment": "любая (Преисподняя)",
+  "source": "Bestiary",
+  "charisma": "21",
+  "fortitude": "+11",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 12):</b></p>\n<ul>\n    <li>Постоянные - истинное зрение.</li>\n    <li>Неограниченно - высшая телепортация (только сам заклинатель и 50 фунтов предметов), малый образ (СЛ 17), нечестивая погибель (СЛ 19), ужас (одна цель, СЛ 19).</li>\n    <li>1/день - призыв (3 круг, 2 бородатых дьявола с шансом 50%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Быстрый выстрел, Выстрел на бегу, Подвижность<sup>Д</sup>, Прицельная стрельба, Стрельба вблизи, Уворот<sup>Д</sup>",
+  "senses": "истинное зрение, ночное зрение 60 футов, темновидение; Внимание +16",
+  "description": "Видимо, что-то ужасное случилось с этой ангелоподобной воительницей. Взмахи её чёрных крыльев взрезают воздух, а безжалостный взор блуждает в поисках цели.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Devil/Erinyes/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 12th)<p class=\"stat-block-2\">Constant-<i>true seeing</i></p><p class=\"stat-block-2\">At will-<i>fear</i> (single target, DC 19), <i>greater teleport</i> (self plus 50 lbs. of objects only), <i>minor image</i> (DC 17), <i>unholy blight</i> (DC 19)</p><p class=\"stat-block-2\">1/day-summon (level 3, 2 bearded devils, 50%)</p>"
+          "body": "каждая эриния имеет при себе 50-футовую верёвку, которой может опутать противника любого размера (аналогично заклинанию оживить веревку, УЗ 16, СЛ 20). Эриния может метнуть верёвку на 30 футов без штрафов за дистанцию. Свойствами верёвки не может пользоваться никто, кроме её создательницы. СЛ испытания зависит от Ловкости эринии.",
+          "name": "Опутывание (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Devil/Erinyes/Special Abilities/Entangle",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Reflexes, DodgeB, MobilityB, Point-Blank Shot, Precise Shot, Rapid Shot, Shot on the Run", 
-    "senses": "darkvision 60 ft., see in darkness, true seeing; Perception +16", 
-    "description": "Some calamity has befallen this angelic warrior. Wings stained black shear the air as her merciless eyes search for a target.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Devil/Erinyes/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Each erinyes carries a 50-foot-long rope that entangles opponents of any size as an animate rope spell (CL 16th, DC 20). An erinyes can hurl its rope 30 feet with no range penalty. An erinyes's rope functions only for the erinyes who made it and no other. The save DC is Dexterity-based.", 
-                    "name": "Entangle", 
-                    "url": "pfsrd://Bestiary/Monsters/Devil/Erinyes/Special Abilities/Entangle", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Known by many names&mdash;the Fallen, the Ash Wings, and the Furies&mdash;the devils called erinyes mock the form of the angelic hosts in their exaction of vengeance and bloody justice. Executioners, not judges, erinyes alight upon the bladed eaves of Dis, Hell's cosmopolitan second layer, ever attentive for chances to soar into battle, whether in defense of Hell, on the whims of diabolical masters, or at the impassioned summons of jilted mortal summoners. All erinyes weave deadly living ropes from their own hair, which they use in battle to lift their foes into the air, mocking and condemning their victims for their transgressions before dropping them from great heights. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Erinyes appear as darkly beautiful angels, augmenting their sensuality with deliberate bruises and scars. Yet despite their beauty, erinyes are not seducers&mdash;they lack the subtlety and patience required for such fine emotional manipulations, and instead vastly prefer to solve their problems with swift and excruciating violence. Often, an erinyes will stay her hand before attempting to slay a foe simply so she can draw out the victim's suffering. Death is usually the only way to escape an erinyes's not-so-tender attentions, and the most powerful of these devils excel at keeping their enemies alive but helpless so as to extend their torment&mdash;many going as far as to keep their victims alive with magic. Rumors hold that the most powerful erinyes torturers have skills that allow their torment to continue even after their subject has died from their attentions.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Most erinyes stand just under 6 feet tall and weigh approximately 140 pounds, even with their black- feathered wings that stretch over 10 feet wide.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "94 (9d10+45)", 
-    "wisdom": "18", 
-    "creature_type": "Outsider", 
-    "dr": "5/good", 
-    "ranged": "+1 flaming composite longbow +14/+14/+9 (1d8+6/&times;3 plus 1d6 fire) or rope +15 touch (entangle)", 
-    "name": "Devil, Erinyes", 
-    "base_attack": "+9", 
-    "skills": "Acrobatics +18, Bluff +17, Diplomacy +14, Escape Artist +12, Fly +19, Intimidate +17, Knowledge (planes) +8, Knowledge (religion) +8, Perception +16, Sense Motive +10, Stealth +15", 
-    "reflex": "+12", 
-    "cmd": "31", 
-    "cmb": "+14", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary/Monsters/Devil/Erinyes", 
-    "sr": "19", 
-    "organization": "solitary or trio", 
-    "creature_subtype": "devil, evil, extraplanar, lawful"
+      ]
+    },
+    {
+      "body": "<p>Дьяволы, называемые эриниями, имеют и множество других имён - падшие, пепельнокрылые, фурии - и в своём стремлении к осуществлению мести и кровавой расплаты представляют собой злую насмешку над ангелами. Эриний часто видят на утыканных лезвиями карнизах Диса - второго, самого густонаселённого круга Преисподней, где эти крылатые палачи выжидают возможности взмыть навстречу битве, причём им абсолютно неважно, будут ли они отражать наступление врага, выполнять капризы своих владык или ринутся в бой по велению смертных магов. Все эринии плетут живые верёвки из собственных волос и используют их в бою, чтобы поднять противника ввысь, перечислить все его прегрешения и, вдоволь наиздевавшись, сбросить с огромной высоты.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Внешне эринии похожи на мрачных красивых ангелов, чья чувственность лишь подчёркивается шрамами и ушибами. Несмотря на красоту, эринии - не соблазнительницы, а мучительницы. Они слишком нетерпеливы и прямолинейны и поэтому не способны играть на чувствах и эмоциях, а любые проблемы предпочитают решать при помощи насилия. Зачастую эриния специально оттягивает момент убийства врага, чтобы подольше наслаждаться его страданиями.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Единственным способом избежать столь пристального и мучительного внимания эринии является смерть. Самые могущественные из этих дьяволов могут при помощи магии поддерживать жизнь жертвы, чтобы продлить её муки. Говорят, что некоторые эринии обладают умениями, позволяющими пытать жертву даже после смерти.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "94 (9d10+45)",
+  "wisdom": "18",
+  "creature_type": "Потустороннее существо",
+  "dr": "5/добро",
+  "ranged": "+1 огненный композитный длинный лук +14/+14/+9 (1d8+6/×3 и 1d6 урона огнём) или верёвка +15 (атака касанием, опутывание)",
+  "name": "Эриния",
+  "base_attack": "+9",
+  "skills": "Акробатика +18, Блеф +17, Внимание +16, Дипломатия +14, Запугивание +17, Знание (планы) +8, Знание (религия) +8, Изворотливость +12, Полёт +19, Проницательность +10, Скрытность +15",
+  "reflex": "+12",
+  "cmd": "31",
+  "cmb": "+14",
+  "will": "+7",
+  "url": "pfsrd://Bestiary/Monsters/Devil/Erinyes",
+  "sr": "19",
+  "organization": "одиночка или трио",
+  "creature_subtype": "дьявол, злой, экстрапланарный, принципиальный"
 }

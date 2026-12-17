@@ -1,90 +1,90 @@
 {
-    "dexterity": "9", 
-    "ac": "29, touch 7, flat-footed 29 (-1 Dex, +22 natural, -2 size)", 
-    "special_attacks": "horrific appearance (DC 21)", 
-    "intelligence": "5", 
-    "racial_modifiers": "+16 Stealth", 
-    "resist": "acid 10, electricity 10, fire 10", 
-    "melee": "bite +23 (2d6+11 plus 1d8 bleed and rotting curse), 3 claws +23 (1d8+11 plus 1d8 bleed)", 
-    "cr": "14", 
-    "xp": "38,400", 
-    "speed": "50 ft., climb 50 ft., fly 50 ft. (average)", 
-    "alignment": "CE", 
-    "size": "Huge", 
-    "languages": "Abyssal; telepathy 100 ft.", 
-    "strength": "32", 
-    "constitution": "28", 
-    "space": "15ft.", 
-    "treasure": "standard", 
-    "init": "+3", 
-    "environment": "any (Abyss)", 
-    "source": "Bestiary 2", 
-    "charisma": "19", 
-    "immune": "cold, poison, mind-affecting effects", 
-    "fortitude": "+18", 
-    "spells": [
+  "dexterity": "9",
+  "ac": "31, касание 9, врасплох 31 (-1 Лвк, +22 естественная)",
+  "special_attacks": "жуткий облик (СЛ 21)",
+  "intelligence": "5",
+  "racial_modifiers": "+16 к Скрытности",
+  "resist": "кислота 10, электричество 10, огонь 10",
+  "melee": "укус +23 (2d6+11 и 1d8 кровотечение и проклятие гниения), 3 удара когтями +23 (1d8+11 и 1d8 кровотечение)",
+  "cr": "14",
+  "xp": "38400",
+  "speed": "50 футов, лазание 50 футов, полет 50 футов (средняя маневренность)",
+  "alignment": "ХЗ",
+  "size": "Огромный (высокий)",
+  "languages": "демонический; телепатия 100 футов",
+  "strength": "32",
+  "constitution": "28",
+  "space": "15 футов",
+  "treasure": "обычные",
+  "init": "+3",
+  "environment": "любая (Бездна)",
+  "source": "Bestiary 2",
+  "charisma": "19",
+  "immune": "холод, яд, воздействующие на разум эффекты",
+  "fortitude": "+18",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 14; концентрация +18):</b></p>\n<ul>\n    <li>Постоянно - истинное зрение.</li>\n    <li>3/день - дверь в пространстве, защита от принципиальности.</li>\n    <li>1/день - волна бессилия.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Атака в полете, Парение, Улучшенная инициатива, Жестокий удар+, Молниеносная реакция, Сокрушительный удар, Жестокий удар",
+  "senses": "слепое чутьё 30 футов, ночное зрение 30 футов, нюх, истинное зрение; Внимание +22",
+  "description": "У этого огромного паукообразного существа три когтистых хвоста и восемь ног, соединённых кожистой паутиной из плоти.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Augnagar/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 14th; concentration +18)<p class=\"stat-block-2\">Constant-<i>true seeing</i></p><p class=\"stat-block-2\">3/day-<i>dimension door</i>, <i>protection from law</i></p><p class=\"stat-block-2\">1/day-<i>waves of exhaustion</i></p>"
+          "body": "существа, подпавшие под действие жуткого облика аугнагара, на мгновение сходят с ума. Это приводит к 2 пунктам урона Харизмы и оставляет жертву в замешательстве на 1d3 раунда.",
+          "name": "Жуткий облик (Horrific Appearance) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Augnagar/Special Abilities/Horrific Appearance",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Укус - ранение; Испытание: Стойкости со СЛ 26; Частота: 1/день; Действие: потеря 1d6 пунктов Выносливости и постоянный смрад. Существо, на которое наложено проклятие гниения укусом аугнагара, имеет отвратительные гноящиеся раны, источающие ужасный смрад. Это работает как общее правило чудовищ смрад, за исключением того, что оно влияет на всех существ, кроме тех, которые невосприимчивы к яду. Жертва этого проклятия не получает шанса пройти испытание, чтобы избежать дезориентации от смрада, но другие существа могут пройти испытание Стойкости со СЛ 26, чтобы отменить это состояние - те, кто провалил испытание, остаются дезориентированными, пока остаются в пределах 30 футов от жертвы проклятия. Ужасающий смрад также даёт штраф -8 ко всем проверкам Скрытности, совершаемым жертвой проклятия. СЛ испытания основана на Выносливости.",
+          "name": "Проклятие гниения (Rotting Curse) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Augnagar/Special Abilities/Rotting Curse",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Flyby Attack, Hover, Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Vital Strike", 
-    "senses": "blindsight 30 ft., darkvision 60 ft., scent, true seeing; Perception +22", 
-    "description": "This enormous, spider-like creature has three clawed tails and eight legs connected by leathery webs of flesh.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Augnagar/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Creatures that succumb to an augnagar's horrific appearance are driven momentarily insane. This results in 2 points of Charisma damage and leaves the victim confused for 1d3 rounds.", 
-                    "name": "Horrific Appearance", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Augnagar/Special Abilities/Horrific Appearance", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Bite&mdash;injury; Save Fort DC 26; Frequency 1/day; Effect 1d6 Con drain plus constant stench. A creature that suffers the rotting curse imparted by an augnagar's bite displays hideous, festering wounds that exude a horrific stench. This functions as the stench universal monster rule (see page 302), save that it affects all creatures except those that are immune to poison. The victim of this curse receives no saving throw to avoid becoming sickened by the stench, but other creatures can attempt a DC 26 Fortitude save to negate this condition&mdash;those who fail remain sickened as long as they remain within 30 feet of the cursed victim. The horrific stench also imparts a &mdash;8 penalty on all Stealth checks made by the cursed victim. The save DC is Constitution-based.", 
-                    "name": "Rotting Curse", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Augnagar/Special Abilities/Rotting Curse", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The immense augnagar is relatively slow-witted. As an outsider, it does not need to eat to survive, yet it remains ravenous and feeds on anything it can overpower. The augnagar prefers the taste of well-rotted flesh&mdash; particularly rotted demon flesh&mdash;and the horrific curse its bite imparts flavors its meals perfectly. Yet the augnagar's favorite feast is of a much more cannibalistic type. These creatures find the flesh of their own kind to be the greatest delicacy. When an augnagar feeds upon enough of its own kind, it grows enormously bloated such that it can no longer fly, at which point it uses its clawed tails to tear its body apart in a frenzy of self-destruction. From this storm of torn fat and shredded viscera emerges a fully grown thulgant qlippoth&mdash;a creature similar in shape to an augnagar, yet much more intelligent and even more dangerous.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>An augnagar has a wingspan of 30 feet and weighs 6,000 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "203 (14d10+126)", 
-    "reach": "15 ft. (30 ft. with claws)", 
-    "wisdom": "20", 
-    "creature_type": "Outsider", 
-    "dr": "10/lawful", 
-    "name": "Qlippoth, Augnagar", 
-    "base_attack": "+14", 
-    "skills": "Climb +19, Fly +12, Perception +22, Stealth +24", 
-    "reflex": "+10", 
-    "cmd": "36 (44 vs. trip)", 
-    "cmb": "+27", 
-    "will": "+9", 
-    "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Augnagar", 
-    "organization": "solitary", 
-    "creature_subtype": "chaotic, evil, extraplanar, qlippoth"
+      ]
+    },
+    {
+      "body": "<p>Огромный аугнагар относительно тугодум. Как потустороннему существу, ему не нужно есть, чтобы выжить, но он остаётся голодным и питается всем, что может пересилить. Аугнагар предпочитает вкус хорошо прогнившей плоти - особенно гнилой плоти демона - и ужасное проклятие, которое накладывает его укус, делает его еду идеально вкусной. И всё же любимое пиршество аугнагара гораздо более каннибалистического типа. Эти существа считают мясо себе подобных величайшим деликатесом. Когда аугнагар питается достаточным количеством себе подобных, он сильно раздувается, так что больше не может летать, и в этот момент он использует когтистые хвосты, чтобы разорвать своё тело на части в безумии самоуничтожения. Из этой бури вырванного жира и разорванных внутренностей появляется полностью выросший клипот тулгант — существо, похожее по форме на аугнагара, но гораздо более разумное и даже более опасное.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Аугнагар имеет размах крыльев 30 футов и весит 6000 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "203 (14d10+126)",
+  "reach": "15 футов (30 футов с когтями)",
+  "wisdom": "20",
+  "creature_type": "Потустороннее существо",
+  "dr": "10/принципиальность",
+  "name": "Аугнагар",
+  "base_attack": "+14",
+  "skills": "Лазание +19, Полет +12, Внимание +22, Скрытность +24",
+  "reflex": "+10",
+  "cmd": "36 (44 против сбивания с ног)",
+  "cmb": "+27",
+  "will": "+9",
+  "url": "pfsrd://Bestiary 2/Monsters/Qlippoth/Augnagar",
+  "organization": "одиночка",
+  "creature_subtype": "хаотичный, злой, экстрапланарный, qlippoth"
 }

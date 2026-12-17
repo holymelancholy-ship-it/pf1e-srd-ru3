@@ -1,94 +1,94 @@
 {
-    "dexterity": "11", 
-    "ac": "14, touch 11, flat-footed 14 (+3 natural, +1 size; +2 deflection vs. evil)", 
-    "special_attacks": "breath weapon (15-ft. line, 1d6 cold or 1d6 fire, Reflex DC 12 half, usable every 1d4 rounds)", 
-    "intelligence": "6", 
-    "resist": "electricity 10, fire 10", 
-    "melee": "slam -1 (1d3-4)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "fly 60 ft. (perfect)", 
-    "alignment": "NG", 
-    "size": "Small", 
-    "languages": "Celestial, Draconic, Infernal; truespeech", 
-    "strength": "3", 
-    "constitution": "12", 
-    "immune": "acid, cold, petrification", 
-    "treasure": "none", 
-    "init": "+0", 
-    "environment": "any good-aligned plane", 
-    "source": "Bestiary 2", 
-    "charisma": "10", 
-    "fortitude": "+4", 
-    "spells": [
+  "dexterity": "11",
+  "ac": "13, касание 10, врасплох 13 (+3 естественная); +2 отражение против зла",
+  "special_attacks": "губительное дыхание (15-футовая линия, 1d6 урона холодом или 1d6 урона огнём, Реакция СЛ 12 1/2 урона, применяется раз в 1d4 раундов)",
+  "intelligence": "6",
+  "resist": "огнь 10, электричество 10",
+  "melee": "крушащий удар -1 (1d3-4)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "полет 60 футов (безупречная)",
+  "alignment": "НД",
+  "size": "Небольшой",
+  "languages": "небесный, драконий, дьявольский; истинная речь",
+  "strength": "3",
+  "constitution": "12",
+  "immune": "кислота, холод, окаменение",
+  "treasure": "отсутствует",
+  "init": "+0",
+  "environment": "любой добрый план",
+  "source": "Bestiary 2",
+  "charisma": "10",
+  "fortitude": "+4",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 3; Концентрация +3):</b></p>\n<ul>\n   <li>Постоянные - определение мировоззрения (зло), определение направления.</li>\n   <li>1/день - помощь, дневной свет.</li>\n   <li>1/неделя - божественное откровение (шесть вопросов, УЗ 12).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Стальная Воля",
+  "senses": "ночное зрение 60 футов, определение мировоззрения (зло), сумеречное зрение; Внимание +5",
+  "description": "Этот золотой шлем тонкой работы украшен замысловатой филигранью и изящно парит в воздухе на оперенных крыльях.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Angel/Cassisian/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 3rd; concentration +3)<p class=\"stat-block-2\">Constant-<i>detect evil</i>, <i>know direction</i></p><p class=\"stat-block-2\">1/day-<i>aid</i>, <i>daylight</i></p><p class=\"stat-block-2\">1/week-<i>commune</i> (six questions, CL 12th)</p>"
+          "body": "Хотя кассисианы не особенно умны, они обладают прекрасной памятью и помнят все, что видят или слышат. Они могут безупречно передать разговоры, которые слышали сотни лет назад. У них также есть возможность стирать части своих собственных воспоминаний, что они и делают (обычно по приказу высших ангелов) для защиты конфиденциальной информации.",
+          "name": "Идеальная память (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Angel/Cassisian/Special Abilities/Perfect Memory",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Кассисиан имеет меньшую форму защитной ауры, которой обладают более могущественные ангелы. Эта защитная аура дает кассисиану бонус отражения +2 к его КБ против злых врагов и бонус сопротивления +2 ко всем испытаниям, сделанным против злых эффектов или заклинаний, наложенных злыми существами. Эта аура простирается в радиусе 5 футов, но может принести пользу только одному дополнительному существу, кроме кассисиана, в любой момент времени. Защитная аура кассисиана хрупка, и как только злое существо успешно поражает кассисиана или как только кассисиан проваливает испытание от источника зла, его защитная аура исчезает и больше не применяется. Кассисиан может восстановить свою защитную ауру, потратив 1 минуту на концентрацию.",
+          "name": "Меньшая защитная аура (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Angel/Cassisian/Special Abilities/Lesser Protective Aura",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Iron Will", 
-    "senses": "darkvision 60 ft., detect evil, low-light vision; Perception +5", 
-    "description": "This finely crafted golden helm is decorated with intricate filigree, and flutters gracefully through the air on feathered wings.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Angel/Cassisian/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Though they are not particularly intelligent, cassisians have perfect memories and remember everything they see or hear. They can faultlessly recite conversations they heard hundreds of years before. They also have the power to erase portions of their own memories, which they do (usually under orders from superior angels) to protect sensitive information.", 
-                    "name": "Perfect Memory", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Angel/Cassisian/Special Abilities/Perfect Memory", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A cassisian has a lesser form of the protective aura possessed by more powerful angels. This protective aura grants the cassisian a +2 deflection bonus to its AC against evil foes, and a +2 resistance bonus on all saving throws made against evil effects or spells cast by evil creatures. This aura extends to a radius of 5 feet, but can only benefit one additional creature other than the cassisian at any one time. A cassisian's protective aura is fragile, and as soon as an evil creature successfully strikes the cassisian, or as soon as the cassisian fails a saving throw against an evil source, its protective aura fades away and is no longer applicable. The cassisian can reactivate its protective aura by spending 1 minute concentrating upon the task.", 
-                    "name": "Lesser Protective Aura", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Angel/Cassisian/Special Abilities/Lesser Protective Aura", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Cassisians are the weakest sort of angel, but are absolutely dedicated to the cause of good. They serve as messengers for more powerful angels, and on the Material Plane they are often bound to good mortals to serve as familiars, acting as spiritual guides, reciting platitudes and quoting scripture from various benign faiths and philosophies (some forgotten for centuries). A 7th-level lawful good with the Improved Familiar feat can select a cassisian as a familiar.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A cassisian's true form is a helmet possessing a pair of bird's wings. The exact style of helmet varies by the deity the angel serves&mdash;most appear to be steel with angular cheek-plates, though some resemble bascinets, skullcaps, great helms, or even samurai helmets, and a few older cassisians appear to be bronze or even leather. Though cassisians can assume other forms (that of a child-sized angelic humanoid wearing a proportional helmet matching the cassisians' true form, a dove, a dog, or a fish), they find it strange and rarely stay in that form for more than a few minutes.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Typically formed from the souls of trustworthy and pious soldiers, some cassisians arise spontaneously from the spiritual fragments of great angels destroyed while defending the celestial planes against fiendish incursions. In many cases, the lowly cassisian retains fragments of its previous life's memories, and friends of that old soul may visit with the cassisian to reminisce with what remains. Unfortunately, the reincarnated angel's memories are more like something memorized from a book, and lack the character and camaraderie the friends expect.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "13 (2d10+2)", 
-    "wisdom": "11", 
-    "creature_type": "Outsider", 
-    "special_qualities": "change shape (2 of the following forms: Small human-like angel, dove, dog, or Tiny fish, polymorph), perfect memory", 
-    "dr": "5/cold iron or evil", 
-    "name": "Angel, Cassisian", 
-    "base_attack": "+2", 
-    "skills": "Diplomacy +2, Fly +10, Knowledge (planes) +2, Knowledge (religion) +2, Perception +5, Sense Motive +4, Stealth +8", 
-    "reflex": "+3", 
-    "cmd": "7 (can't be tripped)", 
-    "cmb": "-3", 
-    "will": "+2; +4 vs. poison; +2 resistance vs. evil", 
-    "url": "pfsrd://Bestiary 2/Monsters/Angel/Cassisian", 
-    "aura": "lesser protective aura", 
-    "organization": "solitary, pair, or squad (3-6)", 
-    "creature_subtype": "angel, extraplanar, good"
+      ]
+    },
+    {
+      "body": "<p>Кассисианы - самые слабые ангелы, но они абсолютно преданы делу добра. Они служат посланниками для более могущественных ангелов, а на Материальном плане они часто связаны с добрыми смертными, которым служат в качестве фамильяров, выступая в качестве духовных наставников, декламируя банальности и цитируя Священные Писания из различных благородных вер и философий (некоторые из них забыты на века). Принципиальный добрый заклинатель 7-го уровня с чертой «Улучшенный фамильяр» может выбрать кассисиана в качестве фамильяра.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Истинная форма кассисиана - шлем с парой птичьих крыльев. Точный стиль шлема варьируется в зависимости от божества, которому служит ангел - большинство из них стальные с угловатыми щечными пластинами, хотя некоторые напоминают бацинеты, тюбетейки, большие шлемы или даже самурайские шлемы, а несколько более старых кассисианов выглядят бронзовыми или даже кожаными. Хотя кассисианы могут принимать другие формы (ангельского гуманоида размером с ребёнка, носящего пропорциональный шлем, соответствующий истинной форме кассисианов, голубя, собаки или рыбы), они находят это странным и редко остаются в этой форме дольше, чем несколько минут.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Как правило, сформированные из душ надежных и набожных солдат, некоторые кассисианы возникают спонтанно из духовных фрагментов великих ангелов, уничтоженных при защите небесных планов от дьявольских вторжений. Во многих случаях скромный кассисиан сохраняет фрагменты воспоминаний своей прошлой жизни, и друзья этой старой души могут навещать кассисиана, чтобы вспомнить то, что осталось. К сожалению, воспоминания перевоплощенного ангела больше похожи на то, что выучили из книги, и им не хватает характера и духа товарищества, которых ожидают друзья.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "13 (2d10+2)",
+  "wisdom": "11",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "смена формы (2 из следующих форм: Небольшой человекоподобный ангел, голубь, собака или крошечная рыба, полиморф), идеальная память",
+  "dr": "5/холодное железо или зло",
+  "name": "Кассисиан",
+  "base_attack": "+2",
+  "skills": "Дипломатия +2, Полет +10, Знание (планы) +2, Знание (религия) +2, Внимание +5, Проницательность +4, Скрытность +8",
+  "reflex": "+3",
+  "cmd": "7 (не может быть сбит с ног)",
+  "cmb": "-3",
+  "will": "+2 (+4 против яда)",
+  "url": "pfsrd://Bestiary 2/Monsters/Angel/Cassisian",
+  "aura": "меньшая защитная аура",
+  "organization": "одиночка, пара, или отряд (3-6)",
+  "creature_subtype": "ангел, экстрапланарный, добрый"
 }

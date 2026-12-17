@@ -1,107 +1,107 @@
 {
-    "dexterity": "19", 
-    "ac": "17, touch 14, flat-footed 13 (+4 Dex, +3 natural)", 
-    "intelligence": "14", 
-    "racial_modifiers": "+6 Craft (wood)", 
-    "melee": "dagger +7 (1d4)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "30 ft.", 
-    "alignment": "CG", 
-    "size": "Medium", 
-    "languages": "Common, Elven, Sylvan; speak with plants", 
-    "strength": "10", 
-    "constitution": "13", 
-    "treasure": "standard (dagger, masterwork longbow with 20 arrows, other treasure)", 
-    "init": "+4", 
-    "environment": "temperate forests", 
-    "source": "Bestiary", 
-    "charisma": "18", 
-    "fortitude": "+5", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "17, касание 14, врасплох 13 (+4 Лвк, +3 естественная)",
+  "intelligence": "14",
+  "racial_modifiers": "+6 к Ремеслу, связанному с деревом",
+  "melee": "кинжал +7 (1d4)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "30 футов",
+  "alignment": "ХД",
+  "size": "Средний",
+  "languages": "всеобщий, сильван, эльфийский; разговор с растениями",
+  "strength": "10",
+  "constitution": "13",
+  "treasure": "обычные (кинжал, искусно сделанный длинный лук с 20 стрелами, другие сокровища)",
+  "init": "+4",
+  "environment": "леса с умеренным климатом",
+  "source": "Bestiary",
+  "charisma": "18",
+  "fortitude": "+5",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 6):</b></p>\n<ul>\n    <li>Постоянные - разговор с растениями.</li>\n    <li>Неограниченно - облик дерева, опутывание (СЛ 15), преображение дерева (ограничение в 1 фунт).</li>\n    <li>3/день - глубокий сон (СЛ 17), древесный путь, приворот (гуманоид) (СЛ 15).</li>\n    <li>1/день - внушение (СЛ 17).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Внушительная стойкость, Проныра, Фехтование",
+  "senses": "сумеречное зрение; Внимание +11",
+  "description": "Эта красивая женщина выглядит довольно странно: её кожа как будто деревянная, а пышные волосы напоминают листву и цветы.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Dryad/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th)<p class=\"stat-block-2\">Constant-<i>speak with plants</i></p><p class=\"stat-block-2\">At will-<i>entangle</i> (DC 15), <i>tree shape</i>, <i>wood shape</i> (1 lb. only)</p><p class=\"stat-block-2\">3/day-<i>charm person</i> (DC 15), <i>deep slumber</i> (DC 17), <i>tree stride</i></p><p class=\"stat-block-2\">1/day-<i>suggestion</i> (DC 17)</p>"
+          "body": "дриада магическим образом привязана к одному огромному дереву и не может отойти от него больше чем на 300 ярдов. Обычно такими деревьями являются дубы, но это может быть и какое угодно другое дерево (зачастую оно оказывает незначительное влияние на внешность и личность дриады). Дриада, отдалившаяся от дерева более чем на 300 ярдов, сразу же становится дезориентированной. Каждый последующий час она должна проходить испытание Стойкости со СЛ 15, чтобы не стать мучимой тошнотой на протяжении часа. Дриада, пробывшая вдали от дерева на протяжении 24 часов, получает 1d6 урона Выносливости, а также 1d6 урона Выносливости в каждый из последующих дней, пока не умрёт от разлуки. Дриада может установить связь с новым деревом, совершив 24-часовой ритуал и пройдя испытание Воли со СЛ 20.",
+          "name": "Зависимость от деревьев (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Dryad/Special Abilities/Tree Meld",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "дриада получает бонус +6 (народ) к проверкам Ремесла, связанного с деревом, и при прохождении проверок всегда считается обладающей искусно сделанными инструментами ремесленника (плотника).",
+          "name": "Обработка дерева (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Dryad/Special Abilities/Tree Dependent",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "способность работает аналогично классовой особенности друидов, но дриада получает бонус +6 (народ) к этим проверкам. Дриады, имеющие уровни в классе друида, добавляют бонус народа к своим проверкам понимания животных.",
+          "name": "Понимание животных (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Dryad/Special Abilities/Wild Empathy",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "дриада может слиться с любым деревом, аналогично заклинанию слияние с камнем. Она может находиться в этом состоянии столько, сколько пожелает.",
+          "name": "Слияние с деревом (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Dryad/Special Abilities/Woodcraft",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Great Fortitude, Stealthy, Weapon Finesse", 
-    "senses": "low-light vision; Perception +11", 
-    "description": "This strange, beautiful woman has flesh that seems made of wood and vibrant hair that resembles leaves and blossoms.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Dryad/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A dryad can meld with any tree, similar to how the spell meld into stone functions. She can remain melded with a tree as long as she wishes.", 
-                    "name": "Tree Meld", 
-                    "url": "pfsrd://Bestiary/Monsters/Dryad/Special Abilities/Tree Meld", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A dryad is mystically bonded to a single, enormous tree and must never stray more than 300 yards from it. Most dryad trees are oak trees, but other trees function as well (often having subtle influences on a specific dryad's personality and appearance). A dryad who moves 300 yards beyond her bonded tree immediately becomes sickened. Every hour thereafter, she must make a DC 15 Fortitude save to resist becoming nauseated for an hour. A dryad that is out of range of her bonded tree for 24 hours takes 1d6 points of Constitution damage, and another 1d6 points of Constitution damage every day that follows&mdash;eventually, this separation kills the dryad. A dryad can forge a new bond with a new tree by performing a 24-hour ritual and making a successful DC 20 Will save.", 
-                    "name": "Tree Dependent", 
-                    "url": "pfsrd://Bestiary/Monsters/Dryad/Special Abilities/Tree Dependent", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This works like the druid's wild empathy class feature, except the dryad has a +6 racial bonus on the check. Dryads with druid levels add this racial modifier to their wild empathy checks.", 
-                    "name": "Wild Empathy", 
-                    "url": "pfsrd://Bestiary/Monsters/Dryad/Special Abilities/Wild Empathy", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A dryad has a +6 racial bonus to Craft checks involving wood, and is always treated as if she had masterwork artisan's woodworking tools when making such checks.", 
-                    "name": "Woodcraft", 
-                    "url": "pfsrd://Bestiary/Monsters/Dryad/Special Abilities/Woodcraft", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Dryads are tree-fey who prefer secluded woodlands far from humanoids in need of lumber. Dryads' main interests are their own survival and that of their beloved forests, and they have been known to magically coerce passersby into aiding them in tasks they cannot complete. They are more likely to be friendly to non-evil druids and rangers, as they recognize a mutual respect for or empathy with nature.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Dryads are benign guardians of trees, and though they can do little in the way of direct violence, they can trap and disable threats to their homes or turn enemies into allies. Some keep one or more charmed humanoids in their territory to fend off or lead away attackers. Incapacitated foes are typically dragged to the edge of the forest by the dryad's allies and left there, but evil or overtly hostile ones are killed once combat is over.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "27 (6d6+6)", 
-    "weaknesses": "tree dependent", 
-    "wisdom": "15", 
-    "creature_type": "Fey", 
-    "special_qualities": "tree meld, wild empathy, woodcraft", 
-    "dr": "5/cold iron", 
-    "ranged": "masterwork longbow +8 (1d8)", 
-    "name": "Dryad", 
-    "base_attack": "+3", 
-    "skills": "Climb +9, Craft (sculpture) +11, Escape Artist +15, Handle Animal +10, Knowledge (nature) +11, Perception +11, Stealth +15, Survival +8", 
-    "reflex": "+9", 
-    "cmd": "17", 
-    "cmb": "+3", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary/Monsters/Dryad", 
-    "organization": "solitary, pair, or grove (3-8)"
+      ]
+    },
+    {
+      "body": "<p>Дриады - древесные феи, живущие в глубинах лесов подальше от гуманоидов, нуждающихся в древесине. Дриады в основном заботятся о себе и своих любимых лесах и порой магическим образом заставляют случайных прохожих помочь им сделать что-то, что сами они сделать не в состоянии. Они обычно более дружелюбны по отношению к незлым друидам и следопытам, поскольку те понимают природу и питают к ней уважение.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Дриады - добрые защитники деревьев и в бою редко прибегают к насилию, в котором не искушены, зато они могут пленять и обезвреживать противников, угрожающих их дому, и превращать врагов в союзников. Некоторые дриады держат на своей территории одного или нескольких зачарованных гуманоидов, которые уводят врагов подальше или вступают с ними в бой. Обезвреженных противников союзники дриад обычно оттаскивают на опушку леса и там бросают, но если враг злой или чрезмерно воинственный, его не оставляют в живых.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "27 (6d6+6)",
+  "weaknesses": "зависимость от деревьев",
+  "wisdom": "15",
+  "creature_type": "Фея",
+  "special_qualities": "обработка дерева, понимание животных, слияние с деревом",
+  "dr": "5/холодное железо",
+  "ranged": "искусно сделанный длинный лук +8 (1d8)",
+  "name": "Дриада",
+  "base_attack": "+3",
+  "skills": "Внимание +11, Выживание +8, Дрессировка +10, Знание (природа) +11, Изворотливость +15, Лазание +9, Ремесло (скульптор) +11, Скрытность +15",
+  "reflex": "+9",
+  "cmd": "17",
+  "cmb": "+3",
+  "will": "+7",
+  "url": "pfsrd://Bestiary/Monsters/Dryad",
+  "organization": "одиночка, пара или роща (3-8)"
 }

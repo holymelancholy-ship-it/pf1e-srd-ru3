@@ -1,81 +1,81 @@
 {
-    "dexterity": "13", 
-    "ac": "20, touch 9, flat-footed 19 (+1 Dex, +11 natural, -2 size)", 
-    "special_attacks": "heat, swallow whole (2d6+9 plus 8d6 fire, AC 15, hp 9)", 
-    "intelligence": "5", 
-    "melee": "bite +13 (3d6+9 plus grab)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "30 ft., burrow 20 ft.", 
-    "alignment": "N", 
-    "size": "Huge", 
-    "languages": "Giant (cannot speak)", 
-    "strength": "22", 
-    "constitution": "21", 
-    "space": "15 ft.", 
-    "treasure": "none", 
-    "init": "+1", 
-    "environment": "cold deserts and glaciers", 
-    "source": "Bestiary", 
-    "charisma": "10", 
-    "immune": "fire, cold", 
-    "fortitude": "+11", 
-    "type": "creature", 
-    "feats": "Awesome Blow, Cleave, Improved Bull Rush, Power Attack, Skill Focus (Perception)", 
-    "senses": "darkvision 60 ft., low-light vision, tremorsense 60 ft.; Perception +16", 
-    "description": "An immense centipede-like beast erupts from the snow, rows of chitinous plates on its back glowing red-hot.", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "22, касание 11, врасплох 21 (+1 Лвк, +11 естественная)",
+  "special_attacks": "жар, проглатывание (2d6+9 и 8d6 урона огнём, КБ 15, 9 ПЗ)",
+  "intelligence": "5",
+  "melee": "укус +13 (3d6+9 и захват)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "30 футов, рытьё 20 футов",
+  "alignment": "Н",
+  "size": "Огромный (высокий)",
+  "languages": "великаний (не может говорить)",
+  "strength": "22",
+  "constitution": "21",
+  "space": "15 футов",
+  "treasure": "нет",
+  "init": "+1",
+  "environment": "холодные пустыни и ледники",
+  "source": "Bestiary",
+  "charisma": "10",
+  "immune": "огонь, холод",
+  "fortitude": "+11",
+  "type": "creature",
+  "feats": "Бойня, Сметающий удар, Сокрушительный удар, Таран+, Эксперт (Внимание)",
+  "senses": "виброчувствительность 60 футов, ночное зрение 60 футов, сумеречное зрение; Внимание +16",
+  "description": "Из-под снега выползает огромное многоногое чудовище, спина которого покрыта докрасна раскалёнными хитиновыми пластинами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Remorhaz/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Remorhaz/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "An enraged remorhaz generates heat so intense that anything touching its body takes 8d6 points of fire damage. Creatures striking a remorhaz with natural attacks or unarmed strikes are subject to this damage, but creatures striking with melee weapons are not. The heat can melt or burn weapons; any weapon that strikes a remorhaz is allowed a DC 19 Fortitude save to avoid taking damage. The save DC is Constitution-based.", 
-                    "name": "Heat", 
-                    "url": "pfsrd://Bestiary/Monsters/Remorhaz/Special Abilities/Heat", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>In a world of ice and snow, the remorhaz is particularly feared for the terrible fires that burn within its body. These internal fires cause the armor plates along its back to glow red-hot when the creature is particularly angry, excited, or in pain. Creatures adapted to arctic regions are often particularly vulnerable to fire, making the remorhaz's primary defense an incredibly potent one and securing its role as a dangerous predator in such frozen reaches.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Remorhazes dwell in extensive warrens carved into the hearts of glaciers. The beasts use their heat to melt tunnels through ice, tunnels whose smooth glassy sides swiftly refreeze in their wake to create uncommonly stable and numerous mazes.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although the remorhaz has much in common superficially with lesser vermin, the beast is surprisingly intelligent. While not capable of speech, the typical remorhaz has a good grasp of the Giant tongue, and tribes of giants often use this to their advantage to secure allegiances with the great beasts. Frost giants are particularly obsessed with them, for those giants who brave the cruel and deadly burns a remorhaz can inflict to become &ldquo;worm friends&rdquo; gain a potent weapon to use against their enemies&mdash;an assassin capable of burrowing up through the floor of a glacial keep to strike directly against a frost giant's greatest weakness: fire. Other giants use the beasts as living forges, for their backs are hot enough to melt metal.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A remorhaz is 25 feet long and weighs 10,000 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "разъярённый ремораз нагревается так сильно, что причиняет 8d6 урона огнём всему, что коснулось его тела. Так, существа, ударившие ремораза естественной атакой или безоружным ударом, получат урон, а поразившие его оружием - нет. Жар может расплавить или сжечь оружие при контакте: оно должно пройти испытание Стойкости со СЛ 19 и при успехе не получает урона. СЛ испытания зависит от Выносливости ремораза.",
+          "name": "Жар (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Remorhaz/Special Abilities/Heat",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "94 (9d10+45)", 
-    "reach": "15 ft.", 
-    "wisdom": "12", 
-    "creature_type": "Magical Beast", 
-    "name": "Remorhaz", 
-    "base_attack": "+9", 
-    "skills": "Perception +16", 
-    "reflex": "+7", 
-    "cmd": "28 (can't be tripped)", 
-    "cmb": "+17 (+21 grapple)", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary/Monsters/Remorhaz", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>В мире, где царит снег и холод, ремораза особенно боятся из-за бушующего в нём пламени, раскаляющего его спинную броню докрасна всякий раз, когда он злится, приходит в возбуждение или испытывает боль. Существа, привыкшие к холоду, обычно уязвимы к огню, поэтому естественная защита реморазов делает их одними из опаснейших хищников в этой ледяной местности.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Реморазы обитают в разветвлённых норах, идущих сквозь толщу ледников. Эти чудовища используют жар своих тел, чтобы проплавлять сквозь лёд тоннели, чьи стенки быстро замерзают вновь, что позволяет создавать крепкие и запутанные лабиринты.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>На первый взгляд ремораз имеет много общего с обычными мелкими вредителями, но на самом деле он достаточно умён: будучи неспособным говорить, он хорошо понимает великаний язык, чем великаны и пользуются, чтобы обеспечить мирное сосуществование с ним. Морозные великаны особо стремятся завоевать расположение реморазов, ведь те, кто вытерпит ужасные и порой смертельные ожоги, становятся «друзьями червя» и получают в распоряжение мощное оружие - убийцу, способного вылезти изо льда в сердце вражеской ледяной крепости и напасть на морозных великанов, используя их уязвимость к огню. Прочие великаны используют этих существ как живые кузницы, ведь их жар способен плавить металл.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Длина ремораза - 25 футов, а вес - 10 000 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "94 (9d10+45)",
+  "reach": "15 футов",
+  "wisdom": "12",
+  "creature_type": "Волшебный зверь",
+  "name": "Ремораз",
+  "base_attack": "+9",
+  "skills": "Внимание +16",
+  "reflex": "+7",
+  "cmd": "28 (нельзя сбить с ног)",
+  "cmb": "+17 (+21 при захвате)",
+  "will": "+4",
+  "url": "pfsrd://Bestiary/Monsters/Remorhaz",
+  "organization": "одиночка"
 }

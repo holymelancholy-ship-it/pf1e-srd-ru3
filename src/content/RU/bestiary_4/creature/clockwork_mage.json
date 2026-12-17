@@ -1,71 +1,71 @@
 {
-    "dexterity": "21", 
-    "ac": "25, touch 17, flat-footed 18 (+5 Dex, +2 dodge, +8 natural)", 
-    "special_attacks": "wand magic", 
-    "intelligence": "-", 
-    "melee": "4 slams +18 (1d4+3)", 
-    "cr": "9", 
-    "xp": "6,400", 
-    "speed": "30 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "16", 
-    "constitution": "-", 
-    "immune": "construct traits", 
-    "treasure": "none", 
-    "init": "+9", 
-    "environment": "any land", 
-    "source": "Bestiary 4", 
-    "charisma": "1", 
-    "fortitude": "+5", 
-    "type": "creature", 
-    "feats": "Improved InitiativeB, Lightning ReflexesB", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +2", 
-    "sections": [
+  "dexterity": "21",
+  "ac": "25, касание 17, врасплох 18 (+5 Лвк, +8 естественная, +2 уклонение)",
+  "special_attacks": "магия жезлов",
+  "intelligence": "-",
+  "melee": "4 крушащих удара +18 (1d4+3)",
+  "cr": "9",
+  "xp": "6400",
+  "speed": "30 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "16",
+  "constitution": "-",
+  "immune": "особенности конструкций",
+  "treasure": "нет",
+  "init": "+9",
+  "environment": "любая суша",
+  "source": "Bestiary 4",
+  "charisma": "1",
+  "fortitude": "+5",
+  "type": "creature",
+  "feats": "Молниеносная реакция<sup>Д</sup>, Улучшенная инициатива<sup>Д</sup>",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +2",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Clockwork Dragon/Clockwork Mage/Clockwork Mage/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Clockwork Dragon/Clockwork Mage/Clockwork Mage/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A clockwork mage's wand crystal allows it to cast spells as if using a spell trigger magic item (CL 9th). The arcane school of the wand crystal determines a clockwork mage's spells. They cast 1st-level spells at will, 2nd-level spells 3 times per day, and 3rd level spells 1 time per day.<p class=\"stat-block-2\"><i>Abjuration</i>: 1st&mdash;<i>hold portal</i>, <i>shield</i>; 2nd&mdash;<i>protection from arrows, resist energy</i>; 3rd&mdash;<i>dispel magic</i></p><p class=\"stat-block-2\"><i>Conjuration</i>: 1st&mdash;<i>grease </i>(DC 11), <i>summon monster I</i>; 2nd&mdash;<i>glitterdust </i>(DC 13), <i>web </i>(DC 13); 3rd&mdash;<i>stinking cloud </i>(DC 14)</p><p class=\"stat-block-2\"><i>Enchantment:</i> 1st&mdash;<i>bungle</i><sup>APG </sup>(DC 11), <i>sleep </i>(DC 11); 2nd&mdash;<i>daze monster </i>(DC 13), <i>touch of idiocy</i>; 3rd&mdash;<i>deep slumber </i>(DC 14)</p><p class=\"stat-block-2\"><i>Evocation</i>: 1st&mdash;<i>magic missile</i>, <i>shocking grasp </i>(DC 11); 2nd&mdash;<i>gust of wind </i>(DC 13), <i>scorching ray</i>; 3rd&mdash;<i>fireball </i>(DC 14)</p><p class=\"stat-block-2\"><i>Illusion</i>: 1st&mdash;<i>color spray </i>(DC 11), <i>vanish</i><span class=\"char-style-override-37\">APG; 2nd&mdash;<i>blur</i>, <i>hypnotic pattern </i>(DC 13); 3rd&mdash;<i>displacement</i></span></p><p class=\"stat-block-2\"><i>Necromancy</i>: 1st&mdash;<i>cause fear </i>(DC 11), <i>ray of enfeeblement </i>(DC 11), 2nd&mdash;<i>blindness/deafness </i>(DC 13), <i>scare </i>(DC 13); 3rd&mdash;<i>ray of exhaustion </i>(DC 14)</p><p class=\"stat-block-2\"><i>Transmutation</i>: 1st&mdash;<i>expeditious retreat, reduce person </i>(DC 11); 2nd&mdash;<i>alter self</i>, <i>spider climb</i>; 3rd&mdash;<i>haste</i></p>", 
-                    "name": "Wand Magic", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Clockwork Dragon/Clockwork Mage/Clockwork Mage/Special Abilities/Wand Magic", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>These constructs are the pinnacle of clockwork inventions. An ingenious combination of mechanical devices and magical conduits allows a clockwork mage to channel the power of a wand into a variety of arcane powers. They often serve powerful arcane spellcasters, or as unflinching and unquestioning casters to those who wants the benefit of spells without ego or free thought.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A humanoid figure of mithral and steel, a clockwork mage has large crystal ball filled with shifting vapors for a head. It stands 7 feet tall.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
+          "body": "хрустальный жезл механического мага позволяет ему творить заклинания так же, как если бы он использовал волшебный предмет с активацией заклинания (УЗ 9). Школа магии, к которой принадлежит кристалл жезла, определяет заклинания механического мага. Он может творить заклинания 1 круга неограниченно, заклинания 2 круга — 3 раза в день, и заклинания 3 круга — 1 раз в день.",
+          "name": "Магия жезлов (Wand Magic) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Clockwork Dragon/Clockwork Mage/Clockwork Mage/Special Abilities/Wand Magic",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "hp": "102 (15d10+20)", 
-    "weaknesses": "vulnerable to electricity", 
-    "wisdom": "14", 
-    "creature_type": "Construct", 
-    "special_qualities": "difficult to create, swift reactions, winding", 
-    "dr": "5/adamantine", 
-    "name": "Clockwork Mage", 
-    "base_attack": "+15", 
-    "url": "pfsrd://Bestiary 4/Monsters/Clockwork Dragon/Clockwork Mage/Clockwork Mage", 
-    "reflex": "+12", 
-    "cmd": "35", 
-    "cmb": "+18", 
-    "will": "+7", 
-    "sr": "20", 
-    "organization": "solitary", 
-    "creature_subtype": "clockwork"
+      ]
+    },
+    {
+      "body": "<p>Эти конструкции — вершина изобретательской мысли в области точных механизмов. Искусное сочетание механических приспособлений и магических каналов позволяет механическому магу направлять силу жезла в различные мистические силы. Они часто служат могущественным мистическим заклинателям или же беспрекословно подчиняются тем, кто хочет использовать заклинания без эгоизма и свободы мысли.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Механический маг представляет собой гуманоидную фигуру из мифрала и стали. Вместо головы у него большой хрустальный шар, наполненный клубящимся дымом. Его высота составляет 7 футов.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "102 (15d10+20)",
+  "weaknesses": "уязвимость к электричеству",
+  "wisdom": "14",
+  "creature_type": "Конструкция",
+  "special_qualities": "быстрая реакция, требует подзавода, трудно создать",
+  "dr": "5/адамантин",
+  "name": "Механический маг",
+  "base_attack": "+15",
+  "url": "pfsrd://Bestiary 4/Monsters/Clockwork Dragon/Clockwork Mage/Clockwork Mage",
+  "reflex": "+12",
+  "cmd": "35",
+  "cmb": "+18",
+  "will": "+7",
+  "sr": "20",
+  "organization": "одиночка",
+  "creature_subtype": "clockwork"
 }

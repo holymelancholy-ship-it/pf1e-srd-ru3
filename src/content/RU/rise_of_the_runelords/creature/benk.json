@@ -1,0 +1,86 @@
+{
+  "name": "Бенк",
+  "engName": "Benk",
+  "type": "creature",
+  "source": "Rise of the Runelords",
+  "url": "https://pathfinder.family/bestiary/beast/benk",
+  "cr": "0.5",
+  "xp": "200",
+  "alignment": "",
+  "size": "Средний",
+  "creature_type": "Нежить",
+  "creature_subtype": "",
+  "super_race": "<b>Народ:</b> Полуогр. Нейтральная злая средняя нежить.",
+  "init": "+0",
+  "senses": "ночное зрение 60 футов; Внимание +0",
+  "aura": "",
+  "ac": "12, касание 10, врасплох 12 (+2 естественная)",
+  "hp": "12 (2d8+3)",
+  "fortitude": "+0",
+  "reflex": "+0",
+  "will": "+3",
+  "defensive_abilities": "",
+  "dr": "5/режущее",
+  "immune": "особенности нежити",
+  "resist": "",
+  "sr": "",
+  "weaknesses": "",
+  "speed": "30 футов",
+  "melee": "крушащий удар +4 (1d6+4)",
+  "ranged": "",
+  "space": "",
+  "reach": "",
+  "special_attacks": "",
+  "spells": [],
+  "base_attack": "+1",
+  "cmb": "+4",
+  "cmd": "14",
+  "strength": "17",
+  "dexterity": "10",
+  "constitution": "",
+  "intelligence": "",
+  "wisdom": "10",
+  "charisma": "10",
+  "feats": "Живучесть<sup>Д</sup>",
+  "skills": "",
+  "racial_modifiers": "",
+  "languages": "",
+  "special_qualities": "шаткая походка",
+  "gear": "",
+  "combat_gear": "",
+  "other_gear": "",
+  "environment": "любая",
+  "organization": "любая",
+  "treasure": "нет",
+  "description": "",
+  "body": "",
+  "sections": [
+    {
+      "type": "section",
+      "name": "Особые способности",
+      "sections": [
+        {
+          "type": "ability",
+          "name": "Шаткая походка (Экс)",
+          "body": "у зомби нарушена координация движений, поэтому каждый раунд он совершает либо одно сопутствующее действие, либо одно основное действие. Он, однако, может совершить атаку с разбега, за один ход и перемещаясь на расстояние вплоть до значения своей скорости, и совершая атаку."
+        }
+      ]
+    }
+  ],
+  "api_extra": {
+    "isUnique": true,
+    "names": "Бенк",
+    "climate": {
+      "name": "Умеренный",
+      "alias": "temperate"
+    },
+    "terrain": {
+      "name": "Руины/катакомбы",
+      "alias": "ruinsDungeon"
+    },
+    "parent": {
+      "name": "Зомби",
+      "alias": "zombie"
+    }
+  }
+}

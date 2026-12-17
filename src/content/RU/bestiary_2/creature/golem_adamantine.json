@@ -1,84 +1,84 @@
 {
-    "dexterity": "9", 
-    "ac": "33, touch 7, flat-footed 33 (-1 Dex, +26 natural, -2 size)", 
-    "special_attacks": "destructive strike, trample (6d10+19, DC 38)", 
-    "intelligence": "-", 
-    "melee": "2 slams +41 (6d10+13/19-20)", 
-    "cr": "19", 
-    "xp": "204,800", 
-    "speed": "30 ft.", 
-    "alignment": "N", 
-    "size": "Huge", 
-    "strength": "36", 
-    "constitution": "-", 
-    "space": "15 ft.", 
-    "treasure": "none", 
-    "init": "-1", 
-    "environment": "any", 
-    "source": "Bestiary 2", 
-    "charisma": "1", 
-    "immune": "construct traits, magic", 
-    "fortitude": "+10", 
-    "type": "creature", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +0", 
-    "sections": [
+  "dexterity": "9",
+  "ac": "35, касание 9, врасплох 35 (-1 Лвк, +26 естественная)",
+  "special_attacks": "разрушительный удар, затаптывание (6d10+19, СЛ 38)",
+  "intelligence": "-",
+  "melee": "2 крушащих удара +41 (6d10+13/19-20)",
+  "cr": "19",
+  "xp": "204800",
+  "speed": "30 футов",
+  "alignment": "Н",
+  "size": "Огромный (высокий)",
+  "strength": "36",
+  "constitution": "-",
+  "space": "15 футов",
+  "treasure": "нет",
+  "init": "-1",
+  "environment": "любая",
+  "source": "Bestiary 2",
+  "charisma": "1",
+  "immune": "особенности конструкций, магия",
+  "fortitude": "+10",
+  "type": "creature",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +0",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Golem/Adamantine/Golem/Adamantine/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Golem/Adamantine/Golem/Adamantine/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "An adamantine golem's slam attacks threaten a critical hit on a 19 or 20. In addition, whenever an adamantine golem scores a critical hit, it deals 6d10+13 points of damage to the target's armor or shield in addition to the normal damage, as if it had also made a successful sunder combat maneuver.", 
-                    "name": "Destructive Strike", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Golem/Adamantine/Golem/Adamantine/Special Abilities/Destructive Strike", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An adamantine golem is nearly impossible to destroy. Even if reduced below 0 hit points, its fast healing continues to restore hit points, though the golem is helpless unless above 0 hit points. It can only be permanently destroyed if reduced to negative hit points and then decapitated using an adamantine vorpal weapon&mdash;alternatively, miracle or wish can be used to slay it while it is at negative hit points.", 
-                    "name": "Indestructible", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Golem/Adamantine/Golem/Adamantine/Special Abilities/Indestructible", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "An adamantine golem is immune to any spell or spell-like ability that allows spell resistance, except as noted below.<ul><li><i>Transmute metal to wood</i> slows an adamantine golem for 1d4 rounds, during which time its damage reduction is reduced to 15/adamantine (no save).</li></ul>", 
-                    "name": "Immunity to Magic", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Golem/Adamantine/Golem/Adamantine/Special Abilities/Immunity to Magic", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "адамантиновый голем невосприимчив к любым заклинаниям и псевдозаклинаниям, от которых защищает УкМ, кроме указанного ниже:",
+          "name": "Невосприимчивость к магии (Immunity to Magic) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Golem/Adamantine/Golem/Adamantine/Special Abilities/Destructive Strike",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Made using one of the hardest and most precious substances, the adamantine golem is a deadly work of art. It can crush the life from foes that dare to get in its way and is nearly impossible to permanently destroy. The vast amount of adamantine required to build even one of these destructive golems is so significant that most worlds do not have enough resources, forcing the creator to travel to the Plane of Earth or remote Outer Planes simply to gather the raw materials needed to build the golem's body.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "адамантинового голема практически невозможно разрушить. Даже если его ПЗ опустились ниже 0, его быстрое исцеление продолжает восстанавливать ПЗ, хотя голем беспомощен, если его ПЗ не выше 0. Его можно навсегда уничтожить только в том случае, если его ПЗ уменьшатся до отрицательных, а затем обезглавить с помощью адамантинового стрижающего оружия. В качестве альтернативы, чудо или желание можно использовать, чтобы убить его, пока у него отрицательные пункты здоровья.",
+          "name": "Неразрушимый (Indestructible) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Golem/Adamantine/Golem/Adamantine/Special Abilities/Indestructible",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "крушащие удары адамантинового голема получают диапазон критической угрозы на 19 или 20. Кроме того, каждый раз, когда адамантиновый голем совершает критическое попадание, он наносит 6d10+13 единиц урона броне или щиту цели в дополнение к обычному урону, как будто он также совершил успешный боевой маневр разрушения.",
+          "name": "Разрушительный удар (Destructive Strike) (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Golem/Adamantine/Golem/Adamantine/Special Abilities/Immunity to Magic",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "205 (30d10+40); fast healing 10", 
-    "reach": "15 ft.", 
-    "wisdom": "11", 
-    "defensive_abilities": "indestructible", 
-    "creature_type": "Construct", 
-    "dr": "15/epic", 
-    "name": "Golem, Adamantine", 
-    "base_attack": "+30", 
-    "url": "pfsrd://Bestiary 2/Monsters/Golem/Adamantine/Golem/Adamantine", 
-    "reflex": "+9", 
-    "cmd": "54", 
-    "cmb": "+45", 
-    "will": "+10", 
-    "organization": "solitary or gang (2-4)"
+      ]
+    },
+    {
+      "body": "<p>Адамантиновый голем, сделанный из одного из самых твёрдых и ценных материалов, представляет собой смертоносное произведение искусства. Он может сокрушить жизнь врагов, которые посмеют встать у него на пути, и его почти невозможно навсегда уничтожить. Огромное количество адамантина, необходимое для создания даже одного из этих разрушительных големов, настолько велико, что в большинстве миров не хватает ресурсов, что вынуждает создателя путешествовать на План Земли или отдалённые Внешние Планы просто для того, чтобы собрать сырьё, необходимое для создания тела голема.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "205 (30d10+40); быстрое исцеление 10",
+  "reach": "15 футов",
+  "wisdom": "11",
+  "defensive_abilities": "неразрушимый",
+  "creature_type": "Конструкция",
+  "dr": "15/эпическое",
+  "name": "Адамантиновый голем",
+  "base_attack": "+30",
+  "url": "pfsrd://Bestiary 2/Monsters/Golem/Adamantine/Golem/Adamantine",
+  "reflex": "+9",
+  "cmd": "54",
+  "cmb": "+45",
+  "will": "+10",
+  "organization": "одиночка или группа (2-4)"
 }

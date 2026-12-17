@@ -1,63 +1,63 @@
 {
-    "dexterity": "12", 
-    "ac": "13, touch 13, flat-footed 12 (+1 Dex, +2 size)", 
-    "intelligence": "2", 
-    "racial_modifiers": "+4 Stealth in grass", 
-    "melee": "tail slap +2 (1d3)", 
-    "cr": "1/4", 
-    "xp": "100", 
-    "speed": "30 ft.", 
-    "alignment": "N", 
-    "size": "Tiny", 
-    "strength": "11", 
-    "constitution": "12", 
-    "treasure": "none", 
-    "init": "+1", 
-    "environment": "temperate forests or plains", 
-    "source": "Bestiary 3", 
-    "charisma": "5", 
-    "fortitude": "+3", 
-    "type": "creature", 
-    "feats": "Lightning Reflexes", 
-    "senses": "low-light vision; Perception -1", 
-    "description": "This small-eyed rodent has a rounded body with numerous quills running all over its back.", 
-    "sections": [
+  "dexterity": "12",
+  "ac": "11, касание 11, врасплох 10 (+1 Лвк)",
+  "intelligence": "2",
+  "racial_modifiers": "+4 к Скрытности в траве",
+  "melee": "удар хвостом +2 (1d3)",
+  "cr": "1/4",
+  "xp": "100",
+  "speed": "30 футов",
+  "alignment": "Н",
+  "size": "Маленький",
+  "strength": "11",
+  "constitution": "12",
+  "treasure": "нет",
+  "init": "+1",
+  "environment": "леса или равнины с умеренным климатом",
+  "source": "Bestiary 3",
+  "charisma": "5",
+  "fortitude": "+3",
+  "type": "creature",
+  "feats": "Молниеносная реакция",
+  "senses": "сумеречное зрение; Внимание -1",
+  "description": "У этого мелкоглазого грызуна округлое тело с многочисленными иглами, проходящими по всей спине.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Porcupine/Porcupine/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Porcupine/Porcupine/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Any creature attacking a porcupine with natural weapons or an unarmed strike takes 1 point of piercing damage. A creature that grapples a porcupine takes 1d3 points of piercing damage each round it does so.", 
-                    "name": "Quills", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Porcupine/Porcupine/Special Abilities/Quills", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Porcupines are omnivorous mammals that often climb trees in search of food. The spines on their back provide camouflage as well as protection from natural predators&mdash;typically other small mammals. Though primarily nocturnal, porcupines do occasionally graze during the day, eating the twigs, roots, and stems of bushes, coniferous trees, and other flora. Porcupine quills normally lie flat against the creature's body, but stand stiffly on end when the porcupine feels threatened.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "Любое существо, атакующее дикобраза естественным оружием или безоружным ударом, получает 1 пункт колющего урона. Существо, взявшее дикобраза в захват, получает 1d3 пунктов колющего урона каждый раунд, когда оно это делает.",
+          "name": "Иглы (Quills) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Porcupine/Porcupine/Special Abilities/Quills",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "5 (1d8+1)", 
-    "wisdom": "9", 
-    "defensive_abilities": "quills", 
-    "creature_type": "Animal", 
-    "name": "Porcupine", 
-    "base_attack": "+0", 
-    "skills": "Climb +5, Stealth +9 (+13 in grass)", 
-    "reflex": "+5", 
-    "cmd": "9 (13 vs. trip)", 
-    "cmb": "-1", 
-    "will": "-1", 
-    "url": "pfsrd://Bestiary 3/Monsters/Porcupine/Porcupine", 
-    "organization": "solitary, pair, or prickle (3-6)"
+      ]
+    },
+    {
+      "body": "<p>Дикобразы - всеядные млекопитающие, часто лазающие по деревьям в поисках пищи. Иглы на их спине обеспечивают маскировку, а также защиту от естественных хищников - обычно других мелких млекопитающих. Хотя в основном дикобразы ведут ночной образ жизни, они иногда пасутся днем, поедая ветки, корни и стебли кустов, хвойных деревьев и другой флоры. Иглы дикобраза обычно прилегают к телу существа, но встают дыбом, когда дикобраз чувствует угрозу.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "5 (1d8+1)",
+  "wisdom": "9",
+  "defensive_abilities": "иглы",
+  "creature_type": "Животное",
+  "name": "Дикобраз",
+  "base_attack": "+0",
+  "skills": "Лазание +5, Скрытность +9 (+13 в траве)",
+  "reflex": "+5",
+  "cmd": "9 (13 против сбивания с ног)",
+  "cmb": "-1",
+  "will": "-1",
+  "url": "pfsrd://Bestiary 3/Monsters/Porcupine/Porcupine",
+  "organization": "одиночка, пара или группа (3-6)"
 }

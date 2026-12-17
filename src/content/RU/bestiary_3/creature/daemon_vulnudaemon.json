@@ -1,88 +1,88 @@
 {
-    "dexterity": "17", 
-    "ac": "17, touch 14, flat-footed 14 (+3 Dex, +3 natural, +1 size)", 
-    "special_attacks": "bleed (1d4), sneak attack +1d6", 
-    "intelligence": "12", 
-    "resist": "cold 10, electricity 10, fire 10", 
-    "melee": "short sword +10/+5 (1d4+2/19-20 plus bleed), bite +5 (1d3+1)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "30 ft.", 
-    "alignment": "NE", 
-    "size": "Small", 
-    "languages": "Abyssal, Draconic, Infernal; telepathy 100 ft.", 
-    "strength": "14", 
-    "constitution": "13", 
-    "immune": "acid, death effects, disease, poison", 
-    "treasure": "standard", 
-    "init": "+3", 
-    "environment": "any (Abaddon)", 
-    "source": "Bestiary 3", 
-    "charisma": "16", 
-    "fortitude": "+6", 
-    "spells": [
+  "dexterity": "17",
+  "ac": "16, касание 13, врасплох 13 (+3 Лвк, +3 естественная)",
+  "special_attacks": "кровотечение (1d4), атака исподтишка +1d6",
+  "intelligence": "12",
+  "resist": "холод 10, электричество 10, огонь 10",
+  "melee": "короткий меч +10/+5 (1d4+2/19-20 и кровотечение), укус +5 (1d3+1)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "30 футов",
+  "alignment": "НЗ",
+  "size": "Небольшой",
+  "languages": "демонический, драконий, дьявольский; телепатия 100 футов",
+  "strength": "14",
+  "constitution": "13",
+  "immune": "кислота, эффекты смерти, болезни, яд",
+  "treasure": "обычные",
+  "init": "+3",
+  "environment": "любая (Абаддон)",
+  "source": "Bestiary 3",
+  "charisma": "16",
+  "fortitude": "+6",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 7; концентрация 10):</b></p>\n<ul>\n    <li>Постоянные - определение мировоззрения (добро), обнаружение магии.</li>\n    <li>3/день - расплывчатость, погребальный звон (СЛ 15), невидимость, малый образ (СЛ 15).</li>\n    <li>1/день - нанесение критических ранений (СЛ 17), призыв (круг 2, 1d4 какодаймона 40%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Усиленная способность (аура погибели), Боевая магия, Фехтование",
+  "senses": "ночное зрение 60 футов, определение мировоззрения (добро), обнаружение магии; Внимание +10",
+  "description": "Окровавленный, полный зубов рот, который выглядит почти как ужасная рана, открывается на шее этого бледного, похожего на ребёнка ужаса.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Daemon/Vulnudaemon/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 7th; concentration +10)<p class=\"stat-block-2\">Constant-<i>detect good</i>, <i>detect magic</i></p><p class=\"stat-block-2\">3/day-<i>blur</i>, <i>death knell</i> (DC 15), <i>invisibility, minor image </i>(DC 15)</p><p class=\"stat-block-2\">1/day-<i>inflict critical wounds </i>(DC 17), summon (level 2, 1d4 cacodaemons 40%)</p>"
+          "body": "в качестве свободного действия вульнудаймон может излучать ауру ужаса и безнадёжности. Любое существо в пределах 30 футов от вульнудаймона должно пройти испытание Воли со СЛ 18 и при провале оно станет потрясённым, пока остаётся в ауре.",
+          "name": "Аура погибели (Aura of Doom) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Daemon/Vulnudaemon/Special Abilities/Aura of Doom",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Ability Focus (aura of doom), Combat Casting, Weapon Finesse", 
-    "senses": "darkvision 60 ft., detect good, detect magic; Perception +10", 
-    "description": "A bloody, tooth-filled mouth that looks almost like a horrific gash gasps in the neck of this pale, childlike horror.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Daemon/Vulnudaemon/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a free action, a vulnudaemon can radiate an aura of dread and hopelessness. Any creature within 30 feet of the vulnudaemon must succeed at a DC 18 Will save or become shaken for as long as it remains in the aura.", 
-                    "name": "Aura of Doom", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Daemon/Vulnudaemon/Special Abilities/Aura of Doom", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>These deceptive daemons personify death resulting from murder accented with betrayal. Most often formed from the souls of evil creatures killed by family or friends, vulnudaemons spread their insanity throughout the worlds by deceiving and killing all creatures they meet.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Vulnudaemons stalk their prey, infecting them with a sense of impending doom and watching their reactions, learning their responses before attacking and savoring their death. These daemons serve as excellent assassins, hiding in the shadows before debilitating their enemies, or striking from the protection of invisibility in order to deliver the killing blow. When facing stronger enemies, vulnudaemons seek to wear them down through a series of attacks, nicking at them and darting off, then repeating the process until their opponents bleed out.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Vulnudaemons often find themselves called to the Material Plane by cultists of deities associated with murder and assassination. These cultists often see vulnudaemons as sacred creatures favored by their deity, and rather than simply use the daemons as assassins, cultists often grant them a shocking degree of freedom to wander the region as they will, picking victims to fit their own agendas and murdering whomever they wish. Cultists who conjure vulnudaemons into the world usually take care to show the daemons a secret hand sign or other code that members of the cult can show them, lest the monsters decide to target one of the believers for an attack. Whether or not an accidentally targeted cultist has the time to flash her safety sign to the daemon should the creature attack her at a later date is, of course, another matter.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Vulnudaemons stand 3 feet tall and weigh 25 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "39 (6d10+6)", 
-    "wisdom": "13", 
-    "creature_type": "Outsider", 
-    "dr": "5/good or silver", 
-    "name": "Daemon, Vulnudaemon", 
-    "base_attack": "+6", 
-    "skills": "Bluff +12, Diplomacy +10, Fly +11, Knowledge (arcana) +7, Knowledge (planes) +8, Perception +10, Sense Motive +10, Spellcraft +8, Stealth +16", 
-    "reflex": "+5", 
-    "cmd": "20", 
-    "cmb": "+7", 
-    "will": "+6", 
-    "url": "pfsrd://Bestiary 3/Monsters/Daemon/Vulnudaemon", 
-    "aura": "aura of doom (30 ft., DC 18)", 
-    "organization": "solitary, pair, or murder (3-12)", 
-    "creature_subtype": "daemon, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Эти даймоны-обманщики олицетворяют собой смерть в результате убийства с акцентом на предательство. Чаще всего сформированные из душ злых существ, убитых семьёй или друзьями, вульнудаймоны распространяют своё безумие по мирам, обманывая и убивая всех встречных существ.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Вулнудаймоны преследуют добычу, заражая её чувством неминуемой погибели и наблюдая за реакцией, изучая ответные действия, прежде чем атаковать, смакуя её смерть. Эти даймоны служат отличными убийцами, прячась в тенях, прежде чем истощить врагов, или нанося удар из-под защиты невидимости, чтобы добить цель одним смертельным ударом. Столкнувшись с более сильными врагами, вульнудаймоны стремятся измотать их с помощью серии атак, нанося им удары и убегая, а затем повторяя процесс, пока противник не истечёт кровью.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Вульнудаймоны часто вызываются на Материальный План культистами божеств, связанных с различными видами убийств. Эти культисты часто рассматривают вулнудаймонов как священных существ, благосклонных к их божеству, и вместо того, чтобы просто использовать даймонов в качестве убийц, культисты часто предоставляют им шокирующую степень свободы бродить по региону, как тем заблагорассудится, выбирая жертв в соответствии со своими планами и убивая кого пожелают. Культисты, вызывающие вульнудаймонов в мир, обычно заботятся о том, чтобы продемонстрировать даймонам секретный знак рукой или другой код, который могут показать им члены культа, чтобы чудовища не решили напасть на одного из верующих. Конечно, другой вопрос, успеет ли случайно выбранный культист показать даймону знак для безопасности, если существо нападёт на него.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Вулнудаймоны ростом 3 фута и весят 25 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "39 (6d10+6)",
+  "wisdom": "13",
+  "creature_type": "Потустороннее существо",
+  "dr": "5/добро или серебро",
+  "name": "Вулнудаймон",
+  "base_attack": "+6",
+  "skills": "Блеф +12, Дипломатия +10, Полет +11, Знание (магия) +7, Знание (планы) +8, Внимание +10, Проницательность +10, Колдовство +8, Скрытность +16",
+  "reflex": "+5",
+  "cmd": "20",
+  "cmb": "+7",
+  "will": "+6",
+  "url": "pfsrd://Bestiary 3/Monsters/Daemon/Vulnudaemon",
+  "aura": "аура погибели (30 футов, СЛ 18)",
+  "organization": "одиночка, пара или убийство (3-12)",
+  "creature_subtype": "даймон, злой, экстрапланарный"
 }

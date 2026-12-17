@@ -1,98 +1,98 @@
 {
-    "dexterity": "19", 
-    "ac": "18, touch 17, flat-footed 13 (+4 Dex, +1 dodge, +1 natural, +2 size)", 
-    "special_attacks": "sneak attack +1d6, tinker", 
-    "intelligence": "14", 
-    "racial_modifiers": "+4 Craft (traps), +4 Disable Device", 
-    "melee": "short sword +6 (1d3-4/19-20), bite +1 (1d2-4)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "40 ft.", 
-    "alignment": "CE", 
-    "size": "Tiny", 
-    "languages": "Undercommon", 
-    "strength": "3", 
-    "constitution": "11", 
-    "space": "2-1/2 ft.", 
-    "treasure": "standard (short sword, other treasure)", 
-    "init": "+4", 
-    "environment": "any underground or urban", 
-    "source": "Bestiary 2", 
-    "charisma": "15", 
-    "fortitude": "+0", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "16, касание 15, врасплох 11 (+4 Лвк, +1 естественная, +1 уклонение)",
+  "special_attacks": "атака исподтишка +1d6, возня",
+  "intelligence": "14",
+  "racial_modifiers": "+4 к Ремеслу (ловушки), +4 к Механике",
+  "melee": "короткий меч +6 (1d3-4/19-20), укус +1 (1d2-4)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "40 футов",
+  "alignment": "ХЗ",
+  "size": "Маленький",
+  "languages": "подземный",
+  "strength": "3",
+  "constitution": "11",
+  "space": "2,5 фута",
+  "treasure": "обычные (короткий меч, другие сокровища)",
+  "init": "+4",
+  "environment": "любые подземелья или города",
+  "source": "Bestiary 2",
+  "charisma": "15",
+  "fortitude": "+0",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 1; Концентрация +3):</b></p>\n<ul>\n   <li>Неограниченно - мелкие фокусы.</li>\n   <li>1/час - дверь в пространстве (на себя и плюс не больше 5 фунтов).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Уворот, Живучесть<sup>Д</sup>, Фехтование<sup>Д</sup>",
+  "senses": "ночное зрение 120 футов, сумеречное зрение; Внимание +6",
+  "description": "Хохочащая, как маньяк, эта маленькая ушастая тварь на подобии летучей мыши показывает рот, полный иглоподобных зубов, и светящиеся оранжевые глаза.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Gremlin/Jinkin/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 1st; concentration +3)<p class=\"stat-block-2\">At will-<i>prestidigitation</i></p><p class=\"stat-block-2\">1/hour-<i>dimension door</i> (self plus 5 lbs. only)</p>"
+          "body": "Группа из шести джинкинов, работающих вместе в течение часа, может создать эффект, идентичный проклятию на любое живое существо. У этого эффекта УЗ 6 и радиус действия 60 футов, а целевое существо должно быть либо согласным, либо беспомощным (но все же получает испытние для сопротивления). Испытание - СЛ 14 + модификатор Харизмы джинкина с наивысшим показателем Харизмы (СЛ 16 для большинства групп джинкинов). В качестве альтернативы, группа джинкинов может попытаться наделить магический предмет проклятием. Природа этого проклятия определяется случайным образом; половина этих проклятий делает магический предмет ненадежным (каждый раз, когда предмет используется, есть 20% шанс, что он не работает), в то время как другая половина дает предмету случайное требование. Джинкин может принимать участие в возне только один раз в день, и может возиться только с существом или предметом, которые еще не прокляты. Как только проклятие наложено, оно действует всегда, пока не будет снято с помощью такого эффекта, как снятие проклятия. Вся возьня джинкинов действует как проклятие, создаваемое заклинателем 6-го уровня.",
+          "name": "Возня (Пс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Gremlin/Jinkin/Special Abilities/Tinker",
+          "ability_types": {
+            "ability_type": "Пс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, ToughnessB, Weapon FinesseB", 
-    "senses": "darkvision 120 ft., low-light vision; Perception +6", 
-    "description": "Grimacing like a maniac, this lean little bat-eared horror displays a mouth full of needle-like teeth and glowing, orange eyes.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Gremlin/Jinkin/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A group of six jinkins working together over the course of an hour can create an effect identical to bestow curse on any living creature. This effect functions at CL 6th and has a range of 60 feet, and the target creature must be either willing or helpless (but still gets a saving throw to resist). The save is DC 14 + the Charisma modifier of the jinkin with the highest Charisma score (DC 16 for most groups of jinkins). Alternatively, the group of jinkins can attempt to infuse a magic item with a curse. The nature of this curse is determined randomly; half of these curses make the magic item unreliable (each time the item is used, there is a 20% chance it does not function), while the other half give the item a random requirement. A jinkin can take part in a tinkering only once per day, and may only tinker with a creature or object that isn't already cursed. Once a tinkering curse is in place, it is permanent until removed via an effect like remove curse. All jinkin tinkerings function as a curse created by a 6th-level caster.", 
-                    "name": "Tinker", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Gremlin/Jinkin/Special Abilities/Tinker", 
-                    "ability_types": {
-                        "ability_type": "Spell-Like"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Sneaky and sadistic, jinkins are hideous gremlins that inhabit the dark places underground. Well acclimated to the shadows, they hide in cramped quarters and attack larger creatures when they're strategically positioned. Jinkins commonly work with or near larger or more powerful creatures; these larger creatures provide cover for the jinkins' trickery. They use <i>dimension door</i> to exit any battle that goes badly, taking any stolen goods with them.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Jinkins delight in leading larger creatures into dangerous caves or pits, usually by lunging out of the shadows to make a single sneak attack against a creature and then running away, taking care while &ldquo;fleeing&rdquo; to remain visible to their target so that they can lure the victim into a trap.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Jinkins also hold dangerous grudges, and one might follow a creature that supposedly slighted it for weeks, looking for an opportunity to take revenge. This revenge can take many forms, from leading horses astray to contaminating food supplies to directing larger monsters toward the begrudged creature.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>One of the most direct and unwelcome revenges of the jinkins is the destruction or cursing of magical items. Many times they'll observe camped enemies from a distance and either steal an item to tinker with it or just use their tinkering magic at a distance to annoy the item's owner. Once a jinkin has worked its sabotage on a stolen item, the jinkin either grows bored with the item or may attempt to return it to its owner. Jinkin lairs are often cluttered with stolen items that bear curses the jinkins themselves have forgotten all about.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Dwarves in particular hate jinkins, with numerous tales in their folklore telling of tragedy at the hands of the gremlins. The loathing is largely mutual.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The average jinkin stands almost 2 feet tall and weighs about 13 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "6 (1d6+3)", 
-    "reach": "0 ft.", 
-    "wisdom": "14", 
-    "creature_type": "Fey", 
-    "dr": "5/cold iron", 
-    "name": "Gremlin, Jinkin", 
-    "base_attack": "+0", 
-    "skills": "Bluff +6, Craft (traps) +10, Disable Device +9, Escape Artist +8, Perception +6, Sleight of Hand +8, Stealth +16, Use Magic Device +6", 
-    "reflex": "+6", 
-    "cmd": "9", 
-    "cmb": "+2", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 2/Monsters/Gremlin/Jinkin", 
-    "sr": "12", 
-    "organization": "solitary, pair, mob (3-12), or infestation (13-20 with 1-3 sorcerers of 1st-3rd level, 1 rogue leader of 2nd-4th level, 2-8 trained stirges, 2-5 trained darkmantles, and 1-2 trained dire bats)"
+      ]
+    },
+    {
+      "body": "<p>Подлые садистсты, джинкины - отвратительные гремлины, которые населяют темные места под землей. Хорошо приспособившись к теням, они прячутся в тесных помещениях и атакуют более крупных существ, когда они находятся в стратегически выгодном положении. Джинкины обычно работают рядом с более крупными или более сильными существами; эти большие существа обеспечивают прикрытие для джинков. Они используют дверь в пространстве, чтобы выйти из любой битвы, которая идет плохо, забирая с собой любые украденные вещи.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Джинкины наслаждаются тем, что заводят крупных существ в опасные пещеры или ямы, обычно выпрыгивая из тени, чтобы совершить единственную атаку исподтишка против существа, а затем убегают, стараясь оставаться видимыми для своей цели, чтобы они могли заманить жертву в ловушку.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Джинкинов также может обидеть то что существо не следует за ним, и они могут следить за таким обидчиком в течение нескольких недель, в поисках возможности отомстить. Эта месть может принимать разные формы: от спутывания ног лошадей до заражения запасов продовольствия и направления больших монстров к существу.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Однако самой нежелательной местью джинкинов является уничтожение или проклятие магических предметов. Часто они наблюдают за находящимися в лагере врагами на расстоянии и либо крадут предмет, чтобы повозиться с ним, либо просто используют свою магию на расстоянии, чтобы раздражать владельца предмета. После того, как джинкин поиграл с украденным предметом, он либо устает от предмета, либо может попытаться вернуть его своему владельцу но уже проклятым. Логова джинкинов часто завалены украденными предметами, которые несут проклятия, о которых забыли сами джинкины.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>В частности, дварфы ненавидят джинкинов, в их фольклоре есть многочисленные рассказы о трагедии от рук гремлинов. Отвращение во многом взаимно.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Средний джинкин почти 2 фута ростом и весит около 13 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "6 (1d6+3)",
+  "reach": "0 футов",
+  "wisdom": "14",
+  "creature_type": "Фея",
+  "dr": "5/холодное железо",
+  "name": "Джинкин",
+  "base_attack": "+0",
+  "skills": "Блеф +6, Ремесло (ловушки) +10, Механика +9, Изворотливость +8, Внимание +6, Ловкость Рук +8, Скрытность +16, Использование Магический Устройств +6",
+  "reflex": "+6",
+  "cmd": "9",
+  "cmb": "+2",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 2/Monsters/Gremlin/Jinkin",
+  "sr": "12",
+  "organization": "одиночка, пара, несколько (3-12) или группа (13-20 с 1-3 чародеями 1-3 уровнй, 1 лидером плутом 2-4 уровня, 2-8 боевых кровососов, 2-5 боевых сумрачников и 1-2 боевых свирепых летучих мышей)"
 }

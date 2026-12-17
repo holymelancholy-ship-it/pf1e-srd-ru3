@@ -1,101 +1,101 @@
 {
-    "dexterity": "16", 
-    "ac": "15, touch 15, flat-footed 12 (+2 deflection, +3 Dex)", 
-    "special_attacks": "create spawn, energy drain (2 levels, DC 16)", 
-    "intelligence": "14", 
-    "melee": "incorporeal touch +10 (1d8 plus energy drain)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "fly 80 ft. (perfect)", 
-    "alignment": "LE", 
-    "size": "Medium", 
-    "languages": "Common", 
-    "strength": "-", 
-    "constitution": "-", 
-    "init": "+7", 
-    "environment": "any", 
-    "source": "Bestiary", 
-    "charisma": "15", 
-    "fortitude": "+4", 
-    "type": "creature", 
-    "feats": "Blind-Fight, Improved Initiative, Skill Focus (Perception), Weapon Focus (touch)", 
-    "senses": "darkvision 60 ft.; Perception +17", 
-    "description": "This translucent, ghostly figure fades into view from the damp mist, its face distorted by wrath into a hideous mask.", 
-    "sections": [
+  "dexterity": "16",
+  "ac": "15, касание 15, врасплох 12 (+3 Лвк, +2 отклонение)",
+  "special_attacks": "вытягивание жизни (2 уровня, СЛ 16), создание отродья",
+  "intelligence": "14",
+  "melee": "бесплотное касание +10 (1d8 и вытягивание жизни)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "полёт 80 футов (безупречная маневренность)",
+  "alignment": "ПЗ",
+  "size": "Средний",
+  "languages": "всеобщий",
+  "strength": "-",
+  "constitution": "-",
+  "init": "+7",
+  "environment": "любая",
+  "source": "Bestiary",
+  "charisma": "15",
+  "fortitude": "+4",
+  "type": "creature",
+  "feats": "Бой вслепую, Уверенное владение оружием (касание), Улучшенная инициатива, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов; Внимание +17",
+  "description": "Густой туман принимает очертания полупрозрачной фигуры, чьё искажённое гневом лицо напоминает страшную маску.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Spectre/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Spectre/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Any humanoids slain by a spectre become spectres themselves in 1d4 rounds. Spawn so created are less powerful than typical spectres, and suffer a &ndash;2 penalty on all d20 rolls and checks, receive &ndash;2 hp per HD, and only drain one level on a touch. Spawn are under the command of the spectre that created them and remain enslaved until its death, at which point they lose their spawn penalties and become full-fledged and free-willed spectres. They do not possess any of the abilities they had in life.", 
-                    "name": "Create Spawn", 
-                    "url": "pfsrd://Bestiary/Monsters/Spectre/Special Abilities/Create Spawn", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A raise dead or similar spell cast on a spectre destroys it (Will negates). Using the spell in this way does not require a material component.", 
-                    "name": "Resurrection Vulnerability", 
-                    "url": "pfsrd://Bestiary/Monsters/Spectre/Special Abilities/Resurrection Vulnerability", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Spectres are powerless in natural sunlight (not merely a daylight spell) and flee from it. A spectre caught in sunlight cannot attack and is staggered.", 
-                    "name": "Sunlight Powerlessness", 
-                    "url": "pfsrd://Bestiary/Monsters/Spectre/Special Abilities/Sunlight Powerlessness", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Animals, whether wild or domesticated, can sense the unnatural presence of a spectre at a distance of 30 feet. They do not willingly approach nearer than that and panic if forced to do so unless a master succeeds at a DC 25 Handle Animal, Ride, or wild empathy check. A panicked animal remains so as long as it is within 30 feet of the spectre.", 
-                    "name": "Unnatural Aura", 
-                    "url": "pfsrd://Bestiary/Monsters/Spectre/Special Abilities/Unnatural Aura", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "дикие и домашние животные ощущают присутствие призрака на расстоянии до 30 футов и по собственной воле не будут подходить ближе. Чтобы заставить животное подойти ближе, хозяин должен успешно пройти проверку Верховой езды, Дрессировки или понимания животных со СЛ 25, в противном случае животное паникует, пока не удалится от призрака на 30 футов.",
+          "name": "Противоестественная аура (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Spectre/Special Abilities/Create Spawn",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Spectres are evil undead that hate sunlight and living things. Most are the remnants of murdered or evil humans, their anger preventing them from entering the afterlife. Like ghosts, spectres haunt the places of their deaths, and seek to draw others into the lonely abyss of undeath.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
+          "body": "призрак совершенно беспомощен при естественном солнечном свете (заклинание дневной свет не подходит) и пытается скрыться от него. Солнечный свет ошеломляет призрака и лишает его возможности атаковать.",
+          "name": "Светобоязнь (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Spectre/Special Abilities/Resurrection Vulnerability",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>A spectre looks much as it did in life and can be easily recognized by those who knew the individual or have seen the individual's face in paintings or drawings. Spectres retain a strong sense of identity, and even ancient, insane spectres generally remain coherent. Evil historians and necromancers often try to ally with spectres for the knowledge they held in life and retain in undeath.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "гуманоидные существа, убитые призраком, через 1d4 раунда сами становятся призраками. Созданные отродья слабее обычных призраков: они получают штраф -2 ко всем проверкам и броскам d20, -2 ПЗ за каждую КЗ и вытягивают бесплотным касанием только один уровень. Отродья находятся под полным контролем создавшего их призрака до момента его смерти, после чего теряют все штрафы, становясь полноценными призраками и обретая свободу воли. Отродья не сохраняют способностей, которыми владели при жизни.",
+          "name": "Создание отродья (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Spectre/Special Abilities/Sunlight Powerlessness",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "возвращение к жизни или аналогичное заклинание способно уничтожить призрака (успешное испытание Воли отменяет эффект). Заклинание, применяемое таким образом, не требует реагентов. Призраки - злая нежить, ненавидящая солнечный свет и всё живое. Большинство возникает из останков убитых или злых людей, чей гнев препятствует переходу в загробный мир. Подобно привидениям, призраки обитают в местах своей смерти, стремясь обречь других на такое же одинокое существование в виде нежити.",
+          "name": "Уязвимость к воскрешению (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Spectre/Special Abilities/Unnatural Aura",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "52 (8d8+16)", 
-    "weaknesses": "resurrection vulnerability, sunlight powerlessness", 
-    "wisdom": "16", 
-    "defensive_abilities": "incorporeal, channel resistance +2", 
-    "creature_type": "Undead", 
-    "name": "Spectre", 
-    "base_attack": "+6", 
-    "skills": "Fly +11, Intimidate +13, Knowledge (history) +10, Knowledge (religion) +13, Perception +17, Stealth +14, Survival +11", 
-    "reflex": "+5", 
-    "cmd": "21", 
-    "cmb": "+6", 
-    "will": "+9", 
-    "url": "pfsrd://Bestiary/Monsters/Spectre", 
-    "aura": "unnatural aura (30 ft.)", 
-    "organization": "solitary, pair, gang (3-6), or swarm (7-12)", 
-    "creature_subtype": "incorporeal"
+      ]
+    },
+    {
+      "body": "<p>Призрак сохраняет прижизненный облик и может быть без труда узнан всяким, кто его знал или видел его лицо на рисунках или картинах. Призраки твёрдо осознают себя как личность и, даже обезумев, по прошествии многих лет сохраняют сознание. Злые летописцы и некроманты зачастую пытаются сотрудничать с призраками, стремясь получить знания, которыми те владели при жизни и сохранили после смерти.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>A spectre looks much as it did in life and can be easily recognized by those who knew the individual or have seen the individual's face in paintings or drawings. Spectres retain a strong sense of identity, and even ancient, insane spectres generally remain coherent. Evil historians and necromancers often try to ally with spectres for the knowledge they held in life and retain in undeath.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "52 (8d8+16)",
+  "weaknesses": "светобоязнь, уязвимость к воскрешению",
+  "wisdom": "16",
+  "defensive_abilities": "бестелесность, сопротивление проводимой энергии +2",
+  "creature_type": "Нежить",
+  "name": "Призрак",
+  "base_attack": "+6",
+  "skills": "Внимание +17, Выживание +11, Запугивание +13, Знание (история) +10, Знание (религия) +13, Полёт +11, Скрытность +14",
+  "reflex": "+5",
+  "cmd": "21",
+  "cmb": "+9",
+  "will": "+9",
+  "url": "pfsrd://Bestiary/Monsters/Spectre",
+  "aura": "противоестественная аура (30 футов)",
+  "organization": "одиночка, пара, несколько (3-6) или стая (7-12)",
+  "creature_subtype": "бесплотный"
 }

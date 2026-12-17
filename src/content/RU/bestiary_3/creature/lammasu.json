@@ -1,80 +1,80 @@
 {
-    "dexterity": "12", 
-    "ac": "21, touch 10, flat-footed 20 (+1 Dex, +11 natural, -1 size)", 
-    "special_attacks": "pounce, rake (2 claws +14; 1d8+6)", 
-    "intelligence": "16", 
-    "melee": "2 claws +14 (1d8+6), 2 wings +9 (1d6+3)", 
-    "cr": "8", 
-    "xp": "4,800", 
-    "speed": "30 ft., fly 60 ft. (average)", 
-    "alignment": "LG", 
-    "size": "Large", 
-    "languages": "Celestial, Common", 
-    "strength": "23", 
-    "constitution": "21", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+5", 
-    "environment": "temperate deserts", 
-    "source": "Bestiary 3", 
-    "charisma": "14", 
-    "fortitude": "+11", 
-    "spells": [
+  "dexterity": "12",
+  "ac": "22, касание 11, врасплох 21 (+1 Лвк, +11 естественная)",
+  "special_attacks": "наскок, полосование (2 удара когтями +14; 1d8+6)",
+  "intelligence": "16",
+  "melee": "2 удара когтями +14 (1d8+6), 2 крыла +9 (1d6+3)",
+  "cr": "8",
+  "xp": "4800",
+  "speed": "30 футов, полёт 60 футов (средняя манёвренность)",
+  "alignment": "ПД",
+  "size": "Крупный (длинный)",
+  "languages": "небесный, всеобщий",
+  "strength": "23",
+  "constitution": "21",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+5",
+  "environment": "пустыни с умеренным климатом",
+  "source": "Bestiary 3",
+  "charisma": "14",
+  "fortitude": "+11",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 9; концентрация +11):</b></p>\n<ul>\n    <li>3/день - высшая невидимость.</li>\n    <li>1/день - дверь в пространстве.</li>\n</ul>"
+    },
+    {
+      "spells known": "<p class=\"indent\"><b>Известные заклинания (УЗ 7; концентрация +9):</b></p>\n<ul>\n    <li>3 (4/день) - исцеление тяжелых ранений, searing свет.</li>\n    <li>2 (7/день) - исцеление серьезных ранений, восстановление, низшее, устойчивость к стихии.</li>\n    <li>1 (7/день) - благословение, приказ (СЛ 13), исцеление легких ранений, определение мировоззрения (зло), милость божества.</li>\n    <li>0 (неограниченно) - обнаружение магии, обнаружение ядов, божественное наставление, починка, очищение еды и питья, сопротивляемость, первая помощь.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бой вслепую, Заклинания без реагентов<sup>Д</sup>, Улучшенная инициатива, Стальная воля, Молниеносная реакция, Сокрушительный удар",
+  "senses": "ночное зрение 60 футов, сумеречное зрение; Внимание +15",
+  "description": "У этого величественного существа тело льва, крылья орла и лицо мудрого человеческого мужчины.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Lammasu/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 9th; concentration +11)<p class=\"stat-block-2\">3/day-<i>greater invisibility</i></p><p class=\"stat-block-2\">1/day-<i>dimension door</i></p>"
-        }, 
-        {
-            "spells known": "(CL 7th; concentration +9)<p class=\"stat-block-2\">3rd (4/day)-<i>cure serious wounds</i>, <i>searing light</i></p><p class=\"stat-block-2\">2nd (7/day)-<i>cure moderate wounds, lesser restoration</i>, <i>resist energy</i></p><p class=\"stat-block-2\">1st (7/day)-<i>bless</i>, <i>command</i> (DC 13), <i>cure light wounds</i>, <i>detect evil</i>, <i>divine favor</i></p><p class=\"stat-block-2\">0 (at will)-<i>detect magic</i>, <i>detect poison</i>, <i>guidance</i>, <i>mending</i>, <i>purify food and drink</i>, <i>resistance</i>, <i>stabilize</i></p>"
+          "body": "A lammasu casts spells as a 7th-level oracle, but does not gain any other class abilities possessed by an oracle. It ignores all divine focus material components for spells it casts.",
+          "source": "Bestiary 3",
+          "type": "section",
+          "name": "Spells"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Blind-Fight, Eschew MaterialsB, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack", 
-    "senses": "darkvision 60 ft., low-light vision; Perception +15", 
-    "description": "This majestic creature has the body of a lion, the wings of an eagle, and the face of a wise human man.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Lammasu/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A lammasu casts spells as a 7th-level oracle, but does not gain any other class abilities possessed by an oracle. It ignores all divine focus material components for spells it casts.", 
-                    "source": "Bestiary 3", 
-                    "type": "section", 
-                    "name": "Spells"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Lammasus are protectors of the weak and ever-vigilant champions against evil. These noble creatures dwell in crumbling desert ruins or other remote areas, where they tirelessly fight against the forces of darkness, hoping to defend those they consider lesser races from the evils that often lurk in such places.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although most of these winged sentinels prove wise and knowledgeable about those who would seek to do evil in their lands, many races find lammasus arrogant, dismissive, and patronizing, taking umbrage at their superior attitudes and affectations. Such reactions confuse and sometimes insult these highly honorable creatures, who seek only to do good and aid those weaker than themselves. Lammasus who witness members of other races actively combating evil typically prove more sensitive and address such allies as equals. Should good-aligned creatures prove their skill and overcome any differences of attitude they might have with one of these majestic beings, they find a true and noble ally and an invaluable resource for those hoping to defeat evil.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Lammasus are quite parental toward those who join their cause, bringing a lifetime of experience to any struggle. This often makes them stern, but those who know lammasus find them to be extremely caring about those they protect. A lammasu eagerly lays down its own life to protect those in peril if such a sacrifice might win the day. Most lammasus are 8 feet in length and weigh approximately 900 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "94 (9d10+45)", 
-    "reach": "5 ft.", 
-    "wisdom": "17", 
-    "creature_type": "Magical Beast", 
-    "name": "Lammasu", 
-    "base_attack": "+9", 
-    "skills": "Diplomacy +11, Fly +11, Knowledge (arcana) +12, Perception +15, Sense Motive +12", 
-    "reflex": "+9", 
-    "cmd": "27 (31 vs. trip)", 
-    "cmb": "+16", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 3/Monsters/Lammasu", 
-    "aura": "magic circle against evil (20 ft.)", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Ламмасу - защитники слабых и недремлющие борцы со злом. Эти благородные существа обитают в полуразрушенных руинах в пустынях или других отдалённых рвечногох, где неустанно сражаются с силами тьмы, надеясь защитить тех, кого они считают низшими народами, от зла, которое часто таится в таких местах.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя большинство этих крылатых стражей оказываются мудрыми и осведомлёнными о тех, кто стремится творить зло на их землях, многие народы находят ламмасу высокомерными, пренебрежительными и покровительственными, обижаясь на их превосходство и притворство. Такая реакция сбивает с толку, а иногда и оскорбляет этих благородных существ, стремящихся творить только добро и помогать тем, кто слабее их самих. Ламмасу, наблюдающие, как представители других народов активно борются со злом, обычно оказываются более чувствительными и относятся к таким союзникам как к равным. Если существа доброго мировоззрения докажут своё мастерство и преодолеют любые разногласия, которые могут возникнуть у них с одним из этих величественных существ, они найдут истинного и благородного союзника и бесценный ресурс для тех, кто надеется победить зло.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Ламмасу по-отечески относятся к тем, кто присоединяется к их делу, привнося жизненный опыт в любую борьбу. Это часто делает их суровыми, но те, кто знает ламмасу, обнаруживают, что они чрезвычайно заботятся о тех, кого защищают. Ламмасу охотно отдаст жизнь, чтобы защитить тех, кто находится в опасности, если такая жертва поможет победить. Большинство ламмасу достигают в длину 8 футов и весят около 900 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "94 (9d10+45)",
+  "reach": "5 футов",
+  "wisdom": "17",
+  "creature_type": "Волшебный зверь",
+  "name": "Ламмасу",
+  "base_attack": "+9",
+  "skills": "Дипломатия +11, Полет +11, Знание (магия) +12, Внимание +15, Проницательность +12",
+  "reflex": "+9",
+  "cmd": "27 (31 против сбивания с ног)",
+  "cmb": "+16",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 3/Monsters/Lammasu",
+  "aura": "магический круг против зла (20 футов)",
+  "organization": "одиночка"
 }

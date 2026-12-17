@@ -1,55 +1,55 @@
 {
-    "dexterity": "10", 
-    "ac": "38, touch 8, flat-footed 38 (+30 natural, -2 size)", 
-    "special_attacks": "breath weapon (100-ft. line, DC 28, 20d4 fire), crush, desert wind, sandstorm, sleep breath", 
-    "intelligence": "20", 
-    "melee": "bite +31 (2d8+16), 2 claws +31 (2d6+11), 2 wings +29 (1d8+5), tail slap +29 (2d6+16)", 
-    "cr": "16", 
-    "xp": "76,800", 
-    "speed": "60 ft., burrow 30 ft., fly 200 ft. (poor)", 
-    "alignment": "CG", 
-    "size": "Huge", 
-    "strength": "33", 
-    "constitution": "25", 
-    "immune": "fire, paralysis, sleep", 
-    "init": "+4", 
-    "languages": "Common, Draconic, plus any 22 others", 
-    "source": "Bestiary", 
-    "charisma": "20", 
-    "fortitude": "+20", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 22th)<p class=\"stat-block-2\">At will-<i>control weather</i>, <i>control winds</i>, <i>endure elements</i>, <i>speak with animals</i>, <i>suggestion</i> (DC 18)</p>"
-        }, 
-        {
-            "spells known": "(CL 15th)<p class=\"stat-block-2\">7th (4/day)-<i>g. teleport, power word blind</i></p><p class=\"stat-block-2\">6th (6/day)-<i>forceful hand, geas, greater dispel magic</i></p><p class=\"stat-block-2\">5th (7/day)-<i>contact other plane, dominate person</i> (DC 22), <i>mirage arcana</i>, <i>prying eyes</i></p><p class=\"stat-block-2\">4th (7/day)-<i>charm monster</i> (DC 21), <i>confusion</i> (DC 21), <i>dimensional anchor, locate creature</i></p><p class=\"stat-block-2\">3rd (7/day)-<i>displacement, heroism, hold person</i> (DC 20), <i>tongues</i></p><p class=\"stat-block-2\">2nd (7/day)-<i>alter self, detect thoughts</i> (DC 17)<i>, locate object, resist energy, see invisibility</i></p><p class=\"stat-block-2\">1st (8/day)-<i>alarm, charm person</i> (DC 18), <i>protection from evil, shield, ventriloquism</i></p><p class=\"stat-block-2\">0 (at will)-<i>arcane mark, dancing lights, d. magic, d. poison, ghost sound</i> (DC 15)<i>, mage hand, message, prestidigitation, r. magic</i></p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Flyby Attack, Greater Spell Focus (enchant), Hover, Improved Initiative, Improved Vital Strike, Multiattack, Power Attack, Quicken Spell, Spell Focus (enchant), Vital Strike", 
-    "senses": "dragon senses; Perception +34", 
-    "sections": [
-        {
-            "body": "<p>Consummate conversationalists, brass dragons prefer to talk instead of fight. Brass dragons lair near humanoid settlements, where they can hear the most recent news and gossip.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "297 (22d12+154)", 
-    "weaknesses": "vulnerability to cold", 
-    "wisdom": "21", 
-    "creature_type": "Dragon", 
-    "special_qualities": "move sand", 
-    "dr": "15/magic", 
-    "name": "Dragon, Metallic, Brass, Ancient", 
-    "base_attack": "+22", 
-    "skills": "Bluff +30, Diplomacy +30, Fly +17, Heal +30, Knowledge (local, history) +30, Linguistics +30, Perception +34, Sense Motive +34, Spellcraft +30, Survival +30", 
-    "reflex": "+13", 
-    "cmd": "45 (49 vs. trip)", 
-    "cmb": "+35", 
-    "will": "+18", 
-    "url": "pfsrd://Bestiary/Monsters/Dragon/Metallic/Brass/Ancient", 
-    "aura": "fire (10 ft., 1d6 fire), frightful presence (300 ft., DC 26)", 
-    "sr": "27", 
-    "creature_subtype": "fire"
+  "dexterity": "10",
+  "ac": "40, касание 10, врасплох 40 (+30 естественная)",
+  "special_attacks": "губительное дыхание (100-футовая линия, СЛ 28, 20d4 урона огнём), песчаная буря, пустынный ветер, сокрушение, усыпляющее дыхание",
+  "intelligence": "20",
+  "melee": "укус +31 (2d8+16), 2 удара когтями +31 (2d6+11), 2 удара крыльями +29 (1d8+5), удар хвостом +29 (2d6+16)",
+  "cr": "16",
+  "xp": "76800",
+  "speed": "60 футов, полёт 200 футов (плохая маневренность), рытьё 30 футов",
+  "alignment": "ХД",
+  "size": "Огромный (длинный)",
+  "strength": "33",
+  "constitution": "25",
+  "immune": "огонь, паралич, сон",
+  "init": "+4",
+  "languages": "всеобщий, драконий и 22 любых других",
+  "source": "Bestiary",
+  "charisma": "20",
+  "fortitude": "+20",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 22):</b></p>\n<ul>\n    <li>Неограниченно - внушение (СЛ 18), защита от непогоды, разговор с животными, управление ветрами, управление погодой.</li>\n</ul>"
+    },
+    {
+      "spells known": "<p class=\"indent\"><b>Известные заклинания (УЗ 15):</b></p>\n<ul>\n    <li>7 (4/день) - высшая телепортация, слово силы: слепота.</li>\n    <li>6 (6/день) - высшее рассеивание магии, гейс/миссия, могучая рука.</li>\n    <li>5 (7/день) - глаза-разведчики, мистический мираж, подчинение гуманоида (СЛ 22), связь с иным планом.</li>\n    <li>4 (7/день) - замешательство (СЛ 21), поиск существа, приворот (чудовище) (СЛ 21), пространственный якорь.</li>\n    <li>3 (7/день) - героизм, марево, паралич (гуманоид) (СЛ 20), полиглот.</li>\n    <li>2 (7/день) - иной облик, поиск предмета, увидеть невидимое, устойчивость к стихии, чтение мыслей (СЛ 17).</li>\n    <li>1 (8/день) - защита от зла, приворот (гуманоид) (СЛ 18), сигнал тревоги, чревовещание, щит.</li>\n    <li>0 (неограниченно) - магическая рука, мелкие фокусы, мистическая метка, обнаружение магии, обнаружение ядов, пляшущие огоньки, призрачный звук (СЛ 15), сообщение, чтение магических текстов.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Атака в полёте, Бдительность, Быстрое заклинание, Жестокий удар, Жестокий удар+, Любимая школа магии (очарование), Любимая школа магии+ (очарование), Мультиатака, Парение, Сокрушительный удар, Улучшенная инициатива",
+  "senses": "драконье чутьё; Внимание +34",
+  "sections": [
+    {
+      "body": "<p>Латунные драконы крайне словоохотливы и предпочитают разговаривать, а не сражаться. Эти драконы селятся рядом с поселениями гуманоидов, чтобы быть в курсе последних новостей и сплетен.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "297 (22d12+154)",
+  "weaknesses": "уязвимость к холоду",
+  "wisdom": "21",
+  "creature_type": "Дракон",
+  "special_qualities": "движение песка",
+  "dr": "15/магия",
+  "name": "Древний латунный дракон",
+  "base_attack": "+22",
+  "skills": "Блеф +30, Внимание +34, Выживание +30, Дипломатия +30, Знание (история, краеведение) +30, Колдовство +30, Лечение +30, Полёт +17, Проницательность +34, Языкознание +30",
+  "reflex": "+13",
+  "cmd": "45 (49 против сбивания с ног)",
+  "cmb": "+35",
+  "will": "+18",
+  "url": "pfsrd://Bestiary/Monsters/Dragon/Metallic/Brass/Ancient",
+  "aura": "огненная аура (10 футов, 1d6 урона огнём), пугающее присутствие (300 футов, СЛ 26)",
+  "sr": "27",
+  "creature_subtype": "огненный"
 }

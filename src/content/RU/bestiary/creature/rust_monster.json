@@ -1,81 +1,81 @@
 {
-    "dexterity": "17", 
-    "ac": "18, touch 13, flat-footed 15 (+3 Dex, +5 natural)", 
-    "intelligence": "2", 
-    "melee": "bite +6 (1d3), antennae +6 touch (rust)", 
-    "cr": "3", 
-    "xp": "800", 
-    "speed": "40 ft., climb 10 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "10", 
-    "constitution": "13", 
-    "treasure": "incidental (no metal treasure)", 
-    "init": "+3", 
-    "environment": "any underground", 
-    "source": "Bestiary", 
-    "charisma": "8", 
-    "fortitude": "+2", 
-    "type": "creature", 
-    "feats": "Ability Focus (rust), Skill Focus (Perception), Weapon Finesse", 
-    "senses": "darkvision 60 ft., scent metals 90 ft.; Perception +12", 
-    "description": "This insectile monster has four legs, a strange propeller-shaped protrusion at the end of its tail, and two long, feathery antennae.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "18, касание 13, врасплох 15 (+3 Лвк, +5 естественная)",
+  "intelligence": "2",
+  "melee": "укус +6 (1d3), усики +6 (атака касанием, ржавчина)",
+  "cr": "3",
+  "xp": "800",
+  "speed": "40 футов, лазание 10 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "10",
+  "constitution": "13",
+  "treasure": "скудные (неметаллические)",
+  "init": "+3",
+  "environment": "любые подземелья (пещеры)",
+  "source": "Bestiary",
+  "charisma": "8",
+  "fortitude": "+2",
+  "type": "creature",
+  "feats": "Усиленная способность (ржавчина), Фехтование, Эксперт (Внимание)",
+  "senses": "ночное зрение 60 футов, нюх на металлы 90 футов; Внимание +12",
+  "description": "У этого насекомоподобного чудища четыре ноги, странные наросты на хвосте, напоминающие лопасти, и два длинных пушистых усика на голове.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Rust Monster/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Rust Monster/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A rust monster's antennae are a primary touch attack that causes any metal object they touch to swiftly rust and corrode. The object touched takes half its maximum hp in damage and gains the broken condition&mdash;a second hit destroys the item. A rust monster never provokes attacks of opportunity by attempting to strike a weapon with its antennae. Against creatures made of metal, a rust monster's antennae deal 3d6+5 points of damage. An attended object, any magic object, or a metal creature can attempt a DC 15 Reflex save to negate this effect. The save DC is Constitution-based.", 
-                    "name": "Rust", 
-                    "url": "pfsrd://Bestiary/Monsters/Rust Monster/Special Abilities/Rust", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "This ability functions much the same as the scent ability, except that the range is 90 feet and the rust monster can only use it to sense metal objects (including creatures wearing or carrying metal objects).", 
-                    "name": "Scent Metals", 
-                    "url": "pfsrd://Bestiary/Monsters/Rust Monster/Special Abilities/Scent Metals", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "эта способность действует аналогично нюху, но её радиус действия - 90 футов, и ржавильщик способен чуять лишь металлические предметы (и существ, несущих металл или облачённых в доспехи из него).",
+          "name": "Нюх на металлы (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Rust Monster/Special Abilities/Rust",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
         {
-            "body": "<p>Of all the terrifying beasts an explorer might encounter underground, only the rust monster targets that which the average adventurer values most: his treasure.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Typically 5 feet long and weighing almost 200 pounds, the lobster-like rust monster would be frightening enough even without the alien feeding process that gives it its name. Rust monsters consume metal objects, preferring iron and ferrous alloys like steel but devouring even mithral, adamantine, and enchanted metals with equal ease. Any metal touched by the rust monster's delicate antennae or armored hide corrodes and falls to dust within seconds, making the beast a major threat to subterranean adventurers and those dwarven miners who must defend their forges and compete for ore. </p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though rust monsters have no innate tendency toward violence, their insatiable hunger leads them to charge anything they come across that bears even trace amounts of metal, and any resistance is met with unthinking savagery. It's not unheard of for rust monsters in metal-poor areas to track escaped victims for days using their scent metal ability, provided the victims retain intact metal objects. Fortunately, it's often possible to escape a rust monster's attentions by throwing it a dense metal object like a shield and running in the opposite direction. Those who frequent areas infested with rust monsters quickly learn to keep a few stone or wooden weapons close at hand.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
+          "body": "от касания усиков ржавильщика любой металл начинает быстро окисляться и ржаветь (это основная естественная атака). Предмет, которого коснулся ржавильщик, теряет половину прочности и становится сломанным - второе касание полностью разрушает предмет. Ржавильщик не провоцирует внеочередных атак, пытаясь атаковать оружие своими усиками. Если существо сделано из металла, усики ржавильщика наносят ему 3d6+5 урона. Волшебные предметы, металлические существа и предметы, находящиеся в распоряжении персонажей, могут пройти испытание Реакции со СЛ 15 и при успехе отменяют этот эффект. СЛ испытания зависит от Выносливости ржавильщика.",
+          "name": "Ржавчина (Св)",
+          "url": "pfsrd://Bestiary/Monsters/Rust Monster/Special Abilities/Scent Metals",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "hp": "27 (5d8+5)", 
-    "wisdom": "13", 
-    "creature_type": "Aberration", 
-    "name": "Rust Monster", 
-    "base_attack": "+3", 
-    "skills": "Climb +8, Perception +12", 
-    "reflex": "+4", 
-    "cmd": "16 (20 vs. trip)", 
-    "cmb": "+3", 
-    "will": "+5", 
-    "url": "pfsrd://Bestiary/Monsters/Rust Monster", 
-    "organization": "solitary, pair, or nest (3-10)"
+      ]
+    },
+    {
+      "body": "<p>Изо всех ужасных чудовищ, встречающихся под землёй, только ржавильщик выбирает целью самое дорогое для искателя приключений - его сокровища.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Это чудище обычно около 5 футов в длину, весит почти 200 фунтов и было бы достаточно опасно и без своих странных пищевых пристрастий, в честь которых названо. Ржавильщики питаются металлическими предметами, предпочитая железо и железосодержащие сплавы вроде стали, но могут с равной лёгкостью поедать мифрал, адамантин и зачарованные металлы. Любой металл, коснувшийся усиков или панциря ржавильщика, окисляется и рассыпается в прах в считаные секунды, что делает это существо крайне опасным для подземных путешественников и дварфов-шахтёров, которым приходится защищать свои плавильни и руду.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Сами по себе ржавильщики не стремятся к насилию, но из-за неутолимого голода набрасываются на всё, что содержит хоть немного металла, и жестоко подавляют любое сопротивление. Находясь в небогатой металлами местности, ржавильщик способен использовать нюх на металлы, чтобы преследовать ускользнувшую добычу несколько дней, если, конечно, у неё осталось что-то металлическое. К счастью, достаточно часто можно отделаться от ржавильщика, кинув ему что-нибудь тяжёлое и металлическое, вроде щита, и быстро убежав в противоположную сторону. Путники, проходящие через населённые ржавильщиками места, достаточно быстро приучаются держать под рукой деревянное или каменное оружие.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "27 (5d8+5)",
+  "wisdom": "13",
+  "creature_type": "Аберрация",
+  "name": "Ржавильщик",
+  "base_attack": "+3",
+  "skills": "Внимание +12, Лазание +8",
+  "reflex": "+4",
+  "cmd": "16 (20 против сбивания с ног)",
+  "cmb": "+3",
+  "will": "+5",
+  "url": "pfsrd://Bestiary/Monsters/Rust Monster",
+  "organization": "одиночка, пара или гнездо (3-10)"
 }

@@ -1,88 +1,88 @@
 {
-    "dexterity": "13", 
-    "ac": "17, touch 11, flat-footed 16 (+1 Dex, +6 natural)", 
-    "special_attacks": "constrict (1d6+1)", 
-    "intelligence": "1", 
-    "melee": "sting +6 (1d6+2 plus poison), tentacle +2 (1d6+1 plus grab)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "20 ft., climb 20 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "15", 
-    "constitution": "14", 
-    "space": "5 ft.", 
-    "treasure": "incidental", 
-    "init": "+5", 
-    "environment": "any marshes or underground", 
-    "source": "Bestiary 2", 
-    "charisma": "6", 
-    "fortitude": "+4", 
-    "type": "creature", 
-    "feats": "Improved Initiative, Lightning Reflexes, Weapon Focus (tentacle)", 
-    "senses": "all-around vision, blindsense 30 ft., darkvision 60 ft.; Perception +11", 
-    "description": "This dark blue creature has a conical body covered in angry red eyes and numerous tentacles, two of which are longer than the rest. ", 
-    "sections": [
+  "dexterity": "13",
+  "ac": "17, касание 11, врасплох 16 (+1 Лвк, +6 естественная)",
+  "special_attacks": "сдавливание (1d6+1)",
+  "intelligence": "1",
+  "melee": "жало +6 (1d6+2 и яд), щупальце +2 (1d6+1 и захват)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "20 футов, лазание 20 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "15",
+  "constitution": "14",
+  "space": "5 футов",
+  "treasure": "скудные",
+  "init": "+5",
+  "environment": "любые болота или подземелья",
+  "source": "Bestiary 2",
+  "charisma": "6",
+  "fortitude": "+4",
+  "type": "creature",
+  "feats": "Молниеносная реакция, Уверенное владение оружием (щупальце), Улучшенная инициатива",
+  "senses": "круговой обзор, ночное зрение 60 футов, слепое чутьё 30 футов; Внимание +11",
+  "description": "У этого темно-синего существа коническое тело, покрытое сердитыми красными глазами, и многочисленные щупальца, два из которых длиннее остальных.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Tentamort/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Tentamort/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Sting:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Tentamort/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Tentamort Venom", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Tentamort/Special Abilities/Poison/Tentamort Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d4 Constitution plus nausea", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "2 rounds", 
-                            "save": "Fortitude DC 15", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Tentamorts are eerie ambush predators, preferring to let prey come to them rather than seeking food out, and relying on their excellent senses to warn them of approaching meals. A tentamort possesses several tentacles, most of which are used for locomotion but two of which have evolved for singular purposes in securing food. One of these longer tentacles is covered with tiny, sticky nodules and is capable of constricting prey, while the other ends in a long, thin stinger. The tentamort's method of attack is to grab its prey with its constricting tentacle and sting the grappled target with the other. Tentamort poison is particularly horrific, as it swiftly liquefies the creature's internal organs into a rancid slurry the monster can then drink with the same stinger, siphoning out the fluid with foul sucking sounds. Larger creatures often require multiple stings (and multiple failed saving throws against the venom) before they can be fully absorbed by a tentamort. Tentamorts are almost mindless, possessing just enough intellect to make crude animal judgments about peril and food. Once a tentamort has grabbed prey, it tends to focus entirely on that creature, ignoring attacks upon it from other sources as long as its current victim remains a source of nutrition. After a tentamort finishes consuming a creature, all that typically remains are the bones and skin.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A well-fed tentamort uses the hollow corpse of its meal as a sort of incubator for its eggs, injecting the body with a caviar-like mass of black eggs that mature in the rotting carcass for several weeks until a dozen or so hand-sized tentamorts hatch and crawl out of their host's orifices. Depending upon the availability of other prey, anywhere from one to six of these may survive, feeding on rats and Tiny vermin, until they eventually grow to adulthood. Tentamort young look like dark blue starfish with a single red eye in the center&mdash;they do not possess their longer, specialized tentacles until they mature. A young tentamort often attaches itself to a larger predator, clinging to it much the same way a remora clings to a shark, dropping off to feed innocuously on its host's kills while the creature sleeps.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Some tentamorts grow much larger than their human-sized kin. Known as greater tentamorts, these ogre-sized creatures have at least 10 Hit Dice and are Large sized. Their two specialized tentacles grow to 20 feet long, providing the creature with greater reach than a Large monster normally possesses. Greater tentamorts are never found in groups, for these creatures can only achieve such monstrous size through cannibalism, as if there were some key nutrient in another tentamort's body that allows them to exceed their typical physical limitations. Some of these creatures have mutations giving them two tentacles and two stingers. Yet the most disturbing quality possessed by these monsters is their unexpected intellect&mdash;greater tentamorts are often as intelligent as humans, or more so. They cannot speak, but possess an eerie form of telepathy that works only upon creatures they are in physical contact with&mdash;a feature they often use to &ldquo;chat&rdquo; with their food as they eat. </p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "смертоспрут видит сразу во всех направлениях, поэтому его нельзя взять в тиски.",
+          "name": "Круговой обзор (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Tentamort/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Tentamort Venom",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Tentamort/Special Abilities/Poison/Tentamort Venom",
+              "contracted": "ранение",
+              "effect": "1d4 Constitution plus nausea",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "2 rounds",
+              "save": "Fortitude DC 15",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "39 (6d8+12)", 
-    "reach": "10 ft.", 
-    "wisdom": "14", 
-    "creature_type": "Aberration", 
-    "name": "Tentamort", 
-    "base_attack": "+4", 
-    "skills": "Climb +10, Perception +11", 
-    "reflex": "+5", 
-    "cmd": "17 (can't be tripped)", 
-    "cmb": "+6 (+10 grapple)", 
-    "will": "+7", 
-    "url": "pfsrd://Bestiary 2/Monsters/Tentamort", 
-    "organization": "solitary, pair, or brood (3-6)"
+      ]
+    },
+    {
+      "body": "<p>Смертоспруты - жуткие хищники, устраивающие засады, предпочитающие подпускать добычу к себе, а не искать пропитание, и полагаются на свои прекрасные чувства, чтобы предупредить их о приближающейся трапезе. Смертоспрут обладает несколькими щупальцами, большинство из которых используются для передвижения, но два из них эволюционировали для особых целей - добывания пищи. Одно из этих более длинных щупалец покрыто крошечными липкими узелками и способно сжимать добычу, а другое заканчивается длинным тонким жалом. Метод атаки смертоспрута состоит в том, чтобы схватить свою добычу сжимающим щупальцем и ужалить захваченную цель другим. Яд смертоспрута особенно ужасен, так как он быстро превращает внутренние органы существа в прогорклую кашицу, которую монстр может выпить тем же жалом, откачивая жидкость с отвратительными всасывающими звуками. Более крупным существам часто требуется несколько укусов (и несколько неудачных испытаний против яда), прежде чем они смогут быть полностью поглощены смертоспрутом. Смертоспруты почти безмозглые, у них достаточно интеллекта, чтобы делать грубые животные суждения об опасности и еде. Как только смертоспрут схватил добычу, он стремится полностью сосредоточиться на этом существе, игнорируя атаки по нему из других источников, пока его текущая жертва остается источником питания. После того, как смертоспрут заканчивает поедать существо, обычно остаются только кости и кожа.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Сытый смертоспрут использует полый труп своей еды как своего рода инкубатор для яиц, вводя в тело икорную массу черных яиц, которые созревают в гниющей туше в течение нескольких недель, пока десяток или около того смертоспрутов размером с ладонь не вылупляются и выползают из отверстий своего хозяина. В зависимости от наличия другой добычи, от одной до шести из них могут выжить, питаясь крысами и Маленькими вредителями, пока в конечном итоге не дорастут до взрослого состояния. Молодь смертоспрутов похожа на тёмно-синюю морскую звезду с единственным красным глазом в центре - у них нет своих более длинных специализированных щупалец, пока они не созреют. Молодой смертоспрут часто прикрепляется к более крупному хищнику, цепляясь за него почти так же, как ремора цепляется за акулу, спрыгивая, чтобы безобидно питаться жертвами своего хозяина, пока существо спит.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Некоторые смертоспруты вырастают намного крупнее своих собратьев размером с человека. Известные как высшие смертоспруты, у этих существ размером с огра не менее 10 Костей Здоровья и крупный размер. Их два специализированных щупальца вырастают до 20 футов в длину, обеспечивая существу большую досягаемость, чем обычно у крупного чудовища. Высшие смертоспруты никогда не встречаются в группах, поскольку эти существа могут достичь таких чудовищных размеров только через каннибализм, как если бы в теле другого смертоспрута было какое-то ключевое питательное вещество, которое позволяет им превосходить свои типичные физические ограничения. У некоторых из этих существ есть мутации, дающие им два щупальца и два жала. И всё же самое тревожное качество, которым обладают эти чудовища, - это их неожиданный интеллект - высшие смертоспруты часто столь же умны, как люди, или даже умнее. Они не могут говорить, но обладают жуткой формой телепатии, которая работает только с существами, с которыми они находятся в физическом контакте - особенностью, которую они часто используют, чтобы «болтать» со своей едой во время трапезы.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "39 (6d8+12)",
+  "reach": "10 футов",
+  "wisdom": "14",
+  "creature_type": "Аберрация",
+  "name": "Смертоспрут",
+  "base_attack": "+4",
+  "skills": "Внимание +11, Лазание +10",
+  "reflex": "+5",
+  "cmd": "17 (нельзя сбить с ног)",
+  "cmb": "+6 (+10 при захвате)",
+  "will": "+7",
+  "url": "pfsrd://Bestiary 2/Monsters/Tentamort",
+  "organization": "одиночка, пара или выводок (3-6)"
 }

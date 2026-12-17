@@ -1,102 +1,102 @@
 {
-    "dexterity": "25", 
-    "ac": "24, touch 24, flat-footed 16 (+6 deflection, +7 Dex, +1 dodge)", 
-    "special_attacks": "bleed (1d8), blood drain (1d6 Constitution)", 
-    "intelligence": "11", 
-    "melee": "2 incorporeal claws +17 (5d8 plus bleed)", 
-    "cr": "11", 
-    "xp": "12,800", 
-    "speed": "fly 30 ft. (perfect)", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Common", 
-    "strength": "-", 
-    "constitution": "-", 
-    "immune": "undead traits", 
-    "treasure": "none", 
-    "init": "+7", 
-    "environment": "any aboveground natural area", 
-    "source": "Bestiary 3", 
-    "charisma": "22", 
-    "fortitude": "+10", 
-    "spells": [
+  "dexterity": "25",
+  "ac": "24, касание 24, врасплох 16 (+7 Лвк, +1 уклонение, +6 отклонение)",
+  "special_attacks": "кровотечение (1d8), кровопийца (1d6 Выносливости)",
+  "intelligence": "11",
+  "melee": "2 удара бесплотными когтями +17 (5d8 и кровотечение)",
+  "cr": "11",
+  "xp": "12800",
+  "speed": "полет 30 футов (безупречная маневренность)",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "всеобщий",
+  "strength": "-",
+  "constitution": "-",
+  "immune": "особенности нежити",
+  "treasure": "нет",
+  "init": "+7",
+  "environment": "любая надземная природная территория",
+  "source": "Bestiary 3",
+  "charisma": "22",
+  "fortitude": "+10",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 11; концентрация +17):</b></p>\n<ul>\n    <li>Неограниченно - звериный транс (СЛ 18), разговор с животными, вуаль (только себя, как животное с задними ногами; СЛ 22).</li>\n    <li>3/день - приворот (животное) (СЛ 17).</li>\n    <li>1/день - колдовской сосуд (только животные, СЛ 21).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Друг животных, Уворот, Атака в полете, Стальная воля, Выпад, Подвижность, Проныра",
+  "senses": "ночное зрение 60 футов, нюх; Внимание +13",
+  "description": "Это призрачное видение парит в воздухе на вывернутых назад ногах. Его руки заканчиваются острыми когтями, а глаза светятся голубым огнём.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Bhuta/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 11th; concentration +17) <p class=\"stat-block-2\">At will-<i>animal trance</i> (DC 18), <i>speak with animals, veil</i> (self only, as animal with backward feet; DC 22)</p><p class=\"stat-block-2\">3/day-<i>charm animal</i> (DC 17)</p><p class=\"stat-block-2\">1/day-<i>magic jar</i> (animals only, DC 21)</p>"
+          "body": "в качестве основного действия бхута может высосать кровь из соседнего противника, который получает урон от кровотечения. Цель получает 1d6 единиц урона Выносливости (Стойкость со СЛ 23 уменьшает урон вдвое). Бхута исцеляет 5 ПЗ, когда пьёт кровь.",
+          "name": "Кровопийца (Blood Drain) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Bhuta/Special Abilities/Blood Drain",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "оружие из холодного железа считается волшебным при использовании против бхуты. Волшебное оружие из холодного железа всегда действует как оружие призрачного касания, когда используется против бхуты.",
+          "name": "Уязвимость к холодному железу (Cold Iron Weakness) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Bhuta/Special Abilities/Cold Iron Weakness",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Animal Affinity, Dodge, Flyby Attack, Iron Will, Lunge, Mobility, Stealthy", 
-    "senses": "darkvision 60 ft., scent; Perception +13", 
-    "description": "This ghostly apparition floats in the air on backward-facing feet. Its hands end in sharp talons, and its eyes glow with blue fire. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Bhuta/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a standard action, a bhuta can suck blood from an adjacent opponent that is taking bleed damage. The target takes 1d6 points of Constitution damage (Fort DC 23 for half). The bhuta heals 5 hit points when it drains blood.", 
-                    "name": "Blood Drain", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Bhuta/Special Abilities/Blood Drain", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A cold iron weapon is considered to be magical when used against a bhuta. A magic cold iron weapon always functions as a ghost touch weapon when used against a bhuta.", 
-                    "name": "Cold Iron Weakness", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Bhuta/Special Abilities/Cold Iron Weakness", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>A bhuta is a ghostlike undead creature born of horrible death or murder in a natural setting. It is a manifestation of rage at the injustice of a death that interrupted important business or unsated desires. Doomed to haunt the wilderness within several miles of the site of its demise, a bhuta turns to the local fauna as tools for its vengeance.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A bhuta can appear in a variety of animalistic forms by using its <i>veil</i> ability, but its natural appearance is that of a bestial humanoid phantom that floats a foot above the ground as it moves. While bhutas are incorporeal, the touch of their claws creates horrific, bleeding wounds. A bhuta's feet point backward. To disguise its nature, a bhuta can appear solid, manifesting in long robes that help disguise the fact that it floats and has strange feet. By means of its <i>magic jar</i> spell-like ability, a bhuta can also possess living animals to use as its minions; an animal possessed by a bhuta casts no shadow, and therefore prefers to lurk in heavily canopied or thicketed areas, waiting for the right time to  strike out and attack intruders.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Animals find themselves attracted to bhutas, which use their spell-like abilities to manipulate such victims toward evil and deceptive ends. Bhutas generally avoid influencing animal companions or domesticated animals, for changes in behavior among such creatures can easily arouse suspicion and reveal a bhuta's presence and influence.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A bhuta might have tasks it wishes to complete from its previous existence as a living creature, or it might work against those who slew its living form. This link to its past life is vague and compulsive rather than clear, unlike that of a ghost.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Bhutas who have no specific target for retribution still seek to trouble those living in or near their domains, coaxing passersby into accepting them as traveling companions and using their influence over animals as a testament to their benevolence. When invited to join a group, a bhuta can journey outside its normal territory. However, a bhuta's hunger for living blood usually drives it to attack its companions before it wanders far.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "147 (14d8+84)", 
-    "weaknesses": "cold iron", 
-    "wisdom": "8", 
-    "defensive_abilities": "incorporeal, channel resistance +4", 
-    "creature_type": "Undead", 
-    "name": "Bhuta", 
-    "base_attack": "+10", 
-    "skills": "Bluff +16, Escape Artist +9, Fly +15, Handle Animal +14, Knowledge (nature) +8, Perception +13, Ride +9, Sense Motive +13, Stealth +24", 
-    "reflex": "+11", 
-    "cmd": "34", 
-    "cmb": "+17", 
-    "will": "+10", 
-    "url": "pfsrd://Bestiary 3/Monsters/Bhuta", 
-    "organization": "solitary or with a group of animals", 
-    "creature_subtype": "incorporeal"
+      ]
+    },
+    {
+      "body": "<p>Бхута — это похожее на привидение существо-нежить, порождённое ужасной смертью или убийством в естественной среде. Это проявление ярости из-за несправедливости смерти, прервавшей важные дела или ненасытные желания. Обречённый обитать в дикой местности в пределах нескольких миль от места своей гибели, бхута обращается к местной фауне как к орудию мести.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Бхута может появляться в различных анималистических формах, используя способность вуаль, но его естественный вид - это звериный гуманоидный фантом, который парит в футе над землёй при движении. Хотя бхуты бестелесны, прикосновение их когтей оставляет ужасные кровоточащие раны. Ступни бхуты направлены назад. Чтобы скрыть свою природу, бхута может казаться цельным, проявляясь в длинных одеждах, которые помогают скрыть тот факт, что он парит и имеет странные ноги. С помощью псевдозаклинания колдовской сосуд, бхута также может овладеть живыми животными, чтобы использовать их в качестве своих миньонов; животное, одержимое бхутой, не отбрасывает тени и поэтому предпочитает прятаться в местах с густым навесом или в зарослях, выжидая подходящего момента, чтобы нанести удар и атаковать незваных гостей.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Животных привлекают бхуты, которые используют свои псевдозаклинания, чтобы манипулировать такими жертвами в злых и лживых целях. Бхуты обычно избегают влияния на верных зверей или домашних животных, поскольку изменения в поведении таких существ могут легко вызвать подозрения и выявить присутствие и влияние бхуты.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>У бхуты может быть желание завершить задачи, тянущиеся из предыдущего существования в качестве живого существа, или он может действовать против тех, кто убил его. Эта связь с прошлой жизнью скорее расплывчатая и навязчивая, чем чёткая, в отличие от привидения.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Бхуты, у которых нет конкретной цели для возмездия, всё ещё стремятся беспокоить тех, кто живёт в их владениях или рядом с ними, уговаривая прохожих принять их в качестве попутчиков и используя влияние на животных как свидетельство своей доброжелательности. Когда его приглашают присоединиться к группе, бхута может отправиться за пределы своей обычной территории. Однако жажда живой крови обычно заставляет его нападать на товарищей, прежде чем он уйдет далеко.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "147 (14d8+84)",
+  "weaknesses": "уязвимость к холодному железу",
+  "wisdom": "8",
+  "defensive_abilities": "бестелесность, сопротивление проводимой энергии +4",
+  "creature_type": "Нежить",
+  "name": "Бхута",
+  "base_attack": "+10",
+  "skills": "Блеф +16, Изворотливость +9, Полет +15, Дрессировка +14, Знание (природа) +8, Внимание +13, Верховая езда +9, Проницательность +13, Скрытность +24",
+  "reflex": "+11",
+  "cmd": "34",
+  "cmb": "+17",
+  "will": "+10",
+  "url": "pfsrd://Bestiary 3/Monsters/Bhuta",
+  "organization": "одиночка или с группой животных",
+  "creature_subtype": "бесплотный"
 }

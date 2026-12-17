@@ -1,105 +1,105 @@
 {
-    "dexterity": "19", 
-    "ac": "31, touch 18, flat-footed 26 (+4 deflection, +4 Dex, +1 dodge, +13 natural, -1 size)", 
-    "special_attacks": "confusion gaze, temporal strike", 
-    "intelligence": "24", 
-    "resist": "electricity 10, fire 10", 
-    "melee": "4 slams +23 (1d6+6 plus 1d6 cold and aging strike)", 
-    "cr": "16", 
-    "xp": "76,800", 
-    "speed": "fly 40 ft. (good)", 
-    "alignment": "N", 
-    "size": "Large", 
-    "languages": "envisaging", 
-    "strength": "22", 
-    "constitution": "21", 
-    "space": "10 ft.", 
-    "treasure": "none", 
-    "init": "+8", 
-    "environment": "any (Outer Planes)", 
-    "source": "Bestiary 2", 
-    "charisma": "21", 
-    "immune": "cold, critical hits, poison", 
-    "fortitude": "+18", 
-    "spells": [
+  "dexterity": "19",
+  "ac": "32, касание 19, врасплох 27 (+4 Лвк, +13 естественная, +1 уклонение, +4 отклонение)",
+  "special_attacks": "смущающий взгляд, временной удар",
+  "intelligence": "24",
+  "resist": "огонь 10, электричество 10",
+  "melee": "4 крушащих удара +23 (1d6+6 плюс 1d6 холодом и старяющий удар)",
+  "cr": "16",
+  "xp": "76800",
+  "speed": "полет 40 футов (хорошая)",
+  "alignment": "Н",
+  "size": "Крупный (высокий)",
+  "languages": "предвидение",
+  "strength": "22",
+  "constitution": "21",
+  "space": "10 футов",
+  "treasure": "отсутствует",
+  "init": "+8",
+  "environment": "любая (Внешние Планы)",
+  "source": "Bestiary 2",
+  "charisma": "21",
+  "immune": "холод, критические удары, яд",
+  "fortitude": "+18",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 18; Концентрация +23):</b></p>\n<ul>\n    <li>Неограниченно - предвидение, телепортация высшая, замедление (СЛ 18)</li>\n    <li>3/день - пространственный якорь, ускорение, планарный переход (СЛ 20)</li>\n    <li>1/день - пространственная преграда, миг предвидения, стазис (СЛ 23)</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевая Магия, Боевые Рефлексы, Уворот, Внушительная Стойкость, Парение, Улучшенная Инициатива, Молниеносная Реакция, Подвижность, Живучесть",
+  "senses": "слепое чутьё 60 футов, ночное зрение 90 футов, сумеречное зрение; Внимание +30",
+  "description": "Мерцающая бесцветная масса застывшая в форме четырехрукого гуманоида с рисунком глаза на туловище.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Aeon/Bythos/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 18th; concentration +23)<p class=\"stat-block-2\">At will-<i>augury</i>, <i>greater teleport</i>, <i>slow</i> (DC 18)</p><p class=\"stat-block-2\">3/day-<i>dimensional anchor</i>, <i>haste</i>, <i>plane shift</i> (DC 20)</p><p class=\"stat-block-2\">1/day-<i>dimensional lock</i>, <i>moment of prescience</i>, <i>temporal stasis</i> (DC 23)</p>"
+          "body": "если байтос поражает живую цель двумя крушащими ударами за один раунд, байтос старит существо, заставляя его перейти в следующую возрастную категорию, проверка Стойкости со СЛ 24 спасет от этого. Жертва получает все штрафы от этого старения и ни один из бонусов. Почтенная жертва, на которую нацелена эта способность, умирает, если ей не удается пройти проверку Стойкости со СЛ 24. Этот процесс обратим заклинаниями Высшее Восстановление, Ограниченное Желание, Чудо или Желание. Проверка СЛ основана на Выносливости.",
+          "name": "Старяющий Удар (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Aeon/Bythos/Special Abilities/Aging Strike",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Замешательство на 1d4 раундов, 30 футов, Стойкость СЛ 24 отменяет. Проверка СЛ основана на Харизме.",
+          "name": "Смущающий Взгляд (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Aeon/Bythos/Special Abilities/Confusion Gaze",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "как основное действие, байтос может коснуться существа или объекта, чтобы сместить его во времени. Если цель терпит неудачу при проверке Стойкости со СЛ 24, она исчезает из настоящего момента и вновь появляется в том же месте через 1d4 раунда, как будто время не прошло. Если объект занимает это пространство, существо появляется в ближайшем доступном пространстве к его первоначальному местоположению - это смещение не наносит существу никакого дополнительного вреда. Проверка СЛ основана на Харизме.",
+          "name": "Временной Удар (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Aeon/Bythos/Special Abilities/Temporal Strike",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Casting, Combat Reflexes, Dodge, Great Fortitude, Hover, Improved Initiative, Lightning Reflexes, Mobility, Toughness", 
-    "senses": "blindsense 60 ft., darkvision 90 ft., low-light vision; Perception +30", 
-    "description": "A shimmering, colorless mass congeals to form a four-armed humanoid shape with an eye-like pattern in its torso.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Aeon/Bythos/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "If a bythos strikes a living target with two slam attacks in a single round, the bythos ages the creature, causing it to advance to the next age category (Pathfinder RPG Core Rulebook 169) if it fails a DC 24 Fortitude save. The victim gains all of the penalties from this aging and none of the bonuses. A venerable victim targeted by this ability dies if it fails a DC 24 Fortitude save. This process is reversible with greater restoration, limited wish, miracle, or wish. The save DC is Constitution-based.", 
-                    "name": "Aging Strike", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Aeon/Bythos/Special Abilities/Aging Strike", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Confusion for 1d4 rounds, 30 feet, Fortitude DC 24 negates. The save DC is Charisma-based.", 
-                    "name": "Confusion Gaze", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Aeon/Bythos/Special Abilities/Confusion Gaze", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a standard action, a bythos can touch a creature or object to displace it from time. If the target fails a DC 24 Fortitude save, it disappears from the present moment and reappears in the same location 1d4 rounds later as if no time had passed. If an object occupies that space, the creature appears in the closest available space to its original location&mdash;this displacement does not cause the creature any additional harm. The save DC is Charisma-based.", 
-                    "name": "Temporal Strike", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Aeon/Bythos/Special Abilities/Temporal Strike", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The bythos are guardians of time and planar travel&mdash;indeed, to bythos, the act of aging is nothing more than a highly specialized method of travel. Although bythos themselves have no additional method of traveling through time, they scour the multiverse, hunting for creatures that do have the ability to time-travel and may have abused this ability.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Far more often, though, bythos seek out abuses of planar travel, such as tears in reality, regions where planes overlap, or creatures that abuse the use of planar travel. In some cases, such distortions are ignored, but in others, a bythos or even a full tribunal comes to assess and repair the damage. In most cases, &ldquo;repair&rdquo; is analogous to the death of the creature responsible for the distortions, but placing such creatures in temporal stasis can also solve the problem.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>While a bythos's body may seem to be made of smoke and vapor, it is strangely solid to the touch, feeling not dissimilar to dry stone. A bythos is 13 feet tall and weighs 600 pounds.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "207 (18d10+108); fast healing 10", 
-    "reach": "10 ft.", 
-    "wisdom": "28", 
-    "creature_type": "Outsider", 
-    "special_qualities": "extension of all, void form", 
-    "name": "Aeon, Bythos", 
-    "base_attack": "+18", 
-    "skills": "Bluff +26, Fly +6, Heal +30, Intimidate +26, Knowledge (arcana, nature, religion) +33, Knowledge (history, planes) +36, Perception +30, Sense Motive +30, Spellcraft +28, Stealth +21, Use Magic Device +23", 
-    "reflex": "+12", 
-    "cmd": "44 (can't be tripped)", 
-    "cmb": "+25", 
-    "will": "+20", 
-    "url": "pfsrd://Bestiary 2/Monsters/Aeon/Bythos", 
-    "sr": "27", 
-    "organization": "solitary, pair, or tribunal (3 bythos)", 
-    "creature_subtype": "aeon, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Байтос - хранитель времени и планарных путешествий - на самом деле, для байтоса процесс старения - не более чем узкоспециализированный метод путешествия. Хотя у самого байтоса нет дополнительных методов путешествий во времени, он обыскивает мультивселенную, охотясь на существ, которые действительно могут путешествовать во времени и, возможно, злоупотребляют этой способностью.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Тем не менее гораздо чаще, они ищут злоупотребления планарными путешествиями, создающими бреши в реальности, мирах, где перекрываются планы, или существ, которые злоупотребляют использованием путешествий между мирами. В некоторых случаях такие искажения игнорируются, но в других, чтобы оценить и устранить ущерб, приходит байтос или даже полная коллегия. В большинстве случаев «ремонт» аналогичен смерти существа, ответственного за искажения, но помещение таких существ во временный стазис также может решить проблему.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя тело байтоса кажется сделанным из дыма и пара, оно на удивление прочное на ощупь, и похоже на сухой камень. Байтос имеет высоту 13 футов и весит 600 фунтов.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "207 (18d10+108); быстрое исцеление 10",
+  "reach": "10 футов",
+  "wisdom": "28",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "общие знания, пустая форма",
+  "name": "Байтос",
+  "base_attack": "+18",
+  "skills": "Блеф +26, Полет +6, Лечение +30, Запугивание +26, Знание (магия, природа, религия) +33, Знание (история, планы) +36, Внимание +30, Проницательность +30, Колдовство +28, Скрытность +21, Использование Магических Устройств +23",
+  "reflex": "+12",
+  "cmd": "44 (не может быть сбит с ног)",
+  "cmb": "+25",
+  "will": "+20",
+  "url": "pfsrd://Bestiary 2/Monsters/Aeon/Bythos",
+  "sr": "27",
+  "organization": "одиночка, пара, или коллегия (3 байтоса)",
+  "creature_subtype": "aeon, экстрапланарный"
 }

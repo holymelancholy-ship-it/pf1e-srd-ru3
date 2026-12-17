@@ -1,124 +1,124 @@
 {
-    "dexterity": "21", 
-    "ac": "31, touch 12, flat-footed 25 (+5 Dex, +1 dodge, +19 natural, -4 size)", 
-    "special_attacks": "constrict (2d6+9), redirect spell", 
-    "intelligence": "26", 
-    "resist": "acid 10, cold 10, fire 10", 
-    "melee": "bite +25 (3d8+9 plus poison), 3 tail slaps +20 (2d8+4 plus grab)", 
-    "cr": "15", 
-    "xp": "51,200", 
-    "speed": "40 ft., climb 20 ft.", 
-    "alignment": "CE", 
-    "size": "Gargantuan", 
-    "languages": "Abyssal, Common, Draconic; telepathy 100 ft.", 
-    "strength": "29", 
-    "constitution": "21", 
-    "space": "20 ft.", 
-    "treasure": "standard", 
-    "init": "+9", 
-    "environment": "any land (Abyss)", 
-    "source": "Bestiary 2", 
-    "charisma": "24", 
-    "immune": "electricity, poison", 
-    "fortitude": "+17", 
-    "spells": [
+  "dexterity": "21",
+  "ac": "35, касание 16, врасплох 29 (+5 Лвк, +19 естественная, +1 уклонение)",
+  "special_attacks": "сдавливание (2d6+9), перенаправление заклинания",
+  "intelligence": "26",
+  "resist": "кислота 10, холод 10, огонь 10",
+  "melee": "укус +25 (3d8+9 и яд), 3 удара хвоста +20 (2d8+4 и захват)",
+  "cr": "15",
+  "xp": "51200",
+  "speed": "40 футов, лазание 20 футов",
+  "alignment": "ХЗ",
+  "size": "Гигантский (длинный)",
+  "languages": "демонический, всеобщий, драконий; телепатия 100 футов",
+  "strength": "29",
+  "constitution": "21",
+  "space": "20 футов",
+  "treasure": "обычные",
+  "init": "+9",
+  "environment": "любая земля (Бездна)",
+  "source": "Bestiary 2",
+  "charisma": "24",
+  "immune": "электричество, яд",
+  "fortitude": "+17",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 18; концентрация +25):</b></p>\n<ul>\n    <li>Постоянно - мистическое зрение, определение мировоззрения (добро), истинное зрение.</li>\n    <li>Неограниченно - чтение мыслей (СЛ 19), высшая телепортация (только сам заклинатель и 50 фунтов предметов), невидимость, внушение (СЛ 20).</li>\n    <li>3/день - приворот (чудовище) (СЛ 21), внушениеMass\" class=\"link\">массовое внушение</a> (СЛ 23), тайновидение (СЛ 21), символ боли (СЛ 22), отупляющее касание, видение.</li>\n    <li>1/день - призыв (5 круг, 1 хезроу или 1d4 суккуба, 50%).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Уворот, Улучшенная инициатива, Стальная воля+, Жестокий удар+, Стальная воля, Молниеносная реакция, Подвижность, Удар на проходе, Жестокий удар",
+  "senses": "мистическое зрение, ночное зрение 120 футов, определение мировоззрения (добро), сумеречное зрение, нюх, истинное зрение; Внимание +29",
+  "description": "Этот высокий, трёххвостый, шестиглазый зверь кажется тремя змеями с покрытыми рунами спинами, частично сросшимися в одно тело.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Xacarba/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 18th; concentration +25)<p class=\"stat-block-2\">Constant-<i>arcane sight</i>, <i>detect good</i>, <i>true seeing</i></p><p class=\"stat-block-2\">At will-<i>detect thoughts</i> (DC 19), <i>greater teleport</i> (self plus 50 lbs. of objects only), <i>invisibility</i>, <i>suggestion</i> (DC 20)</p><p class=\"stat-block-2\">3/day-<i>charm monster</i> (DC 21), <i>mass suggestion</i> (DC 23), <i>scrying</i> (DC 21), <i>symbol of pain</i> (DC 22), <i>touch of idiocy</i>, <i>vision</i></p><p class=\"stat-block-2\">1/day-summon (level 5, 1 hezrou or 1d4 succubi, 50%)</p>"
+          "body": "любое существо, пытающееся сотворить заклинание в пределах 30 футов от закарбы, должно использовать оборонительное сотворение. Если заклинатель проваливает проверку концентрации, чтобы сделать это (или если заклинатель решает не использовать оборонительное сотворение), закарба может выбрать цель заклинания в качестве прерывающего действия. Новая цель должна быть легальной целью заклинания - если нет альтернативной легальной цели, эту способность нельзя использовать.",
+          "name": "Перенаправление заклинания (Redirect Spell) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Xacarba/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Fiendish Bile",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Xacarba/Special Abilities/Poison/Fiendish Bile",
+              "contracted": "ранение",
+              "effect": "1d4 Strength damage (good-aligned creatures also take 2d8 points of damage).",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 25",
+              "type": "affliction"
+            },
+            {
+              "name": "Mysterious Blood",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Xacarba/Special Abilities/Poison/Mysterious Blood",
+              "contracted": "ранение",
+              "effect": "1d4 Dex and 1d4 Wis damage plus confusion for 1 round.",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 25",
+              "type": "affliction"
+            },
+            {
+              "name": "Vile Disjunction",
+              "source": "Bestiary 2",
+              "url": "pfsrd://Bestiary 2/Monsters/Xacarba/Special Abilities/Poison/Vile Disjunction",
+              "contracted": "ранение",
+              "effect": "Targeted <i>greater dispel magic</i> (CL 18th) on the creature.",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 25",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "Укус - ранение; Испытание: Стойкости со СЛ 25; Частота: 1/раунд до 6 раундов; Действие: один из трёх вариантов, выбранный закарбой; Лечение: 2 испытания подряд. СЛ испытания основана на Выносливости. <p><dfn>Желчь бестии (Fiendish Bile):</dfn> 1d4 урона Силе (существа с добрым мировоззрением также получают 2d8 единиц урона).</p> <p><dfn>Мерзкое разъединение (Vile Disjunction):</dfn> на существо направлено прицельное высшее рассеивание магии (УЗ 18).</p> <p><dfn>Таинственная кровь (Mysterious Blood):</dfn> 1d4 урона Ловкости и 1d4 Мудрости плюс замешательство на 1 раунд.</p>",
+          "name": "Яд (Poison) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Xacarba/Special Abilities/Redirect Spell",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Dodge, Improved Initiative, Improved Iron Will, Improved Vital Strike, Iron Will, Lightning Reflexes, Mobility, Spring Attack, Vital Strike", 
-    "senses": "arcane sight, darkvision 120 ft., detect good, low-light vision, scent, true seeing; Perception +29", 
-    "description": "This towering, three-tailed, six-eyed beast seems like three rune-backed serpents partially melded together into one body. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Xacarba/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "The xacarba can choose between three poisions.  The save DC of each is Constitution-based. Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Xacarba/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Fiendish Bile", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Xacarba/Special Abilities/Poison/Fiendish Bile", 
-                            "contracted": "injury", 
-                            "effect": "1d4 Strength damage (good-aligned creatures also take 2d8 points of damage).", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 25", 
-                            "type": "affliction"
-                        }, 
-                        {
-                            "name": "Mysterious Blood", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Xacarba/Special Abilities/Poison/Mysterious Blood", 
-                            "contracted": "injury", 
-                            "effect": "1d4 Dex and 1d4 Wis damage plus confusion for 1 round.", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 25", 
-                            "type": "affliction"
-                        }, 
-                        {
-                            "name": "Vile Disjunction", 
-                            "source": "Bestiary 2", 
-                            "url": "pfsrd://Bestiary 2/Monsters/Xacarba/Special Abilities/Poison/Vile Disjunction", 
-                            "contracted": "injury", 
-                            "effect": "Targeted <i>greater dispel magic</i> (CL 18th) on the creature.", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 25", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Any creature that attempts to cast a spell within 30 feet of a xacarba must cast the spell defensively. If the caster fails the concentration check to do so (or if the caster opts to not cast defensively), the xacarba can choose the target of the spell as a immediate action. The new target must be a legal target&mdash;if there's no legal alternative target to choose from, this ability cannot be used.", 
-                    "name": "Redirect Spell", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Xacarba/Special Abilities/Redirect Spell", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Fiends hailing from the darkest reaches of the Abyss, xacarbas are manipulation and destruction intertwined. With their infamous ability to redirect spells, these serpentine goliaths wreak havoc on the mind as well as the body, turning allies against one another and reveling in the destruction doing so produces.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "210 (20d10+100)", 
-    "reach": "15 ft.", 
-    "wisdom": "22", 
-    "creature_type": "Outsider", 
-    "special_qualities": "change shape (any humanoid as a swift action, but always retains one serpentine trait that negates the bonus to Disguise checks; alter self)", 
-    "dr": "10/good", 
-    "name": "Xacarba", 
-    "base_attack": "+20", 
-    "skills": "Acrobatics +25 (+29 jump), Bluff +30, Climb +17, Diplomacy +27, Disguise +27, Intimidate +27, Knowledge (arcana) +31, Knowledge (any two) +31, Linguistics +28, Perception +29, Sense Motive +29, Spellcraft +31, Stealth +16, Use Magic Device +27", 
-    "reflex": "+13", 
-    "cmd": "49 (can't be tripped)", 
-    "cmb": "+33 (+37 grapple)", 
-    "will": "+20", 
-    "url": "pfsrd://Bestiary 2/Monsters/Xacarba", 
-    "sr": "26", 
-    "organization": "solitary", 
-    "creature_subtype": "chaotic, evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Бестии, происходящие из самых тёмных уголков Бездны, закарбы - это манипуляция и разрушение, переплетающиеся между собой. Обладая печально известной способностью перенаправлять заклинания, эти змееподобные голиафы сеют хаос как в разуме, так и в теле, настраивая союзников друг против друга и упиваясь разрушениями, которые они при этом производят.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "210 (20d10+100)",
+  "reach": "15 футов",
+  "wisdom": "22",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "смена формы (любой гуманоид как быстрое действие, но всегда сохраняет одну змеиную черту, которая сводит на нет бонус к проверкам Маскировки; иной облик)",
+  "dr": "10/добро",
+  "name": "Закарба",
+  "base_attack": "+20",
+  "skills": "Акробатика +25 (+29 при прыжках), Блеф +30, Лазание +17, Дипломатия +27, Маскировка +27, Запугивание +27, Знание (магия) +31, Знание (любые два) +31, Языкознание +28, Внимание +29, Проницательность +29, Колдовство +31, Скрытность +16, Использование магических устройств +27",
+  "reflex": "+13",
+  "cmd": "49 (не может быть сбит с ног)",
+  "cmb": "+33 (+37 к захвату)",
+  "will": "+20",
+  "url": "pfsrd://Bestiary 2/Monsters/Xacarba",
+  "sr": "26",
+  "organization": "одиночка",
+  "creature_subtype": "хаотичный, злой, экстрапланарный"
 }

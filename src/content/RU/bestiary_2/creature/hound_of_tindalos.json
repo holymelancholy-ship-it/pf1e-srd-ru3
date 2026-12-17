@@ -1,92 +1,92 @@
 {
-    "dexterity": "21", 
-    "ac": "20, touch 15, flat-footed 15 (+5 Dex, +5 natural)", 
-    "special_attacks": "ripping gaze", 
-    "intelligence": "16", 
-    "melee": "bite +15 (2d6+3), 2 claws +15 (1d8+3)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "40 ft.", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Aklo", 
-    "strength": "17", 
-    "constitution": "16", 
-    "immune": "mind-affecting effects, poison", 
-    "treasure": "none", 
-    "init": "+9", 
-    "environment": "any", 
-    "source": "Bestiary 2", 
-    "charisma": "16", 
-    "fortitude": "+10", 
-    "spells": [
+  "dexterity": "21",
+  "ac": "20, касание 15, врасплох 15 (+5 Лвк, +5 естественная)",
+  "special_attacks": "пронзительный взгляд",
+  "intelligence": "16",
+  "melee": "укус +15 (2d6+3), 2 удара когтями +15 (1d8+3)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "40 футов",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "акло",
+  "strength": "17",
+  "constitution": "16",
+  "immune": "воздействующие на разум эффекты, яд",
+  "treasure": "нет",
+  "init": "+9",
+  "environment": "любая",
+  "source": "Bestiary 2",
+  "charisma": "16",
+  "fortitude": "+10",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 10; концентрация +13):</b></p>\n<ul>\n    <li>Постоянные - хождение по воздуху.</li>\n    <li>Неограниченно - невидимость, облако тумана, поиск существа.</li>\n    <li>3/день - высшее тайновидение (СЛ 20), замедление (СЛ 16), пространственный якорь, точный адрес, ускорение.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Боевые рефлексы, Бой вслепую, Жестокий удар, Улучшенная инициатива, Фехтование",
+  "senses": "ночное зрение 120 футов; Внимание +18",
+  "description": "Это чудовище выглядит как тощее, длиннолапое четвероногое животное с огромными бездушными глазами и зубастой пасть. Оно движется с грацией хищника.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Hound of Tindalos/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 10th; concentration +13)<p class=\"stat-block-2\">Constant-<i>air walk</i></p><p class=\"stat-block-2\">At will-<i>fog cloud</i>, <i>invisibility</i>, <i>locate creature</i></p><p class=\"stat-block-2\">3/day-<i>dimensional anchor</i>, <i>discern location</i>, <i>greater scrying</i> (DC 20), <i>haste</i>, <i>slow</i> (DC 16)</p>"
+          "body": "псы Тиндалоса передвигаются сквозь пространства образом, который другие существа не могут понять. Псы могут использовать высшую телепортацию (только на себя) раз в раунд в качестве быстрого действия и планарный переход (толькона себя) 3/день в качестве основного действия (УЗ 10). Пёс Тиндалоса может использовать эти способности где угодно, но в конце он должен оказаться в соседней клетке с любым статичным углом в физическом мире - например, у пола, стены или потолка (определяется ведущим). Временных углов, созданных тканью, плотью или небольшими предметами, недостаточно. Пёс Тиндалоса не может использовать эти способности, чтобы войти в строение со скруглённой архитектурой или выйти в открытое пространство.",
+          "name": "Вход с угла (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Hound of Tindalos/Special Abilities/Angled Entry",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "любое существо, не являющееся потусторонним, которое попытается прочесть мысли пса Тиндалоса или связаться с ним телепатически, получает 5d6 несмертельного урона и обязано пройти испытание Воли со СЛ 18 или оказаться в замешательстве на 2d4 раунда. Это эффект, воздействующий на разум. СЛ испытания зависит от Харизмы пса Тиндалоса.",
+          "name": "Потусторонний разум (Экс)",
+          "url": "pfsrd://Bestiary 2/Monsters/Hound of Tindalos/Special Abilities/Otherworldly Mind",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
+        {
+          "body": "5d6 режущего урона, 30 футов, испытание Стойкости со СЛ 18 отменяет эффект. Существо, успешно прошедшее испытание, становится невосприимчивым к взгляду этого пса на 24 часа. Урон, нанесённый пронзительным взглядом, можно снизить при помощи СУ, но взгляд преодолевает СУ/магия и режущее. СЛ испытания зависит от Харизмы пса Тиндалоса.",
+          "name": "Пронзительный взгляд (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Hound of Tindalos/Special Abilities/Ripping Gaze",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Blind-Fight, Combat Reflexes, Improved Initiative, Vital Strike, Weapon Finesse", 
-    "senses": "darkvision 120 ft.; Perception +18", 
-    "description": "This gaunt, long-limbed quadruped has huge, soulless eyes and a toothy maw. The lean creature moves with a predatory grace. ", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Hound of Tindalos/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Hounds of Tindalos move through the dimensions in ways other creatures cannot comprehend. They may use greater teleport (self only) once per round as a swift action and plane shift (self only) 3/day as a standard action (caster level 10th). A hound of Tindalos can use these powers anywhere, but its destination point must be adjacent to a fixed angle or corner in the physical environment, such as a wall, floor, or ceiling (as determined by the GM); temporary angles created by cloth, flesh, or small items are not sufficient. It cannot use these abilities to enter curved architecture or open outdoor environments.", 
-                    "name": "Angled Entry", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Hound of Tindalos/Special Abilities/Angled Entry", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Any non-outsider attempting to read the thoughts of a hound of Tindalos or communicate with it telepathically takes 5d6 points of nonlethal damage and must make a DC 18 Will save or become confused for 2d4 rounds. This is a mind-affecting effect. The save DC is Charisma-based.", 
-                    "name": "Otherworldly Mind", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Hound of Tindalos/Special Abilities/Otherworldly Mind", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "5d6 slashing damage, 30 feet, Fortitude DC 18 negates. A creature that succeeds on its save is immune to that hound's gaze for 24 hours. Damage caused by a ripping gaze can be defeated by damage reduction, but it bypasses DR/magic and slashing. The save DC is Charisma-based.", 
-                    "name": "Ripping Gaze", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Hound of Tindalos/Special Abilities/Ripping Gaze", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Hounds of Tindalos are otherworldly predators from beyond the bounds of known reality, usually appearing only when summoned by reckless spellcasters. Little is known about their nature outside of blood-spattered notes and deranged writings of the nearly insane survivors of their attacks. Although possessed of great cunning and cruel intellect, the hounds show no evidence of understanding or communicating with mortals. They enter the physical world on their own in pursuit of those who have trodden too much the netherways beyond time and reality&mdash;time travelers (be it physical travel or simply divinatory glimpses forward or backward in time) and creatures that teleport without regard to how this movement impacts subtle magical currents in the multiverse particularly draw their interest.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }
-    ], 
-    "hp": "85 (10d10+30)", 
-    "wisdom": "21", 
-    "creature_type": "Outsider", 
-    "special_qualities": "angled entry, otherworldly mind", 
-    "dr": "10/magic", 
-    "name": "Hound of Tindalos", 
-    "base_attack": "+10", 
-    "skills": "Acrobatics +18 (+22 jump), Intimidate +16, Knowledge (arcana) +16, Knowledge (geography) +13, Knowledge (planes) +16, Perception +18, Sense Motive +18, Stealth +18, Survival +18", 
-    "reflex": "+12", 
-    "cmd": "28 (32 vs. trip)", 
-    "cmb": "+13", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 2/Monsters/Hound of Tindalos", 
-    "organization": "solitary or pack (2-12)", 
-    "creature_subtype": "evil, extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Псы Тиндалоса - это потусторонние хищники, выходящие за пределы известной реальности, обычно появляющиеся только тогда, когда их вызывают безрассудные заклинатели. Мало что известно об их природе, кроме залитых кровью заметок и ненормальных писаний почти безумных выживших после их нападений. Хотя псы обладают большой хитростью и жестоким интеллектом, они не демонстрируют никаких доказательств понимания или общения со смертными. Они сами входят в физический мир, преследуя тех, кто слишком далеко ступил в потусторонний мир за пределами времени и реальности, - путешественников во времени (будь то физическое путешествие или просто гадательные взгляды вперед или назад во времени) и существ, которые телепортируются, независимо от того, как это движение влияет на тонкие магические потоки в мультивселенной, особенно привлекают их внимание.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "85 (10d10+30)",
+  "wisdom": "21",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "вход с угла, потусторонний разум",
+  "dr": "10/магия",
+  "name": "Пес Тиндалоса",
+  "base_attack": "+10",
+  "skills": "Акробатика +18 (+22 при прыжках), Внимание +18, Выживание +18, Запугивание +16, Знание (география) +13, Знание (магия) +16, Знание (планы) +16, Проницательность +18, Скрытность +18",
+  "reflex": "+12",
+  "cmd": "28 (32 против сбивания с ног)",
+  "cmb": "+13",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 2/Monsters/Hound of Tindalos",
+  "organization": "одиночка или стая (2-12)",
+  "creature_subtype": "злой, экстрапланарный"
 }

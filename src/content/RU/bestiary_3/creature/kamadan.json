@@ -1,125 +1,125 @@
 {
-    "dexterity": "15", 
-    "ac": "17, touch 12, flat-footed 14 (+2 Dex, +1 dodge, +5 natural, -1 size)", 
-    "special_attacks": "breath weapon (30-ft. cone, sleep, Fortitude DC 15 negates, usable every 1d4 rounds), pounce", 
-    "intelligence": "5", 
-    "racial_modifiers": "+4 Acrobatics, +4 Stealth", 
-    "melee": "bite +7 (1d6+3), 2 claws +7 (1d3+3), snakes +2 (1d4+1)", 
-    "cr": "4", 
-    "xp": "1,200", 
-    "speed": "40 ft.", 
-    "alignment": "NE", 
-    "size": "Large", 
-    "languages": "Aklo", 
-    "strength": "17", 
-    "constitution": "16", 
-    "space": "10 ft.", 
-    "treasure": "standard", 
-    "init": "+2", 
-    "environment": "temperate or warm plains", 
-    "source": "Bestiary 3", 
-    "charisma": "9", 
-    "fortitude": "+7", 
-    "type": "creature", 
-    "feats": "Combat Reflexes, Dodge, Mobility", 
-    "senses": "darkvision 60 ft., low-light vision, scent; Perception +8", 
-    "description": "This large leopard has six colorful snakes, hissing and ready to strike, sprouting from its shoulders.", 
-    "sections": [
+  "dexterity": "15",
+  "ac": "18, касание 13, врасплох 15 (+2 Лвк, +5 естественная, +1 уклонение)",
+  "special_attacks": "губительное дыхание (30-футовый конус, сон, Стойкость со СЛ 15 отменяет, применяется каждые 1d4 раунда), наскок",
+  "intelligence": "5",
+  "racial_modifiers": "+4 к Акробатике, +4 к Скрытности",
+  "melee": "укус +7 (1d6+3), 2 удара когтями +7 (1d3+3), змеи +2 (1d4+1)",
+  "cr": "4",
+  "xp": "1200",
+  "speed": "40 футов",
+  "alignment": "НЗ",
+  "size": "Крупный (длинный)",
+  "languages": "акло",
+  "strength": "17",
+  "constitution": "16",
+  "space": "10 футов",
+  "treasure": "обычные",
+  "init": "+2",
+  "environment": "умеренные или жаркие равнины",
+  "source": "Bestiary 3",
+  "charisma": "9",
+  "fortitude": "+7",
+  "type": "creature",
+  "feats": "Боевые рефлексы, Подвижность, Уворот",
+  "senses": "ночное зрение 60 футов, нюх, сумеречное зрение; Внимание +8",
+  "description": "У этого большого леопарда из плеч растут шесть разноцветных змей, шипящих и готовых нанести удар.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Kamadan/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Kamadan/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A kamadan can exhale a cone of gas that makes living creatures fall asleep for 5 minutes (Fortitude DC 15 negates). Slapping or wounding awakens a creature put to sleep by this attack, but normal noise does not. This is a sleep effect. The save DC is Constitution-based.", 
-                    "name": "Breath Weapon", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Kamadan/Special Abilities/Breath Weapon", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A kamadan's snakes attack simultaneously; this is always a secondary attack.", 
-                    "name": "Snakes", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Kamadan/Special Abilities/Snakes", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "камадан может выдыхать конус газа, который заставляет живых существ заснуть на 5 минут (испытание Стойкости со СЛ 15 отменяет). Пощёчина или ранение пробуждают существо, усыплённое этой атакой, но обычный шум — нет. Это эффект сна. СЛ испытания основана на Выносливости.",
+          "name": "Губительное дыхание (Breath Weapon) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Kamadan/Special Abilities/Breath Weapon",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Kamadans are wicked hunters that enjoy stalking and toying with prey, especially when their quarry is relatively intelligent. When a kamadan attacks, it first uses its soporific breath, then pounces on any targets that remain awake. Kamadans stand about 3 feet at the shoulder, about 9 feet long and weighing up to 500 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Although kamadans are certainly magical creatures, they share many psychological and sociological traits with other big cats. Even when hunting alone to avoid competition, a kamadan is often a member of a larger pride. In areas where wildlife or natives are more powerful, kamadan packs are more likely to hunt as a unit.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Kamadans prefer underground lairs, but settle for rocky outcroppings or dens inside brambles or other thick bushes, and they use their snakes to manipulate the bones and baubles of their prey into decorative arrangements. Occasionally, a kamadan shares its lair with another creature, but only if the other creature is more powerful or plies the kamadan regularly with tributes of food and treasure.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though the above statistics represent the most common breed of kamadan, two rarer but more dangerous variants are detailed in brief below.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "url": "pfsrd://Bestiary 3/Monsters/Kamadan/Dusk Kamadan (CR +1)", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p id=\"dusk-kamadan\">A dusk kamadan has midnight black fur and snakes bearing black and red ring patterns on their bodies. A dusk kamadan has the advanced creature template, and its snakes have a poisonous bite: Snakes:", 
-                    "name": "Dusk Kamadan Snake Venom", 
-                    "source": "Bestiary 3", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Kamadan/Dusk Kamadan (CR +1)/Dusk Kamadan Snake Venom", 
-                    "contracted": "injury", 
-                    "effect": "1d2 Constitution", 
-                    "subtype": "poison", 
-                    "cure": "2 consecutive saves", 
-                    "frequency": "1/round for 6 rounds", 
-                    "save": "Fortitude DC 17", 
-                    "type": "affliction"
-                }
-            ], 
-            "name": "Dusk Kamadan (CR +1)", 
-            "source": "Bestiary 3"
-        }, 
-        {
-            "url": "pfsrd://Bestiary 3/Monsters/Kamadan/Polar Kamadan (CR +2)", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p id=\"polar-kamadan\">A polar kamadan has white fur with black spots like a snow leopard. Its snakes are furred as well. A polar kamadan has the advanced creature template and batlike wings that grant it a fly speed of 60 ft. (average). The breath weapon of a polar kamadan is particularly cold&mdash;those who succumb to it also suffer 1d4 points of Dexterity damage from numbness.</p>", 
-                    "source": "Bestiary 3", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Polar Kamadan (CR +2)", 
-            "source": "Bestiary 3"
+          "body": "змеи камадана атакуют одновременно; это всегда вспомогательная атака.",
+          "name": "Змеи (Snakes) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Kamadan/Special Abilities/Snakes",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "42 (5d10+15)", 
-    "reach": "5 ft. (10 ft. with snakes)", 
-    "wisdom": "12", 
-    "creature_type": "Magical Beast", 
-    "name": "Kamadan", 
-    "base_attack": "+5", 
-    "skills": "Acrobatics +6 (+10 when jumping), Perception +8, Stealth +6", 
-    "reflex": "+6", 
-    "cmd": "22 (26 vs. trip)", 
-    "cmb": "+9", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary 3/Monsters/Kamadan", 
-    "organization": "solitary, pair, or pack (3-9)"
+      ]
+    },
+    {
+      "body": "<p>Камаданы — ужасающие охотники, которым нравится выслеживать и играть с добычей, особенно когда добыча относительно разумна. Когда камадан атакует, он сначала использует усыпляющее дыхание, а затем набрасывается на любые цели, которые остаются бодрствующими. Камаданы достигают около 3 футов в холке, около 9 футов в длину и весят до 500 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя камаданы, безусловно, волшебные существа, они имеют много общих психологических и социологических черт с другими крупными кошками. Даже охотясь в одиночку, чтобы избежать конкуренции, камадан часто является членом более крупного прайда. В районах, где дикая природа или местные жители более могущественны, стаи камаданов с большей вероятностью будут охотиться как единое целое.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Камаданы предпочитают подземные логова, но также селятся и в обнажениях скал или среди ежевики или других густых кустов, и они используют своих змей для точных манипуляций костями и безделушками, оставшимися от добычи, в декоративных композициях. Иногда камадан делит своё логово с другим существом, но только если другое существо более могущественно или регулярно приносит камадану дань едой и сокровищами.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя приведённые выше параметры отражают наиболее распространённую породу камадана, ниже кратко описаны два более редких, но более опасных варианта.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "url": "pfsrd://Bestiary 3/Monsters/Kamadan/Dusk Kamadan (CR +1)",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p id=\"dusk-kamadan\">A dusk kamadan has midnight black fur and snakes bearing black and red ring patterns on their bodies. A dusk kamadan has the advanced creature template, and its snakes have a poisonous bite: Snakes:",
+          "name": "Dusk Kamadan Snake Venom",
+          "source": "Bestiary 3",
+          "url": "pfsrd://Bestiary 3/Monsters/Kamadan/Dusk Kamadan (CR +1)/Dusk Kamadan Snake Venom",
+          "contracted": "ранение",
+          "effect": "1d2 Constitution",
+          "subtype": "poison",
+          "cure": "2 consecutive saves",
+          "frequency": "1/round for 6 rounds",
+          "save": "Fortitude DC 17",
+          "type": "affliction"
+        }
+      ],
+      "name": "Dusk Kamadan (CR +1)",
+      "source": "Bestiary 3"
+    },
+    {
+      "url": "pfsrd://Bestiary 3/Monsters/Kamadan/Polar Kamadan (CR +2)",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p><b>Сумеречный камадан (Dusk Kamadan) (КО +1):</b> у сумеречного камадана полуночно-чёрный мех и змеи с чёрно-красными кольцевыми узорами на теле. У сумеречного камадана усиленный шаблон, а его змеи обладают ядовитым укусом: Змеи — ранение; <i>испытание</i> Стойкости со СЛ 17; <i>частота</i> 1/раунд в течение 6 раундов; <i>действие</i> 1d2 урона Выносливости; <i>лечение</i> 2 испытания подряд.</p>",
+          "source": "Bestiary 3",
+          "type": "section"
+        }
+      ],
+      "name": "Polar Kamadan (CR +2)",
+      "source": "Bestiary 3"
+    }
+  ],
+  "hp": "42 (5d10+15)",
+  "reach": "5 футов (10 футов для змей)",
+  "wisdom": "12",
+  "creature_type": "Волшебный зверь",
+  "name": "Камадан",
+  "base_attack": "+5",
+  "skills": "Акробатика +6 (+10 при прыжках), Внимание +8, Скрытность +6",
+  "reflex": "+6",
+  "cmd": "22 (26 против сбивания с ног)",
+  "cmb": "+9",
+  "will": "+2",
+  "url": "pfsrd://Bestiary 3/Monsters/Kamadan",
+  "organization": "одиночка, пара или стая (3-9)"
 }

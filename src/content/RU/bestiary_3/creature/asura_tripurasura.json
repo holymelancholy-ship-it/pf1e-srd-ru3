@@ -1,117 +1,117 @@
 {
-    "dexterity": "14", 
-    "ac": "16, touch 16, flat-footed 13 (+2 Dex, +1 dodge, +1 insight, +2 size)", 
-    "intelligence": "13", 
-    "racial_modifiers": "-4 Acrobatics when jumping, +6 Escape Artist, +4 Perception", 
-    "resist": "acid 10, electricity 10", 
-    "melee": "sting +7 (1d4-1 plus poison)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "20 ft.", 
-    "alignment": "LE", 
-    "size": "Tiny", 
-    "languages": "Common, Infernal", 
-    "strength": "8", 
-    "constitution": "12", 
-    "immune": "curse effects, disease, poison", 
-    "treasure": "standard", 
-    "init": "+2", 
-    "environment": "any (Hell)", 
-    "source": "Bestiary 3", 
-    "charisma": "13", 
-    "fortitude": "+4", 
-    "spells": [
+  "dexterity": "14",
+  "ac": "14, касание 14, врасплох 11 (+2 Лвк, +1 уклонение, +1 проницательность)",
+  "intelligence": "13",
+  "racial_modifiers": "+6 к Изворотливости, +4 к Вниманию",
+  "resist": "кислота 10, электричество 10",
+  "melee": "жало +7 (1d4-1 и яд)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "20 футов",
+  "alignment": "ПЗ",
+  "size": "Маленький",
+  "languages": "всеобщий, дьявольский",
+  "strength": "8",
+  "constitution": "12",
+  "immune": "эффекты проклятья, болезни, яд",
+  "treasure": "обычные",
+  "init": "+2",
+  "environment": "любая (Преисподняя)",
+  "source": "Bestiary 3",
+  "charisma": "13",
+  "fortitude": "+4",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 6; концентрация +7):</b></p>\n<ul>\n    <li>Постоянные - обнаружение магии.</li>\n    <li>Неограниченно - плавное падение.</li>\n    <li>3/день - левитация, поиск предмета, паучьи лапы.</li>\n    <li>1/неделю - божественное откровение (6 вопросов, УЗ 12).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Уворот, Фехтование",
+  "senses": "ночное зрение 60 футов, обнаружение магии; Внимание +10",
+  "description": "У этого маленького чудовища тело мускулистого человека, корона из рогов с оборками и глаза, сияющие, как рубины.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Asura/Tripurasura/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th; concentration +7)<p class=\"stat-block-2\">Constant-<i>detect magic</i></p><p class=\"stat-block-2\">At will-<i>feather fall</i></p><p class=\"stat-block-2\">3/day-<i>levitate, locate object, spider climb</i></p><p class=\"stat-block-2\">1/week-<i>commune</i> (6 questions, CL 12th)</p>"
+          "body": "У трипурасуры есть только одна альтернативная форма - когда она использует смену формы, она всегда появляется как тот же небольшой гуманоид. Большинство принимает форму гномов или человеческих детей.",
+          "name": "Смена формы (Change Shape) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Asura/Tripurasura/Special Abilities/Change Shape",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "Трипурасура и предметы, которые она несёт, считаются находящимися под действием заклинания необнаружимость. Заклинатель должен преуспеть в проверке уровня заклинателя со СЛ 14, чтобы преодолеть этот эффект.",
+          "name": "Неуловимость (Elusive) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Asura/Tripurasura/Special Abilities/Elusive",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "Язык - ранение; Испытание: Стойкости со СЛ 12; Частота: 1/раунд на 6 раундов; Эффект: 1d2 урона Мудрости; Лечение: 1 испытание.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Asura/Tripurasura/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Tripurasura Venom",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Asura/Tripurasura/Special Abilities/Poison/Tripurasura Venom",
+              "contracted": "ранение",
+              "effect": "1d2 Wisdom damage",
+              "subtype": "poison",
+              "cure": "1 save",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 12",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Weapon Finesse", 
-    "senses": "darkvision 60 ft., detect magic; Perception +10", 
-    "description": "This tiny monstrosity has the body of a well-muscled man, a crown of frilled horns, and eyes that glow like rubies.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Asura/Tripurasura/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "The tripurasura has only one alternative form&mdash;when it uses change shape, it always appears as the same Small humanoid. Most take the form of gnomes or human children.", 
-                    "name": "Change Shape", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Asura/Tripurasura/Special Abilities/Change Shape", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "The tripurasura and items it carries are considered to be under the effects of a nondetection spell. A caster must succeed at a DC 14 caster level check to overcome this effect.", 
-                    "name": "Elusive", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Asura/Tripurasura/Special Abilities/Elusive", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Tongue:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Asura/Tripurasura/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Tripurasura Venom", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Asura/Tripurasura/Special Abilities/Poison/Tripurasura Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d2 Wisdom damage", 
-                            "subtype": "poison", 
-                            "cure": "1 save", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 12", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Tripurasuras, or sly ones, are among the weakest asuras, manifestations not of divine mistakes but instead creations of the most powerful of asuras exhibiting their loathing of the gods by creating blasphemous mockeries of their creations. A newly created tripurasura most commonly exists for one of two reasons: to give an asurendra sage the raw materials it needs to create more powerful asuras, or to seek out mortals&mdash;especially mortal spellcasters&mdash;to recruit into the asura cause.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Using its power to assume a pleasing or innocuous form, a tripurasura wanders the world, seeking pious mortals to corrupt. When it encounters a promising spellcaster (typically one who has some sort of link to a church or religion, but not necessarily a divine spellcaster), the tripurasura presents itself as an apprentice, pilgrim, or other type of curious student eager to learn from the spellcaster. The tripurasura keeps its true nature and its powers hidden, and seeks opportunities to steer its &ldquo;master&rdquo; away from decisions it might have made in good conscience to acts that promote the collapse of religious belief, faith, and society. When, as it inevitably does, the wayward spellcaster runs afoul of justice or is confronted by those seeking revenge, the tripurasura fades away to watch the final stage of the spellcaster's fall from grace, then seeks a new victim in another city or region.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Some spellcasters, on the other hand, actually seek out these tiny fiends to employ as familiars. A tripurasura greatly values these opportunities, since it need not abandon its master once its work is done and can continue to spread its agenda for as long as its master survives. A spellcaster must be lawful evil, at least 7th level, and have the Improved Familiar feat to gain a tripurasura as a familiar.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "19 (3d10+3); fast healing 2", 
-    "wisdom": "15", 
-    "creature_type": "Outsider", 
-    "special_qualities": "change shape (any Small humanoid; alter self), elusive", 
-    "dr": "5/cold iron or good", 
-    "name": "Asura, Tripurasura", 
-    "base_attack": "+3", 
-    "skills": "Acrobatics +8 (+4 when jumping), Appraise +4, Bluff +7, Escape Artist +8, Knowledge (arcana) +4, Knowledge (planes) +7, Perception +10, Perform (dance) +5, Spellcraft +4, Stealth +14", 
-    "reflex": "+3", 
-    "cmd": "14", 
-    "cmb": "+3", 
-    "will": "+5; +2 vs. enchantments", 
-    "url": "pfsrd://Bestiary 3/Monsters/Asura/Tripurasura", 
-    "organization": "solitary, pair, or gang (3-10)", 
-    "creature_subtype": "asura, evil, extraplanar, lawful"
+      ]
+    },
+    {
+      "body": "<p>Трипурасуры или коварные, являются одними из самых слабых асуров, проявлением не божественных ошибок, а творениями самых могущественных из асуров, демонстрирующих своё отвращение к богам, создавая кощунственные издевательства над творениями. Вновь созданная трипурасура обычно существует по одной из двух причин: чтобы дать мудрецу асурендры сырьё, необходимое для создания более могущественных асуров или для поиска смертных - особенно смертных заклинателей - для вербовки в дело асуров.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Используя свою силу, чтобы принять приятную или безобидную форму, трипурасура странствует по миру, ища набожных смертных, чтобы развратить их. Когда он сталкивается с многообещающим заклинателем (обычно с тем, кто имеет какую-то связь с церковью или религией, но не обязательно с божественным заклинателем), трипурасура представляет собой ученика, паломника или другого любопытного послушника, стремящегося учиться у окружающих заклинателей. Трипурасура скрывает свою истинную природу и свои силы и ищет возможности увести «учителя» от решений, которые тот мог бы принять с чистой совестью, к действиям, способствующим краху религиозных верований, веры и общества. Когда, что неизбежно происходит, своенравный заклинатель сталкивается с правосудием или сталкивается с теми, кто жаждет мести, трипурасура исчезает, чтобы увидеть заключительную стадию падения заклинателя, потерявшего добродетели, а затем ищет новую жертву в другом городе или регионе.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Некоторые заклинатели, с другой стороны, действительно ищут этих маленьких бестий, чтобы использовать их в качестве фамильяров. Трипурасура очень ценит эти возможности, так как ему не нужно отказываться от своего хозяина после того, как работа сделана, и он может продолжать распространять свои планы до тех пор, пока хозяин жив. Заклинатель должен быть принципиальным злым, по крайней мере, 7-го уровня и обладать чертой Улучшенный фамильяр, чтобы получить трипурасуру в качестве фамильяра.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "19 (3d10+3); быстрое исцеление 2",
+  "wisdom": "15",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "смена формы (любой небольшой гуманоид; иной облик), неуловимость",
+  "dr": "5/холодное железо или добро",
+  "name": "Трипурасура",
+  "base_attack": "+3",
+  "skills": "Акробатика +8 (+4 при прыжках), Оценка +4, Блеф +7, Изворотливость +8, Знание (магия) +4, Знание (планы) +7, Внимание +10, Исполнение (танец) +5, Колдовство +4, Скрытность +14",
+  "reflex": "+3",
+  "cmd": "14",
+  "cmb": "+3",
+  "will": "+5",
+  "url": "pfsrd://Bestiary 3/Monsters/Asura/Tripurasura",
+  "organization": "одиночка, пара или группа (3-10)",
+  "creature_subtype": "asura, злой, экстрапланарный, принципиальный"
 }

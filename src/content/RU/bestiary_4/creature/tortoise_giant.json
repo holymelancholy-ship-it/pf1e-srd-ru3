@@ -1,88 +1,88 @@
 {
-    "dexterity": "7", 
-    "ac": "16, touch 8, flat-footed 16 (\u20132 Dex, +8 natural)", 
-    "intelligence": "2", 
-    "racial_modifiers": "\u20134 Perception for sound\u2013based checks", 
-    "melee": "bite +4 (1d6+3)", 
-    "cr": "1", 
-    "xp": "400", 
-    "speed": "10 ft.", 
-    "alignment": "N", 
-    "size": "Medium", 
-    "strength": "14", 
-    "constitution": "16", 
-    "treasure": "none", 
-    "init": "\u20132", 
-    "environment": "warm deserts or islands", 
-    "source": "Bestiary 4", 
-    "charisma": "9", 
-    "fortitude": "+8", 
-    "type": "creature", 
-    "feats": "Endurance, Great Fortitude", 
-    "senses": "low-light vision; Perception +7", 
-    "description": "This tortoise is half the height of a human, and has a domed shell, leathery skin, and a long neck.", 
-    "sections": [
+  "dexterity": "7",
+  "ac": "16, касание 8, врасплох 16 (−2 Лвк, +8 естественная броня)",
+  "intelligence": "2",
+  "racial_modifiers": "−4 к Вниманию, основанному на слухе",
+  "melee": "укус +4 (1d6+3)",
+  "cr": "1",
+  "xp": "400",
+  "speed": "10 футов",
+  "alignment": "Н",
+  "size": "Средний",
+  "strength": "14",
+  "constitution": "16",
+  "treasure": "нет",
+  "init": "-2",
+  "environment": "тёплые пустыни или острова",
+  "source": "Bestiary 4",
+  "charisma": "9",
+  "fortitude": "+8",
+  "type": "creature",
+  "feats": "Двужильный, Внушительная стойкость",
+  "senses": "сумеречное зрение, нюх; Внимание +7",
+  "description": "Эта черепаха в половину роста человека, у неё куполообразный панцирь, жёсткая кожа и длинная шея.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Tortoise/Giant/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Tortoise/Giant/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A tortoise that fails a Swim check by 5 or more does not sink.", 
-                    "name": "Buoyant", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Tortoise/Giant/Special Abilities/Buoyant", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a move action, a tortoise can pull its extremities and head into its shell. It can't move or attack as long as it remains in this state, but its armor bonus from natural armor increases by 4 as long as it does. It may end this state as a move action.", 
-                    "name": "Shell", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Tortoise/Giant/Special Abilities/Shell", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A tortoise's speed is never modified by armor or encumbrance.", 
-                    "name": "Slow and Steady", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Tortoise/Giant/Special Abilities/Slow and Steady", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "черепаха, которая провалила проверку Плавания на 5 или более, не тонет.",
+          "name": "Подъёмная сила (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Tortoise/Giant/Special Abilities/Buoyant",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>Giant tortoises typically live on tropical islands without large predators. Despite their impressive shells, their slow speed makes them easy prey, especially for vermin and other creatures that consume their eggs. Tortoises are herbivores, and can survive for months or even years without food or water. Despite being poor swimmers, their buoyancy and long necks capable mean they can survive for significant periods at sea.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
+          "body": "в качестве действия перемещения черепаха может втянуть свои конечности и голову в панцирь. Она не может двигаться или атаковать, пока остаётся в этом состоянии, но её бонус к броне от естественной брони увеличивается на 4, пока она это делает. Она может завершить это состояние действием перемещения.",
+          "name": "Панцирь (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Tortoise/Giant/Special Abilities/Shell",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
         {
-            "body": "<p>A typical giant tortoise is 3-1/2 feet tall to the top of the shell and weighs 500 pounds.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
+          "body": "скорость черепахи никогда не зависит от брони или нагрузки.",
+          "name": "Медленно, но верно (Экс)",
+          "url": "pfsrd://Bestiary 4/Monsters/Tortoise/Giant/Special Abilities/Slow and Steady",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "hp": "22 (3d8+9)", 
-    "wisdom": "13", 
-    "creature_type": "Animal", 
-    "special_qualities": "buoyant, shell, slow and steady", 
-    "name": "Tortoise, Giant", 
-    "base_attack": "+2", 
-    "skills": "Perception +7 (+3 for sound\u2013based checks)", 
-    "reflex": "+1", 
-    "cmd": "12 (16 vs. trip)", 
-    "cmb": "+4", 
-    "will": "+2", 
-    "url": "pfsrd://Bestiary 4/Monsters/Tortoise/Giant", 
-    "organization": "solitary, pair, or herd (6\u201312)"
+      ]
+    },
+    {
+      "body": "<p>Гигантские черепахи обычно обитают на тропических островах, где нет крупных хищников. Несмотря на впечатляющий панцирь, их медленная скорость делает их лёгкой добычей, особенно для паразитов и других существ, которые поедают их яйца. Черепахи — травоядные животные и могут выживать месяцами или даже годами без пищи или воды. Несмотря на то, что они плохие пловцы, их подъёмная сила и длинные шеи позволяют им выживать в море в течение длительного времени.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Типичная гигантская черепаха достигает 3,5 футов в высоту до верха панциря и весит 500 фунтов.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "22 (3d8+9)",
+  "wisdom": "13",
+  "creature_type": "Животное",
+  "special_qualities": "подъёмная сила, панцирь, медленно, но верно",
+  "name": "Гигантская черепаха",
+  "base_attack": "+2",
+  "skills": "Внимание +7 (+3 к Вниманию, основанному на слухе)",
+  "reflex": "+1",
+  "cmd": "12 (16 против сбивания с ног)",
+  "cmb": "+4",
+  "will": "+2",
+  "url": "pfsrd://Bestiary 4/Monsters/Tortoise/Giant",
+  "organization": "одиночка, пара или стадо (6–12)"
 }

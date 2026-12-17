@@ -1,111 +1,111 @@
 {
-    "dexterity": "14", 
-    "ac": "33, touch 21, flat-footed 31 (+7 armor, +2 Dex, +10 insight, +5 natural, -1 size)", 
-    "special_attacks": "energy drain (2 levels, DC 30), shift fate, snip thread", 
-    "intelligence": "21", 
-    "resist": "acid 30, electricity 30, fire 30", 
-    "melee": "shears +21/+21/+16 (1d8+12/15-20 plus energy drain), touch +11 (energy drain)", 
-    "cr": "18", 
-    "xp": "153,600", 
-    "speed": "40 ft. (30 ft. with armor)", 
-    "alignment": "LN", 
-    "size": "Large", 
-    "languages": "Common, Giant, Sylvan; tongues", 
-    "strength": "25", 
-    "constitution": "30", 
-    "space": "10 ft.", 
-    "treasure": "double (+3 hide armor, shears, golden thread worth 500 gp, other treasure)", 
-    "init": "+16", 
-    "environment": "cold mountains", 
-    "source": "Bestiary 3", 
-    "charisma": "31", 
-    "immune": "cold, energy drain, negative energy", 
-    "fortitude": "+18", 
-    "spells": [
+  "dexterity": "14",
+  "ac": "34, касание 22, врасплох 32 (+2 Лвк, +7 броня, +5 естественная, +10 проницательность)",
+  "special_attacks": "вытягивание жизни (2 уровня, СЛ 30), сдвиг судьбы, обрезать нить",
+  "intelligence": "21",
+  "resist": "кислота 30, электричество 30, огонь 30",
+  "melee": "ножницы +21/+21/+16 (1d8+12/15-20 и вытягивание жизни), касание +11 (вытягивание жизни)",
+  "cr": "18",
+  "xp": "153600",
+  "speed": "40 футов (30 футов в броне)",
+  "alignment": "ПН",
+  "size": "Крупный (высокий)",
+  "languages": "всеобщий, великаний, сильван; полиглот",
+  "strength": "25",
+  "constitution": "30",
+  "space": "10 футов",
+  "treasure": "удвоенные (+3 сыромятный доспех, ножницы, золотая нить стоимостью 500 зм, другие сокровища)",
+  "init": "+16",
+  "environment": "холодные горы",
+  "source": "Bestiary 3",
+  "charisma": "31",
+  "immune": "холод",
+  "fortitude": "+18",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 18; концентрация +28):</b></p>\n<ul>\n    <li>Постоянно - защита от смерти, видение будущего, высшее мистическое зрение, сокрытие разума, полиглот, истинное зрение.</li>\n    <li>Неограниченно - проклятие (СЛ 23), прорицание, высшее рассеивание магии, гейс/миссия, видение, путешествие с ветром (только на себя).</li>\n    <li>1/день - лабиринт, миг предвидения, быстрый убийственный фантазм (СЛ 24), слово силы: смерть, остановка времени, жуть (СЛ 29).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Защитная стойка, Боевые рефлексы, Крепкий орешек<sup>Д</sup>, Внушительная стойкость, Внушительная стойкость+, Улучшенная инициатива, Стальная воля+, Молниеносная реакция+, Стальная воля, Молниеносная реакция, Быстрое псевдозаклинание (убийственный фантазм)",
+  "senses": "круговой обзор, слепозрение 120 футов, сумеречное зрение, высшее мистическое зрение, истинное зрение; Внимание +30",
+  "description": "Эта высокая, суровая женщина заплетает свои длинные светлые волосы в косы. Она носит катушку с золотыми нитками и пару ножниц.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Norn/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 18th; concentration +28)<p class=\"stat-block-2\">Constant-<i>death ward</i>, <i>foresight</i>, <i>greater arcane sight</i>, <i>mind blank</i>, <i>tongues</i>, <i>true seeing</i></p><p class=\"stat-block-2\">At will-<i>bestow curse</i> (DC 23), <i>divination</i>, <i>greater dispel magic</i>, <i>geas/quest</i>, <i>vision</i>, <i>wind walk</i> (self only)</p><p class=\"stat-block-2\">1/day-<i>maze</i>, <i>moment of prescience</i>, quickened<i> phantasmal killer</i> (DC 24), <i>power word kill</i>, <i>time stop</i>, <i>weird</i> (DC 29)</p>"
+          "body": "в качестве основного действия до трёх раз в день, но не чаще одного раза в 1d4 раунда, норна может создать золотую нить, связанную с судьбой существа, а затем попытаться обрезать её своими ножницами. Целевое существо должно находиться в пределах 120 футов и в пределах прямой видимости норны. Цель немедленно получает 20d6 единиц урона (Стойкость со СЛ 30 для получения половины урона). Если цель умирает от этого урона, норна перерезала нить - в этом случае цель может быть возвращена к жизни только чудом, желанием или божественным вмешательством. Это эффект смерти. СЛ испытания основана на Харизме.",
+          "name": "Обрезать нить (Snip Thread) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Norn/Special Abilities/Fated",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "ножницы норны считаются +5 мифраловым острым быстрым скимитаром, но только для норны.",
+          "name": "Ножницы (Shears) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Norn/Special Abilities/Shears",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве прерывающего действия норна может заставить любую цель в пределах 120 футов перебросить испытание - эта способность должна быть использована сразу после броска испытания, и цель должна подчиниться результату второго броска.",
+          "name": "Сдвиг судьбы (Shift Fate) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Norn/Special Abilities/Shift Fate",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "норна добавляет свой модификатор Харизмы в качестве интуитивного бонуса к КБ и к проверкам инициативы.",
+          "name": "Судьба (Fated) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Norn/Special Abilities/Snip Thread",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Combat Expertise, Combat Reflexes, DiehardB, Great Fortitude, Improved Great Fortitude, Improved Initiative, Improved Iron Will, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Quicken Spell-Like Ability (phantasmal killer)", 
-    "senses": "all-around vision, blindsight 120 ft., low-light vision, greater arcane sight, true seeing; Perception +30", 
-    "description": "This towering, stern woman wears her long blonde hair in braids. She carries a reel of golden thread and a pair of shears.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Norn/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A norn adds her Charisma modifier as an insight bonus to AC and on initiative checks.", 
-                    "name": "Fated", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Norn/Special Abilities/Fated", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A norn's shears function as a +5 mithral keen speed scimitar, but only for a norn.", 
-                    "name": "Shears", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Norn/Special Abilities/Shears", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As an immediate action, a norn can force any one target within 120 feet to reroll a saving throw&mdash;this ability must be used immediately after the saving throw is rolled, and the target must abide by the result of this second roll.", 
-                    "name": "Shift Fate", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Norn/Special Abilities/Shift Fate", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a standard action up to three times per day but no more often than once every 1d4 rounds, a norn may produce a golden thread linked to a creature's fate and then attempt to snip it short with her shears. The target creature must be within 120 feet and in the norn's line of sight. The target immediately takes 20d6 points of damage (Fortitude DC 30 for half). If the target dies from this damage, the norn has cut through the thread&mdash;in this case, the target may only be restored to life via miracle, wish, or divine intervention. This is a death effect. The Save DC is Charisma-based.", 
-                    "name": "Snip Thread", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Norn/Special Abilities/Snip Thread", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Ancient beyond imagining, the norns are a race of powerful women who hold in their hands the physical manifestation of fate and destiny in the form of golden thread. They watch over all life, intervening with reluctance when called upon or with a vengeance when the strands of fate are twisted and abused by lesser beings. Worshiped as gods by some, the norns do little to discourage this veneration.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A norn stands 14 feet tall and weighs 800 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "270 (20d6+200); regeneration 10 (cold iron)", 
-    "reach": "10 ft.", 
-    "wisdom": "24", 
-    "defensive_abilities": "death ward, fated, foresight, mind blank, never surprised or flat-footed", 
-    "creature_type": "Fey", 
-    "special_qualities": "change shape (humanoid; alter self or giant form II)", 
-    "dr": "15/cold iron", 
-    "name": "Norn", 
-    "base_attack": "+10", 
-    "skills": "Bluff +23, Craft (cloth) +18, Heal +11, Intimidate +30, Knowledge (all) +18, Perception +30, Perform (oratory) +18, Sense Motive +30, Use Magic Device +23", 
-    "reflex": "+18", 
-    "cmd": "40", 
-    "cmb": "+18", 
-    "will": "+21; +8 vs. mind-affecting spells and effects; +4 vs. death spells and effects", 
-    "url": "pfsrd://Bestiary 3/Monsters/Norn", 
-    "sr": "29", 
-    "organization": "solitary, pair, or trio"
+      ]
+    },
+    {
+      "body": "<p>Норны настолько древние, что нельзя вообразить. Это народ могущественных женщин, которые держат в своих руках физическое воплощение судьбы и предназначения в виде золотой нити. Они наблюдают за всей жизнью, вмешиваясь с неохотой, когда их призывают, или с местью, когда нити судьбы скручиваются и искажаются низшими существами. Почитаемые некоторыми как боги, норны мало что делают, чтобы воспрепятствовать этому почитанию.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Норна достигает 14 футов в высоту и весит 800 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "270 (20d6+200); быстрое исцеление 10 (холодное железо)",
+  "reach": "10 футов",
+  "wisdom": "24",
+  "defensive_abilities": "защита от смерти, судьба, видение будущего, сокрытие разума, не может быть застигнут в расплох или распластан",
+  "creature_type": "Фея",
+  "special_qualities": "смена формы (гуманоид; иной облик или облик великана II)",
+  "dr": "15/холодное железо",
+  "name": "Норна",
+  "base_attack": "+10",
+  "skills": "Блеф +23, Ремесло (одежда) +18, Лечение +11, Запугивание +30, Знание (все) +18, Внимание +30, Исполнение (ораторское искусство) +18, Проницательность +30, Использование магических устройств +23",
+  "reflex": "+18",
+  "cmd": "40",
+  "cmb": "+18",
+  "will": "+21",
+  "url": "pfsrd://Bestiary 3/Monsters/Norn",
+  "sr": "29",
+  "organization": "одиночка, пара или тройка"
 }

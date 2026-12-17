@@ -1,86 +1,86 @@
 {
-    "dexterity": "12", 
-    "ac": "20, touch 9, flat-footed 19 (+1 Dex, +11 natural, -2 size)", 
-    "intelligence": "15", 
-    "melee": "4 tentacles +10 (1d6+5 plus slime)", 
-    "cr": "7", 
-    "xp": "3,200", 
-    "speed": "10 ft., swim 60 ft.", 
-    "alignment": "LE", 
-    "size": "Huge", 
-    "languages": "Aboleth, Aklo, Aquan, Undercommon", 
-    "strength": "20", 
-    "constitution": "22", 
-    "space": "15 ft.", 
-    "treasure": "double", 
-    "init": "+5", 
-    "environment": "any aquatic", 
-    "source": "Bestiary", 
-    "charisma": "17", 
-    "fortitude": "+8", 
-    "spells": [
+  "dexterity": "12",
+  "ac": "22, касание 11, врасплох 21 (+1 Лвк, +11 естественная)",
+  "intelligence": "15",
+  "melee": "4 щупальца +10 (1d6+5 и слизистая оболочка)",
+  "cr": "7",
+  "xp": "3200",
+  "speed": "10 футов, плавание 60 футов",
+  "alignment": "ПЗ",
+  "size": "Огромный (высокий)",
+  "languages": "аболетский, акван, акло, подземный",
+  "strength": "20",
+  "constitution": "22",
+  "space": "15 футов",
+  "treasure": "удвоенные",
+  "init": "+5",
+  "environment": "любая водная",
+  "source": "Bestiary",
+  "charisma": "17",
+  "fortitude": "+8",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 16):</b></p>\n<ul>\n    <li>Неограниченно - вуаль (СЛ 19), завораживающий узор (СЛ 15), иллюзорная стена (СЛ 17), мистический мираж (СЛ 18), программируемый образ (СЛ 19), собственный образ (СЛ 20), устойчивый образ (СЛ 18).</li>\n    <li>3/день - подчинение чудовища (СЛ 22).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Молниеносная реакция, Стальная воля, Уверенное владение оружием (щупальце), Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов; Внимание +14",
+  "description": "По бокам этого трёхглазого рыбоподобного существа извиваются четыре длинных щупальца, а всё его тело покрыто толстым слоем густой прозрачной слизи.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary",
+      "url": "pfsrd://Bestiary/Monsters/Aboleth/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 16th)<p class=\"stat-block-2\">At will-<i>hypnotic pattern</i> (DC 15), <i>illusory wall</i> (DC 17), <i>mirage arcana</i> (DC 18), <i>persistent image</i> (DC 18), <i>programmed image</i> (DC 19), <i>project image</i> (DC 20), <i>veil</i> (DC 19)</p><p class=\"stat-block-2\">3/day-<i>dominate monster</i> (DC 22)</p>"
+          "body": "находясь под водой, аболет может исторгнуть из себя облако прозрачной слизи. Все существа, находящиеся рядом с аболетом, должны каждый раунд успешно проходить испытание Стойкости со СЛ 20 или потерять способность дышать воздухом (но получить способность дышать под водой) на 3 часа. Повторный контакт с облаком слизи и провал нового испытания продлевает эффект на 3 часа. СЛ испытания зависит от Выносливости аболета.",
+          "name": "Облако слизи (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Aboleth/Special Abilities/Mucus Cloud",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
+        },
+        {
+          "body": "существо, которое аболет ударил щупальцем, должно пройти испытание Стойкости со СЛ 20, или его кожа и плоть за 1d4 раунда превратятся в прозрачную, покрытую слизью оболочку. Новая «плоть» существа очень мягкая и нежная, поэтому снижает Выносливость на 4 на всё время своего существования. Если поражённое существо не увлажнять, его плоть быстро высыхает и трескается, причиняя 1d12 урона каждые 10 минут. Исцеление от болезней и аналогичные эффекты возвращают плоть существа в обычное состояние, но невосприимчивость к болезням от этой атаки не спасает. СЛ испытания зависит от Выносливости аболета.",
+          "name": "Слизистая оболочка (Экс)",
+          "url": "pfsrd://Bestiary/Monsters/Aboleth/Special Abilities/Slime",
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Improved Initiative, Iron Will, Lightning Reflexes, Weapon Focus (tentacle)", 
-    "senses": "darkvision 60 ft.; Perception +14", 
-    "description": "Four long tentacles writhe from this three-eyed fish-like creature's flanks, and its green body glistens with thick, clear slime.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary", 
-            "url": "pfsrd://Bestiary/Monsters/Aboleth/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "While underwater, an aboleth exudes a cloud of transparent slime. All creatures adjacent to an aboleth must succeed on a DC 20 Fortitude save each round or lose the ability to breathe air (but gain the ability to breathe water) for 3 hours. Renewed contact with an aboleth's mucus cloud and failing another save extends the effect for another 3 hours. The save DC is Constitution-based.", 
-                    "name": "Mucus Cloud", 
-                    "url": "pfsrd://Bestiary/Monsters/Aboleth/Special Abilities/Mucus Cloud", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A creature hit by an aboleth's tentacle must succeed on a DC 20 Fortitude save or his skin and flesh transform into a clear, slimy membrane over the course of 1d4 rounds. The creature's new &ldquo;flesh&rdquo; is soft and tender, reducing its Constitution score by 4 as long as it persists. If the creature's flesh isn't kept moist, it dries quickly and the victim takes 1d12 points of damage every 10 minutes. Remove disease and similar effects can restore an afflicted creature to normal, but immunity to disease offers no protection from this attack. The save DC is Constitution-based.", 
-                    "name": "Slime", 
-                    "url": "pfsrd://Bestiary/Monsters/Aboleth/Special Abilities/Slime", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>As befits their hideous primeval appearance, the hermaphroditic aboleths are among the world's oldest forms of life. Ancient even when the gods first turned their eyes to the Material Plane, the aboleths have always existed apart from other mortal life, alien and cold and endlessly plotting. They once ruled the world with vast empires, and today view most other forms of life as either food or slaves&mdash;and sometimes both. They disdain the gods and see themselves as the true masters of creation. An aboleth is 25 feet long and weighs 6,500 pounds.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>In the darkest reaches of the sea, aboleths still dwell in grotesque cities built in nauseating and cyclopean styles. There they are served by countless slaves culled from every nation, air-breathing and aquatic alike, although the air-breathing slaves are doubly bound by magic and the need to constantly replenish their water-breathing ability via the excretions of their aboleth masters. Lone aboleths are often advance scouts for these hidden cities, seeking out new slaves.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "84 (8d8+48)", 
-    "reach": "15 ft.", 
-    "wisdom": "17", 
-    "creature_type": "Aberration", 
-    "name": "Aboleth", 
-    "base_attack": "+6", 
-    "skills": "Bluff +11, Intimidate +14, Knowledge (any one) +13, Perception +14, Spellcraft +13, Swim +24", 
-    "reflex": "+5", 
-    "cmd": "24 (can't be tripped)", 
-    "cmb": "+13", 
-    "will": "+11", 
-    "url": "pfsrd://Bestiary/Monsters/Aboleth", 
-    "aura": "mucus cloud (5 feet)", 
-    "organization": "solitary, pair, brood (3-6), or shoal (7-19)", 
-    "creature_subtype": "aquatic"
+      ]
+    },
+    {
+      "body": "<p>Аболеты - гермафродиты, являющиеся одной из старейших форм жизни, что лишь подтверждается их жутким первобытным обликом. Они были древними уже тогда, когда боги впервые обратили свой взор на Материальный план. Отчуждённые и равнодушные аболеты всегда держались особняком от прочих смертных, плетя свои коварные замыслы во мрачных глубинах. Когда-то их огромные империи правили миром, поэтому аболеты до сих пор воспринимают большинство прочих существ как еду или рабов, причём одно другому не мешает. Они презирают богов и считают себя повелителями мира. Длина аболета в среднем составляет 25 футов, а вес - 6 500 фунтов.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Аболеты обитают в глубинах морских впадин, в городах, чья циклопическая архитектура принимает тошнотворные формы. В городах аболетам прислуживают бесчисленные рабы как из подводных народов, так и из сухопутных, причём последние удерживаются как магией, так и необходимостью постоянно поддерживать способность дыхания под водой при помощи выделений своих древних хозяев. Аболеты-одиночки зачастую выступают в роли разведчиков, ищущих новых рабов для служения в глубинных городах.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "84 (8d8+48)",
+  "reach": "15 футов",
+  "wisdom": "17",
+  "creature_type": "Аберрация",
+  "name": "Аболет",
+  "base_attack": "+6",
+  "skills": "Блеф +11, Внимание +14, Запугивание +14, Знание (одно любое) +13, Колдовство +13, Плавание +24",
+  "reflex": "+5",
+  "cmd": "24 (нельзя сбить с ног)",
+  "cmb": "+13",
+  "will": "+11",
+  "url": "pfsrd://Bestiary/Monsters/Aboleth",
+  "aura": "mucus cloud (5 feet)",
+  "organization": "одиночка, пара, выводок (3-6) или стая (7-19)",
+  "creature_subtype": "подводный"
 }

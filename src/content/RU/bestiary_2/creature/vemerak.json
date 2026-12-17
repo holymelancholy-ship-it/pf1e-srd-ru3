@@ -1,95 +1,95 @@
 {
-    "dexterity": "17", 
-    "ac": "29, touch 11, flat-footed 26 (+3 Dex, +18 natural, -2 size)", 
-    "special_attacks": "breath weapon (90-foot line, 14d8 acid damage, DC 24 half, once every 1d4 rounds), constrict (tentacles 1d6+5 or claws 1d8+11), earthquake", 
-    "intelligence": "5", 
-    "resist": "sonic 20", 
-    "melee": "bite +22 (2d6+11), 2 claws +22 (1d8+11 plus grab), 3 tentacles +19 (1d6+5 plus grab)", 
-    "cr": "14", 
-    "xp": "38,400", 
-    "speed": "40 ft., burrow 20 ft., climb 40 ft.", 
-    "alignment": "CE", 
-    "size": "Huge", 
-    "languages": "Aklo", 
-    "strength": "32", 
-    "constitution": "23", 
-    "space": "15 ft.", 
-    "treasure": "standard", 
-    "init": "+7", 
-    "environment": "any underground", 
-    "source": "Bestiary 2", 
-    "charisma": "22", 
-    "immune": "acid, electricity, disease, mind-affecting, poison", 
-    "fortitude": "+13", 
-    "type": "creature", 
-    "feats": "Awesome Blow, Great Fortitude, Improved Bull Rush, Improved Initiative, Multiattack, Power Attack, Toughness, Weapon Focus (bite), Weapon Focus (claws)", 
-    "senses": "darkvision 60 ft., tremorsense 30 ft.; Perception +23", 
-    "description": "This huge monstrosity seems like some alien, clawed insect, with vaguely humanoid features and three tentacular tails.", 
-    "sections": [
+  "dexterity": "17",
+  "ac": "31, касание 13, врасплох 28 (+3 Лвк, +18 естественная)",
+  "special_attacks": "губительное дыхание (90-футовая линия, 14d8 урона кислотой, СЛ 24 - 1/2 урона, применяется раз в 1d4 раунда), сдавливание (щупальца 1d6+5 или удар когтями 1d8+11), землетрясение",
+  "intelligence": "5",
+  "resist": "звук 20",
+  "melee": "укус +22 (2d6+11), 2 удара когтями +22 (1d8+11 и захват), 3 щупальца +19 (1d6+5 и захват)",
+  "cr": "14",
+  "xp": "38400",
+  "speed": "40 футов, рытье 20 футов, лазание 40 футов",
+  "alignment": "ХЗ",
+  "size": "Огромный (высокий)",
+  "languages": "акло",
+  "strength": "32",
+  "constitution": "23",
+  "space": "15 футов",
+  "treasure": "обычные",
+  "init": "+7",
+  "environment": "любое подземелье",
+  "source": "Bestiary 2",
+  "charisma": "22",
+  "immune": "кислота, электричество, болезни, воздействующие на разум эффекты, яд",
+  "fortitude": "+13",
+  "type": "creature",
+  "feats": "Сметающий удар, Внушительная стойкость, Таран+, Улучшенная инициатива, Мультиатака, Сокрушительный удар, Живучесть, Уверенное владение оружием (укус), Уверенное владение оружием (удар когтями)",
+  "senses": "ночное зрение 60 футов, виброчувствительность 30 футов; Внимание +23",
+  "description": "Это огромное чудовище похоже на какое-то инопланетное когтистое насекомое, с неопределенно гуманоидными чертами лица и тремя хвостами-щупальцами.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 2",
+      "url": "pfsrd://Bestiary 2/Monsters/Vemerak/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 2", 
-            "url": "pfsrd://Bestiary 2/Monsters/Vemerak/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A vemerak's acidic breath weapon has no effect on inorganic or undead material. If the breath weapon deals damage to a living fleshy creature, the acid creates a transparent cloud of foul-smelling vapor that fills that creature's space and persists for 1 round. Any creature in or passing through the cloud must make a DC 24 Fortitude save or be nauseated for 1d4 rounds. This cloud is a poison effect. The save DCs are Constitution-based.", 
-                    "name": "Breath Weapon", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Vemerak/Special Abilities/Breath Weapon", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "As a full-round action, a vemerak can burrow its tentacles, legs, and mouth into the ground&mdash;this action does not provoke attacks of opportunity. At the start of the next round, it creates an effect identical to an earthquake spell (CL 17th). A vemerak can maintain this zone of trembling earth indefinitely, as long as it continues to take full-round actions to maintain the effect.", 
-                    "name": "Earthquake", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Vemerak/Special Abilities/Earthquake", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A unique form of magic-resistant mold grows upon the body of a vemerak. This mold is the source of the vemerak's spell resistance. When the vemerak moves, the mold exudes a cloud of spores in a 30-foot radius that acts as a targeted greater dispel magic (CL 17th) against the highest caster level magical effect the cloud touches as part of the vemerak's move that turn.", 
-                    "name": "Spore Cloud", 
-                    "url": "pfsrd://Bestiary 2/Monsters/Vemerak/Special Abilities/Spore Cloud", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 2", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "кислотное губительное дыхание вемерака не действует на неорганический материал или нежить. Если губительное дыхание наносит урон живому существу из плоти, кислота создаёт прозрачное облако зловонного пара, которое заполняет пространство этого существа и сохраняется в течение 1 раунда. Любое существо, находящееся в облаке или проходящее через него, должно пройти испытание Стойкости со СЛ 24, иначе его будет тошнить в течение 1d4 раундов. Это облако имеет эффект яда. СЛ испытания основана на Выносливости.",
+          "name": "Губительное дыхание (Breath Weapon) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Vemerak/Special Abilities/Breath Weapon",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>Huge and otherworldly, the vemerak is a monster known as much for its disturbing appearance as its violent and cruel disposition.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
-        }, 
+          "body": "в качестве действия полного хода вемерак может зарываться щупальцами, ногами и ртом в землю - это действие не провоцирует внеочередные атаки. В начале следующего раунда оно создает эффект, идентичный заклинанию землетрясение (УЗ 17). Вемерак может поддерживать дрожь земли в этой области неопределённо долго, пока продолжает совершать действия полного хода для поддержания эффекта.",
+          "name": "Землетрясение (Earthquake) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Vemerak/Special Abilities/Earthquake",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
+        },
         {
-            "body": "<p>A vemerak is 10 feet tall and 20 feet long, its tentacle-like tails adding a further 15 feet to its length. It weighs just over 6 tons. Caverns that serve as lairs to these creatures invariably possess disturbing shrines where the creatures offer up portions of every meal to dark gods that dwell deep below the sane world&mdash;as a result, many believe that vemeraks exist as the physical manifestation of the will of a particularly violent and insane deity.</p>", 
-            "source": "Bestiary 2", 
-            "type": "section"
+          "body": "на теле вемерака вырастает уникальная форма устойчивой к магии плесени. Эта плесень является для вемерака источником устойчивости к магии. Когда вемерак движется, плесень источает облако спор в радиусе 30 футов, которое действует как прицельное высшее рассеивание магии (УЗ 17) против магического эффекта самого высокого уровня заклинателя, которого касается облако как часть движения вемерака в этом ходу.",
+          "name": "Облако спор (Spore Cloud) (Св)",
+          "url": "pfsrd://Bestiary 2/Monsters/Vemerak/Special Abilities/Spore Cloud",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 2",
+          "type": "ability"
         }
-    ], 
-    "hp": "195 (17d8+119)", 
-    "reach": "15 ft.", 
-    "wisdom": "16", 
-    "creature_type": "Aberration", 
-    "dr": "5/-", 
-    "name": "Vemerak", 
-    "base_attack": "+12", 
-    "skills": "Climb +19, Perception +23", 
-    "reflex": "+8", 
-    "cmd": "38 (50 vs. trip)", 
-    "cmb": "+25 (+29 grapple)", 
-    "will": "+13", 
-    "url": "pfsrd://Bestiary 2/Monsters/Vemerak", 
-    "aura": "spore cloud (30 ft.)", 
-    "sr": "25", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Огромный и чуждый, вемерак - чудовище, известное не только своим пугающим внешним видом, но и жестоким нравом.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    },
+    {
+      "body": "<p>Вемерак достигает 10 футов в высоту и 20 футов в длину, а его щупальцеобразные хвосты увеличивают длину ещё на 15 футов. Весит чуть более 6 тонн. В пещерах, служащих логовом для этих существ, неизменно есть тревожные святилища, где существа предлагают порции каждого приёма пищи тёмным богам, живущим глубоко под разумным миром - в результате многие верят, что вемераки существуют как физическое проявление воли особо жестокого и безумного божества.</p>",
+      "source": "Bestiary 2",
+      "type": "section"
+    }
+  ],
+  "hp": "195 (17d8+119)",
+  "reach": "15 футов",
+  "wisdom": "16",
+  "creature_type": "Аберрация",
+  "dr": "5/-",
+  "name": "Вемерак",
+  "base_attack": "+12",
+  "skills": "Лазание +19, Внимание +23",
+  "reflex": "+8",
+  "cmd": "38 (50 против сбивания с ног)",
+  "cmb": "+25 (+29 к захвату)",
+  "will": "+13",
+  "url": "pfsrd://Bestiary 2/Monsters/Vemerak",
+  "aura": "облако спор (30 футов)",
+  "sr": "25",
+  "organization": "одиночка"
 }

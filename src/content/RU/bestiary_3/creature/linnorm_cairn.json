@@ -1,109 +1,109 @@
 {
-    "dexterity": "24", 
-    "ac": "35, touch 13, flat-footed 28 (+7 Dex, +22 natural, -4 size)", 
-    "special_attacks": "breath weapon, constrict (tail, 2d6+19), death curse", 
-    "intelligence": "5", 
-    "racial_modifiers": "Acrobatics (+4 when jumping), +8 Stealth", 
-    "melee": "bite +29 (3d8+13/19-20 plus poison), 2 claws +29 (2d6+13), tail +24 (3d6+6 plus grab)", 
-    "cr": "18", 
-    "xp": "153,600", 
-    "speed": "40 ft., climb 40 ft., fly 100 ft. (average)", 
-    "alignment": "CE", 
-    "size": "Gargantuan", 
-    "languages": "Aklo, Draconic, Sylvan", 
-    "strength": "37", 
-    "constitution": "26", 
-    "space": "20 ft.", 
-    "treasure": "triple", 
-    "init": "+11", 
-    "environment": "cold hills", 
-    "source": "Bestiary 3", 
-    "charisma": "27", 
-    "immune": "acid, curse effects, energy drain, mind-affecting effects, negative energy, paralysis, poison, sleep", 
-    "fortitude": "+20", 
-    "type": "creature", 
-    "feats": "Blind-Fight, Cleave, Great Cleave, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Skill Focus (Perception), Vital Strike", 
-    "senses": "darkvision 60 ft., low-light vision, scent, true seeing; Perception +24", 
-    "description": "Pallid and horribly gaunt, this enormous but emaciated dragonlike creature has two forearms and no wings.", 
-    "sections": [
+  "dexterity": "24",
+  "ac": "39, касание 17, врасплох 32 (+7 Лвк, +22 естественная)",
+  "special_attacks": "губительное дыхание, сдавливание (хвост, 2d6+19), смертельное проклятие",
+  "intelligence": "5",
+  "racial_modifiers": "Акробатика (+4 при прыжках), +8 Скрытность",
+  "melee": "укус +29 (3d8+13/19-20 и яд), 2 удара когтями +29 (2d6+13), хвост +24 (3d6+6 и захват)",
+  "cr": "18",
+  "xp": "153600",
+  "speed": "40 футов, лазание 40 футов, полёт 100 футов (средняя манёвренность)",
+  "alignment": "ХЗ",
+  "size": "Гигантский (высокий)",
+  "languages": "акло, драконий, сильван",
+  "strength": "37",
+  "constitution": "26",
+  "space": "20 футов",
+  "treasure": "утроенные",
+  "init": "+11",
+  "environment": "холодные холмы",
+  "source": "Bestiary 3",
+  "charisma": "27",
+  "immune": "кислота, эффекты проклятий, вытягивание жизни, воздействующие на разум эффекты, негативная энергия, паралич, яд, сон",
+  "fortitude": "+20",
+  "type": "creature",
+  "feats": "Бой вслепую, Бойня, Бойня+, Улучшенный критический удар (укус), Улучшенная инициатива, Жестокий удар+, Молниеносная реакция, Сокрушительный удар, Эксперт (Внимание), Жестокий удар",
+  "senses": "ночное зрение 60 футов, сумеречное зрение, нюх, истинное зрение; Внимание +24",
+  "description": "У этого бледного и ужасно измождённого, огромного, но истощённого драконоподобного существа две руки, но нет крыльев.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Linnorm/Cairn/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Linnorm/Cairn/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Once every 1d4 rounds as a standard action, a cairn linnorm can expel a 60-foot cone of acidic bile, dealing 18d8 points of acid damage to all creatures struck. In addition, this bile is infused with negative energy, and inflicts 1d4 negative levels on all creatures struck by it. A successful DC 28 Reflex save halves the damage and completely negates the negative levels. The save DC is Constitution-based.", 
-                    "name": "Breath Weapon", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Linnorm/Cairn/Special Abilities/Breath Weapon", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Curse of Decay: save Will DC 28; effect the creature takes 1 point of Constitution damage per day, and ages at an accelerated rate of 1 year per day, eventually incurring all of the penalties of old age but none of the benefits.", 
-                    "name": "Death Curse", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Linnorm/Cairn/Special Abilities/Death Curse", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Bite:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Linnorm/Cairn/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Cairn Linnorm Venom", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Linnorm/Cairn/Special Abilities/Poison/Cairn Linnorm Venom", 
-                            "contracted": "injury", 
-                            "effect": "4d6 acid damage and 1d6 Constitution drain", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 10 rounds", 
-                            "save": "Fortitude DC 28", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "один раз каждые 1d4 раунда в качестве основного действия курганный линнорм может извергнуть 60-футовый конус кислотной желчи, наносящий 18d8 урона кислотой всем существам в области действия. Кроме того, эта желчь наполнена негативной энергией и накладывает 1d4 отрицательных уровня всем подвергнутым её действию существам. Успешное испытание Реакции со СЛ 28 уменьшает урон вдвое и полностью отменяет отрицательные уровни. СЛ испытания основана на Выносливости.",
+          "name": "Губительное дыхание (Breath Weapon) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Linnorm/Cairn/Special Abilities/Breath Weapon",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>Cairn linnorms prefer to dwell in necropolises, amid reaches of burial mounds, or in caverns below the scorched earth of legendary battlefields. These linnorms particularly relish the flavor of undead flesh&mdash;while they cannot consume incorporeal undead, regions they haunt are typically barren of corporeal undead not canny enough to avoid the cairn linnorm's ravenous appetite. An incredibly powerful undead creature might use a cairn linnorm as a guardian, manipulating the dragon while it selects a cairn or tomb well within the linnorm's territory. While cairn linnorms will not hesitate to feed on undead creatures they encounter, some ancient superstition shared by all of their kind prevents them from actually entering a tomb or other enclosed burial site unless granted permission by the tomb's undead denizens or a priest devoted to the religion associated with the site. Likewise, a cairn linnorm somehow caught within a tomb large enough to contain it prefers not to leave without securing similar permission to do so. These limitations are purely psychological, and if pressed (such as by an enemy seeking to use a tomb entrance as a defense), a cairn linnorm can break such restrictions.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
+          "body": "<dfn>Проклятие разложения (Curse of Decay):</dfn> Испытание: Воли со СЛ 28; Действие: существо получает 1 пункт урона Выносливости в день и стареет ускоренно на 1 год в день, в конечном итоге получая все штрафы старости, но не получая никаких преимуществ.",
+          "name": "Смертельное проклятие (Death Curse) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Linnorm/Cairn/Special Abilities/Death Curse",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
         {
-            "body": "<p>A cairn linnorm is 60 feet long and weighs 12,000 pounds.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
+          "body": "Укус - ранение; Испытание: Стойкости со СЛ 28; Частота: 1/раунд до 10 раундов; Действие: 4d6 урона кислотой и потеря 1d6 пунктов Выносливости; Лечение: 2 испытания подряд.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Linnorm/Cairn/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Cairn Linnorm Venom",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Linnorm/Cairn/Special Abilities/Poison/Cairn Linnorm Venom",
+              "contracted": "ранение",
+              "effect": "4d6 acid damage and 1d6 Constitution drain",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 10 rounds",
+              "save": "Fortitude DC 28",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "hp": "290 (20d12+160); regeneration 10 (cold iron)", 
-    "reach": "20 ft.", 
-    "wisdom": "20", 
-    "defensive_abilities": "freedom of movement", 
-    "creature_type": "Dragon", 
-    "dr": "15/cold iron", 
-    "name": "Linnorm, Cairn", 
-    "base_attack": "+20", 
-    "skills": "Climb +33, Fly +13, Perception +24, Stealth +26, Swim +28", 
-    "reflex": "+21", 
-    "cmd": "54 (can't be tripped)", 
-    "cmb": "+37 (+41 grapple)", 
-    "will": "+17", 
-    "url": "pfsrd://Bestiary 3/Monsters/Linnorm/Cairn", 
-    "sr": "29", 
-    "organization": "solitary"
+      ]
+    },
+    {
+      "body": "<p>Курганные линнормы предпочитают жить в некрополях, среди могильных курганов или в пещерах под выжженной землёй легендарных полей сражений. Эти линнормы особенно наслаждаются вкусом плоти нежити - хотя они не могут потреблять бестелесную нежить, регионы, в которых они обитают, обычно лишены телесной нежити, достаточно неосторожной, чтобы не избежать ненасытного аппетита курганных линнормов. Невероятно могущественное существо-нежить может использовать курганного линнорма в качестве стража, манипулируя драконом, пока выбирает пирамиду или гробницу на территории линнорма. В то время как курганные линнормы без колебаний питаются нежитью, с которой сталкиваются, некоторые древние суеверия, разделяемые всеми их видами, не позволяют им фактически войти в гробницу или другое закрытое место захоронения, если не будет получено разрешение от нежити гробницы или священника, определённой религии, связанной с этим местом. Точно так же курганный линнорм, каким-то образом попавший в гробницу, достаточно большую, чтобы вместить его, предпочитает не покидать её, не получив на это аналогичного разрешения. Эти ограничения являются чисто психологическими, и если на них надавить (например, враг пытается использовать вход в гробницу в качестве защиты), курганный линнорм может нарушить такие ограничения.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Длина курганного линнорма - 60 футов, а вес - 12 000 фунтов.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "290 (20d12+160); регенерация 10 (холодное железо)",
+  "reach": "20 футов",
+  "wisdom": "20",
+  "defensive_abilities": "свобода движений",
+  "creature_type": "Дракон",
+  "dr": "15/холодное железо",
+  "name": "Курганный линнорм",
+  "base_attack": "+20",
+  "skills": "Лазание +33, Полет +13, Внимание +24, Скрытность +26, Плавание +28",
+  "reflex": "+21",
+  "cmd": "54 (не может быть сбит с ног)",
+  "cmb": "+37 (+41 к захвату)",
+  "will": "+17",
+  "url": "pfsrd://Bestiary 3/Monsters/Linnorm/Cairn",
+  "sr": "29",
+  "organization": "одиночка"
 }

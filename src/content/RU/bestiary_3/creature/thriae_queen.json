@@ -1,138 +1,138 @@
 {
-    "dexterity": "11", 
-    "ac": "33, touch 8, flat-footed 33 (+25 natural, -2 size)", 
-    "special_attacks": "launch merope, spawn soldiers", 
-    "intelligence": "20", 
-    "resist": "acid 20", 
-    "melee": "+2 axiomatic light mace +35/+30/+25/+20 (2d6+11/19-20), sting +27 (2d8+4/19-20 plus poison)", 
-    "cr": "18", 
-    "xp": "153,600", 
-    "speed": "30 ft., fly 50 ft. (good)", 
-    "alignment": "LN", 
-    "size": "Huge", 
-    "languages": "Common, Sylvan, Thriae; telepathy 300 ft.", 
-    "strength": "28", 
-    "constitution": "25", 
-    "space": "15 ft.", 
-    "treasure": "double (+2 axiomatic light mace, other treasure)", 
-    "init": "+4", 
-    "environment": "any", 
-    "source": "Bestiary 3", 
-    "charisma": "28", 
-    "immune": "poison, sonic", 
-    "fortitude": "+15", 
-    "spells": [
+  "dexterity": "11",
+  "ac": "35, касание 10, врасплох 35 (+25 естественная)",
+  "special_attacks": "прыск меропы, рождение солдат",
+  "intelligence": "20",
+  "resist": "кислота 20",
+  "melee": "<i>+2 праведная лёгкая булава</i> +35/+30/+25/+20 (2d6+11/19–20), жало +27 (2d8+4/19–20 и яд)",
+  "cr": "18",
+  "xp": "153600",
+  "speed": "30 футов, полёт 50 футов (хорошая маневренность)",
+  "alignment": "ПН",
+  "size": "Огромный (высокий)",
+  "languages": "всеобщий, сильван, фрии; телепатия 300 футов",
+  "strength": "28",
+  "constitution": "25",
+  "space": "15 футов",
+  "treasure": "удвоенные (<i>+2 праведная лёгкая булава</i>, другие сокровища)",
+  "init": "+4",
+  "environment": "любая",
+  "source": "Bestiary 3",
+  "charisma": "28",
+  "immune": "звук, яд",
+  "fortitude": "+15",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 20; концентрация +29):</b></p>\n<ul>\n<li>постоянные — <i>истинное зрение</i>, <i>обнаружение тайных дверей</i>;</li>\n<li>неограниченно — <i>высшее тайновидение</i> (СЛ 26), <i>дневной свет</i>, <i>исцеление от болезней</i>, <i>нейтрализация яда</i>, <i>разговор с мёртвым</i> (СЛ 22), <i>чтение мыслей</i> (СЛ 21);</li>\n<li>3/день — быстрое <i>замедление</i> (СЛ 22), <i>восстановление</i>, <i>гигантские насекомые</i> (6 ос или 8 пчёл), <i>массовое исцеление критических ранений</i>, <i>поиск пути</i>, <i>приворот (чудовище)</i> (СЛ 23), <i>яд</i> (СЛ 23);</li>\n<li>1/день — <i>видение будущего</i>, <i>массовое излечение</i>, <i>регенерация</i>.</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Бдительность, Боевая магия, Быстрое псевдозаклинание (<i>замедление</i>), Защитная стойка, Критическая точность, Преодолевающая магия, Преодолевающая магия&#43;, Стальная воля, Стальная воля&#43;, Уверенное владение оружием (лёгкая булава), Улучшенная инициатива, Улучшенный критический удар (жало), Улучшенный критический удар (лёгкая булава)",
+  "senses": "<i>истинное зрение</i>, ночное зрение 60 футов, <i>обнаружение тайных дверей</i>, сумеречное зрение; Внимание +37",
+  "description": "У этой высокой, стройной женщины с фиолетовой кожей нижнюю часть тела похожа на насекомое, на лбу имеются усики, а на спине — крылья пчелы.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 20th; concentration +29)<p class=\"stat-block-2\">Constant-<i>detect secret doors</i>, <i>true seeing</i></p><p class=\"stat-block-2\">At will-<i>daylight</i>, <i>detect thoughts</i> (DC 21), <i>greater scrying</i> (DC 26), <i>neutralize poison</i>, <i>remove disease</i>, <i>speak with dead</i> (DC 22)</p><p class=\"stat-block-2\">3/day-<i>charm monster</i> (DC 23), <i>find the path</i>, <i>giant vermin</i> (8 bees or 6 wasps), <i>mass cure critical wounds</i>, <i>poison</i> (DC 23), <i>restoration, slow</i> (DC 22)</p><p class=\"stat-block-2\">1/day-<i>foresight</i>, <i>mass heal</i>, quickened <i>regenerate</i></p>"
+          "body": "фрии-королева покрыта тонким слоем меропы, действующим как магический барьер для направленных на неё заклинаний. Эффект аналогичен постоянному воздействию заклинания <i>отражение заклинаний</i>. Оболочка отражает максимум восемь кругов заклинаний — при обращении эффекта заклинания оболочка истощается на значение круга отражённого заклинания. Королева восстанавливает эту оболочку со скоростью один круг за раунд. Заклинание, превышающее текущий максимум мероповой оболочки, не отражается и снижает её значение до 0. Заклинания, не преодолевающий устойчивость к магии королевы, не снижают эффективность мероповой оболочки таким образом.",
+          "name": "Мероповая оболочка (Merope Coat) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen/Special Abilities/Launch Merope",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "фрии-королева может в качестве основного действия прыснуть потоком меропы из железы в нижней части своего тела по линии 60 футов. При этом она может контролировать чистоту испускаемой меропы, либо вредя, либо исцеляя коснувшихся существ. Если фрии-королева решает сделать свою меропу вредной, все существа в области действия получают 20d8 урона кислотой (испытание Реакции со СЛ 29 уменьшает урон вдвое). Кроме того, любое существо в области действия также ошеломлено на 1d4 раунда (или на 1 раунд при успешном испытании Реакции). Если она использует меропу для исцеления, та исцеляет всех живых существ в области действия на 10d8. Фрии-королева может использовать эту способность каждые 1d4 раунда. СЛ испытания основана на Выносливости.",
+          "name": "Прыск меропы (Launch Merope) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen/Special Abilities/Merope Coat",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "три раза в день в качестве основного действия фрии-королева может родить большой рой ос, по сути считающийся четырьмя отдельными роями ос, занимающими все прилегающие к ней клетки. Эти рои не причиняют вреда ни одной фрии, и хотя они перемещаются вместе с королевой, рои не могут покинуть её. Рои существуют пока не будут уничтожены или не пройдёт 1 час, после чего погибают сами по себе.",
+          "name": "Рождение солдат (Spawn Soldiers) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen/Special Abilities/Spawn Soldiers",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
+        },
+        {
+          "body": "жало — ранение; <i>Испытание:</i> Стойкости со СЛ 29; <i>Частота:</i> 1/раунд до 6 раундов; <i>Действие:</i> 1d6 урона Вын; <i>Лечение:</i> 2 испытания подряд.",
+          "name": "Яд (Poison) (Экс)",
+          "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen/Special Abilities/Poison",
+          "sections": [
+            {
+              "name": "Thriae Seer Venom",
+              "source": "Bestiary 3",
+              "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen/Special Abilities/Poison/Thriae Seer Venom",
+              "contracted": "ранение",
+              "effect": "1d6 Constitution plus staggered for 1 round",
+              "subtype": "poison",
+              "cure": "2 consecutive saves",
+              "frequency": "1/round for 6 rounds",
+              "save": "Fortitude DC 29",
+              "type": "affliction"
+            }
+          ],
+          "ability_types": {
+            "ability_type": "Экс"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Alertness, Combat Casting, Combat Expertise, Critical Focus, Greater Spell Penetration, Improved Critical (sting), Improved Critical (light mace), Improved Initiative, Improved Iron Will, Iron Will, Quicken Spell-Like Ability (regenerate), Spell Penetration, Weapon Focus (light mace)", 
-    "senses": "darkvision 60 ft., detect secret doors, low-light vision, true seeing; Perception +37", 
-    "description": "This towering, shapely, purple-skinned woman has an insectile lower body, antennae on her brow, and the wings of a bee.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "A thriae queen can launch a stream of merope from a gland in her lower body in a 60-foot line as a standard action. A thriae queen using this ability can control the purity of the merope she launches, which makes it either harm those it touches or heal them. If a thriae queen chooses to make her merope harmful, all creatures in the area of effect take 20d8 points of acid damage (Reflex DC 29 for half). In addition, any creature in the area of effect is also staggered for 1d4 rounds (or 1 round if it succeeds at its Reflex save). If she uses it to heal, the merope heals all living creatures in the area of effect for 10d8 points of damage. A thriae queen can use this ability once every 1d4 rounds. The save DC is Constitution-based.", 
-                    "name": "Launch Merope", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen/Special Abilities/Launch Merope", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "A thriae queen is covered in a thin layer of merope. This coating acts as a magical barrier between spells cast at the thriae queen, as though she were constantly under the effects of spell turning. The coat affects a maximum of eight spell levels&mdash;when a spell effect is turned, this coating is depleted by a number of spell levels equal to the level of the spell reflected. The queen regenerates this coating at a rate of one spell level per round. A spell in excess of what the merope coat can currently reflect is not reflected, and reduces the merope coat to a score of 0. Spells that fail to penetrate the queen's spell resistance do not reduce the merope coat's efficiency in this manner.", 
-                    "name": "Merope Coat", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen/Special Abilities/Merope Coat", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Three times per day as a standard action, a thriae queen can spawn a large swarm of wasps. This functions as four separate wasp swarms (Bestiary 275) that occupy all of the squares adjacent to the thriae queen. These swarms do not harm any thriae, and while they move with the queen as she moves, the swarms cannot leave her side. The swarms last until they are destroyed or 1 hour passes, at which point the swarms die on their own.", 
-                    "name": "Spawn Soldiers", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen/Special Abilities/Spawn Soldiers", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "Sting:", 
-                    "name": "Poison", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen/Special Abilities/Poison", 
-                    "sections": [
-                        {
-                            "name": "Thriae Seer Venom", 
-                            "source": "Bestiary 3", 
-                            "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen/Special Abilities/Poison/Thriae Seer Venom", 
-                            "contracted": "injury", 
-                            "effect": "1d6 Constitution plus staggered for 1 round", 
-                            "subtype": "poison", 
-                            "cure": "2 consecutive saves", 
-                            "frequency": "1/round for 6 rounds", 
-                            "save": "Fortitude DC 29", 
-                            "type": "affliction"
-                        }
-                    ], 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>The most powerful individual within any given thriae colony, the queen is a divine soothsayer, a provider of life, and a destroyer of those would seek to disrupt the order of the colony. Viewed by her children as a benevolent matriarch rather than a mother, the thriae queen is the only fertile member of the colony, and thus the sole reproducer should the colony's population meet a devastating blow, whether through plague, famine, or war. A queen is revered by soldiers and seers alike, both for her physical might and her divine power, and she exemplifies the very best of thriae society in terms of strength, insight, and magnetism. While a queen is often too busy to entertain guests of a thriae hive, those intruders who do catch a glimpse of her are captured by her beauty and grace, and many would follow her if only to be by her side. But those who are allowed to enjoy the queen's company are few, and those few are carefully selected from among the hive's greatest warriors and priestesses, soldiers and seers whose powers have shown them to be skillful as well as loyal.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Most thriae colonies only have one queen, though particularly large or far-reaching hives have been known to have as many as three at any given time. Thriae queens are the ultimate authority within a hive, and make most of the major decisions regarding the colony's growth. Only the wealthiest and most respected outsiders are granted an audience with the ever-busy queen, whose numerous duties around the hive are analogous to those of any other ruler of a small kingdom. They grant only audiences regarding matters of the utmost concern, matters that stimulate the curiosity of a thriae queen and require not merely the cryptic readings of seers but a true divination as only a queen can provide.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>When not divining or performing governmental tasks, a thriae queen can often be found in her private chamber, where she lies with male consorts, lays eggs, cares for her larvae, and creates the vast stores of merope used every day within the hive. Consorts are chosen carefully, as they are constantly within extremely close proximity to the queen, who is far from vulnerable in her own right but nonetheless often prefers to avoid conflicts with would-be assassins or burglars.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A thriae queen lays fertilized eggs in one of the waxy, golden cells of her chamber walls. Thriae eggs go through several stages of growth before becoming fully formed thriae&mdash;the longest stage of development is the larval stage, which is a crucial point in determining the formation of a thriae. Most larvae are fed merope while they grow, but in the height of her power, a thriae queen selects a single larva to be her successor, and she feeds that individual a special substance secreted from her merope gland called royal merope. This thick, jellylike substance strengthens the larva and causes it to grow greatly in size, and when it pupates and hatches, it does so as a fully grown thriae queen.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The mother queen teaches its successor in the ways of divining as well as ruling a colony. The successor then faces a choice&mdash;either remaining in the colony she was born into and furthering the growth of the hive, or setting out on her own to establish an allied colony. If she does the latter, the remaining queen must birth another successor, which is not considered so much a bother as it is an unavoidable circumstance. Queens do not look upon successors who leave as deserting daughters, instead viewing them as future allies for the colony down the road.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "312 (25d10+175); fast healing 10", 
-    "reach": "15 ft.", 
-    "wisdom": "21", 
-    "defensive_abilities": "merope coat", 
-    "creature_type": "Monstrous Humanoid", 
-    "name": "Thriae Queen", 
-    "base_attack": "+25", 
-    "skills": "Bluff +34, Diplomacy +34, Fly +24, Knowledge (arcana) +30, Knowledge (religion) +30, Perception +37, Sense Motive +34, Spellcraft +30, Use Magic Device +34", 
-    "reflex": "+14", 
-    "cmd": "46", 
-    "cmb": "+36", 
-    "will": "+21", 
-    "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen", 
-    "sr": "29", 
-    "organization": "solitary or colony (1 queen, 3 seers, 11-20 soldiers, and 3-30 giant bees)"
+      ]
+    },
+    {
+      "body": "<p>Королева — самая могущественная особь в любой колонии фрий, сакральная прорицательница, дарительница жизни и губительница тех, кто стремится нарушить порядок в колонии. Воспринимаемая своими детьми скорее как доброжелательная матриарх, чем как мать, фрии-королева является единственным фертильным членом колонии и, следовательно, единственной воспроизводящей потомство в случае разрушительного удара по популяции колонии, будь то чума, голод или война. Королеву почитают как солдаты, так и провидицы, как за физическую силу, так и за сакральную мощь, и она олицетворяет собой лучшие качества общества фрий с точки зрения силы, проницательности и магнетизма. Хотя королева часто слишком занята, чтобы принимать гостей улья фрий, те, кто всё же мельком её видит, очарованы её красотой и грацией, и многие последовали бы за ней, лишь бы быть рядом. Тех немногих, кому позволено наслаждаться обществом королевы, тщательно отбираются из числа величайших воительниц и жриц улья, солдат и провидиц, проявивших не только верность, но и мастерство.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>В большинстве колоний фрий всего одна королева, хотя в особенно крупных или разветвлённых ульях может быть до трёх королев одновременно. Фрии-королевы являются высшей властью в улье и принимают большинство важных решений, касающихся роста колонии. Только самые богатые и уважаемые посторонние получают аудиенцию у вечно занятой королевы, чьи многочисленные обязанности в улье аналогичны обязанностям любого другого правителя небольшого королевства. Они назначают аудиенции только по вопросам, представляющим первостепенную важность, вопросам, которые пробуждают любопытство самой королевы и требуют не просто загадочных предсказаний провидиц, а истинного прорицания, на которое способна только королева.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Когда фрии-королева не занимается предсказанием или выполнением государственных задач, её часто можно найти в личных покоях, где она возлегает с выбранными для спаривания самцами, откладывает яйца, ухаживает за личинками и создаёт огромные запасы меропы, используемые ежедневно в улье. Самцы выбираются тщательно, поскольку они постоянно находятся в непосредственной близости от королевы, которая сама по себе далеко не беззащитна, но тем не менее часто предпочитает избегать конфликтов с потенциальными убийцами или грабителями.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Фрии-королева откладывает оплодотворённые яйца в одну из восковых золотистых ячеек в стенах своих покоев. Яйца фрий проходят несколько стадий развития, прежде чем превратиться в полностью сформированных членов улья. Самая длительная стадия развития — личиночная — является решающим моментом в определении формирования фрий. Большинство личинок питаются меропой во время роста, но на пике своего могущества фрии-королева выбирает одну личинку в качестве своей преемницы и кормит её особым веществом, выделяемым её мероповой железой, называемым королевской меропой. Это густое желеобразное вещество укрепляет личинку и заставляет её значительно расти в размерах, и когда она окукливается и вылупляется, то становится полностью взрослой фрии-королевой.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Мать-королева обучает свою преемницу искусству прорицания, а также управлению колонией. Затем преемница оказывается перед выбором: либо остаться в колонии, в которой она родилась, и способствовать росту улья, либо отправиться в самостоятельное путешествие, чтобы основать союзную колонию. Если она выбирает последнее, оставшаяся королева должна родить ещё одну преемницу, что считается не столько хлопотным делом, сколько неизбежным обстоятельством. Королевы не считают ушедших преемниц бросившими дочерьми, а видят в них будущих союзниц колонии в будущем.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "312 (25d10+175); быстрое исцеление 10",
+  "reach": "15 футов",
+  "wisdom": "21",
+  "defensive_abilities": "мероповая оболочка",
+  "creature_type": "Гуманоидное чудовище",
+  "name": "Фрии-королева",
+  "base_attack": "+25",
+  "skills": "Блеф +34, Внимание +37, Дипломатия +34, Знание (магия) +30, Знание (религия) +30, Использование магических устройств +34, Колдовство +30, Полёт +28, Проницательность +34",
+  "reflex": "+14",
+  "cmd": "46",
+  "cmb": "+36",
+  "will": "+21",
+  "url": "pfsrd://Bestiary 3/Monsters/Thriae/Thriae Queen",
+  "sr": "29",
+  "organization": "одиночка или колония (1 королева, 3 провидицы, 11-20 солдат и 3-30 гигантских пчёл"
 }

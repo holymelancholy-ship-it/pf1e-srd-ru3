@@ -1,107 +1,107 @@
 {
-    "dexterity": "22", 
-    "ac": "17, touch 17, flat-footed 10 (+6 Dex, +1 dodge)", 
-    "special_attacks": "burning cold, curse of darkness", 
-    "intelligence": "11", 
-    "melee": "2 claws +12 (1d8+4 plus 1d6 cold)", 
-    "cr": "6", 
-    "xp": "2,400", 
-    "speed": "5 ft., fly 60 ft. (perfect)", 
-    "alignment": "NE", 
-    "size": "Medium", 
-    "languages": "Dark Folk (can't speak); telepathy 100 ft.", 
-    "strength": "18", 
-    "constitution": "19", 
-    "immune": "cold", 
-    "treasure": "none", 
-    "init": "+10", 
-    "environment": "any land or underground (Plane of Shadow)", 
-    "source": "Bestiary 4", 
-    "charisma": "16", 
-    "fortitude": "+10", 
-    "spells": [
+  "dexterity": "22",
+  "ac": "17, касание 17, врасплох 10 (+6 Лвк, +1 уклонение)",
+  "special_attacks": "обжигающий холод, проклятие тьмы",
+  "intelligence": "11",
+  "melee": "2 удара когтями +12 (1d8+4 и 1d6 холодом)",
+  "cr": "6",
+  "xp": "2400",
+  "speed": "5 футов, полёт 60 футов (безупречная маневренность)",
+  "alignment": "НЗ",
+  "size": "Средний",
+  "languages": "язык тёмного народа (не может говорить); телепатия 100 футов",
+  "strength": "18",
+  "constitution": "19",
+  "immune": "холод",
+  "treasure": "нет",
+  "init": "+10",
+  "environment": "любая суша или подземелья (Теневой План)",
+  "source": "Bestiary 4",
+  "charisma": "16",
+  "fortitude": "+10",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 8; концентрация +11):</p>\n<ul>\n<li>постоянные — <i>расплывчатость</i>;</li>\n<li>неограниченно — <i>кромешная тьма</i>, <i>сумеречная пыль</i> (СЛ 15), <i>чтение мыслей</i>;</li>\n<li>5/день — <i>теневой шаг</i>;</li>\n<li>1/день — <i>планарный переход</i> (только сам заклинатель и только для путешествия на Теневой план или с него).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Атака в полёте, Стрельба вблизи, Уворот, Улучшенная инициатива",
+  "senses": "ночное зрение 60 футов, темновидение; Внимание +13",
+  "description": "Это создание выглядит как туловище скелета человека, покрытое жидкой тенью, скрывающей кости, но ясно обнажающей форму.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 4",
+      "url": "pfsrd://Bestiary 4/Monsters/Owb/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 8th; concentration +11)<p class=\"stat-block-2\">Constant-<i>blur</i></p><p class=\"stat-block-2\">At will-<i>deeper darkness</i>, <i>detect thoughts</i>, <i>dust of twillight</i> (DC 15)</p><p class=\"stat-block-2\">5/day-<i>shadow step</i></p><p class=\"stat-block-2\">1/day-<i>plane shift</i> (self only, to or from the Shadow Plane only)</p>"
+          "body": "прикосновением оуб может сделать яркий свет невыносимым для жертвы. Любое существо, которого коснулся оуб, должно пройти испытание Стойкости со СЛ 17 и при провале получить световую слепоту. Эта способность также лишает жертву цветов, оставляя существо и его снаряжение в размытых оттенках серого. Этот эффект можно снять с помощью <i>разрушения чар</i> или <i>снятия проклятия</i>, если только цель не относится к подтипу тёмный народ; в этом случае эффект можно снять только <i>желанием</i> или подобной магией. СЛ испытания основана на Харизме.",
+          "name": "Проклятие тьмы (Curse of Darkness ) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Owb/Special Abilities/Burning Cold",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
+        },
+        {
+          "body": "в качестве основного действия оуб может вызвать шар мерцающего пламени и швырнуть его в противника. Пламя может быть брошено в качестве дистанционной атаки касанием на расстояние 120 футов без приращения дальности, наносящая 3d6 урона холодом.",
+          "name": "Пылающий холод (Burning Cold) (Св)",
+          "url": "pfsrd://Bestiary 4/Monsters/Owb/Special Abilities/Curse of Darkness",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 4",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Dodge, Flyby Attack, Improved Initiative, Point-Blank Shot", 
-    "senses": "darkvision 60 ft., see in darkness; Perception +13", 
-    "description": "This thing looks like a skeletal human torso coated in liquid shadow, obscuring its bones but clearly revealing its shape.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 4", 
-            "url": "pfsrd://Bestiary 4/Monsters/Owb/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "As a standard action, an owb can conjure a ball of flickering flames and hurl it at an opponent. The flames can be thrown as a ranged touch attack at a range of 120 feet with no range increment, and deal 3d6 points of cold damage.", 
-                    "name": "Burning Cold", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Owb/Special Abilities/Burning Cold", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "With a touch, an owb can make bright light unbearable to the victim. Any creature touched must succeed at a DC 17 Fortitude save or gain the light blindness weakness. This ability also robs the victim of its coloration, leaving the creature and its equipment in washed-out shades of gray. This effect can be removed with break enchantment or remove curse, unless the target has the dark folk subtype, in which case the effect can only be removed by wish or similar magic. The save DC is Charisma-based.", 
-                    "name": "Curse of Darkness", 
-                    "url": "pfsrd://Bestiary 4/Monsters/Owb/Special Abilities/Curse of Darkness", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 4", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>An owb is a sinister visitor from the Shadow Plane, a creature resembling a humanoid torso draped in darkness. Alien in nature, this mysterious shade never speaks audible words, but it constantly uses its telepathy to project mumbles of curses and threats into the minds of those it encounters.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The race's closest relationship is with the dark folk, who worship owbs as proxies to gods of the shadows. Most dark folk believe the first of their kind were created by owbs&mdash;or more powerful owb-like beings.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>An owb despises any light other than the dim flicker created by its burning cold ability, and shrinks from its presence. It often seeks to destroy those who bring light near it, relentlessly attacking the perpetrators until its enemies flee or die.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>An owb usually keeps its presence hidden from mortals. Lurking nearby, the shadowy creature listens in on nearby thoughts, always searching for a collection of fears and worries it can capitalize on for its own machinations. It may serve as an intermediary between doppelgangers on the surface world and dark folk in subterranean lands. An owb associated with a tribe of dark folk may scrutinize newborns and tune the children's connection to the Shadow Plane so they eventually grow into a different type of dark folk than the type they were born (allowing a dark creeper to become a dark stalker, and so on).</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>An owb loves manipulation and runs conspiratorial plots involving denizens of the Shadow Plane and those of the Material Plane. An owb or cabal of owbs may control entire clans of dark folk, and use them as spies and pawns in some inscrutable plan.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Though most of an owb's form measures only 3-1/2 feet tall, it typically floats so its head is level with that of a Medium humanoid. Deceptively light, an owb weighs only 20 pounds.</p>", 
-            "source": "Bestiary 4", 
-            "type": "section"
-        }
-    ], 
-    "hp": "76 (8d10+32); fast healing 2", 
-    "weaknesses": "light sensitivity", 
-    "wisdom": "15", 
-    "creature_type": "Outsider", 
-    "ranged": "burning cold +14 touch (3d6 cold)", 
-    "name": "Owb", 
-    "base_attack": "+8", 
-    "skills": "Bluff +12, Diplomacy +11, Fly +18, Knowledge (planes) +11, Perception +13, Sense Motive +13, Spellcraft +7, Stealth +17", 
-    "reflex": "+8", 
-    "cmd": "29", 
-    "cmb": "+12", 
-    "will": "+8", 
-    "url": "pfsrd://Bestiary 4/Monsters/Owb", 
-    "organization": "solitary or cabal (2\u20134)", 
-    "creature_subtype": "extraplanar"
+      ]
+    },
+    {
+      "body": "<p>Оуб — зловещий гость с Теневого Плана, существо, напоминающее гуманоидное туловище, окутанное тьмой. Чуждая по своей природе, эта таинственная тень никогда не произносит слышимых слов, но постоянно использует телепатию, чтобы проецировать бормотание проклятий и угроз в умы тех, с кем сталкивается.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>У этих существ близкие отношения с тёмным народом, который поклоняется им как представителям богов теней. Большинство представителей тёмного народа верит, что первые из них были созданы оубами или более могущественными им подобными существами.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Оуб презирает любой свет, кроме тусклого мерцания, создаваемого его способностью пылающий холод, и сжимается от его наличия. Он часто стремится уничтожить тех, кто несёт с собой свет, безжалостно атакуя нарушителей, пока враги не сбегут или не умрут.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Оуб обычно скрывает своё присутствие от смертных. Притаившись поблизости, теневое существо прислушивается к ближайшим мыслям, всегда ища набор страхов и беспокойств, которые может использовать для собственных махинаций. Он может служить посредником между доппельгангерами на поверхности и тёмным народом в подземельях. Оуб, связанный с племенем тёмного народа, может тщательно изучать новорожденных и настраивать связь детей с Теневым Планом, чтобы они в конечном итоге выросли в тип тёмного народа, отличный от того, в котором родились (позволяя тёмному проныре стать тёмным охотником, к примеру).</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Оуб любит манипулировать и строит заговорщические схемы с участием обитателей Теневого и Материального Планов. Оуб или секта оубов могут контролировать целые кланы тёмного народа и использовать их в качестве шпионов и пешек в каком-то непостижимом плане.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    },
+    {
+      "body": "<p>Хотя большая часть формы оуба в высоту всего 3,5 фута, обычно он парит в воздухе, так что его голова находится на одном уровне с головой среднего гуманоида. Обманчиво лёгкий оуб весит всего 20 фунтов.</p>",
+      "source": "Bestiary 4",
+      "type": "section"
+    }
+  ],
+  "hp": "76 (8d10+32); быстрое исцеление 2",
+  "weaknesses": "светочувствительность",
+  "wisdom": "15",
+  "creature_type": "Потустороннее существо",
+  "ranged": "обжигающий холод +14 (касание, 3d6 холодом)",
+  "name": "Оуб",
+  "base_attack": "+8",
+  "skills": "Блеф +12, Внимание +13, Дипломатия +11, Знание (планы) +11, Колдовство +7, Полёт +18, Проницательность +13, Скрытность +17",
+  "reflex": "+8",
+  "cmd": "29",
+  "cmb": "+12",
+  "will": "+8",
+  "url": "pfsrd://Bestiary 4/Monsters/Owb",
+  "organization": "одиночка или секта (2-4)",
+  "creature_subtype": "экстрапланарный"
 }

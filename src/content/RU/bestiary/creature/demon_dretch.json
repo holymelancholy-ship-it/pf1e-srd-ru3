@@ -1,67 +1,67 @@
 {
-    "dexterity": "10", 
-    "ac": "14, touch 11, flat-footed 14 (+3 natural, +1 size)", 
-    "intelligence": "5", 
-    "resist": "acid 10, cold 10, fire 10", 
-    "melee": "2 claws +4 (1d4+1), bite +4 (1d4+1)", 
-    "cr": "2", 
-    "xp": "600", 
-    "speed": "20 ft.", 
-    "alignment": "CE", 
-    "size": "Small", 
-    "languages": "Abyssal (cannot speak); telepathy 100 ft. (limited to Abyssal-speaking targets)", 
-    "strength": "12", 
-    "constitution": "14", 
-    "immune": "electricity, poison", 
-    "treasure": "none", 
-    "init": "+0", 
-    "environment": "any (Abyss)", 
-    "source": "Bestiary", 
-    "charisma": "11", 
-    "fortitude": "+5", 
-    "spells": [
-        {
-            "spell-like abilities": "(CL 2nd)<p class=\"stat-block-2\">1/day-<i>cause fear</i> (DC 11), <i>stinking cloud</i> (DC 13), summon (level 1, 1 dretch 35%)</p>"
-        }
-    ], 
-    "type": "creature", 
-    "feats": "Toughness", 
-    "senses": "darkvision 60 ft.; Perception +5", 
-    "description": "This creature's bloated frame shudders with each heaving step, yet despite its shape, the thing moves with surprising quickness.", 
-    "sections": [
-        {
-            "body": "<p>Even the lowest demons of the Abyss are dangerous and filled with a driving need to spread ruin and dismay. The lowly dretch is as hideous and foul as it is cruel, even if it lacks the strength and power to realize its need to brutalize others in its native realm. The lot of the dretch's existence is to serve more powerful demons as victims, and only the lucky few survive long enough to evolve.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>The dretch is a favorite target for dabblers in Abyssal summonings to call forth. Relatively weak and easy to bully, dretches can often be pressured into long periods of servitude with only vague promises of the opportunity to vent their frustrations and anger on softer foes. Yet the prospective dretch-summoner would do well to remember that these demons are as craven and untrustworthy as they come. A dretch faced with a more powerful foe is only too eager to trade what it knows for its pitiful excuse for a life.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Unlike most demons, a dretch's slovenly personality and disdain for prolonged physical labor rarely result in success. Advanced dretches are rare, but those who do find it within themselves to be more than they were at creation often become the pauper-kings of the Abyss, cruel and bitter in their rule over vermin, broken souls, mindless undead, and other dretches. Their empires are confined to abandoned stretches of sewers under backwater cities, unstable reaches of swampland avoided by more sensible minds, and other undesirable corners of the Abyss that even demons find uncomfortable or foul. Yet to the dretch lords, these realms are their empires, and they defend them with a pitiful tenacity.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A dretch stands 4 feet tall and weighs 180 pounds. Dretches typically form from the souls of slothful, evil mortals&mdash;yet it only takes a small fragment of a soul to trigger such a hideous birth. A single soul can often trigger the manifestation of a small army of dretches, and the sight of a horde of fresh-birthed dretches pulling free from the heaving protomatter of the Abyss is a nauseating and terrifying one indeed.</p>", 
-            "source": "Bestiary", 
-            "type": "section"
-        }
-    ], 
-    "hp": "18 (2d10+7)", 
-    "wisdom": "11", 
-    "creature_type": "Outsider", 
-    "dr": "5/cold iron or good", 
-    "name": "Demon, Dretch", 
-    "base_attack": "+2", 
-    "skills": "Escape Artist +5, Perception +5, Stealth +9", 
-    "reflex": "+0", 
-    "cmd": "12", 
-    "cmb": "+2", 
-    "will": "+3", 
-    "url": "pfsrd://Bestiary/Monsters/Demon/Dretch", 
-    "organization": "solitary, pair, gang (3-5), crowd (6-12), or mob (13+)", 
-    "creature_subtype": "chaotic, demon, evil, extraplanar"
+  "dexterity": "10",
+  "ac": "13, касание 10, врасплох 13 (+3 естественная)",
+  "intelligence": "5",
+  "resist": "кислота 10, огонь 10, холод 10",
+  "melee": "2 удара когтями +4 (1d4+1), укус +4 (1d4+1)",
+  "cr": "2",
+  "xp": "600",
+  "speed": "20 футов",
+  "alignment": "ХЗ",
+  "size": "Небольшой",
+  "languages": "демонический (не может говорить); телепатия 100 футов (применяется только к целям, говорящим на демоническом языке)",
+  "strength": "12",
+  "constitution": "14",
+  "immune": "электричество, яд",
+  "treasure": "нет",
+  "init": "+0",
+  "environment": "любая (Бездна)",
+  "source": "Bestiary",
+  "charisma": "11",
+  "fortitude": "+5",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 2):</b></p>\n<ul>\n    <li>1/день - призыв (1 круг, 1 дретч с шансом 35%), смрадное облако (СЛ 13), устрашение (СЛ 11).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Живучесть",
+  "senses": "ночное зрение 60 футов; Внимание +5",
+  "description": "Обрюзгшее тело этого демона вздрагивает при каждом шаге, но, несмотря на внешний вид, движется эта бестия на удивление быстро.",
+  "sections": [
+    {
+      "body": "<p>Даже слабейшие демоны Бездны опасны и одержимы жаждой сеять смерть и разрушения. Дретчи уродливы, злобны и жестоки, но недостаточно могущественны и сильны, чтобы издеваться хоть над кем-то на своём родном плане. Удел дретчей - служить добычей более сильным демонам, и лишь немногим удаётся протянуть достаточно долго и стать могущественнее.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Дретчи обычно призываются начинающими демонологами, потому что эти существа относительно слабы и соглашаются прислуживать лишь за обещание дать им выместить всю злобу и обиду на какой-либо невинной жертве. Однако следует помнить, что дретчи трусливы и доверять им нельзя: если дретч попадётся в лапы более сильного врага, он с готовностью выложит ему всё, что знает, в попытке сохранить свою никчёмную жизнь.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Как и большинство демонов, дретчи ленивы и презирают тяжёлую работу, поэтому из них редко получается чтото путное. Даже если дретчу удалось стать сильнее, он всё равно остаётся жестоким и жалким созданием, властвующим лишь над различными сломленными душами, безмозглой нежитью и другими, более слабыми, дретчами. Своеобразные империи этих существ обычно находятся в давно не используемых уголках канализации провинциальных городков, глухих болотных топях, куда никто в здравом уме не заходит, и таких уголках Бездны, которые даже сами демоны считают убогими и грязными, но для дретчей-владык это их королевства, которые они защищают с рвением, достойным лучшего применения.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    },
+    {
+      "body": "<p>Рост дретча - 4 фута, а вес - 180 фунтов. Обычно эти демоны рождаются из душ ленивых и злых смертных, но для воплощения этого мерзкого существа требуется лишь малая частичка души, поэтому одна-единственная душа зачастую порождает небольшую армию. Появление на свет орды новорождённых дретчей, выползающих из колышущейся протоматерии Бездны, - тошнотворное и поистине ужасающее зрелище.</p>",
+      "source": "Bestiary",
+      "type": "section"
+    }
+  ],
+  "hp": "18 (2d10+7)",
+  "wisdom": "11",
+  "creature_type": "Потустороннее существо",
+  "dr": "5/добро или холодное железо",
+  "name": "Дретч",
+  "base_attack": "+2",
+  "skills": "Внимание +5, Изворотливость +5, Скрытность +9",
+  "reflex": "+0",
+  "cmd": "12",
+  "cmb": "+2",
+  "will": "+3",
+  "url": "pfsrd://Bestiary/Monsters/Demon/Dretch",
+  "organization": "одиночка, пара, группа (3-5), банда (6-12) или толпа (13+)",
+  "creature_subtype": "хаотичный, демон, злой, экстрапланарный"
 }

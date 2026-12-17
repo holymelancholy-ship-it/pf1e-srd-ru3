@@ -4,7 +4,6 @@ import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import PsrdSections from '../../../../components/PsrdSections.astro';
 import {
-  detectClassOrCreatureBucket,
   getBucketSlug,
   parseEntryPath,
 } from '../../../../lib/entryBuckets.ts';
@@ -15,7 +14,6 @@ export async function getStaticPaths() {
   const paths = [];
 
   for (const item of items) {
-    if (detectClassOrCreatureBucket(item) !== 'creature') continue;
     const { lang, book } = parseEntryPath(item.id);
     const slug = getBucketSlug(item, 'creature');
     if (!lang || !book || !slug) continue;
@@ -37,36 +35,133 @@ const { lang, book, slug } = Astro.params;
 const { item } = Astro.props;
 
 const allItems = await getCollection('creature');
-const findPeer = (targetLang: string) =>
+const normId = (raw: string) => raw.replace(/\\/g, '/').replace(/^\/+/, '').toLowerCase();
+
+const findPeer = (targetLang: 'ru' | 'eng') =>
   allItems.find((entry) => {
-    if (detectClassOrCreatureBucket(entry) !== 'creature') return false;
+    const id = normId(entry.id);
     const parsed = parseEntryPath(entry.id);
-    return (
-      parsed.lang.toUpperCase() === targetLang &&
-      parsed.book.toLowerCase() === book?.toLowerCase() &&
-      getBucketSlug(entry, 'creature').toLowerCase() === slug?.toLowerCase()
-    );
+    const sameBook = parsed.book.toLowerCase() === (book || '').toLowerCase();
+    const sameSlug = getBucketSlug(entry, 'creature').toLowerCase() === (slug || '').toLowerCase();
+    const sameLang =
+      parsed.lang.toLowerCase() === targetLang ||
+      id.startsWith(`${targetLang}/`) ||
+      id.includes(`/${targetLang}/`);
+    return sameLang && sameBook && sameSlug;
   });
 
-const ruPeer = lang?.toUpperCase() === 'RU' ? item : findPeer('RU');
-const engPeer = lang?.toUpperCase() === 'ENG' ? item : findPeer('ENG');
+const ruPeer = findPeer('ru') || (lang?.toLowerCase() === 'ru' ? item : undefined);
+const engPeer = findPeer('eng') || (lang?.toLowerCase() === 'eng' ? item : undefined);
 
 const ruData: Record<string, any> = ruPeer?.data || item.data;
 const engData: Record<string, any> = engPeer?.data || item.data;
 
 const ruTitle = ruData.name_ru || ruData.name || slug;
 const engTitle = engData.name || ruData.engName || ruData.name || slug;
-const translator = ruData.translator || ruData.translator_ru;
+const helpersRaw = ruData.helpers || ruData.api_extra?.helpers;
+const helpersText = Array.isArray(helpersRaw)
+  ? [...helpersRaw]
+      .filter((h: any) => h && typeof h === 'object' && String(h.name || '').trim())
+      .sort((a: any, b: any) => (a.isMain ? 0 : 1) - (b.isMain ? 0 : 1))
+      .map((h: any) => String(h.name).trim())
+      .join(', ')
+  : '';
+const translator = ruData.translator || ruData.translator_ru || helpersText;
 const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
 
-const translateSpellLabel = (rawKey: string): string => {
-  const norm = rawKey
-    .replace(/\u00a0/g, ' ')
-    .replace(/\s+/g, ' ')
-    .replace(/:+$/, '')
-    .trim()
-    .toLowerCase();
+const SUB_BLOCK_LABELS_RU: Record<string, string> = {
+  boon: 'Благо',
+  breath_weapon: 'губительное дыхание',
+  natural_armor: 'естественная броня',
+  sex: 'пол',
+  contracted: 'Тип',
+  cure: 'Лечение',
+  effect: 'Действие',
+  frequency: 'Частота',
+  onset: 'Скрытый период',
+  save: 'Испытание',
+  initial_effect: 'Первичное действие',
+  secondary_effect: 'Вторичное действие',
+  Construction: 'Создание',
+  trap_type: 'Тип ловушки',
+  trigger: 'активация',
+  reset: 'перезарядка',
+  disable_device: 'Механика',
+  perception: 'Внимание',
+};
 
+const SUB_BLOCK_LABELS_ENG: Record<string, string> = {
+  boon: 'Boon',
+  breath_weapon: 'Breath Weapon',
+  natural_armor: 'Natural Armor',
+  sex: 'Sex',
+  contracted: 'Type',
+  cure: 'Cure',
+  effect: 'Effect',
+  frequency: 'Frequency',
+  onset: 'Onset',
+  save: 'Save',
+  initial_effect: 'Initial Effect',
+  secondary_effect: 'Secondary Effect',
+  Construction: 'Construction',
+  trap_type: 'Trap Type',
+  trigger: 'Trigger',
+  reset: 'Reset',
+  disable_device: 'Disable Device',
+  perception: 'Perception',
+};
+
+const NESTED_DETAIL_KEYS = [
+  'contracted',
+  'onset',
+  'frequency',
+  'save',
+  'initial_effect',
+  'secondary_effect',
+  'effect',
+  'cure',
+  'trap_type',
+  'trigger',
+  'reset',
+  'perception',
+  'disable_device',
+] as const;
+
+type NestedDetailBlock = { heading: string; rows: [string, string][] };
+
+const collectNestedDetailBlocks = (sections: unknown, isRu: boolean): NestedDetailBlock[] => {
+  const dict = isRu ? SUB_BLOCK_LABELS_RU : SUB_BLOCK_LABELS_ENG;
+  const out: NestedDetailBlock[] = [];
+  const walk = (node: unknown) => {
+    if (Array.isArray(node)) {
+      node.forEach(walk);
+      return;
+    }
+    if (!node || typeof node !== 'object') return;
+    const obj = node as Record<string, any>;
+    const rows: [string, string][] = [];
+    for (const key of NESTED_DETAIL_KEYS) {
+      const val = obj[key];
+      if (val !== undefined && val !== null && String(val).trim() !== '') {
+        rows.push([dict[key] || key, String(val)]);
+      }
+    }
+    if (rows.length > 0) out.push({ heading: String(obj.name || ''), rows });
+    if (obj.misc && typeof obj.misc === 'object' && obj.misc.Construction) {
+      const c = obj.misc.Construction as Record<string, any>;
+      const cRows: [string, string][] = [];
+      if (c.Cost) cRows.push([isRu ? 'Стоимость' : 'Cost', String(c.Cost)]);
+      if (c.Requirements) cRows.push([isRu ? 'Требования' : 'Requirements', String(c.Requirements)]);
+      if (c.Skill) cRows.push([isRu ? 'Навык' : 'Skill', String(c.Skill)]);
+      if (cRows.length > 0) out.push({ heading: dict.Construction, rows: cRows });
+    }
+    if (Array.isArray(obj.sections)) walk(obj.sections);
+  };
+  walk(sections);
+  return out;
+};
+const translateSpellLabel = (rawKey: string): string => {
+  const norm = rawKey.replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').replace(/:+$/, '').trim().toLowerCase();
   if (norm.includes('domain') && norm.includes('spell-like')) return 'Псевдозаклинания сферы';
   if (norm.includes('bloodline') && norm.includes('spell-like')) return 'Псевдозаклинания наследия';
   if (norm.includes('school') && norm.includes('spell-like')) return 'Псевдозаклинания школы';
@@ -79,20 +174,14 @@ const translateSpellLabel = (rawKey: string): string => {
   return rawKey.trim();
 };
 
-const formatSpells = (
-  spells: unknown,
-  isRu: boolean
-): { label: string; html: string }[] => {
+const formatSpells = (spells: unknown, isRu: boolean): { label: string; html: string }[] => {
   if (!Array.isArray(spells)) return [];
   const out: { label: string; html: string }[] = [];
   for (const entry of spells) {
     if (!entry || typeof entry !== 'object') continue;
     for (const [k, v] of Object.entries(entry as Record<string, any>)) {
       if (!v) continue;
-      out.push({
-        label: isRu ? translateSpellLabel(k) : k.trim(),
-        html: String(v),
-      });
+      out.push({ label: isRu ? translateSpellLabel(k) : k.trim(), html: String(v) });
     }
   }
   return out;
@@ -107,22 +196,12 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
     d.size,
     d.creature_type_ru || d.creature_type,
     d.creature_subtype ? `(${d.creature_subtype})` : '',
-  ]
-    .filter(Boolean)
-    .join(' ');
+  ].filter(Boolean).join(' ');
 
   const savesLine = (
     isRu
-      ? [
-          ['Стойкость', d.fortitude],
-          ['Реакция', d.reflex],
-          ['Воля', d.will],
-        ]
-      : [
-          ['Fort', d.fortitude],
-          ['Ref', d.reflex],
-          ['Will', d.will],
-        ]
+      ? [['Стойкость', d.fortitude], ['Реакция', d.reflex], ['Воля', d.will]]
+      : [['Fort', d.fortitude], ['Ref', d.reflex], ['Will', d.will]]
   )
     .filter(([, val]) => val !== undefined && val !== null && val !== '')
     .map(([label, val]) => `${label} ${val}`)
@@ -132,9 +211,7 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
     ? [
         d.space ? `Занимаемое пространство: ${d.space}` : '',
         d.reach ? `Зона досягаемости: ${d.reach}` : '',
-      ]
-        .filter(Boolean)
-        .join('; ')
+      ].filter(Boolean).join('; ')
     : [d.space, d.reach].filter(Boolean).join(' / ');
 
   const atkLine = isRu
@@ -142,9 +219,7 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
         d.base_attack !== undefined && d.base_attack !== '' ? `БМА: ${d.base_attack}` : '',
         d.cmb !== undefined && d.cmb !== '' ? `МБМ: ${d.cmb}` : '',
         d.cmd !== undefined && d.cmd !== '' ? `ЗБМ: ${d.cmd}` : '',
-      ]
-        .filter(Boolean)
-        .join('; ')
+      ].filter(Boolean).join('; ')
     : [d.base_attack, d.cmb, d.cmd].filter(Boolean).join(' / ');
 
   const abilities = isRu
@@ -156,103 +231,74 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
     top: clean(
       isRu
         ? [
-            ['Другие представители', d.other_members],
-            ['Опыт', d.xp],
-            ['Роль', d.role],
-            ['Народ и классы', d.super_race],
-            ['Иниц.', d.init],
-            ['Восприятие', d.senses],
+            ['Другие представители', d.other_members], ['Опыт', d.xp], ['Роль', d.role],
+            ['пол', d.sex], ['Народ и классы', d.super_race], ['Иниц.', d.init],
+            ['Восприятие', d.senses], ['Аура', d.aura],
           ]
         : [
-            ['XP', d.xp],
-            ['Race / Class', d.super_race],
-            ['Init', d.init],
-            ['Senses', d.senses],
+            ['XP', d.xp], ['Sex', d.sex], ['Race / Class', d.super_race],
+            ['Init', d.init], ['Senses', d.senses], ['Aura', d.aura],
           ]
     ),
     defense: clean(
       isRu
         ? [
-            ['КБ', d.ac],
-            ['ПЗ', d.hp],
-            ['Испытания', savesLine],
-            ['Защитные способности', d.defensive_abilities],
-            ['СУ', d.dr],
-            ['Невосприимчивость', d.immune],
-            ['Устойчивость', d.resist],
-            ['УкМ', d.sr],
-            ['Слабости', d.weaknesses],
+            ['КБ', d.ac], ['естественная броня', d.natural_armor], ['ПЗ', d.hp],
+            ['Испытания', savesLine], ['Защитные способности', d.defensive_abilities],
+            ['СУ', d.dr], ['Невосприимчивость', d.immune], ['Устойчивость', d.resist],
+            ['УкМ', d.sr], ['Слабости', d.weaknesses],
           ]
         : [
-            ['AC', d.ac],
-            ['hp', d.hp],
-            ['Saves', savesLine],
-            ['Defensive Abilities', d.defensive_abilities],
-            ['DR', d.dr],
-            ['Immune', d.immune],
-            ['Resist', d.resist],
-            ['SR', d.sr],
-            ['Weaknesses', d.weaknesses],
+            ['AC', d.ac], ['Natural Armor', d.natural_armor], ['hp', d.hp],
+            ['Saves', savesLine], ['Defensive Abilities', d.defensive_abilities],
+            ['DR', d.dr], ['Immune', d.immune], ['Resist', d.resist],
+            ['SR', d.sr], ['Weaknesses', d.weaknesses],
           ]
     ),
     offense: clean(
       isRu
         ? [
-            ['Скорость', d.speed],
-            ['В ближнем бою', d.melee],
-            ['Дистанционная', d.ranged],
-            ['Дистанция', spaceReachLine],
-            ['Особые атаки', d.special_attacks],
+            ['Скорость', d.speed], ['В ближнем бою', d.melee], ['Дистанционная', d.ranged],
+            ['Дистанция', spaceReachLine], ['Особые атаки', d.special_attacks],
+            ['губительное дыхание', d.breath_weapon],
           ]
         : [
-            ['Speed', d.speed],
-            ['Melee', d.melee],
-            ['Ranged', d.ranged],
-            ['Space / Reach', spaceReachLine],
-            ['Special Attacks', d.special_attacks],
+            ['Speed', d.speed], ['Melee', d.melee], ['Ranged', d.ranged],
+            ['Space / Reach', spaceReachLine], ['Special Attacks', d.special_attacks],
+            ['Breath Weapon', d.breath_weapon],
           ]
     ),
     spells: formatSpells(d.spells, isRu),
     stats: clean(
       isRu
         ? [
-            ['Характеристики', abilities],
-            ['Атака и манёвры', atkLine],
-            ['Черты', d.feats],
-            ['Навыки', d.skills],
-            ['Модификаторы народа', d.racial_modifiers],
-            ['Языки', d.languages],
-            ['Особые качества', d.special_qualities],
-            ['Боевое снаряжение', d.combat_gear],
-            ['Прочее снаряжение', d.other_gear],
+            ['Характеристики', abilities], ['Атака и манёвры', atkLine], ['Черты', d.feats],
+            ['Навыки', d.skills], ['Модификаторы народа', d.racial_modifiers],
+            ['Языки', d.languages], ['Особые качества', d.special_qualities],
+            ['Благо', d.boon], ['Снаряжение', d.gear],
+            ['Боевое снаряжение', d.combat_gear], ['Прочее снаряжение', d.other_gear],
           ]
         : [
-            ['Ability Scores', abilities],
-            ['Base Atk / CMB / CMD', atkLine],
-            ['Feats', d.feats],
-            ['Skills', d.skills],
-            ['Racial Modifiers', d.racial_modifiers],
-            ['Languages', d.languages],
-            ['SQ', d.special_qualities],
-            ['Combat Gear', d.combat_gear],
-            ['Other Gear', d.other_gear],
+            ['Ability Scores', abilities], ['Base Atk / CMB / CMD', atkLine], ['Feats', d.feats],
+            ['Skills', d.skills], ['Racial Modifiers', d.racial_modifiers],
+            ['Languages', d.languages], ['SQ', d.special_qualities],
+            ['Boon', d.boon], ['Gear', d.gear],
+            ['Combat Gear', d.combat_gear], ['Other Gear', d.other_gear],
           ]
     ),
     ecology: clean(
       isRu
         ? [
-            ['Местность', d.terrain],
-            ['Климат', d.climate],
-            ['Среда обитания', d.environment],
-            ['Численность', d.organization],
+            ['Местность', d.terrain], ['Климат', d.climate],
+            ['Среда обитания', d.environment], ['Численность', d.organization],
             ['Сокровища', d.treasure],
           ]
         : [
-            ['Environment', d.environment],
-            ['Organization', d.organization],
+            ['Environment', d.environment], ['Organization', d.organization],
             ['Treasure', d.treasure],
           ]
     ),
+    nestedDetails: collectNestedDetailBlocks(d.sections, isRu),
   };
 };
 
@@ -263,7 +309,6 @@ const cols = [
   { cls: 'col-eng', data: engData, block: engBlock, isRu: false },
 ];
 ---
-
 <Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
     <AppLink href="/">Главная</AppLink> /
@@ -277,20 +322,16 @@ const cols = [
     <header class="cr-header">
       <div class="title-block">
         <h1>{ruTitle}</h1>
-        {engTitle && engTitle !== ruTitle && (
-          <div class="eng-subtitle">{engTitle}</div>
-        )}
+        {engTitle && engTitle !== ruTitle && <div class="eng-subtitle">{engTitle}</div>}
         <div class="meta-badges">
           <span class="badge">Источник: {ruData.source || book}</span>
           {ruData.cr !== undefined && ruData.cr !== '' && (
             <span class="badge badge-cr">КО {ruData.cr}</span>
           )}
           {ruData.mr !== undefined && ruData.mr !== '' && (
-            <span class="badge badge-cr">МР {ruData.mr}</span>
+            <span class="badge badge-cr">mr: {ruData.mr}</span>
           )}
-          {translator && (
-            <span class="badge badge-translator">Перевод: {translator}</span>
-          )}
+          {translator && <span class="badge badge-translator">Перевод: {translator}</span>}
         </div>
       </div>
 
@@ -382,6 +423,20 @@ const cols = [
             </>
           )}
 
+          {block.nestedDetails.map((nb) => (
+            <>
+              {nb.heading && <h3 class="sb-band">{nb.heading}</h3>}
+              <dl class="sb-grid">
+                {nb.rows.map(([label, val]) => (
+                  <>
+                    <dt>{label}</dt>
+                    <dd set:html={val} />
+                  </>
+                ))}
+              </dl>
+            </>
+          ))}
+
           {Array.isArray(data.sections) && (
             <PsrdSections
               sections={
@@ -396,6 +451,13 @@ const cols = [
                     }))
               }
             />
+          )}
+
+          {(isRu ? data.body_ru || data.body : data.body) && (
+            <section class="lore-body">
+              <h2 class="lore-title">{isRu ? 'Описание' : 'Lore'}</h2>
+              <div class="lore-text" set:html={isRu ? data.body_ru || data.body : data.body} />
+            </section>
           )}
         </div>
       ))}
@@ -435,10 +497,31 @@ const cols = [
     }
     .sb-grid { display: grid; grid-template-columns: max-content 1fr; gap: 0.28rem 0.85rem; margin: 0; font-size: 0.95rem; }
     .sb-grid dt { font-weight: 700; }
-    .sb-grid dd { margin: 0; }
+    .sb-grid dd { margin: 0; overflow-wrap: anywhere; }
+    .lore-body {
+      margin-top: 1.25rem;
+      padding: 0.9rem 1.1rem;
+      background: #f6f2ea;
+      border-left: 4px solid var(--accent);
+      border-radius: 4px;
+      line-height: 1.7;
+    }
+    .lore-title {
+      margin: 0 0 0.5rem;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+    .lore-text :global(p) { margin: 0 0 0.75rem; text-indent: 1.2em; }
+    .lore-text :global(p:last-child) { margin-bottom: 0; }
     .cr-card[data-view="ru"] .col-eng,
     .cr-card[data-view="eng"] .col-ru { display: none; }
-    .cr-card[data-view="both"] .bilingual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .cr-card[data-view="both"] .bilingual-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 2rem;
+    }
     .cr-card[data-view="both"] .col-eng { border-left: 1px dashed var(--border); padding-left: 1.5rem; }
     @media (max-width: 768px) {
       .cr-card[data-view="both"] .bilingual-grid { grid-template-columns: 1fr; }

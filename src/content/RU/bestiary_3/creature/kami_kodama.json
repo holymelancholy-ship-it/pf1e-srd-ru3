@@ -1,89 +1,89 @@
 {
-    "dexterity": "13", 
-    "ac": "18, touch 14, flat-footed 15 (+1 Dex, +2 dodge, +4 natural, +1 size)", 
-    "special_attacks": "distracting gaze, sneak attack +2d6", 
-    "intelligence": "11", 
-    "resist": "acid 10, electricity 10, fire 10", 
-    "melee": "2 claws +9 (1d3+2)", 
-    "cr": "5", 
-    "xp": "1,600", 
-    "speed": "30 ft.", 
-    "alignment": "N", 
-    "size": "Small", 
-    "languages": "Common; speak with plants, telepathy 100 ft.", 
-    "strength": "14", 
-    "constitution": "16", 
-    "immune": "bleed, mind-affecting effects, petrification, polymorph", 
-    "treasure": "standard", 
-    "init": "+1", 
-    "environment": "any forest", 
-    "source": "Bestiary 3", 
-    "charisma": "17", 
-    "fortitude": "+10", 
-    "spells": [
+  "dexterity": "13",
+  "ac": "17, касание 13, врасплох 14 (+1 Лвк, +4 естественная, +2 уклонение)",
+  "special_attacks": "атака исподтишка +2d6, отвлекающий взгляд",
+  "intelligence": "11",
+  "resist": "кислота 10, огонь 10, электричество 10",
+  "melee": "2 удара когтями +9 (1d3+2)",
+  "cr": "5",
+  "xp": "1600",
+  "speed": "30 футов",
+  "alignment": "Н",
+  "size": "Небольшой",
+  "languages": "всеобщий; <i>разговор с растениями</i>, телепатия 100 футов",
+  "strength": "14",
+  "constitution": "16",
+  "immune": "кровотечение, окаменение, эффекты, воздействующие на разум, эффекты полиморфизма",
+  "treasure": "обычные",
+  "init": "+1",
+  "environment": "любой лес",
+  "source": "Bestiary 3",
+  "charisma": "17",
+  "fortitude": "+10",
+  "spells": [
+    {
+      "spell-like abilities": "<p class=\"indent\"><b>Псевдозаклинания</b> (УЗ 6; концентрация +9):</p>\n<ul>\n<li>Неограниченно — <i>облик дерева</i>, <i>разговор с растениями</i> (только с деревьями).</li>\n<li>3/день — <i>древесный путь</i> (только сам заклинатель и 50 фунтов предметов), <i>опутывание</i> (СЛ 14), <i>приворот (животное)</i> (СЛ 14).</li>\n</ul>"
+    }
+  ],
+  "type": "creature",
+  "feats": "Внушительная стойкость, Лёгкая поступь, Сокрушительный удар",
+  "senses": "ночное зрение 60 футов; Внимание +11",
+  "description": "Рост этой маленькой зелёной гуманоидной фигурки всего три фута. Его голова безлика, за исключением двух полых ямок для глаз.",
+  "sections": [
+    {
+      "name": "Особые способности",
+      "source": "Bestiary 3",
+      "url": "pfsrd://Bestiary 3/Monsters/Kami/Kodama/Special Abilities",
+      "type": "section",
+      "subtype": "special_abilities",
+      "sections": [
         {
-            "spell-like abilities": "(CL 6th; concentration +9)<p class=\"stat-block-2\">At will-<i>speak with plants</i> (trees only), <i>tree shape</i></p><p class=\"stat-block-2\">3/day-<i>charm animal</i> (DC 14), <i>entangle</i> (DC 14), <i>tree stride</i> (self plus 50 lbs. of objects only)</p>"
+          "body": "ошеломление на 1d4 раунда, 30 футов, испытание Воли со СЛ 16 отменяет. Это эффект, воздействующий на разум, который требует, чтобы кодама был видим для тех, на кого он желает повлиять. СЛ испытания основана на Харизме.",
+          "name": "Отвлекающий взгляд (Distracting Gaze) (Св)",
+          "url": "pfsrd://Bestiary 3/Monsters/Kami/Kodama/Special Abilities/Distracting Gaze",
+          "ability_types": {
+            "ability_type": "Св"
+          },
+          "source": "Bestiary 3",
+          "type": "ability"
         }
-    ], 
-    "type": "creature", 
-    "feats": "Great Fortitude, Nimble Moves, Power Attack", 
-    "senses": "darkvision 60 ft.; Perception +11", 
-    "description": "This little green humanoid figure stands only three feet tall. Its head is faceless save for two hollow pits for eyes.", 
-    "sections": [
-        {
-            "name": "Special Abilities", 
-            "source": "Bestiary 3", 
-            "url": "pfsrd://Bestiary 3/Monsters/Kami/Kodama/Special Abilities", 
-            "type": "section", 
-            "subtype": "special_abilities", 
-            "sections": [
-                {
-                    "body": "Staggered for 1d4 rounds, 30 feet, Will DC 16 negates. This is a mind-affecting effect that requires the kodama to be visible to those it wishes to affect. The save DC is Charisma-based.", 
-                    "name": "Distracting Gaze", 
-                    "url": "pfsrd://Bestiary 3/Monsters/Kami/Kodama/Special Abilities/Distracting Gaze", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Bestiary 3", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Revered by druids and rangers for their attunement with the wilds, kodama, known also as tree kami, are the guardians of the wild trees of the forest&mdash;they do not protect trees cultivated and grown in civilized areas. (Those trees are protected by different kami, if at all.) A kodama takes a single tree under its protection; typically, all of the trees in a forest that are protected by kodama are clustered together in one particular area. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>A kodama in its physical form resembles a barely humanoid creature with only the vaguest of features on its semispherical head. A tree kami is 3 feet tall and weighs 60 pounds. While one might expect the kami of something as large as a tree to itself be larger, the fact that forests are made up of so many trees tends to diminish the singular &ldquo;presence&rdquo; any single tree might have. In cases where a tree is particularly ancient or immense, however, the kodama associated with it is much larger&mdash;statistics for such rare kodama can be generated by advancing the kodama given here by several Hit Dice and increasing its size&mdash;theoretically, a Colossal kodama with more than 20 Hit Dice could exist somewhere in the world. Not all kodama increase in power by gaining racial Hit Dice, though, as some instead progress by gaining class levels, particularly levels of druid, though a rare few kodama kami&mdash;those possessed of minds more ordered and structured than is normal for their race&mdash;take the path of the monk.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>Kodama are more curious about visitors than most kami, and often manifest their physical bodies simply to watch and observe newcomers to their groves. A kodama usually manifests on the far side of its tree, or in the shadows of the undergrowth, so that it can slowly step out into visibility to quietly observe with its distracting, empty-eyed gaze. This gaze can be particularly unnerving. Those who have fallen under its supernatural effects often have different descriptions of how the gaze made them feel (ashamed, frightened, curious, amused, and nervous being the most common reactions), yet the end result is essentially the same. While under observation by a curious kodama, few are those who can continue their actions without being at least somewhat distracted by the kami's attention.</p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }, 
-        {
-            "body": "<p>When a kodama must fight (typically in order to defend its tree or other kami), it moves quickly&mdash;kodama work best in groups, and when confronted alone generally use <i>tree stride</i> to travel to another part of the forest to raise a small host of allies to aid it in defending its home. </p>", 
-            "source": "Bestiary 3", 
-            "type": "section"
-        }
-    ], 
-    "hp": "51 (6d10+18); fast healing 3", 
-    "wisdom": "14", 
-    "creature_type": "Outsider", 
-    "special_qualities": "merge with ward, ward (wild trees)", 
-    "dr": "5/cold iron", 
-    "name": "Kami, Kodama", 
-    "base_attack": "+6", 
-    "skills": "Climb +11, Escape Artist +10, Perception +11, Sense Motive +11, Stealth +14, Survival +11", 
-    "reflex": "+6", 
-    "cmd": "20", 
-    "cmb": "+7", 
-    "will": "+4", 
-    "url": "pfsrd://Bestiary 3/Monsters/Kami/Kodama", 
-    "sr": "16", 
-    "organization": "solitary, pair, group (3-7), or grove (8-16)", 
-    "creature_subtype": "kami, native"
+      ]
+    },
+    {
+      "body": "<p>Кодамы, известные также как древесные ками, почитаемые друидами и следопытами за их связь с дикой природой, являются хранителями лесных деревьев — они не защищают деревья, культивируемые и выращиваемые в цивилизованных районах. (Эти деревья, если на них вообще обращают внимание подобные существа, защищены другими ками.) Кодама берёт под свою защиту одно дерево; обычно все деревья в лесу, защищённые кодамами, сгруппированы в одной конкретной области.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Кодама по своей физической форме напоминает почти гуманоидное существо с лишь смутными чертами на полусферической голове. Рост древесных ками 3 фута, а вес — 60 фунтов. Хотя можно было бы ожидать, что ками чего-то размером с дерево сам по себе будет больше, тот факт, что леса состоят из огромного количества деревьев, имеет тенденцию уменьшать уникальное &laquo;присутствие&raquo;, которое может оказывать любое отдельное дерево. Однако в тех случаях, когда дерево особенно древнее или огромное, кодама, связанный с ним, намного больше — параметры для такой редкой особи могут быть получены путём добавления КЗ народа и увеличения размера — теоретически, кодама колоссального размера с более чем 20 КЗ может существовать где-нибудь в мире. Однако не все кодамы увеличивают свою силу за счёт получения КЗ народа, поскольку некоторые вместо этого получают уровни в классе, чаще всего выбирая уровни друида, хотя редкие ками, обладающие разумом более упорядоченным и структурированным, чем обычно для их народа, встают на путь монаха.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Кодамы более любопытны к посетителям, чем большинство ками, и часто проявляют физические тела просто для того, чтобы наблюдать за вновь прибывшими в их рощи. Кодама обычно появляется на дальней стороне дерева или в тени подлеска, чтобы он мог медленно выйти на линию видимости и спокойно наблюдать своим отвлекающим, безглазым взором. Этот взгляд может нервировать. Те, кто подпал под его сверхъестественное воздействие, часто по-разному описывают свои ощущения от этого взгляда (наиболее распространёнными реакциями являются стыд, испуг, любопытство, веселье и нервозность), но конечный результат, по сути, один и тот же. Находясь под наблюдением любопытного кодамы немногие могут продолжать свои действия, не отвлекаясь хотя бы в некоторой степени на внимание ками.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    },
+    {
+      "body": "<p>Когда кодама должен сражаться (обычно, чтобы защитить своё дерево или других ками), он двигается быстро — кодамы лучше всего работают в группах, а когда сражается в одиночку, обычно использует <i>древесный путь</i>, чтобы отправиться в другую часть леса и собрать небольшое войско союзников для защиты своего дома.</p>",
+      "source": "Bestiary 3",
+      "type": "section"
+    }
+  ],
+  "hp": "51 (6d10+18); быстрое исцеление 3",
+  "wisdom": "14",
+  "creature_type": "Потустороннее существо",
+  "special_qualities": "подопечный (дикорастущие деревья), слияние с подопечным",
+  "dr": "5/холодное железо",
+  "name": "Кодама",
+  "base_attack": "+6",
+  "skills": "Внимание +11, Выживание +11, Изворотливость +10, Лазание +11, Проницательность +11, Скрытность +14",
+  "reflex": "+6",
+  "cmd": "20",
+  "cmb": "+7",
+  "will": "+4",
+  "url": "pfsrd://Bestiary 3/Monsters/Kami/Kodama",
+  "sr": "16",
+  "organization": "одиночка, пара, группа (3-7) или роща (8-16)",
+  "creature_subtype": "kami, местный"
 }
