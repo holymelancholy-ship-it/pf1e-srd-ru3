@@ -3,6 +3,11 @@ import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import PsrdSections from '../../../../components/PsrdSections.astro';
+import {
+  detectClassOrCreatureBucket,
+  getBucketSlug,
+  parseEntryPath,
+} from '../../../../lib/entryBuckets.ts';
 
 export async function getStaticPaths() {
   const items = await getCollection('creature');
@@ -10,13 +15,9 @@ export async function getStaticPaths() {
   const paths = [];
 
   for (const item of items) {
-    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const idx = parts.findIndex((p) => p.toLowerCase() === 'creature');
-    if (idx < 2) continue;
-
-    const lang = parts[0];
-    const book = parts[1];
-    const slug = parts.slice(idx + 1).join('/');
+    if (detectClassOrCreatureBucket(item) !== 'creature') continue;
+    const { lang, book } = parseEntryPath(item.id);
+    const slug = getBucketSlug(item, 'creature');
     if (!lang || !book || !slug) continue;
 
     const routeKey = `${lang.toLowerCase()}/${book.toLowerCase()}/${slug.toLowerCase()}`;
@@ -38,14 +39,12 @@ const { item } = Astro.props;
 const allItems = await getCollection('creature');
 const findPeer = (targetLang: string) =>
   allItems.find((entry) => {
-    const parts = entry.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const idx = parts.findIndex((p) => p.toLowerCase() === 'creature');
-    if (idx < 2) return false;
-    const entrySlug = parts.slice(idx + 1).join('/');
+    if (detectClassOrCreatureBucket(entry) !== 'creature') return false;
+    const parsed = parseEntryPath(entry.id);
     return (
-      parts[0]?.toUpperCase() === targetLang &&
-      parts[1]?.toLowerCase() === book?.toLowerCase() &&
-      entrySlug?.toLowerCase() === slug?.toLowerCase()
+      parsed.lang.toUpperCase() === targetLang &&
+      parsed.book.toLowerCase() === book?.toLowerCase() &&
+      getBucketSlug(entry, 'creature').toLowerCase() === slug?.toLowerCase()
     );
   });
 
@@ -60,13 +59,40 @@ const engTitle = engData.name || ruData.engName || ruData.name || slug;
 const translator = ruData.translator || ruData.translator_ru;
 const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
 
-const formatSpells = (spells: unknown): { label: string; html: string }[] => {
+const translateSpellLabel = (rawKey: string): string => {
+  const norm = rawKey
+    .replace(/\u00a0/g, ' ')
+    .replace(/\s+/g, ' ')
+    .replace(/:+$/, '')
+    .trim()
+    .toLowerCase();
+
+  if (norm.includes('domain') && norm.includes('spell-like')) return 'Псевдозаклинания сферы';
+  if (norm.includes('bloodline') && norm.includes('spell-like')) return 'Псевдозаклинания наследия';
+  if (norm.includes('school') && norm.includes('spell-like')) return 'Псевдозаклинания школы';
+  if (norm.includes('spell-like')) return 'Псевдозаклинания';
+  if (norm.includes('spells prepared')) return 'Подготовленные заклинания';
+  if (norm.includes('spells known')) return 'Известные заклинания';
+  if (norm.includes('extracts prepared')) return 'Подготовленные экстракты';
+  if (norm.includes('wild talents')) return 'Известные дикие таланты кинетика';
+  if (norm.includes('psychic magic')) return 'Психическая магия';
+  return rawKey.trim();
+};
+
+const formatSpells = (
+  spells: unknown,
+  isRu: boolean
+): { label: string; html: string }[] => {
   if (!Array.isArray(spells)) return [];
   const out: { label: string; html: string }[] = [];
   for (const entry of spells) {
     if (!entry || typeof entry !== 'object') continue;
     for (const [k, v] of Object.entries(entry as Record<string, any>)) {
-      if (v) out.push({ label: k, html: String(v) });
+      if (!v) continue;
+      out.push({
+        label: isRu ? translateSpellLabel(k) : k.trim(),
+        html: String(v),
+      });
     }
   }
   return out;
@@ -85,8 +111,44 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
     .filter(Boolean)
     .join(' ');
 
+  const savesLine = (
+    isRu
+      ? [
+          ['Стойкость', d.fortitude],
+          ['Реакция', d.reflex],
+          ['Воля', d.will],
+        ]
+      : [
+          ['Fort', d.fortitude],
+          ['Ref', d.reflex],
+          ['Will', d.will],
+        ]
+  )
+    .filter(([, val]) => val !== undefined && val !== null && val !== '')
+    .map(([label, val]) => `${label} ${val}`)
+    .join(', ');
+
+  const spaceReachLine = isRu
+    ? [
+        d.space ? `Занимаемое пространство: ${d.space}` : '',
+        d.reach ? `Зона досягаемости: ${d.reach}` : '',
+      ]
+        .filter(Boolean)
+        .join('; ')
+    : [d.space, d.reach].filter(Boolean).join(' / ');
+
+  const atkLine = isRu
+    ? [
+        d.base_attack !== undefined && d.base_attack !== '' ? `БМА: ${d.base_attack}` : '',
+        d.cmb !== undefined && d.cmb !== '' ? `МБМ: ${d.cmb}` : '',
+        d.cmd !== undefined && d.cmd !== '' ? `ЗБМ: ${d.cmd}` : '',
+      ]
+        .filter(Boolean)
+        .join('; ')
+    : [d.base_attack, d.cmb, d.cmd].filter(Boolean).join(' / ');
+
   const abilities = isRu
-    ? `Сил ${d.strength ?? '—'}, Лвк ${d.dexterity ?? '—'}, Вын ${d.constitution ?? '—'}, Инт ${d.intelligence ?? '—'}, Мдр ${d.wisdom ?? '—'}, Хар ${d.charisma ?? '—'}`
+    ? `Сил: ${d.strength ?? '—'}, Лвк: ${d.dexterity ?? '—'}, Вын: ${d.constitution ?? '—'}, Инт: ${d.intelligence ?? '—'}, Мдр: ${d.wisdom ?? '—'}, Хар: ${d.charisma ?? '—'}`
     : `Str ${d.strength ?? '—'}, Dex ${d.dexterity ?? '—'}, Con ${d.constitution ?? '—'}, Int ${d.intelligence ?? '—'}, Wis ${d.wisdom ?? '—'}, Cha ${d.charisma ?? '—'}`;
 
   return {
@@ -94,10 +156,12 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
     top: clean(
       isRu
         ? [
-            ['ОО', d.xp],
+            ['Другие представители', d.other_members],
+            ['Опыт', d.xp],
+            ['Роль', d.role],
             ['Народ и классы', d.super_race],
-            ['Инициатива', d.init],
-            ['Чувства', d.senses],
+            ['Иниц.', d.init],
+            ['Восприятие', d.senses],
           ]
         : [
             ['XP', d.xp],
@@ -111,20 +175,22 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
         ? [
             ['КБ', d.ac],
             ['ПЗ', d.hp],
-            ['Стойкость / Реакция / Воля', [d.fortitude, d.reflex, d.will].filter(Boolean).join(' / ')],
+            ['Испытания', savesLine],
             ['Защитные способности', d.defensive_abilities],
             ['СУ', d.dr],
             ['Невосприимчивость', d.immune],
+            ['Устойчивость', d.resist],
             ['УкМ', d.sr],
             ['Слабости', d.weaknesses],
           ]
         : [
             ['AC', d.ac],
             ['hp', d.hp],
-            ['Fort / Ref / Will', [d.fortitude, d.reflex, d.will].filter(Boolean).join(' / ')],
+            ['Saves', savesLine],
             ['Defensive Abilities', d.defensive_abilities],
             ['DR', d.dr],
             ['Immune', d.immune],
+            ['Resist', d.resist],
             ['SR', d.sr],
             ['Weaknesses', d.weaknesses],
           ]
@@ -133,25 +199,25 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
       isRu
         ? [
             ['Скорость', d.speed],
-            ['Ближний бой', d.melee],
-            ['Дистанционный бой', d.ranged],
-            ['Пространство / Досягаемость', [d.space, d.reach].filter(Boolean).join(' / ')],
+            ['В ближнем бою', d.melee],
+            ['Дистанционная', d.ranged],
+            ['Дистанция', spaceReachLine],
             ['Особые атаки', d.special_attacks],
           ]
         : [
             ['Speed', d.speed],
             ['Melee', d.melee],
             ['Ranged', d.ranged],
-            ['Space / Reach', [d.space, d.reach].filter(Boolean).join(' / ')],
+            ['Space / Reach', spaceReachLine],
             ['Special Attacks', d.special_attacks],
           ]
     ),
-    spells: formatSpells(d.spells),
+    spells: formatSpells(d.spells, isRu),
     stats: clean(
       isRu
         ? [
             ['Характеристики', abilities],
-            ['БМА / МБМ / ЗБМ', [d.base_attack, d.cmb, d.cmd].filter(Boolean).join(' / ')],
+            ['Атака и манёвры', atkLine],
             ['Черты', d.feats],
             ['Навыки', d.skills],
             ['Модификаторы народа', d.racial_modifiers],
@@ -162,7 +228,7 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
           ]
         : [
             ['Ability Scores', abilities],
-            ['Base Atk / CMB / CMD', [d.base_attack, d.cmb, d.cmd].filter(Boolean).join(' / ')],
+            ['Base Atk / CMB / CMD', atkLine],
             ['Feats', d.feats],
             ['Skills', d.skills],
             ['Racial Modifiers', d.racial_modifiers],
@@ -175,8 +241,10 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
     ecology: clean(
       isRu
         ? [
+            ['Местность', d.terrain],
+            ['Климат', d.climate],
             ['Среда обитания', d.environment],
-            ['Организация', d.organization],
+            ['Численность', d.organization],
             ['Сокровища', d.treasure],
           ]
         : [
@@ -195,200 +263,202 @@ const cols = [
   { cls: 'col-eng', data: engData, block: engBlock, isRu: false },
 ];
 ---
----
-import { getCollection } from 'astro:content';
-import Layout from '@layouts/Layout.astro';
-import AppLink from '@components/AppLink.astro';
-import PsrdSections from '../../../../components/PsrdSections.astro';
 
-export async function getStaticPaths() {
-  const items = await getCollection('creature');
-  const seen = new Set<string>();
-  const paths = [];
+<Layout title={`${ruTitle} (${engTitle})`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/creature`}>
+      Существа ({book.replace(/_/g, ' ')})
+    </AppLink>
+  </div>
 
-  for (const item of items) {
-    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const idx = parts.findIndex((p) => p.toLowerCase() === 'creature');
-    if (idx < 2) continue;
+  <article class="card cr-card" data-view={initialMode}>
+    <header class="cr-header">
+      <div class="title-block">
+        <h1>{ruTitle}</h1>
+        {engTitle && engTitle !== ruTitle && (
+          <div class="eng-subtitle">{engTitle}</div>
+        )}
+        <div class="meta-badges">
+          <span class="badge">Источник: {ruData.source || book}</span>
+          {ruData.cr !== undefined && ruData.cr !== '' && (
+            <span class="badge badge-cr">КО {ruData.cr}</span>
+          )}
+          {ruData.mr !== undefined && ruData.mr !== '' && (
+            <span class="badge badge-cr">МР {ruData.mr}</span>
+          )}
+          {translator && (
+            <span class="badge badge-translator">Перевод: {translator}</span>
+          )}
+        </div>
+      </div>
 
-    const lang = parts[0];
-    const book = parts[1];
-    const slug = parts.slice(idx + 1).join('/');
-    if (!lang || !book || !slug) continue;
+      <div class="lang-switcher" role="group" aria-label="Переключатель языка">
+        <button type="button" data-mode="ru" class={initialMode === 'ru' ? 'active' : ''}>RU</button>
+        <button type="button" data-mode="eng" class={initialMode === 'eng' ? 'active' : ''}>ENG</button>
+        <button type="button" data-mode="both">RU + ENG</button>
+      </div>
+    </header>
 
-    const routeKey = `${lang.toLowerCase()}/${book.toLowerCase()}/${slug.toLowerCase()}`;
-    if (seen.has(routeKey)) continue;
-    seen.add(routeKey);
+    <div class="bilingual-grid">
+      {cols.map(({ cls, data, block, isRu }) => (
+        <div class={cls}>
+          {(isRu ? data.description_ru || data.description : data.description) && (
+            <div class="flavor" set:html={isRu ? data.description_ru || data.description : data.description} />
+          )}
+          {block.headerLine && <p class="align-line">{block.headerLine}</p>}
 
-    paths.push({
-      params: { lang, book, slug },
-      props: { item },
+          {block.top.length > 0 && (
+            <dl class="sb-grid">
+              {block.top.map(([label, val]) => (
+                <>
+                  <dt>{label}</dt>
+                  <dd set:html={String(val)} />
+                </>
+              ))}
+            </dl>
+          )}
+
+          {block.defense.length > 0 && (
+            <>
+              <h2 class="sb-band">{isRu ? 'Защита' : 'Defense'}</h2>
+              <dl class="sb-grid">
+                {block.defense.map(([label, val]) => (
+                  <>
+                    <dt>{label}</dt>
+                    <dd set:html={String(val)} />
+                  </>
+                ))}
+              </dl>
+            </>
+          )}
+
+          {(block.offense.length > 0 || block.spells.length > 0) && (
+            <>
+              <h2 class="sb-band">{isRu ? 'Атака' : 'Offense'}</h2>
+              <dl class="sb-grid">
+                {block.offense.map(([label, val]) => (
+                  <>
+                    <dt>{label}</dt>
+                    <dd set:html={String(val)} />
+                  </>
+                ))}
+                {block.spells.map((sp) => (
+                  <>
+                    <dt>{sp.label}</dt>
+                    <dd set:html={sp.html} />
+                  </>
+                ))}
+              </dl>
+            </>
+          )}
+
+          {block.stats.length > 0 && (
+            <>
+              <h2 class="sb-band">{isRu ? 'Параметры' : 'Statistics'}</h2>
+              <dl class="sb-grid">
+                {block.stats.map(([label, val]) => (
+                  <>
+                    <dt>{label}</dt>
+                    <dd set:html={String(val)} />
+                  </>
+                ))}
+              </dl>
+            </>
+          )}
+
+          {block.ecology.length > 0 && (
+            <>
+              <h2 class="sb-band">{isRu ? 'Экология' : 'Ecology'}</h2>
+              <dl class="sb-grid">
+                {block.ecology.map(([label, val]) => (
+                  <>
+                    <dt>{label}</dt>
+                    <dd set:html={String(val)} />
+                  </>
+                ))}
+              </dl>
+            </>
+          )}
+
+          {Array.isArray(data.sections) && (
+            <PsrdSections
+              sections={
+                isRu
+                  ? data.sections
+                  : data.sections.map((s: any) => ({
+                      ...s,
+                      name_ru: '',
+                      text_ru: '',
+                      body_ru: '',
+                      description_ru: '',
+                    }))
+              }
+            />
+          )}
+        </div>
+      ))}
+    </div>
+  </article>
+
+  <style>
+    .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
+    .breadcrumbs a { color: var(--accent); text-decoration: none; }
+    .cr-header {
+      background: transparent; color: var(--text); padding: 0 0 1rem 0;
+      margin-bottom: 1.25rem; border-bottom: 2px solid var(--accent);
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: flex-start; gap: 1rem;
+    }
+    .title-block h1 { margin: 0; font-size: 1.75rem; color: var(--accent); }
+    .eng-subtitle { font-size: 1.1rem; color: var(--muted); font-style: italic; margin-top: 0.15rem; }
+    .meta-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
+    .badge {
+      display: inline-block; font-size: 0.8rem; padding: 0.2rem 0.6rem;
+      border-radius: 4px; background: #efeae1; color: var(--text); border: 1px solid var(--border);
+    }
+    .badge-cr { background: #f5e6e6; border-color: #d9b2b2; color: var(--accent); font-weight: 700; }
+    .badge-translator { background: #f3e8e8; border-color: #d8bcbc; color: var(--accent); font-weight: 500; }
+    .lang-switcher { display: inline-flex; border: 1px solid var(--accent); border-radius: 4px; overflow: hidden; }
+    .lang-switcher button {
+      background: transparent; color: var(--accent); border: none;
+      padding: 0.45rem 0.9rem; font-weight: 600; cursor: pointer;
+    }
+    .lang-switcher button.active { background: var(--accent); color: #fff; }
+    .flavor { font-style: italic; color: var(--muted); margin-bottom: 0.75rem; }
+    .align-line { font-weight: 600; margin: 0 0 0.5rem; }
+    .sb-band {
+      font-size: 0.92rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent);
+      border-top: 1px solid var(--accent); border-bottom: 1px solid var(--accent);
+      padding: 0.18rem 0; margin: 0.9rem 0 0.45rem;
+    }
+    .sb-grid { display: grid; grid-template-columns: max-content 1fr; gap: 0.28rem 0.85rem; margin: 0; font-size: 0.95rem; }
+    .sb-grid dt { font-weight: 700; }
+    .sb-grid dd { margin: 0; }
+    .cr-card[data-view="ru"] .col-eng,
+    .cr-card[data-view="eng"] .col-ru { display: none; }
+    .cr-card[data-view="both"] .bilingual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .cr-card[data-view="both"] .col-eng { border-left: 1px dashed var(--border); padding-left: 1.5rem; }
+    @media (max-width: 768px) {
+      .cr-card[data-view="both"] .bilingual-grid { grid-template-columns: 1fr; }
+      .cr-card[data-view="both"] .col-eng {
+        border-left: none; border-top: 1px dashed var(--border);
+        padding-left: 0; padding-top: 1.5rem;
+      }
+    }
+  </style>
+
+  <script>
+    const card = document.querySelector('.cr-card');
+    const buttons = document.querySelectorAll('.lang-switcher button');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-mode') || 'ru';
+        card?.setAttribute('data-view', mode);
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
     });
-  }
-
-  return paths;
-}
-
-const { lang, book, slug } = Astro.params;
-const { item } = Astro.props;
-
-const allItems = await getCollection('creature');
-const findPeer = (targetLang: string) =>
-  allItems.find((entry) => {
-    const parts = entry.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const idx = parts.findIndex((p) => p.toLowerCase() === 'creature');
-    if (idx < 2) return false;
-    const entrySlug = parts.slice(idx + 1).join('/');
-    return (
-      parts[0]?.toUpperCase() === targetLang &&
-      parts[1]?.toLowerCase() === book?.toLowerCase() &&
-      entrySlug?.toLowerCase() === slug?.toLowerCase()
-    );
-  });
-
-const ruPeer = lang?.toUpperCase() === 'RU' ? item : findPeer('RU');
-const engPeer = lang?.toUpperCase() === 'ENG' ? item : findPeer('ENG');
-
-const ruData: Record<string, any> = ruPeer?.data || item.data;
-const engData: Record<string, any> = engPeer?.data || item.data;
-
-const ruTitle = ruData.name_ru || ruData.name || slug;
-const engTitle = engData.name || ruData.engName || ruData.name || slug;
-const translator = ruData.translator || ruData.translator_ru;
-const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
-
-const formatSpells = (spells: unknown): { label: string; html: string }[] => {
-  if (!Array.isArray(spells)) return [];
-  const out: { label: string; html: string }[] = [];
-  for (const entry of spells) {
-    if (!entry || typeof entry !== 'object') continue;
-    for (const [k, v] of Object.entries(entry as Record<string, any>)) {
-      if (v) out.push({ label: k, html: String(v) });
-    }
-  }
-  return out;
-};
-
-const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
-  const clean = (rows: [string, any][]) =>
-    rows.filter(([, val]) => val !== undefined && val !== null && val !== '');
-
-  const headerLine = [
-    d.alignment,
-    d.size,
-    d.creature_type_ru || d.creature_type,
-    d.creature_subtype ? `(${d.creature_subtype})` : '',
-  ]
-    .filter(Boolean)
-    .join(' ');
-
-  const abilities = isRu
-    ? `Сил ${d.strength ?? '—'}, Лвк ${d.dexterity ?? '—'}, Вын ${d.constitution ?? '—'}, Инт ${d.intelligence ?? '—'}, Мдр ${d.wisdom ?? '—'}, Хар ${d.charisma ?? '—'}`
-    : `Str ${d.strength ?? '—'}, Dex ${d.dexterity ?? '—'}, Con ${d.constitution ?? '—'}, Int ${d.intelligence ?? '—'}, Wis ${d.wisdom ?? '—'}, Cha ${d.charisma ?? '—'}`;
-
-  return {
-    headerLine,
-    top: clean(
-      isRu
-        ? [
-            ['ОО', d.xp],
-            ['Народ и классы', d.super_race],
-            ['Инициатива', d.init],
-            ['Чувства', d.senses],
-          ]
-        : [
-            ['XP', d.xp],
-            ['Race / Class', d.super_race],
-            ['Init', d.init],
-            ['Senses', d.senses],
-          ]
-    ),
-    defense: clean(
-      isRu
-        ? [
-            ['КБ', d.ac],
-            ['ПЗ', d.hp],
-            ['Стойкость / Реакция / Воля', [d.fortitude, d.reflex, d.will].filter(Boolean).join(' / ')],
-            ['Защитные способности', d.defensive_abilities],
-            ['СУ', d.dr],
-            ['Невосприимчивость', d.immune],
-            ['УкМ', d.sr],
-            ['Слабости', d.weaknesses],
-          ]
-        : [
-            ['AC', d.ac],
-            ['hp', d.hp],
-            ['Fort / Ref / Will', [d.fortitude, d.reflex, d.will].filter(Boolean).join(' / ')],
-            ['Defensive Abilities', d.defensive_abilities],
-            ['DR', d.dr],
-            ['Immune', d.immune],
-            ['SR', d.sr],
-            ['Weaknesses', d.weaknesses],
-          ]
-    ),
-    offense: clean(
-      isRu
-        ? [
-            ['Скорость', d.speed],
-            ['Ближний бой', d.melee],
-            ['Дистанционный бой', d.ranged],
-            ['Пространство / Досягаемость', [d.space, d.reach].filter(Boolean).join(' / ')],
-            ['Особые атаки', d.special_attacks],
-          ]
-        : [
-            ['Speed', d.speed],
-            ['Melee', d.melee],
-            ['Ranged', d.ranged],
-            ['Space / Reach', [d.space, d.reach].filter(Boolean).join(' / ')],
-            ['Special Attacks', d.special_attacks],
-          ]
-    ),
-    spells: formatSpells(d.spells),
-    stats: clean(
-      isRu
-        ? [
-            ['Характеристики', abilities],
-            ['БМА / МБМ / ЗБМ', [d.base_attack, d.cmb, d.cmd].filter(Boolean).join(' / ')],
-            ['Черты', d.feats],
-            ['Навыки', d.skills],
-            ['Модификаторы народа', d.racial_modifiers],
-            ['Языки', d.languages],
-            ['Особые качества', d.special_qualities],
-            ['Боевое снаряжение', d.combat_gear],
-            ['Прочее снаряжение', d.other_gear],
-          ]
-        : [
-            ['Ability Scores', abilities],
-            ['Base Atk / CMB / CMD', [d.base_attack, d.cmb, d.cmd].filter(Boolean).join(' / ')],
-            ['Feats', d.feats],
-            ['Skills', d.skills],
-            ['Racial Modifiers', d.racial_modifiers],
-            ['Languages', d.languages],
-            ['SQ', d.special_qualities],
-            ['Combat Gear', d.combat_gear],
-            ['Other Gear', d.other_gear],
-          ]
-    ),
-    ecology: clean(
-      isRu
-        ? [
-            ['Среда обитания', d.environment],
-            ['Организация', d.organization],
-            ['Сокровища', d.treasure],
-          ]
-        : [
-            ['Environment', d.environment],
-            ['Organization', d.organization],
-            ['Treasure', d.treasure],
-          ]
-    ),
-  };
-};
-
-const ruBlock = buildBlocks(ruData, true);
-const engBlock = buildBlocks(engData, false);
-const cols = [
-  { cls: 'col-ru', data: ruData, block: ruBlock, isRu: true },
-  { cls: 'col-eng', data: engData, block: engBlock, isRu: false },
-];
----
+  </script>
+</Layout>

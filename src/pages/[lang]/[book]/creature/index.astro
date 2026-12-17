@@ -2,6 +2,11 @@
 import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import {
+  detectClassOrCreatureBucket,
+  getBucketSlug,
+  parseEntryPath,
+} from '../../../../lib/entryBuckets.ts';
 
 export async function getStaticPaths() {
   const items = await getCollection('creature');
@@ -9,12 +14,8 @@ export async function getStaticPaths() {
   const paths = [];
 
   for (const item of items) {
-    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const idx = parts.findIndex((p) => p.toLowerCase() === 'creature');
-    if (idx < 2) continue;
-
-    const lang = parts[0];
-    const book = parts[1];
+    if (detectClassOrCreatureBucket(item) !== 'creature') continue;
+    const { lang, book } = parseEntryPath(item.id);
     if (!lang || !book) continue;
 
     const key = `${lang.toLowerCase()}/${book.toLowerCase()}`;
@@ -31,7 +32,6 @@ const { lang, book } = Astro.params;
 
 const GROUP_LABELS: Record<string, string> = {
   base: 'Бестиарий',
-  npc: 'Персонажи ведущего (NPC)',
   mythic: 'Мифические',
   familiar: 'Фамильяры',
 };
@@ -39,7 +39,6 @@ const GROUP_LABELS: Record<string, string> = {
 const detectGroup = (slug: string, d: Record<string, any>) => {
   const first = slug.split('/')[0]?.toLowerCase() || '';
   const sub = String(d.subtype || '').toLowerCase();
-  if (first === 'npc' || sub === 'npc') return 'npc';
   if (first === 'mythic' || sub === 'mythic') return 'mythic';
   if (first === 'familiar' || sub === 'familiar') return 'familiar';
   return 'base';
@@ -50,12 +49,11 @@ const seenSlugs = new Set<string>();
 const uniqueItems: { slug: string; group: string; data: Record<string, any> }[] = [];
 
 for (const item of rawItems) {
-  const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-  const idx = parts.findIndex((p) => p.toLowerCase() === 'creature');
-  if (idx < 2) continue;
-  if (parts[0] !== lang || parts[1] !== book) continue;
+  if (detectClassOrCreatureBucket(item) !== 'creature') continue;
+  const parsed = parseEntryPath(item.id);
+  if (parsed.lang !== lang || parsed.book !== book) continue;
 
-  const slug = parts.slice(idx + 1).join('/');
+  const slug = getBucketSlug(item, 'creature');
   if (!slug || seenSlugs.has(slug.toLowerCase())) continue;
 
   seenSlugs.add(slug.toLowerCase());
