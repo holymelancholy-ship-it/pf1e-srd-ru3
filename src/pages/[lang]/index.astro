@@ -11,8 +11,10 @@ import {
 import { CONTENT_CATEGORIES } from '../../lib/contentSchema.ts';
 import {
   BOOK_GROUP_LABELS,
+  findBookSeries,
   getBookMeta,
   type BookGroup,
+  type SeriesMeta,
 } from '../../lib/booksCatalog.ts';
 
 export function getStaticPaths() {
@@ -130,6 +132,73 @@ type BookEntryView = {
   items: { key: string; label: string; count: number; pillClass: string }[];
 };
 
+type DisplayItem =
+  | {
+      kind: 'book';
+      entry: BookEntryView;
+    }
+  | {
+      kind: 'series';
+      series: SeriesMeta;
+      year: number | null;
+      books: BookEntryView[];
+      items: { key: string; label: string; count: number; pillClass: string }[];
+    };
+
+function collapseSeries(list: BookEntryView[]): DisplayItem[] {
+  const result: DisplayItem[] = [];
+  const bySeries = new Map<string, BookEntryView[]>();
+
+  for (const entry of list) {
+    const series = findBookSeries(entry.slug);
+    if (!series) {
+      result.push({ kind: 'book', entry });
+      continue;
+    }
+    if (!bySeries.has(series.id)) {
+      bySeries.set(series.id, []);
+      result.push({
+        kind: 'series',
+        series,
+        year: null,
+        books: bySeries.get(series.id)!,
+        items: [],
+      });
+    }
+    bySeries.get(series.id)!.push(entry);
+  }
+
+  for (const item of result) {
+    if (item.kind !== 'series') continue;
+    const mergedCounts: Record<string, number> = {};
+    const years: number[] = [];
+
+    for (const b of item.books) {
+      if (b.meta.year) years.push(b.meta.year);
+      for (const pill of b.items) {
+        mergedCounts[pill.key] = (mergedCounts[pill.key] || 0) + pill.count;
+      }
+    }
+
+    item.year = years.length ? Math.min(...years) : null;
+    item.items = SECTION_ORDER
+      .filter((key) => (mergedCounts[key] || 0) > 0)
+      .map((key) => ({
+        key,
+        label: SECTION_LABELS[key] || key,
+        count: mergedCounts[key],
+        pillClass: PILL_CLASSES[key] || 'pill-default',
+      }));
+  }
+
+  return result.map((item) => {
+    if (item.kind === 'series' && item.books.length === 1) {
+      return { kind: 'book', entry: item.books[0] };
+    }
+    return item;
+  });
+}
+
 const grouped = new Map<BookGroup, BookEntryView[]>();
 for (const g of GROUP_ORDER) grouped.set(g, []);
 
@@ -158,13 +227,14 @@ const sections = GROUP_ORDER
       const tb = isRu ? b.meta.ruTitle : b.meta.engTitle;
       return ta.localeCompare(tb, isRu ? 'ru' : 'en');
     });
+    const displayItems = collapseSeries(list);
     return {
       group,
       label: BOOK_GROUP_LABELS[group],
-      books: list,
+      displayItems,
     };
   })
-  .filter((sec) => sec.books.length > 0);
+  .filter((sec) => sec.displayItems.length > 0);
 ---
 <Layout title={`Раздел ${lang}`}>
   <div class="card compact-header">
@@ -190,39 +260,109 @@ const sections = GROUP_ORDER
       <details class="group-section" open>
         <summary class="group-summary">
           <span class="group-title">{sec.label}</span>
-          <span class="group-count">{sec.books.length}</span>
+          <span class="group-count">{sec.displayItems.length}</span>
         </summary>
 
         <div class="books-list">
-          {sec.books.map(({ slug, meta, items }) => {
-            const mainTitle = isRu ? meta.ruTitle : meta.engTitle;
-            const subTitle = isRu && meta.engTitle !== meta.ruTitle ? meta.engTitle : '';
-            const queryText = `${slug} ${slug.replace(/_/g, ' ')} ${meta.abbr} ${meta.ruTitle} ${meta.engTitle}`.toLowerCase();
+          {sec.displayItems.map((node) => {
+            if (node.kind === 'book') {
+              const { slug, meta, items } = node.entry;
+              const mainTitle = isRu ? meta.ruTitle : meta.engTitle;
+              const subTitle = isRu && meta.engTitle !== meta.ruTitle ? meta.engTitle : '';
+              const queryText = `${slug} ${slug.replace(/_/g, ' ')} ${meta.abbr} ${meta.ruTitle} ${meta.engTitle}`.toLowerCase();
+
+              return (
+                <div class="book-card" data-book={queryText}>
+                  <div class="book-info">
+                    <div class="book-title-row">
+                      <span class="abbr-badge">{meta.abbr}</span>
+                      <h3 class="book-title">
+                        <AppLink href={`/${lang}/${slug}`}>{mainTitle}</AppLink>
+                      </h3>
+                      {meta.year && <span class="year-badge">{meta.year}</span>}
+                      {meta.isUnclassified && (
+                        <span class="unclassified-badge">не в каталоге</span>
+                      )}
+                    </div>
+                    {subTitle && <div class="book-subtitle">{subTitle}</div>}
+                  </div>
+
+                  <div class="cat-pills">
+                    {items.map((item) => (
+                      <AppLink href={`/${lang}/${slug}/${item.key}`} class={`pill ${item.pillClass}`}>
+                        {item.label} <span>{item.count}</span>
+                      </AppLink>
+                    ))}
+                  </div>
+                </div>
+              );
+            }
+
+            const sTitle = isRu ? node.series.ruTitle : node.series.engTitle;
+            const sSub = isRu && node.series.engTitle !== node.series.ruTitle ? node.series.engTitle : '';
+            const seriesQuery = [
+              node.series.id,
+              node.series.abbr,
+              node.series.ruTitle,
+              node.series.engTitle,
+              ...node.books.map(
+                (b) => `${b.slug} ${b.meta.abbr} ${b.meta.ruTitle} ${b.meta.engTitle}`
+              ),
+            ]
+              .join(' ')
+              .toLowerCase();
 
             return (
-              <div class="book-card" data-book={queryText}>
-                <div class="book-info">
-                  <div class="book-title-row">
-                    <span class="abbr-badge">{meta.abbr}</span>
-                    <h3 class="book-title">
-                      <AppLink href={`/${lang}/${slug}`}>{mainTitle}</AppLink>
-                    </h3>
-                    {meta.year && <span class="year-badge">{meta.year}</span>}
-                    {meta.isUnclassified && (
-                      <span class="unclassified-badge">не в каталоге</span>
-                    )}
+              <details class="series-card" data-book={seriesQuery}>
+                <summary class="series-summary">
+                  <div class="book-info">
+                    <div class="book-title-row">
+                      <span class="abbr-badge">{node.series.abbr}</span>
+                      <span class="series-title">{sTitle}</span>
+                      {node.year && <span class="year-badge">{node.year}</span>}
+                      <span class="series-vol-count">томов: {node.books.length}</span>
+                    </div>
+                    {sSub && <div class="book-subtitle">{sSub}</div>}
                   </div>
-                  {subTitle && <div class="book-subtitle">{subTitle}</div>}
-                </div>
 
-                <div class="cat-pills">
-                  {items.map((item) => (
-                    <AppLink href={`/${lang}/${slug}/${item.key}`} class={`pill ${item.pillClass}`}>
-                      {item.label} <span>{item.count}</span>
-                    </AppLink>
+                  <div class="cat-pills">
+                    {node.items.map((item) => (
+                      <span class={`pill ${item.pillClass}`}>
+                        {item.label} <span>{item.count}</span>
+                      </span>
+                    ))}
+                  </div>
+                </summary>
+
+                <div class="series-children">
+                  {node.books.map(({ slug, meta, items }) => (
+                    <div class="series-child-row">
+                      <div class="book-info">
+                        <div class="book-title-row">
+                          <span class="abbr-badge">{meta.abbr}</span>
+                          <h3 class="book-title">
+                            <AppLink href={`/${lang}/${slug}`}>
+                              {isRu ? meta.ruTitle : meta.engTitle}
+                            </AppLink>
+                          </h3>
+                          {meta.year && <span class="year-badge">{meta.year}</span>}
+                        </div>
+                        {isRu && meta.engTitle !== meta.ruTitle && (
+                          <div class="book-subtitle">{meta.engTitle}</div>
+                        )}
+                      </div>
+
+                      <div class="cat-pills">
+                        {items.map((item) => (
+                          <AppLink href={`/${lang}/${slug}/${item.key}`} class={`pill ${item.pillClass}`}>
+                            {item.label} <span>{item.count}</span>
+                          </AppLink>
+                        ))}
+                      </div>
+                    </div>
                   ))}
                 </div>
-              </div>
+              </details>
             );
           })}
         </div>
@@ -311,17 +451,70 @@ const sections = GROUP_ORDER
       flex-direction: column;
       gap: 0.5rem;
     }
+    .book-card,
+    .series-summary,
+    .series-child-row {
+      width: 100%;
+      box-sizing: border-box;
+      display: grid;
+      grid-template-columns: minmax(250px, 340px) minmax(0, 1fr);
+      align-items: center;
+      gap: 0.5rem 1.25rem;
+    }
     .book-card {
+      background: #fffdf9;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.65rem 1rem;
+    }
+    .series-card {
       width: 100%;
       box-sizing: border-box;
       background: #fffdf9;
       border: 1px solid var(--border);
       border-radius: 6px;
+      overflow: hidden;
+    }
+    .series-summary {
+      list-style: none;
+      cursor: pointer;
+      user-select: none;
       padding: 0.65rem 1rem;
-      display: grid;
-      grid-template-columns: minmax(250px, 330px) minmax(0, 1fr);
-      align-items: center;
-      gap: 0.5rem 1.25rem;
+      background: #faf5ec;
+    }
+    .series-summary::-webkit-details-marker { display: none; }
+    .series-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .series-title::before {
+      content: '▸';
+      display: inline-block;
+      margin-right: 0.35rem;
+      color: var(--accent);
+    }
+    .series-card[open] .series-title::before { content: '▾'; }
+    .series-vol-count {
+      font-size: 0.74rem;
+      color: var(--muted);
+      padding: 0.06rem 0.38rem;
+      border-radius: 3px;
+      background: #efeae1;
+    }
+    .series-children {
+      border-top: 1px solid var(--border);
+      padding: 0.5rem 0.75rem 0.6rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      background: #fff;
+    }
+    .series-child-row {
+      padding: 0.45rem 0.75rem;
+      border: 1px dashed #dfd6c7;
+      border-radius: 5px;
+      background: #fffdf9;
     }
     .book-title-row {
       display: flex;
@@ -389,7 +582,9 @@ const sections = GROUP_ORDER
     .cat-pills :global(.pill-creature) { background: #f6e7e4; border-color: #dfb9b1; color: #7d2415; }
     .cat-pills :global(.pill-npc) { background: #e9edf5; border-color: #c0cbe0; color: #263f70; }
     @media (max-width: 720px) {
-      .book-card {
+      .book-card,
+      .series-summary,
+      .series-child-row {
         grid-template-columns: 1fr;
       }
     }
@@ -419,13 +614,16 @@ const sections = GROUP_ORDER
     input?.addEventListener('input', () => {
       const q = (input.value || '').trim().toLowerCase();
       sections.forEach((sec) => {
-        const cards = Array.from(sec.querySelectorAll<HTMLElement>('.book-card'));
+        const cards = Array.from(sec.querySelectorAll<HTMLElement>('[data-book]'));
         let visible = 0;
         cards.forEach((card) => {
           const hay = card.getAttribute('data-book') || '';
           const match = !q || hay.includes(q);
           card.style.display = match ? '' : 'none';
-          if (match) visible += 1;
+          if (match) {
+            visible += 1;
+            if (q && card instanceof HTMLDetailsElement) card.open = true;
+          }
         });
         sec.style.display = visible > 0 ? '' : 'none';
         const badge = sec.querySelector('.group-count');

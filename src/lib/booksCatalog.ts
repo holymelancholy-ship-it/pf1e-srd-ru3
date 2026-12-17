@@ -16,6 +16,13 @@ export interface BookMeta {
   description: string;
 }
 
+export interface SeriesMeta {
+  id: string;
+  abbr: string;
+  ruTitle: string;
+  engTitle: string;
+}
+
 export const BOOK_GROUP_LABELS: Record<BookGroup, string> = {
   rulebook: 'Основная линейка (Rulebook)',
   player_companion: 'Спутники игрока (Player Companion)',
@@ -25,6 +32,7 @@ export const BOOK_GROUP_LABELS: Record<BookGroup, string> = {
   society: 'Общество Следопытов (PFS)',
   other: 'Прочие источники',
 };
+
 
 export const BOOKS_CATALOG: Record<string, BookMeta> = {
   advanced_class_guide: {
@@ -251,6 +259,15 @@ export const BOOKS_CATALOG: Record<string, BookMeta> = {
     year: 2011,
     description: "Carrion Crown is the eighth campaign to grace the pages of the Pathfinder Adventure Path and ran from February through July 2011.",
   },
+    legacy_of_fire_howl_of_the_carrion_king: {
+    abbr: 'LoF1',
+    engTitle: 'Legacy of Fire: Howl of the Carrion King',
+    ruTitle: 'Наследие огня: Вой Короля Падали',
+    group: 'adventure_path',
+    year: 2009,
+    description: 'Howl of the Carrion King is the first adventure in the Legacy of Fire Adventure Path.',
+  },
+
   champions_of_purity: {
     abbr: "CoP",
     engTitle: "Champions of Purity",
@@ -462,19 +479,12 @@ export const BOOKS_CATALOG: Record<string, BookMeta> = {
   hollow_last_hope: {
     abbr: "HLH",
     engTitle: "Hollow's Last Hope",
-    ruTitle: "Последняя надежда Холлоу",
+    ruTitle: "Последняя надежда Соколиной Лощины",
     group: "module",
     year: 2007,
     description: "Hollow's Last Hope, an adventure by Jason Bulmahn and F. Wesley Schneider, was released in June 2007. As an introduction to its new line of GameMastery Modules, Paizo provided this adventure as a free PDF download from their website. Printed editions were distributed for free by local gaming stores on Free RPG Day...",
   },
-  hollows_last_hope: {
-    abbr: "HLH",
-    engTitle: "Hollow's Last Hope",
-    ruTitle: "Последняя надежда Холлоу",
-    group: "module",
-    year: 2007,
-    description: "Hollow's Last Hope, an adventure by Jason Bulmahn and F. Wesley Schneider, was released in June 2007. As an introduction to its new line of GameMastery Modules, Paizo provided this adventure as a free PDF download from their website. Printed editions were distributed for free by local gaming stores on Free RPG Day...",
-  },
+
   horror_adventures: {
     abbr: "HA",
     engTitle: "Horror Adventures",
@@ -1207,3 +1217,23 @@ export function findBookByAbbr(abbr: string): string | null {
   return null;
 }
 
+const AP_PARENT_KEYS = Object.entries(BOOKS_CATALOG)
+  .filter(([, meta]) => meta.group === 'adventure_path')
+  .map(([key]) => key)
+  .sort((a, b) => a.length - b.length);
+
+export function findBookSeries(slug: string): SeriesMeta | null {
+  const key = slug.trim().toLowerCase();
+  const parentKey = AP_PARENT_KEYS.find(
+    (p) => key === p || key.startsWith(`${p}_`)
+  );
+  if (!parentKey) return null;
+
+  const meta = BOOKS_CATALOG[parentKey];
+  return {
+    id: parentKey,
+    abbr: meta.abbr,
+    ruTitle: meta.ruTitle,
+    engTitle: meta.engTitle,
+  };
+}
