@@ -1,27 +1,50 @@
 {
-  "name": "Оружейник",
-  "url": "pfsrd://Ultimate Combat/Feats/Gunsmithing",
-  "sections": [
-    {
-      "body": "<p class=\"stat-block-1\">Если у вас есть доступ к оружейному комплекту, вы можете создавать и восстанавливать огнестрельное оружие, отливать пули и смешивать черный порошок для всех видов огнестрельного оружия. Вам не нужно делать проверку <a href=\"/skill/craft\" class=\"link\">Ремесла</a> для создания огнестрельного оружия и боеприпасов или для восстановления огнестрельного оружия.\n<dfn>Изготовление огнестрельного оружия:</dfn> вы можете создавать любое раннее огнестрельное оружие за половинную стоимость в сырье от полной стоимости оружия. По усмотрению вашего ведущего вы можете изготовить современное огнестрельное оружие по стоимости в сырье, равной половине стоимости оружия. Создание огнестрельного оружия таким образом занимает 1 день работы за каждые 1 000 зм стоимости оружия (минимум 1 день).\n<dfn>Изготовление боеприпасов:</dfn> вы можете изготовить пули, дробины и черный порох по стоимости сырья, равной 10% от цены. Если у вас есть по крайней мере 1 ранг в <a href=\"/skill/craft\" class=\"link\">Ремесле</a> (алхимик), вы можете изготовить алхимические патроны по цене сырья, равной половине стоимости патрона. По усмотрению ведущего вы можете изготовить металлические патроны по стоимости в сырье, равной половине стоимости патрона. Для изготовления пуль, черного пороха или патронов требуется 1 день работы на каждые 1 000 зм боеприпасов (минимум 1 день).\n<dfn>Восстановление сломанного огнестрельного оружия:</dfn> Каждый день, потратив час работы, вы можете использовать эту черту для ремонта одного огнестрельного оружия с условием сломан. Вы можете потратить время на восстановление сломанного огнестрельного оружия с помощью этой черты.</p>",
-      "source": "Ultimate Combat",
-      "type": "section",
-      "name": "Преимущество"
-    },
-    {
-      "body": "<p class=\"stat-block-1\">Если вы <a href=\"/class/gunslinger\" class=\"link\">стрелок</a>, эта черта дает следующее дополнительное преимущество. Вы можете использовать эту черту, чтобы починить и восстановить ваше первоначальное изношенное оружие. Обновление до искусно сделанного огнестрельного оружия такого типа стоит 300 зм и 1 день работы.</p>",
-      "source": "Ultimate Combat",
-      "type": "section",
-      "name": "Примечание"
-    }
-  ],
-  "source": "Ultimate Combat",
-  "feat_types": [
-    "Общая"
-  ],
-  "type": "feat",
-  "description": "Может создавать, ремонтировать и восстанавливать огнестрельное оружие",
-  "engName": "Gunsmithing",
-  "translator": "Максим Максименко",
-  "body": "<p class=\"stat-block-1\">Вы знаете секреты ремонта и восстановления огнестрельного оружия.</p>"
+    "name": "Оружейник",
+    "url": "pfsrd://Ultimate Combat/Feats/Gunsmithing",
+    "sections": [
+        {
+            "body": "<p class=\"stat-block-1\">Если у вас есть доступ к оружейному комплекту, вы можете создавать и восстанавливать огнестрельное оружие, отливать пули и смешивать черный порошок для всех видов огнестрельного оружия. Вам не нужно делать проверку <a href=\"/skill/craft\" class=\"link\">Ремесла</a> для создания огнестрельного оружия и боеприпасов или для восстановления огнестрельного оружия.\n<dfn>Изготовление огнестрельного оружия:</dfn> вы можете создавать любое раннее огнестрельное оружие за половинную стоимость в сырье от полной стоимости оружия. По усмотрению вашего ведущего вы можете изготовить современное огнестрельное оружие по стоимости в сырье, равной половине стоимости оружия. Создание огнестрельного оружия таким образом занимает 1 день работы за каждые 1 000 зм стоимости оружия (минимум 1 день).\n<dfn>Изготовление боеприпасов:</dfn> вы можете изготовить пули, дробины и черный порох по стоимости сырья, равной 10% от цены. Если у вас есть по крайней мере 1 ранг в <a href=\"/skill/craft\" class=\"link\">Ремесле</a> (алхимик), вы можете изготовить алхимические патроны по цене сырья, равной половине стоимости патрона. По усмотрению ведущего вы можете изготовить металлические патроны по стоимости в сырье, равной половине стоимости патрона. Для изготовления пуль, черного пороха или патронов требуется 1 день работы на каждые 1 000 зм боеприпасов (минимум 1 день).\n<dfn>Восстановление сломанного огнестрельного оружия:</dfn> Каждый день, потратив час работы, вы можете использовать эту черту для ремонта одного огнестрельного оружия с условием сломан. Вы можете потратить время на восстановление сломанного огнестрельного оружия с помощью этой черты.</p>",
+            "source": "Ultimate Combat",
+            "type": "section",
+            "name": "Преимущество",
+            "sections": [
+                {
+                    "body": "<p class=\"stat-block-2\" id=\"crafting-firearms\">You can craft any early firearm for a cost in raw materials equal to half the price of the firearm. At your GM's discretion, you can craft advanced firearms for a cost in raw materials equal to half the price of the firearm. Crafting a firearm in this way takes 1 day of work for every 1,000 gp of the firearm's price (minimum 1 day). </p>",
+                    "url": "pfsrd://Ultimate Combat/Feats/Gunsmithing/Benefits/Crafting Firearms",
+                    "type": "section",
+                    "name": "Crafting Firearms",
+                    "source": "Ultimate Combat"
+                },
+                {
+                    "body": "<p class=\"stat-block-2\" id=\"crafting-ammunition\">You can craft bullets, pellets, and black powder for a cost in raw materials equal to 10% of the price. If you have at least 1 rank in Craft (alchemy), you can craft alchemical cartridges for a cost in raw materials equal to half the price of the cartridge. At your GM's discretion, you can craft metal cartridges for a cost in raw materials equal to half the cost of the cartridge. Crafting bullets, black powder, or cartridges takes 1 day of work for every 1,000 gp of ammunition (minimum 1 day).</p>",
+                    "url": "pfsrd://Ultimate Combat/Feats/Gunsmithing/Benefits/Crafting Ammunition",
+                    "type": "section",
+                    "name": "Crafting Ammunition",
+                    "source": "Ultimate Combat"
+                },
+                {
+                    "body": "<p class=\"stat-block-2\" id=\"restoring-a-broken-firearm\">Each day, with an hour's worth of work, you can use this feat to repair a single firearm with the broken condition. You can take time during a rest period to restore a broken firearm with this feat.</p>",
+                    "url": "pfsrd://Ultimate Combat/Feats/Gunsmithing/Benefits/Restoring a Broken Firearm",
+                    "type": "section",
+                    "name": "Restoring a Broken Firearm",
+                    "source": "Ultimate Combat"
+                }
+            ]
+        },
+        {
+            "body": "<p class=\"stat-block-1\">Если вы <a href=\"/class/gunslinger\" class=\"link\">стрелок</a>, эта черта дает следующее дополнительное преимущество. Вы можете использовать эту черту, чтобы починить и восстановить ваше первоначальное изношенное оружие. Обновление до искусно сделанного огнестрельного оружия такого типа стоит 300 зм и 1 день работы.</p>",
+            "source": "Ultimate Combat",
+            "type": "section",
+            "name": "Примечание"
+        }
+    ],
+    "source": "Ultimate Combat",
+    "feat_types": [
+        "Общая"
+    ],
+    "type": "feat",
+    "description": "Может создавать, ремонтировать и восстанавливать огнестрельное оружие",
+    "engName": "Gunsmithing",
+    "translator": "Максим Максименко",
+    "body": "<p class=\"stat-block-1\">Вы знаете секреты ремонта и восстановления огнестрельного оружия.</p>"
 }

@@ -1,33 +1,75 @@
 {
-  "name": "Аспект зверя",
-  "url": "pfsrd://Advanced Players Guide/Feats/Aspect of the Beast",
-  "sections": [
-    {
-      "source": "Advanced Player's Guide",
-      "type": "section",
-      "name": "Требования",
-      "description": " Классовая особенность природный облик, см. примечание."
-    },
-    {
-      "body": "<p class=\"stat-block-1\">Ваша звериная природа проявляется одним из следующих способов. Вы выбираете проявление, когда выбираете черту, и тогда вы не можете изменить его.\n<dfn>Ночные чувства (Экс):</dfn> Если у вашей базовой расы нормальное зрение, вы получаете Сумеречное зрение. Если ваша базовая раса имеет Сумеречное зрение, вы получаете Ночное зрение на расстоянии до 30 футов. Если ваша базовая раса имеет Ночное зрение, дальность вашего Ночное зрение увеличивается на 30 футов.\n<dfn>Когти Зверя (Экс):</dfn> Вы выращиваете пару когтей. Эти когти являются основными атаками, которые наносят <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов урона (<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>, если вы небольшой).\n<dfn>Прыжок хищника (Экс):</dfn> Вы можете совершить прыжок с разбегу без необходимости бежать на 10 футов перед прыжком.\n<dfn>Дикий инстинкт (Экс):</dfn> Вы получаете +2 бонус на проверку инициативы и +2 бонус на проверку навыка <a href=\"/skill/survival\" class=\"link\">Выживания</a>.</p>",
-      "source": "Advanced Player's Guide",
-      "type": "section",
-      "name": "Преимущество"
-    },
-    {
-      "body": "<p class=\"stat-block-1\">Персонаж, который заболел ликантропией, может взять эту черту без выполнения предварительных условий. <a href=\"/class/ranger\" class=\"link\">Следопыт</a>, который выбирает стиль боя естественного оружия, может взять эту черту, не выполняя предварительных условий (даже если он не выбирает <a href=\"/feat/aspectOfTheBeast\" class=\"link\">Аспект Зверя</a> в качестве дополнительной черты).</p>",
-      "source": "Advanced Player's Guide",
-      "type": "section",
-      "name": "Примечание"
-    }
-  ],
-  "source": "Advanced Player's Guide",
-  "feat_types": [
-    "Общая"
-  ],
-  "type": "feat",
-  "description": "Получите одно из четырех звериных преимуществ",
-  "engName": "Aspect of the Beast",
-  "translator": "Максим Максименко",
-  "body": "<p class=\"stat-block-1\">Будь то по волшебству или проклятию вашей крови, какая-то часть вас больше зверь, чем человек.</p>"
+    "name": "Аспект зверя",
+    "url": "pfsrd://Advanced Players Guide/Feats/Aspect of the Beast",
+    "sections": [
+        {
+            "source": "Advanced Player's Guide",
+            "type": "section",
+            "name": "Требования",
+            "description": " Классовая особенность природный облик, см. примечание."
+        },
+        {
+            "body": "<p class=\"stat-block-1\">Ваша звериная природа проявляется одним из следующих способов. Вы выбираете проявление, когда выбираете черту, и тогда вы не можете изменить его.\n<dfn>Ночные чувства (Экс):</dfn> Если у вашей базовой расы нормальное зрение, вы получаете Сумеречное зрение. Если ваша базовая раса имеет Сумеречное зрение, вы получаете Ночное зрение на расстоянии до 30 футов. Если ваша базовая раса имеет Ночное зрение, дальность вашего Ночное зрение увеличивается на 30 футов.\n<dfn>Когти Зверя (Экс):</dfn> Вы выращиваете пару когтей. Эти когти являются основными атаками, которые наносят <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов урона (<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>, если вы небольшой).\n<dfn>Прыжок хищника (Экс):</dfn> Вы можете совершить прыжок с разбегу без необходимости бежать на 10 футов перед прыжком.\n<dfn>Дикий инстинкт (Экс):</dfn> Вы получаете +2 бонус на проверку инициативы и +2 бонус на проверку навыка <a href=\"/skill/survival\" class=\"link\">Выживания</a>.</p>",
+            "source": "Advanced Player's Guide",
+            "type": "section",
+            "name": "Преимущество",
+            "sections": [
+                {
+                    "body": "<p id=\"night-senses\" class=\"stat-block-2\">If your base race has normal vision, you gain low-light vision. If your base race has low-light vision, you gain darkvision out to a range of 30 feet. If your base race has darkvision, the range of your darkvision increases by 30 feet. </p>",
+                    "name": "Night Senses",
+                    "url": "pfsrd://Advanced Players Guide/Feats/Aspect of the Beast/Benefits/Night Senses",
+                    "ability_types": {
+                        "ability_type": "Extraordinary"
+                    },
+                    "source": "Advanced Player's Guide",
+                    "type": "ability"
+                },
+                {
+                    "body": "<p id=\"claws-of-the-beast\" class=\"stat-block-2\">You grow a pair of claws. These claws are primary attacks that deal 1d4 points of damage (1d3 if you are Small). </p>",
+                    "name": "Claws of the Beast",
+                    "url": "pfsrd://Advanced Players Guide/Feats/Aspect of the Beast/Benefits/Claws of the Beast",
+                    "ability_types": {
+                        "ability_type": "Extraordinary"
+                    },
+                    "source": "Advanced Player's Guide",
+                    "type": "ability"
+                },
+                {
+                    "body": "<p id=\"predator's-leap\" class=\"stat-block-2\">You can make a running jump without needing to run 10 feet before you jump.</p>",
+                    "name": "Predator's Leap",
+                    "url": "pfsrd://Advanced Players Guide/Feats/Aspect of the Beast/Benefits/Predators Leap",
+                    "ability_types": {
+                        "ability_type": "Extraordinary"
+                    },
+                    "source": "Advanced Player's Guide",
+                    "type": "ability"
+                },
+                {
+                    "body": "<p id=\"wild-instinct\" class=\"stat-block-2\">You gain a +2 bonus on initiative checks and a +2 bonus on Survival skill checks.</p>",
+                    "name": "Wild Instinct",
+                    "url": "pfsrd://Advanced Players Guide/Feats/Aspect of the Beast/Benefits/Wild Instinct",
+                    "ability_types": {
+                        "ability_type": "Extraordinary"
+                    },
+                    "source": "Advanced Player's Guide",
+                    "type": "ability"
+                }
+            ]
+        },
+        {
+            "body": "<p class=\"stat-block-1\">Персонаж, который заболел ликантропией, может взять эту черту без выполнения предварительных условий. <a href=\"/class/ranger\" class=\"link\">Следопыт</a>, который выбирает стиль боя естественного оружия, может взять эту черту, не выполняя предварительных условий (даже если он не выбирает <a href=\"/feat/aspectOfTheBeast\" class=\"link\">Аспект Зверя</a> в качестве дополнительной черты).</p>",
+            "source": "Advanced Player's Guide",
+            "type": "section",
+            "name": "Примечание"
+        }
+    ],
+    "source": "Advanced Player's Guide",
+    "feat_types": [
+        "Общая"
+    ],
+    "type": "feat",
+    "description": "Получите одно из четырех звериных преимуществ",
+    "engName": "Aspect of the Beast",
+    "translator": "Максим Максименко",
+    "body": "<p class=\"stat-block-1\">Будь то по волшебству или проклятию вашей крови, какая-то часть вас больше зверь, чем человек.</p>"
 }
