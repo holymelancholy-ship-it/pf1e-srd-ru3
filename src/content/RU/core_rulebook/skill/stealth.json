@@ -1,53 +1,58 @@
 {
-    "type": "skill", 
-    "name": "Stealth", 
-    "url": "pfsrd://Core Rulebook/Skills/Stealth", 
-    "attribute": "Dex", 
-    "source": "Core Rulebook", 
-    "trained_only": true, 
-    "armor_check_penalty": true, 
-    "sections": [
+  "type": "skill",
+  "name": "Скрытность",
+  "url": "pfsrd://Core Rulebook/Skills/Stealth",
+  "attribute": "Dex",
+  "source": "Core Rulebook",
+  "trained_only": true,
+  "armor_check_penalty": true,
+  "sections": [
+    {
+      "body": "<p>Вы проходите встречную проверку Скрытности против Внимания каждого, кто имеет возможность вас заметить. Существа, не сумевшие превзойти вашу Скрытность, не знают о вашем присутствии; для них вы находитесь в условиях отсутствия видимости. Они могут атаковать вас только с 50%-ной вероятностью промаха. Если вы передвигаетесь не быстрее 1/2 вашей обычной скорости, на проверку Скрытности не налагается дополнитедьный штраф; если быстрее 1/2, но медленнее обычной скорости, то на эту проверку налагается штраф -5. Скрытность нельзя использовать, если вы атакуете (в том числе с разбега) или бежите.</p>\n<p class=\"indent\">На проверки Скрытности существ, размер которых отличается от Среднего, действует модификатор, значение которого зависит от размера этого существа: крошечный (+16), миниатюрный (+12), маленький (+8), небольшой (+4), средний (+0), крупный (-4), огромный (-8), гигантский (-12), колоссальный (-16).</p>\n<p class=\"indent\">Если за вами пристально наблюдают при помощи любого из чувств (чаще всего, конечно, при помощи зрения), вы не можете прибегнуть к Скрытности. В большинстве случаев, однако, достаточно будет предварительно спрятаться за укрытием или воспользоваться плохой видимостью. Если внимание наблюдателя отвлечено (например, при помощи удачной проверки Блефа), вы также можете попытаться пройти проверку Скрытности, если поблизости есть какое-нибудь укромное местечко. На эту проверку, однако, налагается штраф -10, поскольку в подобной ситуации приходится спешить.</p>\n<p class=\"indent\"><span class=\"textSubheader\">Прерывание Скрытности:</span> Начав свой ход в режиме Скрытности, вы можете незамеченным покинуть свое укрытие, если, во-первых, преуспеете в проверке Скрытности и, во-вторых, закончите свой ход в укрытии или там, где вас никто не увидит из-за плохой видимости. Скрытность немедленно прерывается после любой вашей атаки - неважно, успешной или нет. Единственное исключение - выстрел из засады.</p>\n<p class=\"indent\"><span class=\"textSubheader\">Выстрел из засады:</span> Успешно пройдя проверку Скрытности не ближе чем в 10 футах от цели, вы можете совершить одиночную дистанционную атаку, а затем немедленно пройти еще одну проверку Скрытности со штрафом -20, чтобы не выдать себя и сохранить свое местоположение в тайне.</p>\n<p class=\"indent\"><span class=\"textSubheader\">Отвлечение внимания наблюдателя:</span> При помощи Блефа вы можете отвлечь внимание окружающих и получить возможность прибегнуть к Скрытности даже в присутствии того, кто пристально за вами наблюдает; для этого вам нужно одержать верх во встречной проверке вашего Блефа против его (или их) Проницатедьности.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p>Your Stealth check is opposed by the Perception check of anyone who might notice you. Creatures that fail to beat your Stealth check are not aware of you and treat you as if you had total concealment. You can move up to half your normal speed and use Stealth at no penalty. When moving at a speed greater than half but less than your normal speed, you take a -5 penalty. It's impossible to use Stealth while attacking, running, or charging.</p><p>Creatures gain a bonus or penalty on Stealth checks based on their size: Fine +16, Diminutive +12, Tiny +8, Small +4, Medium +0, Large -4, Huge -8, Gargantuan -12, Colossal -16.</p><p>If people are observing you using any of their senses (but typically sight), you can't use Stealth. Against most creatures, finding cover or concealment allows you to use Stealth. If your observers are momentarily distracted (such as by a Bluff check), you can attempt to use Stealth. While the others turn their attention from you, you can attempt a Stealth check if you can get to an unobserved place of some kind. This check, however, is made at a &ndash;10 penalty because you have to move fast.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p>When you start your turn using Stealth, you can leave cover or concealment and remain unobserved as long as you succeed at a Stealth check and end your turn in cover or concealment. Your Stealth immediately ends after you make and attack roll, whether or not the attack is successful (except when sniping as noted below).</p>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Stealth/Check/Breaking Stealth", 
-                    "type": "section", 
-                    "name": "Breaking Stealth", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p>If you've already successfully used Stealth at least 10 feet from your target, you can make one ranged attack and then immediately use Stealth again. You take a &ndash;20 penalty on your Stealth check to maintain your obscured location.</p>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Stealth/Check/Sniping", 
-                    "type": "section", 
-                    "name": "Sniping", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p>You can use Bluff to allow you to use Stealth. A successful Bluff check can give you the momentary diversion you need to attempt a Stealth check while people are aware of you.</p>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Stealth/Check/Creating a Diversion to Hide", 
-                    "type": "section", 
-                    "name": "Creating a Diversion to Hide", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Check", 
-            "source": "Core Rulebook"
-        }, 
+          "body": "<p>When you start your turn using Stealth, you can leave cover or concealment and remain unobserved as long as you succeed at a Stealth check and end your turn in cover or concealment. Your Stealth immediately ends after you make and attack roll, whether or not the attack is successful (except when sniping as noted below).</p>",
+          "url": "pfsrd://Core Rulebook/Skills/Stealth/Check/Breaking Stealth",
+          "type": "section",
+          "name": "Breaking Stealth",
+          "source": "Core Rulebook"
+        },
         {
-            "body": "<p>Usually none. Normally, you make a Stealth check as part of movement, so it doesn't take a separate action. However, using Stealth immediately after a ranged attack (see Sniping, above) is a move action.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Action"
-        }, 
+          "body": "<p>If you've already successfully used Stealth at least 10 feet from your target, you can make one ranged attack and then immediately use Stealth again. You take a &ndash;20 penalty on your Stealth check to maintain your obscured location.</p>",
+          "url": "pfsrd://Core Rulebook/Skills/Stealth/Check/Sniping",
+          "type": "section",
+          "name": "Sniping",
+          "source": "Core Rulebook"
+        },
         {
-            "body": "<p>If you are invisible, you gain a +40 bonus on Stealth checks if you are immobile, or a +20 bonus on Stealth checks if you're moving.</p><p>If you have the Stealthy feat, you get a bonus on Stealth checks (see Feats).</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Special"
+          "body": "<p>You can use Bluff to allow you to use Stealth. A successful Bluff check can give you the momentary diversion you need to attempt a Stealth check while people are aware of you.</p>",
+          "url": "pfsrd://Core Rulebook/Skills/Stealth/Check/Creating a Diversion to Hide",
+          "type": "section",
+          "name": "Creating a Diversion to Hide",
+          "source": "Core Rulebook"
         }
-    ], 
-    "description": "You are skilled at avoiding detection, allowing you to slip past foes or strike from an unseen position. This skill covers hiding and moving silently."
+      ],
+      "name": "Проверка",
+      "source": "Core Rulebook",
+      "engName": "Check"
+    },
+    {
+      "body": "<p>В большинстве случаев действия не требуется. Как правило, проверка Скрытности является частью перемещения, а потому не считается отдельным действием. Однако проверка Скрытности, следующая сразу после дистанционной атаки (см. выстред из засады выше), требует сопутствующего действия.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Действие",
+      "engName": "Action"
+    },
+    {
+      "body": "<p>Если вы невидимы, то получаете +40 к проверкам Скрытности, когда сохраняете неподвижность, и +20, если двигаетесь.</p>\n<p class=\"indent\">Если у вас есть черта Проныра, проверки Скрытности даются вам немного легче.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Примечания",
+      "engName": "Special"
+    }
+  ],
+  "description": "Вы ловко избегаете посторонних взглядов, неслышной тенью скользя за спинами врагов, и сеете смерть, оставаясь незримым. Этот навык подразумевает как умение прятаться, так и способность бесшумно передвигаться.",
+  "engName": "Stealth",
+  "attribute_ru": "Ловкость"
 }

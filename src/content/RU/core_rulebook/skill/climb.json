@@ -1,72 +1,77 @@
 {
-    "type": "skill", 
-    "name": "Climb", 
-    "url": "pfsrd://Core Rulebook/Skills/Climb", 
-    "attribute": "Str", 
-    "source": "Core Rulebook", 
-    "trained_only": true, 
-    "armor_check_penalty": true, 
-    "sections": [
+  "type": "skill",
+  "name": "Лазание",
+  "url": "pfsrd://Core Rulebook/Skills/Climb",
+  "attribute": "Str",
+  "source": "Core Rulebook",
+  "trained_only": true,
+  "armor_check_penalty": true,
+  "sections": [
+    {
+      "body": "<p>Прибегнув к проверке лазания, вы можете влезть, спуститься или проползти по очень крутому склону, стене, веревке, занавесу или другой отвесной поверхности (или даже по потолку, если там есть за что уцепиться) с 1/4 вашей обычной скорости.</p>\n<p class=\"indent\">Склоном с точки зрения этого навыка считается поверхность, имеющая уклон менее 60 градусов. Стеной - поверхность, имеющая уклон от 60 градусов и больше.</p>\n<p class=\"indent\">При провале Лазания менее чем на 5 вы просто не двигаетесь с места, а при проваде на 5 и более - падаете с высоты, на которую успели забраться.</p>\n<p class=\"indent\">СЛ проверки Лазания целиком зависит от ситуации.</p>\n<p class=\"indent\">Чтобы определить подходящую СЛ для каждой проверки, сравните задачу, которая стоит перед персонажем, с данными из таблицы и примените подходящие модификаторы.</p>\n\n<p class=\"indent\">При лазании обе руки должны быть свободны, но если вы остановитесь и ухватитесь покрепче, то сможете освободить вторую руку для сотворения заклинания иди иного действия, для которого достаточно одной руки. Лазая, вы теряете возможность увернуться от удара и вместе с ней свой положитедьный модификатор Ловкости при подсчете КБ. Пока вы лезете, вы также не можете использовать щит. Если при этом вы получаете урон, вам следует немедленно пройти проверку Лазания со СЛ поверхности, по которой вы передвигаетесь. Провал означает, что вы падаете с высоты, на которую успели забраться, и получаете дополнительный урон от падения.</p>\n\n<p class=\"indent\"><span class=\"textSubheader\">Ускоренное лазание:</span> Вы можете попытаться аезть быстрее обычного. Вы сможете перемещаться с половиной своей обычной скорости (а не с 1/4, как обычно), однако на проверку Лазания будет налагаться штраф -5.</p>\n<p class=\"indent\"><span class=\"textSubheader\">Создание новых выемок и уступов:</span> Вы можете сделать собственные упоры для рук и ног, вбив в стену небольшие колышки. Чтобы вбить один колышек, нужно потратить 1 минуту. Вам понадобится один колышек на каждые 5 футов дистанции. Как и в случае с любой другой поверхностью, на которой имеются более или менее подходящие выступы, СЛ проверки Лазания по стене с вбитыми в нее колышками равна 15. Примерно того же самого эффекта можно добиться, если вырубать в ледяной стене выемки при помощи топорика или иного подходящего инструмента.</p>\n<p class=\"indent\"><span class=\"textSubheader\">Ухватиться при падении:</span> Когда вы срываетесь со стены, остановить падение практически невозможно, но попытаться, конечно, стоит. Ддя этого вам понадобится пройти проверку Лазания со СЛ, равной СЛ поверхности + 20. Остановить скольжение по склону куда проще (СЛ поверхности + 10).</p>\n<p class=\"indent\"><span class=\"textSubheader\">Поймать во время лазания падающего персонажа:</span> Вы можете попытаться подхватить падающего персонажа, который находится в зоне вашей досягаемости. Для этого вы должны совершить успешную атаку касанием в ближнем бою, направленную на падающего персонажа (этот персонаж, если пожелает, может доброводьно отказаться от положитедьного модификатора Ловкости к КБ против этой атаки). Если атака достигает своей цели, немедденно пройдите проверку Лазания со СЛ, равной СЛ поверхности + 10. Успех означает, что вы схватили персонажа и при этом смогли удержаться сами. Обратите внимание, что общий вес персонажа и всех находящихся при нем вещей должен быть не выше вашего значения тяжелой нагрузки - в противном случае проверка проваливается автоматически, и вы немедденно падаете. Есди проверка Лазания окажется неудачной, но разница между СЛ проверки и ее результатом будет меньше 5, персонаж, которого вы пытались подхватить, прододжит падать, но сами вы умудритесь удержаться на стене. Если же эта разница окажется больше или равна 5, вы сорветесь вслед за тем, кого пытались удержать.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p>With a successful Climb check, you can advance up, down, or across a slope, wall, or other steep incline (or even across a ceiling, provided it has handholds) at one-quarter your normal speed. A slope is considered to be any incline at an angle measuring less than 60 degrees; a wall is any incline at an angle measuring 60 degrees or more.</p><p>A Climb check that fails by 4 or less means that you make no progress, and one that fails by 5 or more means that you fall from whatever height you have already attained.</p><p>The DC of the check depends on the conditions of the climb. Compare the task with those on the following table to determine an appropriate DC.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<table><thead><tr><th>Climb DC</th><th>Example Surface or Activity</th></tr></thead><tr class=\"odd\"><td>0</td><td style=\"white-space:normal;\">A slope too steep to walk up, or a knotted rope with a wall to brace against.</td></tr><tr class=\"even\"><td>5</td><td style=\"white-space:normal;\">A rope with a wall to brace against, or a knotted rope, or a rope affected by the <i>rope trick</i> spell. </td></tr><tr class=\"odd\"><td>10</td><td style=\"white-space:normal;\">A surface with ledges to hold on to and stand on, such as a very rough wall or a ship's rigging. </td></tr><tr class=\"even\"><td>15</td><td style=\"white-space:normal;\">Any surface with adequate handholds and footholds (natural or artificial), such as a very rough natural rock surface or a tree, or an unknotted rope, or pulling yourself up when dangling by your hands. </td></tr><tr class=\"odd\"><td>20</td><td style=\"white-space:normal;\">An uneven surface with narrow handholds and footholds, such as a typical wall in a dungeon. </td></tr><tr class=\"even\"><td>25</td><td style=\"white-space:normal;\">A rough surface, such as a natural rock wall or a brick wall. </td></tr><tr class=\"odd\"><td>30</td><td style=\"white-space:normal;\">An overhang or ceiling with handholds only. </td></tr><tr class=\"even\"><td>&mdash;</td><td style=\"white-space:normal;\">A perfectly smooth, flat vertical (or inverted) surface cannot be climbed.</td></tr><tr><th>Climb DC Modifier*</th><th>Example Surface or Activity</th></tr><tr class=\"odd\"><td>&ndash;10</td><td style=\"white-space:normal;\">Climbing a chimney (artificial or natural) or other location where you can brace against two opposite walls.</td></tr><tr class=\"even\"><td>&ndash;5</td><td style=\"white-space:normal;\">Climbing a corner where you can brace against perpendicular walls.</td></tr><tr class=\"odd\"><td>+5</td><td style=\"white-space:normal;\">Surface is slippery.</td></tr><tfoot><tr><td colspan=\"2\">* These modifiers are cumulative; use all that apply.</td></tr></tfoot></table>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Climb/Check/Climb DC", 
-                    "type": "table", 
-                    "name": "Climb DC", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p>You need both hands free to climb, but you may cling to a wall with one hand while you cast a spell or take some other action that requires only one hand. While climbing, you can't move to avoid a blow, so you lose your Dexterity bonus to AC (if any). You also can't use a shield while climbing. Anytime you take damage while climbing, make a Climb check against the DC of the slope or wall. Failure means you fall from your current height and sustain the appropriate falling damage.</p>", 
-                    "source": "Core Rulebook", 
-                    "type": "section"
-                }, 
-                {
-                    "body": "<p>You try to climb more quickly than normal. By accepting a &ndash;5 penalty, you can move half your speed (instead of one-quarter your speed).</p>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Climb/Check/Accelerated Climbing", 
-                    "type": "section", 
-                    "name": "Accelerated Climbing", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p>You can make your own handholds and footholds by pounding pitons into a wall. Doing so takes 1 minute per piton, and one piton is needed per 5 feet of distance. As with any surface that offers handholds and footholds, a wall with pitons in it has a DC of 15. In the same way, a climber with a handaxe or similar implement can cut handholds in an ice wall.</p>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Climb/Check/Make Your Own Handholds and Footholds", 
-                    "type": "section", 
-                    "name": "Make Your Own Handholds and Footholds", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p>It's practically impossible to catch yourself on a wall while falling, yet if you wish to attempt such a difficult task, you can make a Climb check (DC = wall's DC + 20) to do so. It's much easier to catch yourself on a slope (DC = slope's DC + 10).</p>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Climb/Check/Catch Yourself When Falling", 
-                    "type": "section", 
-                    "name": "Catch Yourself When Falling", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p>If someone climbing above you or adjacent to you falls, you can attempt to catch the falling character if he or she is within your reach. Doing so requires a successful melee touch attack against the falling character (though he or she can voluntarily forego any Dexterity bonus to AC if desired). If you hit, you must immediately attempt a Climb check (DC = wall's DC + 10). Success indicates that you catch the falling character, but his total weight, including equipment, cannot exceed your heavy load limit or you automatically fall. If you fail your Climb check by 4 or less, you fail to stop the character's fall but don't lose your grip on the wall. If you fail by 5 or more, you fail to stop the character's fall and begin falling as well.</p>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Climb/Check/Catch a Falling Character While Climbing", 
-                    "type": "section", 
-                    "name": "Catch a Falling Character While Climbing", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Check", 
-            "source": "Core Rulebook"
-        }, 
+          "body": "<table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>СЛ</td>\n                <td>Пример поверхности или способа Лазания</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>0</td>\n                <td>Склон, слишком крутой, чтобы на него можно было просто взойти, или свисающая со стены веревка с\n                    узлами.</td>\n            </tr>\n            <tr>\n                <td>5</td>\n                <td>Свисающая со стены веревка без узлов, или веревка с узлами, но без опоры, или веревка под действием\n                    заклинания фокус с веревкой.</td>\n            </tr>\n            <tr>\n                <td>10</td>\n                <td>Поверхность с удобными выемками или выступами вроде грубой каменной стены или корабельного такелажа.\n                </td>\n            </tr>\n            <tr>\n                <td>15</td>\n                <td>Любая поверхность с более или менее подходящими выемками или выступами (искусственными или\n                    природными), например очень неровный утес, дерево, висящая веревка без узлов и без опоры. Попытка\n                    подтянуться на руках.</td>\n            </tr>\n            <tr>\n                <td>20</td>\n                <td>Относительно ровная поверхность с неудобными выемками или выступами - типичная стена подземелья.\n                </td>\n            </tr>\n            <tr>\n                <td>25</td>\n                <td>Неровная поверхность без особых выемок или выступов вроде сплошной скалы или кирпичной стены.</td>\n            </tr>\n            <tr>\n                <td>30</td>\n                <td>Нависающая стена или потолок с выступами для рук.</td>\n            </tr>\n            <tr>\n                <td>-</td>\n                <td>Невозможно проползти по абсолютно гладкой и плоской отвесной или нависающей стене.</td>\n            </tr>\n        </tbody>\n    </table>",
+          "url": "pfsrd://Core Rulebook/Skills/Climb/Check/Climb DC",
+          "type": "table",
+          "name": "Climb DC",
+          "source": "Core Rulebook"
+        },
         {
-            "body": "<p>Climbing is part of movement, so it's generally part of a move action (and may be combined with other types of movement in a move action). Each move action that includes any climbing requires a separate Climb check. Catching yourself or another falling character doesn't take an action.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Action"
-        }, 
+          "body": "<p>You need both hands free to climb, but you may cling to a wall with one hand while you cast a spell or take some other action that requires only one hand. While climbing, you can't move to avoid a blow, so you lose your Dexterity bonus to AC (if any). You also can't use a shield while climbing. Anytime you take damage while climbing, make a Climb check against the DC of the slope or wall. Failure means you fall from your current height and sustain the appropriate falling damage.</p>",
+          "source": "Core Rulebook",
+          "type": "section"
+        },
         {
-            "body": "<p>You can use a rope to haul a character upward (or lower a character) through sheer strength. You can lift double your maximum load in this manner.</p><p>A creature with a climb speed has a +8 racial bonus on all Climb checks. The creature must make a Climb check to climb any wall or slope with a DC higher than 0, but it can always choose to take 10, even if rushed or threatened while climbing. If a creature with a climb speed chooses an accelerated climb (see above), it moves at double its climb speed (or at its land speed, whichever is slower) and makes a single Climb check at a &ndash;5 penalty. Such a creature retains its Dexterity bonus to Armor Class (if any) while climbing, and opponents get no special bonus to their attacks against it. It cannot, however, use the run action while climbing.</p><p>If you have the Athletic feat, you get a bonus on Climb checks (see Feats).</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Special"
+          "body": "<p>You try to climb more quickly than normal. By accepting a &ndash;5 penalty, you can move half your speed (instead of one-quarter your speed).</p>",
+          "url": "pfsrd://Core Rulebook/Skills/Climb/Check/Accelerated Climbing",
+          "type": "section",
+          "name": "Accelerated Climbing",
+          "source": "Core Rulebook"
+        },
+        {
+          "body": "<p>You can make your own handholds and footholds by pounding pitons into a wall. Doing so takes 1 minute per piton, and one piton is needed per 5 feet of distance. As with any surface that offers handholds and footholds, a wall with pitons in it has a DC of 15. In the same way, a climber with a handaxe or similar implement can cut handholds in an ice wall.</p>",
+          "url": "pfsrd://Core Rulebook/Skills/Climb/Check/Make Your Own Handholds and Footholds",
+          "type": "section",
+          "name": "Make Your Own Handholds and Footholds",
+          "source": "Core Rulebook"
+        },
+        {
+          "body": "<p>It's practically impossible to catch yourself on a wall while falling, yet if you wish to attempt such a difficult task, you can make a Climb check (DC = wall's DC + 20) to do so. It's much easier to catch yourself on a slope (DC = slope's DC + 10).</p>",
+          "url": "pfsrd://Core Rulebook/Skills/Climb/Check/Catch Yourself When Falling",
+          "type": "section",
+          "name": "Catch Yourself When Falling",
+          "source": "Core Rulebook"
+        },
+        {
+          "body": "<p>If someone climbing above you or adjacent to you falls, you can attempt to catch the falling character if he or she is within your reach. Doing so requires a successful melee touch attack against the falling character (though he or she can voluntarily forego any Dexterity bonus to AC if desired). If you hit, you must immediately attempt a Climb check (DC = wall's DC + 10). Success indicates that you catch the falling character, but his total weight, including equipment, cannot exceed your heavy load limit or you automatically fall. If you fail your Climb check by 4 or less, you fail to stop the character's fall but don't lose your grip on the wall. If you fail by 5 or more, you fail to stop the character's fall and begin falling as well.</p>",
+          "url": "pfsrd://Core Rulebook/Skills/Climb/Check/Catch a Falling Character While Climbing",
+          "type": "section",
+          "name": "Catch a Falling Character While Climbing",
+          "source": "Core Rulebook"
         }
-    ], 
-    "description": "You are skilled at scaling vertical surfaces, from smooth city walls to rocky cliffs."
+      ],
+      "name": "Проверка",
+      "source": "Core Rulebook",
+      "engName": "Check"
+    },
+    {
+      "body": "<p>Лазание связано с перемещением, так что в большинстве случаев оно является частью сопутствующего действия (и в виду этого может сочетаться с другими типами перемещения, требующими сопутствующего действия). Каждое сопутствующее действие, подразумевающее необходимость прибегать к Лазанию, требует отдедьной проверки. Попытки ухватиться при падении или подхватить падающего персонажа не требуют отдельного действия.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Действие",
+      "engName": "Action"
+    },
+    {
+      "body": "<p>Вооружившись веревкой, вы можете поднять наверх или спустить другого персонажа вниз при помощи одной тодько грубой силы. Общий вес, поднимаемый таким образом, не может превышать удвоенного значения вашей максимальной нагрузки.</p>\n<p class=\"indent\">Существа, обладающие параметром «скорость Лазания», получают бонус +8 (народ) к проверкам Лазания. Существо должно проходить проверку Лазания при каждой попытке перемещения по склону или стене, СЛ поверхности которых превьшает 0, но оно может брать 10, даже если спешит или отвлекается на внешние угрозы. Если существо с параметром «скорость Лазания» пытается ускориться, пока лезет (см. выше), оно проходит проверку Лазания со штрафом -5 и либо удваивает свою скорость Лазания, либо ускоряется до своей наземной (смотря что ниже). Кроме того, такое существо, лазая, сохраняет свой положитедьный модификатор Ловкости к КБ, а те, кто его атакует, не получают никаких особых преимуществ. Как бы то ни было‚ во время Лазания такое существо не может переходить на бег.</p>\n<p class=\"indent\">Если у вас есть черта Атлет, проверки Лазания даются вам немного легче.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Примечания",
+      "engName": "Special"
+    }
+  ],
+  "description": "Вы сведущи в искусстве лазания по вертикальным поверхностям: от неприступных городских стен до скалистых утесов.",
+  "engName": "Climb",
+  "attribute_ru": "Сила"
 }

@@ -7,10 +7,10 @@ interface Props {
 
 const { title } = Astro.props;
 
-// Определяем активный язык по текущему пути URL (учитывая базовый префикс /pf1e-srd-ru3)
 const pathname = Astro.url.pathname.toUpperCase();
 const isRu = pathname.includes('/RU/') || pathname.endsWith('/RU');
 const isEng = pathname.includes('/ENG/') || pathname.endsWith('/ENG');
+const defaultLang = isEng ? 'ENG' : 'RU';
 ---
 
 <!doctype html>
@@ -38,17 +38,90 @@ const isEng = pathname.includes('/ENG/') || pathname.endsWith('/ENG');
       .site-header {
         background: var(--accent);
         color: #fff;
-        padding: 0.75rem 2rem;
+        padding: 0.7rem 1.5rem;
         display: flex;
+        flex-wrap: wrap;
         justify-content: space-between;
         align-items: center;
+        gap: 0.75rem 1.25rem;
         box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+        position: relative;
+        z-index: 50;
       }
       .site-logo {
         color: #fff;
         text-decoration: none;
         font-weight: 700;
         font-size: 1.1rem;
+        white-space: nowrap;
+      }
+      .header-search {
+        position: relative;
+        flex: 1;
+        min-width: 200px;
+        max-width: 380px;
+      }
+      .header-search input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0.42rem 0.75rem;
+        font-size: 0.9rem;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        border-radius: 5px;
+        background: rgba(255, 255, 255, 0.95);
+        color: var(--text);
+        outline: none;
+      }
+      .header-search input:focus {
+        background: #fff;
+        box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.35);
+      }
+      .header-dropdown {
+        position: absolute;
+        top: calc(100% + 6px);
+        left: 0;
+        right: 0;
+        background: var(--surface);
+        color: var(--text);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+        max-height: 360px;
+        overflow-y: auto;
+        z-index: 100;
+      }
+      .header-dropdown[hidden] {
+        display: none;
+      }
+      .header-dropdown a {
+        display: block;
+        padding: 0.5rem 0.75rem;
+        text-decoration: none;
+        color: var(--text);
+        border-bottom: 1px solid var(--border);
+        font-size: 0.88rem;
+        line-height: 1.3;
+      }
+      .header-dropdown a:last-child {
+        border-bottom: none;
+      }
+      .header-dropdown a:hover {
+        background: #f5efe4;
+      }
+      .header-dropdown .hd-title {
+        font-weight: 600;
+        color: var(--accent);
+      }
+      .header-dropdown .hd-meta {
+        font-size: 0.76rem;
+        color: var(--muted);
+        margin-top: 0.1rem;
+      }
+      .header-dropdown .hd-all {
+        text-align: center;
+        font-weight: 600;
+        color: var(--accent);
+        background: #faf6ef;
       }
       .header-nav {
         display: inline-flex;
@@ -62,8 +135,9 @@ const isEng = pathname.includes('/ENG/') || pathname.endsWith('/ENG');
         text-decoration: none;
         font-weight: 600;
         font-size: 0.9rem;
-        padding: 0.35rem 0.85rem;
+        padding: 0.35rem 0.8rem;
         border-radius: 4px;
+        white-space: nowrap;
         transition: all 0.15s ease;
       }
       .header-nav a:hover {
@@ -106,6 +180,17 @@ const isEng = pathname.includes('/ENG/') || pathname.endsWith('/ENG');
   <body>
     <header class="site-header">
       <AppLink href="/" class="site-logo">Pathfinder 1e SRD</AppLink>
+
+      <form class="header-search" id="header-search-form" role="search">
+        <input
+          type="search"
+          id="header-search-input"
+          placeholder="Быстрый поиск по базе..."
+          autocomplete="off"
+        />
+        <div class="header-dropdown" id="header-search-dropdown" hidden></div>
+      </form>
+
       <nav class="header-nav" aria-label="Выбор раздела языка">
         <AppLink href="/RU" class={isRu ? 'active' : ''}>Русский (RU)</AppLink>
         <AppLink href="/ENG" class={isEng ? 'active' : ''}>English (ENG)</AppLink>
@@ -115,5 +200,146 @@ const isEng = pathname.includes('/ENG/') || pathname.endsWith('/ENG');
     <main>
       <slot />
     </main>
+
+    <script is:inline define:vars={{ baseUrl: import.meta.env.BASE_URL, defaultLang }}>
+      const CAT_LABELS = {
+        class: 'Классы',
+        spell: 'Заклинания',
+        feat: 'Черты',
+        affliction: 'Недуги',
+        animal_companion: 'Верные звери',
+        trait: 'Штрихи',
+        racial_trait: 'Особенности народов',
+        skill: 'Навыки',
+        class_archetype: 'Архетипы',
+        creature: 'Существа',
+        drawback: 'Недостатки',
+        haunt: 'Видения',
+        item: 'Предметы',
+        mythic_spell: 'Мифические заклинания',
+        race: 'Народы',
+        rules: 'Правила',
+        settlement: 'Поселения',
+        trap: 'Ловушки',
+        vehicle: 'Транспорт',
+      };
+
+      const prefix = baseUrl.replace(/\/+$/, '');
+      const form = document.getElementById('header-search-form');
+      const input = document.getElementById('header-search-input');
+      const dropdown = document.getElementById('header-search-dropdown');
+
+      let cache = null;
+      let loading = false;
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      async function ensureIndex() {
+        if (cache || loading) return;
+        loading = true;
+        try {
+          const res = await fetch(`${prefix}/search-index.json`);
+          const data = await res.json();
+          cache = data.map((d) => ({
+            ...d,
+            _q: `${d.t} ${d.e} ${d.b.replace(/_/g, ' ')}`.toLowerCase(),
+          }));
+        } catch {
+          cache = [];
+        } finally {
+          loading = false;
+        }
+      }
+
+      function renderDropdown() {
+        const raw = input.value.trim();
+        if (raw.length < 2 || !cache) {
+          dropdown.hidden = true;
+          dropdown.innerHTML = '';
+          return;
+        }
+
+        const tokens = raw.toLowerCase().split(/\s+/).filter(Boolean);
+        const matches = cache.filter((d) => tokens.every((tok) => d._q.includes(tok)));
+
+        matches.sort((a, b) => {
+          const aLang = a.l.toUpperCase() === defaultLang ? 0 : 1;
+          const bLang = b.l.toUpperCase() === defaultLang ? 0 : 1;
+          if (aLang !== bLang) return aLang - bLang;
+          const first = tokens[0];
+          const aStart = a.t.toLowerCase().startsWith(first) || a.e.toLowerCase().startsWith(first) ? 0 : 1;
+          const bStart = b.t.toLowerCase().startsWith(first) || b.e.toLowerCase().startsWith(first) ? 0 : 1;
+          return aStart - bStart || a.t.localeCompare(b.t, 'ru');
+        });
+
+        const top = matches.slice(0, 10);
+        if (!top.length) {
+          dropdown.innerHTML = `<a href="${prefix}/search?q=${encodeURIComponent(raw)}" class="hd-all">Ничего не найдено — открыть расширенный поиск</a>`;
+          dropdown.hidden = false;
+          return;
+        }
+
+        const rowsHtml = top
+          .map(
+            (d) => `
+            <a href="${prefix}${d.u}">
+              <div class="hd-title">${escapeHtml(d.t)}${d.e ? ` (${escapeHtml(d.e)})` : ''}</div>
+              <div class="hd-meta">${escapeHtml(d.l)} · ${escapeHtml(d.b.replace(/_/g, ' '))} · ${escapeHtml(CAT_LABELS[d.c] || d.c)}</div>
+
+            </a>`
+          )
+          .join('');
+
+        const moreHtml =
+          matches.length > top.length
+            ? `<a href="${prefix}/search?q=${encodeURIComponent(raw)}" class="hd-all">Показать все результаты (${matches.length}) →</a>`
+            : '';
+
+        dropdown.innerHTML = rowsHtml + moreHtml;
+        dropdown.hidden = false;
+      }
+
+      input.addEventListener('focus', async () => {
+        await ensureIndex();
+        renderDropdown();
+      });
+
+      let timer;
+      input.addEventListener('input', () => {
+        clearTimeout(timer);
+        timer = setTimeout(async () => {
+          await ensureIndex();
+          renderDropdown();
+        }, 120);
+      });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const raw = input.value.trim();
+        const target = raw
+          ? `${prefix}/search?q=${encodeURIComponent(raw)}`
+          : `${prefix}/search`;
+        window.location.href = target;
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!form.contains(e.target)) {
+          dropdown.hidden = true;
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          dropdown.hidden = true;
+          input.blur();
+        }
+      });
+    </script>
   </body>
 </html>

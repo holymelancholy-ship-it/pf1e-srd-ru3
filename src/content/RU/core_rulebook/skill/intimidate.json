@@ -1,45 +1,51 @@
 {
-    "type": "skill", 
-    "name": "Intimidate", 
-    "url": "pfsrd://Core Rulebook/Skills/Intimidate", 
-    "attribute": "Cha", 
-    "source": "Core Rulebook", 
-    "trained_only": true, 
-    "armor_check_penalty": true, 
-    "sections": [
+  "type": "skill",
+  "name": "Запугивание",
+  "url": "pfsrd://Core Rulebook/Skills/Intimidate",
+  "attribute": "Cha",
+  "source": "Core Rulebook",
+  "trained_only": true,
+  "armor_check_penalty": true,
+  "sections": [
+    {
+      "body": "<p>Успешная проверка Запугивания может заставить оппонента действовать так, как вы ему скажете, на протяжении 1d6 х 10 минут. СЛ этой проверки равна 10 + количество КЗ цели + модификатор Мудрости цели. Запуганная цель становится дружелюбной, выдает нужную вам информацию, послушно выполняет приказы, не подвергающие ее жизнь опасности, и оказывает ограниченное содействие. Как только Запугивание перестает действовать, цель начинает воспринимать вас недружелюбно и вполне может доложить о вас местным властям. Если попытка провалена на 5 и более, цель попытается вас о6манутъ и вообще будет всячески стремиться вам навредить.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p>You can use Intimidate to force an opponent to act friendly toward you for 1d6 &times; 10 minutes with a successful check. The DC of this check is equal to 10 + the target's Hit Dice + the target's Wisdom modifier. If successful, the target gives you the information you desire, takes actions that do not endanger it, or otherwise offers limited assistance. After the Intimidate expires, the target treats you as unfriendly and may report you to local authorities. If you fail this check by 5 or more, the target attempts to deceive you or otherwise hinder your activities.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p>You can use this skill to cause an opponent to become shaken for a number of rounds. The DC of this check is equal to 10 + the target's Hit Dice + the target's Wisdom modifier. If you are successful, the target is shaken for 1 round. This duration increases by 1 round for every 5 by which you beat the DC. You can only threaten an opponent in this way if they are within 30 feet and can clearly see and hear you. Using demoralize on the same creature only extends the duration; it does not create a stronger fear condition.</p>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Intimidate/Check/Demoralize", 
-                    "type": "section", 
-                    "name": "Demoralize", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Check", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>Using Intimidate to change an opponent's attitude requires 1 minute of conversation. Demoralizing an opponent is a standard action.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Action"
-        }, 
-        {
-            "body": "<p>You can attempt to Intimidate an opponent again, but each additional check increases the DC by +5. This increase resets after 1 hour has passed.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Try Again"
-        }, 
-        {
-            "body": "<p>You also gain a +4 bonus on Intimidate checks if you are larger than your target and a &ndash;4 penalty on Intimidate checks if you are smaller than your target.</p><p>If you have the Persuasive feat, you get a bonus on Intimidate checks (see Feats).</p><p>A half-orc gets a +2 bonus on Intimidate checks.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Special"
+          "body": "<p>При помощи Запугивания вы можете попытаться ввергнуть своего противника в состояние потрясения на несколько раундов. СЛ этой проверки равна 10 + количество КЗ цели + модификатор Мудрости цели. Если проверка оказывается успешной, цель потрясена на 1 раунд. Длительность потрясения увелизавается на 1 раунд за каждые 5 пунктов, на которые результат проверки Запугивания превзошел ее СЛ. Вы можете деморализовать противника, только если тот находится на расстоянии не дальше 30 футов и способен ясно вас видеть и слышать. Деморализация уже деморализованного противника только продлит состояние потрясения, но не усилит его страх.</p>",
+          "url": "pfsrd://Core Rulebook/Skills/Intimidate/Check/Demoralize",
+          "type": "section",
+          "name": "Деморализация",
+          "source": "Core Rulebook"
         }
-    ], 
-    "description": "You can use this skill to frighten an opponent or to get them to act in a way that benefits you. This skill includes verbal threats and displays of prowess."
+      ],
+      "name": "Проверка",
+      "source": "Core Rulebook",
+      "engName": "Check"
+    },
+    {
+      "body": "<p>Попытка изменить отношение цели к вам при помощи Запугивания занимает 1 минуту разговоров. Попытка деморализации противника - основное действие.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Действие",
+      "engName": "Action"
+    },
+    {
+      "body": "<p>Вы можете попытаться запугать противника повторно, но СЛ каждой дополнительной попытки увеличивается на +5. СЛ возвращается к своему исходному значению через 1 час.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Повторная попытка",
+      "engName": "Try Again"
+    },
+    {
+      "body": "<p>Вы получаете бонус +4 к проверкам Запугивания, если ваш размер больше, чем размер вашего оппонента, и штраф -4, если размер оппонента больше вашего.</p>\n<p class=\"indent\">Если у вас есть черта Убедительность, проверки Запугивания даются вам немного легче.</p>\n<p class=\"indent\">Полуорки получают +2 (народ) к проверкам Запугивания.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Примечания",
+      "engName": "Special"
+    }
+  ],
+  "description": "При помощи этого навыка вы можете страхом заставить вашего оппонента делать то, что вам нужно. Этот навык подразумевает как словесные угрозы, так и демонстрацию грубой силы.",
+  "engName": "Intimidate",
+  "attribute_ru": "Харизма"
 }

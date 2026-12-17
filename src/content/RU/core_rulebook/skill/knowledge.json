@@ -1,46 +1,52 @@
 {
-    "type": "skill", 
-    "name": "Knowledge", 
-    "url": "pfsrd://Core Rulebook/Skills/Knowledge", 
-    "attribute": "Int", 
-    "source": "Core Rulebook", 
-    "trained_only": true, 
-    "armor_check_penalty": true, 
-    "sections": [
+  "type": "skill",
+  "name": "Знание",
+  "url": "pfsrd://Core Rulebook/Skills/Knowledge",
+  "attribute": "Int",
+  "source": "Core Rulebook",
+  "trained_only": true,
+  "armor_check_penalty": true,
+  "sections": [
+    {
+      "body": "<p>Получить ответ на вопрос из вашей области познания - это проверка со СЛ 10 (если вопрос очень простой), 15 (простой вопрос), 20 или 30 (по-настоящему сложный вопрос).</p>\n<p class=\"indent\">Изучая некоторые области Знания, вы получаете много сведений о различных чудовищах, их особенностях и уязвимостях. СЛ проверки Знания при распознании чудовища равна 10 + КО чудовища. В случае с особенно распространенными чудовищами (вроде гоблинов) СЛ проверки будет равна 5 + КО чудовища. Если же чудовище редкое, то СЛ может увеличиться до 15 + КО чудовища или даже выше. В случае успеха вы вспоминаете об этом чудовище что-нибудь полезное. З каждые 5 пунктов, на которые результат проверки превзошел ее СЛ, вы вспоминаете еще один важный факт. Подобную практическую пользу приносят многие сферы знания (некоторые примеры приведены в таблице «СЛ проверок навыка Знание»).</p>\n<div class=\"tableBlock\">\n    <div class=\"tableHeader\">СЛ проверок навыка Знание</div>\n    \n</div>\n<p class=\"indent\"></p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p>Answering a question within your field of study has a DC of 10 (for really easy questions), 15 (for basic questions), or 20 to 30 (for really tough questions).</p><p>You can use this skill to identify monsters and their special powers or vulnerabilities. In general, the DC of such a check equals 10 + the monster's CR. For common monsters, such as goblins, the DC of this check equals 5 + the monster's CR. For particularly rare monsters, such as the tarrasque, the DC of this check equals 15 + the monster's CR, or more. A successful check allows you to remember a bit of useful information about that monster. For every 5 points by which your check result exceeds the DC, you recall another piece of useful information. Many of the Knowledge skills have specific uses as noted on Table: Knowledge Skill DCs.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<table id=\"table-4-6-knowledge-skill-dcs\"><caption>Table: Knowledge Skill DCs</caption><thead><tr><th>Task</th><th>Knowledge Skill</th><th>DC</th></tr></thead><tbody><tr class=\"odd\"><td style=\"white-space:normal;\">Identify auras while using <i>detect magic</i></td><td>Arcana</td><td>15 + spell level</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Identify a spell effect that is in place</td><td>Arcana</td><td>20 + spell level</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Identify materials manufactured by magic</td><td>Arcana</td><td>20 + spell level</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Identify a spell that just targeted you</td><td>Arcana</td><td>25 + spell level</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Identify the spells cast using a specific material component</td><td>Arcana</td><td>20</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Identify underground hazard</td><td>Dungeoneering</td><td>15 + hazard's CR</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Identify mineral, stone, or metal</td><td>Dungeoneering</td><td>10</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Determine slope</td><td>Dungeoneering</td><td>15</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Determine depth underground</td><td>Dungeoneering</td><td>20</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Identify dangerous construction</td><td>Engineering</td><td>10</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Determine a structure's style or age</td><td>Engineering</td><td>15</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Determine a structure's weakness</td><td>Engineering</td><td>20</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Identify a creature's ethnicity or accent</td><td>Geography</td><td>10</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Recognize regional terrain features</td><td>Geography</td><td>15</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Know location of nearest community or noteworthy site</td><td>Geography</td><td>20</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Know recent or historically significant event</td><td>History</td><td>10</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Determine approximate date of a specific event</td><td>History</td><td>15</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Know obscure or ancient historical event</td><td>History</td><td>20</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Know local laws, rulers, and popular locations</td><td>Local</td><td>10</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Know a common rumor or local tradition</td><td>Local</td><td>15</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Know hidden organizations, rulers, and locations</td><td>Local</td><td>20</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Identify natural hazard</td><td>Nature</td><td>15 + hazard's CR</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Identify a common plant or animal</td><td>Nature</td><td>10</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Identify unnatural weather phenomenon</td><td>Nature</td><td>15</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Determine artificial nature of feature</td><td>Nature</td><td>20</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Know current rulers and their symbols</td><td>Nobility</td><td>10</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Know proper etiquette</td><td>Nobility</td><td>15</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Know line of succession</td><td>Nobility</td><td>20</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Know the names of the planes</td><td>Planes</td><td>10</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Recognize current plane</td><td>Planes</td><td>15</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Identify a creature's planar origin</td><td>Planes</td><td>20</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Recognize a common deity's symbol or clergy</td><td>Religion</td><td>10</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Know common mythology and tenets</td><td>Religion</td><td>15</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Recognize an obscure deity's symbol or clergy</td><td>Religion</td><td>20</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Identify a monster's abilities and weaknesses</td><td>Varies</td><td>10 + monster's CR</td></tr></tbody></table>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Knowledge/Check/Table Knowledge Skill DCs", 
-                    "type": "table", 
-                    "name": "Table: Knowledge Skill DCs", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Check", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>Usually none. In most cases, a Knowledge check doesn't take an action (but see &ldquo;Untrained,&rdquo; below).</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Action"
-        }, 
-        {
-            "body": "<p>No. The check represents what you know, and thinking about a topic a second time doesn't let you know something that you never learned in the first place.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Try Again"
-        }, 
-        {
-            "body": "<p>You cannot make an untrained Knowledge check with a DC higher than 10. If you have access to an extensive library that covers a specific skill, this limit is removed. The time to make checks using a library, however, increases to 1d4 hours. Particularly complete libraries might even grant a bonus on Knowledge checks in the fields that they cover.</p>", 
-            "url": "pfsrd://Core Rulebook/Skills/Knowledge/Untrained", 
-            "type": "section", 
-            "name": "Untrained", 
-            "source": "Core Rulebook"
+          "body": "<table class=\"fullPageTable commonTable\">\n        <thead>\n            <tr>\n                <td>Задача</td>\n                <td>Знание</td>\n                <td>СЛ</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Знание нынешних правителей и их геральдики</td>\n                <td>Высший свет</td>\n                <td>10</td>\n            </tr>\n            <tr>\n                <td>Знание тонкостей принятого этикета</td>\n                <td>Высший свет</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Знание порядка наследования</td>\n                <td>Высший свет</td>\n                <td>20</td>\n            </tr>\n            <tr>\n                <td>Опознание народности или акцента существа</td>\n                <td>География</td>\n                <td>10</td>\n            </tr>\n            <tr>\n                <td>Опознание местности по географическим особенностям</td>\n                <td>География</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Определение местоположения ближайшего поселения или достопримечательности</td>\n                <td>География</td>\n                <td>20</td>\n            </tr>\n            <tr>\n                <td>Опознание сооружений в аварийном состоянии</td>\n                <td>Инженерное дело</td>\n                <td>10</td>\n            </tr>\n            <tr>\n                <td>Определение архитектурного стиля и года постройки сооружения</td>\n                <td>Инженерное дело</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Определение слабых мест конструкции</td>\n                <td>Инженерное дело</td>\n                <td>20</td>\n            </tr>\n            <tr>\n                <td>Знание недавних или исторически значимых событий</td>\n                <td>История</td>\n                <td>10</td>\n            </tr>\n            <tr>\n                <td>Определение приблизительной даты того или иного события</td>\n                <td>История</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Знание малоизвестного или исключительно древнего исторического события</td>\n                <td>История</td>\n                <td>20</td>\n            </tr>\n            <tr>\n                <td>Знание местных законов, правителей и широко известных мест</td>\n                <td>Краеведение</td>\n                <td>10</td>\n            </tr>\n            <tr>\n                <td>Знание распространенных слухов и почитаемых традиций</td>\n                <td>Краеведение</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Знание секретных организаций, закулисных правителей и тайных мест</td>\n                <td>Краеведение</td>\n                <td>20</td>\n            </tr>\n            <tr>\n                <td>Опознание аур, увиденных при помощи обнаружения магии</td>\n                <td>Магия</td>\n                <td>15 + круг заклинания</td>\n            </tr>\n            <tr>\n                <td>Определение магической природы действующего эффекта</td>\n                <td>Магия</td>\n                <td>20 + круг заклинания</td>\n            </tr>\n            <tr>\n                <td>Определение магической природы материалов, сотворенных при помощи магии</td>\n                <td>Магия</td>\n                <td>20 + круг заклинания</td>\n            </tr>\n            <tr>\n                <td>Опознание направленного на вас заклинания</td>\n                <td>Магия</td>\n                <td>25 + круг заклинания</td>\n            </tr>\n            <tr>\n                <td>Опознание творимого заклинания по применяемым материальным компонентам</td>\n                <td>Магия</td>\n                <td>20</td>\n            </tr>\n            <tr>\n                <td>Знание названий планов</td>\n                <td>Планы</td>\n                <td>10</td>\n            </tr>\n            <tr>\n                <td>Опознание плана, в котором находишься в данный момент</td>\n                <td>Планы</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Определение родного плана существа</td>\n                <td>Планы</td>\n                <td>20</td>\n            </tr>\n            <tr>\n                <td>Опознание подземных опасностей</td>\n                <td>Подземелья</td>\n                <td>15 + КО события</td>\n            </tr>\n            <tr>\n                <td>Опознание минералов, пород и металлов</td>\n                <td>Подземелья</td>\n                <td>10</td>\n            </tr>\n            <tr>\n                <td>Определение уклона</td>\n                <td>Подземелья</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Определение расстояния до поверхности земли</td>\n                <td>Подземелья</td>\n                <td>20</td>\n            </tr>\n            <tr>\n                <td>Опознание природной опасности</td>\n                <td>Природа</td>\n                <td>15 + КО события</td>\n            </tr>\n            <tr>\n                <td>Опознание известного растения или животного</td>\n                <td>Природа</td>\n                <td>10</td>\n            </tr>\n            <tr>\n                <td>Определение сверхъестественной природы погодного феномена</td>\n                <td>Природа</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Определение детали ландшафта искусственного происхождения</td>\n                <td>Природа</td>\n                <td>20</td>\n            </tr>\n            <tr>\n                <td>Опознание атрибутики и служителей общеизвестных божеств</td>\n                <td>Религия</td>\n                <td>10</td>\n            </tr>\n            <tr>\n                <td>Знание мифологии и заветов общеизвестных божеств</td>\n                <td>Религия</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Опознание атрибутики и служителей малоизвестных божеств</td>\n                <td>Религия</td>\n                <td>20</td>\n            </tr>\n            <tr>\n                <td>Определение особенностей и слабостей чудовища</td>\n                <td>Соответствующее</td>\n                <td>10 + КО чудовища</td>\n            </tr>\n        </tbody>\n    </table>",
+          "url": "pfsrd://Core Rulebook/Skills/Knowledge/Check/Table Knowledge Skill DCs",
+          "type": "table",
+          "name": "Table: Knowledge Skill DCs",
+          "source": "Core Rulebook"
         }
-    ], 
-    "description": "You are educated in a field of study and can answer both simple and complex questions. Like the Craft, Perform, and Profession skills, Knowledge actually encompasses a number of different specialties. Below are listed typical fields of study. Arcana (ancient mysteries, magic traditions, arcane symbols, constructs, dragons, magical beasts)\n Dungeoneering (aberrations, caverns, oozes, spelunking)\n Engineering (buildings, aqueducts, bridges, fortifications)\n Geography (lands, terrain, climate, people)\n History (wars, colonies, migrations, founding of cities)\n Local (legends, personalities, inhabitants, laws, customs, traditions, humanoids)\n Nature (animals, fey, monstrous humanoids, plants, seasons and cycles, weather, vermin)\n Nobility (lineages, heraldry, personalities, royalty)\n Planes (the Inner Planes, the Outer Planes, the Astral Plane, the Ethereal Plane, outsiders, planar magic)\n Religion (gods and goddesses, mythic history, ecclesiastic tradition, holy symbols, undead)"
+      ],
+      "name": "Проверка",
+      "source": "Core Rulebook",
+      "engName": "Check"
+    },
+    {
+      "body": "<p>Как правило, проверка Знания вообще не требует времени и не считается действием.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Действие",
+      "engName": "Action"
+    },
+    {
+      "body": "<p>Невозможны. При проверке Знания выясняется, какими именно сведениями вы располагаете по тому или иному вопросу, и повторные размышления над одним и тем же предметом не позволят вам «вспомнить» то, чего вы никогда не знали.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Повторная попытка",
+      "engName": "Try Again"
+    },
+    {
+      "body": "<p>Вы не можете проходить проверки Знания со СЛ больше 10. Это ограничение не действует, если у вас под рукой есть общирная библиотека по интересующему вас предмету.</p>\n<p class=\"indent\">Однако для работы с библиотекой требуется масса премени, так что длительность проверки Знания возрастает до 1d4 часов. Особенно полные и хорошо организованные библиотеки могут даже обеспечить бонус при проверке Знания по соответствующей теме.</p>",
+      "url": "pfsrd://Core Rulebook/Skills/Knowledge/Untrained",
+      "type": "section",
+      "name": "Без изучения",
+      "source": "Core Rulebook",
+      "engName": "Untrained"
+    }
+  ],
+  "description": "Вы сведущи в той или иной сфере знаний - вам известны ответы даже на самые каверзные вопросы.",
+  "engName": "Knowledge",
+  "attribute_ru": "Интеллект"
 }

@@ -1,0 +1,231 @@
+---
+import Layout from '@layouts/Layout.astro';
+---
+
+<Layout title="Поиск по базе">
+  <div class="card">
+    <h1 style="margin: 0 0 0.75rem;">Поиск по всему справочнику</h1>
+
+    <div class="search-controls">
+      <input
+        type="search"
+        id="global-q"
+        placeholder="Введите название на русском или английском..."
+        autocomplete="off"
+      />
+      <select id="global-lang">
+        <option value="" selected>Все языки</option>
+        <option value="RU">RU</option>
+        <option value="ENG">ENG</option>
+      </select>
+      <select id="global-cat">
+        <option value="">Все категории</option>
+      </select>
+    </div>
+
+    <p id="search-meta" class="meta">Загрузка индекса...</p>
+  </div>
+
+  <div class="card" style="padding: 0;">
+    <ul id="search-results" class="results-list"></ul>
+  </div>
+
+  <style>
+    .search-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .search-controls input {
+      flex: 1;
+      min-width: 240px;
+      padding: 0.6rem 0.85rem;
+      font-size: 1rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+    }
+    .search-controls select {
+      padding: 0.6rem 0.8rem;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: #fff;
+    }
+    .meta {
+      margin: 0.65rem 0 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .results-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .results-list :global(li) {
+      padding: 0.75rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .results-list :global(li:last-child) {
+      border-bottom: none;
+    }
+    .results-list :global(a) {
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .results-list :global(a:hover) {
+      text-decoration: underline;
+    }
+    .results-list :global(.row-meta) {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 0.15rem;
+    }
+    .results-list :global(.row-snippet) {
+      font-size: 0.88rem;
+      margin-top: 0.25rem;
+    }
+  </style>
+  <script is:inline define:vars={{ baseUrl: import.meta.env.BASE_URL }}>
+    const CAT_LABELS = {
+      class: 'Классы',
+      spell: 'Заклинания',
+      feat: 'Черты',
+      affliction: 'Недуги',
+      animal_companion: 'Верные звери',
+      trait: 'Штрихи',
+      racial_trait: 'Особенности народов',
+      skill: 'Навыки',
+      class_archetype: 'Архетипы',
+      creature: 'Существа',
+      drawback: 'Недостатки',
+      haunt: 'Видения',
+      item: 'Предметы',
+      mythic_spell: 'Мифические заклинания',
+      race: 'Народы',
+      rules: 'Правила',
+      settlement: 'Поселения',
+      trap: 'Ловушки',
+      vehicle: 'Транспорт',
+    };
+
+    const prefix = baseUrl.replace(/\/+$/, '');
+    const qInput = document.getElementById('global-q');
+    const headerInput = document.getElementById('header-search-input');
+    const langSelect = document.getElementById('global-lang');
+    const catSelect = document.getElementById('global-cat');
+    const meta = document.getElementById('search-meta');
+    const list = document.getElementById('search-results');
+
+    const initialQuery = new URLSearchParams(window.location.search).get('q') || '';
+    if (initialQuery) {
+      qInput.value = initialQuery;
+      if (headerInput) headerInput.value = initialQuery;
+    }
+
+    let index = [];
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function syncUrlQuery() {
+      const url = new URL(window.location.href);
+      const val = qInput.value.trim();
+      if (val) {
+        url.searchParams.set('q', val);
+      } else {
+        url.searchParams.delete('q');
+      }
+      window.history.replaceState({}, '', url);
+    }
+
+    function render() {
+      if (!index.length) return;
+      const tokens = qInput.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const lang = langSelect.value;
+      const cat = catSelect.value;
+
+      const matches = [];
+      const seenVisible = new Set();
+
+      for (const doc of index) {
+        if (lang && doc.l.toUpperCase() !== lang) continue;
+        if (cat && doc.c !== cat) continue;
+        if (tokens.length && !tokens.every((tok) => doc._q.includes(tok))) continue;
+
+        const visKey = `${doc.l}|${doc.c}|${doc.b}|${doc.t}|${doc.s}`.toLowerCase();
+        if (seenVisible.has(visKey)) continue;
+        seenVisible.add(visKey);
+
+        matches.push(doc);
+      }
+
+      if (tokens.length) {
+        const first = tokens[0];
+        matches.sort((a, b) => {
+          const aStarts =
+            a.t.toLowerCase().startsWith(first) || a.e.toLowerCase().startsWith(first) ? 0 : 1;
+          const bStarts =
+            b.t.toLowerCase().startsWith(first) || b.e.toLowerCase().startsWith(first) ? 0 : 1;
+          if (aStarts !== bStarts) return aStarts - bStarts;
+          const aLang = a.l.toUpperCase() === 'RU' ? 0 : 1;
+          const bLang = b.l.toUpperCase() === 'RU' ? 0 : 1;
+          return aLang - bLang || a.t.localeCompare(b.t, 'ru');
+        });
+      }
+
+      const shown = matches.slice(0, 80);
+      meta.textContent = `Найдено: ${matches.length}${matches.length > shown.length ? ` (показаны первые ${shown.length})` : ''}`;
+
+      list.innerHTML = shown
+        .map(
+          (d) => `
+          <li>
+            <a href="${prefix}${d.u}">${escapeHtml(d.t)}${d.e ? ` <span style="font-weight:400;color:var(--muted);">(${escapeHtml(d.e)})</span>` : ''}</a>
+            <div class="row-meta">${escapeHtml(d.l)} · ${escapeHtml(d.b.replace(/_/g, ' '))} · ${escapeHtml(CAT_LABELS[d.c] || d.c)}</div>
+
+            ${d.s ? `<div class="row-snippet">${escapeHtml(d.s)}</div>` : ''}
+          </li>`
+        )
+        .join('');
+    }
+
+    let timer;
+    const scheduleRender = () => {
+      syncUrlQuery();
+      clearTimeout(timer);
+      timer = setTimeout(render, 120);
+    };
+
+    qInput.addEventListener('input', scheduleRender);
+    langSelect.addEventListener('change', render);
+    catSelect.addEventListener('change', render);
+
+    fetch(`${prefix}/search-index.json`)
+      .then((res) => res.json())
+      .then((data) => {
+        index = data.map((d) => ({
+          ...d,
+          _q: `${d.t} ${d.e} ${d.b.replace(/_/g, ' ')} ${d.s}`.toLowerCase(),
+        }));
+
+        const cats = Array.from(new Set(index.map((d) => d.c))).sort();
+        for (const c of cats) {
+          const opt = document.createElement('option');
+          opt.value = c;
+          opt.textContent = CAT_LABELS[c] || c;
+          catSelect.appendChild(opt);
+        }
+
+        render();
+      })
+      .catch(() => {
+        meta.textContent = 'Не удалось загрузить search-index.json.';
+      });
+  </script>
+</Layout>

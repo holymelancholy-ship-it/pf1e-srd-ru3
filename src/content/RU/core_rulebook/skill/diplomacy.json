@@ -1,64 +1,70 @@
 {
-    "type": "skill", 
-    "name": "Diplomacy", 
-    "url": "pfsrd://Core Rulebook/Skills/Diplomacy", 
-    "attribute": "Cha", 
-    "source": "Core Rulebook", 
-    "trained_only": true, 
-    "armor_check_penalty": true, 
-    "sections": [
+  "type": "skill",
+  "name": "Дипломатия",
+  "url": "pfsrd://Core Rulebook/Skills/Diplomacy",
+  "attribute": "Cha",
+  "source": "Core Rulebook",
+  "trained_only": true,
+  "armor_check_penalty": true,
+  "sections": [
+    {
+      "body": "<p>Успешно пройдя проверку этого навыка, вы можете улучшить отношение к вам одного из персонажей ведущего. СЛ этой проверки зависит от изначального отношения этого персонажа с поправкой на модификатор его Харизмы. Если проверка оказывается успешной, отношение персонажа к вам улучшается на одну ступень. За каждые 5 пунктов, на которые результат проверки превзошел ее СЛ, отношение персонажа к вам улучшается еще на одну ступень.</p>\n<p class=\"indent\">При помощи одной только Дипломатии отношение персонажа к вам нельзя улучшить более чем на две ступени (хотя в некоторых ситуациях ведущий может пренебречь этим ограничением). Если проверка провалена менее чем на 5, отношение персонажа к вам не изменится. А если на 5 или более, отношение персонажа к вам ухудшится на одну ступень.</p>\n\n<p class=\"indent\">Дипломатия не сработает, если персонаж не понимает языка, на котором вы к нему обращаетесь, или если его Интеллект ниже 4. Дипломатия малоэффективна в разгар битвы или в отношении существ, твердо намеренных причинить вред вам или вашим союзникам. Любой сдвиг в отношении, достигнутый при помощи Дипломатии, как правило, длится 1d4 часа, но, в зависимости от ситуации, ведущий может увеличить или уменьшить этот срок.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p>You can change the initial attitudes of nonplayer characters with a successful check. The DC of this check depends on the creature's starting attitude toward you, adjusted by its Charisma modifier. If you succeed, the character's attitude toward you is improved by one step. For every 5 by which your check result exceeds the DC, the character's attitude toward you increases by one additional step. A creature's attitude cannot be shifted more than two steps up in this way, although the GM can override this rule in some situations. If you fail the check by 4 or less, the character's attitude toward you is unchanged. If you fail by 5 or more, the character's attitude toward you is decreased by one step.</p><p>You cannot use Diplomacy against a creature that does not understand you or has an Intelligence of 3 or less. Diplomacy is generally ineffective in combat and against creatures that intend to harm you or your allies in the immediate future. Any attitude shift caused through Diplomacy generally lasts for 1d4 hours but can last much longer or shorter depending upon the situation (GM discretion).</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<table><thead><tr><th>Starting Attitude</th><th>Diplomacy DC</th></tr></thead><tbody><tr class=\"odd\"><td>Hostile</td><td>25 + creature's Cha modifier</td></tr><tr class=\"even\"><td>Unfriendly</td><td>20 + creature's Cha modifier</td></tr><tr class=\"odd\"><td>Indifferent</td><td>15 + creature's Cha modifier</td></tr><tr class=\"even\"><td>Friendly</td><td>10 + creature's Cha modifier</td></tr><tr class=\"odd\"><td>Helpful</td><td>0 + creature's Cha modifier</td></tr></tbody></table>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Diplomacy/Check/Starting Attitude", 
-                    "type": "table", 
-                    "name": "Starting Attitude", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p>If a creature's attitude toward you is at least indifferent, you can make requests of the creature. This is an additional Diplomacy check, using the creature's current attitude to determine the base DC, with one of the following modifiers. Once a creature's attitude has shifted to helpful, the creature gives in to most requests without a check, unless the request is against its nature or puts it in serious peril. Some requests automatically fail if the request goes against the creature's values or its nature, subject to GM discretion.</p>", 
-                    "source": "Core Rulebook", 
-                    "type": "section"
-                }, 
-                {
-                    "body": "<table><thead><tr><th>Request</th><th>Diplomacy DC Modifier</th></tr></thead><tbody><tr class=\"odd\"><td>Give simple advice or directions</td><td>&ndash;5</td></tr><tr class=\"even\"><td>Give detailed advice</td><td>+0</td></tr><tr class=\"odd\"><td>Give simple aid</td><td>+0</td></tr><tr class=\"even\"><td>Reveal an unimportant secret</td><td>+5</td></tr><tr class=\"odd\"><td>Give lengthy or complicated aid</td><td>+5</td></tr><tr class=\"even\"><td>Give dangerous aid</td><td>+10</td></tr><tr class=\"odd\"><td>Reveal an important secret</td><td>+10 or more</td></tr><tr class=\"even\"><td>Give aid that could result in punishment</td><td>+15 or more</td></tr><tr class=\"odd\"><td>Additional requests</td><td>+5 per request</td></tr></tbody></table>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Diplomacy/Check/Request", 
-                    "type": "table", 
-                    "name": "Request", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p id=\"gather-information\">You can also use Diplomacy to gather information about a specific topic or individual. To do this, you must spend at least 1d4 hours canvassing people at local taverns, markets, and gathering places. The DC of this check depends on the obscurity of the information sought, but for most commonly known facts or rumors it is 10. For obscure or secret knowledge, the DC might increase to 20 or higher. The GM might rule that some topics are simply unknown to common folk.</p>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Diplomacy/Check/Gather Information", 
-                    "type": "section", 
-                    "name": "Gather Information", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Check", 
-            "source": "Core Rulebook"
-        }, 
+          "body": "<table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Начальное отношение</td>\n                <td>СЛ&nbsp;проверки Дипломатии</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Враждебен</td>\n                <td>25 + Хар собеседника</td>\n            </tr>\n            <tr>\n                <td>Недружелюбен</td>\n                <td>20 + Хар собеседника</td>\n            </tr>\n            <tr>\n                <td>Безразличен</td>\n                <td>15 + Хар собеседника</td>\n            </tr>\n            <tr>\n                <td>Дружелюбен</td>\n                <td>10 + Хар собеседника</td>\n            </tr>\n            <tr>\n                <td>Готов помочь</td>\n                <td>0 + Хар собеседника</td>\n            </tr>\n        </tbody>\n    </table>",
+          "url": "pfsrd://Core Rulebook/Skills/Diplomacy/Check/Starting Attitude",
+          "type": "table",
+          "name": "Начальное отношение",
+          "source": "Core Rulebook"
+        },
         {
-            "body": "<p>Using Diplomacy to influence a creature's attitude takes 1 minute of continuous interaction. Making a request of a creature takes 1 or more rounds of interaction, depending upon the complexity of the request. Using Diplomacy to gather information takes 1d4 hours of work searching for rumors and informants.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Action"
-        }, 
+          "body": "<p>Если существо хотя бы безразлично к вам, вы можете попросить его о помощи. Для этого потребуется еще одна проверка Дипломатии с базовой СЛ, соответствующей текущему отнощению существа с учетом одного из приведенных ниже модификаторов. Если отношение существа к вам уже улудшилось до готовности помочь, оно может выполнить вашу просьбу и безо всякой проверки. Исключение составляют просьбы, выполнение которых явно противоречит природе или убеждениям существа либо подвергнет его жизнь сеьезной опасности. Существо может отказаться выполнять такие просьбы, даже если вы преуспеете в проверке Дипломатии - последнее слово а ведущим.</p>",
+          "source": "Core Rulebook",
+          "type": "section"
+        },
         {
-            "body": "<p>You cannot use Diplomacy to influence a given creature's attitude more than once in a 24-hour period. If a request is refused, the result does not change with additional checks, although other requests might be made. You can retry Diplomacy checks made to gather information.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Try Again"
-        }, 
+          "body": "<table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Просьба</td>\n                <td>Модификатор$nbsp;СЛ</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Дать простой совет или указать дорогу</td>\n                <td>-5</td>\n            </tr>\n            <tr>\n                <td>Дать подробный совет</td>\n                <td>0</td>\n            </tr>\n            <tr>\n                <td>Оказать незначительную услугу</td>\n                <td>0</td>\n            </tr>\n            <tr>\n                <td>Раскрыть незначительный секрет</td>\n                <td>+5</td>\n            </tr>\n            <tr>\n                <td>Оказать обременительную или непростую услугу</td>\n                <td>+5</td>\n            </tr>\n            <tr>\n                <td>Оказать опасную услугу</td>\n                <td>+10</td>\n            </tr>\n            <tr>\n                <td>Раскрыть важный секрет</td>\n                <td>+10 и более</td>\n            </tr>\n            <tr>\n                <td>Оказать услугу, заведомо сопряженную с большими потерями</td>\n                <td>+15 и более</td>\n            </tr>\n            <tr>\n                <td>Дополнительная просьба</td>\n                <td>+5 за просьбу</td>\n            </tr>\n        </tbody>\n    </table>",
+          "url": "pfsrd://Core Rulebook/Skills/Diplomacy/Check/Request",
+          "type": "table",
+          "name": "Request",
+          "source": "Core Rulebook"
+        },
         {
-            "body": "<p>If you have the Persuasive feat, you gain a bonus on Diplomacy checks (see Feats).</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Special"
+          "body": "<p id=\"gather-information\">При помощи Дипломатии вы можете собирать информацию по интересующей вас теме, будь то предмет, место, человек и т. п. Для этого вам придется потратить 1d4 часа, бродя по рынкам и площадям и болтая с метными жителями. СЛ этой проверки зависит от распространенности нужной вам информации. СЛ сбора общеизвестных фактов и слухов равна 10, а если вам нужна тайная или полузабытая информация, то СЛ вполне может достигать 20 и более. Кроме того, ведущий вправе решить, что та или иная информация вообще неизвестна простому люду.</p>",
+          "url": "pfsrd://Core Rulebook/Skills/Diplomacy/Check/Gather Information",
+          "type": "section",
+          "name": "Сбор информации",
+          "source": "Core Rulebook"
         }
-    ], 
-    "description": "You can use this skill to persuade others to agree with your arguments, to resolve differences, and to gather valuable information or rumors from people. This skill is also used to negotiate conflicts by using the proper etiquette and manners suitable to the problem."
+      ],
+      "name": "Проверка",
+      "source": "Core Rulebook",
+      "engName": "Check"
+    },
+    {
+      "body": "<p>Изменение отношения существа к себе при помощи Дипломатии - это минута непрерывного общения. Просьба - это 1 и более раундов общения в зависимости от сложности предмета просьбы. Сбор информации - 1d4 часа нерерывного общения с информаторами и досужими сплетниками.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Действие",
+      "engName": "Action"
+    },
+    {
+      "body": "<p>При помощи Дипломатии нельзя пытаться изменить отношение существа чаще чем раз в 24 часа. Если персонаж отклонил вашу просьбу, повторные попытки не изменят его решения, хотя вы всегда можете обратиться к нему с другой просьбой. Вы вправе свободно проходить повторные проверки Дипломатии при сборе информации.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Повторная попытка",
+      "engName": "Try Again"
+    },
+    {
+      "body": "<p>Если у вас есть черта Убедительность, проверки Дипломатии даются вам немного легче.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Примечания",
+      "engName": "Special"
+    }
+  ],
+  "description": "При помощи этого навыка вы можете убеждать других в своей правоте, улаживать разногласия, выведывать ценную информацию, собирать слухи, а также разрешать конфликты, умело подбирая манеру поведения и речи в соответствии с ситуацией.",
+  "engName": "Diplomacy",
+  "attribute_ru": "Харизма"
 }

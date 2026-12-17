@@ -18,6 +18,7 @@ const allClasses = await getCollection('class');
 const allAnimalCompanions = await getCollection('animal_companion');
 const allTraits = await getCollection('trait');
 const allRacialTraits = await getCollection('racial_trait');
+const allSkills = await getCollection('skill');
 
 type LangBookCounts = {
   afflictions: number;
@@ -27,6 +28,7 @@ type LangBookCounts = {
   animalCompanions: number;
   traits: number;
   racialTraits: number;
+  skills: number;
 };
 
 const booksMap = new Map<string, LangBookCounts>();
@@ -41,6 +43,7 @@ const ensureBook = (book: string) => {
       animalCompanions: 0,
       traits: 0,
       racialTraits: 0,
+      skills: 0,
     });
   }
   return booksMap.get(book)!;
@@ -62,6 +65,7 @@ addToMap(allClasses, 'classes');
 addToMap(allAnimalCompanions, 'animalCompanions');
 addToMap(allTraits, 'traits');
 addToMap(allRacialTraits, 'racialTraits');
+addToMap(allSkills, 'skills');
 
 const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b[0]));
 ---
@@ -117,6 +121,11 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
           {counts.racialTraits > 0 && (
             <AppLink href={`/${lang}/${book}/racial_trait`} class="pill pill-rt">
               Особенности народов <span>{counts.racialTraits}</span>
+            </AppLink>
+          )}
+          {counts.skills > 0 && (
+            <AppLink href={`/${lang}/${book}/skill`} class="pill pill-skill">
+              Навыки <span>{counts.skills}</span>
             </AppLink>
           )}
         </div>
@@ -222,6 +231,11 @@ const books = Array.from(booksMap.entries()).sort((a, b) => a[0].localeCompare(b
       background: #e6f2f1;
       border-color: #b7dad6;
       color: #185752;
+    }
+    .cat-pills :global(.pill-skill) {
+      background: #f5f0dc;
+      border-color: #dfd2a4;
+      color: #6b5308;
     }
   </style>
 

@@ -1,103 +1,109 @@
 {
-    "type": "skill", 
-    "name": "Survival", 
-    "url": "pfsrd://Core Rulebook/Skills/Survival", 
-    "attribute": "Wis", 
-    "source": "Core Rulebook", 
-    "trained_only": true, 
-    "armor_check_penalty": true, 
-    "sections": [
+  "type": "skill",
+  "name": "Выживание",
+  "url": "pfsrd://Core Rulebook/Skills/Survival",
+  "attribute": "Wis",
+  "source": "Core Rulebook",
+  "trained_only": true,
+  "armor_check_penalty": true,
+  "sections": [
+    {
+      "body": "<p>Вы (и ваши спутники) можете безопасно путешествовать по необжитым местам, не зная нужды ни в воде, ни в пище. Ниже приведена таблица, в которой указано несколько типичных задач, требующих проверок Выживания.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p>You can keep yourself and others safe and fed in the wild. The table below gives the DCs for various tasks that require Survival checks.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<table><thead><tr><th>Survival DC</th><th>Task</th></tr></thead><tr class=\"odd\"><td>10</td><td style=\"white-space:normal;\">Get along in the wild. Move up to half your overland speed while hunting and foraging (no food or water supplies needed). You can provide food and water for one other person for every 2 points by which your check result exceeds 10.</td></tr><tr class=\"even\"><td>15</td><td style=\"white-space:normal;\">Gain a +2 bonus on all Fortitude saves against severe weather while moving up to half your overland speed, or gain a +4 bonus if you remain stationary. You may grant the same bonus to one other character for every 1 point by which your Survival check result exceeds 15.</td></tr><tr class=\"odd\"><td>15</td><td style=\"white-space:normal;\">Keep from getting lost or avoid natural hazards, such as quicksand.</td></tr><tr class=\"even\"><td>15</td><td style=\"white-space:normal;\">Predict the weather up to 24 hours in advance. For every 5 points by which your Survival check result exceeds 15, you can predict the weather for one additional day in advance.</td></tr></table>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Survival DC", 
-                    "type": "table", 
-                    "name": "Survival DC", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p id=\"follow-tracks\">To find tracks or to follow them for 1 mile requires a successful Survival check. You must make another Survival check every time the tracks become difficult to follow. If you are not trained in this skill, you can make untrained checks to find tracks, but you can follow them only if the DC for the task is 10 or lower. Alternatively, you can use the Perception skill to find a footprint or similar sign of a creature's passage using the same DCs, but you can't use Perception to follow tracks, even if someone else has already found them.</p><p>You move at half your normal speed while following tracks (or at your normal speed with a &ndash;5 penalty on the check, or at up to twice your normal speed with a &ndash;20 penalty on the check). The DC depends on the surface and the prevailing conditions, as given on the table.</p>", 
-                    "name": "Follow Tracks", 
-                    "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Follow Tracks", 
-                    "type": "section", 
-                    "source": "Core Rulebook", 
-                    "sections": [
-                        {
-                            "body": "<table><thead><tr><th>Surface</th><th>Survival DC</th></tr></thead><tbody><tr class=\"odd\"><td>Very soft ground</td><td>5</td></tr><tr class=\"even\"><td>Soft ground</td><td>10</td></tr><tr class=\"odd\"><td>Firm ground</td><td>15</td></tr><tr class=\"even\"><td>Hard ground</td><td>20</td></tr></tbody></table>", 
-                            "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Follow Tracks/Surface", 
-                            "type": "table", 
-                            "name": "Surface", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>Any surface (fresh snow, thick dust, wet mud) that holds deep, clear impressions of footprints.</p>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Very Soft Ground", 
-                    "type": "section", 
-                    "name": "Very Soft Ground", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p>Any surface soft enough to yield to pressure, but firmer than wet mud or fresh snow, in which a creature leaves frequent but shallow footprints.</p>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Soft Ground", 
-                    "type": "section", 
-                    "name": "Soft Ground", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p>Most normal outdoor surfaces (such as lawns, fields, woods, and the like) or exceptionally soft or dirty indoor surfaces (thick rugs and very dirty or dusty floors). The creature might leave some traces (broken branches or tufts of hair), but it leaves only occasional or partial footprints.</p>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Firm Ground", 
-                    "type": "section", 
-                    "name": "Firm Ground", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p>Any surface that doesn't hold footprints at all, such as bare rock or an indoor floor. Most streambeds fall into this category, since any footprints left behind are obscured or washed away. The creature leaves only traces (scuff marks or displaced pebbles). </p>", 
-                    "name": "Hard Ground", 
-                    "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Hard Ground", 
-                    "type": "section", 
-                    "source": "Core Rulebook", 
-                    "sections": [
-                        {
-                            "body": "<table><thead><tr><th>Condition</th><th>Survival DC Modifier</th></tr></thead><tr class=\"odd\"><td>Every three creatures in the group being tracked</td><td>&ndash;1</td></tr><tr class=\"even\"><td colspan=\"2\">Size of creature or creatures being tracked:<sup>1</sup> </td></tr><tr class=\"odd\"><td class=\"indent\">Fine</td><td>+8</td></tr><tr class=\"even\"><td class=\"indent\">Diminutive</td><td>+4</td></tr><tr class=\"odd\"><td class=\"indent\">Tiny</td><td>+2</td></tr><tr class=\"even\"><td class=\"indent\">Small</td><td>+1</td></tr><tr class=\"odd\"><td class=\"indent\">Medium</td><td>+0</td></tr><tr class=\"even\"><td class=\"indent\">Large</td><td>&ndash;1</td></tr><tr class=\"odd\"><td class=\"indent\">Huge</td><td>&ndash;2</td></tr><tr class=\"even\"><td class=\"indent\">Gargantuan</td><td>&ndash;4</td></tr><tr class=\"odd\"><td class=\"indent\">Colossal</td><td>&ndash;8</td></tr><tr class=\"even\"><td>Every 24 hours since the trail was made</td><td>+1</td></tr><tr class=\"odd\"><td>Every hour of rain since the trail was made</td><td>+1</td></tr><tr class=\"even\"><td>Fresh snow since the trail was made</td><td>+10</td></tr><tr class=\"odd\"><td colspan=\"2\">Poor visibility:<sup>2</sup> </td></tr><tr class=\"even\"><td class=\"indent\">Overcast or moonless night</td><td>+6</td></tr><tr class=\"odd\"><td class=\"indent\">Moonlight</td><td>+3</td></tr><tr class=\"even\"><td class=\"indent\">Fog or precipitation</td><td>+3</td></tr><tr class=\"odd\"><td>Tracked party hides trail (and moves at half speed)</td><td>+5</td></tr><tfoot><tr><td colspan=\"2\">1 For a group of mixed sizes, apply only the modifier for the largest size category.</td></tr><tr><td colspan=\"2\">2 Apply only the largest modifier from this category.</td></tr></tfoot></table>", 
-                            "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Hard Ground/Condition", 
-                            "type": "table", 
-                            "name": "Condition", 
-                            "source": "Core Rulebook"
-                        }, 
-                        {
-                            "body": "<p>Several modifiers may apply to the Survival check, as given on the table above.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section"
-                        }
-                    ]
-                }
-            ], 
-            "name": "Check", 
-            "source": "Core Rulebook"
-        }, 
+          "body": "<table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Задача</td>\n                <td>СЛ&nbsp;проверки Выживания</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Самообеспечение: вы путешествуете с половиной своей стратегической скорости, эанимаясь по дороге охотой и собирательством (что позволяет вам обходиться без дополнительных запасов воды и продовольствия). За каждые два пункта разницы между результатом успешной проверки и ее СЛ вы обеспечиваете едой и водой еще одного персонажа.</td>\n                <td>10</td>\n            </tr>\n            <tr>\n                <td>Укрытие от непогоды: вы получаете +2 к испытаниям Стойкости против непогоды, если путешествуете с половиной своей стратегичвской скорости, и +4, если остаетесь на месте. За каждый пункт разницы между результатом успешной проверки и ее СЛ вы обеспечиваете этот бонус еще одному персонажу.</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Ориентирование: попытка не заблудиться и избежать различных природных опасностей (оползней, зыбучих песков и т. п.).</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Предсказание погоды: попытка предсказать погоду на следующие 24 часа. За каждые 5 пунктов разницы между результатом успешной проверки и ее СЛ вы предугадываете погоду еще на день вперед.</td>\n                <td>15</td>\n            </tr>\n        </tbody>\n    </table>",
+          "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Survival DC",
+          "type": "table",
+          "name": "Survival DC",
+          "source": "Core Rulebook"
+        },
         {
-            "body": "<p>Varies. A single Survival check may represent activity over the course of hours or a full day. A Survival check made to find tracks is at least a full-round action, and it may take even longer.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Action"
-        }, 
+          "body": "<p id=\"follow-tracks\">Проверка Выживания требуется для того, чтобы взять след или идти по нему на протяжении 1 мили. Дополнительные проверки Выживания требуются каждый раз, когда СЛ выслеживания становится выше. Если в ваш навык Выживания не вложено ни единого пункта, при поиске следов вы проходите проверку Мудрости вместо Выживания, однако вы не можете идти по взятому следу, если СЛ этой задачи выше 10. Как вариант, отыскать следы существа можно при помощи проверки Внимания той же СЛ, но идти по следу при помощи Выживания нельзя.</p><p>Вы не получаете дополнительных модификаторов к проверке Выживания при выслеживании, если путешествуете с половиной своей скорости.</p><p>Если вы передвигаетесь с полной скоростью, вы получаете штраф -5, а если с двойной скоростью, то -20. СЛ этой проверки зависит как от типа поверхности, на которой вам приходтся читать следы, так и от условий окружающей среды..</p>",
+          "name": "Выслеживание",
+          "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Follow Tracks",
+          "type": "section",
+          "source": "Core Rulebook",
+          "sections": [
+            {
+              "body": "<table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Поверхность</td>\n                <td>СЛ&nbsp;проверки Выживания</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Мягкая поверхность</td>\n                <td>5</td>\n            </tr>\n            <tr>\n                <td>Податливая поверхность</td>\n                <td>10</td>\n            </tr>\n            <tr>\n                <td>Плотная поверхность</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Твердая поверхность</td>\n                <td>20</td>\n            </tr>\n        </tbody>\n    </table>",
+              "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Follow Tracks/Surface",
+              "type": "table",
+              "name": "Поверхность",
+              "source": "Core Rulebook"
+            }
+          ]
+        },
         {
-            "body": "<p>Varies. For getting along in the wild or for gaining the Fortitude save bonus noted in the first table above, you make a Survival check once every 24 hours. The result of that check applies until the next check is made. To avoid getting lost or avoid natural hazards, you make a Survival check whenever the situation calls for one. Retries to avoid getting lost in a specific situation or to avoid a specific natural hazard are not allowed. For finding tracks, you can retry a failed check after 1 hour (outdoors) or 10 minutes (indoors) of searching.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Try Again"
-        }, 
+          "body": "<p>AЛюбая поверхность (свежевыпавший снег, толстый слой пыли, влажная глина), на которой остаются глубокие и четкие следы.</p>",
+          "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Very Soft Ground",
+          "type": "section",
+          "name": "Мягкая поверхность",
+          "source": "Core Rulebook"
+        },
         {
-            "body": "<p>If you are trained in Survival, you can automatically determine where true north lies in relation to yourself.</p><p>A ranger gains a bonus on Survival checks when using this skill to find or follow the tracks of a favored enemy.</p><p>If you have the Self-Sufficient feat, you get a bonus on Survival checks (see Feats).</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Special"
+          "body": "<p>Чуть более плотная поверхность (подсохшая глина или слежавшийся снег), на которой остаются частые, но неглубокие следы</p>",
+          "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Soft Ground",
+          "type": "section",
+          "name": "Податливая поверхность",
+          "source": "Core Rulebook"
+        },
+        {
+          "body": "<p>Большинство природных поверхностей (луга, поля, леса и т. п.), а также исключительно мягкие или грязные искусственные поверхности (толстые ковры или засыпанный мусором пол). Существо оставляет в основном неявные признаки своего присутствия (вроде сломанных веток или клочков меха) и лишь изредка - одиночные или нечеткие следы.</p>",
+          "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Firm Ground",
+          "type": "section",
+          "name": "Плотная поверхность",
+          "source": "Core Rulebook"
+        },
+        {
+          "body": "<p>Любая поверхность, на которой вобще не остается следов (голые скалы или пол помещения). Русла рек также в основном считаются твердой поверхностью, поскольку вода смывает или скрывает под собой следы. Существо можно выследить лишь по едва заметным признакам его присутствия (оставленным царапинам и сдвинутым с места камушкам). </p>",
+          "name": "Твердая поверхность",
+          "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Hard Ground",
+          "type": "section",
+          "source": "Core Rulebook",
+          "sections": [
+            {
+              "body": "<table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Обстоятельства</td>\n                <td>Модификатор$nbsp;СЛ проверки Выживания</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Группа преследуемых существ (за каждых троих существ)</td>\n                <td>-1</td>\n            </tr>\n            <tr>\n                <td>Размер преследуемого существа или существ*:</td>\n                <td></td>\n            </tr>\n            <tr>\n                <td> - Крошечный</td>\n                <td>+8</td>\n            </tr>\n            <tr>\n                <td> - Миниатюрный</td>\n                <td>+4</td>\n            </tr>\n            <tr>\n                <td> - Маленький</td>\n                <td>+2</td>\n            </tr>\n            <tr>\n                <td> - Небольшой</td>\n                <td>+1</td>\n            </tr>\n            <tr>\n                <td> - Средний</td>\n                <td>0</td>\n            </tr>\n            <tr>\n                <td> - Крупный</td>\n                <td>-1</td>\n            </tr>\n            <tr>\n                <td> - Огромный</td>\n                <td>-2</td>\n            </tr>\n            <tr>\n                <td> - Гигантский</td>\n                <td>-4</td>\n            </tr>\n            <tr>\n                <td> - Колоссальный</td>\n                <td>-8</td>\n            </tr>\n            <tr>\n                <td>За каждые 24 часа существования следа</td>\n                <td>+1</td>\n            </tr>\n            <tr>\n                <td>За каждый час пребывания следа под дождем</td>\n                <td>+1</td>\n            </tr>\n            <tr>\n                <td>Следы засыпаны свежевыпавшим снегом</td>\n                <td>+10</td>\n            </tr>\n            <tr>\n                <td>Плохая видимостъ**:</td>\n                <td></td>\n            </tr>\n            <tr>\n                <td> - Облачная или безлунная ночь</td>\n                <td>+6</td>\n            </tr>\n            <tr>\n                <td> - Лунный свет</td>\n                <td>+3</td>\n            </tr>\n            <tr>\n                <td> - Тумам или осадки</td>\n                <td>+3</td>\n            </tr>\n            <tr>\n                <td>Выслеживаемые заметали след (двигаясь с 1/2 скорости)</td>\n                <td>+5</td>\n            </tr>\n        </tbody>\n        <tbody>\n            <tr>\n                <td colspan=\"2\">* Если группа состоит из существ различных размеров, применяется только модификатор за самое большое существо.</td>\n            </tr>\n            <tr>\n                <td colspan=\"2\">** Применяется только самый большой из модификаторов этой категории.</td>\n            </tr>\n        </tbody>\n    </table>",
+              "url": "pfsrd://Core Rulebook/Skills/Survival/Check/Hard Ground/Condition",
+              "type": "table",
+              "name": "Condition",
+              "source": "Core Rulebook"
+            },
+            {
+              "body": "<p>Обратите внимание, что на проверку Выживания может действовать сразу несколько модификаторов из приведенной таблицы..</p>",
+              "source": "Core Rulebook",
+              "type": "section"
+            }
+          ]
         }
-    ], 
-    "description": "You are skilled at surviving in the wild and at navigating in the wilderness. You also excel at following trails and tracks left by others."
+      ],
+      "name": "Проверка",
+      "source": "Core Rulebook",
+      "engName": "Check"
+    },
+    {
+      "body": "<p>Варьируется. Проверка Выживания может подразумевать практически любой промежуток времени: от нескольких часов до полного дня. Проверка Выживания при поиске следов - это действие, требующее как минимум полного хода.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Действие",
+      "engName": "Action"
+    },
+    {
+      "body": "<p>Варьируются. Проверку Выживания при путешествии в режиме самообеспечения или укрытия от непогоды нужно проходить раз в день, и полученный результат остается в силе вплоть до следующей проверки. Проверку Выживания при попытке не заблудиться или избежать природной опасности нужно проходить каждый раз, когда в этом возникает необходимость, но в каждом конкретном случае проваленную проверку можно пройти повторно только через час (если дело происходит под открытым небом) или через 10 минут (если в помещении) упорных поисков.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Повторная попытка",
+      "engName": "Try Again"
+    },
+    {
+      "body": "<p>Вложив в навык Выживания хотя бы 1 пункт, вы всегда будете знать, в какой стороне находится север.</p>\n<p class=\"indent\">Следопыт получает бонус к проверкам Выживания при поиске следов и выслеживании своего заклятого врага.</p>\n<p class=\"indent\">Если у вас есть черта Самодостаточность, проверки Выживания даются вам немного легче.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Примечания",
+      "engName": "Special"
+    }
+  ],
+  "description": "Вы хорошо знаете, как выживать в дикой природе, ориентироваться на местности и выслеживать добычу.",
+  "engName": "Survival",
+  "attribute_ru": "Мудрость"
 }

@@ -1,36 +1,42 @@
 {
-    "type": "skill", 
-    "name": "Appraise", 
-    "url": "pfsrd://Core Rulebook/Skills/Appraise", 
-    "attribute": "Int", 
-    "source": "Core Rulebook", 
-    "trained_only": true, 
-    "armor_check_penalty": true, 
-    "sections": [
-        {
-            "body": "<p>A DC 20 Appraise check determines the value of a common item. If you succeed by 5 or more, you also determine if the item has magic properties, although this success does not grant knowledge of the magic item's abilities. If your fail the check by less than 5, you determine the price of that item to within 20% of its actual value. If you fail this check by 5 or more, the price is wildly inaccurate, subject to GM discretion. Particularly rare or exotic items might increase the DC of this check by 5 or more.</p><p>You can also use this check to determine the most valuable item visible in a treasure hoard. The DC of this check is generally 20 but can increase to as high as 30 for a particularly large hoard.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Check"
-        }, 
-        {
-            "body": "<p>Appraising an item takes 1 standard action. Determining the most valuable object in a treasure hoard takes 1 full-round action.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Action"
-        }, 
-        {
-            "body": "<p>Additional attempts to Appraise an item reveal the same result.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Try Again"
-        }, 
-        {
-            "body": "<p>A spellcaster with a raven familiar gains a +3 bonus on Appraise checks.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Special"
-        }
-    ], 
-    "description": "You can evaluate the monetary value of an object."
+  "type": "skill",
+  "name": "Оценка",
+  "url": "pfsrd://Core Rulebook/Skills/Appraise",
+  "attribute": "Int",
+  "source": "Core Rulebook",
+  "trained_only": true,
+  "armor_check_penalty": true,
+  "sections": [
+    {
+      "body": "<p>Проверка Оценки со СЛ 20 позволит узнать точную цену любого распространенного предмета. Если результат удачной проверки превысит ее СЛ на 5 и более, вы к тому же поймете, является ли этот предмет магическим (хотя и не узнаете его свойств). Если разница между результатом неудачной проверки и ее СЛ будет меньше 5, вы определите цену предмета с погрешностью в 20% от реальной цены. Если же разница между СЛ неудачной проверки и ее результатом окажется больше 4, ваша оценка будет иметь очень мало общего с реальной стоимостью предмета (ведущий вправе озвучить любую сумму по своему усмотрению). В случае с особо редкими или экзотическими предметами СЛ проверки может возрасти до 25 и выше.</p>\n<p class=\"indent\">При помощи этого навыка можно попытаться определить самый ценный предмет в куче сокровищ (по крайней мере, в видимой ее части). СЛ этой проверки обычно равна 20, но может возрасти и до 30, если куча сокровищ особенно велика.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Проверка",
+      "engName": "Check"
+    },
+    {
+      "body": "<p>Оценка стоимости предмета - основное действие. Определение самого ценного предмета в куче сокровищ - действие полного хода.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Действие",
+      "engName": "Action"
+    },
+    {
+      "body": "<p>Повторная попытка оценить предмет даст тот же резудьтат, что и первая.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Повторная попытка",
+      "engName": "Try Again"
+    },
+    {
+      "body": "<p>Заклинатедь с фамильяром-вороном получает +3 к проверкам Оценки.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Примечания",
+      "engName": "Special"
+    }
+  ],
+  "description": "Вы можете определить точную денежную стоимость предмета.",
+  "engName": "Appraise",
+  "attribute_ru": "Интеллект"
 }

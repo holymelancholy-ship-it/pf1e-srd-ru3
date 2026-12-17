@@ -1,45 +1,51 @@
 {
-    "type": "skill", 
-    "name": "Perception", 
-    "url": "pfsrd://Core Rulebook/Skills/Perception", 
-    "attribute": "Wis", 
-    "source": "Core Rulebook", 
-    "trained_only": true, 
-    "armor_check_penalty": true, 
-    "sections": [
+  "type": "skill",
+  "name": "Внимание",
+  "url": "pfsrd://Core Rulebook/Skills/Perception",
+  "attribute": "Wis",
+  "source": "Core Rulebook",
+  "trained_only": true,
+  "armor_check_penalty": true,
+  "sections": [
+    {
+      "body": "<p>У Внимания весьма широкий спектр применения, но чаще всего оно нужно для того, чтобы заранее узнать о приближении противника, использующего Скрытность, и не дать застать себя врасплох. Если проверка Внимания проходит успешно, вы успеваете заметить противника и можете должным образом отреагировать на его присутствие. В случае провала противник будет волен совершить любое угодное ему действие, например скрыться незамеченным или ударить в спину.</p>\n<p class=\"indent\">Кроме того, при помощи Внимания вы можете замечать малейшие детали окружающей обстановки. СЛ обнаружения подобных деталей зависит и от конкретной обстановки, и от заметности самой детали, и от расстояния, отделяющего персонажа от того, что он был бы рад заметить. Далее приведена таблица с примерами СЛ проверок Внимания.</p>\n\n<br/>\n\n<p class=\"indent\"></p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p>Perception has a number of uses, the most common of which is an opposed check versus an opponent's Stealth check to notice the opponent and avoid being surprised. If you are successful, you notice the opponent and can react accordingly. If you fail, your opponent can take a variety of actions, including sneaking past you and attacking you.</p><p>Perception is also used to notice fine details in the environment. The DC to notice such details varies depending upon distance, the environment, and how noticeable the detail is. The following table gives a number of guidelines.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<table><thead><tr><th>Detail</th><th>Perception DC</th></tr></thead><tr class=\"odd\"><td style=\"white-space:normal;\">Hear the sound of battle</td><td>&ndash;10</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Notice the stench of rotting garbage</td><td>&ndash;10</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Detect the smell of smoke</td><td>0</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Hear the details of a conversation</td><td>0</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Notice a visible creature</td><td>0</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Determine if food is spoiled</td><td>5</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Hear the sound of a creature walking</td><td>10</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Hear the details of a whispered conversation</td><td>15</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Find the average concealed door</td><td>15</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Hear the sound of a key being turned in a lock</td><td>20</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Find the average secret door</td><td>20</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Hear a bow being drawn</td><td>25</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Sense a burrowing creature underneath you</td><td>25</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Notice a pickpocket</td><td>Opposed by Sleight of Hand</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Notice a creature using Stealth</td><td>Opposed by Stealth</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Find a hidden trap</td><td>Varies by trap</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Identify the powers of a potion through taste</td><td>15 + the potion's caster level</td></tr><tr><th>Perception Modifiers</th><th>DC Modifier</th></tr><tr class=\"even\"><td style=\"white-space:normal;\">Distance to the source, object,  or creature</td><td>+1/10 feet</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Through a closed door</td><td>+5</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Through a wall</td><td>+10/foot of thickness</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Favorable conditions<sup>1</sup></td><td>&ndash;2</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Unfavorable conditions<sup>1</sup></td><td>+2</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Terrible conditions<sup>2</sup></td><td>+5</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Creature making the check is distracted</td><td>+5</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Creature making the check is asleep</td><td>+10</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Creature or object is invisible</td><td>+20</td></tr><tfoot><tr><td colspan=\"2\">1 Favorable and unfavorable conditions depend upon the sense being used to make the check. For example, bright light might decrease the DC of checks involving sight, while torchlight or moonlight might increase the DC. Background noise might increase a DC involving hearing, while competing odors might increase the DC of a check involving scent.</td></tr><tr><td colspan=\"2\">2 As for unfavorable conditions, but more extreme. For example, candlelight for DCs involving sight, a roaring dragon for DCs involving hearing, and an overpowering stench covering the area for DCs involving scent.</td></tr></tfoot></table>", 
-                    "url": "pfsrd://Core Rulebook/Skills/Perception/Check/Detail", 
-                    "type": "table", 
-                    "name": "Detail", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Check", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>Most Perception checks are reactive, made in response to observable stimulus. Intentionally searching for stimulus is a move action.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Action"
-        }, 
-        {
-            "body": "<p>Yes. You can try to sense something you missed the first time, so long as the stimulus is still present.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Try Again"
-        }, 
-        {
-            "body": "<p>Elves, half-elves, gnomes, and halflings receive a +2 racial bonus on Perception checks. Creatures with the scent special quality have a +8 bonus on Perception checks made to detect a scent. Creatures with the tremorsense special quality have a +8 bonus on Perception checks against creatures touching the ground and automatically make any such checks within their range. For more on special qualities, see Special Abilities.</p><p>A spellcaster with a hawk or owl familiar gains a +3 bonus on Perception checks. If you have the Alertness feat, you get a bonus on Perception checks (see Feats).</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Special"
+          "body": "<table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Задача</td>\n                <td>СЛ&nbsp;проверки Внимания</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Услышать звуки битвы</td>\n                <td>-10</td>\n            </tr>\n            <tr>\n                <td>Почуять запах мусорной ямы</td>\n                <td>-10</td>\n            </tr>\n            <tr>\n                <td>Почуять запах дыма</td>\n                <td>0</td>\n            </tr>\n            <tr>\n                <td>Подслушать разговор</td>\n                <td>0</td>\n            </tr>\n            <tr>\n                <td>Заметить видимое существо</td>\n                <td>0</td>\n            </tr>\n            <tr>\n                <td>Понять, что еда испорчена</td>\n                <td>5</td>\n            </tr>\n            <tr>\n                <td>Услышать звуки шагов</td>\n                <td>10</td>\n            </tr>\n            <tr>\n                <td>Подслушать тихий разговор</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Найти замаскированную дверь</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Услышать, как ключ поворачиватся в замочной скважине</td>\n                <td>20</td>\n            </tr>\n            <tr>\n                <td>Найти потайную дверь</td>\n                <td>20</td>\n            </tr>\n            <tr>\n                <td>Услышать звук натягиваемой тетивы</td>\n                <td>25</td>\n            </tr>\n            <tr>\n                <td>Почувствовать приближение существа, способного передвигаться под землей</td>\n                <td>25</td>\n            </tr>\n            <tr>\n                <td>Заметить карманную кражу</td>\n                <td>Встречная проверка против Ловкости рук</td>\n            </tr>\n            <tr>\n                <td>Заметить скрывающееся существо</td>\n                <td>Встречная проверка против Скрытности</td>\n            </tr>\n            <tr>\n                <td>Обнаружить замаскированную ловушку</td>\n                <td>В зависимости от ловушки</td>\n            </tr>\n            <tr>\n                <td>Определить свойства зелья на вкус</td>\n                <td>15 + УЗ зелья</td>\n            </tr>\n        </tr><tr><th>Обстоятельства</th><th>Модификатор СЛ</th></tr><tr class=\"even\"><td style=\"white-space:normal;\">Расстояние до источника, объекта или существа</td><td>+1/10 футов</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Закрытая дверь</td><td>+5</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Глухая стена</td><td>+10/фут толщины</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Благоприятные условия<sup>1</sup></td><td>&ndash;2</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Неблагоприятные условия<sup>1</sup></td><td>+2</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Ужасные условия<sup>2</sup></td><td>+5</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Существо, проходящее проверку, занято чем-то</td><td>+5</td></tr><tr class=\"odd\"><td style=\"white-space:normal;\">Существо, проходящее проверку, спит</td><td>+10</td></tr><tr class=\"even\"><td style=\"white-space:normal;\">Наблюдаемое существо или объект невидимы</td><td>+20</td></tr><tfoot><tr><td colspan=\"2\">1 Благоприятные и неблагоприятные условия зависят от того, какое именно чувство задействовано при проверке. Например, хорошее освещение может снизить СЛ проверки, использующей зрение, а свет факела или луны, наоборот, повысить. На проверки слуха влияет уровень шема, на проверки обоняния - посторонние запахи и т. д.</td></tr><tr><td colspan=\"2\">2 Как неблагоприятные условия, но еще хуже. Например, огонек свечи, если речь идет о зрении; рев дракона, если о слухе; невыносимое густое зловоние, если об обоняние и т. п.</td></tr></tfoot></table>",
+          "url": "pfsrd://Core Rulebook/Skills/Perception/Check/Detail",
+          "type": "table",
+          "name": "Детали",
+          "source": "Core Rulebook"
         }
-    ], 
-    "description": "Your senses allow you to notice fine details and alert you to danger. Perception covers all five senses, including sight, hearing, touch, taste, and smell."
+      ],
+      "name": "Проверка",
+      "source": "Core Rulebook",
+      "engName": "Check"
+    },
+    {
+      "body": "<p>Большая часть проверок Внимания совершается в ответ на определенные события, не требует времени и не считается действием. Намеренный поиск чего-либо считается сопутствующим действием.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Действие",
+      "engName": "Action"
+    },
+    {
+      "body": "<p>Возможны. Вы вправе пытаться заметить то, что не смогли заметить сразу, до тех пор пока есть что замечать.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Повторная попытка",
+      "engName": "Try Again"
+    },
+    {
+      "body": "<p>Эльфы, полуэльфы, гномы и полурослики получают бонус +2 (народ) к проверкам Внимания. Существа с особенностью нюх получают +8 к проверкам Внимания, связанным с обонянием. Существа с особенностью виброчувствительность получают +8 к проверкам Внимания против существ, касающихся земли, и автематически проходят проверку Внимания, если объект оказывается в зоне действия этой способности.</p>\n<p class=\"indent\">Заклинатель с фамильяром-ястребом или совой получает +3 к проверкам Внимания. Если у вас есть черта Бдительность, проверки Внимания даются вам немного легче.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Примечания",
+      "engName": "Special"
+    }
+  ],
+  "description": "Отточенные чувства позволяют вам эамечать малейшие нюансы вашего окружения и загодя предупреждают об опасности.",
+  "engName": "Perception",
+  "attribute_ru": "Мудрость"
 }
