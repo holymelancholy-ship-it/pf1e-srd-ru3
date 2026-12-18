@@ -71,6 +71,7 @@ const { filePath } = Astro.props as { filePath: string };
 const isRu = lang.toUpperCase() === 'RU';
 
 const FIELD_LABELS_RU: Record<string, string> = {
+    CR: 'КО',
   contracted: 'Тип',
   cure: 'Лечение',
   effect: 'Действие',
@@ -164,7 +165,8 @@ const otherLangHref = `/${otherLang}/${book}/trap/${slug}`;
   <article class="card trap-card">
     <header class="trap-banner">
       <h1 class="trap-title">{title}</h1>
-      {cr && <div class="trap-cr">CR {cr}</div>}
+      {cr && <div class="trap-cr">{isRu ? 'КО' : 'CR'} {cr}</div>}
+
     </header>
 
     <div class="trap-meta">

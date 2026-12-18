@@ -688,7 +688,7 @@ export const BOOKS_CATALOG: Record<string, BookMeta> = {
   masks_of_the_living_god: {
     abbr: "MotLG",
     engTitle: "Masks of the Living God",
-    ruTitle: "Маски живого бога",
+    ruTitle: "Маска   живого бога",
     group: "module",
     year: 2009,
     description: "Masks of the Living God, an adventure by Jason Bulmahn, was released in December 2009. It is the second in the Price of Immortality adventure arc.",
