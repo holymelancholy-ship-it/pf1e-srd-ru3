@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This beautiful and intricately carved harp can be held comfortably in one hand, but both hands are required to utilize its magic. When played, a <i>harp of charming </i>enables the performer to work one <i>suggestion</i> (as the spell, Will DC 14 negates) into the music for each 10 minutes of playing if she can succeed on a DC 14 Perform (string) check. If the check fails, the audience cannot be affected by any further performances from the harpist for 24 hours.</p>", 
-    "name": "Harp of Charming", 
-    "weight": "5 lbs.", 
-    "cl": "5th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Harp of Charming", 
-    "price": "7,500 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "3,750 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint enchantment", 
-    "type": "item"
+  "body": "<p>Эту красивую резную арфу можно легко держать одной рукой, но для игры на ней нужны обе. Играющий на <dfn>арфе очарования</dfn> может один раз в 10 минут игры сделать одно <a href=\"/spell/suggestion\" class=\"link\">внушение</a> (аналогично заклинанию, испытание Воли со СЛ 14 отменяет), если успешно пройдет проверку навыка <a href=\"/skill/perform\" class=\"link\">Исполнения</a> (струнные) со СЛ 14. При провале любые выступления этого арфиста больше не действуют на слушателей в течение 24 часов.</p>",
+  "name": "Арфа очарования",
+  "weight": "5 фнт.",
+  "cl": "5",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Harp of Charming",
+  "price": "7500 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "3,750 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/suggestion\" class=\"link\">внушение</a>",
+      "Cost": "3750 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое очарование",
+  "type": "item",
+  "engName": "Harp of charming"
 }

@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">A <i>+1 short sword</i> with a thin, dull gray blade, this weapon provides a +4 bonus on its wielder's attack and damage rolls when she makes a sneak attack with it.</p>", 
-    "name": "Sword of Subtlety", 
-    "weight": "2 lbs.", 
-    "cl": "7th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Sword of Subtlety", 
-    "price": "22,310 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "11,310 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate illusion", 
-    "type": "item"
+  "body": "<p>Этот +1 короткий меч с тонким серым клинком дает владельцу +4 к атакам и урону при атаках исподтишка.</p>",
+  "name": "Меч коварства",
+  "weight": "2 фнт.",
+  "cl": "7",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Sword of Subtlety",
+  "price": "22310 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "11,310 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/blur\" class=\"link\">расплывчатость</a>",
+      "Cost": "11310 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "средняя иллюзия",
+  "type": "item",
+  "engName": "Sword of subtlety"
 }

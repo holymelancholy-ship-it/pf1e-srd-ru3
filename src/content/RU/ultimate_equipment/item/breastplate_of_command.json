@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This <i>+2 breastplate</i> typically bears the image of a rampant grizzly bear or other impressive predator. It bestows a commanding aura upon its wearer. The wearer gains a +2 competence bonus on all Charisma checks, including Charisma-based skill checks. The wearer also gains a +2 competence bonus to his Leadership score. Friendly troops within 360 feet of the user become braver than normal, gaining a +2 resistance bonus on saving throws against fear. Since the effect arises in great part from the distinctiveness of the armor, it does not function if the wearer hides or conceals herself in any way.</p>", 
-    "name": "Breastplate of Command", 
-    "weight": "30 lbs.", 
-    "cl": "15th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Breastplate of Command", 
-    "price": "25,400 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "12,875 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong enchantment", 
-    "type": "item"
+  "body": "<p>Этот +2 нагрудник окружает носящего его аурой власти. Он получает бонус +2 (мастерство) ко всем проверкам <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>, включая проверки навыков, связанных с <a href=\"/ability/charisma\" class=\"link\">Харизмой</a>, а также к значению <a href=\"/feat/leadership\" class=\"link\">Лидерства</a>. У дружественных отрядов в радиусе 360 футов от него поднимается боевой дух и появляется бонус +2 (сопротивляемость) к испытаниям ужасом. Эффект частично связан с приметностью нагрудника и не работает, если носящий его прячется или маскируется любым способом.</p>",
+  "name": "Нагрудник командира",
+  "weight": "30 фнт.",
+  "cl": "15",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Breastplate of Command",
+  "price": "25400 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "12,875 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/charmMonsterMass\" class=\"link\">массовый приворот (чудовище)</a>",
+      "Cost": "12875 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное очарование",
+  "type": "item",
+  "engName": "Breastplate of command",
+  "slot": "Броня"
 }

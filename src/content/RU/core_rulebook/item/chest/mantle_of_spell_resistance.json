@@ -1,26 +1,28 @@
 {
-    "slot": "chest", 
-    "name": "Mantle of Spell Resistance", 
-    "weight": "&mdash", 
-    "cl": "9th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Mantle of Spell Resistance", 
-    "type": "item", 
-    "price": "90,000 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "45,000 gp", 
-            "Requirements": "Craft Wondrous Item, spell resistance"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "moderate abjuration", 
-    "subtype": "chest", 
-    "sections": [
-        {
-            "body": "<p>This garment, worn over normal clothing or armor, grants the wearer spell resistance 21. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "Торс",
+  "name": "Накидка устойчивости к магии",
+  "weight": "&mdash",
+  "cl": "9",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Mantle of Spell Resistance",
+  "type": "item",
+  "price": "90000 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "45000 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/spellResistance\" class=\"link\">устойчивость к магии</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "среднее преграждение",
+  "subtype": "chest",
+  "sections": [
+    {
+      "body": "<p>This garment, worn over normal clothing or armor, grants the wearer spell resistance 21. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Mantle of spell resistance",
+  "body": "<p>Эта накидка носится поверх обычной одежды или доспехов. Она дает УкМ 21.</p>"
 }

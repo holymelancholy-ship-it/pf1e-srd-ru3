@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">These linen bandages have the same color and softness as the feathers of a dove, but their antiseptic smell suggests a less natural origin. Any creature wrapped in these bandages recovers from wounds and ability damage each day as if receiving complete bed rest, regardless of activity . A creature actually receiving long-term care (from the Heal skill) or complete bed rest while wearing the bandages gains a +4 bonus to its effective level or Hit Dice when determining how many hit points it recovers each day. The bandages are destroyed once removed or when the wearer recovers all hit points and ability damage, whichever comes first.</p>", 
-    "name": "Bandages of Rapid Recovery", 
-    "weight": "1 lb.", 
-    "cl": "1st", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Chest/Chest Slot Wondrous Items/Bandages of Rapid Recovery", 
-    "price": "200 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "100 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint conjuration", 
-    "type": "item"
+  "body": "<p>Эти льняные повязки имеют тот же цвет и мягкость, что и перья голубя, но их антисептический запах предполагает менее естественное происхождение. Любое существо, завернутое в эти повязки, восстанавливается от ран и урона характеристик каждый день, как будто получает полный постельный режим независимо от активности. Существо, фактически получающее долгосрочную заботу (от навыка <a href=\"/skill/heal\" class=\"link\">Лечение</a>) или полный постельный режим во время ношения бинтов, получает +4 бонус к своему эффективному уровню или КЗ при определении количества очков жизни, которое оно восстанавливает каждый день. Бинты разрушаются после снятия или когда владелец восстанавливает все очки жизни и урон характеристик, в зависимости от того, что наступит раньше.</p>",
+  "name": "Бинты Быстрого Восстановления",
+  "weight": "1 фнт.",
+  "cl": "1",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Chest/Chest Slot Wondrous Items/Bandages of Rapid Recovery",
+  "price": "200 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "100 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание Волшебных Вещиц</a>, <a href=\"/spell/cureLightWounds\" class=\"link\">Исцеление Легких Ранений</a>, <a href=\"/spell/restorationLesser\" class=\"link\">Низшее Восстановление</a>, <a href=\"/spell/stabilize\" class=\"link\">Первая Помощь</a>",
+      "Cost": "100 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое воплощение (излечение)",
+  "type": "item",
+  "engName": "Bandages of rapid recovery",
+  "slot": "Торс"
 }

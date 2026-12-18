@@ -1,7 +1,21 @@
 {
-    "body": "<p id=\"liquid-ice\">This hard, ceramic canister filled with alchemical liquid ice can be used as ammunition in catapults and trebuchets. When it hits its target square, it deals 4d6 points of cold damage to each creature within 5 feet of the targeting space, and each creature must make a DC 20 Fortitude save or become entangled for 1 round. Every creature within the area between 5 and 30 feet of the target space must make a DC 20 Fortitude saving throw or take half damage. On a siege engine mishap, this ammunition explodes before it is launched, dealing its damage to all nearby creatures as if one of the spaces of the siege engine (crew leader's choice) were the target square.</p>", 
-    "url": "pfsrd://Ultimate Combat/Rules/Mastering Combat/Siege Engines/Siege Weapon Descriptions/Special Siege Engine Ammunition/Liquid Ice", 
-    "type": "item", 
-    "name": "Liquid Ice", 
-    "source": "Ultimate Combat"
+  "body": "<p>Также известный как «лед алхимика», эта запечатанная банка с прозрачной синей жидкостью сразу же начинает испаряться после открытия. В течение следующих <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов вы можете использовать его, чтобы заморозить жидкость или покрыть объект тонким слоем льда. Вы также можете бросать жидкий лед в качестве жидкостного оружия. Прямой удар наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов холодного урона; существа в пределах 5 футов от места попадания получают 1 очко холодного урона от всплеска. Создание этого предмета - проверка <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) со СЛ 25.</p>",
+  "url": "pfsrd://Ultimate Combat/Rules/Mastering Combat/Siege Engines/Siege Weapon Descriptions/Special Siege Engine Ammunition/Liquid Ice",
+  "type": "item",
+  "name": "Жидкий Лед",
+  "source": "Ultimate Combat",
+  "engName": "Liquid Ice",
+  "price": "40 зм",
+  "weight": "2 фнт.",
+  "misc": {
+    "Weapon": {
+      "Dmg (S)": "1d6",
+      "Dmg (M)": "1d6",
+      "Critical": "x2",
+      "Range": "10 фт.",
+      "Type": "Холод",
+      "Special": "Урон брызгами",
+      "Proficiency": "Алхимическое"
+    }
+  }
 }

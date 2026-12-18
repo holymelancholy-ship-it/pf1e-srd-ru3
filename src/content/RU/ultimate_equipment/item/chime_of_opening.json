@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">A <i>chime of opening</i> is a hollow mithral tube about 1 foot long. When struck, it sends forth magical vibrations that cause locks, lids, doors, valves, and portals to open. The device functions against normal bars, shackles, chains, bolts, and so on. A <i>chime of opening</i> also automatically dispels a <i>hold portal</i> spell or even an <i>arcane lock</i> cast by a spellcaster of lower than 15th level.</p><p class=\"stat-block\">The chime must be pointed at the item or gate to be loosed or opened (which must be visible and known to the user). The chime is then struck and a clear tone rings forth. The wielder can then make a caster level check against the lock or binding, using the chime's caster level in place of her own. The DC of this check is equal to the Disable Device DC to open the lock or binding. Each sounding only opens one form of locking, so if a chest is chained, padlocked, locked, and arcane locked, it takes four successful uses of a <i>chime of opening</i> to get it open. A <i>silence</i> spell negates the power of the device. A brand-new chime can be used a total of 10 times before it cracks and becomes useless.</p>", 
-    "name": "Chime of Opening", 
-    "weight": "1 lb.", 
-    "cl": "11th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Chime of Opening", 
-    "price": "3,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "1,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate transmutation", 
-    "type": "item"
+  "body": "<p><dfn>Отпирающий колокольчик</dfn> представляет собой звонкую полую мифральную трубочку длиной 1 фут. Если по ней ударить, то звон заставит открыться замки, крышки, вентили, двери и врата. Этот колокольчик действует на обычные запоры, наручники, цепи и цепочки, задвижки и т. д. Он автоматически рассеивает заклинания <a href=\"/spell/holdPortal\" class=\"link\">волшебный засов</a> и <a href=\"/spell/arcaneLock\" class=\"link\">мистический замок</a> (последний - если его УЗ ниже 15). Трубку надо специально направить на открываемый предмет, и звонящий должен его видеть и знать о нем. Звонящий в колокольчик может проходить проверки УЗ против замков и запоров, используя УЗ своего инструмента (равный 11). СЛ проверки равна СЛ проверки <a href=\"/skill/disableDevice\" class=\"link\">Механики</a> для открытия замка. Каждое применение колокольчика открывает только один запор, засов и т. п. Например, если на сундуке есть цепочка, навесной замок, врезной замок и <a href=\"/spell/arcaneLock\" class=\"link\">мистический замок</a>, требуется четыре успешных применения отпирающего колокольчика, чтобы его открыть. В зоне действия заклинания <a href=\"/spell/silence\" class=\"link\">тишина</a> колокольчик не работает. У нового колокольчика 10 зарядов; когда они кончаются, он трескается и становится бесполезен.</p>",
+  "name": "Отпирающий колокольчик",
+  "weight": "1 фнт.",
+  "cl": "11",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Chime of Opening",
+  "price": "3000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "1,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/knock\" class=\"link\">стук</a>",
+      "Cost": "1500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее превращение",
+  "type": "item",
+  "engName": "Chime of opening"
 }

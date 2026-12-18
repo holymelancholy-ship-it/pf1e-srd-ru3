@@ -1,38 +1,40 @@
 {
-    "slot": "none", 
-    "name": "Book of Infinite Spells", 
-    "weight": "3 lbs.", 
-    "cl": "18th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Artifacts/Minor Artifacts/Book of Infinite Spells", 
-    "type": "item", 
-    "source": "Core Rulebook", 
-    "aura": "strong (all schools)", 
-    "sections": [
+  "slot": "none",
+  "name": "Книга бесконечных заклинаний",
+  "weight": "3 фнт.",
+  "cl": "18",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Artifacts/Minor Artifacts/Book of Infinite Spells",
+  "type": "item",
+  "source": "Core Rulebook",
+  "aura": "сильная (все школы)",
+  "sections": [
+    {
+      "body": "<p><span class=\"stat-description-char\">This work bestows upon any character of any class the ability to use the spells within its pages. However, any character not already able to use spells gains one </span>negative level <span class=\"stat-description-char\">for as long as the book is in her possession or while she uses its power. A </span><i>book of infinite spells</i><span class=\"stat-description-char\"> contains 1d8+22 pages. The nature of each page is determined by a d% roll: 01&ndash;50, arcane spell; 51&ndash;100, divine spell. </span></p><p>Determine the exact spell randomly.</p><p>Once a page is turned, it can never be flipped back&mdash;paging through a <i>book of infinite spells</i> is a one-way trip. If the book is closed, it always opens again to the page it was on before the book was closed. When the last page is turned, the book vanishes.</p><p>Once per day the owner of the book can cast the spell to which the book is opened. If that spell happens to be one that is on the character's class spell list, she can cast it up to four times per day. The pages cannot be ripped out without destroying the book. Similarly, the spells cannot be cast as scroll spells, nor can they be copied into a spellbook&mdash;their magic is bound up permanently within the book itself.</p><p>The owner of the book need not have the book on her person in order to use its power. The book can be stored in a place of safety while the owner is adventuring and still allow its owner to cast spells by means of its power.</p><p>Each time a spell is cast, there is a chance that the energy connected with its use causes the page to magically turn despite all precautions. The chance of a page turning depends on the spell the page contains and what sort of spellcaster the owner is.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p><span class=\"stat-description-char\">This work bestows upon any character of any class the ability to use the spells within its pages. However, any character not already able to use spells gains one </span>negative level <span class=\"stat-description-char\">for as long as the book is in her possession or while she uses its power. A </span><i>book of infinite spells</i><span class=\"stat-description-char\"> contains 1d8+22 pages. The nature of each page is determined by a d% roll: 01&ndash;50, arcane spell; 51&ndash;100, divine spell. </span></p><p>Determine the exact spell randomly.</p><p>Once a page is turned, it can never be flipped back&mdash;paging through a <i>book of infinite spells</i> is a one-way trip. If the book is closed, it always opens again to the page it was on before the book was closed. When the last page is turned, the book vanishes.</p><p>Once per day the owner of the book can cast the spell to which the book is opened. If that spell happens to be one that is on the character's class spell list, she can cast it up to four times per day. The pages cannot be ripped out without destroying the book. Similarly, the spells cannot be cast as scroll spells, nor can they be copied into a spellbook&mdash;their magic is bound up permanently within the book itself.</p><p>The owner of the book need not have the book on her person in order to use its power. The book can be stored in a place of safety while the owner is adventuring and still allow its owner to cast spells by means of its power.</p><p>Each time a spell is cast, there is a chance that the energy connected with its use causes the page to magically turn despite all precautions. The chance of a page turning depends on the spell the page contains and what sort of spellcaster the owner is.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<table><thead><tr><th>Condition</th><th>Chance of Page Turning</th></tr></thead><tr class=\"odd\"><td>Caster employing a spell usable by own class and level</td><td>10%</td></tr><tr class=\"even\"><td>Caster employing a spell not usable by own class and level</td><td>20%</td></tr><tr class=\"odd\"><td>Nonspellcaster employing divine spell</td><td>25%</td></tr><tr class=\"even\"><td>Nonspellcaster employing arcane spell</td><td>30%</td></tr></table>", 
-                    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Artifacts/Minor Artifacts/Book of Infinite Spells/Description/Condition", 
-                    "type": "table", 
-                    "name": "Condition", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p>Treat each spell use as if a scroll were being employed, for purposes of determining casting time, spell failure, and so on. </p>", 
-                    "source": "Core Rulebook", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Description", 
-            "source": "Core Rulebook"
-        }, 
+          "body": "<table><thead><tr><th>Condition</th><th>Chance of Page Turning</th></tr></thead><tr class=\"odd\"><td>Caster employing a spell usable by own class and level</td><td>10%</td></tr><tr class=\"even\"><td>Caster employing a spell not usable by own class and level</td><td>20%</td></tr><tr class=\"odd\"><td>Nonspellcaster employing divine spell</td><td>25%</td></tr><tr class=\"even\"><td>Nonspellcaster employing arcane spell</td><td>30%</td></tr></table>",
+          "url": "pfsrd://Core Rulebook/Rules/Magic Items/Artifacts/Minor Artifacts/Book of Infinite Spells/Description/Condition",
+          "type": "table",
+          "name": "Condition",
+          "source": "Core Rulebook"
+        },
         {
-            "body": "<p>The <i>book of infinite spells</i> can be destroyed when the current page contains the <i>erase</i> spell, by casting the spell on the book itself.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Destruction"
+          "body": "<p>Treat each spell use as if a scroll were being employed, for purposes of determining casting time, spell failure, and so on. </p>",
+          "source": "Core Rulebook",
+          "type": "section"
         }
-    ]
+      ],
+      "name": "Description",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>The <i>book of infinite spells</i> can be destroyed when the current page contains the <i>erase</i> spell, by casting the spell on the book itself.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Destruction"
+    }
+  ],
+  "engName": "Book of infinite spells",
+  "body": "<p>Эта книга позволяет персонажу любого класса пользоваться написанными в ней заклинаниями. Если такой персонаж совсем не умеет колдовать, он получает отрицательный уровень на все время, пока владеет книгой или обращается к ее силам. Любая <dfn>книга бесконечных заклинаний</dfn> имеет <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>+22 страницы. Содержание каждой страницы определяется броском <a href=\"/dice?notation=d100&roll\" class=\"link\">d100</a>: 01-50 - мистическое заклинание, 51-100 - сакральное заклинание. Конкретное заклинание выбирается случайным образом.</p><p>Если перевернуть страницу этой книги, перелистнуть ее обратно уже не получится: <dfn>книгу бесконечных заклинаний</dfn> можно читать только от начала к концу один раз. Если закрыть книгу, она всегда открывается в дальнейшем на той самой странице, на которой ее в последний раз закрыли. Если перевернуть последнюю страницу, книга исчезнет.</p><p>Владелец книги может один раз в день использовать заклинание со страницы, на которой открыта книга. Если оно входит в список заклинаний, доступных его классу, то он может его использовать до четырех раз в день. Вырвать страницу из этой книги не получится, не уничтожив ее целиком. Владелец не может применять заклинания книги как свитки, а также копировать их в любые другие книги заклинаний: их сила прочно связана с силой самой книги. Книгу необязательно носить при себе, чтобы ею пользоваться: ее можно хранить в безопасном месте во время любых путешествий и приключений и все же применять ее заклинания.</p><p>Каждый раз, когда владелец использует заклинание из книги, есть вероятность, что страница сама перевернется, какие бы меры предосторожности ни были предприняты. Вероятность того, что страница перевернется, зависит от заклинания и от магических способностей того, кто ими пользуется.</p><p><div class=\"tableBlock \"></p><p><table class=\"commonTable fullPageTable\"></p><p><thead></p><p><tr></p><p><td>Условия</td></p><p><td>Вероятность</td></p><p></tr></p><p></thead></p><p><tbody></p><p><tr></p><p><td>Владелец использует заклинание, доступное ему по классу и уровню</td></p><p><td>10%</td></p><p></tr></p><p><tr></p><p><td>Владелец умеет колдовать, но использует заклинание, недоступное ему по классу или уровню</td></p><p><td>20%</td></p><p></tr></p><p><tr></p><p><td>Владелец не умеет колдовать, использует сакральное заклинание</td></p><p><td>25%</td></p><p></tr></p><p><tr></p><p><td>Владелец не умеет колдовать, использует мистическое заклинание</td></p><p><td>30%</td></p><p></tr></p><p></tbody></p><p></table></p><p></div></p><p>При определении времени сотворения заклинания, вероятности провала и тому подобных параметров каждое такое использование книги считается аналогом применения <a href=\"/magicItems/scrolls\" class=\"link\">магического свитка</a>.</p><h3>Уничтожение</h3><p><dfn>Книгу бесконечных заклинаний</dfn> можно уничтожить, только если на ее текущей странице находится заклинание <a href=\"/spell/erase\" class=\"link\">стирание</a>. Это заклинание надо применить к самой книге, и она потеряет свои чары.</p>"
 }

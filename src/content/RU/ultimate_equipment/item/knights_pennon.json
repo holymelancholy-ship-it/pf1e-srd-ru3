@@ -1,64 +1,69 @@
 {
-    "body": "<p class=\"stat-block\">This narrow cloth flag is made to attach to the end a knight's lance, though it can be flown from a spear, polearm, or even a staff. It has no effect if not mounted appropriately. A <i>knight's pennon</i> grants different benefits depending on its color and design.</p>", 
-    "name": "Knight's Pennon", 
-    "weight": "1 lb.", 
-    "cl": "6th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Knights Pennon", 
-    "type": "item", 
-    "price": "varies", 
-    "misc": {
-        "Construction Requirements": {
-            "Battle": "2,250 gp", 
-            "Honor": "1,100 gp", 
-            "Parley": "2,250 gp"
-        }, 
-        "Knight's Pennon": {
-            "Battle": "4,500 gp", 
-            "Honor": "2,200 gp", 
-            "Parley": "4,500 gp"
+  "body": "<p>Этот узкий тканевый флажок сделан для того, чтобы прикрепляться к концу рыцарского копья, хотя он может быть установлен на простое копье, древко или даже посох. Он не имеет никакого эффекта, если не установлен вертикально и не несется правильно.</p><p>Рыцарский Стяг белого цвета, дает носителю бонус +4 к проверке <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> на 1 час, пока носитель не предпринимает никаких враждебных действий.</p>",
+  "name": "Рыцарский Стяг (переговоры)",
+  "weight": "1 фнт.",
+  "cl": "6",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Knights Pennon",
+  "type": "item",
+  "price": "4500 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Battle": "2,250 gp",
+      "Honor": "1,100 gp",
+      "Parley": "2,250 gp"
+    },
+    "Knight's Pennon": {
+      "Battle": "4,500 gp",
+      "Honor": "2,200 gp",
+      "Parley": "4,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание Волшебных Вещиц</a>, <a href=\"/spell/eagleSplendor\" class=\"link\">Орлиное Великолепие</a>",
+      "Cost": "2250 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее преграждение или превращение",
+  "sections": [
+    {
+      "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Knights Pennon/Battle",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p class=\"stat-block\">The red <i>knight's pennon of battle</i> allows its bearer to benefit from <i>heroism</i> once per day.</p>",
+          "source": "Ultimate Equipment",
+          "type": "section"
         }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate abjuration or transmutation", 
-    "sections": [
+      ],
+      "name": "Battle",
+      "source": "Ultimate Equipment"
+    },
+    {
+      "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Knights Pennon/Honor",
+      "type": "section",
+      "sections": [
         {
-            "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Knights Pennon/Battle", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p class=\"stat-block\">The red <i>knight's pennon of battle</i> allows its bearer to benefit from <i>heroism</i> once per day.</p>", 
-                    "source": "Ultimate Equipment", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Battle", 
-            "source": "Ultimate Equipment"
-        }, 
-        {
-            "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Knights Pennon/Honor", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p class=\"stat-block\">The gold <i>knight's pennon of honor</i> bestows <i>protection from evil</i> upon the bearer once per day.</p>", 
-                    "source": "Ultimate Equipment", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Honor", 
-            "source": "Ultimate Equipment"
-        }, 
-        {
-            "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Knights Pennon/Parley", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p class=\"stat-block\">The white <i>knight's pennon of parley</i>, when displayed approaching a negotiation, grants the bearer a +4 enhancement bonus on Bluff, Diplomacy, Intimidate, and Sense Motive checks for 1 hour, so long as the bearer does not initiate any hostile action.</p>", 
-                    "source": "Ultimate Equipment", 
-                    "type": "section"
-                }
-            ], 
-            "name": "Parley", 
-            "source": "Ultimate Equipment"
+          "body": "<p class=\"stat-block\">The gold <i>knight's pennon of honor</i> bestows <i>protection from evil</i> upon the bearer once per day.</p>",
+          "source": "Ultimate Equipment",
+          "type": "section"
         }
-    ]
+      ],
+      "name": "Honor",
+      "source": "Ultimate Equipment"
+    },
+    {
+      "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Knights Pennon/Parley",
+      "type": "section",
+      "sections": [
+        {
+          "body": "<p class=\"stat-block\">The white <i>knight's pennon of parley</i>, when displayed approaching a negotiation, grants the bearer a +4 enhancement bonus on Bluff, Diplomacy, Intimidate, and Sense Motive checks for 1 hour, so long as the bearer does not initiate any hostile action.</p>",
+          "source": "Ultimate Equipment",
+          "type": "section"
+        }
+      ],
+      "name": "Parley",
+      "source": "Ultimate Equipment"
+    }
+  ],
+  "engName": "Knight's pennon (parley)"
 }

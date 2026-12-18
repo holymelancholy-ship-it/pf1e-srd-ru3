@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This simple silk vest looks nondescript, but is actually studded with numerous secret pockets sewn into its lining. Hidden inside these are magic lockpicks that provide a +4 competence bonus on Disable Device checks. The vest also grants its wearer a +6 competence bonus on Escape Artist checks.</p>", 
-    "name": "Vest of Escape", 
-    "weight": "&mdash", 
-    "cl": "4th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Chest/Chest Slot Wondrous Items/Vest of Escape", 
-    "price": "5,200 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "2,600 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint conjuration and transmutation", 
-    "type": "item"
+  "body": "<p>В потайных карманах этой шелковой жилетки всегда есть набор волшебных отмычек, дающий +4 (мастерство) к проверкам <a href=\"/skill/disableDevice\" class=\"link\">Механики</a>. Носящий эту жилетку получает +6 (мастерство) к проверкам <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливости</a>.</p>",
+  "name": "Жилетка ушлости",
+  "weight": "&mdash",
+  "cl": "4",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Chest/Chest Slot Wondrous Items/Vest of Escape",
+  "price": "5200 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "2,600 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/knock\" class=\"link\">стук</a>, <a href=\"/spell/grease\" class=\"link\">масло</a>",
+      "Cost": "2600 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое воплощение и превращение",
+  "type": "item",
+  "engName": "Vest of escape",
+  "slot": "Торс"
 }

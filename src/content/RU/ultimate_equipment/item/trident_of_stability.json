@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">The base of this sturdy but tarnished <i>+1 trident</i> has a wide metal bar at the bottom, perfectly situated to serve as a solid footrest or other sort of step. The bar acts as an <i>immovable rod</i>, except instead of an activation button, the immobility power triggers whenever the wielder places one or both feet on the bar, and ends whenever the wielder is no longer touching the bar with at least one foot. If the wielder remains in place and steps on the bar, he gains a +10 bonus to his CMD when trying to resist efforts to move him. The wielder is always considered braced against oncoming charge attacks. If the wielder is falling, he may step on the bar as an immediate action to halt his fall, though the sudden jolt means he takes falling damage for the current distance fallen.</p>", 
-    "name": "Trident of Stability", 
-    "weight": "4 lbs.", 
-    "cl": "3rd", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Trident of Stability", 
-    "price": "9,815 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "5,065 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint transmutation", 
-    "type": "item"
+  "body": "<p>Основание этого прочного, но потускневшего +1 трезубца имеет широкую металлическую планку внизу, идеально расположенную, чтобы служить твердой подставкой для ног или ручкой. Стержень действует как <a href=\"/magicItem/immovable\" class=\"link\">Недвижный скипетр</a>, за исключением того, что вместо кнопки активации сила неподвижности срабатывает всякий раз, когда владелец кладет одну или обе ноги на планку, и заканчивается, когда владелец больше не касается штанги хотя бы одной ногой. Если владелец остается на месте и наступает на перекладину, он получает +10 бонус к своему ЗБМ, пытаясь сопротивляться попыткам переместить его. Владелец всегда считается защищенным от встречных атак. Если владелец падает, он может наступить на планку как прерывающее действие, чтобы остановить падение, хотя внезапный толчок означает, что он получает урон от падения за текущее расстояние, на которое упал.</p>",
+  "name": "Трезубец Недвижности",
+  "weight": "4 фнт.",
+  "cl": "3",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Trident of Stability",
+  "price": "9815 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "5,065 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/levitate\" class=\"link\">Левитация</a>",
+      "Cost": "5065 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "Слабое превращение",
+  "type": "item",
+  "engName": "Trident of stability"
 }

@@ -1,24 +1,29 @@
 {
-    "body": "<p class=\"stat-block\">The wielder can cast up to three spells per day with a one-step increase in their range category (such as from close to medium, or medium to long) as though using the Reach Spell feat.</p>", 
-    "name": "Reach Metamagic Rod", 
-    "weight": "5 lbs.", 
-    "cl": "17th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Rings/Rods and Staves/Rods/Metamagic Rods/Reach Metamagic Rod", 
-    "price": "Varies", 
-    "misc": {
-        "Construction Requirements": {
-            "Reach metamagic rod": "5,500 gp", 
-            "Lesser reach metamagic rod": "1,500 gp", 
-            "Cost": "varies", 
-            "Greater reach metamagic rod": "12,250 gp"
-        }, 
-        "Reach Metamagic Rod": {
-            "Reach metamagic rod": "11,000 gp", 
-            "Lesser reach metamagic rod": "3,000 gp", 
-            "Greater reach metamagic rod": "24,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong (no school)", 
-    "type": "item"
+  "body": "<p>Владелец может разыгрывать до трех заклинаний в день до 6 круга включительно с одноступенчатым увеличением их категории дальности (например, от ближней к средней или средней до длинной), как если бы он использовал черту <a href=\"/feat/reachSpell\" class=\"link\">Дальнее Заклинание</a>.</p>",
+  "name": "Метаскипетр Дальних Заклинаний, средний",
+  "weight": "5 фнт.",
+  "cl": "17",
+  "url": "pfsrd://Ultimate Equipment/Rules/Rings/Rods and Staves/Rods/Metamagic Rods/Reach Metamagic Rod",
+  "price": "11000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Reach metamagic rod": "5,500 gp",
+      "Lesser reach metamagic rod": "1,500 gp",
+      "Cost": "varies",
+      "Greater reach metamagic rod": "12,250 gp"
+    },
+    "Reach Metamagic Rod": {
+      "Reach metamagic rod": "11,000 gp",
+      "Lesser reach metamagic rod": "3,000 gp",
+      "Greater reach metamagic rod": "24,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftRod\" class=\"link\">Создание Скипетров</a>, <a href=\"/feat/reachSpell\" class=\"link\">Дальнее Заклинание</a>",
+      "Cost": "5500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильная (без школы)",
+  "type": "item",
+  "engName": "Metamagic Rod, Reach"
 }

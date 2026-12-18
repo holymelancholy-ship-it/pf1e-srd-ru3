@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">A creature coated with this glittering golden dust can interact with any one item or object as if she had successfully used the Use Magic Device skill to emulate a class feature or race (if the exact result of the check matters, treat the character's result as a 25). If the user of the dust does not mentally select the intended item or object while coating herself with the dust, the magic of the dust applies to the first eligible object she encounters. She can apply the result of this automatic check when dealing with the item or object for 1 hour after exposure to the dust.</p>", 
-    "name": "Dust of Emulation", 
-    "weight": "&mdash", 
-    "cl": "1st", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Dust of Emulation", 
-    "price": "800 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "400 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint illusion", 
-    "type": "item"
+  "body": "<p>Существо, покрытое этой сверкающей золотой пылью, может взаимодействовать с любым одним предметом или объектом, как если бы оно успешно использовало умение <a href=\"/skill/useMagicDevice\" class=\"link\">Использование Магических Устройств</a>, чтобы подражать классовой функции или расе (если точный результат проверки имеет значение, рассматривайте результат персонажа как 25). Если пользователь пыли мысленно не выбирает намеченный предмет или объект, покрывая себя пылью, магия пыли применяется к первому подходящему объекту, с которым он сталкивается. Он может применить результат этой автоматической проверки при работе с предметом или объектом в течение 1 часа после воздействия пыли.</p>",
+  "name": "Пыль Эмуляции",
+  "weight": "&mdash",
+  "cl": "1",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Dust of Emulation",
+  "price": "800 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "400 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание Волшебных Вещиц</a>, <a href=\"/spell/disguiseSelf\" class=\"link\">Изменение Облика</a>",
+      "Cost": "400 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабая иллюзия",
+  "type": "item",
+  "engName": "Dust of emulation"
 }

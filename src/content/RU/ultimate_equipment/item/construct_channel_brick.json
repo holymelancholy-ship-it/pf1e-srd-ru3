@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This solid red brick changes its shape to match its bearer's holy symbol. If the bearer has the channel energy class feature, she can focus her power on the brick, allowing her to repair damaged constructs and objects as if they were living creatures. The item works whether the bearer channels positive or negative energy. If the bearer has the Artifice domain, she adds +2d6 points of damage to her artificer's touch domain power when repairing constructs and objects.</p>", 
-    "name": "Construct Channel Brick", 
-    "weight": "1 lb.", 
-    "cl": "7th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Construct Channel Brick", 
-    "price": "10,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "5,000 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate transmutation", 
-    "type": "item"
+  "body": "<p>Этот твердый красный кирпич меняет свою форму, чтобы соответствовать святому символу своего носителя. Если у предъявителя есть особенность класса Божественная сила (проведение энергии), он может сосредоточить свою силу на кирпиче, позволяя ему восстанавливать поврежденные конструкции и объекты, как будто они были живыми существами. Предмет работает независимо от того, передает ли носитель положительную или отрицательную энергию. Если у носителя есть <a href=\"/god/domain/artifice\" class=\"link\">Сфера Созидания</a>, он добавляет +<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> к своему проведению энергии, восстанавливая конструкции и объекты.</p>",
+  "name": "Кирпич Восстановления",
+  "weight": "1 фнт.",
+  "cl": "7",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Construct Channel Brick",
+  "price": "10000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "5,000 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание Волшебных Вещиц</a>, <a href=\"/spell/makeWhole\" class=\"link\">Ремонт</a>",
+      "Cost": "5000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее превращение",
+  "type": "item",
+  "engName": "Construct channel brick"
 }

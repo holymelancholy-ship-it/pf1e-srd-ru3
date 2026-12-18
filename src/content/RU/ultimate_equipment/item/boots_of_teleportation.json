@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">When scrutinized closely, parts of these light gray boots appear to fade in and out of existence. Any character wearing this footwear may teleport three times per day, exactly as if she had cast the <i>teleport</i> spell.</p>", 
-    "name": "Boots of Teleportation", 
-    "weight": "3 lbs.", 
-    "cl": "9th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Feet/Feet Slot Wondrous Items/Boots of Teleportation", 
-    "price": "49,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "24,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate conjuration", 
-    "type": "item"
+  "body": "<p>Любой персонаж, носящий эту обувь, может применять <a href=\"/spell/teleport\" class=\"link\">телепортацию</a> (аналогично заклинанию) три раза в день.</p>",
+  "name": "Сапоги телепортации",
+  "weight": "3 фнт.",
+  "cl": "9",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Feet/Feet Slot Wondrous Items/Boots of Teleportation",
+  "price": "49000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "24,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/teleport\" class=\"link\">телепортация</a>",
+      "Cost": "24500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее воплощение",
+  "type": "item",
+  "engName": "Boots of teleportation",
+  "slot": "Ноги"
 }

@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This well-made leather vest bears numerous shiny metal buttons, which stud a number of bulging  pockets. Once per day, as a standard action, the wearer can speak the vest's command word and order it to bring forth all the standard tools required to make checks for any one Craft skill. These tools appear in the countless pockets of the vest or, if too heavy, on the floor, on a nearby shelf, on a workbench, or in a toolbox or cupboard that appears nearby. Once summoned, they remain for 24 hours or until another creature touches them, whichever comes first.</p>", 
-    "name": "All Tools Vest", 
-    "weight": "5 lbs.", 
-    "cl": "1st", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Chest/Chest Slot Wondrous Items/All Tools Vest", 
-    "price": "1,800 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "900 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint conjuration", 
-    "type": "item"
+  "body": "<p>На многих карманах этого кожаного, легкого жилета изображены веселые рабочие, занятые повседневной работой. Один раз в день в качестве основного действия владелец может произнести свое слово-приказ и приказать жилету предъявить все стандартные инструменты, необходимые для проверки любого <a href=\"/skill/craft\" class=\"link\">Ремесла</a>. Эти инструменты появляются в бесчисленных карманах жилета или, если они слишком тяжелые, на полу, на ближайшей полке, на рабочем месте или в наборе инструментов или шкафу, который находится поблизости. После вызова они остаются в течение 24 часов или до тех пор, пока другое существо не коснется их, в зависимости от того, что наступит раньше.</p>",
+  "name": "Все Инструментный Жилет",
+  "weight": "5 фнт.",
+  "cl": "1",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Chest/Chest Slot Wondrous Items/All Tools Vest",
+  "price": "1800 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "900 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание Волшебных Вещиц</a>, <a href=\"/spell/summonInstrument\" class=\"link\">Призыв Инструмента</a>",
+      "Cost": "900 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое воплощение",
+  "type": "item",
+  "engName": "All tools vest",
+  "slot": "Торс"
 }

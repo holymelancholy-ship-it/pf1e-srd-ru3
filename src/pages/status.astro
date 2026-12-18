@@ -61,6 +61,12 @@ function getLatinWords(raw: string): string[] {
 function inspectJson(node: unknown): { hasCyrillic: boolean; latinFields: string[] } {
   let hasCyrillic = false;
   const latinFields = new Set<string>();
+  const rootObj =
+    node && typeof node === 'object' && !Array.isArray(node)
+      ? (node as Record<string, any>)
+      : null;
+  const hasTranslatedRootBody =
+    typeof rootObj?.body === 'string' && CYRILLIC_RE.test(rootObj.body);
 
   const walk = (cur: unknown, fieldPath: string) => {
     if (typeof cur === 'string') {
@@ -79,6 +85,14 @@ function inspectJson(node: unknown): { hasCyrillic: boolean; latinFields: string
     if (cur && typeof cur === 'object') {
       for (const [k, v] of Object.entries(cur as Record<string, unknown>)) {
         if (SKIP_KEYS.has(k)) continue;
+        if (
+          fieldPath === '' &&
+          k === 'sections' &&
+          hasTranslatedRootBody &&
+          rootObj?.type === 'item'
+        ) {
+          continue;
+        }
         walk(v, fieldPath ? `${fieldPath}.${k}` : k);
       }
     }
@@ -111,7 +125,6 @@ async function collectJsonFiles(rootDir: string): Promise<string[]> {
   await walk(rootDir);
   return out;
 }
-
 type GroupRow = {
   book: string;
   category: string;
@@ -129,19 +142,29 @@ type BookRow = {
   none: number;
 };
 
-type PartialTuple = [string, string, string, string, string];
+type IssueTuple = [string, string, string, string, string, 'partial' | 'none'];
 
 type StatusSnapshot = {
   rows: GroupRow[];
   bookRows: BookRow[];
   categoryList: string[];
-  partialTuples: PartialTuple[];
+  issueTuples: IssueTuple[];
   totals: { total: number; full: number; partial: number; none: number };
 };
 
 const globalCache = globalThis as typeof globalThis & {
   __pf1eStatusCache?: { ts: number; data: StatusSnapshot };
 };
+
+async function readFallbackTitle(absPath: string, fallback: string): Promise<string> {
+  try {
+    const raw = await fs.readFile(toSafeFsPath(absPath), 'utf-8');
+    const parsed = JSON.parse(raw) as Record<string, any>;
+    return String(parsed?.name || fallback);
+  } catch {
+    return fallback;
+  }
+}
 
 async function buildStatusSnapshot(): Promise<StatusSnapshot> {
   const now = Date.now();
@@ -160,7 +183,7 @@ async function buildStatusSnapshot(): Promise<StatusSnapshot> {
   const groups = new Map<string, GroupRow>();
   const booksMap = new Map<string, BookRow>();
   const categoriesSet = new Set<string>();
-  const partialTuples: PartialTuple[] = [];
+  const issueTuples: IssueTuple[] = [];
 
   for (let i = 0; i < allFiles.length; i += READ_BATCH) {
     const batch = allFiles.slice(i, i + READ_BATCH);
@@ -168,15 +191,32 @@ async function buildStatusSnapshot(): Promise<StatusSnapshot> {
       batch.map(async (rel) => {
         const parts = rel.split('/');
         if (parts.length < 3) return null;
+        const baseName = path.basename(rel, '.json');
         if (!ruSet.has(rel)) {
-          return { rel, book: parts[0], category: parts[1], state: 'none' as const };
+          const engTitle = await readFallbackTitle(path.resolve(ENG_ROOT, rel), baseName);
+          return {
+            rel,
+            book: parts[0],
+            category: parts[1],
+            state: 'none' as const,
+            title: engTitle,
+            fields: 'нет файла в RU',
+          };
         }
         try {
           const raw = await fs.readFile(toSafeFsPath(path.resolve(RU_ROOT, rel)), 'utf-8');
           const parsed = JSON.parse(raw) as Record<string, any>;
+          const title = String(parsed?.name || baseName);
           const { hasCyrillic, latinFields } = inspectJson(parsed);
           if (!hasCyrillic) {
-            return { rel, book: parts[0], category: parts[1], state: 'none' as const };
+            return {
+              rel,
+              book: parts[0],
+              category: parts[1],
+              state: 'none' as const,
+              title,
+              fields: 'без кириллицы',
+            };
           }
           if (latinFields.length > 0) {
             return {
@@ -184,13 +224,20 @@ async function buildStatusSnapshot(): Promise<StatusSnapshot> {
               book: parts[0],
               category: parts[1],
               state: 'partial' as const,
-              title: String(parsed?.name || path.basename(rel, '.json')),
+              title,
               fields: latinFields.join(', '),
             };
           }
           return { rel, book: parts[0], category: parts[1], state: 'full' as const };
         } catch {
-          return { rel, book: parts[0], category: parts[1], state: 'none' as const };
+          return {
+            rel,
+            book: parts[0],
+            category: parts[1],
+            state: 'none' as const,
+            title: baseName,
+            fields: 'ошибка чтения JSON',
+          };
         }
       })
     );
@@ -224,8 +271,15 @@ async function buildStatusSnapshot(): Promise<StatusSnapshot> {
       bRow.total += 1;
       row[item.state] += 1;
       bRow[item.state] += 1;
-      if (item.state === 'partial') {
-        partialTuples.push([item.rel, item.book, item.category, item.title, item.fields]);
+      if (item.state === 'partial' || item.state === 'none') {
+        issueTuples.push([
+          item.rel,
+          item.book,
+          item.category,
+          item.title,
+          item.fields,
+          item.state,
+        ]);
       }
     }
   }
@@ -247,7 +301,7 @@ async function buildStatusSnapshot(): Promise<StatusSnapshot> {
     { total: 0, full: 0, partial: 0, none: 0 }
   );
 
-  const data: StatusSnapshot = { rows, bookRows, categoryList, partialTuples, totals };
+  const data: StatusSnapshot = { rows, bookRows, categoryList, issueTuples, totals };
   globalCache.__pf1eStatusCache = { ts: now, data };
   return data;
 }
@@ -257,10 +311,10 @@ if (forceRefresh) {
   delete globalCache.__pf1eStatusCache;
 }
 
-const { rows, bookRows, categoryList, partialTuples, totals } = await buildStatusSnapshot();
+const { rows, bookRows, categoryList, issueTuples, totals } = await buildStatusSnapshot();
 const pct = (n: number, d: number) => (d > 0 ? ((n / d) * 100).toFixed(1) : '0.0');
 const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
-const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c');
+const issuePayloadJson = JSON.stringify(issueTuples).replace(/</g, '\\u003c');
 ---
 <Layout title="Статус перевода">
   <div class="card">
@@ -371,20 +425,26 @@ const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c'
     </table>
 
     <details class="st-details" id="partial-details">
-      <summary id="partial-summary">Частично переведённые файлы ({partialTuples.length})</summary>
+      <summary id="partial-summary">Частично и не переведённые файлы ({issueTuples.length})</summary>
       <div class="st-filter-row">
         <input
           type="search"
           id="partial-search"
           placeholder="Фильтр по разделу, имени или полю..."
         />
+        <select id="state-filter" aria-label="Статус перевода">
+          <option value="">Все (частичные + не переведённые)</option>
+          <option value="partial">Только частично</option>
+          <option value="none">Только не переведённые</option>
+        </select>
       </div>
       <table id="partial-table">
         <thead>
           <tr>
             <th>Файл</th>
+            <th>Статус</th>
             <th>Название</th>
-            <th>Поля с латиницей</th>
+            <th>Поля / причина</th>
             <th>Правка</th>
           </tr>
         </thead>
@@ -395,8 +455,13 @@ const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c'
       </div>
     </details>
   </div>
-
-  <script type="application/json" id="partial-data" data-base={basePrefix} set:html={partialPayloadJson} />
+  <script
+    type="application/json"
+    id="partial-data"
+    data-base={basePrefix}
+    data-labels={JSON.stringify(CAT_LABELS)}
+    set:html={issuePayloadJson}
+  />
   <style>
     .st-summary {
       display: grid;
@@ -514,14 +579,24 @@ const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c'
       color: var(--accent);
       padding: 0.4rem 0;
     }
-    .st-filter-row { margin: 0.65rem 0; }
-    .st-filter-row input {
-      width: 100%;
-      max-width: 420px;
+    .st-filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin: 0.65rem 0;
+    }
+    .st-filter-row input,
+    .st-filter-row select {
       padding: 0.45rem 0.7rem;
       border: 1px solid var(--border);
       border-radius: 4px;
+      background: #fff;
+      color: var(--text);
       font-size: 0.9rem;
+    }
+    .st-filter-row input {
+      width: 100%;
+      max-width: 420px;
     }
     .st-more-row { margin-top: 0.75rem; }
     .mono { font-family: monospace; font-size: 0.82rem; overflow-wrap: anywhere; }
@@ -533,11 +608,11 @@ const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c'
     }
     .ed-go:hover { text-decoration: underline; }
   </style>
-
   <script is:inline>
     const PAGE_SIZE = 100;
     const bookSelect = document.getElementById('book-filter');
     const categorySelect = document.getElementById('category-filter');
+    const stateSelect = document.getElementById('state-filter');
     const resetBtn = document.getElementById('book-reset');
     const bookCards = document.querySelectorAll('#book-grid .book-card');
     const sectionRows = document.querySelectorAll('#sections-table tbody tr');
@@ -549,15 +624,22 @@ const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c'
     const payloadEl = document.getElementById('partial-data');
 
     const basePrefix = payloadEl ? payloadEl.getAttribute('data-base') || '' : '';
+    const catLabels = payloadEl
+      ? JSON.parse(payloadEl.getAttribute('data-labels') || '{}')
+      : {};
     const rawItems = payloadEl ? JSON.parse(payloadEl.textContent || '[]') : [];
-    const items = rawItems.map(([rel, book, category, title, fields]) => ({
-      rel,
-      book,
-      category,
-      title,
-      fields,
-      hay: `${rel} ${title} ${fields}`.toLowerCase(),
-    }));
+    const items = rawItems.map(([rel, book, category, title, fields, state]) => {
+      const catLabel = catLabels[category] || category;
+      return {
+        rel,
+        book,
+        category,
+        title,
+        fields,
+        state,
+        hay: `${rel} ${catLabel} ${title} ${fields}`.toLowerCase(),
+      };
+    });
 
     let filteredPartial = items;
     let renderedCount = 0;
@@ -568,6 +650,10 @@ const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c'
       const tdFile = document.createElement('td');
       tdFile.className = 'mono';
       tdFile.textContent = item.rel;
+
+      const tdState = document.createElement('td');
+      tdState.className = item.state === 'partial' ? 'c-partial' : 'c-none';
+      tdState.textContent = item.state === 'partial' ? 'Частично' : 'Не переведено';
 
       const tdTitle = document.createElement('td');
       tdTitle.textContent = item.title;
@@ -583,7 +669,7 @@ const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c'
       link.textContent = 'Редактировать JSON';
       tdAct.appendChild(link);
 
-      tr.append(tdFile, tdTitle, tdFields, tdAct);
+      tr.append(tdFile, tdState, tdTitle, tdFields, tdAct);
       return tr;
     }
 
@@ -617,6 +703,7 @@ const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c'
     function applyFilters() {
       const selectedBook = bookSelect ? bookSelect.value : '';
       const selectedCategory = categorySelect ? categorySelect.value : '';
+      const selectedState = stateSelect ? stateSelect.value : '';
       const q = filterInput ? filterInput.value.trim().toLowerCase() : '';
 
       if (resetBtn) resetBtn.hidden = !selectedBook && !selectedCategory;
@@ -639,11 +726,12 @@ const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c'
         (item) =>
           (!selectedBook || item.book === selectedBook) &&
           (!selectedCategory || item.category === selectedCategory) &&
+          (!selectedState || item.state === selectedState) &&
           (!q || item.hay.includes(q))
       );
 
       if (partialSummary) {
-        partialSummary.textContent = `Частично переведённые файлы (${filteredPartial.length})`;
+        partialSummary.textContent = `Частично и не переведённые файлы (${filteredPartial.length})`;
       }
 
       renderedCount = 0;
@@ -667,6 +755,7 @@ const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c'
 
     if (bookSelect) bookSelect.addEventListener('change', applyFilters);
     if (categorySelect) categorySelect.addEventListener('change', applyFilters);
+    if (stateSelect) stateSelect.addEventListener('change', applyFilters);
     if (partialDetails) {
       partialDetails.addEventListener('toggle', () => {
         if (partialDetails.open && renderedCount === 0) appendNextChunk();
@@ -683,6 +772,7 @@ const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c'
       resetBtn.addEventListener('click', () => {
         if (bookSelect) bookSelect.value = '';
         if (categorySelect) categorySelect.value = '';
+        if (stateSelect) stateSelect.value = '';
         applyFilters();
       });
     }

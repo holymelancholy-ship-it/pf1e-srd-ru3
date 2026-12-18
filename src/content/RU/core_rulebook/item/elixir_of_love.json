@@ -1,25 +1,27 @@
 {
-    "slot": "none", 
-    "name": "Elixir of Love", 
-    "weight": "&mdash", 
-    "cl": "4th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Elixir of Love", 
-    "type": "item", 
-    "price": "150 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "75 gp", 
-            "Requirements": "Craft Wondrous Item, charm person"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "faint enchantment", 
-    "sections": [
-        {
-            "body": "<p>This sweet-tasting liquid causes the character drinking it to become enraptured with the first creature she sees after consuming the draft (as <i>charm person</i>&mdash;the drinker must be a humanoid of Medium or smaller size, Will DC 14 negates). The charm effect wears off in 1d3 hours. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "none",
+  "name": "Любовный эликсир",
+  "weight": "&mdash",
+  "cl": "4",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Elixir of Love",
+  "type": "item",
+  "price": "150 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "75 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/charmPerson\" class=\"link\">приворот (гуманоид)</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "слабое очарование",
+  "sections": [
+    {
+      "body": "<p>This sweet-tasting liquid causes the character drinking it to become enraptured with the first creature she sees after consuming the draft (as <i>charm person</i>&mdash;the drinker must be a humanoid of Medium or smaller size, Will DC 14 negates). The charm effect wears off in 1d3 hours. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Elixir of love",
+  "body": "<p>Этот сладкий напиток заставляет выпившего влюбиться в первого, кого он после этого увидит. Эффект работает как <a href=\"/spell/charmPerson\" class=\"link\">приворот (гуманоид)</a>, и выпивший должен быть гуманоидом среднего размера или меньше; испытание Воли со СЛ 14 отменяет эффект.</p><p>Эффект сохраняется <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> часа.</p>"
 }

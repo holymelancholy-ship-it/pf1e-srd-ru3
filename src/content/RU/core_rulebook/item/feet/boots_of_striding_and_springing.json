@@ -1,26 +1,28 @@
 {
-    "slot": "feet", 
-    "name": "Boots of Striding and Springing", 
-    "weight": "1 lb.", 
-    "cl": "3rd", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Boots of Striding and Springing", 
-    "type": "item", 
-    "price": "5,500 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "2,750 gp", 
-            "Requirements": "Craft Wondrous Item, longstrider, creator must have 5 ranks in the Acrobatics skill"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "faint transmutation", 
-    "subtype": "feet", 
-    "sections": [
-        {
-            "body": "<p>These boots increase the wearer's base land speed by 10 feet. In addition to this striding ability (considered an enhancement bonus), these boots allow the wearer to make great leaps. She can jump with a +5 competence bonus on Acrobatics checks. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "Ноги",
+  "name": "Сапоги-скороходы",
+  "weight": "1 фнт.",
+  "cl": "3",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Boots of Striding and Springing",
+  "type": "item",
+  "price": "5500 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "2750 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/longstrider\" class=\"link\">скороход</a>, у создателя должно быть хотя бы 5 пунктов в навыке <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "слабое превращение",
+  "subtype": "feet",
+  "sections": [
+    {
+      "body": "<p>These boots increase the wearer's base land speed by 10 feet. In addition to this striding ability (considered an enhancement bonus), these boots allow the wearer to make great leaps. She can jump with a +5 competence bonus on Acrobatics checks. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Boots of striding and springing",
+  "body": "<p>Базовая наземная скорость носящего эти сапоги увеличивается на 10 футов. Это считается бонусом усиления к скорости. Кроме того, эти сапоги позволяют далеко прыгать, давая носящему бонус +5 (мастерство) к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a> при прыжках.</p>"
 }

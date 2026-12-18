@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">These two crystal lenses fit over the user's eyes. The wearer is able to use <i>charm person</i> (one target per round) merely by meeting a target's gaze. Those targets failing a DC 16 Will save are charmed as per the spell. Both lenses must be worn for the magic item to take effect.</p>", 
-    "name": "Eyes of Charming", 
-    "weight": "&mdash", 
-    "cl": "7th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Eyes/Eyes Slot Wondrous Items/Eyes of Charming", 
-    "price": "56,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "28,000 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate enchantment", 
-    "type": "item"
+  "body": "<p>Эти парные монокли с хрустальными линзами надеваются на глаза; носящий их может применять <a href=\"/spell/charmPerson\" class=\"link\">приворот (гуманоид)</a>, просто встретившись со своей целью взглядом, но только один раз в раунд (испытание Воли со СЛ 16 отменяет). Монокли работают, только если их носить вместе.</p>",
+  "name": "Глаза обольстителя",
+  "weight": "&mdash",
+  "cl": "7",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Eyes/Eyes Slot Wondrous Items/Eyes of Charming",
+  "price": "56000 зм за пару",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "28,000 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/feat/heightenSpell\" class=\"link\">Повышенное заклинание</a>, <a href=\"/spell/charmPerson\" class=\"link\">приворот (гуманоид)</a>",
+      "Cost": "28000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее очарование",
+  "type": "item",
+  "engName": "Eyes of charming",
+  "slot": "Глаза"
 }

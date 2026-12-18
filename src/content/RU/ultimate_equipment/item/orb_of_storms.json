@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This glass sphere is 8 inches in diameter. The possessor can call forth all manner of weather, even supernaturally destructive storms. Once per day, she can call upon the orb to use a <i>control weather</i> spell. Once per month, she can conjure a <i>storm of vengeance</i>. The possessor of the orb is continually protected by an <i>endure elements</i> effect.</p>", 
-    "name": "Orb of Storms", 
-    "weight": "6 lbs.", 
-    "cl": "18th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Orb of Storms", 
-    "price": "48,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "descriptor": ""
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong varied", 
-    "type": "item"
+  "body": "<p>Эта держава представляет собой стеклянный шар 8 дюймов 3 диаметре. Держащий ее может менять погоду на любую, включая сверхъестественные бури и шторма. Один раз в день он может применять <a href=\"/spell/controlWeather\" class=\"link\">управление погодой</a>, раз в месяц - <a href=\"/spell/stormOfVengeance\" class=\"link\">бурю возмездия</a>. Владелец державы постоянно защищен эффектом <a href=\"/spell/endureElements\" class=\"link\">защиты от непогоды</a>.</p>",
+  "name": "Держава штормов",
+  "weight": "6 фнт.",
+  "cl": "18",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Orb of Storms",
+  "price": "48000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "descriptor": ""
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/stormOfVengeance\" class=\"link\">буря возмездия</a>, <a href=\"/spell/endureElements\" class=\"link\">защита от непогоды</a>, <a href=\"/spell/controlWeather\" class=\"link\">управление погодой</a>",
+      "Cost": "24000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильная смешанная",
+  "type": "item",
+  "engName": "Orb of storms"
 }

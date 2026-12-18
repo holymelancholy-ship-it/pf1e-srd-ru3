@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This <i>+1 greatsword</i> is decorated with a lock motif. On a successful hit with the sword against a creature that is the wielder's size or smaller, the wielder can attempt to start a grapple as a free action that doesn't provoke an attack of opportunity. If the wielder succeeds at the grapple, the sword's blade transforms into a metal chain and wraps around the target, giving the wielder a +5 bonus on further grapple checks against the target. If the target escapes the grapple or the wielder decides to release the target from the grapple, the chain reverts to sword form (with the wielder holding the handle).</p><p class=\"stat-block\">The wielder can also let go of the chain's handle while grappling or pinning the target; if he does so, the chain remains in place and the target gains the entangled condition (Escape Artist DC 20 to slip free, break DC 28, hardness 10, 10 hit points, concentration DC 17 to cast spells while entangled). Another creature can grab the chain's handle as a standard action and will it to revert to sword form as a swift action, which releases the bound creature. If the chain is destroyed, it reverts to sword form and the weapon gains the broken condition.</p>", 
-    "name": "Blade of Binding", 
-    "weight": "8 lbs.", 
-    "cl": "3rd", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Blade of Binding", 
-    "price": "12,350 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "6,350 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint conjuration", 
-    "type": "item"
+  "body": "<p>Этот +1 великий меч украшен цепным мотивом. При успешном ударе мечом против существа с размером владельца или меньшего существа владелец может попытаться захватить жертву как свободное действие, которое не вызывает внеочередную атаку. Если владелец преуспевает в броске атаки, клинок меча превращается в металлическую цепь и оборачивается вокруг цели, давая владельцу клинка +5 бонус на дальнейшие проверки захвата против цели. Если цель избегает захвата или владелец решает освободить цель от захвата, цепь возвращается в форму меча (владелец держит ручку).</p><p>Владелец также может отпустить ручку цепи, схватившись или зажав цель; если это так, цепь остается на месте, и цель получает условие опутывания (<a href=\"/skill/escapeArtist\" class=\"link\">Изворотливость</a> СЛ 20, чтобы ускользнуть, СЛ ломания 28, твердость 10, 10 единиц здоровья, концентрация 17 СЛ, чтобы читать заклинания во время опутывания). Другое существо может захватить ручку цепи как основное действие и превратить его в форму меча как быстрое действие, которое освобождает связанное существо. Если цепь разрушена, она возвращается в форму меча, и оружие приобретает состояние сломан.</p>",
+  "name": "Лезвие Сковывания",
+  "weight": "8 фнт.",
+  "cl": "3",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Blade of Binding",
+  "price": "12350 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "6,350 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/animateRope\" class=\"link\">Оживить Веревку</a>",
+      "Cost": "6350 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "Слабое воплощение",
+  "type": "item",
+  "engName": "Blade of binding"
 }

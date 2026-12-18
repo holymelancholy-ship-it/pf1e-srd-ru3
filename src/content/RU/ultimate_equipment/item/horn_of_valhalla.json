@@ -1,25 +1,30 @@
 {
-    "body": "<p class=\"stat-block\">This magic instrument comes in four varieties. Each appears to be a normal, scarred old horn used for hunting or signaling during battle. When someone speaks its command word and blows the horn, however, the horn summons a number of human barbarians to fight for the character who summoned them. Each horn can be blown just once every 7 days. Roll d% and refer to the table above to see what type of horn is found. The horn's type determines what barbarians are summoned and what prerequisite is needed to use the horn. Any character who uses a <i>horn of Valhalla</i> but doesn't have the prerequisite is attacked by the barbarians she herself summoned.</p><p class=\"stat-block\">Summoned barbarians are constructs, not actual people (though they seem to be); they arrive with the starting equipment for barbarians. They attack anyone the possessor of the horn commands them to fight until they or their opponents are slain or until 1 hour has elapsed, whichever comes first.</p>", 
-    "name": "Horn of Valhalla", 
-    "weight": "2 lbs.", 
-    "cl": "13th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Horn of Valhalla", 
-    "type": "item", 
-    "price": "50,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "25,000 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong conjuration", 
-    "sections": [
-        {
-            "body": "<table><thead><tr><th>d%</th><th>Type of Horn</th><th>Barbarians Summoned</th><th>Prerequisite</th></tr></thead><tr class=\"odd\"><td>01&ndash;40</td><td>Silver</td><td>2d4+2, 2nd-level</td><td>None</td></tr><tr class=\"even\"><td>41&ndash;75</td><td>Brass</td><td>2d4+1, 3rd-level</td><td>Spellcaster level 1st</td></tr><tr class=\"odd\"><td>76&ndash;90</td><td>Bronze</td><td>2d4, 4th-level</td><td>Proficiency with all martial weapons or bardic performance ability</td></tr><tr class=\"even\"><td>91&ndash;100</td><td>Iron</td><td>1d4+1, 5th-level</td><td>Proficiency with all martial weapons or bardic performance ability</td></tr></table>", 
-            "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Horn of Valhalla/d%", 
-            "type": "table", 
-            "name": "d%", 
-            "source": "Ultimate Equipment"
-        }
-    ]
+  "body": "<p>Этот волшебный инструмент бывает четырех разновидностей. Он выглядит вполне обычно, пока кто-то не произнесет волшебное слово и не протрубит в рог. Тогда рог призывает <a href=\"/class/barbarian\" class=\"link\">варваров</a>, которые дерутся на стороне протрубившего. В любой такой рог можно подуть лишь один раз за 7 дней. Бросьте <a href=\"/dice?notation=d100&roll\" class=\"link\">d100</a> и сверьтесь с таблицей выше, чтобы определить, какой из рогов вам достался, сколько и каких <a href=\"/class/barbarian\" class=\"link\">варваров</a> он вызывает и каковы требования к трубящему. Если рог применяет кто-то не соответствующий требованиям, призванные <a href=\"/class/barbarian\" class=\"link\">варвары</a> на него нападают.</p><p><div class=\"tableBlock\"></p><p><table class=\"commonTable fullPageTable\"></p><p><thead></p><p><tr></p><p><td><a href=\"/dice?notation=d100&roll\" class=\"link\">d100</a></td></p><p><td>Тип рога</td></p><p><td>Призванные варвары</td></p><p><td>Требования</td></p><p></tr></p><p></thead></p><p><tbody></p><p><tr></p><p><td>01-40</td></p><p><td>Серебряный</td></p><p><td><a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a>+2‚ уровень 2</td></p><p><td>Нет</td></p><p></tr></p><p><tr></p><p><td>41-75</td></p><p><td>Латунный</td></p><p><td><a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a>+1, уровень 3</td></p><p><td>1 уровень заклинателя</td></p><p></tr></p><p><tr></p><p><td>76-90</td></p><p><td>Бронзовый</td></p><p><td><a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a>, уровень 4</td></p><p><td>Владение всем особым оружием или способность выступление барда</td></p><p></tr></p><p><tr></p><p><td>91-100</td></p><p><td>Железный</td></p><p><td><a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1,уровень 5</td></p><p><td>Владение всем особым оружием или способность выступление барда</td></p><p></tr></p><p></tbody></p><p></table></p><p></div></p><p>Призванные <a href=\"/class/barbarian\" class=\"link\">варвары</a> очень похожи на людей, но на самом деле являются конструкциями. Они прибывают со стартовым снаряжением <a href=\"/class/barbarian\" class=\"link\">варваров</a>. Эти существа нападают на любого, на кого укажет протрубивший в рог, и дерутся до гибели противников (или собственной) либо пока не пройдет 1 час.</p>",
+  "name": "Рог Вальхаллы",
+  "weight": "2 фнт.",
+  "cl": "13",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Horn of Valhalla",
+  "type": "item",
+  "price": "50000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "25,000 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/summonMonsterVI\" class=\"link\">призыв чудовища VI</a>",
+      "Cost": "25000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное воплощение",
+  "sections": [
+    {
+      "body": "<table><thead><tr><th>d%</th><th>Type of Horn</th><th>Barbarians Summoned</th><th>Prerequisite</th></tr></thead><tr class=\"odd\"><td>01&ndash;40</td><td>Silver</td><td>2d4+2, 2nd-level</td><td>None</td></tr><tr class=\"even\"><td>41&ndash;75</td><td>Brass</td><td>2d4+1, 3rd-level</td><td>Spellcaster level 1st</td></tr><tr class=\"odd\"><td>76&ndash;90</td><td>Bronze</td><td>2d4, 4th-level</td><td>Proficiency with all martial weapons or bardic performance ability</td></tr><tr class=\"even\"><td>91&ndash;100</td><td>Iron</td><td>1d4+1, 5th-level</td><td>Proficiency with all martial weapons or bardic performance ability</td></tr></table>",
+      "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Horn of Valhalla/d%",
+      "type": "table",
+      "name": "d%",
+      "source": "Ultimate Equipment"
+    }
+  ],
+  "engName": "Horn of Valhalla"
 }

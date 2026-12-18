@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This delicately engraved silver headband grants its wearer a +3 competence bonus on Charisma-based checks.</p>", 
-    "name": "Circlet of Persuasion", 
-    "weight": "&mdash", 
-    "cl": "5th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Head/Head Slot Wondrous Items/Circlet of Persuasion", 
-    "price": "4,500 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "2,250 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint transmutation", 
-    "type": "item"
+  "body": "<p>Этот серебряный головной обруч дает носящему бонус +3 (мастерство) к проверкам <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>.</p>",
+  "name": "Венец убедительности",
+  "weight": "&mdash",
+  "cl": "5",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Head/Head Slot Wondrous Items/Circlet of Persuasion",
+  "price": "4500 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "2,250 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/eagleSplendor\" class=\"link\">орлиное великолепие</a>",
+      "Cost": "2250 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое превращение",
+  "type": "item",
+  "engName": "Circlet of persuasion",
+  "slot": "Голова"
 }

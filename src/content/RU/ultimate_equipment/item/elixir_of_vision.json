@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">Drinking this elixir grants the imbiber the ability to notice acute details with great accuracy (+10 competence bonus on Perception checks for 1 hour).</p>", 
-    "name": "Elixir of Vision", 
-    "weight": "&mdash", 
-    "cl": "2nd", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Elixir of Vision", 
-    "price": "250 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "125 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint divination", 
-    "type": "item"
+  "body": "<p>Выпивший этот эликсир обретает способность очень точно замечать детали, получая +10 (мастерство) к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a> на 1 час.</p>",
+  "name": "Эликсир внимания",
+  "weight": "&mdash",
+  "cl": "2",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Elixir of Vision",
+  "price": "250 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "125 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/trueSeeing\" class=\"link\">истинное зрение</a>",
+      "Cost": "125 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое прорицание",
+  "type": "item",
+  "engName": "Elixir of vision"
 }

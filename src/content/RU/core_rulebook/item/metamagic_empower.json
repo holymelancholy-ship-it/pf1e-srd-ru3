@@ -1,25 +1,27 @@
 {
-    "slot": "none", 
-    "name": "Metamagic, Empower", 
-    "weight": "5 lbs.", 
-    "cl": "17th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Rods/Metamagic/Empower", 
-    "type": "item", 
-    "price": "9,000 gp (lesser), 32,500 gp (normal), 73,000 gp (greater)", 
-    "misc": {
-        "Construction": {
-            "Cost": "4,500 gp (lesser), 16,250 gp (normal), 36,500 gp (greater)", 
-            "Requirements": "Craft Rod, Empower Spell"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "strong (no school)", 
-    "sections": [
-        {
-            "body": "<p>The wielder can cast up to three spells per day that are empowered as though using the Empower Spell feat. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "none",
+  "name": "Метаскипетр мощных заклинаний, средний",
+  "weight": "5 фнт.",
+  "cl": "17",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Rods/Metamagic/Empower",
+  "type": "item",
+  "price": "32500 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "16250 зм",
+      "Requirements": "<a href=\"/feat/craftRod\" class=\"link\">Создание скипетров</a>, <a href=\"/feat/empowerSpell\" class=\"link\">Мощное заклинание</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "сильная (без школы)",
+  "sections": [
+    {
+      "body": "<p>The wielder can cast up to three spells per day that are empowered as though using the Empower Spell feat. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Metamagic, Empower",
+  "body": "<p>Владелец метаскипетра может трижды в день усиливать свое заклинания до 6 круга включительно, как с помощью черты <a href=\"/feat/empowerSpell\" class=\"link\">Мощное заклинание</a>.</p>"
 }

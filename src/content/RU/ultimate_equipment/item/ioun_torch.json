@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This item is merely a burned out, dull gray <i>ioun stone</i> with a <i>continual flame</i> spell cast upon it. It retains the ability to float and orbit, and allows the bearer to carry light and still have his hands free. It may be in any crystalline shape common to <i>ioun stones</i> (ellipsoid, prism, sphere, and so on).</p>", 
-    "name": "Ioun Torch", 
-    "weight": "&mdash", 
-    "cl": "12th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Ioun Torch", 
-    "price": "75 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "descriptor": ""
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong universal", 
-    "type": "item"
+  "body": "<p>Этот предмет - как Камень Иуна просто сгоревший, тусклый серый камень, на который наложено заклинание <a href=\"/spell/continualFlame\" class=\"link\">Вечный Свет</a>. Он сохраняет способность двигаться по орбите, а также он несет свет как от факела, при этом руки его владельца остаются свободными. Он может иметь любую кристаллическую форму, общую для камней (эллипсоид, призма, сфера и т. д.).</p>",
+  "name": "Факел Иуна",
+  "weight": "&mdash",
+  "cl": "12",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Ioun Torch",
+  "price": "75 зм",
+  "misc": {
+    "Construction Requirements": {
+      "descriptor": ""
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание Волшебных Вещиц</a>, <a href=\"/spell/continualFlame\" class=\"link\">Вечный Свет</a>, создатель должен быть 12-го уровня или выше",
+      "Cost": "62.5 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильный универсализм",
+  "type": "item",
+  "engName": "Ioun torch",
+  "slot": "Камень Иуна"
 }

@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">These crystal lenses fit over the user's eyes, enabling him to cast <i>doom</i> upon those around him (one target per round) as a gaze attack, except that the wearer must take a standard action, and those merely looking at the wearer are not affected. Those failing a DC 11 Will save are affected as by the <i>doom</i> spell. The wearer also gains the additional power of a continual <i>deathwatch</i> effect and can use <i>fear</i> (Will DC 16 partial) as a normal gaze attack once per week. Both lenses must be worn for the magic item to take effect.</p>", 
-    "name": "Eyes of Doom", 
-    "weight": "&mdash", 
-    "cl": "11th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Eyes/Eyes Slot Wondrous Items/Eyes of Doom", 
-    "price": "25,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "12,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate necromancy", 
-    "type": "item"
+  "body": "<p>Эти парные хрустальные монокли надеваются на глаза; носящий их может применять эффект заклинания <a href=\"/spell/doom\" class=\"link\">погибель</a>, просто встретившись со своей целью взглядом (одна цель в раунд). На тех, кто просто смотрит на владельца моноклей, это не действует. Испытание Воли со СЛ 11 отменяет эффект <a href=\"/spell/doom\" class=\"link\">погибели</a>. Носящий монокли также получает постоянно действующий эффект <a href=\"/spell/deathwatch\" class=\"link\">зрения некроманта</a>, а также один раз в неделю может применять <a href=\"/spell/fear\" class=\"link\">ужас</a> (испытание Воли со СЛ 16 ослабляет эффект) как атаку взглядом. Монокли работают, только если их носить вместе.</p>",
+  "name": "Глаза рока",
+  "weight": "&mdash",
+  "cl": "11",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Eyes/Eyes Slot Wondrous Items/Eyes of Doom",
+  "price": "25000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "12,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/doom\" class=\"link\">погибель</a>, <a href=\"/spell/deathwatch\" class=\"link\">зрение некроманта</a>, <a href=\"/spell/fear\" class=\"link\">ужас</a>",
+      "Cost": "12500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "средняя некромантия",
+  "type": "item",
+  "engName": "Eyes of doom",
+  "slot": "Глаза"
 }

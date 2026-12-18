@@ -1,24 +1,29 @@
 {
-    "body": "<p class=\"stat-block\">Hide armor is made from the tanned skin of particularly thick-hided beasts, stitched with either multiple overlapping layers of crude leather or exterior pieces of leather stuffed with padding or fur. Damage to the armor is typically repaired by restitching gashes or adding new pieces of hide, giving the most heavily used suits a distinctively patchwork quality.</p>", 
-    "name": "Hide", 
-    "weight": "25 lbs.", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Arms And Armor/Armor/Armor and Shields/Hide", 
-    "price": "15 gp", 
-    "misc": {
-        "Armor": {
-            "Price": "15 gp", 
-            "Armor/ShieldBonus": "+4", 
-            "Arcane SpellFailure Chance": "20%", 
-            "Armor Type": "Medium Armor", 
-            "ArmorCheck Penalty": "&ndash;3", 
-            "Speed (20 ft.)": "15 ft.", 
-            "Speed (30 ft.)": "20 ft.", 
-            "MaxDex Bonus": "+4"
-        }, 
-        "Hide": {
-            "Armor Bonus": "+4"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "type": "item"
+  "body": "<p>Этот доспех шьют из самых толстых и прочных шкур - выделанных или, реже, дубленых, сшитой либо несколькими перекрывающимися слоями грубой кожи, либо внешними кусками кожи, набитыми мехом. Повреждения брони обычно устраняются заменой порезов или добавлением новых кусков шкуры, что придает наиболее часто используемым костюмам явно лоскутное качество.</p>",
+  "name": "Сыромятный доспех",
+  "weight": "25 фнт.",
+  "url": "pfsrd://Ultimate Equipment/Rules/Arms And Armor/Armor/Armor and Shields/Hide",
+  "price": "15 зм",
+  "misc": {
+    "Armor": {
+      "Price": "15 gp",
+      "Armor/ShieldBonus": "+4",
+      "Arcane SpellFailure Chance": "20%",
+      "Armor Type": "Средняя броня",
+      "ArmorCheck Penalty": "&ndash;3",
+      "Speed (20 ft.)": "15 фт.",
+      "Speed (30 ft.)": "20 фт.",
+      "MaxDex Bonus": "+4",
+      "Armor Bonus": "+4",
+      "Max Dex Bonus": "+4",
+      "Armor Check Penalty": "-3",
+      "Arcane Spell Failure Chance": "20%"
+    },
+    "Hide": {
+      "Armor Bonus": "+4"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "type": "item",
+  "engName": "Hide"
 }

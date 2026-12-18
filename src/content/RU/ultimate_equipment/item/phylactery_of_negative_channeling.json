@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This item is a boon to any character able to channel negative energy, increasing the amount of damage dealt to living creatures by +2d6. This also increases the amount of damage healed by undead creatures.</p>", 
-    "name": "Phylactery of Negative Channeling", 
-    "weight": "&mdash", 
-    "cl": "10th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Headbands/Headband Slot Wondrous Items/Phylactery of Negative Channeling", 
-    "price": "11,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "5,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate necromancy", 
-    "type": "item"
+  "body": "<p>Этот предмет полезен для любого, кто способен проводить негативную энергию. Филактерия при этом увеличивает урон, наносимый живым (и восстановление ПЗ нежити) на +<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>.</p>",
+  "name": "Филактерия негативной энергии",
+  "weight": "&mdash",
+  "cl": "10",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Headbands/Headband Slot Wondrous Items/Phylactery of Negative Channeling",
+  "price": "11000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "5,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, создатель должен быть <a href=\"/class/cleric\" class=\"link\">жрецом</a> не ниже 10 уровня",
+      "Cost": "5500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "средняя некромантия (зло)",
+  "type": "item",
+  "engName": "Phylactery of negative channeling",
+  "slot": "Лоб"
 }

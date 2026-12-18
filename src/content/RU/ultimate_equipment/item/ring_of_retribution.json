@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">Once per day, the wearer of this charred bone ring may, as an immediate action, cause it to detonate in a 30-foot-radius burst that deals 10d6 points of fire damage (Reflex DC 14 half). If the wearer is killed by the detonation, all magical equipment he carries must also save or take fire damage, and all nonmagical equipment takes this damage with no saving throw. This explosion never destroys the ring.</p>", 
-    "name": "Ring of Retribution", 
-    "weight": "&mdash", 
-    "cl": "13th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Rings/Rods and Staves/Rings/Ring of Retribution", 
-    "price": "15,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "7,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong evocation", 
-    "type": "item"
+  "body": "<p>Один раз в день носитель этого обугленного костяного кольца может в качестве прерывающего действия заставить его взорваться. Взрыв радиусом 30 футов, который наносит <a href=\"/dice?notation=10d6&roll\" class=\"link\">10d6</a> пунктов урона от огня (Реакции СЛ 14 половина). Если владелец погибает от взрыва, все магическое снаряжение, которое он несет, также должно пройти проверку или получить урон от огня, и все немагическое снаряжение получает это повреждение без проверки. Этот взрыв никогда не разрушает кольцо.</p>",
+  "name": "Кольцо Возмездия",
+  "weight": "&mdash",
+  "cl": "13",
+  "url": "pfsrd://Ultimate Equipment/Rules/Rings/Rods and Staves/Rings/Ring of Retribution",
+  "price": "15000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "7,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/forgeRing\" class=\"link\">Создание Колец</a>, <a href=\"/feat/quickenSpell\" class=\"link\">Быстрое Заклинание</a>, <a href=\"/spell/fireball\" class=\"link\">Огненный Шар</a>",
+      "Cost": "7500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное разрушение",
+  "type": "item",
+  "engName": "Ring Of Retribution",
+  "slot": "Кольцо"
 }

@@ -1,26 +1,28 @@
 {
-    "slot": "head", 
-    "name": "Helm of Telepathy", 
-    "weight": "3 lbs.", 
-    "cl": "5th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Helm of Telepathy", 
-    "type": "item", 
-    "price": "27,000 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "13,500 gp", 
-            "Requirements": "Craft Wondrous Item, detect thoughts, suggestion"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "faint divination and enchantment", 
-    "subtype": "head", 
-    "sections": [
-        {
-            "body": "<p>This pale metal or ivory helm covers much of the head when worn. The wearer can use<i> detect thoughts </i>at will. Furthermore, he can send a telepathic message to anyone whose surface thoughts he is reading (allowing two-way communication). Once per day, the wearer of the helm can implant a<i> suggestion </i>(as the spell, Will DC 14 negates) along with his telepathic message. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "Голова",
+  "name": "Шлем телепатии",
+  "weight": "3 фнт.",
+  "cl": "5",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Helm of Telepathy",
+  "type": "item",
+  "price": "27000 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "13500 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/detectThoughts\" class=\"link\">чтение мыслей</a>, <a href=\"/spell/suggestion\" class=\"link\">внушение</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "слабое прорицание и очарование",
+  "subtype": "head",
+  "sections": [
+    {
+      "body": "<p>This pale metal or ivory helm covers much of the head when worn. The wearer can use<i> detect thoughts </i>at will. Furthermore, he can send a telepathic message to anyone whose surface thoughts he is reading (allowing two-way communication). Once per day, the wearer of the helm can implant a<i> suggestion </i>(as the spell, Will DC 14 negates) along with his telepathic message. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Helm of telepathy",
+  "body": "<p>Этот тусклый металлический или костяной шлем закрывает большую часть головы. Носящий его может без ограничений применять <a href=\"/spell/detectThoughts\" class=\"link\">чтение мыслей</a>. Кроме того, он может отправлять телепатические послания всем, чьи поверхностные мысли читает (что дает двустороннюю связь). Один раз в день носящий шлем может сотворить <a href=\"/spell/suggestion\" class=\"link\">внушение</a> (аналогично заклинанию, испытание Воли со СЛ 14 отменяет эффект), передав его телепатически.</p>"
 }

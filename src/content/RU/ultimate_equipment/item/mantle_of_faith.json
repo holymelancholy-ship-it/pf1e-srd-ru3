@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This holy garment bears the varied  religious icons and favored colors of a specific faith. When worn over normal clothing, grants damage reduction 5/evil to the character wearing it.</p>", 
-    "name": "Mantle of Faith", 
-    "weight": "&mdash", 
-    "cl": "20th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Chest/Chest Slot Wondrous Items/Mantle of Faith", 
-    "price": "76,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "38,000 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong abjuration", 
-    "type": "item"
+  "body": "<p>Если носить это религиозное одеяние поверх обычной одежды, то оно дает носящему СУ 5/зло.</p>",
+  "name": "Епанча веры",
+  "weight": "&mdash",
+  "cl": "20",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Chest/Chest Slot Wondrous Items/Mantle of Faith",
+  "price": "76000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "38,000 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/stoneskin\" class=\"link\">каменная кожа</a>",
+      "Cost": "38000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное преграждение (добро)",
+  "type": "item",
+  "engName": "Mantle of faith",
+  "slot": "Торс"
 }

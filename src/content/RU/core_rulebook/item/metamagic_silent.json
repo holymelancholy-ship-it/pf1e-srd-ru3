@@ -1,25 +1,27 @@
 {
-    "slot": "none", 
-    "name": "Metamagic, Silent", 
-    "weight": "5 lbs.", 
-    "cl": "17th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Rods/Metamagic/Silent", 
-    "type": "item", 
-    "price": "3,000 gp (lesser), 11,000 gp (normal), 24,500 gp (greater)", 
-    "misc": {
-        "Construction": {
-            "Cost": "1,500 gp (lesser), 5,500 gp (normal), 12,250 gp (greater)", 
-            "Requirements": "Craft Rod, Silent Spell"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "strong (no school)", 
-    "sections": [
-        {
-            "body": "<p>The wielder can cast up to three spells per day without verbal components as though using the Silent Spell feat. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "none",
+  "name": "Метаскипетр безмолвных заклинаний, средний",
+  "weight": "5 фнт.",
+  "cl": "17",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Rods/Metamagic/Silent",
+  "type": "item",
+  "price": "11000 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "5500 зм",
+      "Requirements": "<a href=\"/feat/craftRod\" class=\"link\">Создание скипетров</a>, <a href=\"/feat/silentSpell\" class=\"link\">Безмолвное заклинание</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "сильная (без школы)",
+  "sections": [
+    {
+      "body": "<p>The wielder can cast up to three spells per day without verbal components as though using the Silent Spell feat. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Metamagic, Silent",
+  "body": "<p>Владелец метаскипетра может трижды в день применять заклинание до 6 круга включительно без словесного компонента, как с помощью черты <a href=\"/feat/silentSpell\" class=\"link\">Безмолвное заклинание</a>.</p>"
 }

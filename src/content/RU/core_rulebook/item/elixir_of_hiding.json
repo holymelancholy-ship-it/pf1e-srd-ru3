@@ -1,25 +1,27 @@
 {
-    "slot": "none", 
-    "name": "Elixir of Hiding", 
-    "weight": "&mdash", 
-    "cl": "5th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Elixir of Hiding", 
-    "type": "item", 
-    "price": "250 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "125 gp", 
-            "Requirements": "Craft Wondrous Item, invisibility"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "faint illusion", 
-    "sections": [
-        {
-            "body": "<p>A character drinking this liquid gains an intuitive ability to sneak and hide (+10 competence bonus on Stealth checks for 1 hour). </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "none",
+  "name": "Эликсир скрытности",
+  "weight": "&mdash",
+  "cl": "5",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Elixir of Hiding",
+  "type": "item",
+  "price": "250 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "125 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/invisibility\" class=\"link\">невидимость</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "слабая иллюзия",
+  "sections": [
+    {
+      "body": "<p>A character drinking this liquid gains an intuitive ability to sneak and hide (+10 competence bonus on Stealth checks for 1 hour). </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Elixir of hiding",
+  "body": "<p>Выпивший этот эликсир обретает интуитивное умение прятаться и красться, получая +10 (мастерство) к проверкам <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> на 1 час.</p>"
 }

@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This delicate tin music box can produce a great volume of noise at a specific time determined by its owner. Four command words determine what sorts of sounds it is to play (battle, fire, massacre, or riot), and a fifth determines the delay (anywhere from 1 round to 20 minutes) until the box begins to produce the desired sound. The noise from the box is as loud as 40 people. The sound persists for 2d6 rounds.</p>", 
-    "name": "Clamor Box", 
-    "weight": "2 lbs.", 
-    "cl": "10th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Clamor Box", 
-    "price": "2,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "1,000 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate illusion", 
-    "type": "item"
+  "body": "<p>Эта нежная музыкальная шкатулка из олова может издавать громкий звук в определенное время, определяемое ее владельцем. Четыре слова-приказа определяют, какие именно звуки она должна играть (битва, огонь, резня или бунт), а пятое определяет задержку (от 1 раунда до 20 минут), пока коробка не начнет издавать желаемый звук. Шум из коробки громкий, как от 40 человек. Звук сохраняется в течение <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> раундов.</p>",
+  "name": "Грохочущая Коробка",
+  "weight": "2 фнт.",
+  "cl": "10",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Clamor Box",
+  "price": "2000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "1,000 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание Волшебных Вещиц</a>, <a href=\"/spell/ghostSound\" class=\"link\">Призрачный Звук</a>",
+      "Cost": "1000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "средняя иллюзия",
+  "type": "item",
+  "engName": "Clamor box"
 }

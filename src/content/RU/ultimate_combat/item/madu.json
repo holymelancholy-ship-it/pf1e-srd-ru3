@@ -1,22 +1,38 @@
 {
-    "body": "<p id=\"madu\">The madu is a round, light shield with two animal horns&mdash;usually from an antelope&mdash;extending from opposite sides of the shield. If you are proficient with the madu, you may use it to fight defensively with a &ndash;2 penalty instead of the normal &ndash;4, and your attack penalty for using Combat Expertise improves by +1 (minimum &ndash;1 penalty). You cannot hold anything else in the hand that bears a madu. If you are not proficient with the madu, treat it as a light spiked shield. </p>", 
-    "name": "Madu", 
-    "weight": "6 lbs.", 
-    "url": "pfsrd://Ultimate Combat/Rules/Mastering Combat/Gladiator Weapons/Gladiator Weapon Descriptions/Madu", 
-    "price": "40 gp", 
-    "misc": {
-        "null": {
-            "Weapon Class": "Light Melee Weapons", 
-            "Special": "performance", 
-            "Dmg (S)": "1d3", 
-            "Proficiency": "Exotic Weapons", 
-            "Critical": "&times;2", 
-            "Dmg (M)": "1d4", 
-            "Dmg (L)": "1d6", 
-            "Type": "P", 
-            "Dmg (T)": "1d2"
-        }
-    }, 
-    "source": "Ultimate Combat", 
-    "type": "item"
+  "body": "<p>Маду - круглый легкий кожаный щит с двумя рогами животных, обычно от антилопы, идущими от противоположных краев щита. Если вы опытны с маду, вы можете использовать его для защиты со штрафом -2 вместо обычного -4, а ваш штраф атаки за использование защитной стойки увеличивается на +1 (минимальный штраф -1). Вы не можете держать ничего другого в руке, в которой находится маду. Если вы не владеете маду, относитесь к нему как к легкому щиту. Маду нельзя разоружить. Маду предлагает одни и те же базовые преимущества защиты и атаки, хотя эти две разновидности по-разному реагируют на некоторые заклинания и эффекты (например, <a href=\"/spell/rustingGrasp\" class=\"link\">ржавящее прикосновение</a>). <a href=\"/class/druid\" class=\"link\">Друид</a> может использовать кожаное маду.</p>",
+  "name": "Маду (из кожи)",
+  "weight": "5 фнт.",
+  "url": "pfsrd://Ultimate Combat/Rules/Mastering Combat/Gladiator Weapons/Gladiator Weapon Descriptions/Madu",
+  "price": "40 зм",
+  "misc": {
+    "null": {
+      "Weapon Class": "Light Melee Weapons",
+      "Special": "performance",
+      "Dmg (S)": "1d3",
+      "Proficiency": "Exotic Weapons",
+      "Critical": "&times;2",
+      "Dmg (M)": "1d4",
+      "Dmg (L)": "1d6",
+      "Type": "P",
+      "Dmg (T)": "1d2"
+    },
+    "Armor": {
+      "Armor Type": "Щит",
+      "Armor Bonus": "+1",
+      "Armor Check Penalty": "-2",
+      "Arcane Spell Failure Chance": "5%"
+    },
+    "Weapon": {
+      "Dmg (S)": "1d3",
+      "Dmg (M)": "1d4",
+      "Critical": "x2",
+      "Type": "К",
+      "Special": "постановочное",
+      "Proficiency": "Экзотическое",
+      "Weapon Class": "Одноручное"
+    }
+  },
+  "source": "Ultimate Combat",
+  "type": "item",
+  "engName": "Madu (leather)"
 }

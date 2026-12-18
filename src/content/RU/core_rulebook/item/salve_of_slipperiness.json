@@ -1,34 +1,36 @@
 {
-    "slot": "none", 
-    "name": "Salve of Slipperiness", 
-    "weight": "&mdash", 
-    "cl": "6th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Salve of Slipperiness", 
-    "type": "item", 
-    "price": "1,000 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "500 gp", 
-            "Requirements": "Craft Wondrous Item, grease"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "moderate conjuration", 
-    "sections": [
+  "slot": "none",
+  "name": "Скользкая мазь",
+  "weight": "&mdash",
+  "cl": "6",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Salve of Slipperiness",
+  "type": "item",
+  "price": "1000 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "500 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/grease\" class=\"link\">масло</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "среднее воплощение",
+  "sections": [
+    {
+      "body": "<p>This substance provides a +20 competence bonus on all Escape Artist checks and combat maneuver checks made to escape from a grapple. The salve also grants a +10 competence bonus to the wearer's Combat Maneuver Defense for the purpose of avoiding grapple attempts. In addition, such obstructions as webs (magical or otherwise) do not affect an anointed individual. Magic ropes and the like do not avail against this salve. If it is smeared on a floor or on steps, the area should be treated as a long-lasting <i>grease</i> spell. The salve requires 8 hours to wear off normally, or it can be wiped off with an alcohol solution (even wine).</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p>This substance provides a +20 competence bonus on all Escape Artist checks and combat maneuver checks made to escape from a grapple. The salve also grants a +10 competence bonus to the wearer's Combat Maneuver Defense for the purpose of avoiding grapple attempts. In addition, such obstructions as webs (magical or otherwise) do not affect an anointed individual. Magic ropes and the like do not avail against this salve. If it is smeared on a floor or on steps, the area should be treated as a long-lasting <i>grease</i> spell. The salve requires 8 hours to wear off normally, or it can be wiped off with an alcohol solution (even wine).</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p> is needed to coat the inside of a container meant to hold <i>sovereign glue</i>. </p>", 
-                    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Salve of Slipperiness/Description/Salve of slipperiness", 
-                    "type": "section", 
-                    "name": "Salve of slipperiness", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Description", 
-            "source": "Core Rulebook"
+          "body": "<p> is needed to coat the inside of a container meant to hold <i>sovereign glue</i>. </p>",
+          "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Salve of Slipperiness/Description/Salve of slipperiness",
+          "type": "section",
+          "name": "Salve of slipperiness",
+          "source": "Core Rulebook"
         }
-    ]
+      ],
+      "name": "Description",
+      "source": "Core Rulebook"
+    }
+  ],
+  "engName": "Salve of slipperiness",
+  "body": "<p>Эта мазь дает +20 (мастерство) ко всем проверкам <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливости</a> и к боевым маневрам для выхода из захвата. Мазь также дает +10 (мастерство) к ЗБМ намазавшегося для избегания попадания в захват. Кроме того, намазавшийся игнорирует преграды вроде паутины, магической или любой иной; она также защищает от магических веревок. Если размазать ее по полу или ступенькам, это место оказывается под воздействием эффекта заклинания <a href=\"/spell/grease\" class=\"link\">масло</a>, только очень долговременного. Мазь в нормальных условиях стирается за 8 часов; ее также можно растворить алкоголем (включая слабый вроде вина).</p><p><dfn>Скользкая мазь</dfn> необходима для смазывания изнутри контейнера, в котором содержится <dfn>абсолютный клей</dfn>.</p>"
 }

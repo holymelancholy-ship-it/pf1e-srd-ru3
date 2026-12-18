@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\"> A <i>portable hole</i> is a circle of cloth spun from the webs of a phase spider interwoven with strands of ether and beams of starlight, resulting in a portable extradimensional space. When opened fully, a <i>portable hole</i> is 6 feet in diameter, but it can be folded up to be as small as a pocket handkerchief. When spread upon any surface, it causes an extradimensional space 10 feet deep to come into being. This hole can be picked up from inside or out by simply taking hold of the edges of the cloth and folding it up. Either way, the entrance disappears, but anything inside the hole remains, traveling with the item.</p><p class=\"stat-block\">The only air in the hole is that which enters when the hole is opened. It contains enough air to supply one Medium creature or two Small creatures for 10 minutes. The cloth does not accumulate weight even if its hole is filled. Each <i>portable hole</i> opens on its own particular nondimensional space. If a <i>bag of holding</i> is placed within a <i>portable hole</i>, a rift to the Astral Plane is torn in that place. Both the bag and the cloth are sucked into the void and forever lost. If a <i>portable hole</i> is placed within a <i>bag of holding</i>, it opens a gate to the Astral Plane. The hole, the bag, and any creatures within a 10-foot radius are drawn there, the <i>portable hole</i> and <i>bag of holding</i> being destroyed in the process.</p>", 
-    "name": "Portable Hole", 
-    "weight": "&mdash", 
-    "cl": "12th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Portable Hole", 
-    "price": "20,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "descriptor": ""
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong conjuration", 
-    "type": "item"
+  "body": "<p><dfn>Карманная яма</dfn> - это круглый кусок ткани, сделанный из паутины <a href=\"/bestiary/beast/phaseSpider\" class=\"link\">фазового паука</a>, переплетенной с прядями самого Эфира и звездным светом. Ткань представляет собой переносной межпространственный карман. В полностью открытом виде у <dfn>карманной ямы</dfn> диаметр 6 футов, но ее можно сложить до размеров носового платка. Если расстелить ее на поверхности, ткань открывает вход в межпространственную яму глубиной 10 футов. Чтобы сложить яму обратно (изнутри или снаружи), достаточно подхватить ее за края и свести их. В любом случае вход исчезает, а все, что было внутри, остается внутри и перемещается вместе с <dfn>карманной ямой</dfn>.</p><p>В яме ровно столько воздуха, сколько попало туда при последнем открывании. Его хватает одному среднему или двум небольшим существам на 10 минут. Ткань не становится тяжелее, даже если в яме много вещей. У каждой <dfn>карманной ямы</dfn> свой собственный внепространственный карман. Если поместить <dfn>бездонную сумку</dfn> в <dfn>карманную яму</dfn>, на этом месте образуется прорыв в Астрал - туда безвозвратно провалятся и сумка, и яма. Если положить <dfn>карманную яму</dfn> в <dfn>бездонную сумку</dfn>, то откроются врата в Астрал: туда провалятся и сумка, и яма, и все существа в радиусе 10 футов от этого места, а <dfn>карманная яма</dfn> и <dfn>бездонная сумка</dfn> будут в процессе уничтожены.</p>",
+  "name": "Карманная яма",
+  "weight": "&mdash",
+  "cl": "12",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Portable Hole",
+  "price": "20000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "descriptor": ""
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/planeShift\" class=\"link\">планарный переход</a>",
+      "Cost": "10000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное воплощение",
+  "type": "item",
+  "engName": "Portable hole"
 }

@@ -1,15 +1,25 @@
 {
-    "body": "<p>You can throw a flask of alchemist's fire as a splash weapon. Treat this attack as a ranged touch attack with a range increment of 10 feet.</p><p>A direct hit deals 1d6 points of fire damage. Every creature within 5 feet of the point where the flask hits takes 1 point of fire damage from the splash. On the round following a direct hit, the target takes an additional 1d6 points of damage. If desired, the target can use a full-round action to attempt to extinguish the flames before taking this additional damage. Extinguishing the flames requires a DC 15 Reflex save. Rolling on the ground provides the target a +2 bonus on the save. Leaping into a lake or magically extinguishing the flames automatically smothers the fire.</p>", 
-    "name": "Alchemist's Fire", 
-    "weight": "1 lb.", 
-    "url": "pfsrd://Core Rulebook/Rules/Equipment/Goods And Services/Special Substances and Items/Alchemists Fire", 
-    "price": "20 gp/flask", 
-    "misc": {
-        "null": {
-            "Gear Type": "Special Substances and Items", 
-            "Craft": "DC 20 Craft (Alchemy) Check"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "type": "item"
+  "body": "<p>Алхимический Огонь представляет собой смесь нескольких летучих жидкостей, которые воспламеняются на воздухе. Вы можете использовать склянку с алхимическим огнем как жидкостное оружие. Бросок склянки - это дистанционная атака касанием; шаг дистанции равен 10 футам.</p><p>Прямое попадание наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона от огня, а любое существо, оказавшееся в радиусе 5 футов от места попадания, получает 1 пункт урона от брызг огня. В следующем раунде цель прямого попадания получает еще <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона от огня. При желании цель может совершить действие полного хода, чтобы попытаться потушить пламя до того, как огонь успеет нанести этот дополнительный урон. Это испытание Реакции со СЛ 15. Если цель примется кататься по земле (распластавшись), она получит +2 к этому испытанию. Погружение в воду или магическое тушение погасят алхимический огонь автоматически. Сложность создания с помощью навыка <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик) равна 20.</p>",
+  "name": "Алхимический Огонь",
+  "weight": "1 фнт.",
+  "url": "pfsrd://Core Rulebook/Rules/Equipment/Goods And Services/Special Substances and Items/Alchemists Fire",
+  "price": "20 зм",
+  "misc": {
+    "null": {
+      "Gear Type": "Special Substances and Items",
+      "Craft": "DC 20 Craft (Alchemy) Check"
+    },
+    "Weapon": {
+      "Dmg (S)": "1d6",
+      "Dmg (M)": "1d6",
+      "Critical": "x2",
+      "Range": "10 фт.",
+      "Type": "Огонь",
+      "Special": "Урон брызгами",
+      "Proficiency": "Алхимическое"
+    }
+  },
+  "source": "Core Rulebook",
+  "type": "item",
+  "engName": "Alchemist's Fire"
 }

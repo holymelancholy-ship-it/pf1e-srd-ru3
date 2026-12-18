@@ -1,19 +1,24 @@
 {
-    "body": "<p class=\"stat-block\">This platinum thimble, intricately crafted in the shape of an animal claw, is worn on one finger. A vampire wearer can use the thimble to inflict a tiny wound as part of the use of a blood drain, energy drain, or drain chi ability; use of the thimble in this way isn't an action. This wound deals no additional damage, but it turns the target's pain to pleasure. The target must succeed at a DC 14 Will save or become fascinated by the wearer and make no attempt to resist the draining on that round and the following 2 rounds. At the end of this time, the creature's senses return and it can react accordingly.</p>", 
-    "slot": "ring", 
-    "name": "Bloodletting Thimble", 
-    "weight": "-", 
-    "cl": "3rd", 
-    "url": "pfsrd://Monster Codex/Rules/Vampires/New Rules/Vampire Magic Items/Bloodletting Thimble", 
-    "price": "2,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "descriptor": "1,000 gpForge Ring, enthrall", 
-            "Cost": ""
-        }
-    }, 
-    "subtype": "ring", 
-    "aura": "faint enchantment", 
-    "type": "item", 
-    "source": "Monster Codex"
+  "body": "<p>Этот платиновый напёрсток, искусно выполненный в форме когтя животного, носится на одном пальце. Если владелец является <a href=\"/bestiary/beast/vampire\" class=\"link\">вампиром</a>, он может использовать напёрсток, чтобы нанести крошечную рану в качестве части использования способностей <a href=\"/bestiary/appendix/universalMonsterRules?scroll=bloodDrain\" class=\"link\">кровопийца</a>, <a href=\"/bestiary/appendix/universalMonsterRules?scroll=energyDrain\" class=\"link\">вытягивание жизни</a> или вытягивание чи; использование напёрстка таким образом не является действием. Эта рана не наносит дополнительного урона, но превращает боль цели в удовольствие. Цель должна пройти испытание Воли со СЛ 14 и при провале стать очарованной носящим напёрсток и не предпринимать попыток сопротивляться любой из трёх вышеназванных способностей в этом и следующих 2 раундах. По истечении этого времени чувства существа возвращаются, и оно может реагировать соответствующим образом.</p>",
+  "slot": "Кольцо",
+  "name": "Кровопускающий напёрсток",
+  "weight": "-",
+  "cl": "3",
+  "url": "pfsrd://Monster Codex/Rules/Vampires/New Rules/Vampire Magic Items/Bloodletting Thimble",
+  "price": "2000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "descriptor": "1,000 gpForge Ring, enthrall",
+      "Cost": ""
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/forgeRing\" class=\"link\">Создание колец</a>, <a href=\"/spell/enthrall\" class=\"link\">захватывающая речь</a>",
+      "Cost": "1000 зм"
+    }
+  },
+  "subtype": "ring",
+  "aura": "слабое очарование",
+  "type": "item",
+  "source": "Monster Codex",
+  "engName": "Bloodletting Thimble"
 }

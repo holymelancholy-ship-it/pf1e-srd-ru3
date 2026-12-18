@@ -1,24 +1,29 @@
 {
-    "body": "<p class=\"stat-block\">The wielder can cast up to three spells per day that deafen affected creatures as though using the Thundering Spell feat.</p>", 
-    "name": "Thundering Metamagic Rod", 
-    "weight": "5 lbs.", 
-    "cl": "17th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Rings/Rods and Staves/Rods/Metamagic Rods/Thundering Metamagic Rod", 
-    "price": "Varies", 
-    "misc": {
-        "Construction Requirements": {
-            "Lesser thundering metamagic rod": "4,500 gp", 
-            "Cost": "varies", 
-            "Thundering metamagic rod": "16,250 gp", 
-            "Greater thundering metamagic rod": "36,500 gp"
-        }, 
-        "Thundering Metamagic Rod": {
-            "Lesser thundering metamagic rod": "9,000 gp", 
-            "Greater thundering metamagic rod": "73,000 gp", 
-            "Thundering metamagic rod": "32,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong (no school)", 
-    "type": "item"
+  "body": "<p>Владелец может произносить до трех заклинаний в день до 6 круга включительно, которые оглушают затронутых существ, как если бы они использовали черту <a href=\"/feat/thunderingSpell\" class=\"link\">Громовое Заклинание</a>.</p>",
+  "name": "Метаскипетр Громовых Заклинаний, средний",
+  "weight": "5 фнт.",
+  "cl": "17",
+  "url": "pfsrd://Ultimate Equipment/Rules/Rings/Rods and Staves/Rods/Metamagic Rods/Thundering Metamagic Rod",
+  "price": "32500 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Lesser thundering metamagic rod": "4,500 gp",
+      "Cost": "varies",
+      "Thundering metamagic rod": "16,250 gp",
+      "Greater thundering metamagic rod": "36,500 gp"
+    },
+    "Thundering Metamagic Rod": {
+      "Lesser thundering metamagic rod": "9,000 gp",
+      "Greater thundering metamagic rod": "73,000 gp",
+      "Thundering metamagic rod": "32,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftRod\" class=\"link\">Создание Скипетров</a>, <a href=\"/feat/thunderingSpell\" class=\"link\">Громовое Заклинание</a>",
+      "Cost": "16250 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильная (без школы)",
+  "type": "item",
+  "engName": "Metamagic Rod, Thundering"
 }

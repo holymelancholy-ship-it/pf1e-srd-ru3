@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This silvery cape furls and ripples like a flag with every step its owner takes. As a swift action, the wearer can order the cape to transform into a faint sphere of force that surrounds him on all sides. The field grants the wearer concealment (20% miss chance) against ranged attacks and lasts for 1 minute or until the wearer is missed by a ranged attack due to the power of the cloak, whichever comes first. When the field is used, all magic is lost from the cloak, leaving only a mundane silvery garment.</p>", 
-    "name": "Catching Cape", 
-    "weight": "3 lbs.", 
-    "cl": "1st", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Shoulders/Shoulders Slot Wondrous Items/Catching Cape", 
-    "price": "200 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "100 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint abjuration", 
-    "type": "item"
+  "body": "<p>Этот серебристый плащ сверкает и рябится как флаг с каждым шагом, который делает его владелец. Носящий, как быстрое действие, может заставить плащ превратиться в Слабую сферу силы, которая окружает его со всех сторон. Поле дает владельцу сокрытие (шанс промаха 20%) от дальних атак и длится 1 минуту или до тех пор, пока владелец не пропустит дальнюю атаку из-за силы плаща, в зависимости от того, что наступит раньше. Когда поле заканчивается, вся магия теряется из плаща, оставляя только мирскую серебристую одежду.</p>",
+  "name": "Ловящая Накидка",
+  "weight": "3 фнт.",
+  "cl": "1",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Shoulders/Shoulders Slot Wondrous Items/Catching Cape",
+  "price": "200 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "100 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание Волшебных Вещиц</a>, <a href=\"/spell/shield\" class=\"link\">Щит</a>",
+      "Cost": "100 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое преграждение",
+  "type": "item",
+  "engName": "Catching cape",
+  "slot": "Плечи"
 }

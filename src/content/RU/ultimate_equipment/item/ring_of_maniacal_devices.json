@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This elaborately decorated ring is crafted with the design of a fierce dragon wrapped greedily around a shining gemstone. It grants the wearer a +5 competence bonus on all Craft (traps) and Disable Device checks. Even if he has no ranks in these skills, the wearer may make Craft (traps) and Disable Device checks as if he were trained in them.</p>", 
-    "name": "Ring of Maniacal Devices", 
-    "weight": "&mdash", 
-    "cl": "3rd", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Rings/Rods and Staves/Rings/Ring of Maniacal Devices", 
-    "price": "5,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "2,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint transmutation", 
-    "type": "item"
+  "body": "<p>Это обманчиво выглядящее кольцо дает владельцу бонус +5 к компетенции на все проверки <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (мастер ловушек) и <a href=\"/skill/disableDevice\" class=\"link\">Механика</a>. Даже если он не имеет рангов в этих навыках, владелец может делать проверки <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (мастер ловушек) и <a href=\"/skill/disableDevice\" class=\"link\">Механика</a>, как если бы он был обучен им.</p>",
+  "name": "Кольцо Маниакальных Устройств",
+  "weight": "&mdash",
+  "cl": "3",
+  "url": "pfsrd://Ultimate Equipment/Rules/Rings/Rods and Staves/Rings/Ring of Maniacal Devices",
+  "price": "5000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "2,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/forgeRing\" class=\"link\">Создание Колец</a>, <a href=\"/spell/foxCunning\" class=\"link\">Лисья Хитрость</a>, у создателя должно быть 5 рангов в соответствующем навыке",
+      "Cost": "2500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое превращение",
+  "type": "item",
+  "engName": "Ring Of Maniacal Devices",
+  "slot": "Кольцо"
 }

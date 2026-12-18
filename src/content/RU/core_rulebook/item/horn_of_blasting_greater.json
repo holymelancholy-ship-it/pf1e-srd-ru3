@@ -1,25 +1,27 @@
 {
-    "slot": "none", 
-    "name": "Horn of Blasting, Greater", 
-    "weight": "1 lb.", 
-    "cl": "16th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Horn of Blasting/Greater", 
-    "type": "item", 
-    "price": "70,000 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "35,000 gp", 
-            "Requirements": "Craft Wondrous Item, greater shout"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "strong evocation", 
-    "sections": [
-        {
-            "body": "<p>This horn functions as a <i>horn of blasting,</i> except that it deals 10d6 points of sonic damage, stuns creatures for 1 round, and deafens them for 4d6 rounds (a DC 19 Fortitude reduces the damage by half and negates the stunning and deafening). Crystalline objects take 16d6 points of sonic damage as described for the <i>horn of blasting.</i> A <i>greater horn of blasting</i> also has a 20% cumulative chance of exploding for each usage beyond the first each day. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "none",
+  "name": "Звучный рог, высший",
+  "weight": "1 фнт.",
+  "cl": "16",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Horn of Blasting/Greater",
+  "type": "item",
+  "price": "70000 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "35000 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/shoutGreater\" class=\"link\">высший вопль</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "сильное разрушение",
+  "sections": [
+    {
+      "body": "<p>This horn functions as a <i>horn of blasting,</i> except that it deals 10d6 points of sonic damage, stuns creatures for 1 round, and deafens them for 4d6 rounds (a DC 19 Fortitude reduces the damage by half and negates the stunning and deafening). Crystalline objects take 16d6 points of sonic damage as described for the <i>horn of blasting.</i> A <i>greater horn of blasting</i> also has a 20% cumulative chance of exploding for each usage beyond the first each day. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Horn of blasting, greater",
+  "body": "<p>В этот обычный в с виду рог можно просто трубить сколько угодно раз. Если же перед этим сказать волшебное слово, то рог наносит <a href=\"/dice?notation=5d6&roll\" class=\"link\">10d6</a> урона от звука всем в 40-футовом конусе, повергает существ в шок на 1 раунд оглушая их на <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> раундов (испытание Стойкости со СЛ 19 уменьшает урон вдвое и отменяет шок и глухоту). Кристаллические существа и предметы получают <a href=\"/dice?notation=16d6&roll\" class=\"link\">16d6</a> урона; предметы не проходят испытаний, если только их не держат или не носят при себе существа (испытание Стойкости со СЛ 19 отменяет эффект). Если применять магию <dfn>звучного рога</dfn> чаще одного раза в день, то с каждым применением есть вероятность 20% (суммируется), что он взорвется и нанесет <a href=\"/dice?notation=5d6&roll\" class=\"link\">10d6</a> урона от звука тому, кто в него протрубил.</p>"
 }

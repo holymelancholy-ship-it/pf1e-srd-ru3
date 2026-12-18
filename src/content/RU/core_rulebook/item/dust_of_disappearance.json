@@ -1,25 +1,27 @@
 {
-    "slot": "none", 
-    "name": "Dust of Disappearance", 
-    "weight": "&mdash", 
-    "cl": "7th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Dust of Disappearance", 
-    "type": "item", 
-    "price": "3,500 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "1,750 gp", 
-            "Requirements": "Craft Wondrous Item, greater invisibility"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "moderate illusion", 
-    "sections": [
-        {
-            "body": "<p>This dust looks like <i>dust of appearance</i> and is typically stored in the same manner. A creature or object touched by it becomes invisible (as <i>greater invisibility</i>). Normal vision can't see dusted creatures or objects, nor can they be detected by magical means, including <i>see invisibility</i> or <i>invisibility purge</i>. <i>Dust of appearance</i>, however, does reveal people and objects made invisible by <i>dust of disappearance</i>. Other factors, such as sound and smell, also allow possible detection. The <i>greater invisibility</i> bestowed by the dust lasts for 2d6 rounds. The invisible creature doesn't know when the duration will end. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "none",
+  "name": "Порошок невидимости",
+  "weight": "&mdash",
+  "cl": "7",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Dust of Disappearance",
+  "type": "item",
+  "price": "3500 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "1750 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/invisibilityGreater\" class=\"link\">высшая невидимость</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "средняя иллюзия",
+  "sections": [
+    {
+      "body": "<p>This dust looks like <i>dust of appearance</i> and is typically stored in the same manner. A creature or object touched by it becomes invisible (as <i>greater invisibility</i>). Normal vision can't see dusted creatures or objects, nor can they be detected by magical means, including <i>see invisibility</i> or <i>invisibility purge</i>. <i>Dust of appearance</i>, however, does reveal people and objects made invisible by <i>dust of disappearance</i>. Other factors, such as sound and smell, also allow possible detection. The <i>greater invisibility</i> bestowed by the dust lasts for 2d6 rounds. The invisible creature doesn't know when the duration will end. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Dust of disappearance",
+  "body": "<p>Этот порошок очень похож на <dfn>порошок видимости</dfn> и обычно хранится точно так же. Существо или предмет, которым его обсыпали, становится невидимым (как под заклинанием <a href=\"/spell/invisibilityGreater\" class=\"link\">высшая невидимость</a>). Его невозможно увидеть ни обычным зрением, ни волшебными средствами вроде заклинаний <a href=\"/spell/seeInvisibility\" class=\"link\">увидеть невидимое</a> или <a href=\"/spell/invisibilityPurge\" class=\"link\">сфера прозрения</a>. <dfn>Порошок видимости</dfn>, однако, нейтрализует его действие. Скрытых этим порошком также можно найти по звуку и по запаху. <a href=\"/spell/invisibilityGreater\" class=\"link\">Высшая невидимость</a> от этого порошка длится <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> раундов. Невидимое существо не знает, когда закончится время действия.</p>"
 }

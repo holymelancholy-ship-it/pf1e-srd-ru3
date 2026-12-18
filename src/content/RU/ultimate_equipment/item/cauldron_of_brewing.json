@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">A <i>cauldron of brewing</i> looks like a fine cooking pot with four stout legs. The cauldron is capable of heating any liquid placed in it to a precise temperature (anywhere from just above room temperature to hot enough to boil salt water) and maintaining it indefinitely while still remaining only slightly warm to the touch on the outside. A <i>cauldron of brewing</i> provides a +5 competence bonus on Craft (alchemy) skill checks.</p>", 
-    "name": "Cauldron of Brewing", 
-    "weight": "5 lbs.", 
-    "cl": "5th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Cauldron of Brewing", 
-    "price": "3,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "1,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint transmutation", 
-    "type": "item"
+  "body": "<p>Котелок для варки выглядит как хорошая кастрюля с четырьмя крепкими ножками. Котел способен нагревать любую жидкость, помещенную в него, до точной температуры (от чуть выше комнатной температуры до температуры, достаточной для кипячения соленой воды) и поддерживать ее в течение неопределенного времени, оставаясь при этом лишь слегка теплым на ощупь снаружи. Котел пивоварения дает +5 бонус к компетенции при проверке умений <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик).</p>",
+  "name": "Котел Пивоварения",
+  "weight": "5 фнт.",
+  "cl": "5",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Cauldron of Brewing",
+  "price": "3000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "1,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание Волшебных Вещиц</a>, ранги в навыке <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимия)",
+      "Cost": "1500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое превращение",
+  "type": "item",
+  "engName": "Cauldron of brewing"
 }

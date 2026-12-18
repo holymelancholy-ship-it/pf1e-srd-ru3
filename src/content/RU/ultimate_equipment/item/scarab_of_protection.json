@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This device appears to be a jade medallion in the shape of a beetle. If it is held for 1 round, an inscription appears on its surface letting the holder know that it is a protective device.</p><p class=\"stat-block\">The scarab's possessor gains spell resistance 20. The scarab can also absorb energy-draining attacks, death effects, and negative energy effects. Upon absorbing 12 such attacks, the scarab turns to powder and is destroyed.</p>", 
-    "name": "Scarab of Protection", 
-    "weight": "&mdash", 
-    "cl": "18th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Neck/Neck Slot Wondrous Items/Scarab of Protection", 
-    "price": "38,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "19,000 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong abjuration and necromancy", 
-    "type": "item"
+  "body": "<p>Этот предмет выглядит как серебряный медальон в форме скарабея. Если его подержать в течение 1 раунда, на его поверхности появляется надпись, по которой можно понять, что это защитный талисман. Скарабей дает владельцу УкМ 20. Он также может поглощать атаки, вытягивающие жизнь, смертельные эффекты и различные эффекты негативной энергии. Поглотив 12 таких атак, скарабей рассыпается в пыль.</p>",
+  "name": "Защитный скарабей",
+  "weight": "&mdash",
+  "cl": "18",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Neck/Neck Slot Wondrous Items/Scarab of Protection",
+  "price": "38000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "19,000 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/deathWard\" class=\"link\">защита от смерти</a>, <a href=\"/spell/spellResistance\" class=\"link\">устойчивость к магии</a>",
+      "Cost": "19000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное преграждение, некромантия",
+  "type": "item",
+  "engName": "Scarab of protection",
+  "slot": "Шея"
 }

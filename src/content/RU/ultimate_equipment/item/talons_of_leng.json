@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">Finely laid gold filigree lines these ornately worked talons. Once donned, the <i>talons of Leng</i> grant the wearer a natural claw attack with each hand that deal 1d4 points of damage for a Medium wearer, or 1d3 points of damage for a Small wearer. These claw attacks have a +3 enhancement bonus on attack and damage rolls. On a critical hit, the target must succeed at a DC 20 Will save or become permanently confused as per the <i>insanity</i> spell. This is a mind-affecting effect.</p><p class=\"stat-block\">The wearer of the <i>talons of Leng</i> is immune to effects that grant the confused condition. For as long as she wears the talons, however, her Wisdom is reduced by 2, as alien voices constantly whisper through her head. The <i>talons of Leng</i> do not interfere with spellcasting, the use of handheld items, or wielding weapons.</p>", 
-    "name": "Talons of Leng", 
-    "weight": "1 lb.", 
-    "cl": "15th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Hands/Hands Slot Wondrous Items/Talons of Leng", 
-    "price": "67,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "33,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong transmutation", 
-    "type": "item"
+  "body": "<p>Эти изящно сделанные когти богато покрыты золотой филигранью. При ношении <dfn>когти Ленга</dfn> дают владельцу две естественных атаки когтями, обе с бонусом +3 (усиление) к проверкам атаки и урона. Носитель среднего размера наносит 1d4 урона каждым ударом когтями, небольшого размера - 1d3 урона. При критическом ударе когти вынуждают жертву пройти испытание Воли со СЛ 20. При провале цель навсегда впадает в замешательство (как в результате заклинания <a href=\"/spell/insanity\" class=\"link\">безумие</a>). Это воздействующий на разум эффект. Носитель невосприимчив к заклинаниям и способностям, вызывающим замешательство. Его <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> снижается на 2, пока он носит когти. <dfn>Когти Ленга</dfn> не мешают сотворять заклинания, держать предметы в руках или сражаться другим оружием (хотя носитель не может совершать атаки рукой, держащей другое оружие или предмет).</p>",
+  "name": "Когти Ленга",
+  "weight": "1 фнт.",
+  "cl": "15",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Hands/Hands Slot Wondrous Items/Talons of Leng",
+  "price": "67000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "33,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/feat/craftWondrousItem\" class=\"link\">создание волшебных вещиц</a>, <a href=\"/spell/insanity\" class=\"link\">безумие</a>, <a href=\"/spell/magicFangGreater\" class=\"link\">высший волшебный клык</a>.",
+      "Cost": "33500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное превращение",
+  "type": "item",
+  "engName": "Talons of Leng",
+  "slot": "Руки"
 }

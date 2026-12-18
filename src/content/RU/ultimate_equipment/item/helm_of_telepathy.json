@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This pale metal or ivory helm covers much of the head when worn. The wearer can use <i>detect thoughts</i> at will. Furthermore, he can send a telepathic message to anyone whose surface thoughts he is reading (allowing two-way communication). Once per day, the wearer of the helm can implant a <i>suggestion</i> (as the spell, Will DC 14 negates) along with his telepathic message.</p>", 
-    "name": "Helm of Telepathy", 
-    "weight": "3 lbs.", 
-    "cl": "5th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Head/Head Slot Wondrous Items/Helm of Telepathy", 
-    "price": "27,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "13,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint divination and enchantment", 
-    "type": "item"
+  "body": "<p>Этот тусклый металлический или костяной шлем закрывает большую часть головы. Носящий его может без ограничений применять <a href=\"/spell/detectThoughts\" class=\"link\">чтение мыслей</a>. Кроме того, он может отправлять телепатические послания всем, чьи поверхностные мысли читает (что дает двустороннюю связь). Один раз в день носящий шлем может сотворить <a href=\"/spell/suggestion\" class=\"link\">внушение</a> (аналогично заклинанию, испытание Воли со СЛ 14 отменяет эффект), передав его телепатически.</p>",
+  "name": "Шлем телепатии",
+  "weight": "3 фнт.",
+  "cl": "5",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Head/Head Slot Wondrous Items/Helm of Telepathy",
+  "price": "27000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "13,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/detectThoughts\" class=\"link\">чтение мыслей</a>, <a href=\"/spell/suggestion\" class=\"link\">внушение</a>",
+      "Cost": "13500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое прорицание и очарование",
+  "type": "item",
+  "engName": "Helm of telepathy",
+  "slot": "Голова"
 }

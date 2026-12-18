@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This mummified human hand hangs around a character's neck by a leather cord (taking up space as a magic necklace would). If a magic ring is placed on one of the fingers of the hand, the wearer benefits from the ring as if wearing it herself, and it does not count against her two-ring limit. The hand can wear only one ring at a time. Even without a ring, the hand itself allows its wearer to use <i>daylight</i> and <i>see invisibility</i> each once per day.</p>", 
-    "name": "Hand of Glory", 
-    "weight": "2 lbs.", 
-    "cl": "5th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Neck/Neck Slot Wondrous Items/Hand of Glory", 
-    "price": "8,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "4,000 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint varied", 
-    "type": "item"
+  "body": "<p>Эта мумифицированная кисть человеческой руки на кожаном ремешке носится на шее в качестве волшебного ожерелья. Если на один из ее пальцев надеть волшебное кольцо, оно действует на владельца, как если бы тот сам его носил, и преодолевает таким образом ограничение на два волшебных кольца. Носить одновременно можно только одно кольцо. Даже без кольца рука дает носящему способность применять по одному разу в день заклинания <a href=\"/spell/daylight\" class=\"link\">дневной свет</a> и <a href=\"/spell/seeInvisibility\" class=\"link\">увидеть невидимое</a>.</p>",
+  "name": "Рука славы",
+  "weight": "2 фнт.",
+  "cl": "5",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Neck/Neck Slot Wondrous Items/Hand of Glory",
+  "price": "8000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "4,000 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/animateDead\" class=\"link\">оживить мертвецов</a>, <a href=\"/spell/daylight\" class=\"link\">дневной свет</a>, <a href=\"/spell/seeInvisibility\" class=\"link\">увидеть невидимое</a>",
+      "Cost": "4000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабая смешанная",
+  "type": "item",
+  "engName": "Hand of glory",
+  "slot": "Шея"
 }

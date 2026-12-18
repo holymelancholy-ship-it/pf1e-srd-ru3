@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This sword is the size of a bastard sword. However, a <i>sun blade</i> is wielded as if it were a short sword with respect to weight and ease of use. In other words, the weapon appears to all viewers to be a bastard sword, and deals bastard sword damage, but the wielder feels and reacts as if the weapon were a short sword. Any individual able to use either a bastard sword or a short sword with proficiency is proficient in the use of a sun blade. Likewise, Weapon Focus and Weapon Specialization in short sword and bastard sword apply equally, but the benefits of those feats do not stack.</p><p class=\"stat-block\">In normal combat, the glowing golden blade of the weapon is equal to a <i>+2 bastard sword</i>. Against evil creatures, its enhancement bonus is +4. Against Negative Energy Plane creatures or undead creatures, the sword deals double damage (and &times;3 on a critical hit instead of the usual &times;2).</p><p class=\"stat-block\">The blade also has a special sunlight power. Once per day, the wielder can swing the blade vigorously above his head while speaking a command word. The <i>sun blade</i> then sheds a bright yellow radiance that acts like bright light and affects creatures susceptible to light as if it were natural sunlight. The radiance begins shining in a 10-foot radius around the sword wielder and extends outward at 5 feet per round for 10 rounds thereafter, to create a globe of light with a 60-foot radius. When the wielder stops swinging the sword, the radiance fades to a dim glow that persists for another minute before disappearing entirely. All sun blades are of good alignment, and any evil creature attempting to wield one gains one negative level. The negative level remains as long as the sword is in hand and disappears when the sword is no longer wielded. This negative level cannot be overcome in any way (including by <i>restoration</i> spells) while the sword is wielded.</p>", 
-    "name": "Sun Blade", 
-    "weight": "2 lbs.", 
-    "cl": "10th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Sun Blade", 
-    "price": "50,335 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "25,335 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate evocation", 
-    "type": "item"
+  "body": "<p>Этот меч с сияющим золотым клинком по размерам близок к бастарду, но он такой легкий и удобный, что пользоваться им можно как коротким мечом. При этом он наносит урон, как меч-бастард; с ним может обращаться любой, кто умеет пользоваться коротким мечом или мечом-бастардом. К нему можно применять черты <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a> и <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное оружие</a> и для короткого меча, и для меча-бастарда, но преимущества этих черт не складываются.</p><p>В обычном бою это оружие является +2 мечом-бастардом. Против злых существ его бонус усиления увеличивается до +4. Нежити или существам с Плана Негативной энергии такой меч наносит двойной урон (и тройной при критическом ударе вместо двойного).</p><p>У этого оружия также есть особая способность «солнечный свет». Один раз в день владелец оружия может раскрутить клинок над головой, произнеся при этом волшебное слово. <dfn>Солнечный клинок</dfn> при этом испускает яркое золотое сияние, создающее высокий уровень освещенности, и действует на уязвимых к свету существ как настоящий солнечный свет. В начале этот свет имеет радиус всего 10 футов, а потом расширяется в течение 10 раундов по 5 футов за раунд, до максимума в 60 футов. Когда владелец меча опускает его, сияние слабеет до низкого уровня освещенности, которое держится еще минуту, а затем гаснет. У всех <dfn>солнечных клинков</dfn> доброе мировоззрение, а любое злое существо, пытающееся взять такой клинок в руки, получает отрицательный уровень. Он сохраняется, пока меч в руках у существа, и исчезает, как только оно его выпустит - а пока меч в руках, убрать отрицательный уровень невозможно никакими средствами (включая заклинание <a href=\"/spell/restoration\" class=\"link\">восстановление</a>).</p>",
+  "name": "Солнечный клинок",
+  "weight": "2 фнт.",
+  "cl": "10",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Sun Blade",
+  "price": "50335 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "25,335 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/daylight\" class=\"link\">дневной свет</a>, создатель должен быть добрым",
+      "Cost": "25335 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее разрушение",
+  "type": "item",
+  "engName": "Sun blade"
 }

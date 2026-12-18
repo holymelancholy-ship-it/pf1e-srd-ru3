@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This <i>+1 heavy steel shield</i> is made of metal, but its color is a flat black that seems to absorb light. Once every 2 days, on command, it can disintegrate an object that it touches, as the spell but requiring a melee touch attack. This effect only functions as an attack&mdash;it can't be activated to target a creature or weapon as it strikes the shield.</p>", 
-    "name": "Absorbing Shield", 
-    "weight": "15 lbs.", 
-    "cl": "17th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Shields/Absorbing Shield", 
-    "price": "50,170 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "25,170 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong transmutation", 
-    "type": "item"
+  "body": "<p>Этот +1 тяжелый стальной щит сделан из черненого металла, полностью поглощающего свет. Раз в два дня владелец щита может применить эффект заклятия <a href=\"/spell/disintegrate\" class=\"link\">дезинтеграция</a> к любому предмету, которого этим щитом коснется. Для этого надо предпринять атаку касанием в ближнем бою - <a href=\"/spell/disintegrate\" class=\"link\">дезинтеграция</a> не срабатывает, если какое-то существо или оружие ударит по щиту само.</p>",
+  "name": "Поглощающий щит",
+  "weight": "15 фнт.",
+  "cl": "17",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Shields/Absorbing Shield",
+  "price": "50170 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "25,170 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/disintegrate\" class=\"link\">дезинтеграция</a>",
+      "Cost": "25170 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное превращение",
+  "type": "item",
+  "engName": "Absorbing shield",
+  "slot": "Щит"
 }

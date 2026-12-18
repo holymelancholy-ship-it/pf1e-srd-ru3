@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This dust looks like <i>dust of appearance</i> and is typically stored in the same manner. A creature or object touched by it becomes invisible (as <i>greater invisibility</i>). Normal vision can't see dusted creatures or objects, nor can they be detected by magical means, including <i>see invisibility</i> or <i>invisibility purge</i>. <i>Dust of appearance</i>, however, does reveal people and objects made invisible by <i>dust of disappearance</i>. Other factors, such as sound and smell, also allow possible detection. The <i>greater invisibility</i> bestowed by the dust lasts for 2d6 rounds. The invisible creature doesn't know when the duration will end.</p>", 
-    "name": "Dust of Disappearance", 
-    "weight": "&mdash", 
-    "cl": "7th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Dust of Disappearance", 
-    "price": "3,500 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "1,750 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate illusion", 
-    "type": "item"
+  "body": "<p>Этот порошок очень похож на <dfn>порошок видимости</dfn> и обычно хранится точно так же. Существо или предмет, которым его обсыпали, становится невидимым (как под заклинанием <a href=\"/spell/invisibilityGreater\" class=\"link\">высшая невидимость</a>). Его невозможно увидеть ни обычным зрением, ни волшебными средствами вроде заклинаний <a href=\"/spell/seeInvisibility\" class=\"link\">увидеть невидимое</a> или <a href=\"/spell/invisibilityPurge\" class=\"link\">сфера прозрения</a>. <dfn>Порошок видимости</dfn>, однако, нейтрализует его действие. Скрытых этим порошком также можно найти по звуку и по запаху. <a href=\"/spell/invisibilityGreater\" class=\"link\">Высшая невидимость</a> от этого порошка длится <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> раундов. Невидимое существо не знает, когда закончится время действия.</p>",
+  "name": "Порошок невидимости",
+  "weight": "&mdash",
+  "cl": "7",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Dust of Disappearance",
+  "price": "3500 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "1,750 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/invisibilityGreater\" class=\"link\">высшая невидимость</a>",
+      "Cost": "1750 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "средняя иллюзия",
+  "type": "item",
+  "engName": "Dust of disappearance"
 }

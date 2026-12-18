@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This <i>+2 hide armor</i> is made from rhinoceros hide. In addition to granting a +2 enhancement bonus to AC, it has a &ndash;1 armor check penalty and deals an additional 2d6 points of damage on any successful charge attack made by the wearer, including a mounted charge.</p>", 
-    "name": "Rhino Hide", 
-    "weight": "25 lbs.", 
-    "cl": "9th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Rhino Hide", 
-    "price": "5,165 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "2,665 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate transmutation", 
-    "type": "item"
+  "body": "<p>Этот +2 сыромятный доспех сделан из кожи носорога. Он дает +2 (усиление) к КБ и -1 штраф за доспехи. Существо в этой броне наносит дополнительные <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона при удачной атаке с разбега (в том числе верхом).</p>",
+  "name": "Носорожья шкура",
+  "weight": "25 фнт.",
+  "cl": "9",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Rhino Hide",
+  "price": "5165 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "2,665 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/bullStrength\" class=\"link\">бычья сила</a>",
+      "Cost": "2665 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее превращение",
+  "type": "item",
+  "engName": "Rhino hide",
+  "slot": "Броня"
 }

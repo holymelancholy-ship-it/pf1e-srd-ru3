@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This wavy blade is almost transparently thin, and glows with ethereal energy upon being grasped. In addition to being a <i>+3 ghost touch dagger</i>, it can cast <i>dispel magic </i>once per day.</p>", 
-    "name": "Spirit Blade", 
-    "weight": "1 lb.", 
-    "cl": "10th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Spirit Blade", 
-    "price": "48,502 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "24,402 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate abjuration", 
-    "type": "item"
+  "body": "<p>Это почти прозрачное тонкое оружие часто украшают странные лица и клубящийся туман. Помимо того, что он является +3 кинжалом призрачного прикосновения, он может разыгрывать <a href=\"/spell/dispelMagic\" class=\"link\">Рассеивание Магии</a> один раз в день.</p>",
+  "name": "Призрачное Лезвие",
+  "weight": "1 фнт.",
+  "cl": "10",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Spirit Blade",
+  "price": "48502 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "24,402 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/dispelMagic\" class=\"link\">Рассеивание Магии</a>, <a href=\"/spell/planeShift\" class=\"link\">Планарный Переход</a>, Создатель должен быть 9 уровня",
+      "Cost": "24402 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "Среднее преграждение",
+  "type": "item",
+  "engName": "Spirit blade"
 }

@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This crystal device is usually about 4 feet square and framed in metal or wood. The frame typically depicts dragons, demons, devils, genies, coiling nagas, or other powerful creatures that are well known for their magical powers. It can be hung or placed on a surface and then activated by giving a command word. The same command word deactivates the mirror. A <i>mirror of life trapping</i> has 15 extradimensional compartments within it. Any creature coming within 30 feet of the device and looking at its own reflection must make a DC 23 Will save or be trapped within the mirror in one of the cells. A creature not aware of the nature of the device always sees its own reflection. The probability of a creature seeing its reflection, and thus needing to make the saving throw, drops to 50% if the creature is aware that the mirror traps life and seeks to avoid looking at it (treat as a gaze attack).</p><p class=\"stat-block\">When a creature is trapped, it is taken bodily into the mirror. Size is not a factor, but constructs and undead are not trapped, nor are inanimate objects and other nonliving matter. A victim's equipment (including clothing and anything being carried) remains behind. If the mirror's owner knows the right command word, he can call the reflection of any creature trapped within to its surface and engage his powerless prisoner in conversation. Another command word frees the trapped creature. Each pair of command words is specific to each prisoner.</p><p class=\"stat-block\">If the mirror's capacity is exceeded, one victim (determined randomly) is set free in order to accommodate the latest one. If the mirror is destroyed (hardness 1, 5 hit points), all victims currently trapped in it are freed.</p>", 
-    "name": "Mirror of Life Trapping", 
-    "weight": "0 lbs.", 
-    "cl": "17th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Mirror of Life Trapping", 
-    "price": "200,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "descriptor": ""
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong abjuration", 
-    "type": "item"
+  "body": "<p>Это хрустальное зеркало обычно размером 4 фута вставлено в оправу из металла или дерева. На оправе, как правило, изображены <a href=\"/bestiary/beast/dragon\" class=\"link\">драконы</a>, <a href=\"/bestiary/beast/demon\" class=\"link\">демоны</a>, <a href=\"/bestiary/beast/devil\" class=\"link\">дьяволы</a>, <a href=\"/bestiary/beast/genie\" class=\"link\">гении</a>, <a href=\"/bestiary/beast/naga\" class=\"link\">наги</a> и иные знаменитые волшебные существа. Его можно повесить на стену или положить на что-либо, после чего включить волшебным словом (выключается оно тем же самым словом). В зеркале-ловушке есть 15 межпространственных «карманов». Любое существо, подошедшее к зеркалу на 30 футов или ближе и увидевшее свое отражение в нем, должно пройти испытание Воли со СЛ 23, и в случае провала зеркало втянет его в один из этих карманов. Не знающее природу зеркала существо всегда видит в нем свое отражение; если существо знает про эту опасность и пытается отвести взор, вероятность увидеть свое отражение равна 50% (работает как атака взглядом).</p><p>Пойманное зеркалом существо физически находится в зеркале. Размер не имеет значения, но на конструкции и нежить такая ловушка не действует, равно как и на неживые предметы и вещества. Снаряжение жертвы (включая одежду и все, что у нее в руках) остается вне зеркала. Если владелец зеркала знает правильное волшебное слово, он может вызвать в зеркале изображение любого пойманного существа и поговорить с беспомощным пленником. Еще одно волшебное слово освобождает пойманного; для каждого кармана в зеркале есть своя пара волшебных слов.</p><p>Если в зеркале не хватает места, одна из его прежних жертв (случайная) освобождается, а новая занимает ее место. Если зеркало уничтожить (твердость 1, 5 пунктов прочности), все его пленники немедленно освобождаются.</p>",
+  "name": "Зеркало-ловушка",
+  "weight": "50 фнт.",
+  "cl": "17",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Mirror of Life Trapping",
+  "price": "200000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "descriptor": ""
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/imprisonment\" class=\"link\">заключение</a>",
+      "Cost": "100000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное преграждение",
+  "type": "item",
+  "engName": "Mirror of life trapping"
 }

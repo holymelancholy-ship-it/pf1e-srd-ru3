@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This mallet is 8 feet long. If used as a weapon, it is the equivalent of a <i>+3 greatclub</i> and deals triple damage against inanimate objects. The wielder must have a Strength of at least 18 to wield it properly. Otherwise, she takes a &ndash;4 penalty on attack rolls.</p>", 
-    "name": "Maul of the Titans", 
-    "weight": "160 lbs.", 
-    "cl": "15th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Maul of the Titans", 
-    "price": "25,305 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "descriptor": ""
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong evocation", 
-    "type": "item"
+  "body": "<p>Эту кувалду длиной в 8 футов можно применять как +3 дубину. Она наносит тройной урон неживым объектам. Чтобы ею пользоваться, надо иметь <a href=\"/ability/strength\" class=\"link\">Силу</a> 18 или выше, в противном случае она налагает штраф -4 на атаки.</p>",
+  "name": "Титаническая кувалда",
+  "weight": "160 фнт.",
+  "cl": "15",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Maul of the Titans",
+  "price": "25305 зм",
+  "misc": {
+    "Construction Requirements": {
+      "descriptor": ""
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/clenchedFist\" class=\"link\">сжатый кулак</a>",
+      "Cost": "12805 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное разрушение",
+  "type": "item",
+  "engName": "Maul of the titans"
 }

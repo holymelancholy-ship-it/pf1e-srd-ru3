@@ -1,26 +1,28 @@
 {
-    "slot": "head", 
-    "name": "Helm of Comprehend Languages and Read Magic", 
-    "weight": "3 lbs.", 
-    "cl": "4th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Helm of Comprehend Languages and Read Magic", 
-    "type": "item", 
-    "price": "5,200 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "2,600 gp", 
-            "Requirements": "Craft Wondrous Item, comprehend languages, read magic"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "faint divination", 
-    "subtype": "head", 
-    "sections": [
-        {
-            "body": "<p>Appearing as a normal helmet, a <i>helm of comprehend languages and read magic</i> grants its wearer the ability to understand the spoken words of any creature and to read text in any language and any magical writing. The wearer gains a +5 competence bonus on Linguistics checks to understand messages written in incomplete, archaic, or exotic forms. Note that understanding a magical text does not necessarily imply spell use. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "Голова",
+  "name": "Шлем чтения и понимания",
+  "weight": "3 фнт.",
+  "cl": "4",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Helm of Comprehend Languages and Read Magic",
+  "type": "item",
+  "price": "5200 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "2600 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/comprehendLanguages\" class=\"link\">понимание языков</a>, <a href=\"/spell/readMagic\" class=\"link\">чтение магических текстов</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "слабое прорицание",
+  "subtype": "head",
+  "sections": [
+    {
+      "body": "<p>Appearing as a normal helmet, a <i>helm of comprehend languages and read magic</i> grants its wearer the ability to understand the spoken words of any creature and to read text in any language and any magical writing. The wearer gains a +5 competence bonus on Linguistics checks to understand messages written in incomplete, archaic, or exotic forms. Note that understanding a magical text does not necessarily imply spell use. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Helm of comprehend languages and read magic",
+  "body": "<p><dfn>Шлем чтения и понимания</dfn> выглядит вполне обычным шлемом, но носящий его может понимать речь любого существа и читать тексты на любом языке, включая магические письмена. У обладателя вещи появляется +5 к проверкам <a href=\"/skill/linguistics\" class=\"link\">Языкознания</a> при попытках понять неполные, архаичные или другие необычные тексты. Понимание магического текста само по себе не предполагает возможности использования заклинания.</p>"
 }

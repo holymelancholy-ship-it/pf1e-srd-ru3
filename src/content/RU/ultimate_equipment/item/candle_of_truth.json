@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This white tallow candle, when burned, calls into place a <i>zone of truth</i> spell (Will DC 13 negates) in a 5-foot radius centered on the candle. The zone lasts for 1 hour, while the candle burns. If the candle is snuffed before that time, the effect is ended and the candle ruined.</p>", 
-    "name": "Candle of Truth", 
-    "weight": "1/2 lb.", 
-    "cl": "3rd", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Candle of Truth", 
-    "price": "2,500 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "1,250 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint enchantment", 
-    "type": "item"
+  "body": "<p>Пока эта сальная свеча горит, в радиусе 5 футов от нее работает эффект заклинания <a href=\"/spell/zoneOfTruth\" class=\"link\">место истины</a> (испытание Воли со СЛ 13 отменяет). Свеча может гореть и давать этот эффект до 1 часа. Если ее погасить раньше, действие эффекта прерывается, а свеча теряет магию.</p>",
+  "name": "Свеча истины",
+  "weight": "0.5 фнт.",
+  "cl": "3",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Candle of Truth",
+  "price": "2500 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "1,250 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/zoneOfTruth\" class=\"link\">место истины</a>",
+      "Cost": "1250 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое очарование",
+  "type": "item",
+  "engName": "Candle of truth"
 }

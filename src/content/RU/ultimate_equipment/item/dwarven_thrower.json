@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This weapon functions as a <i>+2 warhammer</i> in the hands of most users. Yet in the hands of a dwarf, the warhammer gains an additional +1 enhancement bonus (for a total enhancement bonus of +3) and gains the <i>returning</i> special ability. It can be hurled with a 30-foot range increment. When hurled, a dwarven thrower deals an extra 2d8 points of damage against creatures of the giant subtype or an extra 1d8 points of damage against any other target.</p>", 
-    "name": "Dwarven Thrower", 
-    "weight": "5 lbs.", 
-    "cl": "10th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Dwarven Thrower", 
-    "price": "60,312 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "30,312 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate evocation", 
-    "type": "item"
+  "body": "<p>В руках большинства существ это оружие работает как +2 боевой молот. В руках <a href=\"/race/dwarf\" class=\"link\">дварфа</a> он получает +1 к бонусу усиления (что дает в сумме +3) и приобретает особое свойство возвращающийся. Он имеет шаг дистанции 30 футов; при попадании с дистанции он наносит дополнительно <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> урона существам подтипа «великан» или <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> урона любой другой цели.</p>",
+  "name": "Дварфийский летающий молот",
+  "weight": "5 фнт.",
+  "cl": "10",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Dwarven Thrower",
+  "price": "60312 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "30,312 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, создатель должен быть <a href=\"/race/dwarf\" class=\"link\">дварфом</a> минимум 10 уровня",
+      "Cost": "30312 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее разрушение",
+  "type": "item",
+  "engName": "Dwarven thrower"
 }

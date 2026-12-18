@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This black scabbard is engraved with intricate silver runes that depict all manner of bladed weapons. A <i>scabbard of keen edges</i> can shrink or enlarge to accommodate any knife, dagger, sword, or similar weapon up to and including a greatsword. Up to three times per day on command, the scabbard casts <i>keen edge</i> on any blade placed within it. Runes similar to those on the outside of the scabbard appear on a blade while it is under this <i>keen edge</i> effect.</p>", 
-    "name": "Scabbard of Keen Edges", 
-    "weight": "1 lb.", 
-    "cl": "5th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Scabbard of Keen Edges", 
-    "price": "16,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "descriptor": ""
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint transmutation", 
-    "type": "item"
+  "body": "<p>Эти ножны могут увеличиваться или уменьшаться так, чтобы подойти любому ножу, кинжалу, мечу и иному клинку, включая двуручный меч. До трех раз день эти ножны по волшебному слову накладывают заклинание <a href=\"/spell/keenEdge\" class=\"link\">острое лезвие</a> на любой находящийся в них клинок.</p>",
+  "name": "Ножны острых лезвий",
+  "weight": "1 фнт.",
+  "cl": "5",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Scabbard of Keen Edges",
+  "price": "16000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "descriptor": ""
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/keenEdge\" class=\"link\">острое лезвие</a>",
+      "Cost": "8000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое превращение",
+  "type": "item",
+  "engName": "Scabbard of keen edges"
 }

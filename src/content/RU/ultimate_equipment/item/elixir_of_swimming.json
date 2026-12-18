@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This elixir bestows swimming ability. An almost imperceptible magic sheath surrounds the drinker, allowing him to glide through the water easily (+10 competence bonus on Swim checks for 1 hour).</p>", 
-    "name": "Elixir of Swimming", 
-    "weight": "&mdash", 
-    "cl": "2nd", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Elixir of Swimming", 
-    "price": "250 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "125 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint transmutation", 
-    "type": "item"
+  "body": "<p>Выпивший этот эликсир лучше плавает; в воде его окружает почти необнаружимая магическая оболочка, дающая ему +10 (мастерство) к проверкам <a href=\"/skill/swim\" class=\"link\">Плавания</a> на 1 час.</p>",
+  "name": "Эликсир плавания",
+  "weight": "&mdash",
+  "cl": "2",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Elixir of Swimming",
+  "price": "250 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "125 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, создатель должен иметь хотя бы 5 пунктов в навыке <a href=\"/skill/swim\" class=\"link\">Плавание</a>",
+      "Cost": "125 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое превращение",
+  "type": "item",
+  "engName": "Elixir of swimming"
 }

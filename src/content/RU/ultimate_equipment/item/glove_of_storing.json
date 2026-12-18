@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This device is a single leather glove. On command, one item held in the hand wearing the glove disappears. The item can weigh no more than 20 pounds and must be able to be held in one hand. While stored, the item has negligible weight. With a snap of the fingers wearing the glove, the item reappears. A glove can only store one item at a time. Storing or retrieving the item is a free action. The item is shrunk down so small within the palm of the glove that it cannot be seen. Spell durations are not suppressed, but continue to expire. If the glove's effect is suppressed or dispelled, the stored item appears instantly. A <i>glove of storing</i> uses up the wearer's entire hands slot. The wearer may not use another item (even another glove of storing) that also uses the hands slot.</p>", 
-    "name": "Glove of Storing", 
-    "weight": "&mdash", 
-    "cl": "6th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Hands/Hands Slot Wondrous Items/Glove of Storing", 
-    "price": "10,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "5,000 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate transmutation", 
-    "type": "item"
+  "body": "<p>Носящий эту непарную кожаную перчатку может по волшебному слову заставить исчезнуть один предмет. Этот предмет не может весить более 20 фунтов, и персонаж должен быть способен держать его одной рукой. Находясь в волшебном пространстве перчатки, предмет почти ничего не весит. Когда носящий перчатку щелкнет пальцами, предмет появится вновь. В перчатке одновременно может храниться только один предмет; помещение его туда и вынимание оттуда являются свободными действиями. Сам он при этом становится таким маленьким, что его нельзя разглядеть; время действия заклинаний на предмете при этом не замирает, а продолжает идти. Если магия перчатки подавляется или рассиевается, предмет из нее тут же вываливается. Считается, что <dfn>вместительная перчатка</dfn> занимает обе руки при расчете места под волшебные предметы и не сочетается с ношением иных предметов данной категории (даже непарных).</p>",
+  "name": "Вместительная перчатка",
+  "weight": "&mdash",
+  "cl": "6",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Hands/Hands Slot Wondrous Items/Glove of Storing",
+  "price": "10000 зм одна перчатка",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "5,000 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/shrinkItem\" class=\"link\">уменьшение предмета</a>",
+      "Cost": "5000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее превращение",
+  "type": "item",
+  "engName": "Glove of storing",
+  "slot": "Руки"
 }

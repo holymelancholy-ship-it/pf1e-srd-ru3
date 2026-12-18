@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">These cloaks of famed elven design are enhanced to reflect the wearer's surroundings, aiding him in blending in with any terrain. When this plain gray cloak is worn with the hood drawn up around the head, the wearer gains a +5 competence bonus on Stealth checks.</p>", 
-    "name": "Cloak of Elvenkind", 
-    "weight": "1 lb.", 
-    "cl": "3rd", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Shoulders/Shoulders Slot Wondrous Items/Cloak of Elvenkind", 
-    "price": "2,500 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "1,250 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint illusion", 
-    "type": "item"
+  "body": "<p>Когда этот простой серый плащ носят, натянув на голову капюшон, он дает +5 (мастерство) к проверкам <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>.</p>",
+  "name": "Эльфийский Плащ",
+  "weight": "1 фнт.",
+  "cl": "3",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Shoulders/Shoulders Slot Wondrous Items/Cloak of Elvenkind",
+  "price": "2500 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "1,250 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/invisibility\" class=\"link\">невидимость</a>, создатель должен быть <a href=\"/race/elf\" class=\"link\">эльфом</a>",
+      "Cost": "1250 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабая иллюзия",
+  "type": "item",
+  "engName": "Cloak of elvenkind",
+  "slot": "Плечи"
 }

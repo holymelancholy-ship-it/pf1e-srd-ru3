@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">The wearer of this robe can cause the garment to display a shifting pattern of incredible hues, color after color cascading from the upper part of the robe to the hem in sparkling rainbows of dazzling light. The colors daze those near the wearer, conceal the wearer, and illuminate the surroundings. It takes 1 full round after the wearer speaks the command word for the colors to start flowing on the robe. The colors create the equivalent of a gaze attack with a 30-foot range. Those who look at the wearer are dazed for 1d4+1 rounds (Will DC 16 negates). This is a mind-affecting pattern effect.</p><p class=\"stat-block\">Every round of continuous scintillation of the robe gives the wearer better concealment. The miss chance on attacks against the wearer starts at 10% and increases by 10% each round until it reaches 50% (total concealment). Additionally the robe continuously illuminates a 30-foot radius. The effect can be used no more than a total of 10 rounds per day.</p>", 
-    "name": "Robe of Scintillating Colors", 
-    "weight": "1 lb.", 
-    "cl": "11th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Body/Body Slot Wondrous Items/Robe of Scintillating Colors", 
-    "price": "27,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "13,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate illusion", 
-    "type": "item"
+  "body": "<p>Носящий такую мантию может пускать по ней цветные узоры, светящиеся радугами и струящиеся сверху вниз. Это многоцветье вводит в ступор тех, кто находится рядом с ним, маскирует его самого и освещает все вокруг. После произнесения волшебного слова цвета начинают струиться через 1 полный раунд. Они действуют как атака взглядом по всем существам в радиусе 30 футов. Увидевшие эти узоры оказываются в ступоре на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1 раунд (испытание Воли со СЛ 16 отменяет). Это эффект типа узор, действующий на разум.</p><p>Каждый раунд, пока продолжается сияние, носящего мантию становится все труднее разглядеть. В начале вероятность промаха по нему равна 10%, и она увеличивается на 10% каждый раунд до 50% (когда персонаж становится практически невидим).</p><p>Мантия постоянно освещает все в радиусе 30 футов. Этот эффект можно применять не более 10 раундов в день.</p>",
+  "name": "Переливчатая мантия",
+  "weight": "1 фнт.",
+  "cl": "11",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Body/Body Slot Wondrous Items/Robe of Scintillating Colors",
+  "price": "27000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "13,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/blur\" class=\"link\">расплывчатость</a>, <a href=\"/spell/rainbowPattern\" class=\"link\">радужный узор</a>",
+      "Cost": "13500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "средняя иллюзия",
+  "type": "item",
+  "engName": "Robe of scintillating colors",
+  "slot": "Одежда"
 }

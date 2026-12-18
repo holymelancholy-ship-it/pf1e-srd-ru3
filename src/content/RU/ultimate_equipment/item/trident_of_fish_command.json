@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">The magical properties of this <i>+1 trident</i> with a 6-foot-long haft enable its wielder to charm up to 14 Hit Dice of aquatic animals as per the spell <i>charm animals</i> (Will DC 16 negates, animals get a +5 bonus if currently under attack by the wielder or her allies), no two of which can be more than 30 feet apart. The wielder can use this effect up to three times per day. The wielder can communicate with the animals as if using a <i>speak with animals</i> spell. Animals that successfully make their saving throws are free of control, but they will not approach within 10 feet of the trident.</p>", 
-    "name": "Trident of Fish Command", 
-    "weight": "4 lbs.", 
-    "cl": "7th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Trident of Fish Command", 
-    "price": "18,650 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "9,482 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate enchantment", 
-    "type": "item"
+  "body": "<p>Волшебные свойства этого +1 трезубца с шестифутовым древком позволяют владельцу очаровать до 14 КЗ подводных животных, как при помощи заклинания <a href=\"/spell/charmAnimal\" class=\"link\">приворот (животное)</a>. Испытание Воли со СЛ 16 отменяет этот эффект; животные получают +5 к испытанию, если их в данный момент атакует владелец трезубца или его союзники. Все животные должны быть в пределах 30 футов друг от друга. Этот эффект можно применять три раза в день; владелец трезубца может говорить с животными, как если бы он применял <a href=\"/spell/speakWithAnimals\" class=\"link\">разговор с животными</a>. Прошедшие испытание животные остаются неподконтрольны владельцу трезубца, но избегают приближаться к этому оружию на 10 футов или ближе.</p>",
+  "name": "Трезубец морского царя",
+  "weight": "4 фнт.",
+  "cl": "7",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Trident of Fish Command",
+  "price": "18650 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "9,482 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/charmAnimal\" class=\"link\">приворот (животное)</a>, <a href=\"/spell/speakWithAnimals\" class=\"link\">разговор сживотными</a>",
+      "Cost": "9482.5 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее очарование",
+  "type": "item",
+  "engName": "Trident of fish command"
 }

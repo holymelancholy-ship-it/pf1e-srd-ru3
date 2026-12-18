@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">A weapon of this type enables its wielder to determine the location, depth, kind, and number of aquatic predators within 680 feet. A <i>trident of warning</i> must be grasped and pointed in order for the character using it to gain such information, and scanning a hemisphere with a radius of 680 feet takes 1 round. The weapon is otherwise a <i>+2 trident</i>.</p>", 
-    "name": "Trident of Warning", 
-    "weight": "4 lbs.", 
-    "cl": "7th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Trident of Warning", 
-    "price": "10,115 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "5,215 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate divination", 
-    "type": "item"
+  "body": "<p>Этот +2 трезубец позволяет владельцу определять местонахождение, глубину, тип и количество подводных хищников в пределах 680 футов. Его для этого надо держать в руках, нацелив в определенном направлении, обзор полусферы при этом занимает 1 раунд.</p>",
+  "name": "Предупреждающий трезубец",
+  "weight": "4 фнт.",
+  "cl": "7",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Trident of Warning",
+  "price": "10115 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "5,215 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/locateCreature\" class=\"link\">поиск существа</a>",
+      "Cost": "5215 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее прорицание",
+  "type": "item",
+  "engName": "Trident of warning"
 }

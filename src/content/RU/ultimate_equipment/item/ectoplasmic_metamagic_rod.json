@@ -1,24 +1,29 @@
 {
-    "body": "<p class=\"stat-block\">The wielder can cast up to three spells per day that have full effect against incorporeal creatures, as though she were using the Ectoplasmic Spell feat.</p>", 
-    "name": "Ectoplasmic Metamagic Rod", 
-    "weight": "5 lbs.", 
-    "cl": "17th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Rings/Rods and Staves/Rods/Metamagic Rods/Ectoplasmic Metamagic Rod", 
-    "price": "Varies", 
-    "misc": {
-        "Construction Requirements": {
-            "Greater ectoplasmic metamagic rod": "12,250 gp", 
-            "Cost": "varies", 
-            "Lesser ectoplasmic metamagic rod": "1,500 gp", 
-            "Ectoplasmic metamagic rod": "5,500 gp"
-        }, 
-        "Ectoplasmic Metamagic Rod": {
-            "Greater ectoplasmic metamagic rod": "24,500 gp", 
-            "Lesser ectoplasmic metamagic rod": "3,000 gp", 
-            "Ectoplasmic metamagic rod": "11,000 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong (no school)", 
-    "type": "item"
+  "body": "<p>Владелец может разыгрывать до трех заклинаний в день до 6 круга включительно, которые полностью воздействуют на бестелесность существ, как если бы они использовали черту <a href=\"/feat/ectoplasmicSpell\" class=\"link\">Эктоплазматическое Заклинание</a>.</p>",
+  "name": "Метаскипетр Эктоплазматических Заклинаний, средний",
+  "weight": "5 фнт.",
+  "cl": "17",
+  "url": "pfsrd://Ultimate Equipment/Rules/Rings/Rods and Staves/Rods/Metamagic Rods/Ectoplasmic Metamagic Rod",
+  "price": "11000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Greater ectoplasmic metamagic rod": "12,250 gp",
+      "Cost": "varies",
+      "Lesser ectoplasmic metamagic rod": "1,500 gp",
+      "Ectoplasmic metamagic rod": "5,500 gp"
+    },
+    "Ectoplasmic Metamagic Rod": {
+      "Greater ectoplasmic metamagic rod": "24,500 gp",
+      "Lesser ectoplasmic metamagic rod": "3,000 gp",
+      "Ectoplasmic metamagic rod": "11,000 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftRod\" class=\"link\">Создание Скипетров</a>, <a href=\"/feat/ectoplasmicSpell\" class=\"link\">Эктоплазматическое Заклинание</a>",
+      "Cost": "5500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильная (без школы)",
+  "type": "item",
+  "engName": "Metamagic Rod, Ectoplasmic"
 }

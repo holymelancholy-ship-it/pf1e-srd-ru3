@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This silk <i>+1 shadow padded armor</i> is as dark as night and stitched with thread the color of dried blood. When worn by a rogue with the bleed talent, it increases the bleed damage of the rogue's sneak attacks by +1.</p>", 
-    "name": "Murderer's Blackcloth", 
-    "weight": "10 lbs.", 
-    "cl": "9th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Murderers Blackcloth", 
-    "price": "12,405 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "6,280 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate necromancy", 
-    "type": "item"
+  "body": "<p>Эта шелковая броня +1 теневая, темная, как ночь, сшитая нитками цвета высохшей крови. При ношении <a href=\"/class/rogue\" class=\"link\">плутом</a> со способностью кровотечение увеличивает урон кровотечения от скрытой атаки плута на +1.</p>",
+  "name": "Черная Рубаха Убийцы",
+  "weight": "10 фнт.",
+  "cl": "9",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Murderers Blackcloth",
+  "price": "12405 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "6,280 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/bleed\" class=\"link\">кровотечение</a>, <a href=\"/spell/invisibility\" class=\"link\">Невидимость</a>, <a href=\"/spell/silence\" class=\"link\">Тишина</a>",
+      "Cost": "6280 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "средняя некромантия",
+  "type": "item",
+  "engName": "Murderer's blackcloth",
+  "slot": "Броня"
 }

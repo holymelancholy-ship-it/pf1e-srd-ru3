@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This longsword has an enhancement bonus of +1 on the Material Plane, but on any elemental planes its enhancement bonus increases to +2. The +2 enhancement bonus also applies whenever the weapon is used against creatures native to the elemental planes. It operates as a <i>+3 longsword </i>on the Astral Plane and the Ethereal Plane, or when used against opponents native to either of those planes. On any other plane, or against any outsider, it functions as a <i>+4 longsword</i>.</p>", 
-    "name": "Sword of the Planes", 
-    "weight": "4 lbs.", 
-    "cl": "15th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Sword of the Planes", 
-    "price": "22,315 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "11,315 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong evocation", 
-    "type": "item"
+  "body": "<p>На Материальном плане это +1 длинный меч, а на любом из Стихийных планов - +2 длинный меч. Он также считается имеющим бонус +2 (усиление) против любых существ родом со Стихийных планов.</p><p>На Астральном и Эфирном планах он работает как +3 длинный меч, равно как и против любых существ родом оттуда. На всех остальных планах, а также против потусторонних существ оттуда он работает как +4 длинный меч.</p>",
+  "name": "Планарный меч",
+  "weight": "4 фнт.",
+  "cl": "15",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Weapons/Sword of the Planes",
+  "price": "22315 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "11,315 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/planeShift\" class=\"link\">планарный переход</a>",
+      "Cost": "11315 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное разрушение",
+  "type": "item",
+  "engName": "Sword of the planes"
 }

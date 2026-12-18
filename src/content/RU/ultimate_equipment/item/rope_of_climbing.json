@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">A 60-foot-long <i>rope of climbing</i> is no thicker than a wand, but it is strong enough to support 3,000 pounds. Upon command, the rope snakes forward, upward, downward, or in any other direction at 10 feet per round, attaching itself securely wherever its owner desires. It can unfasten itself and return in the same manner.</p><p class=\"stat-block\">A <i>rope of climbing</i> can be commanded to knot or unknot itself. This causes large knots to appear at 1-foot intervals along the rope. Knotting shortens the rope to a 50-foot length until the knots are untied, but lowers the DC of Climb checks while using it by 10. A creature must hold one end of the rope when its magic is invoked.</p>", 
-    "name": "Rope of Climbing", 
-    "weight": "3 lbs.", 
-    "cl": "3rd", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Rope of Climbing", 
-    "price": "3,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "descriptor": ""
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint transmutation", 
-    "type": "item"
+  "body": "<p><dfn>Веревка скалолаза</dfn> имеет 60 футов в длину и довольно тонка, но выдерживает вес до 3 000 фунтов. По волшебному слову она может ползти вперед, вверх, вниз или в любом другом направлении со скоростью 10 футов 3 раунд и прочно привязаться к тому месту, на которое укажет ее владелец. Веревка может сама отвязываться и возвращаться таким же образом.</p><p><dfn>Веревке скалолаза</dfn> можно приказать завязать или развязать узлы - при этом на ней появляются узлы с интервалом в 1 фут. От этого ее длина уменьшается до 50 футов, но с ее помощью СЛ проверок <a href=\"/skill/climb\" class=\"link\">Лазания</a> снижается на 10. Применяя магию веревки, персонаж должен держать ее за один из концов.</p>",
+  "name": "Веревка скалолаза",
+  "weight": "3 фнт.",
+  "cl": "3",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Rope of Climbing",
+  "price": "3000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "descriptor": ""
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/animateRope\" class=\"link\">оживить веревку</a>",
+      "Cost": "1500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое превращение",
+  "type": "item",
+  "engName": "Rope of climbing"
 }

@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This necklace is a heavy chain with a platinum medallion. The magic of the necklace wraps the wearer in a shell of fresh air, making him immune to all harmful vapors and gases (such as cloudkill and stinking cloud effects, as well as inhaled poisons) and allowing him to breathe, even underwater or in a vacuum.</p>", 
-    "name": "Necklace of Adaptation", 
-    "weight": "1 lb.", 
-    "cl": "7th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Neck/Neck Slot Wondrous Items/Necklace of Adaptation", 
-    "price": "9,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "4,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate transmutation", 
-    "type": "item"
+  "body": "<p>Это ожерелье представляет собой платиновый медальон на тяжелой цепочке. Его магия окутывает носящего свежим воздухом, делая его невосприимчивым к опасным газам и испарениям (вроде <a href=\"/spell/cloudkill\" class=\"link\">смертельного облака</a>, <a href=\"/spell/stinkingCloud\" class=\"link\">смрадного облака</a> или любых вдыхаемых ядов) и позволяя ему дышать даже под водой и в вакууме.</p>",
+  "name": "Ожерелье свободного дыхания",
+  "weight": "1 фнт.",
+  "cl": "7",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Neck/Neck Slot Wondrous Items/Necklace of Adaptation",
+  "price": "9000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "4,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/alterSelf\" class=\"link\">иной облик</a>",
+      "Cost": "4500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее превращение",
+  "type": "item",
+  "engName": "Necklace of adaptation",
+  "slot": "Шея"
 }

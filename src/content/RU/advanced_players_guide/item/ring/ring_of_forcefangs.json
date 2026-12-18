@@ -1,26 +1,28 @@
 {
-    "slot": "ring", 
-    "name": "Ring of Forcefangs", 
-    "weight": "&mdash", 
-    "cl": "9th", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Magic Items/Rings/Ring of Forcefangs", 
-    "type": "item", 
-    "price": "8,000 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "4,000 gp", 
-            "Requirements": "Forge Ring, Heighten Spell, magic missile"
-        }
-    }, 
-    "source": "Advanced Player's Guide", 
-    "aura": "moderate evocation", 
-    "subtype": "ring", 
-    "sections": [
-        {
-            "body": "<p>This band negates any force spell or spell-like ability targeted at the wearer. Doing so gives the ring a number of charges equal to the spell level of the incoming force effect. The ring can hold a maximum of nine charges. If an incoming force attack would charge the ring beyond this limit, the ring does not negate the attack or gain charges, and the attack affects the wearer normally. On command, the wearer can use the ring's charges to cast <i>magic missile</i>, unleashing one missile (1d4+1 force damage) per charge but no more than five missiles per round.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "Кольцо",
+  "name": "Кольцо Силового Клыка",
+  "weight": "&mdash",
+  "cl": "9",
+  "url": "pfsrd://Advanced Players Guide/Rules/Magic Items/Rings/Ring of Forcefangs",
+  "type": "item",
+  "price": "8000 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "4000 зм",
+      "Requirements": "<a href=\"/feat/forgeRing\" class=\"link\">Создание Колец</a>, <a href=\"/feat/heightenSpell\" class=\"link\">Повышенное Заклинание</a>, <a href=\"/spell/magicMissile\" class=\"link\">Волшебная Стрела</a>"
+    }
+  },
+  "source": "Advanced Player's Guide",
+  "aura": "среднее разрушение",
+  "subtype": "ring",
+  "sections": [
+    {
+      "body": "<p>This band negates any force spell or spell-like ability targeted at the wearer. Doing so gives the ring a number of charges equal to the spell level of the incoming force effect. The ring can hold a maximum of nine charges. If an incoming force attack would charge the ring beyond this limit, the ring does not negate the attack or gain charges, and the attack affects the wearer normally. On command, the wearer can use the ring's charges to cast <i>magic missile</i>, unleashing one missile (1d4+1 force damage) per charge but no more than five missiles per round.</p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Ring Of Forcefangs",
+  "body": "<p>Это кольцо отменяет любое силовое заклинание или псевдозаклинание, нацеленную на владельца. Любое применение на владельца подобного заклинания заряжает кольцо вместо эффекта. Количество зарядов, равно уровню заклинания эффекта входящей силы. Кольцо может содержать до девяти зарядов. Если входящая силовая атака зарядит кольцо сверх этого предела, атака влияет на владельца. По приказу владелец может использовать заряды кольца, чтобы использовать <a href=\"/spell/magicMissile\" class=\"link\">Волшебную Стрелу</a>, выпуская одну стрелу (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> + 1 силового урона) за заряд, но не более пяти стрел за раунд.</p>"
 }

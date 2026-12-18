@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">On command, this simple golden crown projects a blast of <i>searing light</i> (3d8 points of damage) once per day.</p>", 
-    "name": "Crown of Blasting, Minor", 
-    "weight": "1 lb.", 
-    "cl": "6th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Head/Head Slot Wondrous Items/Crown of Blasting/Minor", 
-    "price": "6,480 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "3,240 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate evocation", 
-    "type": "item"
+  "body": "<p>Один раз в день по волшебному слову эта простая золотая корона испускает <a href=\"/spell/searingLight\" class=\"link\">палящий свет</a> (<a href=\"/dice?notation=3d8&roll\" class=\"link\">3d8</a> урона).</p>",
+  "name": "Опаляющая корона, малая",
+  "weight": "1 фнт.",
+  "cl": "6",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Head/Head Slot Wondrous Items/Crown of Blasting/Minor",
+  "price": "6480 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "3,240 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/searingLight\" class=\"link\">палящий свет</a>",
+      "Cost": "3240 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее разрушение",
+  "type": "item",
+  "engName": "Crown of blasting, minor",
+  "slot": "Голова"
 }

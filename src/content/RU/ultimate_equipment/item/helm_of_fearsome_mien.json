@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This metal helm is made to look like the wearer has large fangs and other features resembling those of a fearsome predator. If the wearer is a barbarian, she can use the intimidating glare rage power whenever she rages. The helm has no effect if the wearer is not a barbarian (or another class with the rage class feature).</p>", 
-    "name": "Helm of Fearsome Mien", 
-    "weight": "4 lbs.", 
-    "cl": "1st", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Head/Head Slot Wondrous Items/Helm of Fearsome Mien", 
-    "price": "5,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "2,500 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint necromancy", 
-    "type": "item"
+  "body": "<p>Этот металлический шлем сделан так, что у владельца есть рога, клыки и другие особенности, напоминающие Ужасного хищника. Если владелец - <a href=\"/class/barbarian\" class=\"link\">варвар</a>, он может использовать Устрашающий Взгляд ярости всякий раз, когда он в Ярости. Шлем не действует, если владелец не <a href=\"/class/barbarian\" class=\"link\">варвар</a> (или другой класс без функции класса Ярость).</p>",
+  "name": "Шлем Ужасной Наружности",
+  "weight": "4 фнт.",
+  "cl": "1",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Head/Head Slot Wondrous Items/Helm of Fearsome Mien",
+  "price": "5000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "2,500 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание Волшебных Вещиц</a>, <a href=\"/spell/causeFear\" class=\"link\">Устрашение</a>",
+      "Cost": "2500 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабая некромантия",
+  "type": "item",
+  "engName": "Helm of fearsome mien",
+  "slot": "Голова"
 }

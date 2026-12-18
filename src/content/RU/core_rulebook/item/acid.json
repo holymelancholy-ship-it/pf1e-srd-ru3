@@ -1,15 +1,25 @@
 {
-    "body": "<p>You can throw a flask of acid as a splash weapon. Treat this attack as a ranged touch attack with a range increment of 10 feet. A direct hit deals 1d6 points of acid damage. Every creature within 5 feet of the point where the acid hits takes 1 point of acid damage from the splash.</p>", 
-    "name": "Acid", 
-    "weight": "1 lb.", 
-    "url": "pfsrd://Core Rulebook/Rules/Equipment/Goods And Services/Special Substances and Items/Acid", 
-    "price": "10 gp/flask", 
-    "misc": {
-        "null": {
-            "Gear Type": "Special Substances and Items", 
-            "Craft": "DC 15 Craft (Alchemy) Check"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "type": "item"
+  "body": "<p>Вы можете использовать склянку с кислотой как жидкостное оружие. Бросок склянки - это дистанционная атака касанием; шаг дистанции равен 10 футам. Прямое попадание наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона от кислоты, а любое существо, оказавшееся в радиусе 5 футов от места попадания, получает 1 пункт урона от брызг кислоты. Сложность создания с помощью навыка <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик) равна 15.</p>",
+  "name": "Кислота",
+  "weight": "1 фнт.",
+  "url": "pfsrd://Core Rulebook/Rules/Equipment/Goods And Services/Special Substances and Items/Acid",
+  "price": "10 зм",
+  "misc": {
+    "null": {
+      "Gear Type": "Special Substances and Items",
+      "Craft": "DC 15 Craft (Alchemy) Check"
+    },
+    "Weapon": {
+      "Dmg (S)": "1d6",
+      "Dmg (M)": "1d6",
+      "Critical": "x2",
+      "Range": "10 фт.",
+      "Type": "Кислота",
+      "Special": "Урон брызгами",
+      "Proficiency": "Алхимическое"
+    }
+  },
+  "source": "Core Rulebook",
+  "type": "item",
+  "engName": "Acid"
 }

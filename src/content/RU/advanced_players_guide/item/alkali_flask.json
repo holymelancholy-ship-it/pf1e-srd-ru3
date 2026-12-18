@@ -1,15 +1,25 @@
 {
-    "body": "<p id=\"alkali-flask\">This flask of caustic liquid reacts with an ooze's natural acids. You can throw an alkali flask as a splash weapon with a range increment of 10 feet. Against non-ooze creatures, an alkali flask functions as a normal flask of acid. Against oozes and other acid-based creatures, the alkali flask inflicts double damage. </p>", 
-    "name": "Alkali Flask", 
-    "weight": "1 lb.", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Gear/Goods and Services/Special Substances and Items/Alkali Flask", 
-    "price": "15 gp", 
-    "misc": {
-        "null": {
-            "Gear Type": "Special Substances and Items", 
-            "Craft DC": "20"
-        }
-    }, 
-    "source": "Advanced Player's Guide", 
-    "type": "item"
+  "body": "<p>Эта склянка едкой жидкости вступает в реакцию с кислотами и природными кислотами. Вы можете бросить щелочную колбу в качестве жидкостного оружия с шаг дистанции в 10 футов. Против существ, не выделяющих слизь (не жиж), щелочная склянка действует как обычная склянка кислоты.</p><p>Против жиж и кислотных существ щелочная колба наносит двойной урон. Сложность создания с помощью навыка <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик) равна 20.</p>",
+  "name": "Щелочная Колба",
+  "weight": "1 фнт.",
+  "url": "pfsrd://Advanced Players Guide/Rules/Gear/Goods and Services/Special Substances and Items/Alkali Flask",
+  "price": "15 зм",
+  "misc": {
+    "null": {
+      "Gear Type": "Special Substances and Items",
+      "Craft DC": "20"
+    },
+    "Weapon": {
+      "Dmg (S)": "1d6",
+      "Dmg (M)": "1d6",
+      "Critical": "x2",
+      "Range": "10 фт.",
+      "Type": "Кислота",
+      "Special": "Урон брызгами, см. текст",
+      "Proficiency": "Алхимическое"
+    }
+  },
+  "source": "Advanced Player's Guide",
+  "type": "item",
+  "engName": "Alkali Flask"
 }

@@ -1,15 +1,22 @@
 {
-    "body": "<p id=\"sneezing-powder\">This coarse yellowish-red powder is a splash weapon that causes uncontrollable sneezing for 1d4+1 rounds. Anyone standing in the square of impact must succeed on a DC 12 Fortitude save to resist the powder, while those in adjacent squares must make DC 8 Fortitude saves. Creatures affected by sneezing powder must make a DC 10 Fortitude save every round for the duration or be staggered until their next turn.</p>", 
-    "name": "Sneezing Powder", 
-    "weight": "2 lbs.", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Gear/Goods and Services/Special Substances and Items/Sneezing Powder", 
-    "price": "60 gp/pouch", 
-    "misc": {
-        "null": {
-            "Gear Type": "Special Substances and Items", 
-            "Craft DC": "25"
-        }
-    }, 
-    "source": "Advanced Player's Guide", 
-    "type": "item"
+  "body": "<p>Этот грубый желтовато-красный порошок - жидкостное оружия, которое вызывает неконтролируемое чихание в течение <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1 раунда. Любой, кто стоит в квадрате где разбилась колба с порошком, должен преуспеть в испытании Стойкости со СЛ 12, чтобы противостоять порошку, в то время как находящиеся в соседних квадратах должны преуспеть в испытании Стойкости со СЛ 8. Существа, на которых воздействует чихательный порошок, должны проходить испытание СЛ 10 каждый раунд в течение продолжительности или быть ошеломленными до следующего хода. Создание этого предмета - проверка <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) со СЛ 25.</p>",
+  "name": "Чихательный Порошок",
+  "weight": "2 фнт.",
+  "url": "pfsrd://Advanced Players Guide/Rules/Gear/Goods and Services/Special Substances and Items/Sneezing Powder",
+  "price": "60 зм",
+  "misc": {
+    "null": {
+      "Gear Type": "Special Substances and Items",
+      "Craft DC": "25"
+    },
+    "Weapon": {
+      "Range": "10 фт.",
+      "Type": "Отравление",
+      "Special": "Урон брызгами, см. текст",
+      "Proficiency": "Алхимическое"
+    }
+  },
+  "source": "Advanced Player's Guide",
+  "type": "item",
+  "engName": "Sneezing Powder"
 }

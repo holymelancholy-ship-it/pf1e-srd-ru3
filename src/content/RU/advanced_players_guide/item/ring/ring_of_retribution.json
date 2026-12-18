@@ -1,26 +1,28 @@
 {
-    "slot": "ring", 
-    "name": "Ring of Retribution", 
-    "weight": "&mdash", 
-    "cl": "13th", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Magic Items/Rings/Ring of Retribution", 
-    "type": "item", 
-    "price": "15,000 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "7,500 gp", 
-            "Requirements": "Forge Ring, Quicken Spell, fireball"
-        }
-    }, 
-    "source": "Advanced Player's Guide", 
-    "aura": "strong evocation", 
-    "subtype": "ring", 
-    "sections": [
-        {
-            "body": "<p>Once per day, the wearer of this charred bone ring may, as an immediate action, cause it to detonate in a 30-foot-radius burst that deals 10d6 points of fire damage (Reflex DC 14 half). If the wearer is killed by the detonation, all magical equipment he carries must also save or take fire damage, and all nonmagical equipment takes this damage with no saving throw. This explosion never destroys the ring.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "Кольцо",
+  "name": "Кольцо Возмездия",
+  "weight": "&mdash",
+  "cl": "13",
+  "url": "pfsrd://Advanced Players Guide/Rules/Magic Items/Rings/Ring of Retribution",
+  "type": "item",
+  "price": "15000 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "7500 зм",
+      "Requirements": "<a href=\"/feat/forgeRing\" class=\"link\">Создание Колец</a>, <a href=\"/feat/quickenSpell\" class=\"link\">Быстрое Заклинание</a>, <a href=\"/spell/fireball\" class=\"link\">Огненный Шар</a>"
+    }
+  },
+  "source": "Advanced Player's Guide",
+  "aura": "сильное разрушение",
+  "subtype": "ring",
+  "sections": [
+    {
+      "body": "<p>Once per day, the wearer of this charred bone ring may, as an immediate action, cause it to detonate in a 30-foot-radius burst that deals 10d6 points of fire damage (Reflex DC 14 half). If the wearer is killed by the detonation, all magical equipment he carries must also save or take fire damage, and all nonmagical equipment takes this damage with no saving throw. This explosion never destroys the ring.</p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Ring Of Retribution",
+  "body": "<p>Один раз в день носитель этого обугленного костяного кольца может в качестве прерывающего действия заставить его взорваться. Взрыв радиусом 30 футов, который наносит <a href=\"/dice?notation=10d6&roll\" class=\"link\">10d6</a> пунктов урона от огня (Реакции СЛ 14 половина). Если владелец погибает от взрыва, все магическое снаряжение, которое он несет, также должно пройти проверку или получить урон от огня, и все немагическое снаряжение получает это повреждение без проверки. Этот взрыв никогда не разрушает кольцо.</p>"
 }

@@ -1,25 +1,27 @@
 {
-    "slot": "none", 
-    "name": "Lantern of Revealing", 
-    "weight": "2 lbs.", 
-    "cl": "5th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Lantern of Revealing", 
-    "type": "item", 
-    "price": "30,000 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "15,000 gp", 
-            "Requirements": "Craft Wondrous Item, invisibility purge"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "faint evocation", 
-    "sections": [
-        {
-            "body": "<p>This lantern operates as a normal hooded lantern. While it is lit, it also reveals all invisible creatures and objects within 25 feet of it, just like the spell <i>invisibility purge</i>. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "none",
+  "name": "Светильник прозрения",
+  "weight": "2 фнт.",
+  "cl": "5",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Lantern of Revealing",
+  "type": "item",
+  "price": "30000 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "15000 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/invisibilityPurge\" class=\"link\">сфера прозрения</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "слабое разрушение",
+  "sections": [
+    {
+      "body": "<p>This lantern operates as a normal hooded lantern. While it is lit, it also reveals all invisible creatures and objects within 25 feet of it, just like the spell <i>invisibility purge</i>. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Lantern of revealing",
+  "body": "<p>Это обычный на вид фонарь. Если его зажечь, он показывает всех невидимых существ и предметы в радиусе 25 футов, подобно заклинанию <a href=\"/spell/invisibilityPurge\" class=\"link\">сфера прозрения</a>.</p>"
 }

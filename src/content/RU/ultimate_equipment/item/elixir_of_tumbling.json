@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This draught of liquid grants the drinker the ability to tumble about, avoiding attacks and moving carefully across nearly any surface, granting a +10 competence bonus on Acrobatics checks for 1 hour.</p>", 
-    "name": "Elixir of Tumbling", 
-    "weight": "&mdash", 
-    "cl": "5th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Elixir of Tumbling", 
-    "price": "250 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "125 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint transmutation", 
-    "type": "item"
+  "body": "<p>От глотка этого эликсира существо обретает удивительные акробатические способности, получая +10 (мастерство) к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a> на 1 час.</p>",
+  "name": "Эликсир акробатики",
+  "weight": "&mdash",
+  "cl": "5",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Elixir of Tumbling",
+  "price": "250 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "125 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/catGrace\" class=\"link\">кошачья грация</a>",
+      "Cost": "125 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое превращение",
+  "type": "item",
+  "engName": "Elixir of tumbling"
 }

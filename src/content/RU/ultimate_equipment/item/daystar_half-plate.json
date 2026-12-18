@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This glowing <i>+1 half-plate</i> is decorated with various images of the sun and depictions of nature. At will, the wearer can command the armor to shine with a <i>daylight</i> spell for 10 minutes. Once per day, the wearer can command it to shine as per the <i>sunburst</i> spell. The <i>sunburst</i> is centered on the wearer and the wearer is immune to its effects.</p>", 
-    "name": "Daystar Half-Plate", 
-    "weight": "50 lbs.", 
-    "cl": "15th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Daystar Half-Plate", 
-    "price": "81,250 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "41,000 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong evocation", 
-    "type": "item"
+  "body": "<p>Серебристый блеск этого +1 Кольчужно-Латного Доспеха заставляет его искриться даже в самом слабом свете. По желанию владелец может приказать доспеху сиять как будто тот затронут заклинанием <a href=\"/spell/daylight\" class=\"link\">Дневной Свет</a> в течение 10 минут. Один раз в день владелец может приказать доспеху сиять в соответствии с заклинанием <a href=\"/spell/sunburst\" class=\"link\">Солнечная Вспышка</a>.</p>",
+  "name": "Дневная Звезда",
+  "weight": "50 фнт.",
+  "cl": "15",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Daystar Half-Plate",
+  "price": "81250 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "41,000 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/daylight\" class=\"link\">Дневной Свет</a>, <a href=\"/spell/sunburst\" class=\"link\">Солнечная Вспышка</a>",
+      "Cost": "41000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное разрушение",
+  "type": "item",
+  "engName": "Daystar half-plate",
+  "slot": "Броня"
 }

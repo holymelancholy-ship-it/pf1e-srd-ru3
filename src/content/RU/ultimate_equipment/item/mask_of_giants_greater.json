@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">A <i>greater mask of giants</i> has all the powers of a <i>lesser mask of giants</i>, plus it grants additional abilities in giant form. If the form has any of the following abilities, the wearer gains the listed ability: rend (2d6 damage), regeneration 5 (acid or fire), rock catching, rock throwing (range 60 feet, 2d6 damage). If the chosen giant form has immunity or resistance to any energy type, the wearer gains resistance 20 to that energy type when in giant form. If the giant form has vulnerability to an energy type, the wearer gains that vulnerability when in giant form. In giant form, the wearer gains a +6 size bonus to Strength, a &ndash;2 penalty to Dexterity, a +4 size bonus to Constitution, and a +4 natural armor bonus.</p>", 
-    "name": "Mask of Giants, greater", 
-    "weight": "1 lb.", 
-    "cl": "13th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Head/Head Slot Wondrous Items/Mask of Giants/greater", 
-    "price": "90,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "45,000 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong transmutation", 
-    "type": "item"
+  "body": "<p>Эта деревянная маска изображает злобного гуманоида с огромным носом и ушами. Если у владельца есть особенность класса дикой формы, маска позволяет ему использовать дикую форму, чтобы принять форму гуманоида с гигантским подтипом. Формами, которые допускает великая маска гигантов, являются <a href=\"/bestiary/beast/ogre\" class=\"link\">огр</a>, <a href=\"/bestiary/beast/troll\" class=\"link\">тролль</a>, <a href=\"/bestiary/beast/fireGiant\" class=\"link\">огненный великан</a>, <a href=\"/bestiary/beast/frostGiant\" class=\"link\">морозный великан</a> или <a href=\"/bestiary/beast/stoneGiant\" class=\"link\">каменный великан</a>. Если у формы есть какая-либо из следующих способностей, ее обладатель получает перечисленную способность: Ночное Зрение 60 футов, сумеречное зрение, нюх, раздирание (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона), регенерация 5 (кислота или огонь), ловля камня, метание камня (дальность 60 футов, повреждение <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>). Если выбранная гигантская форма имеет иммунитет или Сопротивляемость к любому типу энергии, владелец получает Сопротивляемость 20 к этому типу энергии, когда находится в гигантской форме. Если гигантская форма обладает уязвимостью к типу энергии, владелец получает эту уязвимость, когда находится в гигантской форме. В гигантской форме владелец получает бонус +6 к <a href=\"/ability/strength\" class=\"link\">Силе</a>, -2 штраф к <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>, бонус +4 к <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> и бонус +4 к естественной брони.</p>",
+  "name": "Маска Великанов (великая)",
+  "weight": "1 фнт.",
+  "cl": "13",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Head/Head Slot Wondrous Items/Mask of Giants/greater",
+  "price": "90000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "45,000 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание Волшебных Вещиц</a>, <a href=\"/spell/giantFormI\" class=\"link\">Облик Великана I</a>",
+      "Cost": "45000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное превращение",
+  "type": "item",
+  "engName": "Mask of giants (greater)",
+  "slot": "Голова"
 }

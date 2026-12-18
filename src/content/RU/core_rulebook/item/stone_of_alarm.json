@@ -1,25 +1,27 @@
 {
-    "slot": "none", 
-    "name": "Stone of Alarm", 
-    "weight": "2 lbs.", 
-    "cl": "3rd", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Stone of Alarm", 
-    "type": "item", 
-    "price": "2,700 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "1,350 gp", 
-            "Requirements": "Craft Wondrous Item, alarm"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "faint abjuration", 
-    "sections": [
-        {
-            "body": "<p>This stone cube, when given the command word, affixes itself to any object. If that object is touched thereafter by anyone who does not first speak that same command word, the stone emits a piercing screech for 1 hour that can be heard up to a quarter-mile away (assuming no intervening barriers). </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "none",
+  "name": "Камень тревоги",
+  "weight": "2 фнт.",
+  "cl": "3",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Stone of Alarm",
+  "type": "item",
+  "price": "2700 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "1350 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/alarm\" class=\"link\">сигнал тревоги</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "слабое преграждение",
+  "sections": [
+    {
+      "body": "<p>This stone cube, when given the command word, affixes itself to any object. If that object is touched thereafter by anyone who does not first speak that same command word, the stone emits a piercing screech for 1 hour that can be heard up to a quarter-mile away (assuming no intervening barriers). </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Stone of alarm",
+  "body": "<p>Этот каменный кубик, если произнести волшебное слово, прикрепляется к любому предмету. Если этого предмета впоследствии касается кто-либо не сказавший волшебного слова, то камень испускает истошный визг, который длится в течение часа и слышен за четверть мили (в отсутствие преград для звука).</p>"
 }

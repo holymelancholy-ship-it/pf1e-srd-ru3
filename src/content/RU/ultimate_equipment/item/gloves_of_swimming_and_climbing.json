@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">These apparently normal lightweight gloves are obviously made for use outdoors. They grant a +5 competence bonus on Swim checks and Climb checks. Both gloves must be worn for the magic to be effective.</p>", 
-    "name": "Gloves of Swimming and Climbing", 
-    "weight": "&mdash", 
-    "cl": "5th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Hands/Hands Slot Wondrous Items/Gloves of Swimming and Climbing", 
-    "price": "6,250 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "3,125 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint transmutation", 
-    "type": "item"
+  "body": "<p>Эти тонкие перчатки дают +5 к проверкам <a href=\"/skill/swim\" class=\"link\">Плавания</a> и <a href=\"/skill/climb\" class=\"link\">Лазания</a>. Они работают, только если их носить вместе.</p>",
+  "name": "Перчатки плавания и лазания",
+  "weight": "&mdash",
+  "cl": "5",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Hands/Hands Slot Wondrous Items/Gloves of Swimming and Climbing",
+  "price": "6250 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "3,125 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/bullStrength\" class=\"link\">бычья сила</a>, <a href=\"/spell/catGrace\" class=\"link\">кошачья грация</a>",
+      "Cost": "3125 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое превращение",
+  "type": "item",
+  "engName": "Gloves of swimming and climbing",
+  "slot": "Руки"
 }

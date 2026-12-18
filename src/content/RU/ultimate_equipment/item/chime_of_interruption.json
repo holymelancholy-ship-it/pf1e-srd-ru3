@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This instrument can be struck once every 10 minutes, and its resonant tone lasts for 3 full minutes.</p><p class=\"stat-block\">While the chime is resonating, no spell requiring a verbal component can be cast within a 30-foot radius of the chime unless the caster can make a concentration check (DC 15 + the spell's level).</p>", 
-    "name": "Chime of Interruption", 
-    "weight": "1 lb.", 
-    "cl": "7th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Chime of Interruption", 
-    "price": "16,800 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "8,400 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate evocation", 
-    "type": "item"
+  "body": "<p>Применять этот колокольчик можно один раз в 10 минут, а его отзвуки слышны каждый раз по 3 минуты.</p><p>Пока слышны отзвуки, в радиусе 30 футов от колокольчика невозможно применять заклинания со словесными компонентами, не пройдя предварительно проверку концентрации (СЛ 15 + уровень заклинания).</p>",
+  "name": "Отвлекающий колокольчик",
+  "weight": "1 фнт.",
+  "cl": "7",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Chime of Interruption",
+  "price": "16800 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "8,400 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/shout\" class=\"link\">вопль</a>",
+      "Cost": "8400 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее разрушение",
+  "type": "item",
+  "engName": "Chime of interruption"
 }

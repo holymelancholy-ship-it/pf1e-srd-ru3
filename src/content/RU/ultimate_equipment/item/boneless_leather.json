@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This suit of <i>+1 leather</i> gives its wearer the ability to twist and contort her body in virtually any direction. She gains a +5 bonus on Escape Artist checks, a +5 bonus on Acrobatics checks to reduce damage from falls, a +5 bonus to CMD, and DR 5/piercing or slashing.</p>", 
-    "name": "Boneless Leather", 
-    "weight": "15 lbs.", 
-    "cl": "3rd", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Boneless Leather", 
-    "price": "12,160 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "6,160 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint transmutation", 
-    "type": "item"
+  "body": "<p>Этот костюм из кожи +1 дает своему владельцу возможность искривлять и деформировать свое тело практически в любом направлении. Он получает +5 бонус на проверки <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливость</a>, +5 бонус на проверки <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a>, чтобы уменьшить урон от падений, +5 бонус к ЗБМ и СУ 5/колющий или рубящий.</p>",
+  "name": "Кожаный Доспех Изворотливости",
+  "weight": "15 фнт.",
+  "cl": "3",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Boneless Leather",
+  "price": "12160 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "6,160 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/alterSelf\" class=\"link\">Иной Облик</a>, у создателя должно быть 5 рангов в навыках <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> и <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливость</a>",
+      "Cost": "6160 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое превращение",
+  "type": "item",
+  "engName": "Boneless leather",
+  "slot": "Броня"
 }

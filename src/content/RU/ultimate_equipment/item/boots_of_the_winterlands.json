@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">The wearer of these boots is able to travel across snow at her normal speed, leaving no tracks. Additionally, the boots enable her to travel at normal speed across the slipperiest ice (horizontal surfaces only, not vertical or sharply slanted ones) without falling or slipping. Finally, <i>boots of the winterlands</i> warm the wearer, as if she were affected by an <i>endure elements</i> spell.</p>", 
-    "name": "Boots of the Winterlands", 
-    "weight": "1 lb.", 
-    "cl": "5th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Feet/Feet Slot Wondrous Items/Boots of the Winterlands", 
-    "price": "2,500 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "1,250 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "faint abjuration and transmutation", 
-    "type": "item"
+  "body": "<p>Эта обувь обладает сразу рядом полезных свойств. Во-первых, носящий ее может двигаться по снегу с обычной скоростью, не оставляя следов. Во-вторых, он способен перемещаться с нормальной скоростью даже по самому скользкому льду (только по горизонтали, не по вертикали и не по очень крутым склонам), не скользя и не падая. Наконец, они его греют, словно заклинание <a href=\"/spell/endureElements\" class=\"link\">защита от непогоды</a>.</p>",
+  "name": "Чудесные унты",
+  "weight": "1 фнт.",
+  "cl": "5",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Feet/Feet Slot Wondrous Items/Boots of the Winterlands",
+  "price": "2500 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "1,250 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/catGrace\" class=\"link\">кошачья грация</a>, <a href=\"/spell/endureElements\" class=\"link\">защита от непогоды</a>, <a href=\"/spell/passWithoutTrace\" class=\"link\">бесследныЙ шаг</a>",
+      "Cost": "1250 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "слабое преграждение и превращение",
+  "type": "item",
+  "engName": "Boots of the winterlands",
+  "slot": "Ноги"
 }

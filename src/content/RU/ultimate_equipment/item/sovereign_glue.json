@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This pale amber substance is thick and viscous. Because of its particular powers, it can be contained only in a flask whose inside has been coated with 1 ounce of <i>salve of slipperiness</i>, and each time any of the bonding agent is poured from the flask, a new application of the <i>salve of slipperiness</i> must be put in the flask within 1 round to prevent the remaining glue from adhering to the side of the container. A flask of <i>sovereign glue</i>, when found, holds anywhere from 1 to 7 ounces of the stuff (1d8&ndash;1, minimum 1), with the other ounce of the flask's capacity taken up by the <i>salve of slipperiness</i>. One ounce of this adhesive covers 1 square foot of surface, bonding virtually any two substances together in a permanent union. The glue takes 1 round to set. If the objects are pulled apart (a move action) before that time has elapsed, that application of the glue loses its stickiness and is worthless. If the glue is allowed to set, then attempting to separate the two bonded objects has no effect, except when <i>universal solvent</i> is applied to the bond. <i>Sovereign glue</i> is dissolved by <i>universal solvent</i>.</p><p class=\"stat-block\">The price and creation cost given are per ounce.</p>", 
-    "name": "Sovereign Glue", 
-    "weight": "&mdash", 
-    "cl": "20th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Sovereign Glue", 
-    "price": "2,400 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "descriptor": ""
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong transmutation", 
-    "type": "item"
+  "body": "<p>Это очень густое и липкое бледно-янтарное вещество. Хранить его можно только в емкости, предварительно обработанной унцией <dfn>скользкой мази</dfn>. Каждый раз, когда применяется клей из емкости, в течение 1 раунда после этого в емкость надо добавить еще унцию <dfn>скользкой мази</dfn>, чтобы не дать клею присохнуть. В только что найденной склянке с <dfn>абсолютным клеем</dfn> может быть от 1 до 7 унций клея (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>-1, минимум 1), а одна унция всегда занята <dfn>скользкой мазью</dfn>. Одной унцией клея можно покрыть квадратный фут поверхности, накрепко сцепляя им практически что угодно. Клей затвердевает за 1 раунд. Если до этого момента предметы растащить (сопутствующее действие), клей теряет липкость и становится бесполезен. Если дать ему затвердеть, то разделить предметы впоследствии невозможно без применения <dfn>универсального растворителя</dfn>, который справляется с <dfn>абсолютным клеем</dfn>.</p>",
+  "name": "Абсолютный клей",
+  "weight": "&mdash",
+  "cl": "20",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Sovereign Glue",
+  "price": "2400 зм за унцию",
+  "misc": {
+    "Construction Requirements": {
+      "descriptor": ""
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/makeWhole\" class=\"link\">ремонт</a>",
+      "Cost": "1200 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное превращение",
+  "type": "item",
+  "engName": "Sovereign glue"
 }

@@ -1,13 +1,24 @@
 {
-    "body": "<p class=\"stat-block\">This armor is crafted by dwarven stonesmiths from alchemically strengthened plates of basalt. Stoneplate is heavy and unwieldy, but offers incredible protection to its wearer. It is primarily used by dwarven druids who cannot wear metal armor.</p>", 
-    "name": "Stoneplate", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Arms And Armor/Armor/Armor and Shields/Stoneplate", 
-    "price": "1,800 gp", 
-    "misc": {
-        "Stoneplate": {
-            "Armor Bonus": "+9"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "type": "item"
+  "body": "<p>Сотворённый дварфийскими мастерами из алхимически усиленных базальтовых плит, каменный доспех тяжёл и громоздок, но даёт невероятную защиту носителю. Обычно он предназначен для <a href=\"/race/dwarf\" class=\"link\">дварфов</a>-<a href=\"/class/druid\" class=\"link\">друидов</a>.</p>",
+  "name": "Каменный доспех",
+  "url": "pfsrd://Ultimate Equipment/Rules/Arms And Armor/Armor/Armor and Shields/Stoneplate",
+  "price": "1800 зм",
+  "misc": {
+    "Stoneplate": {
+      "Armor Bonus": "+9"
+    },
+    "Armor": {
+      "Armor Type": "Тяжелая броня",
+      "Armor Bonus": "+9",
+      "Max Dex Bonus": "+1",
+      "Armor Check Penalty": "-6",
+      "Arcane Spell Failure Chance": "35%",
+      "Speed (30 ft.)": "15 фт.",
+      "Speed (20 ft.)": "10 фт."
+    }
+  },
+  "source": "Ultimate Equipment",
+  "type": "item",
+  "engName": "Stoneplate",
+  "weight": "75 фнт."
 }

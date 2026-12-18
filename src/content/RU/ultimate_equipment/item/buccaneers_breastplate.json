@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This <i>+1 breastplate</i> is made of shining amber metal and decorated with faint motifs of the waves and water. It allows the wearer to continually utilize the effects of the spell <i>water walk</i>. If a creature puts on the armor while underwater, the wearer is borne toward the surface at a rate of 60 feet per round.</p>", 
-    "name": "buccaneer's breastplate", 
-    "weight": "30 lbs.", 
-    "cl": "9th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/buccaneers breastplate", 
-    "price": "23,850 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "12,100 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate transmutation", 
-    "type": "item"
+  "body": "<p>Нагрудник +1 сделан из синеватого металла и украшен морскими мотивами. Это позволяет владельцу постоянно использовать эффекты заклинания <a href=\"/spell/waterWalk\" class=\"link\">Хождение По Воде</a>. Если существо надевает броню, находясь под водой, носитель переносится к поверхности со скоростью 60 футов за раунд.</p>",
+  "name": "Нагрудник Буканьера",
+  "weight": "30 фнт.",
+  "cl": "9",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/buccaneers breastplate",
+  "price": "23850 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "12,100 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/waterWalk\" class=\"link\">Хождение По Воде</a>",
+      "Cost": "12100 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее превращение",
+  "type": "item",
+  "engName": "Buccaneer's breastplate",
+  "slot": "Броня"
 }

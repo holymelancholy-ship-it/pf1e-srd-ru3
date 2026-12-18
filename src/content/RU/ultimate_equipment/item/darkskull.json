@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This skull, carved from ebony, is wholly evil. Wherever the skull goes, the area around it is treated as though an <i>unhallow</i> spell had been cast with the skull as the touched point of origin. Each <i>darkskull</i> has a single spell effect tied to it. This spell is from the standard list given in the <i>unhallow</i> spell description, and it cannot be changed.</p>", 
-    "name": "Darkskull", 
-    "weight": "5 lbs.", 
-    "cl": "9th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Darkskull", 
-    "price": "60,000 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "30,000 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate evocation [evil]", 
-    "type": "item"
+  "body": "<p>Этот череп, вырезанный из эбенового дерева, источает зло. Куда бы его ни поместили, область вокруг него оказывается под действием эффекта <a href=\"/spell/unhallow\" class=\"link\">посвящения злу</a>, с центром на черепе. К каждому <dfn>черному черепу</dfn> также привязано одно заклинание из стандартного списка совместимых с <a href=\"/spell/unhallow\" class=\"link\">посвящением злу</a>, и поменять его нельзя.</p>",
+  "name": "Черный череп",
+  "weight": "5 фнт.",
+  "cl": "9",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Darkskull",
+  "price": "60000 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "30,000 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/unhallow\" class=\"link\">посвящение злу</a>, создатель должен быть злым",
+      "Cost": "30000 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее разрушение (зло)",
+  "type": "item",
+  "engName": "Darkskull"
 }

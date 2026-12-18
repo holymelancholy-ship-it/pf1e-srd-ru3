@@ -1,26 +1,28 @@
 {
-    "slot": "armor", 
-    "name": "Rhino Hide", 
-    "weight": "25 lbs.", 
-    "cl": "9th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Armor/Specific Armors/Rhino Hide", 
-    "type": "item", 
-    "price": "5,165 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "2,665 gp", 
-            "Requirements": "Craft Magic Arms and Armor, bull's strength"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "moderate transmutation", 
-    "subtype": "armor", 
-    "sections": [
-        {
-            "body": "<p>This <i>+2 hide armor</i> is made from rhinoceros hide. In addition to granting a +2 enhancement bonus to AC, it has a &ndash;1 armor check penalty and deals an additional 2d6 points of damage on any successful charge attack made by the wearer, including a mounted charge. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "Броня",
+  "name": "Носорожья шкура",
+  "weight": "25 фнт.",
+  "cl": "9",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Armor/Specific Armors/Rhino Hide",
+  "type": "item",
+  "price": "5165 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "2665 зм",
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/bullStrength\" class=\"link\">бычья сила</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "среднее превращение",
+  "subtype": "armor",
+  "sections": [
+    {
+      "body": "<p>This <i>+2 hide armor</i> is made from rhinoceros hide. In addition to granting a +2 enhancement bonus to AC, it has a &ndash;1 armor check penalty and deals an additional 2d6 points of damage on any successful charge attack made by the wearer, including a mounted charge. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Rhino hide",
+  "body": "<p>Этот +2 сыромятный доспех сделан из кожи носорога. Он дает +2 (усиление) к КБ и -1 штраф за доспехи. Существо в этой броне наносит дополнительные <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона при удачной атаке с разбега (в том числе верхом).</p>"
 }

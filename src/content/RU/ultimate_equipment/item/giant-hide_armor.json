@@ -1,30 +1,36 @@
 {
-    "body": "<p class=\"stat-block\">This drooping, many-folded suit of <i>+3 hide armor</i> is made from the tanned skin of an actual giant. Once per day on command, the wearer can grow to match the size of the appropriate giant, as if using <i>giant form I</i> (ogre, hill giant, stone giant, fire giant, frost giant, or troll) or <i>giant form II</i> (cloud giant or storm giant). This transformation lasts up to 15 minutes, and ends when the wearer commands.</p><p class=\"stat-block\">Most good folk consider wearing the skins of intelligent creatures to be abhorrent. Giants gain a +2 morale bonus on attack and damage rolls against the wearer, or +4 if the wearer's armor is made from the same kind of giant as the attacker.</p>", 
-    "name": "Giant-Hide Armor", 
-    "weight": "25lbs.", 
-    "cl": "15th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Giant-Hide Armor", 
-    "price": "Varies", 
-    "misc": {
-        "Construction Requirements": {
-            "Troll": "29,665 gp", 
-            "Cloud giant": "34,665 gp", 
-            "Ogre": "19,660 gp", 
-            "Stone, fire, or frost giant": "27,165 gp", 
-            "Storm giant": "38,415 gp", 
-            "Hill Giant": "23,415 gp", 
-            "Cost": "varies"
-        }, 
-        "Giant-Hide Armor": {
-            "Troll": "59,165 gp", 
-            "Cloud giant": "69,165 gp", 
-            "Ogre": "39,165 gp", 
-            "Stone, fire, or frost giant": "54,165 gp", 
-            "Storm giant": "76,665 gp", 
-            "Hill Giant": "46,665 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "strong transmutation", 
-    "type": "item"
+  "body": "<p>Этот свисающий, многослойный Сыромятный Доспех +3 сделан из загорелой кожи настоящего великана. Один раз в день по приказу владелец может вырасти, чтобы соответствовать размеру соответствующего великана, как если бы он использовал <a href=\"/spell/giantFormII\" class=\"link\">Облик Великана II</a> (<a href=\"/bestiary/beast/stormGiant\" class=\"link\">штормовой великан</a>). Эта Трансформация длится до 15 минут и заканчивается, когда владелец приказывает. Большинство добрых людей считают отвратительным ношение шкур разумных существ. Великаны получают +2 бонус боевого духа на броски атаки и урона против владельца, или +4, если броня владельца сделана из того же великана, что и атакующий.</p>",
+  "name": "Сыромятный Доспех Великана (штормовой великан)",
+  "weight": "25 фнт.",
+  "cl": "15",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Giant-Hide Armor",
+  "price": "76665 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Troll": "29,665 gp",
+      "Cloud giant": "34,665 gp",
+      "Ogre": "19,660 gp",
+      "Stone, fire, or frost giant": "27,165 gp",
+      "Storm giant": "38,415 gp",
+      "Hill Giant": "23,415 gp",
+      "Cost": "varies"
+    },
+    "Giant-Hide Armor": {
+      "Troll": "59,165 gp",
+      "Cloud giant": "69,165 gp",
+      "Ogre": "39,165 gp",
+      "Stone, fire, or frost giant": "54,165 gp",
+      "Storm giant": "76,665 gp",
+      "Hill Giant": "46,665 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/giantFormII\" class=\"link\">Облик Великана II</a> (<a href=\"/bestiary/beast/stormGiant\" class=\"link\">штормовой великан</a>)",
+      "Cost": "38415 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "сильное превращение",
+  "type": "item",
+  "engName": "Giant-hide armor (storm giant)",
+  "slot": "Броня"
 }

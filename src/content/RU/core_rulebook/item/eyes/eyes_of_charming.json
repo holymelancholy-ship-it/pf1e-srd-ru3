@@ -1,26 +1,28 @@
 {
-    "slot": "eyes", 
-    "name": "Eyes of Charming", 
-    "weight": "&mdash", 
-    "cl": "7th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Eyes of Charming", 
-    "type": "item", 
-    "price": "56,000 gp for a pair", 
-    "misc": {
-        "Construction": {
-            "Cost": "28,000 gp", 
-            "Requirements": "Craft Wondrous Item, Heighten Spell, charm person"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "moderate enchantment", 
-    "subtype": "eyes", 
-    "sections": [
-        {
-            "body": "<p>These two crystal lenses fit over the user's eyes. The wearer is able to use <i>charm person</i> (one target per round) merely by meeting a target's gaze. Those failing a DC 16 Will save are charmed as per the spell. Both lenses must be worn for the magic item to take effect. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "Глаза",
+  "name": "Глаза обольстителя",
+  "weight": "&mdash",
+  "cl": "7",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Eyes of Charming",
+  "type": "item",
+  "price": "56000 зм за пару",
+  "misc": {
+    "Construction": {
+      "Cost": "28000 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/feat/heightenSpell\" class=\"link\">Повышенное заклинание</a>, <a href=\"/spell/charmPerson\" class=\"link\">приворот (гуманоид)</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "среднее очарование",
+  "subtype": "eyes",
+  "sections": [
+    {
+      "body": "<p>These two crystal lenses fit over the user's eyes. The wearer is able to use <i>charm person</i> (one target per round) merely by meeting a target's gaze. Those failing a DC 16 Will save are charmed as per the spell. Both lenses must be worn for the magic item to take effect. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Eyes of charming",
+  "body": "<p>Эти парные монокли с хрустальными линзами надеваются на глаза; носящий их может применять <a href=\"/spell/charmPerson\" class=\"link\">приворот (гуманоид)</a>, просто встретившись со своей целью взглядом, но только один раз в раунд (испытание Воли со СЛ 16 отменяет). Монокли работают, только если их носить вместе.</p>"
 }

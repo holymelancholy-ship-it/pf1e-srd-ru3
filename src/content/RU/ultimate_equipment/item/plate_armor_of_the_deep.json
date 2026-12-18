@@ -1,16 +1,22 @@
 {
-    "body": "<p class=\"stat-block\">This <i>+1 full plate</i> is decorated with a wave and fish motif and often has tiny fins and scales worked into the design. Although the armor remains as heavy and bulky as normal full plate, the wearer of <i>plate armor of the deep</i> is treated as unarmored for purposes of Swim checks. The wearer can breathe underwater and can converse with any water-breathing creature with a language.</p>", 
-    "name": "Plate Armor of the Deep", 
-    "weight": "50 lbs.", 
-    "cl": "11th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Plate Armor of the Deep", 
-    "price": "24,650 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "13,150 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate abjuration", 
-    "type": "item"
+  "body": "<p>Этот +1 полный латный доспех украшен узорами из волн и рыб. Он тяжелый и неудобный, как любой другой полный латный доспех, но носящий его считается не имеющим доспехов для проверок <a href=\"/skill/swim\" class=\"link\">Плавания</a>. Носящий его также может дышать под водой и общаться с любым водным существом, способным разговаривать на каком-либо языке.</p>",
+  "name": "Морские латы",
+  "weight": "50 фнт.",
+  "cl": "11",
+  "url": "pfsrd://Ultimate Equipment/Rules/Magic Arms and Armor/Specific Magic Armor and Shields/Specific Magic Armor/Plate Armor of the Deep",
+  "price": "24650 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "13,150 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/waterBreathing\" class=\"link\">дыхание под водой</a>, <a href=\"/spell/freedomOfMovement\" class=\"link\">свобода движений</a>, <a href=\"/spell/tongues\" class=\"link\">полиглот</a>",
+      "Cost": "13150 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее преграждение",
+  "type": "item",
+  "engName": "Plate armor of the deep",
+  "slot": "Броня"
 }

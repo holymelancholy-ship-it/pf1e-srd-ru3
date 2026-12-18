@@ -1,14 +1,18 @@
 {
-    "body": "<p id=\"bullet,-pitted\">This ammunition is pitted with a pattern of small pocks into which specially formulated poison compounds can be applied. A poison compound is a derivative of a standard toxin that is alchemically reduced to a solid form. These can be made from any standard injury or contact poison with a Craft (poison) check equal to the poison's DC + 4. The cost of purchasing an already prepared poison compound for the purpose of treating pitted bullets is equal to the poison's base cost + 20 gp. Once crafted, the compound can be pasted into the ammunition's pitted design and allowed to harden. Upon completion, the bullet can be fired from an appropriate firearm, releasing the poison compound into its target upon impact, but the poison's DC is reduced by 2. A pitted bullet cannot be used with an alchemical cartridge.</p>", 
-    "name": "Bullet, Pitted", 
-    "weight": "&mdash;", 
-    "url": "pfsrd://Ultimate Combat/Rules/Mastering Combat/Firearms/Firearm Descriptions/Firearm Ammunition and Adventuring Gear/Bullet/Pitted", 
-    "price": "5 gp1", 
-    "misc": {
-        "null": {
-            "Gear Type": "Item"
-        }
-    }, 
-    "source": "Ultimate Combat", 
-    "type": "item"
+  "body": "<p>Эти боеприпасы покрыты узором из небольших насечек, в которые можно нанести специально разработанные ядовитые соединения. Яд представляет собой производное стандартного токсина, которые алхимически восстанавливается до твердой формы. Они могут быть получены в результате любого стандартного ранения или контакта яда с успешной проверкой <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (отравитель), равной СЛ яда + 4. Стоимость покупки уже подготовленного состава яда для обработки пули равна базовой стоимости яда + 20 зм. После изготовления смесь можно вклеить в конструкцию боеприпаса и дать ей затвердеть. По завершении пуля может быть выпущена из соответствующего огнестрельного оружия, при ударе яд попадает в цель, но СЛ яда снижается на 2. Надрезанная пуля с ядом не может использоваться с алхимическим картриджем. В указанную стоимость не включена стоимость яда.</p>",
+  "name": "Надрезанная Пуля",
+  "weight": "&mdash;",
+  "url": "pfsrd://Ultimate Combat/Rules/Mastering Combat/Firearms/Firearm Descriptions/Firearm Ammunition and Adventuring Gear/Bullet/Pitted",
+  "price": "5 зм",
+  "misc": {
+    "null": {
+      "Gear Type": "Item"
+    },
+    "Weapon": {
+      "Proficiency": "Боеприпас"
+    }
+  },
+  "source": "Ultimate Combat",
+  "type": "item",
+  "engName": "Pitted Bullet"
 }

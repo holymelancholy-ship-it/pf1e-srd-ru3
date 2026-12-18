@@ -1,26 +1,28 @@
 {
-    "slot": "body", 
-    "name": "Robe of the Archmagi", 
-    "weight": "1 lb.", 
-    "cl": "14th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Robe of the Archmagi", 
-    "type": "item", 
-    "price": "75,000 gp", 
-    "misc": {
-        "Construction": {
-            "Cost": "37,500 gp", 
-            "Requirements": "Craft Wondrous Item, antimagic field, mage armor or shield of faith, creator must be of same alignment as robe"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "strong varied", 
-    "subtype": "body", 
-    "sections": [
-        {
-            "body": "<p>This normal-appearing garment can be white (01&ndash;45 on d%, good alignment), gray (46&ndash;75, neither good nor evil alignment), or black (76&ndash;100, evil alignment). To most wearers, the robe offers no powers or has no effects unless the wearer's alignment doesn't match that of the robe (see below). Only an arcane spellcaster can fully realize this potent magic item's powers once the robe is donned. These powers are as follows.</p><ul><li> +5 armor bonus to AC.</li><li> Spell resistance 18.</li><li> +4 resistance bonus on all saving throws.</li><li> +2 enhancement bonus on caster level checks made to overcome spell resistance.</li></ul><p>As mentioned above, all <i>robes of the archmagi</i> are attuned to a specific alignment. If a white robe is donned by an evil character, she immediately gains three permanent negative levels. The same is true with respect to a black robe donned by a good character. An evil or good character who puts on a gray robe, or a neutral character who dons either a white or black robe, gains two permanent negative levels. While these negative levels remain as long as the garment is worn and cannot be overcome in any way (including <i>restoration</i> spells), they are immediately removed if the robe is removed. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "Одежда",
+  "name": "Мантия архимага",
+  "weight": "1 фнт.",
+  "cl": "14",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Robe of the Archmagi",
+  "type": "item",
+  "price": "75000 зм",
+  "misc": {
+    "Construction": {
+      "Cost": "37500 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/antimagicField\" class=\"link\">поле антимагии</a>, <a href=\"/spell/mageArmor\" class=\"link\">магический доспех</a> или <a href=\"/spell/shieldOfFaith\" class=\"link\">щит веры</a>, создатель должен иметь то же <a href=\"/alignment\" class=\"link\">мировоззрение</a>, что и мантия"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "сильная смешанная",
+  "subtype": "body",
+  "sections": [
+    {
+      "body": "<p>This normal-appearing garment can be white (01&ndash;45 on d%, good alignment), gray (46&ndash;75, neither good nor evil alignment), or black (76&ndash;100, evil alignment). To most wearers, the robe offers no powers or has no effects unless the wearer's alignment doesn't match that of the robe (see below). Only an arcane spellcaster can fully realize this potent magic item's powers once the robe is donned. These powers are as follows.</p><ul><li> +5 armor bonus to AC.</li><li> Spell resistance 18.</li><li> +4 resistance bonus on all saving throws.</li><li> +2 enhancement bonus on caster level checks made to overcome spell resistance.</li></ul><p>As mentioned above, all <i>robes of the archmagi</i> are attuned to a specific alignment. If a white robe is donned by an evil character, she immediately gains three permanent negative levels. The same is true with respect to a black robe donned by a good character. An evil or good character who puts on a gray robe, or a neutral character who dons either a white or black robe, gains two permanent negative levels. While these negative levels remain as long as the garment is worn and cannot be overcome in any way (including <i>restoration</i> spells), they are immediately removed if the robe is removed. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Robe of the archmagi",
+  "body": "<p>Это обычное на вид одеяние может быть белым (01-45 на <a href=\"/dice?notation=d100&roll\" class=\"link\">d100</a>, доброе <a href=\"/alignment\" class=\"link\">мировоззрение</a>), серым (46-75, не доброе и не злое <a href=\"/alignment\" class=\"link\">мировоззрение</a>) или черным (76-100, злое <a href=\"/alignment\" class=\"link\">мировоззрение</a>). Большинству персонажей носить такую мантию бесполезно. Чтобы она действовала, надо совпадать с ней по <a href=\"/alignment\" class=\"link\">мировоззрению</a> и быть мистическим заклинателем. Для последних мантия имеет следующие свойства:</p><p><ul></p><p><li>+5 (броня) к КБ</li></p><p><li>Устойчивость к магии 18</li></p><p><li>+4 (сопротивляемость) ко всем испытаниям</li></p><p><li>+2 (усиление) к проверкам УЗ для преодоления устойчивости к магии</li></p><p></ul></p><p>Как указано выше, все мантии архимагов имеют определенное <a href=\"/alignment\" class=\"link\">мировоззрение</a>. Если белую мантию надевает злой персонаж, он немедленно получает три постоянных отрицательных уровня; то же происходит с добрым персонажем, надевшим черную мантию. Злой или добрый персонаж, надевший серую мантию, либо нейтральный персонаж, надевший белую или черную, получают два постоянных отрицательных уровня. Эти отрицательные уровни остаются, пока мантию не снимут (тогда они сразу пропадают), а до тех пор убрать их невозможно никакими средствами (включая заклинание <a href=\"/spell/restoration\" class=\"link\">восстановление</a>).</p>"
 }

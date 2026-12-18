@@ -1,14 +1,23 @@
 {
-    "body": "<p>Holy water damages undead creatures and evil outsiders almost as if it were acid. A flask of holy water can be thrown as a splash weapon.</p><p>Treat this attack as a ranged touch attack with a range increment of 10 feet. A flask breaks if thrown against the body of a corporeal creature, but to use it against an incorporeal creature, you must open the flask and pour the holy water out onto the target. Thus, you can douse an incorporeal creature with holy water only if you are adjacent to it. Doing so is a ranged touch attack that does not provoke attacks of opportunity.</p><p>A direct hit by a flask of holy water deals 2d4 points of damage to an undead creature or an evil outsider. Each such creature within 5 feet of the point where the flask hits takes 1 point of damage from the splash.</p><p>Temples to good deities sell holy water at cost (making no profit). Holy water is made using the <i>bless water</i> spell.</p>", 
-    "name": "Holy Water", 
-    "weight": "1 lb.", 
-    "url": "pfsrd://Core Rulebook/Rules/Equipment/Goods And Services/Special Substances and Items/Holy Water", 
-    "price": "25 gp/flask", 
-    "misc": {
-        "null": {
-            "Gear Type": "Special Substances and Items"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "type": "item"
+  "body": "<p>Святая вода наносит урон нежити и злым потусторонним существам, как кислота. Склянку со святой водой можно использовать как жидкостное оружие.</p><p>Бросок склянки - это дистанционная атака касанием; шаг дистанции равен 10 футам. Склянка разбивается, если врезается в тело материального создания, но в случае с созданиями бестелесными вам придется откупорить склянку и окатить существо водой (при этом вы и бестелесное существо должны находиться на соседних клетках). Эта атака считается дистанционной атакой касанием, которая не провоцирует внеочередных атак. Прямое попадание склянки наносит <a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> урона нежити и злым потусторонним существам, а каждое такое существо, оказавшееся в радиусе 5 футов от места попадания, получает 1 пункт урона от брызг.</p><p>Храмы добрых божеств продают святую воду по себестоимости (без наценки). Святую воду можно получить из обыкновенной воды при помощи заклинания <a href=\"/spell/blessWater\" class=\"link\">освящение воды</a>.</p>",
+  "name": "Святая Вода",
+  "weight": "1 фнт.",
+  "url": "pfsrd://Core Rulebook/Rules/Equipment/Goods And Services/Special Substances and Items/Holy Water",
+  "price": "25 зм",
+  "misc": {
+    "null": {
+      "Gear Type": "Special Substances and Items"
+    },
+    "Weapon": {
+      "Dmg (S)": "2d4",
+      "Dmg (M)": "2d4",
+      "Critical": "x2",
+      "Range": "10 фт.",
+      "Special": "Урон брызгами, см. текст",
+      "Proficiency": "Алхимическое"
+    }
+  },
+  "source": "Core Rulebook",
+  "type": "item",
+  "engName": "Holy Water"
 }

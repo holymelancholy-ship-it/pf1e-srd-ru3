@@ -1,25 +1,27 @@
 {
-    "slot": "none", 
-    "name": "Stone Salve", 
-    "weight": "&mdash", 
-    "cl": "13th", 
-    "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Stone Salve", 
-    "type": "item", 
-    "price": "4,000 gp per ounce", 
-    "misc": {
-        "Construction": {
-            "Cost": "2,000 gp", 
-            "Requirements": "Craft Wondrous Item, stone to flesh, stoneskin"
-        }
-    }, 
-    "source": "Core Rulebook", 
-    "aura": "strong abjuration and transmutation", 
-    "sections": [
-        {
-            "body": "<p>This ointment has two uses. If an ounce of it is applied to the flesh of a petrified creature, it returns the creature to flesh as the <i>stone to flesh</i> spell. If an ounce of it is applied to the flesh of a nonpetrified creature, it protects the creature as a <i>stoneskin</i> spell. </p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Description"
-        }
-    ]
+  "slot": "none",
+  "name": "Каменная мазь",
+  "weight": "&mdash",
+  "cl": "13",
+  "url": "pfsrd://Core Rulebook/Rules/Magic Items/Wondrous Items/Stone Salve",
+  "type": "item",
+  "price": "4000 зм за унцию",
+  "misc": {
+    "Construction": {
+      "Cost": "2000 зм",
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/stoneToFlesh\" class=\"link\">превращение камня в плоть</a>, <a href=\"/spell/stoneskin\" class=\"link\">каменная кожа</a>"
+    }
+  },
+  "source": "Core Rulebook",
+  "aura": "сильное преграждение и превращение",
+  "sections": [
+    {
+      "body": "<p>This ointment has two uses. If an ounce of it is applied to the flesh of a petrified creature, it returns the creature to flesh as the <i>stone to flesh</i> spell. If an ounce of it is applied to the flesh of a nonpetrified creature, it protects the creature as a <i>stoneskin</i> spell. </p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Description"
+    }
+  ],
+  "engName": "Stone salve",
+  "body": "<p>У этой мази есть два применения. Если унцию этого состава нанести на окаменевшее существо, оно возвращается в нормальное состояние, как под действием заклинания <a href=\"/spell/stoneToFlesh\" class=\"link\">превращение камня в плоть</a>. Если унцию мази нанести на кожу обычного, не превращенного в камень существа, она защищает его, как заклинание <a href=\"/spell/stoneskin\" class=\"link\">каменная кожа</a>.</p>"
 }

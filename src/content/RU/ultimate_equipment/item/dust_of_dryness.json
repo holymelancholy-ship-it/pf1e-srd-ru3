@@ -1,16 +1,21 @@
 {
-    "body": "<p class=\"stat-block\">This special dust has many uses. If it is thrown into water, a volume of as much as 100 gallons is instantly transformed into nothingness, and the dust becomes a marble-sized pellet, floating or resting where it was thrown. If this pellet is hurled, it breaks and releases the same volume of water. The dust affects only water (fresh, salt, alkaline), not other liquids.</p><p class=\"stat-block\">If the dust is employed against an outsider with the elemental and water subtypes, the creature must make a DC 18 Fortitude save or be destroyed. The dust deals 5d6 points of damage to the creature even if its saving throw succeeds.</p>", 
-    "name": "Dust of Dryness", 
-    "weight": "&mdash", 
-    "cl": "11th", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Dust of Dryness", 
-    "price": "850 gp", 
-    "misc": {
-        "Construction Requirements": {
-            "Cost": "425 gp"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "aura": "moderate transmutation", 
-    "type": "item"
+  "body": "<p>У этого порошка много интересных применений. Если бросить его в воду, то до 100 галлонов ее мгновенно исчезнут, а порошок превратится в небольшой твердый комок, плавающий или лежащий там, куда он был брошен. Если его метнуть, он разбивается и выпускает всю поглощенную им ранее воду. Это работает только с водой (пресной, соленой, минеральной), но не с другими жидкостями.</p><p>Если применить этот порошок против потустороннего существа с подтипами «элементаль» и «водяной», существо должно пройти испытание Стойкости со СЛ 18, в случае провала оно уничтожается. Порошок наносит ему <a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> урона, даже если оно пройдет испытание успешно.</p>",
+  "name": "Сухой порошок",
+  "weight": "&mdash",
+  "cl": "11",
+  "url": "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Dust of Dryness",
+  "price": "850 зм",
+  "misc": {
+    "Construction Requirements": {
+      "Cost": "425 gp"
+    },
+    "Construction": {
+      "Requirements": "<a href=\"/feat/craftWondrousItem\" class=\"link\">Создание волшебных вещиц</a>, <a href=\"/spell/controlWater\" class=\"link\">власть над водой</a>",
+      "Cost": "425 зм"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "aura": "среднее превращение",
+  "type": "item",
+  "engName": "Dust of dryness"
 }
