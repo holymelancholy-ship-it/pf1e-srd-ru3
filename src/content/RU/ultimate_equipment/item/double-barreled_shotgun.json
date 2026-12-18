@@ -1,26 +1,27 @@
 {
-    "body": "<p class=\"stat-block\">This twin-barreled shotgun can be shot one barrel at a time, or both together as one attack. A double shot that fires bullets is inaccurate, and takes a &ndash;4 penalty on both attacks. A double shot that fires bullets targets only a single creature and increases the damage of each barrel to 2d6 points (Small) or 2d8 points (Medium) for a total of 4d6 or 4d8 points of damage. A double-barreled shotgun uses metal cartridges (loaded with either a bullet or pellets) as ammunition. This is an advanced firearm.</p>", 
-    "name": "Double-Barreled Shotgun", 
-    "weight": "15 lbs.", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Arms And Armor/Weapons/Firearms/Double-Barreled Shotgun", 
-    "price": "7,000 gp", 
-    "misc": {
-        "Weapon": {
-            "Weapon Class": null, 
-            "Capacity": "2", 
-            "Special": "Scatter", 
-            "Misfire": "1&ndash;2", 
-            "Dmg (S)": "1d6", 
-            "Proficiency": "Two-Handed Ranged Weapons (Advanced Firearms)", 
-            "Range": "20 ft.", 
-            "Critical": "&times;2", 
-            "Dmg (M)": "1d8", 
-            "Dmg (L)": "2d6", 
-            "Type": "B and P", 
-            "Price": "7,000 gp", 
-            "Dmg (T)": "1d4"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "type": "item"
+  "body": "<p>Стволы этого двуствольного дробовика могут стрелять независимо друг от друга как отдельные атаки, или оба могут стрелять одновременно как основное действие (действие атаки). Двойной выстрел, стреляющий пулями, неточен и дает -4 штраф к обеим атакам. Двойной выстрел, стреляющий пулями, должен быть нацелен только на одно существо и увеличивает урон каждого ствола до <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов (небольшой) или <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> пунктов (средний), что в сумме дает <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> или <a href=\"/dice?notation=4d8&roll\" class=\"link\">4d8</a> пунктов повреждения. В двуствольном дробовике в качестве боеприпаса используется металлический картридж (заряженный пулей или дробью).</p>",
+  "name": "Дробовик, двуствольный",
+  "weight": "15 фнт.",
+  "url": "pfsrd://Ultimate Equipment/Rules/Arms And Armor/Weapons/Firearms/Double-Barreled Shotgun",
+  "price": "7000 зм",
+  "misc": {
+    "Weapon": {
+      "Weapon Class": "Двуручное",
+      "Capacity": "2",
+      "Special": "рассеивающее",
+      "Misfire": "1-2",
+      "Dmg (S)": "1d6",
+      "Proficiency": "Современное Огнестрельное",
+      "Range": "20 фт.",
+      "Critical": "x2",
+      "Dmg (M)": "1d8",
+      "Dmg (L)": "2d6",
+      "Type": "В и Р",
+      "Price": "7,000 gp",
+      "Dmg (T)": "1d4"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "type": "item",
+  "engName": "Double-Barreled Shotgun"
 }

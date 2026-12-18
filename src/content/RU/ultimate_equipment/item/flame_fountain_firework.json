@@ -1,20 +1,24 @@
 {
-    "body": "<p class=\"stat-block\">This hollow metal or wooden tube contains slow-burning powder. When you light the fuse (a move action), it creates a 3-foot-long, blazing fountain of red-hot fiery sparks. You wield this fountain of sparks as if it were a heavy mace. Attacks with the fountain are melee touch attacks. The fountain deals 1d8 points of fire damage (your Strength modifier does not apply to the damage).</p><p class=\"stat-block\">The fountain sheds light as a torch and can ignite combustible materials such as parchment, straw, dry sticks, and cloth. Once ignited, it lasts for 1 minute. If extinguished before this time, the remaining duration is wasted. Crafting this item is a DC 25 Craft (alchemy) check.</p>", 
-    "name": "Flame Fountain Firework", 
-    "weight": "&mdash;", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Gear/Alchemical Weapons/Flame Fountain Firework", 
-    "price": "100 gp", 
-    "misc": {
-        "Weapon": {
-            "Weapon Class": null, 
-            "Dmg": "1d8", 
-            "Price": "100 gp", 
-            "Proficiency": "One-handed Melee Weapons", 
-            "Critical": "&times;2", 
-            "Type": "Fire", 
-            "Special": "See text"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "type": "item"
+  "body": "<p>Эта полая металлическая или деревянная трубка содержит трудногорючий порошок. Когда вы зажигаете фитиль (сопутствующее действие), он создает пылающий фонтан раскаленных огненных искр длиной 3 фута. Вы держите этот фонтан искр, как если бы это была тяжелая булава. Атаки фонтаном - это рукопашные атаки касанием. Фонтан наносит <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> пунктов огненного урона (ваш модификатор <a href=\"/ability/strength\" class=\"link\">Силы</a> не применяется к урону).</p><p>Фонтан излучает свет, как факел, и может воспламенить горючие материалы, такие как пергамент, солома, сухие палки и ткань. После воспламенения он длится 1 минуту. Если погаснет до этого времени, оставшееся время будет потрачено впустую. Сложность создания с помощью навыка <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик) равна 25.</p>",
+  "name": "Фейерверк Пламенеющий-фонтан",
+  "weight": "&mdash;",
+  "url": "pfsrd://Ultimate Equipment/Rules/Gear/Alchemical Weapons/Flame Fountain Firework",
+  "price": "100 зм",
+  "misc": {
+    "Weapon": {
+      "Weapon Class": "Полуторное",
+      "Dmg": "1d8",
+      "Price": "100 gp",
+      "Proficiency": "Алхимическое",
+      "Critical": "x2",
+      "Type": "Огонь",
+      "Special": "См. текст",
+      "Dmg (S)": "1d8",
+      "Dmg (M)": "1d8",
+      "Range": "10 фт."
+    }
+  },
+  "source": "Ultimate Equipment",
+  "type": "item",
+  "engName": "Flame Fountain Firework"
 }

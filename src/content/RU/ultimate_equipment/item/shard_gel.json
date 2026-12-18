@@ -1,21 +1,24 @@
 {
-    "body": "<p class=\"stat-block\">This vivid green gel instantly crystallizes into needle-like shards upon contact with the air. You can throw a flask of shard gel as a splash weapon. A direct hit deals 1d4 points of piercing damage as the shards penetrate the target's flesh. The target's square and each square adjacent to it are covered in shards that function like caltrops. The caltrops last for 5 rounds before dissolving into harmless green sludge. Any effect that deals sonic damage to an area (such as <i>sound burst</i> or <i>shout</i>) immediately destroys all gel shards in that area. Crafting a flask of shard gel is a DC 20 Craft (alchemy) check.</p>", 
-    "name": "Shard Gel", 
-    "weight": "1 lb.", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Gear/Alchemical Weapons/Shard Gel", 
-    "price": "25 gp", 
-    "misc": {
-        "Weapon": {
-            "Weapon Class": null, 
-            "Dmg": "1d4", 
-            "Price": "25 gp", 
-            "Proficiency": "Ranged Weapons", 
-            "Range": "10 ft.", 
-            "Critical": "&times;2", 
-            "Type": "P", 
-            "Special": "Splash"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "type": "item"
+  "body": "<p>Этот яркий зеленый гель мгновенно кристаллизуется в игольчатые осколки при контакте с воздухом. Вы можете бросить фляжку с осколочным гелем в качестве жидкостного оружия. Прямое попадание наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов колющего урона, когда осколки проникают в плоть цели. Квадрат цели и каждый соседний с ней квадрат покрыт осколками, которые действуют как «чеснок». Чеснок сохраняется в течение 5 раундов, прежде чем раствориться, превратившись в безвредный зеленый гель. Любой эффект, наносящий звуковой урон области (как например, <a href=\"/spell/soundBurst\" class=\"link\">раскат грома</a> или <a href=\"/spell/shout\" class=\"link\">вопль</a>), немедленно уничтожает все осколки геля в этой области. Создание предмета - это проверка <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) со СЛ 20.</p>",
+  "name": "Осколочный Гель",
+  "weight": "1 фнт.",
+  "url": "pfsrd://Ultimate Equipment/Rules/Gear/Alchemical Weapons/Shard Gel",
+  "price": "25 зм",
+  "misc": {
+    "Weapon": {
+      "Weapon Class": null,
+      "Dmg": "1d4",
+      "Price": "25 gp",
+      "Proficiency": "Алхимическое",
+      "Range": "10 фт.",
+      "Critical": "x2",
+      "Type": "К",
+      "Special": "Урон брызгами",
+      "Dmg (S)": "1d4",
+      "Dmg (M)": "1d4"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "type": "item",
+  "engName": "Shard Gel"
 }

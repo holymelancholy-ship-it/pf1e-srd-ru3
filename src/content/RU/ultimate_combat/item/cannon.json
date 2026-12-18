@@ -1,22 +1,28 @@
 {
-    "body": "<p id=\"cannon\">Cannons are crafted of metal&mdash;some are cast in one piece, others welded with iron bands&mdash;and mounted either in the ground or on wooden frames. Cannons use black powder to propel their projectiles with great force. A cannon has a misfire range of 1 (20 feet). Cannons have a hardness of 10 and 70 hit points. Cannon balls cost 30 gp each and weigh 25 pounds.</p>", 
-    "name": "Cannon", 
-    "url": "pfsrd://Ultimate Combat/Rules/Mastering Combat/Siege Engines/Siege Weapon Descriptions/Cannon", 
-    "price": "6,000 gp", 
-    "misc": {
-        "Weapon": {
-            "Load": "3", 
-            "Proficiency": "Direct-Fire Engines", 
-            "Weapon Class": "Large Siege Engines", 
-            "Dmg": "6d6", 
-            "Type": "B and P", 
-            "Crew": "2", 
-            "Aim": "1", 
-            "Range": "100 ft.", 
-            "Critical": "&times;4", 
-            "Speed": "10 ft."
-        }
-    }, 
-    "source": "Ultimate Combat", 
-    "type": "item"
+  "body": "<p>Одно из самых крупных огнестрельных орудий. Пушки стреляют металлическими ядрами со страшным грохотом. Большинство пушек, конечно, слишком тяжелы, чтобы существа среднего размера могли их использовать как личное оружие. Пушку заряжают пушечным ядром и 10 порциями черного пороха.</p>",
+  "name": "Пушка",
+  "url": "pfsrd://Ultimate Combat/Rules/Mastering Combat/Siege Engines/Siege Weapon Descriptions/Cannon",
+  "price": "6000 зм",
+  "misc": {
+    "Weapon": {
+      "Load": "3",
+      "Proficiency": "Раннее Огнестрельное",
+      "Weapon Class": "Осадное",
+      "Dmg": "6d6",
+      "Type": "Д и К",
+      "Crew": "2",
+      "Aim": "1",
+      "Range": "100 фт.",
+      "Critical": "x4",
+      "Speed": "10 ft.",
+      "Dmg (S)": "4d6",
+      "Dmg (M)": "6d6",
+      "Misfire": "1 (5 футов)",
+      "Capacity": "1"
+    }
+  },
+  "source": "Ultimate Combat",
+  "type": "item",
+  "engName": "Cannon",
+  "weight": "3000 фнт."
 }

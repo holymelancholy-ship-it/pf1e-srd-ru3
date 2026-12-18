@@ -1,21 +1,24 @@
 {
-    "body": "<p class=\"stat-block\">Also known as firebreather's oil, this bitter liquid is harder to ignite than common oil but burns quickly at a low temperature, making it ideal for exotic performers such as fire-spinners and flame-spitters. You may spit a mouthful of keros oil past an open flame (such as a candle, tindertwig, or torch) to ignite it, creating a brief burst of fire. If you use it to attack, the attack is a ranged touch attack with a maximum range of 5 feet that deals 1d3 points of fire damage. If you roll a 1 on your attack roll, you accidentally inhale or swallow some of the burning fuel; you take 1d6 points of fire damage and are nauseated for 1 round. A bottle of keros oil holds enough for 10 mouthfuls; taking a mouthful from the bottle is a standard action (the Rapid Reload feat reduces this to a move action). Crafting this item is a DC 15 Craft (alchemy) check. </p>", 
-    "name": "Keros Oil", 
-    "weight": "&mdash;", 
-    "url": "pfsrd://Ultimate Equipment/Rules/Gear/Alchemical Weapons/Keros Oil", 
-    "price": "5 gp", 
-    "misc": {
-        "Weapon": {
-            "Weapon Class": null, 
-            "Dmg": "1d3", 
-            "Price": "5 gp", 
-            "Proficiency": "Ranged Weapons", 
-            "Range": "5 ft.", 
-            "Critical": "&times;2", 
-            "Type": "Fire", 
-            "Special": "See text"
-        }
-    }, 
-    "source": "Ultimate Equipment", 
-    "type": "item"
+  "body": "<p>Эта горькая жидкость, также известная как огнедышащее масло, труднее воспламеняется, чем обычное масло, но быстро горит при низкой температуре, что делает ее идеальной для экзотического выступления, такого как факиры, дышащие огнем и метатели пламени. Вы можете выплюнуть струю керосина рядом с открытым пламенем (например, свечой, спичкой или факелом), чтобы зажечь его, создав кратковременный взрыв огня. Если вы используете его для атаки, это будет дистанционная касательная атака с максимальной дальностью 5 футов, которая наносит <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> пунктов огненного урона. Если вы выбросили 1 в броске атаки, вы случайно вдохнете или проглотите горящий керосин; вы получаете <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов огненного урона и получаете тошноту на 1 раунд. Бутылки керосина хватает на 10 глотков; отпитие глотка из бутылки - это основное действие (черта <a href=\"/feat/rapidReload_v2\" class=\"link\">Быстрая Перезарядка</a> превращает это в сопутствующее действие). Создание этого предмета - это проверка <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) со СЛ 15.</p>",
+  "name": "Керосин",
+  "weight": "&mdash;",
+  "url": "pfsrd://Ultimate Equipment/Rules/Gear/Alchemical Weapons/Keros Oil",
+  "price": "5 зм",
+  "misc": {
+    "Weapon": {
+      "Weapon Class": null,
+      "Dmg": "1d3",
+      "Price": "5 gp",
+      "Proficiency": "Алхимическое",
+      "Range": "5 фт.",
+      "Critical": "x2",
+      "Type": "Огонь",
+      "Special": "См. текст",
+      "Dmg (S)": "1d3",
+      "Dmg (M)": "1d3"
+    }
+  },
+  "source": "Ultimate Equipment",
+  "type": "item",
+  "engName": "Keros Oil"
 }

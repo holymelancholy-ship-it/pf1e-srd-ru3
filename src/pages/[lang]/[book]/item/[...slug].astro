@@ -1,0 +1,253 @@
+---
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+
+function toSafeFsPath(absPath: string): string {
+  if (process.platform === 'win32' && absPath.length > 240 && !absPath.startsWith('\\\\?\\')) {
+    return `\\\\?\\${absPath}`;
+  }
+  return absPath;
+}
+
+async function readJsonFile(absPath: string): Promise<Record<string, any> | null> {
+  try {
+    const raw = await fs.readFile(toSafeFsPath(absPath), 'utf-8');
+    return JSON.parse(raw.replace(/^\uFEFF/, '')) as Record<string, any>;
+  } catch {
+    return null;
+  }
+}
+
+export async function getStaticPaths() {
+  const safePath = (p: string) =>
+    process.platform === 'win32' && p.length > 240 && !p.startsWith('\\\\?\\')
+      ? `\\\\?\\${p}`
+      : p;
+
+  const readJson = async (absPath: string): Promise<Record<string, any> | null> => {
+    try {
+      const raw = await fs.readFile(safePath(absPath), 'utf-8');
+      return JSON.parse(raw.replace(/^\uFEFF/, '')) as Record<string, any>;
+    } catch {
+      return null;
+    }
+  };
+
+  const contentRoot = path.resolve(process.cwd(), 'src', 'content');
+  const seen = new Set<string>();
+  const paths: {
+    params: { lang: string; book: string; slug: string };
+    props: { data: Record<string, any> };
+  }[] = [];
+
+  async function scan(baseDir: string, dir: string, lang: string, book: string) {
+    let entries;
+    try {
+      entries = await fs.readdir(safePath(dir), { withFileTypes: true });
+    } catch {
+      return;
+    }
+    for (const entry of entries) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        await scan(baseDir, full, lang, book);
+      } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.json')) {
+        const slug = path
+          .relative(baseDir, full)
+          .replace(/\\/g, '/')
+          .replace(/\.json$/i, '');
+        if (!slug) continue;
+        const key = `${lang.toLowerCase()}/${book.toLowerCase()}/${slug.toLowerCase()}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        const data = (await readJson(full)) || {};
+        paths.push({ params: { lang, book, slug }, props: { data } });
+      }
+    }
+  }
+
+  for (const lang of ['RU', 'ENG']) {
+    const langDir = path.join(contentRoot, lang);
+    let books;
+    try {
+      books = await fs.readdir(safePath(langDir), { withFileTypes: true });
+    } catch {
+      continue;
+    }
+    for (const entry of books) {
+      if (!entry.isDirectory()) continue;
+      const itemDir = path.join(langDir, entry.name, 'item');
+      await scan(itemDir, itemDir, lang, entry.name);
+    }
+  }
+
+  return paths;
+}
+
+const { lang = 'RU', book = '', slug = '' } = Astro.params;
+const { data } = Astro.props;
+
+const loadPeer = async (targetLang: string) => {
+  const peerPath = path.resolve(
+    process.cwd(),
+    'src',
+    'content',
+    targetLang,
+    book,
+    'item',
+    `${slug}.json`
+  );
+  return readJsonFile(peerPath);
+};
+
+const ruData: Record<string, any> =
+  lang.toUpperCase() === 'RU' ? data : (await loadPeer('RU')) || data;
+const engData: Record<string, any> =
+  lang.toUpperCase() === 'ENG' ? data : (await loadPeer('ENG')) || data;
+
+const esc = (v: unknown) =>
+  String(v ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+
+function renderMetaLine(pairs: Array<[string, unknown]>): string {
+  const valid = pairs.filter(
+    ([, val]) => val !== null && val !== undefined && String(val).trim() !== ''
+  );
+  if (!valid.length) return '';
+  return `<div class="it-meta">${valid
+    .map(([k, v]) => `<span><strong>${esc(k)}:</strong> ${esc(v)}</span>`)
+    .join(' · ')}</div>`;
+}
+
+function renderMisc(misc: Record<string, any> | undefined): string {
+  if (!misc || typeof misc !== 'object') return '';
+  const blocks: string[] = [];
+  for (const [groupKey, groupVal] of Object.entries(misc)) {
+    if (!groupVal || typeof groupVal !== 'object') continue;
+    const line = renderMetaLine(Object.entries(groupVal as Record<string, unknown>));
+    if (!line) continue;
+    const heading =
+      groupKey && groupKey !== 'null'
+        ? `<div class="it-misc-h">${esc(groupKey)}</div>`
+        : '';
+    blocks.push(`<div class="it-misc-box">${heading}${line}</div>`);
+  }
+  return blocks.join('');
+}
+
+function renderItemBody(d: Record<string, any>, isRuCol: boolean): string {
+  const topMeta = renderMetaLine([
+    [isRuCol ? 'Аура' : 'Aura', d.aura],
+    [isRuCol ? 'УЗ' : 'CL', d.cl],
+    [isRuCol ? 'Ячейка' : 'Slot', d.slot],
+    [isRuCol ? 'Цена' : 'Price', d.price],
+    [isRuCol ? 'Вес' : 'Weight', d.weight],
+  ]);
+  const miscHtml = renderMisc(d.misc);
+  const bodyHtml = (isRuCol ? d.body_ru || d.body : d.body) || '';
+
+  const renderSections = (nodes: unknown, depth: number): string => {
+    if (!Array.isArray(nodes) || !nodes.length) return '';
+    const tag = `h${Math.min(6, Math.max(2, depth))}`;
+    return nodes
+      .map((sec: any) => {
+        if (!sec || typeof sec !== 'object') return '';
+        const heading = isRuCol ? sec.name_ru || sec.name : sec.name;
+        const secMeta = renderMetaLine([
+          [isRuCol ? 'КО' : 'CR', sec.cr],
+          [isRuCol ? 'Тип ловушки' : 'Type', sec.trap_type],
+          [isRuCol ? 'Внимание' : 'Perception', sec.perception],
+          [isRuCol ? 'Механика' : 'Disable Device', sec.disable_device],
+          [isRuCol ? 'Активация' : 'Trigger', sec.trigger],
+          [isRuCol ? 'Перезарядка' : 'Reset', sec.reset],
+          [isRuCol ? 'Заражение' : 'Contracted', sec.contracted],
+          [isRuCol ? 'Начало' : 'Onset', sec.onset],
+          [isRuCol ? 'Частота' : 'Frequency', sec.frequency],
+          [isRuCol ? 'Действие' : 'Effect', sec.effect],
+          [isRuCol ? 'Испытание' : 'Save', sec.save],
+          [isRuCol ? 'Излечение' : 'Cure', sec.cure],
+        ]);
+        const sBody = (isRuCol ? sec.body_ru || sec.body : sec.body) || '';
+        const children = renderSections(sec.sections, depth + 1);
+        return `<section class="it-sec">${heading ? `<${tag}>${esc(heading)}</${tag}>` : ''}${secMeta}${sBody}${children}</section>`;
+      })
+      .join('');
+  };
+
+  return `${topMeta}${miscHtml}${bodyHtml}${renderSections(d.sections, 2)}`;
+}
+
+const ruTitle = ruData.name_ru || ruData.name || slug;
+const engTitle = engData.name || ruData.engName || ruData.eng_name || ruData.name || slug;
+const initialMode = lang.toUpperCase() === 'ENG' ? 'eng' : 'ru';
+const ruHtml = renderItemBody(ruData, true);
+const engHtml = renderItemBody(engData, false);
+---
+<Layout title={`${ruTitle} (${engTitle})`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/item`}>
+      Предметы ({book.replace(/_/g, ' ')})
+    </AppLink>
+  </div>
+
+  <article class="card it-card" data-view={initialMode}>
+    <header class="it-header">
+      <div>
+        <h1 style="margin: 0; color: var(--accent);">{ruTitle}</h1>
+        {engTitle && engTitle !== ruTitle && (
+          <div style="color: var(--muted); font-style: italic;">{engTitle}</div>
+        )}
+      </div>
+      <div class="lang-switcher">
+        <button type="button" data-mode="ru" class={initialMode === 'ru' ? 'active' : ''}>RU</button>
+        <button type="button" data-mode="eng" class={initialMode === 'eng' ? 'active' : ''}>ENG</button>
+        <button type="button" data-mode="both">RU + ENG</button>
+      </div>
+    </header>
+
+    <div class="bilingual-grid">
+      <div class="col-ru" set:html={ruHtml} />
+      <div class="col-eng" set:html={engHtml} />
+    </div>
+  </article>
+
+  <style>
+    .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
+    .breadcrumbs a { color: var(--accent); text-decoration: none; }
+    .it-header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
+      gap: 1rem; padding-bottom: 1rem; margin-bottom: 1.25rem; border-bottom: 2px solid var(--accent);
+    }
+    .lang-switcher { display: inline-flex; border: 1px solid var(--accent); border-radius: 4px; overflow: hidden; }
+    .lang-switcher button { background: transparent; color: var(--accent); border: none; padding: 0.45rem 0.9rem; font-weight: 600; cursor: pointer; }
+    .lang-switcher button.active { background: var(--accent); color: #fff; }
+    .it-card[data-view="ru"] .col-eng,
+    .it-card[data-view="eng"] .col-ru { display: none; }
+    .it-card[data-view="both"] .bilingual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .it-card :global(.it-meta) {
+      font-size: 0.88rem; background: #faf7f2; border: 1px solid var(--border);
+      border-radius: 4px; padding: 0.4rem 0.65rem; margin: 0.35rem 0;
+    }
+    .it-card :global(.it-misc-h) { font-size: 0.84rem; font-weight: 700; margin-top: 0.5rem; }
+    .it-card :global(.it-sec) { margin-top: 1rem; }
+  </style>
+
+  <script>
+    const card = document.querySelector('.it-card');
+    const buttons = document.querySelectorAll('.lang-switcher button');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        card?.setAttribute('data-view', btn.getAttribute('data-mode') || 'ru');
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+</Layout>
