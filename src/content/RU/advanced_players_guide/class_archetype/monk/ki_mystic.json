@@ -1,60 +1,75 @@
 {
-    "body": "<p>The <i>ki</i> mystic believes that violence is sometimes necessary, but knowing and understanding is the true root of perfection. Through meditation and spiritual visions, a <i>ki</i> mystic can see beyond the veil of reality to the underlying truth of all existence. A <i>ki</i> mystic has the following class features.</p>", 
-    "name": "Ki Mystic", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Ki Mystic", 
-    "type": "class_archetype", 
-    "subtype": "monk", 
-    "sections": [
-        {
-            "body": "<p id=\"ki-mystic\">At 3rd level, a <i>ki</i> mystic gains a pool of <i>ki</i> points equal to his Wisdom modifier. The pool increases to 1/2 his monk level + his Wisdom modifier + 2 at level 4. If the monk has at least 1 point of <i>ki</i> in his <i>ki</i> pool, he gains a +2 bonus on all Knowledge skill checks. As a swift action, the monk can spend 1 <i>ki</i> point immediately before making an ability, or skill check to gain a +4 insight bonus on the check. This ability replaces still mind.</p>", 
-            "name": "Ki Mystic", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Ki Mystic/Ki Mystic", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"mystic-insight\">At 5th level, a <i>ki</i> mystic becomes apt at giving just the right word of advice in just the nick of time. As an immediate action, the monk can spend 2 <i>ki</i> points to grant an ally within 30 feet the ability to reroll a single attack roll or saving throw. The ally must be able to hear the monk to gain the reroll benefit. This ability replaces purity of body.</p>", 
-            "name": "Mystic Insight", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Ki Mystic/Mystic Insight", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"mystic-visions\">At 11th level, a <i>ki</i> mystic may receive mystic visions when he rests. These visions can come as a dream, an epiphany, or even as the voice of an old friend whispering in the monk's mind. The effect is similar to a <i>divination</i> spell with a caster level equal to the monk's level. The <i>divination</i> has no casting time; it is just part of the normal dreams or visions that occur every night. Using this ability costs 2 <i>ki</i> points that are removed from the next day's total. This ability replaces diamond body.</p>", 
-            "name": "Mystic Visions", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Ki Mystic/Mystic Visions", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"mystic-prescience\">At 13th level, a <i>ki</i> mystic gains a +2 insight bonus to AC and CMD. At 20th level, the bonus increases to +4. This ability replaces diamond soul.</p>", 
-            "name": "Mystic Prescience", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Ki Mystic/Mystic Prescience", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"mystic-persistence\">At 19th level, a <i>ki</i> mystic can create an aura once per day as a swift action at the cost of at least 2 points of <i>ki</i>. The aura emanates out to a 20-foot radius. The monk and all allies within the aura can roll two dice when making an attack roll or a saving throw and take the better result. The aura lasts for 1 round, plus an additional round for every 2 <i>ki</i> points spent when the monk created the aura. The monk can dismiss the aura at any time as a free action, but the <i>ki</i> points for the full duration of the aura are lost. This ability replaces empty body.</p>", 
-            "name": "Mystic Persistence", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Ki Mystic/Mystic Persistence", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Мистик считает, что насилие иногда необходимо, но знание и понимание - это истинный корень совершенства. Посредством медитации и духовных видений мистик может видеть за завесой реальности основную истину всего существования.</p>",
+  "name": "Ци мистик",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Ki Mystic",
+  "type": "class_archetype",
+  "subtype": "monk",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Ци Мистик (Св):</b> На 3-м уровне ци мистик получает Запас Энергии Ци, равный его модификатору <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>. Запас увеличивается до 1/2 уровня монаха + его модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> + 2 на уровне 4.</p>\n<p class=\"indent\">Если у монаха есть хотя бы 1 очко ци в его пуле ци, он получает +2 бонус на все проверки навыков <a href=\"/skill/knowledge\" class=\"link\">Знания</a>. Как быстрое действие, монах может потратить 1 ци непосредственно перед использование способности или проверки умения, чтобы получить +4 интуитивный бонус на проверку.</p>\n<p class=\"indent\">Эта способность заменяет Непоколебимый Разум.</p>",
+      "name": "Ци Мистик (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Ki Mystic/Ki Mystic",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Ki Mystic"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Мистическая Проницательность (Св):</b> На 5-м уровне ци мистик становится способным давать правильные советы в считанные секунды. Прерывающим действием, монах может потратить 2 ци, чтобы предоставить союзнику в пределах 30 футов возможность перебросить один бросок атаки или испытания. Союзник должен быть в состоянии услышать монаха, чтобы получить выгоду переброски.</p>\n<p class=\"indent\">Эта способность заменяет Чистоту Тела.</p>",
+      "name": "Мистическая Проницательность (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Ki Mystic/Mystic Insight",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Mystic Insight"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Мистические Видения (Св):</b> На 11-м уровне ци мистик может получать мистические видения, когда отдыхает. Эти видения могут прийти как сновидение, прозрение или даже как голос старого друга, шепчущего в голове монаха. Эффект подобен заклинанию <a href=\"/spell/divination\" class=\"link\">прорицание</a> с уровнем заклинателя, равным уровню монаха. Прорицание не имеет времени сотворения; это всего лишь часть обычных снов или видений, которые происходят каждую ночь. Использование этой способности стоит 2 ци, которые снимаются на следующий день.</p>\n<p class=\"indent\">Эта способность заменяет Алмазное Тело.</p>",
+      "name": "Мистические Видения (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Ki Mystic/Mystic Visions",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Mystic Visions"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Мистическое Предчувствие (Св):</b> На 13-м уровне ци мистик получает +2 интуитивный бонус к КБ и ЗБМ. На 20-м уровне бонус увеличивается до +4.</p>\n<p class=\"indent\">Эта способность заменяет Алмазную Душу.</p>",
+      "name": "Мистическое Предчувствие (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Ki Mystic/Mystic Prescience",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Mystic Prescience"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Мистическое Упорство (Св):</b> На 19-м уровне ци мистик может создавать ауру один раз в день как быстрое действие, затрачивая минимум 2 очка ци. Аура исходит до 20-футового радиуса. Монах и все союзники в ауре могут бросить два кубика при броске атаки или испытании и получить лучший результат. Аура длится 1 раунд, плюс дополнительный раунд за каждые 2 ци, потраченные, когда монах создал ауру. Монах может отменить ауру в любое время свободным действием, но очки ци на всю длительность ауры теряются.</p>\n<p class=\"indent\">Эта способность заменяет Пустое Тело.</p>",
+      "name": "Мистическое Упорство (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Ki Mystic/Mystic Persistence",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Mystic Persistence"
+    }
+  ],
+  "engName": "Ki Mystic",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Ци Мистик (Св):</b> На 3-м уровне ци мистик получает Запас Энергии Ци, равный его модификатору <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>. Запас увеличивается до 1/2 уровня монаха + его модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> + 2 на уровне 4.</p>\n<p class=\"indent\">Если у монаха есть хотя бы 1 очко ци в его пуле ци, он получает +2 бонус на все проверки навыков <a href=\"/skill/knowledge\" class=\"link\">Знания</a>. Как быстрое действие, монах может потратить 1 ци непосредственно перед использование способности или проверки умения, чтобы получить +4 интуитивный бонус на проверку.</p>\n<p class=\"indent\">Эта способность заменяет Непоколебимый Разум.</p>\n<p class=\"indent\"><b>Мистическая Проницательность (Св):</b> На 5-м уровне ци мистик становится способным давать правильные советы в считанные секунды. Прерывающим действием, монах может потратить 2 ци, чтобы предоставить союзнику в пределах 30 футов возможность перебросить один бросок атаки или испытания. Союзник должен быть в состоянии услышать монаха, чтобы получить выгоду переброски.</p>\n<p class=\"indent\">Эта способность заменяет Чистоту Тела.</p>\n<p class=\"indent\"><b>Мистические Видения (Св):</b> На 11-м уровне ци мистик может получать мистические видения, когда отдыхает. Эти видения могут прийти как сновидение, прозрение или даже как голос старого друга, шепчущего в голове монаха. Эффект подобен заклинанию <a href=\"/spell/divination\" class=\"link\">прорицание</a> с уровнем заклинателя, равным уровню монаха. Прорицание не имеет времени сотворения; это всего лишь часть обычных снов или видений, которые происходят каждую ночь. Использование этой способности стоит 2 ци, которые снимаются на следующий день.</p>\n<p class=\"indent\">Эта способность заменяет Алмазное Тело.</p>\n<p class=\"indent\"><b>Мистическое Предчувствие (Св):</b> На 13-м уровне ци мистик получает +2 интуитивный бонус к КБ и ЗБМ. На 20-м уровне бонус увеличивается до +4.</p>\n<p class=\"indent\">Эта способность заменяет Алмазную Душу.</p>\n<p class=\"indent\"><b>Мистическое Упорство (Св):</b> На 19-м уровне ци мистик может создавать ауру один раз в день как быстрое действие, затрачивая минимум 2 очка ци. Аура исходит до 20-футового радиуса. Монах и все союзники в ауре могут бросить два кубика при броске атаки или испытании и получить лучший результат. Аура длится 1 раунд, плюс дополнительный раунд за каждые 2 ци, потраченные, когда монах создал ауру. Монах может отменить ауру в любое время свободным действием, но очки ци на всю длительность ауры теряются.</p>\n<p class=\"indent\">Эта способность заменяет Пустое Тело.</p>"
 }

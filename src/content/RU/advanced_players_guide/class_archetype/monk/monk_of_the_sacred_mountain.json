@@ -1,60 +1,75 @@
 {
-    "body": "<p>The monk of the sacred mountain finds strength and power in the earth beneath his feet. Rather than spinning though the battlefield with the fluid motion of the river, he roots himself to the ground, as immovable and unshakable as the stones of the mountain. A monk of the sacred mountain has the following class features.</p>", 
-    "name": "Monk of the Sacred Mountain", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Sacred Mountain", 
-    "type": "class_archetype", 
-    "subtype": "monk", 
-    "sections": [
-        {
-            "body": "<p id=\"iron-monk\">At 2nd level, a monk of the sacred mountain gains Toughness as a bonus feat. In addition, the monk gains a +1 natural armor bonus. This ability replaces evasion.</p>", 
-            "name": "Iron Monk", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Sacred Mountain/Iron Monk", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"bastion-stance\">At 4th level, a monk of the sacred mountain becomes like stone, nearly impossible to move when he stands his ground. If the monk starts and ends his turn in the same space, he cannot be knocked prone or forcibly moved until the start of his next turn, except by mind-affecting or teleportation effects. At 16th level, he is immune to any attempts to force him to move, even mind-affecting and teleportation effects. This ability replaces slow fall.</p>", 
-            "name": "Bastion Stance", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Sacred Mountain/Bastion Stance", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"iron-limb-defense\">At 5th level, a monk of the sacred mountain can deflect blows with an active defense that complements his bastion stance. If the monk starts and ends his turn in the same space, he gains a +2 shield bonus to AC and CMD until the start of his next turn. As a swift action, he can spend 1 <i>ki</i> point to increase this bonus to +4. This ability replaces high jump.</p>", 
-            "name": "Iron Limb Defense", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Sacred Mountain/Iron Limb Defense", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"adamantine-monk\">At 9th level, a monk of the sacred mountain has muscles so strong and skin so resilient that he gains DR 1/&mdash;. This DR increases by 1 for every three levels thereafter. As a swift action, the monk can spend 1 <i>ki</i> point to double his DR until the beginning of his next turn. This ability replaces improved evasion.</p>", 
-            "name": "Adamantine Monk", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Sacred Mountain/Adamantine Monk", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"vow-of-silence\">At 17th level, a monk of the sacred mountain becomes as impassive as stone, making a vow of silence in exchange for greater abilities. The monk gains a +2 insight bonus to AC and CMD and a +4 bonus on Sense Motive, Stealth, and Perception checks. The monk does not lose the capacity for speech, but if he ever speaks, he loses this feature for 24 hours. This ability replaces tongue of the sun and the moon.</p>", 
-            "name": "Vow of Silence", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Sacred Mountain/Vow of Silence", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Монах священной горы находит силу и мощь в земле под ногами. Вместо того, чтобы вращаться на поле битвы с плавным движением реки, он укореняется в земле, такой же неподвижный и неколебимый, как камни горы.</p>",
+  "name": "Монах священной горы",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Sacred Mountain",
+  "type": "class_archetype",
+  "subtype": "monk",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Железный Монах (Экс):</b> На 2-м уровне монах священной горы получает <a href=\"/feat/toughness\" class=\"link\">Живучесть</a> в качестве дополнительной черты. Кроме того, монах получает +1 бонус естественной брони.</p>\n<p class=\"indent\">Эта способность заменяет Уклонение.</p>",
+      "name": "Железный Монах (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Sacred Mountain/Iron Monk",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Iron Monk"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Бастионная Стойка (Экс):</b> На 4-м уровне монах священной горы становится как камень, почти невозможно сдвинуть его, когда он стоит на месте. Если монах начинает и заканчивает свой ход в том же месте, его нельзя сбить с ног или принудительно переместить до начала его следующего хода, за исключением эффектов, влияющих на разум или телепортации. На 16-м уровне он невосприимчив к любым попыткам заставить его двигаться, даже эффектами влияющими на разум и телепортации.</p>\n<p class=\"indent\">Эта способность заменяет Замедление падения.</p>",
+      "name": "Бастионная Стойка (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Sacred Mountain/Bastion Stance",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Bastion Stance"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Защита Железных Конечностей (Экс):</b> На 5-м уровне монах священной горы может отражать удары активной защитой, которая дополняет его стойку бастиона. Если монах начинает и заканчивает свой ход в том же месте, он получает +2 бонус щита к КБ и ЗБМ до начала своего следующего хода. Как быстрое действие он может потратить 1 ци, чтобы увеличить этот бонус до +4.</p>\n<p class=\"indent\">Эта способность заменяет Высокий прыжок.</p>",
+      "name": "Защита Железных Конечностей (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Sacred Mountain/Iron Limb Defense",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Iron Limb Defense"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Адамантский Монах (Экс):</b> На 9-м уровне у монаха священной горы мышцы настолько сильные, а кожа настолько упругая, что он получает СУ 1/-. Этот СУ увеличивается на 1 для каждых трех уровней после этого. Как быстрое действие, монах может потратить 1 ци, чтобы удвоить свое СУ до начала своего следующего хода.</p>\n<p class=\"indent\">Эта способность заменяет Уклонение+.</p>",
+      "name": "Адамантский Монах (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Sacred Mountain/Adamantine Monk",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Adamantine Monk"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Обет Молчания (Св):</b> На 17-м уровне монах священной горы становится таким же бесстрастным, как камень, произнося клятву молчания в обмен на большие способности. Монах получает +2 интуитивный бонус к КБ и ЗБМ и +4 бонус на проверки <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> и <a href=\"/skill/perception\" class=\"link\">Внимания</a>. Монах не теряет способности говорить, но если он когда-либо заговорит, он теряет этот бонус на 24 часа.</p>\n<p class=\"indent\">Эта способность заменяет Язык Луны И Солнца.</p>",
+      "name": "Обет Молчания (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Sacred Mountain/Vow of Silence",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Vow of Silence"
+    }
+  ],
+  "engName": "Monk of the Sacred Mountain",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Железный Монах (Экс):</b> На 2-м уровне монах священной горы получает <a href=\"/feat/toughness\" class=\"link\">Живучесть</a> в качестве дополнительной черты. Кроме того, монах получает +1 бонус естественной брони.</p>\n<p class=\"indent\">Эта способность заменяет Уклонение.</p>\n<p class=\"indent\"><b>Бастионная Стойка (Экс):</b> На 4-м уровне монах священной горы становится как камень, почти невозможно сдвинуть его, когда он стоит на месте. Если монах начинает и заканчивает свой ход в том же месте, его нельзя сбить с ног или принудительно переместить до начала его следующего хода, за исключением эффектов, влияющих на разум или телепортации. На 16-м уровне он невосприимчив к любым попыткам заставить его двигаться, даже эффектами влияющими на разум и телепортации.</p>\n<p class=\"indent\">Эта способность заменяет Замедление падения.</p>\n<p class=\"indent\"><b>Защита Железных Конечностей (Экс):</b> На 5-м уровне монах священной горы может отражать удары активной защитой, которая дополняет его стойку бастиона. Если монах начинает и заканчивает свой ход в том же месте, он получает +2 бонус щита к КБ и ЗБМ до начала своего следующего хода. Как быстрое действие он может потратить 1 ци, чтобы увеличить этот бонус до +4.</p>\n<p class=\"indent\">Эта способность заменяет Высокий прыжок.</p>\n<p class=\"indent\"><b>Адамантский Монах (Экс):</b> На 9-м уровне у монаха священной горы мышцы настолько сильные, а кожа настолько упругая, что он получает СУ 1/-. Этот СУ увеличивается на 1 для каждых трех уровней после этого. Как быстрое действие, монах может потратить 1 ци, чтобы удвоить свое СУ до начала своего следующего хода.</p>\n<p class=\"indent\">Эта способность заменяет Уклонение+.</p>\n<p class=\"indent\"><b>Обет Молчания (Св):</b> На 17-м уровне монах священной горы становится таким же бесстрастным, как камень, произнося клятву молчания в обмен на большие способности. Монах получает +2 интуитивный бонус к КБ и ЗБМ и +4 бонус на проверки <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> и <a href=\"/skill/perception\" class=\"link\">Внимания</a>. Монах не теряет способности говорить, но если он когда-либо заговорит, он теряет этот бонус на 24 часа.</p>\n<p class=\"indent\">Эта способность заменяет Язык Луны И Солнца.</p>"
 }

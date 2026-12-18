@@ -1,27 +1,74 @@
 {
-    "body": "<p>The cavalier is defined not only by his dedication to his order or his skill on the battlefield, but also by the special relationship he maintains with his mount. Where some cavaliers are simply skilled with horses or well-trained knights, the beast rider spends his life in constant pursuit of the most perfect mount, forming bonds with greater, more powerful, and more exotic creatures.</p>", 
-    "name": "Beast Rider", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Beast Rider", 
-    "type": "class_archetype", 
-    "subtype": "cavalier", 
-    "sections": [
-        {
-            "body": "<p id=\"armor-proficiency\">A beast rider is proficient with light and medium armor, and with shields (with the exception of tower shields).</p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Beast Rider/Armor Proficiency", 
-            "type": "section", 
-            "name": "Armor Proficiency", 
-            "source": "Ultimate Combat"
-        }, 
-        {
-            "body": "<p id=\"exotic-mount\">At 1st level, a beast rider forms a bond with a strong, loyal companion that permits him to ride it as a mount. This mount functions as a druid's animal companion, using the beast rider's level as his effective druid level. The animal chosen as a mount must be large enough to carry the beast rider (Medium or Large for a Small character; Large or Huge for a Medium character). </p><p>The beast rider does not take an armor check penalty on Ride checks while riding his mount. The mount is always considered combat trained, and begins play with Endurance as a bonus feat. A beast rider's mount does not gain the share spells special ability.</p><p>Each time the beast rider increases in level, he can choose to select a new, more impressive mount better suited to his increased power.</p><p>Small-sized beast riders can choose a pony or wolf mount at 1st level. At 4th level, a Small beast rider can also choose an allosaurus, ankylosaurus, arsinoitherium, aurochs, bison, boar, brachiosaurus, elephant, glyptodon, hippopotamus, mastodon, megaloceros, riding dog, snapping turtle (giant), triceratops, or tyrannosaurus. At 7th level, he can also choose a dinosaur (deinonychus or velociraptor). </p><p>Medium beast riders can choose a camel or horse mount at 1st level. At 4th level, a Medium beast rider can also choose an allosaurus, ankylosaurus, arsinoitherium, aurochs, bison, brachiosaurus, elephant, glyptodon, hippopotamus, lion, mastodon, megaloceros, snapping turtle (giant), tiger, triceratops, or tyrannosaurus as his mount. Additional mounts might be available with GM approval.</p><p>In addition, a 7th-level or higher Medium beast rider can select any creature whose natural size is Large or Huge, provided that creature is normally available as a Medium-sized animal companion at 7th level (like a bear). To generate statistics for such a mount, apply the following modifications: <b>Size</b> Large; <b>Ability Scores</b> Str +2, Dex &ndash;2, Con +2. Increase the damage of each of the mount's natural attacks by one die size. A beast rider cannot choose a mount that is not capable of bearing his weight, that has fewer than four legs, or that has a fly speed (although the GM may allow mounts with a swim speed in certain environments).</p><p>Anytime a feat or ability allows a mount to make a hoof attack, it can make a claw, slam, or other analogous attack instead.</p><p>This ability replaces the standard cavalier's mount and expert trainer abilities.</p>", 
-            "name": "Exotic Mount", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Beast Rider/Exotic Mount", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Кавалерист определяется не только его преданностью своему ордену или мастерством на поле боя, но и особыми отношениями, которые он поддерживает со своим скакуном. Там, где некоторые кавалеристы просто искусны в обращении с лошадьми или являются хорошо обученными рыцарями, звериный всадник проводит свою жизнь в постоянном преследовании самого совершенного скакуна, формируя связи с более крупными, более сильными и более экзотическими существами.</p>",
+  "name": "Звериный всадник",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Beast Rider",
+  "type": "class_archetype",
+  "subtype": "cavalier",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Ношение брони:</b> Звериный всадник носит легкую и среднюю броню, а также способен носить щит (за исключением башенного щита).</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Beast Rider/Armor Proficiency",
+      "type": "section",
+      "name": "Ношение брони",
+      "source": "Ultimate Combat",
+      "engName": "Armor Proficiency"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Экзотический скакун (Экс):</b> На 1 уровне, всадник формирует связь с сильным и верным компаньоном, позволяющим всаднику ездить на себе как на ездовом животном. Этот скакун функционирует как животное - верный зверь друида, используя уровень всадника как уровень друида. Животное, выбранное в качестве ездового животного, должно быть достаточно большим, чтобы нести на себе всадника (среднее или крупное для небольшого персонажа; крупное или огромное для среднего персонажа). Звериный всадник не получает штрафов к Верховой езде от брони, пока управляет своим ездовым животным. Животное всегда имеет боевую подготовку и начинает игру с чертой Двужильный как бонусной. Ездовое животное всадника не получает специальную способность Общие заклинания верного зверя. </p>\n<p class=\"indent\">Каждый раз, когда звериный всадник получает уровень, он может выбрать новое, более впечатляющее ездовое животное, более подходящее выросшей силе всадника.</p>\n<p class=\"indent\">Звериные всадники небольшого размера могут выбрать пони, капибару, северного оленя, волка или волкособа в качестве ездового животного на 1 уровне. На 4 уровне звериный всадник небольшого размера может также выбрать аллозавра, анкилозавра, арсинойтерию, зубра, бизона, вепря, брахиозавра, слона, глиптодонта, бегемота, мастодонта, гигантского оленя, ездовую собаку, гигантскую каймановую черепаху, трицератопса, или тирранозавра в качестве ездового животного. На 7 уровне, всадник может выбрать динозавра (дейнониха или велоцираптора).</p>\n<p class=\"indent\">Звериные всадники среднего размера могут выбрать верблюда, зебру или лошадь в качестве ездового животного на 1 уровне. На 4 уровне звериный всадник среднего размера может также выбрать аллозавра, анкилозавра, арсинойтерию, зубра, бизона, брахиозавра, слона, глиптодонта, бегемота, льва, мастодонта, гигантского оленя, гигантскую каймановую черепаху, тигра, трицератопса, или тираннозавра в качестве ездового животного. Дополнительные ездовые животные могут быть доступны при согласовании с ведущим.</p>\n<p class=\"indent\">В дополнение, на 7 или более высоком уровне звериный всадник среднего размера может выбрать любое существо, естественный размер которого Большой или Огромный, при условии, что существо обычно доступно в качестве компаньона животного среднего размера на 7 уровне (подобно медведю). Для генерации характеристик для такого ездового животного, используйте следующие изменения: <b>Размер</b> большой, <b>Характеристики</b> Сил +2, Лвк -2, Вын +2. Увеличьте урон от каждой естественной атаки ездового животного на один размер кубика (например, вместо 1d4 используйте 1d6).</p>\n<p class=\"indent\">Звериный всадник не может выбрать ездовое животное, не способное нести его вес, имеющее меньше 4 ног или имеющее скорость полета (хотя ведущий может позволить использовать ездовое животное со скоростью плавания в определенных условиях).</p>\n<p class=\"indent\">Каждый раз, когда черта или навык позволяет ездовому животному проводить атаку копытами, это животное может сделать удар когтями, таран или другую аналогичную атаку.</p>\n<p class=\"indent\">Эта способность заменяет Скакун и Опытный тренер.</p>",
+      "name": "Экзотический скакун (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Beast Rider/Exotic Mount",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Exotic Mount"
+    }
+  ],
+  "engName": "Beast Rider",
+  "translator": "Никита Денисов",
+  "helpers": [
+    {
+      "name": "Антон Лобанов",
+      "alias": "https://vk.com/planswalker",
+      "isMain": null
+    },
+    {
+      "name": "Булат Хафизов",
+      "alias": "https://vk.com/id_iforgotmyid",
+      "isMain": null
+    },
+    {
+      "name": "Григорий Шишкин",
+      "alias": "https://vk.com/saniiro",
+      "isMain": null
+    },
+    {
+      "name": "Евгений Юрьевич",
+      "alias": "https://vk.com/vincentpraise",
+      "isMain": null
+    },
+    {
+      "name": "Марк Ивасев",
+      "alias": "https://vk.com/id228751848",
+      "isMain": null
+    },
+    {
+      "name": "Никита Денисов",
+      "alias": "https://vk.com/wajtan",
+      "isMain": true
+    },
+    {
+      "name": "Сергей Шарапов",
+      "alias": "https://vk.com/standing_by",
+      "isMain": null
+    },
+    {
+      "name": "Юлия Ребриева",
+      "alias": "https://vk.com/id72908988",
+      "isMain": null
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Ношение брони:</b> Звериный всадник носит легкую и среднюю броню, а также способен носить щит (за исключением башенного щита).</p>\n<p class=\"indent\"><b>Экзотический скакун (Экс):</b> На 1 уровне, всадник формирует связь с сильным и верным компаньоном, позволяющим всаднику ездить на себе как на ездовом животном. Этот скакун функционирует как животное - верный зверь друида, используя уровень всадника как уровень друида. Животное, выбранное в качестве ездового животного, должно быть достаточно большим, чтобы нести на себе всадника (среднее или крупное для небольшого персонажа; крупное или огромное для среднего персонажа). Звериный всадник не получает штрафов к Верховой езде от брони, пока управляет своим ездовым животным. Животное всегда имеет боевую подготовку и начинает игру с чертой Двужильный как бонусной. Ездовое животное всадника не получает специальную способность Общие заклинания верного зверя. </p>\n<p class=\"indent\">Каждый раз, когда звериный всадник получает уровень, он может выбрать новое, более впечатляющее ездовое животное, более подходящее выросшей силе всадника.</p>\n<p class=\"indent\">Звериные всадники небольшого размера могут выбрать пони, капибару, северного оленя, волка или волкособа в качестве ездового животного на 1 уровне. На 4 уровне звериный всадник небольшого размера может также выбрать аллозавра, анкилозавра, арсинойтерию, зубра, бизона, вепря, брахиозавра, слона, глиптодонта, бегемота, мастодонта, гигантского оленя, ездовую собаку, гигантскую каймановую черепаху, трицератопса, или тирранозавра в качестве ездового животного. На 7 уровне, всадник может выбрать динозавра (дейнониха или велоцираптора).</p>\n<p class=\"indent\">Звериные всадники среднего размера могут выбрать верблюда, зебру или лошадь в качестве ездового животного на 1 уровне. На 4 уровне звериный всадник среднего размера может также выбрать аллозавра, анкилозавра, арсинойтерию, зубра, бизона, брахиозавра, слона, глиптодонта, бегемота, льва, мастодонта, гигантского оленя, гигантскую каймановую черепаху, тигра, трицератопса, или тираннозавра в качестве ездового животного. Дополнительные ездовые животные могут быть доступны при согласовании с ведущим.</p>\n<p class=\"indent\">В дополнение, на 7 или более высоком уровне звериный всадник среднего размера может выбрать любое существо, естественный размер которого Большой или Огромный, при условии, что существо обычно доступно в качестве компаньона животного среднего размера на 7 уровне (подобно медведю). Для генерации характеристик для такого ездового животного, используйте следующие изменения: <b>Размер</b> большой, <b>Характеристики</b> Сил +2, Лвк -2, Вын +2. Увеличьте урон от каждой естественной атаки ездового животного на один размер кубика (например, вместо 1d4 используйте 1d6).</p>\n<p class=\"indent\">Звериный всадник не может выбрать ездовое животное, не способное нести его вес, имеющее меньше 4 ног или имеющее скорость полета (хотя ведущий может позволить использовать ездовое животное со скоростью плавания в определенных условиях).</p>\n<p class=\"indent\">Каждый раз, когда черта или навык позволяет ездовому животному проводить атаку копытами, это животное может сделать удар когтями, таран или другую аналогичную атаку.</p>\n<p class=\"indent\">Эта способность заменяет Скакун и Опытный тренер.</p>"
 }

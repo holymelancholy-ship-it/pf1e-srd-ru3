@@ -1,69 +1,84 @@
 {
-    "body": "<p>As quick at wordplay as at swordplay, daredevils are dashing heroes, inspiring their allies to match their clever repartee and acrobatic feats. Daredevils often lean toward comedy, dance, oratory, and singing.</p>", 
-    "name": "Daredevil", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil", 
-    "type": "class_archetype", 
-    "subtype": "bard", 
-    "sections": [
+  "body": "<p>Столь же быстрые в игре слов, как и в мечах, смельчаки - сорвиголовы, вдохновляющие своих союзников на то, чтобы соответствовать их умным ответам и акробатическим трюкам. Сорвиголовы часто склоняются к комедии, танцам, ораторскому искусству и пению.</p>",
+  "name": "Сорвиголова",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil",
+  "type": "class_archetype",
+  "subtype": "bard",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Проворство (Экс):</b> Сорвиголова добавляет половину своего уровня класса (минимум 1) к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, <a href=\"/skill/climb\" class=\"link\">Лазания</a> и <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливости</a>.</p>\n<p class=\"indent\">Эта способность заменяет Эрудицию Барда.</p>",
+      "name": "Проворство (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil/Agile",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Agile"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Выступление барда:</b> Сорвиголова получает следующий тип Выступление Барда.</p>\n<p class=\"indent\"><dfn>Безрассудство (Св):</dfn> Сорвиголова может использовать свое выступление, чтобы даже самые неуклюжие союзники стали более ловкими. Сорвиголова и любые союзники, которые его видят, получают +1 бонус боевого духа в испытаниях Реакции и бонус мастерства +2 в проверке навыков на основе <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>. Союзники, которые двигаются по крайней мере на 10 футов в течение своего хода, получают +1 Бонус уклонения к своему классу брони до начала своего следующего хода. На 5-м уровне, а затем и через каждые шесть уровней барда, бонус к проверкам испытаний и бонус класса брони увеличиваются на +1, максимум +4 на 17-м уровне, а бонусы проверок навыков на основе <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> увеличиваются на +2, максимум +8 при 17 уровень. Это воздействующий на разум эффект, который использует визуальные компоненты.</p>\n<p class=\"indent\">Эта способность заменяет Песнь Отваги.</p>",
+      "name": "Выступление барда",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil/Bardic Performance",
+      "type": "section",
+      "source": "Ultimate Combat",
+      "sections": [
         {
-            "body": "<p id=\"agile\">A daredevil adds half her class level (minimum 1) on Acrobatics, Bluff, Climb, and Escape Artist checks. This ability replaces bardic knowledge.</p>", 
-            "name": "Agile", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil/Agile", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"bardic-performance\">A daredevil gains the following type of bardic performance.</p>", 
-            "name": "Bardic Performance", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil/Bardic Performance", 
-            "type": "section", 
-            "source": "Ultimate Combat", 
-            "sections": [
-                {
-                    "body": "<p id=\"derring-do\" class=\"stat-block-2\">A daredevil can use her performance to bring out grace in the clumsiest allies. The daredevil and any allies who see her receive a +1 morale bonus on Reflex saving throws and a +2 competence bonus on Dexterity-based skill checks. Allies who move at least 10 feet during their turn gain a +1 dodge bonus to their Armor Class until the start of their next turn. At 5th level, and every six bard levels thereafter, the saving throw and Armor Class bonuses increase by +1, to a maximum of +4 at 17th level, and the skill check bonuses increase by +2, to a maximum of +8 at 17th level. This is a mind-affecting ability that uses visual components. This ability replaces inspire courage.</p>", 
-                    "name": "Derring-do", 
-                    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil/Bardic Performance/Derring-do", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Ultimate Combat", 
-                    "type": "ability"
-                }
-            ]
-        }, 
-        {
-            "body": "<p id=\"canny-foe\">At 2nd level, a daredevil can choose one type of combat maneuver. She gains a +2 bonus on her combat maneuver checks to attempt the chosen maneuver and to her CMD to resist that maneuver. At 6th level, and every four levels thereafter, the daredevil gains a +2 bonus for an additional type of combat maneuver. She may not choose the same maneuver twice. This ability replaces versatile performance.</p>", 
-            "name": "Canny Foe", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil/Canny Foe", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"dauntless\">At 2nd level, a daredevil gains a +1 morale bonus on saving throws against mind-affecting effects, including all fear effects. This bonus increases by +1 for every four levels gained after 2nd level, to a maximum of +5 at 18th level. This ability replaces well-versed.</p>", 
-            "name": "Dauntless", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil/Dauntless", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"scoundrel's-fortune\">At 5th level, once per day a daredevil can choose to roll two dice instead of one for any skill check, keeping the best result. She can use this ability one additional time per day for every three levels she possesses beyond 5th, to a maximum of eight times per day at 20th level. This ability replaces lore master.</p>", 
-            "name": "Scoundrel's Fortune", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil/Scoundrels Fortune", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
+          "body": "<p id=\"derring-do\" class=\"stat-block-2\">A daredevil can use her performance to bring out grace in the clumsiest allies. The daredevil and any allies who see her receive a +1 morale bonus on Reflex saving throws and a +2 competence bonus on Dexterity-based skill checks. Allies who move at least 10 feet during their turn gain a +1 dodge bonus to their Armor Class until the start of their next turn. At 5th level, and every six bard levels thereafter, the saving throw and Armor Class bonuses increase by +1, to a maximum of +4 at 17th level, and the skill check bonuses increase by +2, to a maximum of +8 at 17th level. This is a mind-affecting ability that uses visual components. This ability replaces inspire courage.</p>",
+          "name": "Derring-do",
+          "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil/Bardic Performance/Derring-do",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Ultimate Combat",
+          "type": "ability"
         }
-    ]
+      ],
+      "engName": "Bardic Performance"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Хитрый противник (Экс):</b> На 2-м уровне сорвиголова может выбрать один тип боевого маневра. Он получает бонус +2 к своим проверкам боевого маневра при попытатках выполнить выбранный маневр, и к его ЗБМ, чтобы сопротивляться этому маневру. На 6-м уровне и каждые четыре уровня после этого сорвиголова получает бонус +2 за другому типу боевого маневра. Он не может выбрать один и тот же маневр дважды.</p>\n<p class=\"indent\">Эта способность заменяет Прикладное Искусство.</p>",
+      "name": "Хитрый противник (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil/Canny Foe",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Canny Foe"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Бесстрашный (Экс):</b> На 2-м уровне сорвиголова получает +1 бонус боевого духа при испытаниях против эффекта, влияющего на разум, включая все эффекты ужаса. Этот бонус увеличивается на +1 за каждые четыре уровня, полученные после 2-го уровня, до максимума +5 на 18-м уровне.</p>\n<p class=\"indent\">Эта способность заменяет Музыкальный Слух.</p>",
+      "name": "Бесстрашный (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil/Dauntless",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Dauntless"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Удача Негодяя (Экс):</b> На 5-м уровне один раз в день сорвиголова может выбрасывать две кости вместо одной для любой проверки навыка, выбирая лучший результат. Он может использовать эту способность дополнительно один раз в день за каждые три уровня после 5-го, максимум до шести раз в день на 20-м уровне.</p>\n<p class=\"indent\">Эта способность заменяет Хранитель Знаний.</p>",
+      "name": "Удача Негодяя (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Bard/Bard Archetypes/Daredevil/Scoundrels Fortune",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Scoundrel's Fortune"
+    }
+  ],
+  "engName": "Daredevil",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Проворство (Экс):</b> Сорвиголова добавляет половину своего уровня класса (минимум 1) к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, <a href=\"/skill/climb\" class=\"link\">Лазания</a> и <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливости</a>.</p>\n<p class=\"indent\">Эта способность заменяет Эрудицию Барда.</p>\n<p class=\"indent\"><b>Выступление барда:</b> Сорвиголова получает следующий тип Выступление Барда.</p>\n<p class=\"indent\"><dfn>Безрассудство (Св):</dfn> Сорвиголова может использовать свое выступление, чтобы даже самые неуклюжие союзники стали более ловкими. Сорвиголова и любые союзники, которые его видят, получают +1 бонус боевого духа в испытаниях Реакции и бонус мастерства +2 в проверке навыков на основе <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>. Союзники, которые двигаются по крайней мере на 10 футов в течение своего хода, получают +1 Бонус уклонения к своему классу брони до начала своего следующего хода. На 5-м уровне, а затем и через каждые шесть уровней барда, бонус к проверкам испытаний и бонус класса брони увеличиваются на +1, максимум +4 на 17-м уровне, а бонусы проверок навыков на основе <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> увеличиваются на +2, максимум +8 при 17 уровень. Это воздействующий на разум эффект, который использует визуальные компоненты.</p>\n<p class=\"indent\">Эта способность заменяет Песнь Отваги.</p>\n<p class=\"indent\"><b>Хитрый противник (Экс):</b> На 2-м уровне сорвиголова может выбрать один тип боевого маневра. Он получает бонус +2 к своим проверкам боевого маневра при попытатках выполнить выбранный маневр, и к его ЗБМ, чтобы сопротивляться этому маневру. На 6-м уровне и каждые четыре уровня после этого сорвиголова получает бонус +2 за другому типу боевого маневра. Он не может выбрать один и тот же маневр дважды.</p>\n<p class=\"indent\">Эта способность заменяет Прикладное Искусство.</p>\n<p class=\"indent\"><b>Бесстрашный (Экс):</b> На 2-м уровне сорвиголова получает +1 бонус боевого духа при испытаниях против эффекта, влияющего на разум, включая все эффекты ужаса. Этот бонус увеличивается на +1 за каждые четыре уровня, полученные после 2-го уровня, до максимума +5 на 18-м уровне.</p>\n<p class=\"indent\">Эта способность заменяет Музыкальный Слух.</p>\n<p class=\"indent\"><b>Удача Негодяя (Экс):</b> На 5-м уровне один раз в день сорвиголова может выбрасывать две кости вместо одной для любой проверки навыка, выбирая лучший результат. Он может использовать эту способность дополнительно один раз в день за каждые три уровня после 5-го, максимум до шести раз в день на 20-м уровне.</p>\n<p class=\"indent\">Эта способность заменяет Хранитель Знаний.</p>"
 }

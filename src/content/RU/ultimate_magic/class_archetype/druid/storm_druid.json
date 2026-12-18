@@ -1,74 +1,91 @@
 {
-    "body": "<p>While most druids focus their attention upon the rich earth and the bounty of nature that springs forth from it, the storm druid's eyes have ever been cast to the skies and the endless expanse of blue, channeling the most raw and untamed aspects of nature.</p>", 
-    "name": "Storm Druid", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid", 
-    "type": "class_archetype", 
-    "subtype": "druid", 
-    "sections": [
-        {
-            "body": "<p id=\"spontaneous-domain-casting\">A storm druid can channel stored spell energy into domain spells that she has not prepared ahead of time. She can &ldquo;lose&rdquo; a prepared spell in order to cast any domain spell of the same level or lower. This replaces spontaneous casting.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Spontaneous Domain Casting", 
-            "type": "section", 
-            "name": "Spontaneous Domain Casting", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"nature-bond\">A storm druid may not choose an animal companion. A storm druid must choose the Air or Weather domain, or the Cloud, Storm, or Wind subdomain.</p>", 
-            "name": "Nature Bond", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Nature Bond", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"windwalker\">At 2nd level, the penalties from natural or magical wind effects are treated as one step less severe for a storm druid. This ability replaces woodland stride.</p>", 
-            "name": "Windwalker", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Windwalker", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"stormvoice\">At 3rd level, a storm druid's voice can magically carry over howling winds and peals of thunder. Whenever a Perception check is needed to hear the druid's voice, the DC is reduced by an amount equal to the druid's level. This ability replaces trackless step.</p>", 
-            "name": "Stormvoice", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Stormvoice", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"eyes-of-the-storm\">At 4th level, a storm druid can see through 10 feet of magical fog, mist, gas, wind, rain, or similar inclement weather conditions, ignoring any concealment it might grant. This distance increases by 5 feet for every 4 levels beyond 4th. This ability replaces resist nature's lure.</p>", 
-            "name": "Eyes of the Storm", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Eyes of the Storm", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"windlord\">At 9th level, a storm druid can select another domain or subdomain from those available to her through her nature bond. This ability replaces venom immunity. </p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Windlord", 
-            "type": "section", 
-            "name": "Windlord", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"storm-lord\">At 13th level, a storm druid is unaffected by natural and magical wind effects. She also becomes immune to deafness and gains +2 bonus on saving throws against sonic effects. This ability replaces a thousand faces.</p>", 
-            "name": "Storm Lord", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Storm Lord", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>В то время как большинство друидов сосредотачивают свое внимание на богатой земле и богатстве природы, которое вытекает из нее, глаза штормового друида всегда были обращены к небу и бесконечному голубому пространству, направляя самые грубые и неприрученные аспекты природы.</p>",
+  "name": "Штормовой Друид",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid",
+  "type": "class_archetype",
+  "subtype": "druid",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Спонтанное Сотворение Заклинаний Сферы:</b> штормовой друид может направить накопленную энергию заклинаний в заклинания <a href=\"/god/domain\" class=\"link\">сферы</a>, которые он не подготовил заранее. Он может «потерять» подготовленное заклинание, чтобы разыграть любое заклинание <a href=\"/god/domain\" class=\"link\">сферы</a> того же уровня или ниже.</p>\n<p class=\"indent\">Эта способность заменяет Спонтанное Сотворение.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Spontaneous Domain Casting",
+      "type": "section",
+      "name": "Спонтанное Сотворение Заклинаний Сферы",
+      "source": "Ultimate Magic",
+      "engName": "Spontaneous Domain Casting"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Связь С Природой (Экс):</b> Штормовой друид не может выбрать <a href=\"/bestiary/animalCompanion\" class=\"link\">верного зверя</a>. Штормовой друид должен выбрать сферу <a href=\"/god/domain/air\" class=\"link\">Воздуха</a> или <a href=\"/god/domain/weather\" class=\"link\">Погоды</a>, или подсферу <a href=\"/god/subdomain/cloud\" class=\"link\">Облаков</a>, <a href=\"/god/subdomain/storms\" class=\"link\">Шторма</a> или <a href=\"/god/subdomain/wind\" class=\"link\">Ветра</a>.</p>",
+      "name": "Связь С Природой (Экс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Nature Bond",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Nature Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Идущий с Ветром (Экс):</b> На 2-м уровне штрафы от естественных или магических эффектов ветра рассматриваются как на один шаг менее серьезные для штормового друида.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>",
+      "name": "Идущий с Ветром (Экс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Windwalker",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Windwalker"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Глас Шторма (Экс):</b> На 3-м уровне голос штормового друида может волшебным образом переносить вой ветра и раскаты грома. Всякий раз, когда требуется проверка <a href=\"/skill/perception\" class=\"link\">Внимания</a>, чтобы услышать голос друида, СЛ уменьшается на величину, равную уровню друида.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы.</p>",
+      "name": "Глас Шторма (Экс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Stormvoice",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Stormvoice"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Око Шторма (Экс):</b> На 4-м уровне штормовой друид может видеть сквозь 10 футов магического тумана, дыма, газа, ветра, дождя или подобных неблагоприятных погодных условий, игнорируя любое скрытие, которое он может предоставить. Его дальнобойные атаки увеличивается на 5 футов за каждые 4 уровня после 4-го.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>",
+      "name": "Око Шторма (Экс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Eyes of the Storm",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Eyes of the Storm"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Повелитель Ветра:</b> На 9-м уровне штормовой друид может выбрать другую <a href=\"/god/domain\" class=\"link\">сферу</a> или <a href=\"/god/domain\" class=\"link\">подсферу</a> из тех, которые ему доступны через связь с природой.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость К Ядам.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Windlord",
+      "type": "section",
+      "name": "Повелитель Ветра",
+      "source": "Ultimate Magic",
+      "engName": "Windlord"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Повелитель Бури (Экс):</b> На 13-м уровне штормовые друиды не подвержены влиянию природных и магических ветров. Они также становятся невосприимчивыми к глухоте и получают +2 бонус на испытания против звуковых эффектов.</p>\n<p class=\"indent\">Эта способность заменяет Тысячу Лиц.</p>",
+      "name": "Повелитель Бури (Экс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Storm Druid/Storm Lord",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Storm Lord"
+    }
+  ],
+  "engName": "Storm Druid",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Спонтанное Сотворение Заклинаний Сферы:</b> штормовой друид может направить накопленную энергию заклинаний в заклинания <a href=\"/god/domain\" class=\"link\">сферы</a>, которые он не подготовил заранее. Он может «потерять» подготовленное заклинание, чтобы разыграть любое заклинание <a href=\"/god/domain\" class=\"link\">сферы</a> того же уровня или ниже.</p>\n<p class=\"indent\">Эта способность заменяет Спонтанное Сотворение.</p>\n<p class=\"indent\"><b>Связь С Природой (Экс):</b> Штормовой друид не может выбрать <a href=\"/bestiary/animalCompanion\" class=\"link\">верного зверя</a>. Штормовой друид должен выбрать сферу <a href=\"/god/domain/air\" class=\"link\">Воздуха</a> или <a href=\"/god/domain/weather\" class=\"link\">Погоды</a>, или подсферу <a href=\"/god/subdomain/cloud\" class=\"link\">Облаков</a>, <a href=\"/god/subdomain/storms\" class=\"link\">Шторма</a> или <a href=\"/god/subdomain/wind\" class=\"link\">Ветра</a>.</p>\n<p class=\"indent\"><b>Идущий с Ветром (Экс):</b> На 2-м уровне штрафы от естественных или магических эффектов ветра рассматриваются как на один шаг менее серьезные для штормового друида.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>\n<p class=\"indent\"><b>Глас Шторма (Экс):</b> На 3-м уровне голос штормового друида может волшебным образом переносить вой ветра и раскаты грома. Всякий раз, когда требуется проверка <a href=\"/skill/perception\" class=\"link\">Внимания</a>, чтобы услышать голос друида, СЛ уменьшается на величину, равную уровню друида.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы.</p>\n<p class=\"indent\"><b>Око Шторма (Экс):</b> На 4-м уровне штормовой друид может видеть сквозь 10 футов магического тумана, дыма, газа, ветра, дождя или подобных неблагоприятных погодных условий, игнорируя любое скрытие, которое он может предоставить. Его дальнобойные атаки увеличивается на 5 футов за каждые 4 уровня после 4-го.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>\n<p class=\"indent\"><b>Повелитель Ветра:</b> На 9-м уровне штормовой друид может выбрать другую <a href=\"/god/domain\" class=\"link\">сферу</a> или <a href=\"/god/domain\" class=\"link\">подсферу</a> из тех, которые ему доступны через связь с природой.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость К Ядам.</p>\n<p class=\"indent\"><b>Повелитель Бури (Экс):</b> На 13-м уровне штормовые друиды не подвержены влиянию природных и магических ветров. Они также становятся невосприимчивыми к глухоте и получают +2 бонус на испытания против звуковых эффектов.</p>\n<p class=\"indent\">Эта способность заменяет Тысячу Лиц.</p>"
 }

@@ -1,48 +1,63 @@
 {
-    "body": "<p>Every barbarian knows that city life can soften the spirit and the body, but some barbarians take on the trappings and ways of their adoptive homes and bend their savage powers to its challenges. While these urban barbarians' rough edges are smoothed into civility, they can use their primal nature and upbringing to move with the ebb and flow of civilization's natural rhythms. </p>", 
-    "name": "Urban Barbarian", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Urban Barbarian", 
-    "type": "class_archetype", 
-    "subtype": "barbarian", 
-    "sections": [
-        {
-            "body": "<p id=\"weapon-and-armor-proficiency\">An urban barbarian is not proficient with medium armor. </p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Weapon and Armor Proficiency"
-        }, 
-        {
-            "body": "<p id=\"skills\">An urban barbarian does not gain Handle Animal (Cha), Knowledge (nature) (Int), or Survival (Wis) as class skills; instead, she gains Diplomacy (Cha), Knowledge (local) (Int), Knowledge (nobility) (Int), Linguistics (Int), and Profession (Wis) as class skills. </p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Skills"
-        }, 
-        {
-            "body": "<p id=\"crowd-control\">At 1st level, an urban barbarian gains a +1 bonus on attack rolls and a +1 dodge bonus to AC when adjacent to two or more enemies. In addition, her movement is not impeded by crowds, and she gains a bonus equal to 1/2 her barbarian level on Intimidate checks to influence crowds. This ability replaces fast movement. </p>", 
-            "name": "Crowd Control", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Urban Barbarian/Crowd Control", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"controlled-rage\">When an urban barbarian rages, instead of making a normal rage she may apply a +4 morale bonus to her Strength, Dexterity, or Constitution. This bonus increases to +6 when she gains greater rage and +8 when she gains mighty rage. She may apply the full bonus to one ability score or may split the bonus between several scores in increments of +2. When using a controlled rage, an urban barbarian gains no bonus on Will saves, takes no penalties to AC, and can still use Intelligence-, Dexterity-, and Charisma-based skills. This ability otherwise follows the normal rules for rage.</p>", 
-            "name": "Controlled Rage", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Urban Barbarian/Controlled Rage", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"rage-powers\">The following rage powers complement the urban barbarian archetype: boasting taunt, clear mind, deadly accuracy, guarded stance, intimidating glare, lethal accuracy, no escape, quick reflexes, perfect clarity, sharpened accuracy, surprise accuracy, and unexpected strike.</p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Rage Powers"
-        }
-    ]
+  "body": "<p>Каждый варвар знает, что городская жизнь может смягчить дух и тело, но некоторые варвары берут на себя атрибуты и образ жизни своих приемных семей и сдерживают свои дикие силы в своих вызовах. Хотя острые углы этих городских варваров сглаживаются цивилизованностью, они могут использовать свою первозданную природу и воспитание, чтобы двигаться с приливом и отливом естественных ритмов цивилизации.</p>",
+  "name": "Городской Варвар",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Urban Barbarian",
+  "type": "class_archetype",
+  "subtype": "barbarian",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Городской варвар не владеет Средней броней.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Ношение брони и обращение с оружием",
+      "engName": "Weapon and Armor Proficiency"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Навыки:</b> Городской варвар не получает <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировку</a> (<a href=\"/ability/charisma\" class=\"link\">Хар</a>), <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (природа) (<a href=\"/ability/intelligence\" class=\"link\">Инт</a>) или <a href=\"/skill/survival\" class=\"link\">Выживание</a> (<a href=\"/ability/wisdom\" class=\"link\">Мдр</a>) как классовые навыки; вместо этого он получает <a href=\"/skill/diplomacy\" class=\"link\">Дипломатию</a> (<a href=\"/ability/charisma\" class=\"link\">Хар</a>), <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (краеведение) (<a href=\"/ability/intelligence\" class=\"link\">Инт</a>), <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (высший свет) (<a href=\"/ability/intelligence\" class=\"link\">Инт</a>), <a href=\"/skill/linguistics\" class=\"link\">Языкознание</a> (<a href=\"/ability/intelligence\" class=\"link\">Инт</a>) и <a href=\"/skill/profession\" class=\"link\">Профессию</a> (<a href=\"/ability/wisdom\" class=\"link\">Мдр</a>) как классовые навыки.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Навыки",
+      "engName": "Skills"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Сдерживание Толпы (Экс):</b> На 1-м уровне городской варвар получает +1 бонус на броски атаки и +1 Бонус уклонения к КБ, когда он находится рядом с двумя или более противниками. Кроме того, он не мешает движению толпы и он получает бонус, равный 1/2 его уровня варвар к проверкам <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы влиять на толпу.</p>\n<p class=\"indent\">Эта способность заменяет Быстрое Перемещение.</p>",
+      "name": "Сдерживание Толпы (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Urban Barbarian/Crowd Control",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Crowd Control"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Контролируемая Ярость (Экс):</b> Когда городской варвар в ярости вместо обычных свойств ярости применяет +4 бонус боевого духа к <a href=\"/ability/strength\" class=\"link\">Силе</a>, <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> или <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>. Этот бонус увеличивается до +6, когда он получает Бешеную Ярость и +8, когда он получает Сокрушительную Ярость. Он может применить полный бонус к одной характеристике или разделить бонус на несколько баллов с шагом +2. При использовании контролируемой ярости городской варвар не получает бонуса к испытаниям Воли, не получает штрафов к КБ и все еще может использовать умения на основе <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a>, <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>. В остальном эта способность следует обычным правилам ярости.</p>\n<p class=\"indent\">Эта способность изменяет ярость.</p>",
+      "name": "Контролируемая Ярость (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Urban Barbarian/Controlled Rage",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Controlled Rage"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дары Ярости:</b> Следующие дары ярости уточняют концепцию архетипа Городской Варвар: Грубая Насмешка, Ясный Разум, Смертельная Точность, Оборонительная Стойка, Устрашающий Взгляд, Летальная Точность, Враг Не Уйдет, Быстрая Реакция, Идеальная Ясность, Отточенная Точность, Внезапная Точность и Неожиданный Удар.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Дары Ярости",
+      "engName": "Rage Powers"
+    }
+  ],
+  "engName": "Urban Barbarian",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Городской варвар не владеет Средней броней.</p>\n<p class=\"indent\"><b>Навыки:</b> Городской варвар не получает <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировку</a> (<a href=\"/ability/charisma\" class=\"link\">Хар</a>), <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (природа) (<a href=\"/ability/intelligence\" class=\"link\">Инт</a>) или <a href=\"/skill/survival\" class=\"link\">Выживание</a> (<a href=\"/ability/wisdom\" class=\"link\">Мдр</a>) как классовые навыки; вместо этого он получает <a href=\"/skill/diplomacy\" class=\"link\">Дипломатию</a> (<a href=\"/ability/charisma\" class=\"link\">Хар</a>), <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (краеведение) (<a href=\"/ability/intelligence\" class=\"link\">Инт</a>), <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (высший свет) (<a href=\"/ability/intelligence\" class=\"link\">Инт</a>), <a href=\"/skill/linguistics\" class=\"link\">Языкознание</a> (<a href=\"/ability/intelligence\" class=\"link\">Инт</a>) и <a href=\"/skill/profession\" class=\"link\">Профессию</a> (<a href=\"/ability/wisdom\" class=\"link\">Мдр</a>) как классовые навыки.</p>\n<p class=\"indent\"><b>Сдерживание Толпы (Экс):</b> На 1-м уровне городской варвар получает +1 бонус на броски атаки и +1 Бонус уклонения к КБ, когда он находится рядом с двумя или более противниками. Кроме того, он не мешает движению толпы и он получает бонус, равный 1/2 его уровня варвар к проверкам <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы влиять на толпу.</p>\n<p class=\"indent\">Эта способность заменяет Быстрое Перемещение.</p>\n<p class=\"indent\"><b>Контролируемая Ярость (Экс):</b> Когда городской варвар в ярости вместо обычных свойств ярости применяет +4 бонус боевого духа к <a href=\"/ability/strength\" class=\"link\">Силе</a>, <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> или <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>. Этот бонус увеличивается до +6, когда он получает Бешеную Ярость и +8, когда он получает Сокрушительную Ярость. Он может применить полный бонус к одной характеристике или разделить бонус на несколько баллов с шагом +2. При использовании контролируемой ярости городской варвар не получает бонуса к испытаниям Воли, не получает штрафов к КБ и все еще может использовать умения на основе <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a>, <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>. В остальном эта способность следует обычным правилам ярости.</p>\n<p class=\"indent\">Эта способность изменяет ярость.</p>\n<p class=\"indent\"><b>Дары Ярости:</b> Следующие дары ярости уточняют концепцию архетипа Городской Варвар: Грубая Насмешка, Ясный Разум, Смертельная Точность, Оборонительная Стойка, Устрашающий Взгляд, Летальная Точность, Враг Не Уйдет, Быстрая Реакция, Идеальная Ясность, Отточенная Точность, Внезапная Точность и Неожиданный Удар.</p>"
 }

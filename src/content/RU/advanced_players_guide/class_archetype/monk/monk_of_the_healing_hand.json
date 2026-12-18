@@ -1,40 +1,53 @@
 {
-    "body": "<p>Monks of the healing hand seek perfection through helping others. By focusing their meditations on the flow of life within themselves and all creation they gain an understanding of how to share their <i>ki</i> with others, healing wounds and even bringing the dead back to life. For such a monk, sacrificing himself to save another is the surest way to achieve transcendence. A monk of the healing hand has the following class features.</p>", 
-    "name": "Monk of the Healing Hand", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Healing Hand", 
-    "type": "class_archetype", 
-    "subtype": "monk", 
-    "sections": [
-        {
-            "body": "<p id=\"ancient-healing-hand\">At 7th level, a monk of the healing hand can heal another creature's wounds with a touch. As a full-round action, the monk can spend 2 <i>ki</i> points to heal a number of hit points equal to the monk's level. He needs at least one hand free to use this ability, and cannot heal himself. If the action is interrupted, the subject heals no hit points, and the <i>ki</i> points are lost. This ability replaces wholeness of body.</p>", 
-            "name": "Ancient Healing Hand", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Healing Hand/Ancient Healing Hand", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"ki-sacrifice\">At 11th level, a monk of the healing hand can use his entire <i>ki</i> pool to bring a person back to life. It takes 1 hour to perform this ritual. At the end of the ritual, the monk sacrifices all of his<i> ki</i> in order to cast <i>raise dead</i> (as the spell) with a caster level equal to his monk level. The ritual uses all of the <i>ki</i> in the monk's <i>ki</i> pool; the monk must have at least 6 points of <i>ki</i> in his <i>ki</i> pool to use this ability. At 15th level, the monk may sacrifice his <i>ki</i> to cast <i>resurrection</i>. The monk must have at least 8 points of <i>ki</i> in his <i>ki</i> pool to use this ability. These rituals do not require material components. When this ability is used, the monk's <i>ki</i> pool is not replenished until 24 hours have passed. This ability replaces both diamond body and quivering palm.</p>", 
-            "name": "Ki Sacrifice", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Healing Hand/Ki Sacrifice", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"true-sacrifice\">At 20th level, in a final selfless act, a monk of the healing hand can draw in his entire <i>ki</i>, which then explodes outward in a 50-foot-radius emanation. All dead allies within the emanation are brought back to life, as if they were the subject of a <i>true resurrection</i> spell with a caster level equal to the monk's level. When the monk does this, he is truly and utterly destroyed. A monk destroyed in this way can never come back to life, not even by way of a <i>wish</i> or <i>miracle</i> spell or by the power of a deity. Furthermore, the monk's name can never be spoken or written down again. All written mentions of his name become nothing more than a blank space. This ability replaces perfect self.</p>", 
-            "name": "True Sacrifice", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Healing Hand/True Sacrifice", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Монахи исцеляющей руки ищут совершенства, помогая другим. Сосредоточив свои медитации на бедах жизни внутри себя и всего творения, они получают понимание того, как делиться своим ци с другими, исцелять раны и даже возвращать мертвых к жизни. Для такого монаха жертва самого себя ради спасения другого - самый верный способ достичь гармонии.</p>",
+  "name": "Монах исцеляющей руки",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Healing Hand",
+  "type": "class_archetype",
+  "subtype": "monk",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Древняя Исцеляющая Рука (Св):</b> На 7-м уровне монах исцеляющей руки может лечить раны другого существа одним касанием. Как действие полного хода, монах может потратить 2 ци, чтобы исцелить количество пунктов здоровья, равное уровню монаха. Ему нужна хотя бы одна свободная рука, чтобы использовать эту способность, и он не может исцелить себя. Если действие прерывается, субъект не лечит пункты здоровья, и ци теряется.</p>\n<p class=\"indent\">Эта способность заменяет Целостность Тела.</p>",
+      "name": "Древняя Исцеляющая Рука (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Healing Hand/Ancient Healing Hand",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Ancient Healing Hand"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Жертва Ци (Св):</b> На 11-м уровне монах исцеляющей руки может использовать весь свой запас ци, чтобы вернуть человека к жизни. Для выполнения этого ритуала требуется 1 час. В конце ритуала монах жертвует всеми своими ци, чтобы использовать <a href=\"/spell/raiseDead\" class=\"link\">Возвращение К Жизни</a> (как заклинание) с уровнем заклинателя, равным уровню монаха. Ритуал использует все ци в запасе ци монаха; монах должен иметь как минимум 6 очков ци в своем запасе ци, чтобы использовать эту способность. На 15-м уровне монах может пожертвовать своим ци, чтобы использовать <a href=\"/spell/resurrection\" class=\"link\">Воскрешение</a>. Монах должен иметь по крайней мере 8 очков ци в своем запасе ци, чтобы использовать эту способность. Эти ритуалы не требуют материальных компонентов. Когда эта способность используется, запас ци монаха не пополняется, пока не пройдет 24 часа.</p>\n<p class=\"indent\">Эта способность заменяет как Алмазное Тело, так и Дрожащую Ладонь.</p>",
+      "name": "Жертва Ци (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Healing Hand/Ki Sacrifice",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Ki Sacrifice"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Истинная Жертва (Св):</b> На 20-м уровне, в заключительном акте «самосовершенствования», монах исцеляющей руки может извлечь весь свой запас ци, который затем взрывается наружу в излучении радиусом 50 футов. Все мертвые союзники в эманации возвращаются к жизни, как если бы они были объектом заклинания <a href=\"/spell/trueResurrection\" class=\"link\">Истинного Воскрешения</a> с уровнем заклинателя, равным уровню монаха. Когда монах делает это, он действительно и полностью уничтожен. Монах, уничтоженный таким образом, никогда не сможет вернуться к жизни, даже с помощью заклинания <a href=\"/spell/wish\" class=\"link\">желаний</a>, <a href=\"/spell/miracle\" class=\"link\">чуда</a> или силы божества. Кроме того, имя монаха никогда не может быть произнесено или записано снова. Все письменные упоминания его имени становятся не более чем пробелом.</p>\n<p class=\"indent\">Эта способность заменяет Совершенство.</p>",
+      "name": "Истинная Жертва (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Healing Hand/True Sacrifice",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "True Sacrifice"
+    }
+  ],
+  "engName": "Monk of the Healing Hand",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Древняя Исцеляющая Рука (Св):</b> На 7-м уровне монах исцеляющей руки может лечить раны другого существа одним касанием. Как действие полного хода, монах может потратить 2 ци, чтобы исцелить количество пунктов здоровья, равное уровню монаха. Ему нужна хотя бы одна свободная рука, чтобы использовать эту способность, и он не может исцелить себя. Если действие прерывается, субъект не лечит пункты здоровья, и ци теряется.</p>\n<p class=\"indent\">Эта способность заменяет Целостность Тела.</p>\n<p class=\"indent\"><b>Жертва Ци (Св):</b> На 11-м уровне монах исцеляющей руки может использовать весь свой запас ци, чтобы вернуть человека к жизни. Для выполнения этого ритуала требуется 1 час. В конце ритуала монах жертвует всеми своими ци, чтобы использовать <a href=\"/spell/raiseDead\" class=\"link\">Возвращение К Жизни</a> (как заклинание) с уровнем заклинателя, равным уровню монаха. Ритуал использует все ци в запасе ци монаха; монах должен иметь как минимум 6 очков ци в своем запасе ци, чтобы использовать эту способность. На 15-м уровне монах может пожертвовать своим ци, чтобы использовать <a href=\"/spell/resurrection\" class=\"link\">Воскрешение</a>. Монах должен иметь по крайней мере 8 очков ци в своем запасе ци, чтобы использовать эту способность. Эти ритуалы не требуют материальных компонентов. Когда эта способность используется, запас ци монаха не пополняется, пока не пройдет 24 часа.</p>\n<p class=\"indent\">Эта способность заменяет как Алмазное Тело, так и Дрожащую Ладонь.</p>\n<p class=\"indent\"><b>Истинная Жертва (Св):</b> На 20-м уровне, в заключительном акте «самосовершенствования», монах исцеляющей руки может извлечь весь свой запас ци, который затем взрывается наружу в излучении радиусом 50 футов. Все мертвые союзники в эманации возвращаются к жизни, как если бы они были объектом заклинания <a href=\"/spell/trueResurrection\" class=\"link\">Истинного Воскрешения</a> с уровнем заклинателя, равным уровню монаха. Когда монах делает это, он действительно и полностью уничтожен. Монах, уничтоженный таким образом, никогда не сможет вернуться к жизни, даже с помощью заклинания <a href=\"/spell/wish\" class=\"link\">желаний</a>, <a href=\"/spell/miracle\" class=\"link\">чуда</a> или силы божества. Кроме того, имя монаха никогда не может быть произнесено или записано снова. Все письменные упоминания его имени становятся не более чем пробелом.</p>\n<p class=\"indent\">Эта способность заменяет Совершенство.</p>"
 }

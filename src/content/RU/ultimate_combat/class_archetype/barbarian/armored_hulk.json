@@ -1,62 +1,78 @@
 {
-    "body": "<p>Some barbarians disdain the hides and leather used as armor by most of their kin. Instead they master the heaviest of armors, even those created by more civilized people, to gain greater protection and stability in battle. </p>", 
-    "name": "Armored Hulk", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Armored Hulk", 
-    "type": "class_archetype", 
-    "subtype": "barbarian", 
-    "sections": [
-        {
-            "body": "<p id=\"weapon-and-armor-proficiency\">An armored hulk gains proficiency in heavy armor.</p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Weapon and Armor Proficiency"
-        }, 
-        {
-            "body": "<p id=\"indomitable-stance\">An armored hulk gains a +1 bonus on combat maneuver checks and to CMD for overrun combat maneuvers, and on Reflex saves against trample attacks. She also gains a +1 bonus to her AC against charge attacks and on attack and damage rolls against charging creatures. This ability replaces fast movement.</p>", 
-            "name": "Indomitable Stance", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Armored Hulk/Indomitable Stance", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"armored-swiftness\">At 2nd level, an armored hulk moves faster in medium and heavy armor. When wearing medium or heavy armor, an armored hulk can move 5 feet faster than normal, to a maximum of her speed. This ability replaces uncanny dodge. </p>", 
-            "name": "Armored Swiftness", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Armored Hulk/Armored Swiftness", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"resilience-of-steel\">At 3rd level, an armored hulk is able to use her armor to help avoid deadly hits. While wearing heavy armor, she gains a +1 bonus to AC that applies only on critical hit confirmation rolls. This bonus increases by +1 every 3 levels beyond 3rd (maximum +6 at 18th level). This ability replaces trap sense. </p>", 
-            "name": "Resilience of Steel", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Armored Hulk/Resilience of Steel", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"improved-armored-swiftness\">At 5th level, an armored hulk's land speed is faster than the norm for her race by +10 feet. This benefit applies when she is wearing any armor, including heavy armor, but not while carrying a heavy load. Apply this bonus before modifying the armored hulk's speed because of any load carried or armor worn. This bonus stacks with any other bonuses to the barbarian's land speed. This ability replaces improved uncanny dodge. </p>", 
-            "name": "Improved Armored Swiftness", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Armored Hulk/Improved Armored Swiftness", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"rage-powers\">The following rage powers complement the armored hulk archetype: boasting taunt, greater guarded life, guarded life, guarded stance, increased damage reduction, no escape, overbearing advance, overbearing onslaught, reflexive dodge, rolling dodge, and unexpected strike. </p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Rage Powers"
-        }
-    ]
+  "body": "<p>Некоторые варвары презирают шкуры и кожу, используемые в качестве брони большинством своих родственников. Вместо этого они осваивают самую тяжелую броню, даже ту, которая создана более цивилизованными людьми, чтобы получить большую защиту и стабильность в бою.</p>",
+  "name": "Бронированный Халк",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Armored Hulk",
+  "type": "class_archetype",
+  "subtype": "barbarian",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Бронированный халк получает опыт в тяжелой броне.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Ношение брони и обращение с оружием",
+      "engName": "Weapon and Armor Proficiency"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Неукротимая Стойка (Экс):</b> Бронированный халк получает +1 бонус к проверкам боевого маневра и ЗБМ против Вторжения, а также к испытаниям Реакции против атак Затаптываем. Он также получает бонус +1 к КБ против атак с разбега и бросков атаки и урона против атакующих существ.</p>\n<p class=\"indent\">Эта способность заменяет Быстрое Перемещение.</p>",
+      "name": "Неукротимая Стойка (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Armored Hulk/Indomitable Stance",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Indomitable Stance"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Бронированная Стремительность (Экс):</b> На 2-м уровне бронированный халк движется быстрее в средней и тяжелой броне. При ношении средней или тяжелой брони бронированный халк может двигаться на 5 футов быстрее, чем обычно, до максимума своей скорости.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение.</p>",
+      "name": "Бронированная Стремительность (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Armored Hulk/Armored Swiftness",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Armored Swiftness"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Упругость Стали (Экс):</b> На 3-м уровне бронированный халк может использовать броню, чтобы избежать смертельных ударов. Нося тяжелую броню, он получает бонус +1 к КБ, который применяется только при бросках подтверждения критического удара. Этот бонус увеличивается на +1 каждые 3 уровня после 3-го (максимум +6 на 18-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>",
+      "name": "Упругость Стали (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Armored Hulk/Resilience of Steel",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Resilience of Steel"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Улучшенная Бронированная Стремительность (Экс):</b> На 5-м уровне, бронированный халк передвигается по земле быстрее, чем обычная его скорость на 10 футов. Этот бонус применяется, когда он носит любую броню, включая тяжелую, но не во время ношения тяжелого груза. Примените этот бонус перед модификацией скорости бронированного халка из-за любой переносимой нагрузки или брони. Этот бонус складывается с любыми другими бонусами к скорости передвижения варвара по земле.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение+.</p>",
+      "name": "Улучшенная Бронированная Стремительность (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Armored Hulk/Improved Armored Swiftness",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Improved Armored Swiftness"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дары Ярости:</b> Следующие дары ярости уточняют концепцию архетипа Бронированный Халк: Грубая Насмешка, Высшая Охраняемая Жизнь, Охраняемая Жизнь, Оборонительная Стойка, Снижение Урона+, Враг Не Уйдет, Яростный Натиск, Дальний Натиск, Рефлексивный Уворот, Уклонение От Выстрелов и Неожиданный Удар.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Дары Ярости",
+      "engName": "Rage Powers"
+    }
+  ],
+  "engName": "Armored Hulk",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Бронированный халк получает опыт в тяжелой броне.</p>\n<p class=\"indent\"><b>Неукротимая Стойка (Экс):</b> Бронированный халк получает +1 бонус к проверкам боевого маневра и ЗБМ против Вторжения, а также к испытаниям Реакции против атак Затаптываем. Он также получает бонус +1 к КБ против атак с разбега и бросков атаки и урона против атакующих существ.</p>\n<p class=\"indent\">Эта способность заменяет Быстрое Перемещение.</p>\n<p class=\"indent\"><b>Бронированная Стремительность (Экс):</b> На 2-м уровне бронированный халк движется быстрее в средней и тяжелой броне. При ношении средней или тяжелой брони бронированный халк может двигаться на 5 футов быстрее, чем обычно, до максимума своей скорости.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение.</p>\n<p class=\"indent\"><b>Упругость Стали (Экс):</b> На 3-м уровне бронированный халк может использовать броню, чтобы избежать смертельных ударов. Нося тяжелую броню, он получает бонус +1 к КБ, который применяется только при бросках подтверждения критического удара. Этот бонус увеличивается на +1 каждые 3 уровня после 3-го (максимум +6 на 18-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>\n<p class=\"indent\"><b>Улучшенная Бронированная Стремительность (Экс):</b> На 5-м уровне, бронированный халк передвигается по земле быстрее, чем обычная его скорость на 10 футов. Этот бонус применяется, когда он носит любую броню, включая тяжелую, но не во время ношения тяжелого груза. Примените этот бонус перед модификацией скорости бронированного халка из-за любой переносимой нагрузки или брони. Этот бонус складывается с любыми другими бонусами к скорости передвижения варвара по земле.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение+.</p>\n<p class=\"indent\"><b>Дары Ярости:</b> Следующие дары ярости уточняют концепцию архетипа Бронированный Халк: Грубая Насмешка, Высшая Охраняемая Жизнь, Охраняемая Жизнь, Оборонительная Стойка, Снижение Урона+, Враг Не Уйдет, Яростный Натиск, Дальний Натиск, Рефлексивный Уворот, Уклонение От Выстрелов и Неожиданный Удар.</p>"
 }

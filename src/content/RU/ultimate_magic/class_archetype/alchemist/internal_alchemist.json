@@ -1,43 +1,58 @@
 {
-    "body": "<p>An internal alchemist studies medicine, diet, and the living body to purify the self in the hope of gaining immortality by means of alchemical concoctions and controlling vital energy. Internal alchemists develop unusual physical abilities from heightened knowledge of how their bodies work. An internal alchemist has the following class features.</p>", 
-    "name": "Internal Alchemist", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Internal Alchemist", 
-    "type": "class_archetype", 
-    "subtype": "alchemist", 
-    "sections": [
-        {
-            "body": "<p id=\"breath-mastery\">At 1st level, the internal alchemist can control his breath and the flow of vital energy within his body. Without preparation, he can hold his breath for a number of minutes equal to his Constitution score (after this, he must begin making Constitution checks or risk suffocation); by spending a full-round action preparing himself, he can increase this duration to 1 hour per point of Constitution. The alchemist can survive twice as long as normal without food or water before he starts to take penalties. He can put himself into a state of suspended animation as a move action, and is then unconscious and appears completely dead; he awakens at a preset time or in response to a condition set by him when he enters this state. This ability replaces Throw Anything.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Internal Alchemist/Breath Mastery", 
-            "type": "section", 
-            "name": "Breath Mastery", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"bonus-feats\">An internal alchemist can select Alertness, Extra <i>Ki</i>, Great Fortitude, Improved Critical (unarmed strike), Improved Initiative, Improved Unarmed Strike, Iron Will, Lighting Reflexes, Stunning Fist, or Weapon Focus (unarmed strike) in place of an alchemical discovery.</p>", 
-            "source": "Ultimate Magic", 
-            "type": "section", 
-            "name": "Bonus Feats"
-        }, 
-        {
-            "body": "<p id=\"disease-resistance\">At 3rd level, an internal alchemist gains a bonus on all saving throws against disease equal to his alchemist class bonus against poison. When he gains the poison immunity alchemist class ability, he becomes immune to disease as well. This ability replaces swift alchemy.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Internal Alchemist/Disease Resistance", 
-            "type": "section", 
-            "name": "Disease Resistance", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"uncanny-dodge\">Starting at 6th level, an internal alchemist can react to danger before his senses would normally allow him to do so. He cannot be caught flat-footed, nor does he lose his Dexterity bonus to AC if the attacker is invisible. However, he still loses his Dexterity bonus to AC if he is immobilized, or if an opponent successfully uses the feint action (see Bluff) against him. If the internal alchemist already has uncanny dodge from a different class, he automatically gains improved uncanny dodge (as a rogue) instead. This ability replaces swift poisoning.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Internal Alchemist/Uncanny Dodge", 
-            "type": "section", 
-            "name": "Uncanny Dodge", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"discoveries\">The following discoveries complement the internal alchemist archetype: cognatogen*, elixir of life, grand cognatogen*, greater cognatogen*, lingering spirit*, mummification*, and spontaneous healing*.</p>", 
-            "source": "Ultimate Magic", 
-            "type": "section", 
-            "name": "Discoveries"
-        }
-    ]
+  "body": "<p>Внутренний алхимик изучает медицину, диету и живое тело, чтобы очистить себя в надежде обрести бессмертие с помощью алхимических смесей и контроля жизненной энергии. Внутренние алхимики развивают необычные физические способности из-за повышенного знания того, как работают их тела.</p>",
+  "name": "Внутренний Алхимик",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Internal Alchemist",
+  "type": "class_archetype",
+  "subtype": "alchemist",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Мастерство Дыхания:</b> На 1-м уровне внутренний алхимик может контролировать свое дыхание и поток жизненной энергии в своем теле. Без подготовки он может задержать дыхание на количество минут, равное его показателю <a href=\"/ability/constitution\" class=\"link\">Выносливость</a> (после этого он должен начать делать проверки <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> или есть риск удушения); проводя действие полного хода, подготавливая себя, он может увеличить эту продолжительность до 1 часа за очко <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>. Алхимик может выжить вдвое дольше обычного без еды и воды, прежде чем он начнет получать штрафы от состояний жажды и голода. Он может поставить себя в состояние приостановленной жизни в качестве сопутствующего действия, а затем он кажется без сознания и кажется совершенно мертвым; он пробуждается в заданное время или в ответ на условие, установленное им, когда он входит в это состояние.</p>\n<p class=\"indent\">Эта способность заменяет Универсальный Метатель.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Internal Alchemist/Breath Mastery",
+      "type": "section",
+      "name": "Мастерство Дыхания",
+      "source": "Ultimate Magic",
+      "engName": "Breath Mastery"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дополнительная Черта:</b> Внутренний алхимик может выбрать <a href=\"/feat/alertness\" class=\"link\">Бдительность</a>, <a href=\"/feat/extraKi\" class=\"link\">Дополнительная Ци</a>, <a href=\"/feat/greatFortitude\" class=\"link\">Внушительная Стойкость</a>, <a href=\"/feat/improvedCritical\" class=\"link\">Улучшенный Критический Удар</a> (безоружные атаки), <a href=\"/feat/improvedInitiative\" class=\"link\">Улучшенная Инициатива</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/ironWill\" class=\"link\">Стальная Воля</a>, <a href=\"/feat/lightningReflexes\" class=\"link\">Молниеносная Реакция</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, или <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> (мастер кулачного боя) в место алхимического открытия.</p>",
+      "source": "Ultimate Magic",
+      "type": "section",
+      "name": "Дополнительная Черта",
+      "engName": "Bonus Feats"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Сопротивляемость Болезни:</b> На 3-м уровне внутренний алхимик получает бонус на все испытания против болезней, равный его бонусу класса алхимика против яда. Когда он приобретает классовую способность Невосприимчивость к яду, он также становится невосприимчивым к болезням.</p>\n<p class=\"indent\">Эта способность заменяет Быстрая Алхимия.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Internal Alchemist/Disease Resistance",
+      "type": "section",
+      "name": "Сопротивляемость Болезни",
+      "source": "Ultimate Magic",
+      "engName": "Disease Resistance"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Невероятное Уклонение:</b> Начиная с 6-го уровня, внутренний алхимик может реагировать на опасность, прежде чем его чувства обычно позволят ему это сделать. Он не может быть застигнут врасплох и не теряет бонус <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> к КБ, если атакующий невидим. Тем не менее, он все еще теряет свой бонус <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> к КБ, если он обездвижен или если противник успешно использует действие финта (см. <a href=\"/skill/bluff\" class=\"link\">Блеф</a>) против него. Если у внутреннего алхимика уже есть Невероятное Уклонение из другого класса, он автоматически получает Невероятное Уклонение+ (как <a href=\"/class/rogue\" class=\"link\">плут</a>).</p>\n<p class=\"indent\">Эта способность заменяет Быстрое нанесение ядов.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Internal Alchemist/Uncanny Dodge",
+      "type": "section",
+      "name": "Невероятное Уклонение",
+      "source": "Ultimate Magic",
+      "engName": "Uncanny Dodge"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Открытия:</b> Следующие открытия уточняют концепцию архетипа Внутренний Алхимик: когнатоген, эликсир жизни, великий когнатоген, высший когнатоген, долгий дух, мумификация и спонтанное излечение.</p>",
+      "source": "Ultimate Magic",
+      "type": "section",
+      "name": "Открытия",
+      "engName": "Discoveries"
+    }
+  ],
+  "engName": "Internal Alchemist",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Мастерство Дыхания:</b> На 1-м уровне внутренний алхимик может контролировать свое дыхание и поток жизненной энергии в своем теле. Без подготовки он может задержать дыхание на количество минут, равное его показателю <a href=\"/ability/constitution\" class=\"link\">Выносливость</a> (после этого он должен начать делать проверки <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> или есть риск удушения); проводя действие полного хода, подготавливая себя, он может увеличить эту продолжительность до 1 часа за очко <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>. Алхимик может выжить вдвое дольше обычного без еды и воды, прежде чем он начнет получать штрафы от состояний жажды и голода. Он может поставить себя в состояние приостановленной жизни в качестве сопутствующего действия, а затем он кажется без сознания и кажется совершенно мертвым; он пробуждается в заданное время или в ответ на условие, установленное им, когда он входит в это состояние.</p>\n<p class=\"indent\">Эта способность заменяет Универсальный Метатель.</p>\n<p class=\"indent\"><b>Дополнительная Черта:</b> Внутренний алхимик может выбрать <a href=\"/feat/alertness\" class=\"link\">Бдительность</a>, <a href=\"/feat/extraKi\" class=\"link\">Дополнительная Ци</a>, <a href=\"/feat/greatFortitude\" class=\"link\">Внушительная Стойкость</a>, <a href=\"/feat/improvedCritical\" class=\"link\">Улучшенный Критический Удар</a> (безоружные атаки), <a href=\"/feat/improvedInitiative\" class=\"link\">Улучшенная Инициатива</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/ironWill\" class=\"link\">Стальная Воля</a>, <a href=\"/feat/lightningReflexes\" class=\"link\">Молниеносная Реакция</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, или <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> (мастер кулачного боя) в место алхимического открытия.</p>\n<p class=\"indent\"><b>Сопротивляемость Болезни:</b> На 3-м уровне внутренний алхимик получает бонус на все испытания против болезней, равный его бонусу класса алхимика против яда. Когда он приобретает классовую способность Невосприимчивость к яду, он также становится невосприимчивым к болезням.</p>\n<p class=\"indent\">Эта способность заменяет Быстрая Алхимия.</p>\n<p class=\"indent\"><b>Невероятное Уклонение:</b> Начиная с 6-го уровня, внутренний алхимик может реагировать на опасность, прежде чем его чувства обычно позволят ему это сделать. Он не может быть застигнут врасплох и не теряет бонус <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> к КБ, если атакующий невидим. Тем не менее, он все еще теряет свой бонус <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> к КБ, если он обездвижен или если противник успешно использует действие финта (см. <a href=\"/skill/bluff\" class=\"link\">Блеф</a>) против него. Если у внутреннего алхимика уже есть Невероятное Уклонение из другого класса, он автоматически получает Невероятное Уклонение+ (как <a href=\"/class/rogue\" class=\"link\">плут</a>).</p>\n<p class=\"indent\">Эта способность заменяет Быстрое нанесение ядов.</p>\n<p class=\"indent\"><b>Открытия:</b> Следующие открытия уточняют концепцию архетипа Внутренний Алхимик: когнатоген, эликсир жизни, великий когнатоген, высший когнатоген, долгий дух, мумификация и спонтанное излечение.</p>"
 }

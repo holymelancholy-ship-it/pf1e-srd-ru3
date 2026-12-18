@@ -1,60 +1,75 @@
 {
-    "body": "<p>Some druids eschew pleasant glades and groves and instead seek out dank marshes, misty bogs and heaths, and trackless swamps as the place they call home and watch over with care, finding beauty and life in abundance in places few others would willingly enter. </p>", 
-    "name": "Swamp Druid", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Swamp Druid", 
-    "type": "class_archetype", 
-    "subtype": "druid", 
-    "sections": [
-        {
-            "body": "<p id=\"marshwight\">At 2nd level, a swamp druid gains a bonus on Initiative checks and Knowledge (geography), Perception, Stealth, Swim, and Survival checks equal to 1/2 her druid level in swamp terrain, and she cannot be tracked in such an environment. This ability replaces woodland stride.</p>", 
-            "name": "Marshwight", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Swamp Druid/Marshwight", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"swamp-strider\">At 3rd level, a swamp druid suffers no penalty to speed or on Acrobatics or Stealth checks in bogs and undergrowth. This ability replaces trackless step.</p>", 
-            "name": "Swamp Strider", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Swamp Druid/Swamp Strider", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"pond-scum\">At 4th level, a swamp druid gains a +4 bonus on saves against disease and the exceptional, supernatural, and spell-like abilities of monstrous humanoids. A swamp druid also gains DR/&mdash; equal to half her druid level against attacks by swarms. If this damage resistance prevents damage, the druid is unaffected by distraction or other special attacks of the swarm. This ability replaces resist nature's lure.</p>", 
-            "name": "Pond Scum", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Swamp Druid/Pond Scum", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"wild-shape\">A swamp druid gains this ability at 6th level, except that her effective druid level for the ability is equal to her druid level &ndash; 2.</p>", 
-            "name": "Wild Shape", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Swamp Druid/Wild Shape", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"slippery\">At 13th level, a swamp druid gains continuous <i>freedom of movement</i>. This ability replaces a thousand faces.</p>", 
-            "name": "Slippery", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Swamp Druid/Slippery", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Некоторые друиды избегают приятных полян и рощ и вместо этого ищут сырые болота, туманные топи и пустоши и трясины, как место, которое они называют домом, и присматривают за ним с заботой, находя красоту и жизнь в изобилии этих мест.</p>",
+  "name": "Болотный друид",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Swamp Druid",
+  "type": "class_archetype",
+  "subtype": "druid",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Болотный Дух (Экс):</b> На 2-м уровне болотный друид получает бонус на проверки Инициативы и проверки <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (география), <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a>, <a href=\"/skill/swim\" class=\"link\">Плавание</a> и <a href=\"/skill/survival\" class=\"link\">Выживание</a>, равный 1/2 уровня друида в болотной местности, и его нельзя отследить в такой среде.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>",
+      "name": "Болотный Дух (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Swamp Druid/Marshwight",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Marshwight"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Болотный Бегун (Экс):</b> На 3-м уровне болотный друид не переносит штрафов к скорости, а также к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a> или <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> в болотах и подлеске.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы.</p>",
+      "name": "Болотный Бегун (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Swamp Druid/Swamp Strider",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Swamp Strider"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Отбросы (Экс):</b> На 4-м уровне болотный друид получает +4 бонус на испытания от болезней и особых, сверхъестественные способностей и псевдозаклинаний чудовищных гуманоидов. Болотный друид также получает СУ/- равный половине уровня друида против атак роев. Если этот СУ предотвращает урон, друид не подвержен тошнотворности и другим особым атакам роя.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>",
+      "name": "Отбросы (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Swamp Druid/Pond Scum",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Pond Scum"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Природный Облик (Св):</b> Болотный друид получает эту способность на 6-м уровне, за исключением того, что его эффективный уровень друида для способности равен его уровню друида - 2.</p>",
+      "name": "Природный Облик (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Swamp Druid/Wild Shape",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Wild Shape"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Скользкий (Экс):</b> На 13-м уровне болотный друид получает непрерывную <a href=\"/spell/freedomOfMovement\" class=\"link\">свободу движений</a>.</p>\n<p class=\"indent\">Эта способность заменяет Тысяча Лиц.</p>",
+      "name": "Скользкий (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Swamp Druid/Slippery",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Slippery"
+    }
+  ],
+  "engName": "Swamp Druid",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Болотный Дух (Экс):</b> На 2-м уровне болотный друид получает бонус на проверки Инициативы и проверки <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (география), <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a>, <a href=\"/skill/swim\" class=\"link\">Плавание</a> и <a href=\"/skill/survival\" class=\"link\">Выживание</a>, равный 1/2 уровня друида в болотной местности, и его нельзя отследить в такой среде.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>\n<p class=\"indent\"><b>Болотный Бегун (Экс):</b> На 3-м уровне болотный друид не переносит штрафов к скорости, а также к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a> или <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> в болотах и подлеске.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы.</p>\n<p class=\"indent\"><b>Отбросы (Экс):</b> На 4-м уровне болотный друид получает +4 бонус на испытания от болезней и особых, сверхъестественные способностей и псевдозаклинаний чудовищных гуманоидов. Болотный друид также получает СУ/- равный половине уровня друида против атак роев. Если этот СУ предотвращает урон, друид не подвержен тошнотворности и другим особым атакам роя.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>\n<p class=\"indent\"><b>Природный Облик (Св):</b> Болотный друид получает эту способность на 6-м уровне, за исключением того, что его эффективный уровень друида для способности равен его уровню друида - 2.</p>\n<p class=\"indent\"><b>Скользкий (Экс):</b> На 13-м уровне болотный друид получает непрерывную <a href=\"/spell/freedomOfMovement\" class=\"link\">свободу движений</a>.</p>\n<p class=\"indent\">Эта способность заменяет Тысяча Лиц.</p>"
 }

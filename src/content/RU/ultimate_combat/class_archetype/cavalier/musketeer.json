@@ -1,36 +1,49 @@
 {
-    "body": "<p>Some cavaliers are entrusted by their masters with the care and use of expensive and powerful oddities&mdash;firearms. Capable of inflicting shocking amounts of destruction without the aid of magic, these musketeers lead the advance of their troops, firing devastating fusillades long before the enemy can prepare for the armed charge that follows.</p>", 
-    "name": "Musketeer", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Musketeer", 
-    "type": "class_archetype", 
-    "subtype": "cavalier", 
-    "sections": [
-        {
-            "body": "<p id=\"weapon-and-armor-proficiency\">A musketeer does not gain proficiency in heavy armor. Musketeers are proficient with all simple and martial weapons, and with firearms. A cavalier's levels stack with any fighter levels he possesses for the purpose of meeting the level prerequisite for feats that specifically select a firearm, such as Weapon Specialization.</p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Weapon and Armor Proficiency"
-        }, 
-        {
-            "body": "<p id=\"gifted-firearm\">At 1st level, a musketeer is gifted by his order with a firearm (either a pistol or a musket). This weapon is both a symbol of the cavalier's duty and a focus for much of his talent. He cannot sell this weapon. He also gains the Gunsmithing feat. </p><p>Beginning at 8th level, the musketeer can focus himself when wielding his gifted weapon. As a standard action, he can focus himself to gain a number of benefits for 1 minute per cavalier level. The musketeer can use this ability twice per day, plus one additional time per day for every four levels beyond 8th, to a total of five times per day at 20th level.</p><p>At 8th level, the cavalier gains the benefit of the Improved Critical feat. At 11th level, he can reduce the misfire chance of his weapon by 1 (to a minimum of 1, as with the <i>reliable</i> firearm special ability), and at 17th level, the musketeer can double the range increment of his weapon (as the <i>distance</i> special ability). These abilities do not stack with the magical weapon special abilities that they duplicate. </p><p>Finally, at 20th level, during a period of such focus, the musketeer can engage in a flurry of gunfire. The cavalier can expend one of his daily challenges to make a full attack with his firearm. The musketeer ignores the normal load times for his weapon, but must still expend enough doses of powder and enough bullets to complete each attack.</p><p>If the musketeer's gifted firearm is destroyed, the cavalier loses this ability for 30 days while a replacement weapon is crafted for him. During this 30-day period, the musketeer takes a &ndash;1 penalty on weapon and damage rolls. This ability replaces the standard cavalier's mount ability.</p>", 
-            "name": "Gifted Firearm", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Musketeer/Gifted Firearm", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"swift-powder\">At 4th level, the musketeer gains Rapid Reload (musket) or Rapid Reload (pistol) as a bonus feat. At 14th level, each time the musketeer issues a challenge, he may reload a wielded firearm as a free action. This ability replaces expert trainer.</p>", 
-            "name": "Swift Powder", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Musketeer/Swift Powder", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Некоторым кавалеристам мастера орденов доверяют использование дорого и сильного, но весьма странного оружия - огнестрельного. Способные нанести огромный урон без помощи магии, эти мушкетеры ведут наступление своих войск, стреляя разрушительными выстрелами задолго до того, как противник сможет подготовиться к следующей атаке.</p>",
+  "name": "Мушкетер",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Musketeer",
+  "type": "class_archetype",
+  "subtype": "cavalier",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Мушкетер не получает мастерства в тяжелой броне. Мушкетёры владеют всем простым, особым и огнестрельным оружием. Уровни кавалериста складываются с любыми уровнями <a href=\"/class/fighter\" class=\"link\">воина</a>, которыми он обладает для того, чтобы соответствовать уровню, необходимому для черт, которые используют огнестрельное оружие, такие как <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное Оружие</a>.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Ношение брони и обращение с оружием",
+      "engName": "Weapon and Armor Proficiency"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Даренное Огнестрельное Оружие (Экс):</b> На 1-м уровне мушкетер от своего ордена в подарок получает огнестрельное оружие (либо пистолет, либо мушкет). Это оружие является одновременно символом обязанности кавалериста и фокусом для большей части его таланта. Он не может продать это оружие. Он также получает черту <a href=\"/feat/gunsmithing\" class=\"link\">Оружейное дело</a>.</p>\n<p class=\"indent\">Начиная с 8-го уровня, мушкетер может сосредоточиться при использовании своего даренного оружия. Как основное действие, он может сосредоточиться на получении ряда преимуществ на 1 минуту за уровень кавалериста. Мушкетер может использовать эту способность два раза в день, плюс один дополнительный раз в день каждые четыре уровня после 8-го, в общей сложности пять раз в день на 20-м уровне.</p>\n<p class=\"indent\">На 8-м уровне кавалерист получает преимущество от черты <a href=\"/feat/improvedCritical\" class=\"link\">Улучшенный Критический Удар</a>. На 11-м уровне он может уменьшить шанс осечки своего оружия на 1 (до минимума 1), а на 17-м уровне мушкетер может удвоить шаг дистанции своего оружия. Снижение вероятности осечки оружия и удвоение шага дистанции не складывается с аналогичными преимуществами особых способностей надежное и дальнобойное волшебного оружия.</p>\n<p class=\"indent\">Наконец, на 20-м уровне, в период такого сосредоточения, мушкетер может участвовать в подавляющем огне. Кавалерист может расходовать один из своих ежедневных вызовов, чтобы провести полную атаку своим огнестрельным оружием. Мушкетер игнорирует обычное время зарядки своего оружия, но все равно должен расходовать достаточное количество порции порошка и достаточное количество пуль для завершения каждой атаки.</p>\n<p class=\"indent\">Если даренное огнестрельное оружие мушкетёра уничтожено, кавалерист теряет эту способность в течение 30 дней, пока для него создается запасное оружие. В течение этого 30-дневного периода мушкетер получает штраф -1 к оружию и броскам урона.</p>\n<p class=\"indent\">Эта способность заменяет стандартную способность кавалериста Скакун.</p>",
+      "name": "Даренное Огнестрельное Оружие (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Musketeer/Gifted Firearm",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Gifted Firearm"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Быстрая Зарядка (Экс):</b> на 4-м уровне мушкетер получает в качестве дополнительной черты <a href=\"/feat/rapidReload_v2\" class=\"link\">Быструю Перезарядку</a> (мушкет) или <a href=\"/feat/rapidReload_v2\" class=\"link\">Быструю Перезарядку</a> (пистолет). На 14-м уровне каждый раз, когда мушкетер бросает вызов, он может перезаряжать огнестрельное оружие как свободное действие.</p>\n<p class=\"indent\">Эта способность заменяет Опытный Тренер.</p>",
+      "name": "Быстрая Зарядка (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Musketeer/Swift Powder",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Swift Powder"
+    }
+  ],
+  "engName": "Musketeer",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Мушкетер не получает мастерства в тяжелой броне. Мушкетёры владеют всем простым, особым и огнестрельным оружием. Уровни кавалериста складываются с любыми уровнями <a href=\"/class/fighter\" class=\"link\">воина</a>, которыми он обладает для того, чтобы соответствовать уровню, необходимому для черт, которые используют огнестрельное оружие, такие как <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное Оружие</a>.</p>\n<p class=\"indent\"><b>Даренное Огнестрельное Оружие (Экс):</b> На 1-м уровне мушкетер от своего ордена в подарок получает огнестрельное оружие (либо пистолет, либо мушкет). Это оружие является одновременно символом обязанности кавалериста и фокусом для большей части его таланта. Он не может продать это оружие. Он также получает черту <a href=\"/feat/gunsmithing\" class=\"link\">Оружейное дело</a>.</p>\n<p class=\"indent\">Начиная с 8-го уровня, мушкетер может сосредоточиться при использовании своего даренного оружия. Как основное действие, он может сосредоточиться на получении ряда преимуществ на 1 минуту за уровень кавалериста. Мушкетер может использовать эту способность два раза в день, плюс один дополнительный раз в день каждые четыре уровня после 8-го, в общей сложности пять раз в день на 20-м уровне.</p>\n<p class=\"indent\">На 8-м уровне кавалерист получает преимущество от черты <a href=\"/feat/improvedCritical\" class=\"link\">Улучшенный Критический Удар</a>. На 11-м уровне он может уменьшить шанс осечки своего оружия на 1 (до минимума 1), а на 17-м уровне мушкетер может удвоить шаг дистанции своего оружия. Снижение вероятности осечки оружия и удвоение шага дистанции не складывается с аналогичными преимуществами особых способностей надежное и дальнобойное волшебного оружия.</p>\n<p class=\"indent\">Наконец, на 20-м уровне, в период такого сосредоточения, мушкетер может участвовать в подавляющем огне. Кавалерист может расходовать один из своих ежедневных вызовов, чтобы провести полную атаку своим огнестрельным оружием. Мушкетер игнорирует обычное время зарядки своего оружия, но все равно должен расходовать достаточное количество порции порошка и достаточное количество пуль для завершения каждой атаки.</p>\n<p class=\"indent\">Если даренное огнестрельное оружие мушкетёра уничтожено, кавалерист теряет эту способность в течение 30 дней, пока для него создается запасное оружие. В течение этого 30-дневного периода мушкетер получает штраф -1 к оружию и броскам урона.</p>\n<p class=\"indent\">Эта способность заменяет стандартную способность кавалериста Скакун.</p>\n<p class=\"indent\"><b>Быстрая Зарядка (Экс):</b> на 4-м уровне мушкетер получает в качестве дополнительной черты <a href=\"/feat/rapidReload_v2\" class=\"link\">Быструю Перезарядку</a> (мушкет) или <a href=\"/feat/rapidReload_v2\" class=\"link\">Быструю Перезарядку</a> (пистолет). На 14-м уровне каждый раз, когда мушкетер бросает вызов, он может перезаряжать огнестрельное оружие как свободное действие.</p>\n<p class=\"indent\">Эта способность заменяет Опытный Тренер.</p>"
 }

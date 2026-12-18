@@ -1,37 +1,50 @@
 {
-    "body": "<p>To many wizards, the experimentation of the alchemist seems quaint, if not dangerous or frightening. A few wizards take up the secrets of the bomb, however, fusing alchemy with their already considerable magical power. </p>", 
-    "name": "Arcane Bomber", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Wizard/Wizard Archetypes/Arcane Bomber", 
-    "type": "class_archetype", 
-    "subtype": "wizard", 
-    "sections": [
-        {
-            "body": "<p id=\"bomb\">At 1st level, the arcane bomber gains an ability nearly identical to the alchemist's bomb ability. Unlike the alchemist, at 1st level, the arcane bomber chooses one type of energy from the following list: acid, cold, fire, and electricity. He can throw bombs of that type, but cannot modify them with discoveries. This ability stacks with the alchemist bomb ability to determine the level of bomb damage, but an arcane bomber that becomes an alchemist does not gain that class's bomb ability, nor does an alchemist that becomes an arcane bomber gain this bomb ability. This ability replaces arcane bond.</p>", 
-            "name": "Bomb", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Wizard/Wizard Archetypes/Arcane Bomber/Bomb", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"spellblast-bombs\">At 1st level, as a swift action, an arcane bomber can sacrifice one of his spells to empower the next bomb he throws during his turn. When he does, he gains a bonus to hit with the next bomb he throws before the end of his turn equal to the level of the spell he sacrificed, and a bonus to damage equal to twice the level of the spell. This ability replaces cantrips, but the arcana bomber gains the <i>detect magic</i> and <i>read magic</i> cantrips  and places them in his spellbook. He can cast either of these as 1st-level spells.</p>", 
-            "name": "Spellblast Bombs", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Wizard/Wizard Archetypes/Arcane Bomber/Spellblast Bombs", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"school-of-the-bomb\">The creation and use of bombs is often so engrossing or intellectually taxing that an arcane bomber forsakes four schools of magic. These opposition schools are chosen at 1st level and cannot be changed later. An arcane bomber who prepares spells from his opposition school must use two spell slots of that level to prepare the spell. In addition, the arcane bomber takes a &ndash;4 penalty on any skill checks made when crafting a magic item that has a spell from one of his opposition schools. This ability replaces arcane school.</p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Wizard/Wizard Archetypes/Arcane Bomber/School of the Bomb", 
-            "type": "section", 
-            "name": "School of the Bomb", 
-            "source": "Ultimate Combat"
-        }
-    ]
+  "body": "<p>Многим волшебникам эксперименты с алхимиком кажутся причудливыми, если не опасными или пугающими. Однако некоторые волшебники берут на себя секреты бомбы, соединяя алхимию со своей и без того значительной магической силой.</p>",
+  "name": "Мистический Бомбардировщик",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Wizard/Wizard Archetypes/Arcane Bomber",
+  "type": "class_archetype",
+  "subtype": "wizard",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Бомба (Св):</b> На 1 уровне мистический бомбардировщик получает способность, почти идентичную способности <a href=\"/class/alchemist\" class=\"link\">алхимика</a> Бомба. В отличие от <a href=\"/class/alchemist\" class=\"link\">алхимика</a>, на 1 уровне мистический бомбардировщик выбирает один тип энергии из следующего списка: кислота, холод, огонь и электричество. Он может бросать бомбы такого типа, но не может изменять их с помощью Открытий. Эта способность суммируется со способностью <a href=\"/class/alchemist\" class=\"link\">алхимика</a> Бомба для определения уровня урона от бомбы, но мистический бомбардировщик, который становится <a href=\"/class/alchemist\" class=\"link\">алхимиком</a>, не получает способность Бомба этого класса, и <a href=\"/class/alchemist\" class=\"link\">алхимик</a>, который становится мистическим бомбардировщиком, не получает эту способность Бомба.</p>\n<p class=\"indent\">Эта способность заменяет Мистическая Связь.</p>",
+      "name": "Бомба (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Wizard/Wizard Archetypes/Arcane Bomber/Bomb",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Bomb"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Магические Бомбы (Св):</b> На 1-м уровне в качестве быстрого действия мистический бомбардировщик может пожертвовать одним из своих заклинаний, чтобы усилить следующую бомбу, которую он бросает в свой ход. Когда он это делает, он получает бонус к попаданию следующей бомбы, которую он бросит до конца своего хода, равный уровню заклинания, которое он принес в жертву, и бонус к урону, равный удвоенному уровню заклинания.</p>\n<p class=\"indent\">Эта способность заменяет Фокусы, но мистический бомбардировщик получает фокусы <a href=\"/spell/detectMagic\" class=\"link\">обнаружение магии</a> и <a href=\"/spell/readMagic\" class=\"link\">чтение магических текстов</a> и помещает их в свою книгу заклинаний. Он может использовать любое из них как заклинание 1-го уровня.</p>",
+      "name": "Магические Бомбы (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Wizard/Wizard Archetypes/Arcane Bomber/Spellblast Bombs",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Spellblast Bombs"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Школа Бомбы:</b> Создание и использование бомб часто настолько увлекательно или интеллектуально утомительно, что мистический бомбардировщик исключает четыре <a href=\"/spell/school\" class=\"link\">школы магии</a>. Эти исключенные школы выбираются на 1-м уровне и не могут быть изменены позже. Мистический бомбардировщик, который готовит заклинания своей исключенной школы, должен использовать две ячейки заклинаний этого уровня, чтобы подготовить заклинание. Вдобавок мистический бомбардировщик получает штраф -4 к любой проверке навыка, сделанной при создании магического предмета, имеющего заклинание одной из его исключенной школы.</p>\n<p class=\"indent\">Эта способность заменяет черту Школа Магии.</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Wizard/Wizard Archetypes/Arcane Bomber/School of the Bomb",
+      "type": "section",
+      "name": "Школа Бомбы",
+      "source": "Ultimate Combat",
+      "engName": "School of the Bomb"
+    }
+  ],
+  "engName": "Arcane Bomber",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Бомба (Св):</b> На 1 уровне мистический бомбардировщик получает способность, почти идентичную способности <a href=\"/class/alchemist\" class=\"link\">алхимика</a> Бомба. В отличие от <a href=\"/class/alchemist\" class=\"link\">алхимика</a>, на 1 уровне мистический бомбардировщик выбирает один тип энергии из следующего списка: кислота, холод, огонь и электричество. Он может бросать бомбы такого типа, но не может изменять их с помощью Открытий. Эта способность суммируется со способностью <a href=\"/class/alchemist\" class=\"link\">алхимика</a> Бомба для определения уровня урона от бомбы, но мистический бомбардировщик, который становится <a href=\"/class/alchemist\" class=\"link\">алхимиком</a>, не получает способность Бомба этого класса, и <a href=\"/class/alchemist\" class=\"link\">алхимик</a>, который становится мистическим бомбардировщиком, не получает эту способность Бомба.</p>\n<p class=\"indent\">Эта способность заменяет Мистическая Связь.</p>\n<p class=\"indent\"><b>Магические Бомбы (Св):</b> На 1-м уровне в качестве быстрого действия мистический бомбардировщик может пожертвовать одним из своих заклинаний, чтобы усилить следующую бомбу, которую он бросает в свой ход. Когда он это делает, он получает бонус к попаданию следующей бомбы, которую он бросит до конца своего хода, равный уровню заклинания, которое он принес в жертву, и бонус к урону, равный удвоенному уровню заклинания.</p>\n<p class=\"indent\">Эта способность заменяет Фокусы, но мистический бомбардировщик получает фокусы <a href=\"/spell/detectMagic\" class=\"link\">обнаружение магии</a> и <a href=\"/spell/readMagic\" class=\"link\">чтение магических текстов</a> и помещает их в свою книгу заклинаний. Он может использовать любое из них как заклинание 1-го уровня.</p>\n<p class=\"indent\"><b>Школа Бомбы:</b> Создание и использование бомб часто настолько увлекательно или интеллектуально утомительно, что мистический бомбардировщик исключает четыре <a href=\"/spell/school\" class=\"link\">школы магии</a>. Эти исключенные школы выбираются на 1-м уровне и не могут быть изменены позже. Мистический бомбардировщик, который готовит заклинания своей исключенной школы, должен использовать две ячейки заклинаний этого уровня, чтобы подготовить заклинание. Вдобавок мистический бомбардировщик получает штраф -4 к любой проверке навыка, сделанной при создании магического предмета, имеющего заклинание одной из его исключенной школы.</p>\n<p class=\"indent\">Эта способность заменяет черту Школа Магии.</p>"
 }

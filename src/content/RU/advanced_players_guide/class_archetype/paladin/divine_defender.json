@@ -1,30 +1,42 @@
 {
-    "body": "<p>Some paladins see themselves as the last line of defense between the teeming hordes of evil and the innocent folk trying to make a living in a harsh, unforgiving world. These defenders spend their lives protecting others and taking on foes that the common man should not even know exist. To aid them in their holy mission, they have special powers to protect themselves and those around them. The divine defender has the following class features.</p>", 
-    "name": "Divine Defender", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Divine Defender", 
-    "type": "class_archetype", 
-    "subtype": "paladin", 
-    "sections": [
-        {
-            "body": "<p id=\"shared-defense\">At 3rd level, a divine defender can spend one use of her lay on hands ability as a standard action to grant all adjacent allies (including paladins) a bonus. At 3rd level, adjacent allies receive a +1 sacred bonus to their AC and CMD and on their saving throws. These bonuses last for a number of rounds equal to the divine defender's Charisma modifier. At 9th level and 15th level, this bonus increases by +1. At 6th level, these bonuses are granted to all allies within 10 feet, and allies that are at fewer than 0 hit points within this area are automatically stabilized. At 12th level, these bonuses are granted to all allies within 15 feet, and allies within this area are immune to bleed damage. At 18th level, these bonuses are granted to all allies within 20 feet, and allies within this area gain a 25% chance to negate any sneak attack or critical hit scored against them. This ability does not stack with the chance provided from the light, medium, or heavy <i>fortification</i> armor special abilities. These bonuses are cumulative with each other. Allies only benefit from these bonuses while in the listed area. This ability replaces mercy.</p>", 
-            "name": "Shared Defense", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Divine Defender/Shared Defense", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"divine-bond\">At 5th level, instead of forming a divine bond with her weapon or a mount, a divine defender can form a bond with her armor. As a standard action, a divine defender can enhance her armor by calling upon the aid of a celestial spirit. This bond lasts for 1 minute per paladin level. When called, the spirit causes the armor to shed light like a torch. At 5th level, the spirit grants the armor a +1 enhancement bonus. For every three levels beyond 5th, the armor gains another +1 enhancement bonus, to a maximum of +6 at 20th level. These bonuses can be added to the armor, stacking with existing armor bonuses to a maximum of +3, or they can be used to add any of the following armor properties (asterisks note new armor properties found in Chapter 7): <i>champion</i>*, <i>ghost touch, heavy fortification, invulnerability, light fortification, moderate fortification, spell resistance</i> (13, 15, 17, or 19). Adding these properties consumes an amount of bonus equal to the property's cost (see Table 15&ndash;4 of the <i>Core Rulebook</i>). In addition, the bonuses can be consumed at the listed amount to add any of the following armor properties: <i>energy resistance</i> for +3 bonus, <i>improved energy resistance</i> for +5 bonus, or <i>righteous</i>* for +4 bonus. These bonuses are added to any properties the armor already has, but duplicate abilities do not stack. If the armor is not magical, at least a +1 enhancement bonus must be added before any other properties can be added. The bonus and properties granted by the spirit are determined when the spirit is called and cannot be changed until the spirit is called again. The celestial spirit imparts no bonuses if the armor is worn by anyone other than the divine defender, but it resumes giving bonuses if the divine defender dons the armor again. A divine defender can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level.</p><p>If a suit of armor with a celestial spirit is destroyed, the divine defender loses the use of this ability for 30 days, or until she gains a level, whichever comes first. During this 30-day period, the divine defender takes a &ndash;1 penalty on attack and weapon damage rolls.</p>", 
-            "name": "Divine Bond", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Divine Defender/Divine Bond", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Некоторые паладины видят себя в качестве последней линии защиты между полчищами зла и невинным народом, пытающимся зарабатывать на жизнь в суровом, неумолимом мире. Эти защитники проводят свою жизнь, защищая других и сражаясь с противниками, о которых простой человек даже не должен знать, что они существуют. Чтобы помочь им в их священной миссии, у них есть особые силы, чтобы защитить себя и окружающих.</p>",
+  "name": "Божественный защитник",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Divine Defender",
+  "type": "class_archetype",
+  "subtype": "paladin",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Общая Защита (Св):</b> На 3-м уровне божественный защитник может потратить одно использование своего Возложения Рук в качестве основного действия, чтобы дать всем смежным союзникам (включая паладинов) бонус. На 3-м уровне смежные союзники получают +1 сакральный бонус к своим КБ и ЗБМ и к их испытаниям. Эти бонусы действуют в течение ряда раундов, равных модификатору <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> божественного защитника. На 9-м и 15-м уровнях этот бонус увеличивается на +1. На 6-м уровне эти бонусы предоставляются всем союзникам в пределах 10 футов, и союзники, у которых менее 0 ПЗ в этой области, автоматически стабилизируются. На 12-м уровне эти бонусы предоставляются всем союзникам в пределах 15 футов, и союзники в этой области невосприимчивы к урону от кровотечения. На 18-м уровне эти бонусы предоставляются всем союзникам в пределах 20 футов, и союзники в этой области получают 25% шанс отменить любую скрытую атаку или критический удар по ним. Эта способность не складывается с шансом, предоставляемым специальными способностями легкой, средней или тяжелой фортификационной брони. Эти бонусы накапливаются друг с другом. Союзники получают выгоду только от этих бонусов, пока находятся в указанной области.</p>\n<p class=\"indent\">Эта способность заменяет Избавление.</p>",
+      "name": "Общая Защита (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Divine Defender/Shared Defense",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Shared Defense"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Связь С Божеством (Св):</b> На 5-м уровне, вместо формирования Связи С Божеством через свое оружие или коня, божественный защитник может создать связь со своей броней. В качестве основного действия божественный защитник может усилить свою броню, призвав на помощь небесного духа. Эта связь длится 1 минуту на уровень паладина. Призванный дух заставляет доспехи светится, как факел. На 5-м уровне дух дает доспеху +1 бонус усиления. За каждые три уровня после 5-го уровня броня получает еще +1 бонус усиления, максимум +6 на 20-м уровне. Эти бонусы могут быть добавлены к броне, складываясь с существующими бонусами брони максимум до +3, или они могут быть использованы для добавления любого из следующих свойств брони: Чемпионская, Призрачного Касания, Сильно Укрепленный, Непробиваемый, Легко Укрепленный, Средне Укрепленный, Чароустойчивый (13, 15, 17 или 19). Добавление этих свойств потребляет сумму бонуса, равную стоимости объекта. Кроме того, бонусы можно использовать в указанном количестве, чтобы добавить любое из следующих свойств брони: Стихийный для бонуса +3, Стихийный+ для бонуса +5 или Праведный для бонуса +4. Эти бонусы добавляются к любым свойствам брони, но дублирующиеся способности не складываются. Если броня не является магической, для добавления любых других свойств необходимо добавить как минимум +1 бонус. Бонус и свойства, предоставляемые духом, определяются, когда дух вызывается, и его нельзя изменить, пока дух не будет призван снова. Небесный дух не дает никаких бонусов, если броню носит кто-либо, кроме божественного защитника, но он возобновляет предоставление бонусов, если божественный защитник снова надевает броню.</p>\n<p class=\"indent\">Божественный защитник может использовать эту способность один раз в день на 5-м уровне и одно дополнительное время в день на каждые четыре уровня после 5-го уровня, в общей сложности четыре раза в день на 17-м уровне.</p>\n<p class=\"indent\">Если доспех с небесным духом уничтожен, божественный защитник теряет использование этой способности на 30 дней или до получения уровня, в зависимости от того, что наступит раньше. В течение этого 30-дневного периода божественный защитник получает штраф -1 к броскам атаки и урона от оружия.</p>",
+      "name": "Связь С Божеством (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Divine Defender/Divine Bond",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Divine Bond"
+    }
+  ],
+  "engName": "Divine Defender",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Общая Защита (Св):</b> На 3-м уровне божественный защитник может потратить одно использование своего Возложения Рук в качестве основного действия, чтобы дать всем смежным союзникам (включая паладинов) бонус. На 3-м уровне смежные союзники получают +1 сакральный бонус к своим КБ и ЗБМ и к их испытаниям. Эти бонусы действуют в течение ряда раундов, равных модификатору <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> божественного защитника. На 9-м и 15-м уровнях этот бонус увеличивается на +1. На 6-м уровне эти бонусы предоставляются всем союзникам в пределах 10 футов, и союзники, у которых менее 0 ПЗ в этой области, автоматически стабилизируются. На 12-м уровне эти бонусы предоставляются всем союзникам в пределах 15 футов, и союзники в этой области невосприимчивы к урону от кровотечения. На 18-м уровне эти бонусы предоставляются всем союзникам в пределах 20 футов, и союзники в этой области получают 25% шанс отменить любую скрытую атаку или критический удар по ним. Эта способность не складывается с шансом, предоставляемым специальными способностями легкой, средней или тяжелой фортификационной брони. Эти бонусы накапливаются друг с другом. Союзники получают выгоду только от этих бонусов, пока находятся в указанной области.</p>\n<p class=\"indent\">Эта способность заменяет Избавление.</p>\n<p class=\"indent\"><b>Связь С Божеством (Св):</b> На 5-м уровне, вместо формирования Связи С Божеством через свое оружие или коня, божественный защитник может создать связь со своей броней. В качестве основного действия божественный защитник может усилить свою броню, призвав на помощь небесного духа. Эта связь длится 1 минуту на уровень паладина. Призванный дух заставляет доспехи светится, как факел. На 5-м уровне дух дает доспеху +1 бонус усиления. За каждые три уровня после 5-го уровня броня получает еще +1 бонус усиления, максимум +6 на 20-м уровне. Эти бонусы могут быть добавлены к броне, складываясь с существующими бонусами брони максимум до +3, или они могут быть использованы для добавления любого из следующих свойств брони: Чемпионская, Призрачного Касания, Сильно Укрепленный, Непробиваемый, Легко Укрепленный, Средне Укрепленный, Чароустойчивый (13, 15, 17 или 19). Добавление этих свойств потребляет сумму бонуса, равную стоимости объекта. Кроме того, бонусы можно использовать в указанном количестве, чтобы добавить любое из следующих свойств брони: Стихийный для бонуса +3, Стихийный+ для бонуса +5 или Праведный для бонуса +4. Эти бонусы добавляются к любым свойствам брони, но дублирующиеся способности не складываются. Если броня не является магической, для добавления любых других свойств необходимо добавить как минимум +1 бонус. Бонус и свойства, предоставляемые духом, определяются, когда дух вызывается, и его нельзя изменить, пока дух не будет призван снова. Небесный дух не дает никаких бонусов, если броню носит кто-либо, кроме божественного защитника, но он возобновляет предоставление бонусов, если божественный защитник снова надевает броню.</p>\n<p class=\"indent\">Божественный защитник может использовать эту способность один раз в день на 5-м уровне и одно дополнительное время в день на каждые четыре уровня после 5-го уровня, в общей сложности четыре раза в день на 17-м уровне.</p>\n<p class=\"indent\">Если доспех с небесным духом уничтожен, божественный защитник теряет использование этой способности на 30 дней или до получения уровня, в зависимости от того, что наступит раньше. В течение этого 30-дневного периода божественный защитник получает штраф -1 к броскам атаки и урона от оружия.</p>"
 }

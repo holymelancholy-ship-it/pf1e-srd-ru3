@@ -1,66 +1,79 @@
 {
-    "body": "<p>A spellblade magus can manifest a ghostly blade of force that can be used as an off-hand weapon. </p>", 
-    "name": "Spellblade", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade", 
-    "type": "class_archetype", 
-    "subtype": "magus", 
-    "sections": [
+  "body": "<p>Магия может проявить призрачный клинок силы, который может быть использован в качестве оружия в не основной руке.</p>",
+  "name": "Боевой Маг",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade",
+  "type": "class_archetype",
+  "subtype": "magus",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Клинок Силы (Force Athame) (Пс):</b> На 2-м уровне боевой маг может пожертвовать подготовленное заклинание колдуна 1-го уровня или выше как быстрое действие, чтобы создать кинжал силы в своей руке. Клинок длится в течение 1 минуты или до тех пор, пока его не отменят, он имеет бонус к броску атаки и броску урона, равный уровню пожертвованого заклинания (максимум +5), и считается удерживаемым оружием, которое можно усилить с помощью магического запаса (использование магического запаса для добавления способностей к удерживаемому оружию относится к физическому оружию колдуна и к клинку без дополнительных затрат). Клинок действует как кинжал, но рука, держащая его, все еще считается свободной с целью наложения заклинаний и нанесения касательных атак. Колдун может использовать клинок так, как если бы он сражался с двумя видами оружия, или может использовать эту руку, чтобы разыгрывать заклинания как часть способности класса Бой заклинанием (но не оба в одном раунде). Атаки клинком являются силовыми атаками и наносят силовой урон.</p>\n<p class=\"indent\">Эта способность заменяет классовую черту Удар заклинанием.</p>",
+      "name": "Клинок Силы (Force Athame) (Пс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade/Force Athame",
+      "ability_types": {
+        "ability_type": "Spell-Like"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Force Athame"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Тайны Боевого Мага (Spellblade Arcana):</b> Боевой маг получает доступ к следующим тайнам. Он не может выбрать любую тайну более одного раза.</p>\n<p class=\"indent\"><dfn>Бросок Клинка (Throw Athame) (Св):</dfn> В качестве основного действия колдун может бросить свой Клинок Силы на расстояние до 60 футов в качестве атаки дальнего боя (без штрафа дальности). Если клинок брошен, он автоматически возвращается к руке колдуна как раз перед его следующим ходом. Если, клинок поражает цель, он наносит урон, и его продолжительность заканчивается; колдун может по своему выбору потратить до 2 очков из своего магического запаса, чтобы увеличить урон брошенного клинка на +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> за каждое потраченное очко.</p>\n<p class=\"indent\"><dfn>Заклинание Клинка (Spellblade Parry) (Св):</dfn> Когда враг совершает бросок атаки ближнего боя против колдуна, в качестве прерывающего действия колдун может прекратить действие Клинка Силы, чтобы получить бонус отражения к его классу брони до конца своего следующего хода. Этот бонус равен уровню пожертвованого заклинания для создания клинка (максимум +5).</p>\n<p class=\"indent\"><dfn>Клинок Источник (Pool-Sourced Athame) (Св):</dfn> Вместо того, чтобы жертвовать подготовленным заклинанием, чтобы создать Клинок Силы, колдун может потратить очки из своего магического запаса, чтобы сделать это. Созданный таким образом клинок имеет бонус, равный количеству потраченных очков магического запаса.</p>",
+      "name": "Тайны Боевого Мага (Spellblade Arcana)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade/Spellblade Arcana",
+      "type": "section",
+      "source": "Ultimate Magic",
+      "sections": [
         {
-            "body": "<p id=\"force-athame\">At 2nd level, a spellblade magus can sacrifice a prepared magus spell of 1st level or higher as a swift action to create a dagger of force in his off hand. The athame lasts for 1 minute or until dismissed, has an enhancement bonus on attack and damage rolls equal to the level of the spell sacrificed (maximum +5), and is considered a weapon the spellblade is holding for purposes of his arcane pool feature (using the pool to add abilities to a held weapon applies to the magus's physical weapon and to the athame for no additional cost). The athame acts as a dagger, but the hand holding it is still considered free for the purpose of casting spells and delivering touch attacks. The magus can use the athame as if he were fighting with two weapons, or can use that hand to cast spells as part of the spell combat class ability (but not both in the same round). Attacks with the athame are force attacks and deal force damage. This ability replaces the spellstrike class feature.</p>", 
-            "name": "Force Athame", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade/Force Athame", 
-            "ability_types": {
-                "ability_type": "Spell-Like"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
+          "body": "<p id=\"pool-sourced-athame\">Instead of sacrificing a prepared spell to create the force athame, the magus can spend points from his arcane pool to do so. An athame created this way has an enhancement bonus equal to the number of arcane pool points spent.</p>",
+          "name": "Pool-Sourced Athame",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade/Spellblade Arcana/Pool-Sourced Athame",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Ultimate Magic",
+          "type": "ability"
+        },
         {
-            "body": "<p id=\"spellblade-arcana\">A spellblade gains access to the following magus arcana. He cannot select any arcana more than once.</p>", 
-            "name": "Spellblade Arcana", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade/Spellblade Arcana", 
-            "type": "section", 
-            "source": "Ultimate Magic", 
-            "sections": [
-                {
-                    "body": "<p id=\"pool-sourced-athame\">Instead of sacrificing a prepared spell to create the force athame, the magus can spend points from his arcane pool to do so. An athame created this way has an enhancement bonus equal to the number of arcane pool points spent.</p>", 
-                    "name": "Pool-Sourced Athame", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade/Spellblade Arcana/Pool-Sourced Athame", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Ultimate Magic", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"spellblade-parry\">When an enemy makes a melee attack roll against the magus, as an immediate action the magus can end the athame's duration to gain a deflection bonus to his Armor Class until the end of his next turn. This bonus is equal to the level of the spell sacrificed to create the athame (maximum +5).</p>", 
-                    "name": "Spellblade Parry", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade/Spellblade Arcana/Spellblade Parry", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Ultimate Magic", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"throw-athame\">As a standard action, a spellblade magus can throw his athame up to 60 feet as a ranged attack (no range penalty). If the athame misses, it returns automatically to the magus' hand just before his next turn. If the athame hits, it deals damage and its duration ends; the magus can choose to spend up to 2 points from his arcane pool to increase the thrown athame's damage by +1d6 for each point spent.</p>", 
-                    "name": "Throw Athame", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade/Spellblade Arcana/Throw Athame", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Ultimate Magic", 
-                    "type": "ability"
-                }
-            ]
-        }, 
+          "body": "<p id=\"spellblade-parry\">When an enemy makes a melee attack roll against the magus, as an immediate action the magus can end the athame's duration to gain a deflection bonus to his Armor Class until the end of his next turn. This bonus is equal to the level of the spell sacrificed to create the athame (maximum +5).</p>",
+          "name": "Spellblade Parry",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade/Spellblade Arcana/Spellblade Parry",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Ultimate Magic",
+          "type": "ability"
+        },
         {
-            "body": "<p id=\"magus-arcana\">The following magus arcana complement the spellblade archetype: critical strike, hasted assault, pool strike, and spell shield.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade/Magus Arcana", 
-            "type": "section", 
-            "name": "Magus Arcana", 
-            "source": "Ultimate Magic"
+          "body": "<p id=\"throw-athame\">As a standard action, a spellblade magus can throw his athame up to 60 feet as a ranged attack (no range penalty). If the athame misses, it returns automatically to the magus' hand just before his next turn. If the athame hits, it deals damage and its duration ends; the magus can choose to spend up to 2 points from his arcane pool to increase the thrown athame's damage by +1d6 for each point spent.</p>",
+          "name": "Throw Athame",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade/Spellblade Arcana/Throw Athame",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Ultimate Magic",
+          "type": "ability"
         }
-    ]
+      ],
+      "engName": "Spellblade Arcana"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Тайны колдуна (Magus Arcana):</b> Следующие Mагические Тайны уточняют концепцию архетипа Боевой маг: Критический Удар, Ускоренный Штурм, Удар Магического Запаса и Защитная Магия.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Magus/Magus Archetypes/Spellblade/Magus Arcana",
+      "type": "section",
+      "name": "Тайны колдуна (Magus Arcana)",
+      "source": "Ultimate Magic",
+      "engName": "Magus Arcana"
+    }
+  ],
+  "engName": "Spellblade",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Клинок Силы (Force Athame) (Пс):</b> На 2-м уровне боевой маг может пожертвовать подготовленное заклинание колдуна 1-го уровня или выше как быстрое действие, чтобы создать кинжал силы в своей руке. Клинок длится в течение 1 минуты или до тех пор, пока его не отменят, он имеет бонус к броску атаки и броску урона, равный уровню пожертвованого заклинания (максимум +5), и считается удерживаемым оружием, которое можно усилить с помощью магического запаса (использование магического запаса для добавления способностей к удерживаемому оружию относится к физическому оружию колдуна и к клинку без дополнительных затрат). Клинок действует как кинжал, но рука, держащая его, все еще считается свободной с целью наложения заклинаний и нанесения касательных атак. Колдун может использовать клинок так, как если бы он сражался с двумя видами оружия, или может использовать эту руку, чтобы разыгрывать заклинания как часть способности класса Бой заклинанием (но не оба в одном раунде). Атаки клинком являются силовыми атаками и наносят силовой урон.</p>\n<p class=\"indent\">Эта способность заменяет классовую черту Удар заклинанием.</p>\n<p class=\"indent\"><b>Тайны Боевого Мага (Spellblade Arcana):</b> Боевой маг получает доступ к следующим тайнам. Он не может выбрать любую тайну более одного раза.</p>\n<p class=\"indent\"><dfn>Бросок Клинка (Throw Athame) (Св):</dfn> В качестве основного действия колдун может бросить свой Клинок Силы на расстояние до 60 футов в качестве атаки дальнего боя (без штрафа дальности). Если клинок брошен, он автоматически возвращается к руке колдуна как раз перед его следующим ходом. Если, клинок поражает цель, он наносит урон, и его продолжительность заканчивается; колдун может по своему выбору потратить до 2 очков из своего магического запаса, чтобы увеличить урон брошенного клинка на +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> за каждое потраченное очко.</p>\n<p class=\"indent\"><dfn>Заклинание Клинка (Spellblade Parry) (Св):</dfn> Когда враг совершает бросок атаки ближнего боя против колдуна, в качестве прерывающего действия колдун может прекратить действие Клинка Силы, чтобы получить бонус отражения к его классу брони до конца своего следующего хода. Этот бонус равен уровню пожертвованого заклинания для создания клинка (максимум +5).</p>\n<p class=\"indent\"><dfn>Клинок Источник (Pool-Sourced Athame) (Св):</dfn> Вместо того, чтобы жертвовать подготовленным заклинанием, чтобы создать Клинок Силы, колдун может потратить очки из своего магического запаса, чтобы сделать это. Созданный таким образом клинок имеет бонус, равный количеству потраченных очков магического запаса.</p>\n<p class=\"indent\"><b>Тайны колдуна (Magus Arcana):</b> Следующие Mагические Тайны уточняют концепцию архетипа Боевой маг: Критический Удар, Ускоренный Штурм, Удар Магического Запаса и Защитная Магия.</p>"
 }

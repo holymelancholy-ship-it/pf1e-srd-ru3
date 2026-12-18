@@ -1,50 +1,64 @@
 {
-    "body": "<p>Certain cavaliers are trained not as advance combatants, but as loyal guards, standing as firm defenders in the face of threats to their chosen charge. These honor guards are sometimes merely ornamental, performing their functions on a ceremonial basis, but a surprising number are capable, deadly opponents, able to take down a threat long before their liege knows of the danger. To be an honor guard is to constantly place one's self in harm's way, and to always be willing to lay down one's life at a moment's notice.</p>", 
-    "name": "Honor Guard", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Honor Guard", 
-    "type": "class_archetype", 
-    "subtype": "cavalier", 
-    "sections": [
-        {
-            "body": "<p id=\"sworn-defense\">At 1st level, whenever an honor guard issues a challenge, he can select one ally as his ward for the duration of the challenge. Whenever the honor guard is adjacent to his ward, he takes a &ndash;1 penalty to Armor Class, and the ward receives a +1 dodge bonus to AC. This modifies the challenge ability</p>", 
-            "name": "Sworn Defense", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Honor Guard/Sworn Defense", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"intercept\">At 3rd level, an honor guard learns to better disrupt the attacks of his enemies. He gains Bodyguard (<i>Advanced Player's Guide</i> 151) as a bonus feat, even if he does not meet the prerequisite. In addition, whenever the honor guard uses the aid another action to increase an ally's Armor Class, the bonus to Armor Class granted by the aid another action increases by +1. This ability replaces cavalier's charge.</p>", 
-            "name": "Intercept", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Honor Guard/Intercept", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"warding-charge\">At 11th level, an honor guard can flash across the battlefield to protect his ward against the target of his challenge. Whenever the target of the honor guard's challenge makes an attack against his ward, the honor guard can move up to his speed and make a single melee attack against the target of his challenge as an immediate action. This movement and attack can be made as a charge if the movement qualifies. This ability replaces mighty charge.</p>", 
-            "name": "Warding Charge", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Honor Guard/Warding Charge", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"defensive-challenge\">At 12th level, whenever an honor guard declares a challenge, his target must pay particular attention to him and his ability to intercept attacks. As long as the target is within the threatened area of the cavalier, it takes a &ndash;2 penalty on attack rolls against anyone other than the honor guard. This ability replaces demanding challenge.</p>", 
-            "name": "Defensive Challenge", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Honor Guard/Defensive Challenge", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Некоторые кавалеристы обучаются не как передовые бойцы, а как верные охранники, стоящие в роли защитников перед лицом угроз. Эти почетные стражи иногда просто декоративны, выполняют свои функции на церемониальной основе, но среди них удивительное число способных, смертельных противников, способных устранить угрозу задолго до того, как их вассал узнает об опасности. Быть почетным стражем - значит постоянно ставить себя на пути врага и всегда быть готовым рискнуть своей жизнью в любой момент.</p>",
+  "name": "Почетный Страж",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Honor Guard",
+  "type": "class_archetype",
+  "subtype": "cavalier",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Защита Подопечного (Экс):</b> На 1-м уровне всякий раз, когда почетный страж бросает вызов, он может выбрать одного союзника в качестве своего подопечного на время вызова. Всякий раз, когда почетный страж находится рядом с его подопечным, он получает штраф -1 к классу брони, и подопечный получает +1 Бонус уклонения к КБ.</p>\n<p class=\"indent\">Это изменяет способность Вызов.</p>",
+      "name": "Защита Подопечного (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Honor Guard/Sworn Defense",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Sworn Defense"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Перехват (Экс):</b> На 3-м уровне почетный страж учится лучше противостоять атакам своих врагов. Он получает <a href=\"/feat/bodyguard\" class=\"link\">Телохранитель</a> в качестве дополнительной черты, даже если он не отвечает предварительному условию. Кроме того, всякий раз, когда почетный страж использует действие Помощи другому, чтобы увеличить класс брони союзника, бонус к классу брони, предоставляемый помощью, увеличивается на +1.</p>\n<p class=\"indent\">Эта способность заменяет способность Кавалеристский Натиск.</p>",
+      "name": "Перехват (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Honor Guard/Intercept",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Intercept"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Защитный Натиск (Экс):</b> На 11-м уровне почетный страж может прыгнуть через поле битвы, чтобы защитить своего подопечного от цели своего вызова. Всякий раз, когда цель вызова почетного стража атакует его подопечного, почетный страж может перейти к нему со своей скоростью и провести одну рукопашную атаку против цели его вызова в качестве прерывающего действия. Это движение и атака могут быть выполнены как атака с разбега, если движение позволяет.</p>\n<p class=\"indent\">Эта способность заменяет Мощный Натиск.</p>",
+      "name": "Защитный Натиск (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Honor Guard/Warding Charge",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Warding Charge"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Оборонительный Вызов (Экс):</b> На 12-м уровне всякий раз, когда почетный страж объявляет вызов, его цель должна уделять ему особое внимание и его способности перехватывать атаки. Пока цель находится в зоне угрозы кавалериста, она получает -2 штраф к броскам атаки против кого-либо, кроме почетного стража.</p>\n<p class=\"indent\">Эта способность заменяет Требовательный Вызов.</p>",
+      "name": "Оборонительный Вызов (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Honor Guard/Defensive Challenge",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Defensive Challenge"
+    }
+  ],
+  "engName": "Honor Guard",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Защита Подопечного (Экс):</b> На 1-м уровне всякий раз, когда почетный страж бросает вызов, он может выбрать одного союзника в качестве своего подопечного на время вызова. Всякий раз, когда почетный страж находится рядом с его подопечным, он получает штраф -1 к классу брони, и подопечный получает +1 Бонус уклонения к КБ.</p>\n<p class=\"indent\">Это изменяет способность Вызов.</p>\n<p class=\"indent\"><b>Перехват (Экс):</b> На 3-м уровне почетный страж учится лучше противостоять атакам своих врагов. Он получает <a href=\"/feat/bodyguard\" class=\"link\">Телохранитель</a> в качестве дополнительной черты, даже если он не отвечает предварительному условию. Кроме того, всякий раз, когда почетный страж использует действие Помощи другому, чтобы увеличить класс брони союзника, бонус к классу брони, предоставляемый помощью, увеличивается на +1.</p>\n<p class=\"indent\">Эта способность заменяет способность Кавалеристский Натиск.</p>\n<p class=\"indent\"><b>Защитный Натиск (Экс):</b> На 11-м уровне почетный страж может прыгнуть через поле битвы, чтобы защитить своего подопечного от цели своего вызова. Всякий раз, когда цель вызова почетного стража атакует его подопечного, почетный страж может перейти к нему со своей скоростью и провести одну рукопашную атаку против цели его вызова в качестве прерывающего действия. Это движение и атака могут быть выполнены как атака с разбега, если движение позволяет.</p>\n<p class=\"indent\">Эта способность заменяет Мощный Натиск.</p>\n<p class=\"indent\"><b>Оборонительный Вызов (Экс):</b> На 12-м уровне всякий раз, когда почетный страж объявляет вызов, его цель должна уделять ему особое внимание и его способности перехватывать атаки. Пока цель находится в зоне угрозы кавалериста, она получает -2 штраф к броскам атаки против кого-либо, кроме почетного стража.</p>\n<p class=\"indent\">Эта способность заменяет Требовательный Вызов.</p>"
 }

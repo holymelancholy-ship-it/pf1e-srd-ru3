@@ -1,50 +1,64 @@
 {
-    "body": "<p>Rangers of the plains use horses or other riding beasts to hunt their lands, forging a near-mystical relationship with their mounts. Horse lords are unparalleled mounted combatants, the envy of even the most dedicated cavalier. Though called &ldquo;horse lords&rdquo; as a generic term, these rangers are not restricted to horses for their animal companions&mdash;any creature the ranger can ride is included in these abilities. A horse lord has the following class features.</p>", 
-    "name": "Horse Lord", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Horse Lord", 
-    "type": "class_archetype", 
-    "subtype": "ranger", 
-    "sections": [
-        {
-            "body": "<p id=\"combat-style-feat\">At 2nd level, a horse lord must choose the mounted combat style. </p>", 
-            "name": "Combat Style Feat", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Horse Lord/Combat Style Feat", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"mounted-bond\">At 4th level, the horse lord forms a bond with an animal he can use as a mount, which becomes his animal companion. A Medium ranger can select a camel or a horse. A small ranger can select a pony or wolf, but can also select a boar or dog if he is at least 7th level. This ability functions like the druid animal companion ability except that the ranger's effective druid level is equal to his ranger level &ndash; 3. The ranger gains a +2 bonus on Handle Animal and Ride checks with his animal companion mount. This ability replaces hunter's bond.</p>", 
-            "name": "Mounted Bond", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Horse Lord/Mounted Bond", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"strong-bond\">At 12th level, the horse lord strengthens his bond with his mount. The ranger's effective druid level for his mount is now equal to his ranger level. This ability replaces camouflage.</p>", 
-            "name": "Strong Bond", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Horse Lord/Strong Bond", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"spiritual-bond\">At 17th level, the horse lord can grant his animal companion temporary hit points equal to his ranger level once per day. While these temporary hit points last, when his mount is within 30 feet of the him, he can choose to share the damage taken by his mount as if using <i>shield other</i>. This ability replaces hide in plain sight.</p>", 
-            "name": "Spiritual Bond", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Horse Lord/Spiritual Bond", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Следопыты равнин используют лошадей или других верховых животных, чтобы охотиться на своих землях, создавая почти мистические отношения со своими скакунами. Конные властелины - бесподобные наездники, и вызывают зависть даже самых опытных рыцарей. Несмотря на то, что они называются «конными» в качестве общего термина, эти следопыты не ограничиваются лошадьми - используя в качестве скакуна любое существо, которое может нести конного властелина.</p>",
+  "name": "Конный властелин",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Horse Lord",
+  "type": "class_archetype",
+  "subtype": "ranger",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Черты Боевого Стиля (Экс):</b> На 2-м уровне всадник должен выбрать стиль боя в Бой Верхом.</p>",
+      "name": "Черты Боевого Стиля (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Horse Lord/Combat Style Feat",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Combat Style Feat"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Связь Со Скакуном (Экс):</b> На 4-м уровне всадник образует связь с животным, которое он может использовать в качестве скакуна, который становится его компаньоном. Средний следопыт может выбрать верблюда, зебру или <a href=\"/bestiary/beast/horse\" class=\"link\">лошадь</a>. Небольшой следопыт может выбрать <a href=\"/bestiary/beast/pony\" class=\"link\">пони</a>, капибару, северного оленя, <a href=\"/bestiary/beast/wolf\" class=\"link\">волка</a> или волкособа, но также может выбрать <a href=\"/bestiary/beast/boar\" class=\"link\">кабана</a> или <a href=\"/bestiary/beast/ridingDog\" class=\"link\">собаку</a>, если он по крайней мере 7-го уровня.</p>\n<p class=\"indent\">Эта способность функционирует подобно способности <a href=\"/class/druid\" class=\"link\">друида</a> Верный Зверь, за исключением того, что эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> у следопыта равен его уровню следопыта - 3.</p>\n<p class=\"indent\">Следопыт получает бонус +2 к проверкам <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировки</a> и <a href=\"/skill/ride\" class=\"link\">Верховой Езды</a> со своим компаньоном-животным.</p>\n<p class=\"indent\">Эта способность заменяет Совместную Охоту.</p>",
+      "name": "Связь Со Скакуном (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Horse Lord/Mounted Bond",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Mounted Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Сильная Связь (Экс):</b> На 12-м уровне всадник укрепляет свою связь со своим скакуном. Эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> у следопыта для его скакуна теперь равен его уровню следопыта.</p>\n<p class=\"indent\">Эта способность заменяет Камуфляж.</p>",
+      "name": "Сильная Связь (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Horse Lord/Strong Bond",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Strong Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Духовная Связь (Св):</b> На 17-м уровне всадник может предоставлять своим животным-компаньонам временные очки жизни, равные его уровню следопыта, один раз в день. Хотя эти временные очки жизни длятся, когда его скакун находится в пределах 30 футов от него, он может разделить урон, полученный его скакуном, как если бы он использовал <a href=\"/spell/shieldOther\" class=\"link\">щит для другого</a>.</p>\n<p class=\"indent\">Эта способность заменяет Мастер Незаметности.</p>",
+      "name": "Духовная Связь (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Horse Lord/Spiritual Bond",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Spiritual Bond"
+    }
+  ],
+  "engName": "Horse Lord",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Черты Боевого Стиля (Экс):</b> На 2-м уровне всадник должен выбрать стиль боя в Бой Верхом.</p>\n<p class=\"indent\"><b>Связь Со Скакуном (Экс):</b> На 4-м уровне всадник образует связь с животным, которое он может использовать в качестве скакуна, который становится его компаньоном. Средний следопыт может выбрать верблюда, зебру или <a href=\"/bestiary/beast/horse\" class=\"link\">лошадь</a>. Небольшой следопыт может выбрать <a href=\"/bestiary/beast/pony\" class=\"link\">пони</a>, капибару, северного оленя, <a href=\"/bestiary/beast/wolf\" class=\"link\">волка</a> или волкособа, но также может выбрать <a href=\"/bestiary/beast/boar\" class=\"link\">кабана</a> или <a href=\"/bestiary/beast/ridingDog\" class=\"link\">собаку</a>, если он по крайней мере 7-го уровня.</p>\n<p class=\"indent\">Эта способность функционирует подобно способности <a href=\"/class/druid\" class=\"link\">друида</a> Верный Зверь, за исключением того, что эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> у следопыта равен его уровню следопыта - 3.</p>\n<p class=\"indent\">Следопыт получает бонус +2 к проверкам <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировки</a> и <a href=\"/skill/ride\" class=\"link\">Верховой Езды</a> со своим компаньоном-животным.</p>\n<p class=\"indent\">Эта способность заменяет Совместную Охоту.</p>\n<p class=\"indent\"><b>Сильная Связь (Экс):</b> На 12-м уровне всадник укрепляет свою связь со своим скакуном. Эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> у следопыта для его скакуна теперь равен его уровню следопыта.</p>\n<p class=\"indent\">Эта способность заменяет Камуфляж.</p>\n<p class=\"indent\"><b>Духовная Связь (Св):</b> На 17-м уровне всадник может предоставлять своим животным-компаньонам временные очки жизни, равные его уровню следопыта, один раз в день. Хотя эти временные очки жизни длятся, когда его скакун находится в пределах 30 футов от него, он может разделить урон, полученный его скакуном, как если бы он использовал <a href=\"/spell/shieldOther\" class=\"link\">щит для другого</a>.</p>\n<p class=\"indent\">Эта способность заменяет Мастер Незаметности.</p>"
 }

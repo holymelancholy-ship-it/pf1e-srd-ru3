@@ -1,38 +1,52 @@
 {
-    "body": "<p>Most fighters battle out of necessity, with each battle a contest of life and death. Some, however, fight for glory and for the adulation of the crowd. The gladiator is both a cunning warrior and a consummate performer, knowing life and death are balanced not only on a sword's edge, but also on the cheers or jeers of the crowd. </p>", 
-    "name": "Gladiator", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Gladiator", 
-    "type": "class_archetype", 
-    "subtype": "fighter", 
-    "sections": [
-        {
-            "body": "<p id=\"skills\">A gladiator gains Perform (act, comedy, and dance) (Cha) as class skills. </p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Skills"
-        }, 
-        {
-            "body": "<p id=\"weapon-and-armor-proficiency\">A gladiator is not proficient with heavy armor or tower shields. Instead he gains the Performance Weapon Mastery feat at 1st level as a bonus feat. This bonus feat is in addition to the bonus feat a fighter gains at 1st level. Furthermore, a gladiator using piecemeal armor is considered to be wearing a suit of armor as long as he wearing two or three armor pieces, gaining the +1 to armor bonus but still taking the +5% chance of arcane spell failure if the pieces are mixed. </p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Weapon and Armor Proficiency"
-        }, 
-        {
-            "body": "<p id=\"bonus-feats\">A gladiator may choose to take combat or performance feats as bonus feats. </p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Bonus Feats"
-        }, 
-        {
-            "body": "<p id=\"fame\">At 2nd level, when a gladiator begins a performance combat, he always starts with at least 1 victory point. If he already has victory points, he gains 1 extra victory point. At 10th level, the gladiator starts out with at least 2 victory points. If he already has victory points, he gains 2 extra victory points. This ability replaces bravery.</p>", 
-            "name": "Fame", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Gladiator/Fame", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Большинство воинов сражаются по необходимости, а каждое сражение - это состязание жизни и смерти. Некоторые, однако, борются за славу и за восхищение толпы. Гладиатор - и хитрый боец, и непревзойденный актер, зная, что жизнь и смерть уравновешены не только на острие меча, но и на приветствиях или насмешках толпы.</p>",
+  "name": "Гладиатор",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Gladiator",
+  "type": "class_archetype",
+  "subtype": "fighter",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Навыки:</b> Гладиатор получает <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (лицедейство, комедия и танец) (<a href=\"/ability/charisma\" class=\"link\">Хар</a>) как классовые навыки.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Навыки",
+      "engName": "Skills"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Ношение Брони И Обращение С Оружием:</b> Гладиатор неопытен с тяжелой броней или башенными щитами. Вместо этого он получает черту <a href=\"/feat/performanceWeaponMastery\" class=\"link\">Мастерство С Постановочным Оружием</a> на 1-м уровне в качестве дополнительной черты. Эта дополнительная черта является дополнением к дополнительной черте получаемой воином на 1-м уровне. Кроме того, гладиатор, использующий частичную броню, считается одетым в доспех, если он носит две или три части брони, получает бонус +1 к броне, но все же имеет +5% шанс провала мистического заклинания, если части смешанны.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Ношение Брони И Обращение С Оружием",
+      "engName": "Weapon and Armor Proficiency"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дополнительная Черта:</b> Гладиатор может выбрать брать боевые или черты выступления как дополнительные черты.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Дополнительная Черта",
+      "engName": "Bonus Feats"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Слава (Экс):</b> На 2-м уровне, когда гладиатор начинает постановочный бой, он всегда начинает как минимум с 1 победным очком. Если у него уже есть победные очки, он получает 1 дополнительное победное очко. На 10-м уровне гладиатор начинает с минимум 2 победными очками. Если у него уже есть победные очки, он получает 2 дополнительных победных очка.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>",
+      "name": "Слава (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Gladiator/Fame",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Fame"
+    }
+  ],
+  "engName": "Gladiator",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Навыки:</b> Гладиатор получает <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (лицедейство, комедия и танец) (<a href=\"/ability/charisma\" class=\"link\">Хар</a>) как классовые навыки.</p>\n<p class=\"indent\"><b>Ношение Брони И Обращение С Оружием:</b> Гладиатор неопытен с тяжелой броней или башенными щитами. Вместо этого он получает черту <a href=\"/feat/performanceWeaponMastery\" class=\"link\">Мастерство С Постановочным Оружием</a> на 1-м уровне в качестве дополнительной черты. Эта дополнительная черта является дополнением к дополнительной черте получаемой воином на 1-м уровне. Кроме того, гладиатор, использующий частичную броню, считается одетым в доспех, если он носит две или три части брони, получает бонус +1 к броне, но все же имеет +5% шанс провала мистического заклинания, если части смешанны.</p>\n<p class=\"indent\"><b>Дополнительная Черта:</b> Гладиатор может выбрать брать боевые или черты выступления как дополнительные черты.</p>\n<p class=\"indent\"><b>Слава (Экс):</b> На 2-м уровне, когда гладиатор начинает постановочный бой, он всегда начинает как минимум с 1 победным очком. Если у него уже есть победные очки, он получает 1 дополнительное победное очко. На 10-м уровне гладиатор начинает с минимум 2 победными очками. Если у него уже есть победные очки, он получает 2 дополнительных победных очка.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>"
 }

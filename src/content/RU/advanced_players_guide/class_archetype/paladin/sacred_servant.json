@@ -1,46 +1,60 @@
 {
-    "body": "<p>Paladins as a general rule, venerate the gods of good and purity, but some take this a step further, dedicating themselves to a specific deity and furthering the cause of the faith. These sacred servants are rewarded for their devotion with additional spells and powerful allies. A sacred servant must select one deity to worship. This deity's alignment must be lawful good, lawful neutral, or neutral good. A sacred servant has the following class features.</p>", 
-    "name": "Sacred Servant", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Sacred Servant", 
-    "type": "class_archetype", 
-    "subtype": "paladin", 
-    "sections": [
-        {
-            "body": "<p id=\"smite-evil\">This functions as the paladin ability, but the sacred servant can smite evil one additional time per day at 7th level, and every six levels thereafter (instead of 4th level and every three levels thereafter). This replaces smite evil.</p>", 
-            "name": "Smite Evil", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Sacred Servant/Smite Evil", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"spells\">At 4th level, when a sacred servant gains the ability to cast spells, she also chooses one domain associated with her deity. Her effective cleric level for this domain is equal to her paladin level &ndash;3. In addition, she also gains one domain spell slot for each level of paladin spells she can cast. Every day she must prepare the domain spell from her chosen domain in that spell slot.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Spells"
-        }, 
-        {
-            "body": "<p id=\"divine-bond\">At 5th level, instead of forming a divine bond with her weapon or a mount, a sacred servant forms a bond with her holy symbol. As a standard action, a sacred servant can bind a celestial spirit to her holy symbol for 1 minute per paladin level. When called, the spirit causes the sacred servant's holy symbol to shed light like a torch. At 5th level, the spirit grants one bonus. For every three levels beyond 5th, the spirit grants one additional bonus. These bonuses can be spent in a number of ways to grant the paladin enhanced abilities to channel positive energy and to cast spells. Each bonus can be used to grant one of the following enhancements: +1 caster level to any paladin spell cast, +1 to the DC to halve the damage of channel positive energy when used to harm undead, +1d6 to channel positive energy, +1 use/day of lay on hands. These enhancements stack and can be selected multiple times. The enhancements granted by the spirit are determined when the spirit is called and cannot be changed until the spirit is called again. If the sacred servant increases her number of uses of lay on hands per day in this way, that choice is set for the rest of the day, and once used, these additional uses are not restored (even if the spirit is called again that day). The celestial spirit imparts no enhancements if the holy symbol is held by anyone other than the sacred servant, but resumes giving enhancements if returned to the sacred servant. A sacred servant can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level.</p><p>If a holy symbol with a celestial spirit is destroyed, the sacred servant loses the use of this ability for 30 days, or until she gains a level, whichever comes first. During this 30-day period, the sacred servant takes a &ndash;1 penalty on attack and weapon damage rolls.</p>", 
-            "name": "Divine Bond", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Sacred Servant/Divine Bond", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"call-celestial-ally\">At 8th level, a sacred servant can call upon her deity for aid, in the form of a powerful servant. This allows the sacred servant to cast <i>lesser planar ally</i> once per week as a spell-like ability without having to pay the material component cost or the servant (for reasonable tasks). At 12th level, this improves to <i>planar ally</i> and at 16th level, this improves to <i>greater planar ally</i>. The sacred servant's caster level for this effect is equal to her paladin level. This ability replaces aura of resolve.</p>", 
-            "name": "Call Celestial Ally", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Sacred Servant/Call Celestial Ally", 
-            "ability_types": {
-                "ability_type": "Spell-Like"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Паладины, как правило, почитают богов добра и чистоты, но некоторые делают еще один шаг, посвящая себя определенному божеству и продвигая дело веры. Эти священные слуги вознаграждены за свою преданность дополнительными заклинаниями и могущественными союзниками. Священный слуга должен выбрать одно божество для поклонения. Мировоззрение этого божества должно быть принципиально добрым, принципиально нейтральным или нейтрально добрым.</p>",
+  "name": "Священный слуга",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Sacred Servant",
+  "type": "class_archetype",
+  "subtype": "paladin",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Сокрушение Зла (Св):</b> Эта функция действует как способность паладина, но священный слуга может сокрушать зло один раз в день на 7-м уровне и каждые шесть уровней после этого (вместо 4-го уровня и каждые три уровня после этого).</p>",
+      "name": "Сокрушение Зла (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Sacred Servant/Smite Evil",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Smite Evil"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Заклинания:</b> На 4-м уровне, когда священный слуга получает способность читать заклинания, он также выбирает одну <a href=\"/god/domain\" class=\"link\">сферу</a>, связанную с его божеством. Его эффективный уровень <a href=\"/class/cleric\" class=\"link\">жреца</a> для этой <a href=\"/god/domain\" class=\"link\">сферы</a> равен уровню паладина -3. Кроме того, он также получает одну ячейку заклинаний <a href=\"/god/domain\" class=\"link\">сферы</a> для каждого уровня заклинаний паладина, которые он может разыграть. Каждый день он должен готовить заклинание из выбранной им <a href=\"/god/domain\" class=\"link\">сферы</a> в этой ячейке заклинания.</p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Заклинания",
+      "engName": "Spells"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Связь С Божеством (Св):</b> На 5-м уровне, вместо того, чтобы образовать божественную связь со своим оружием или конем, священный слуга создает связь со своим священным символом. В качестве основного действия священный слуга может привязать небесный дух к своему святому символу в течение 1 минуты на уровень паладина. При призвании дух заставляет святой символ священного слуги светить, как факел. На 5-м уровне дух дает один бонус. За каждые три уровня после 5-го дух дает один дополнительный бонус. Эти бонусы могут быть потрачены несколькими способами, чтобы дать паладину расширенные способности для направления положительной энергии и наложения заклинаний. Каждый бонус можно использовать для предоставления одного из следующих улучшений: +1 УЗ к любому наложенному заклинанию паладина, +1 к СЛ, чтобы вдвое уменьшить урон Божественной Силы при использовании ее для нанесения урона нежити, +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> к урону Божественной Силой, +1 использование/день Возложения Рук. Эти улучшения складываются и могут быть выбраны несколько раз. Улучшения, предоставляемые духом, определяются, когда дух вызывается, и не могут быть изменены, пока дух не будет призван снова.</p>\n<p class=\"indent\">Если священный слуга увеличивает таким образом количество своих Возложения Рук в день таким образом, этот выбор устанавливается на оставшуюся часть дня, и после его использования эти дополнительные виды использования не восстанавливаются (даже если в этот день снова вызывается дух).</p>\n<p class=\"indent\">Небесный дух не дает никаких улучшений, если святым символом владеет кто-либо, кроме священного слуги, но бонусы возобновляюся, если его возвращают священному слуге. Священный слуга может использовать эту способность один раз в день на 5-м уровне и одно дополнительное время в день на каждые четыре уровня после 5-го уровня, в общей сложности четыре раза в день на 17-м уровне.</p>\n<p class=\"indent\">Если святой символ с небесным духом уничтожен, священный слуга теряет использование этой способности в течение 30 дней или до тех пор, пока не достигнет уровня, в зависимости от того, что наступит раньше. В течение этого 30-дневного периода священный слуга получает штраф -1 к броскам атаки и урона от оружия.</p>",
+      "name": "Связь С Божеством (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Sacred Servant/Divine Bond",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Divine Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Призвать Небесного Союзника (Пс):</b> На 8-м уровне священный слуга может обратиться к своему божеству за помощью в виде могущественного слуги. Это позволяет священному слуге проиносить <a href=\"/spell/planarAllyLesser\" class=\"link\">низший потусторонний союзник</a> один раз в неделю как псевдозаклинание без необходимости платить стоимость материального компонента или слугу (для выполнения разумных задач). На 12-м уровне это улучшается до <a href=\"/spell/planarAlly\" class=\"link\">потустороннего союзника</a>, а на 16-м уровне это улучшается до <a href=\"/spell/planarAllyGreater\" class=\"link\">высшего потустороннего союзника</a>.</p>\n<p class=\"indent\">Уровень заклинателя священной слуги для этого эффекта равен уровню паладина.</p>\n<p class=\"indent\">Эта способность заменяет Ауру Решимости.</p>",
+      "name": "Призвать Небесного Союзника (Пс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Paladin/Paladin Archetypes/Sacred Servant/Call Celestial Ally",
+      "ability_types": {
+        "ability_type": "Spell-Like"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Call Celestial Ally"
+    }
+  ],
+  "engName": "Sacred Servant",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Сокрушение Зла (Св):</b> Эта функция действует как способность паладина, но священный слуга может сокрушать зло один раз в день на 7-м уровне и каждые шесть уровней после этого (вместо 4-го уровня и каждые три уровня после этого).</p>\n<p class=\"indent\"><b>Заклинания:</b> На 4-м уровне, когда священный слуга получает способность читать заклинания, он также выбирает одну <a href=\"/god/domain\" class=\"link\">сферу</a>, связанную с его божеством. Его эффективный уровень <a href=\"/class/cleric\" class=\"link\">жреца</a> для этой <a href=\"/god/domain\" class=\"link\">сферы</a> равен уровню паладина -3. Кроме того, он также получает одну ячейку заклинаний <a href=\"/god/domain\" class=\"link\">сферы</a> для каждого уровня заклинаний паладина, которые он может разыграть. Каждый день он должен готовить заклинание из выбранной им <a href=\"/god/domain\" class=\"link\">сферы</a> в этой ячейке заклинания.</p>\n<p class=\"indent\"><b>Связь С Божеством (Св):</b> На 5-м уровне, вместо того, чтобы образовать божественную связь со своим оружием или конем, священный слуга создает связь со своим священным символом. В качестве основного действия священный слуга может привязать небесный дух к своему святому символу в течение 1 минуты на уровень паладина. При призвании дух заставляет святой символ священного слуги светить, как факел. На 5-м уровне дух дает один бонус. За каждые три уровня после 5-го дух дает один дополнительный бонус. Эти бонусы могут быть потрачены несколькими способами, чтобы дать паладину расширенные способности для направления положительной энергии и наложения заклинаний. Каждый бонус можно использовать для предоставления одного из следующих улучшений: +1 УЗ к любому наложенному заклинанию паладина, +1 к СЛ, чтобы вдвое уменьшить урон Божественной Силы при использовании ее для нанесения урона нежити, +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> к урону Божественной Силой, +1 использование/день Возложения Рук. Эти улучшения складываются и могут быть выбраны несколько раз. Улучшения, предоставляемые духом, определяются, когда дух вызывается, и не могут быть изменены, пока дух не будет призван снова.</p>\n<p class=\"indent\">Если священный слуга увеличивает таким образом количество своих Возложения Рук в день таким образом, этот выбор устанавливается на оставшуюся часть дня, и после его использования эти дополнительные виды использования не восстанавливаются (даже если в этот день снова вызывается дух).</p>\n<p class=\"indent\">Небесный дух не дает никаких улучшений, если святым символом владеет кто-либо, кроме священного слуги, но бонусы возобновляюся, если его возвращают священному слуге. Священный слуга может использовать эту способность один раз в день на 5-м уровне и одно дополнительное время в день на каждые четыре уровня после 5-го уровня, в общей сложности четыре раза в день на 17-м уровне.</p>\n<p class=\"indent\">Если святой символ с небесным духом уничтожен, священный слуга теряет использование этой способности в течение 30 дней или до тех пор, пока не достигнет уровня, в зависимости от того, что наступит раньше. В течение этого 30-дневного периода священный слуга получает штраф -1 к броскам атаки и урона от оружия.</p>\n<p class=\"indent\"><b>Призвать Небесного Союзника (Пс):</b> На 8-м уровне священный слуга может обратиться к своему божеству за помощью в виде могущественного слуги. Это позволяет священному слуге проиносить <a href=\"/spell/planarAllyLesser\" class=\"link\">низший потусторонний союзник</a> один раз в неделю как псевдозаклинание без необходимости платить стоимость материального компонента или слугу (для выполнения разумных задач). На 12-м уровне это улучшается до <a href=\"/spell/planarAlly\" class=\"link\">потустороннего союзника</a>, а на 16-м уровне это улучшается до <a href=\"/spell/planarAllyGreater\" class=\"link\">высшего потустороннего союзника</a>.</p>\n<p class=\"indent\">Уровень заклинателя священной слуги для этого эффекта равен уровню паладина.</p>\n<p class=\"indent\">Эта способность заменяет Ауру Решимости.</p>"
 }

@@ -1,50 +1,64 @@
 {
-    "body": "<p>Monks are warriors who hone their bodies into deadly weapons, but some monks eschew violence in favor of a more peaceful philosophy. While a monk of the lotus realizes that combat cannot always be avoided&mdash;and is more than capable in a fight&mdash;he understands that all creatures are connected, and to harm another is to harm the self. Instead, he strives to find peaceful resolutions to conflicts, and in doing so, hopes to achieve inner peace. A monk of the lotus has the following class features.</p>", 
-    "name": "Monk of the Lotus", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Lotus", 
-    "type": "class_archetype", 
-    "subtype": "monk", 
-    "sections": [
-        {
-            "body": "<p id=\"touch-of-serenity\">At 1st level, a monk of the lotus gains Touch of Serenity as a bonus feat, even if he does not meet the prerequisites. At 6th level, and every six levels thereafter, the duration of Touch of Serenity increases by 1 round. Each round on its turn, the target may attempt a new Will save to end the effect. This duration does not stack; only the longest remaining duration applies. This ability replaces Stunning Fist.</p>", 
-            "name": "Touch of Serenity", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Lotus/Touch of Serenity", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"touch-of-surrender\">At 12th level, a monk of the lotus makes a foe into a friend with a single show of mercy. As an immediate action, when one of his melee attacks would reduce a creature to 0 or fewer hit points, the monk can spend 6 <i>ki</i> points to make the target of that attack surrender. When the target surrenders, it is reduced to 0 hit points, becomes disabled, and is charmed, as if the monk had cast <i>charm monster</i> with a caster level equal to the monk's level. The target does not get a saving throw against this effect. This charm lasts until its duration expires, until the monk dismisses it or uses it on another creature, or until the target is again reduced to 0 or fewer hit points, whichever happens first. The monk can only have one creature charmed with touch of surrender at a time. This is a mind-affecting charm effect. This ability replaces abundant step.</p>", 
-            "name": "Touch of Surrender", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Lotus/Touch of Surrender", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"touch-of-peace\">At 15th level, a monk of the lotus can set up vibrations within the body of another creature to win over the creature's mind. The monk can use touch of peace once per day, and must announce his intent before making his attack roll. On a successful hit, the attack deals no damage, but the target is charmed as if the monk had cast <i>charm monster</i> with a caster level equal to the monk's level. The target does not get a saving throw against this effect. The creature is charmed for 1 day per level. If the monk or his allies attack the charmed creature, or if the monk asks or commands the charmed creature to take hostile actions, the effect ends. This is a mind-affecting charm effect. This ability replaces quivering palm.</p>", 
-            "name": "Touch of Peace", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Lotus/Touch of Peace", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"learned-master\">At 17th level, a monk of the lotus gains all Knowledge skills and the Linguistics skill as class skills. The monk uses Wisdom instead of Intelligence as the key ability for these skills. This ability replaces tongue of the sun and the moon.</p>", 
-            "name": "Learned Master", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Lotus/Learned Master", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Монахи - это воины, которые оттачивают свои тела в смертельном оружии, но некоторые монахи избегают насилия в пользу более мирной философии. В то время как монах лотоса понимает, что сражения не всегда можно избежать - и он довольно силен в бою, - он понимает, что все существа связаны, и уничтожить другого - значит уничтожить себя. Вместо этого он стремится найти мирные решения для конфликтов и при этом надеется достичь внутреннего мира.</p>",
+  "name": "Монах лотоса",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Lotus",
+  "type": "class_archetype",
+  "subtype": "monk",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Прикосновение Безмятежности (Св):</b> На 1-м уровне монах лотоса получает <a href=\"/feat/touchOfSerenity\" class=\"link\">Прикосновение Безмятежности</a> как дополнительную черту, даже если он не отвечает предварительным условиям. На 6-м уровне и каждые шесть последующих уровней длительность <a href=\"/feat/touchOfSerenity\" class=\"link\">Прикосновение Безмятежности</a> увеличивается на 1 раунд. Каждый раунд на своем ходу, цель может попытаться пройти проверку Воли, чтобы закончить эффект. Эта продолжительность не складывается; применяется только самая длинная оставшаяся продолжительность.</p>\n<p class=\"indent\">Эта способность заменяет Шокирующий Кулак.</p>",
+      "name": "Прикосновение Безмятежности (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Lotus/Touch of Serenity",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Touch of Serenity"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Прикосновение Капитуляции (Св):</b> На 12-м уровне монах лотоса превращает противника в друга с помощью одного проявления милосердия. В качестве Прерывающего действия, когда одна из его атак ближнего боя уменьшит пункты здоровья существа до 0 или меньше, монах может потратить 6 ци, чтобы заставить цель этой атаки сдаться. Когда цель сдается, она уменьшается до 0 единиц здоровья, становится едва живой и зачаровывается, как если бы монах произнес <a href=\"/spell/charmMonster\" class=\"link\">Приворот (Чудовище)</a> с уровнем заклинателя, равным уровню монаха. Цель не получает испытание против этого эффекта. Это заклинание действует до тех пор, пока не истечет его время, пока монах не отменит его или не использует его на другом существе, или пока цель снова не уменьшится до 0 или меньше очков жизни, в зависимости от того, что произойдет раньше. Монах может иметь только одно существо, очарованное Прикосновением Капитуляции за раз. Это является эффектом очарования (принуждение), действующим на разум.</p>\n<p class=\"indent\">Эта способность заменяет Беспрепятственный Шаг.</p>",
+      "name": "Прикосновение Капитуляции (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Lotus/Touch of Surrender",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Touch of Surrender"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Прикосновение Мира (Св):</b> На 15-м уровне монах лотоса может настроить вибрации в теле другого существа, чтобы завоевать разум существа. Монах может использовать прикосновение мира один раз в день и должен объявить о своем намерении, прежде чем приступить к атаке. При успешном попадании атака не наносит урона, но цель очаровывается, как если бы монах произнес <a href=\"/spell/charmMonster\" class=\"link\">Приворот (Чудовище)</a> с уровнем заклинателя, равным уровню монаха. Цель не получает испытание против этого эффекта. Существо зачаровано в течение 1 дня за уровень. Если монах или его союзники атакуют очарованное существо, или если монах просит или приказывает очарованному существу предпринять враждебные действия, эффект заканчивается. Это является эффектом очарования (принуждение), действующим на разум.</p>\n<p class=\"indent\">Эта способность заменяет Дрожащую Ладонь.</p>",
+      "name": "Прикосновение Мира (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Lotus/Touch of Peace",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Touch of Peace"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Изученный Мастер (Экс):</b> На 17-м уровне монах лотоса получает все навыки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> и <a href=\"/skill/linguistics\" class=\"link\">Языкознание</a> как навыки класса. Монах использует <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> вместо <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> как ключевую способность для этих навыков.</p>\n<p class=\"indent\">Эта способность заменяет Язык Луны И Солнца.</p>",
+      "name": "Изученный Мастер (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Lotus/Learned Master",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Learned Master"
+    }
+  ],
+  "engName": "Monk of the Lotus",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Прикосновение Безмятежности (Св):</b> На 1-м уровне монах лотоса получает <a href=\"/feat/touchOfSerenity\" class=\"link\">Прикосновение Безмятежности</a> как дополнительную черту, даже если он не отвечает предварительным условиям. На 6-м уровне и каждые шесть последующих уровней длительность <a href=\"/feat/touchOfSerenity\" class=\"link\">Прикосновение Безмятежности</a> увеличивается на 1 раунд. Каждый раунд на своем ходу, цель может попытаться пройти проверку Воли, чтобы закончить эффект. Эта продолжительность не складывается; применяется только самая длинная оставшаяся продолжительность.</p>\n<p class=\"indent\">Эта способность заменяет Шокирующий Кулак.</p>\n<p class=\"indent\"><b>Прикосновение Капитуляции (Св):</b> На 12-м уровне монах лотоса превращает противника в друга с помощью одного проявления милосердия. В качестве Прерывающего действия, когда одна из его атак ближнего боя уменьшит пункты здоровья существа до 0 или меньше, монах может потратить 6 ци, чтобы заставить цель этой атаки сдаться. Когда цель сдается, она уменьшается до 0 единиц здоровья, становится едва живой и зачаровывается, как если бы монах произнес <a href=\"/spell/charmMonster\" class=\"link\">Приворот (Чудовище)</a> с уровнем заклинателя, равным уровню монаха. Цель не получает испытание против этого эффекта. Это заклинание действует до тех пор, пока не истечет его время, пока монах не отменит его или не использует его на другом существе, или пока цель снова не уменьшится до 0 или меньше очков жизни, в зависимости от того, что произойдет раньше. Монах может иметь только одно существо, очарованное Прикосновением Капитуляции за раз. Это является эффектом очарования (принуждение), действующим на разум.</p>\n<p class=\"indent\">Эта способность заменяет Беспрепятственный Шаг.</p>\n<p class=\"indent\"><b>Прикосновение Мира (Св):</b> На 15-м уровне монах лотоса может настроить вибрации в теле другого существа, чтобы завоевать разум существа. Монах может использовать прикосновение мира один раз в день и должен объявить о своем намерении, прежде чем приступить к атаке. При успешном попадании атака не наносит урона, но цель очаровывается, как если бы монах произнес <a href=\"/spell/charmMonster\" class=\"link\">Приворот (Чудовище)</a> с уровнем заклинателя, равным уровню монаха. Цель не получает испытание против этого эффекта. Существо зачаровано в течение 1 дня за уровень. Если монах или его союзники атакуют очарованное существо, или если монах просит или приказывает очарованному существу предпринять враждебные действия, эффект заканчивается. Это является эффектом очарования (принуждение), действующим на разум.</p>\n<p class=\"indent\">Эта способность заменяет Дрожащую Ладонь.</p>\n<p class=\"indent\"><b>Изученный Мастер (Экс):</b> На 17-м уровне монах лотоса получает все навыки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> и <a href=\"/skill/linguistics\" class=\"link\">Языкознание</a> как навыки класса. Монах использует <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> вместо <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> как ключевую способность для этих навыков.</p>\n<p class=\"indent\">Эта способность заменяет Язык Луны И Солнца.</p>"
 }

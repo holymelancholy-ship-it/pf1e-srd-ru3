@@ -1,60 +1,75 @@
 {
-    "body": "<p>The devoted servants of nature corrupted, ruined, and destroyed, blight druids are the caretakers of lands ravaged by natural disaster. While some are devoted to reforming and reclaiming lands despoiled by the ravages of civilization, others seek out the more rapacious violence inherent in nature and feed the creeping rot and decay that brings an end to all things.</p>", 
-    "name": "Blight Druid", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Blight Druid", 
-    "type": "class_archetype", 
-    "subtype": "druid", 
-    "sections": [
-        {
-            "body": "<p id=\"nature-bond\">A blight druid may not bond with an animal companion, but may either call a familiar as a wizard of her druid level or select from the Darkness, Death, and Destruction domains in addition to those normally available. </p>", 
-            "name": "Nature Bond", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Blight Druid/Nature Bond", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"vermin-empathy\">A blight druid can improve the attitude of vermin as a normal druid can with animals. Vermin have a starting attitude of unfriendly. The blight druid can also improve the attitude of animals and mindless undead creatures that were formerly animals, but she takes a &ndash;4 penalty on the check unless the animal or undead has a disease special attack. This ability replaces wild empathy.</p>", 
-            "name": "Vermin Empathy", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Blight Druid/Vermin Empathy", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"miasma\">Starting at 5th level, if a blight druid is adjacent to a creature at the beginning of its turn, the creature must succeed at a Fortitude save with a DC of 10 + 1/2 the druid's level + the druid's Wisdom modifier or become sickened for 1 round. A creature of the animal, fey, or plant type that fails its save is nauseated for 1 round and sickened for 1 minute thereafter. If the creature makes its save, it is immune to this effect for 24 hours, as are creatures immune to disease. This ability replaces trackless step and resist nature's lure.</p>", 
-            "name": "Miasma", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Blight Druid/Miasma", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"blightblooded\">At 9th level, a blight druid gains immunity to all diseases, including natural and supernatural diseases. She also becomes immune to effects that would cause her to become sickened or nauseated. This ability replaces venom immunity.</p>", 
-            "name": "Blightblooded", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Blight Druid/Blightblooded", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"plaguebearer\">Starting at 13th level, any creature that strikes a blight druid with a touch attack, unarmed strike, or natural weapon must succeed at a Fortitude save with a DC of 10 + 1/2 the druid's level + the druid's Wisdom modifier or contract a disease, as the <i>contagion</i> spell. If the creature makes its save, it is immune to this effect for 24 hours. This ability replaces a thousand faces.</p>", 
-            "name": "Plaguebearer", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Blight Druid/Plaguebearer", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Преданные слуги природы, испорченной, разрушенной и сломленной, друиды увядания являются хранителями земель, опустошенных стихийными бедствиями. В то время как некоторые посвящены восстановлению и возвращению земель, разоренных опустошением цивилизации, другие ищут и питают ползучую гниль и разложение, чтобы положить конец нарушителям и обидчикам природы.</p>",
+  "name": "Друид увядания",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Blight Druid",
+  "type": "class_archetype",
+  "subtype": "druid",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Связь С Природой (Экс):</b> Друид увядания может не связываться с <a href=\"/bestiary/animalCompanion\" class=\"link\">Верным Зверем</a>, но может либо вызвать <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a> как <a href=\"/class/wizard\" class=\"link\">волшебник</a> равного уровня, либо выбрать из сфер <a href=\"/god/domain/darkness\" class=\"link\">Тьмы</a>, <a href=\"/god/domain/death\" class=\"link\">Смерти</a> и <a href=\"/god/domain/destruction\" class=\"link\">Разрушения</a> в дополнение к тем, которые обычно доступны.</p>",
+      "name": "Связь С Природой (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Blight Druid/Nature Bond",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Nature Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Эмпатия Паразитов (Св):</b> Друид увядания может улучшить отношение паразитов, как нормальный друид с животными. Паразиты имеют недружественное стартовое отношение. Друид увядания может также улучшить отношение животных и неразумной нежити, которая раньше была животным, но он получает штраф -4 на проверки, если только у животного или нежити нет особой атаки с болезнью.</p>\n<p class=\"indent\">Эта способность заменяет Понимание Животных.</p>",
+      "name": "Эмпатия Паразитов (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Blight Druid/Vermin Empathy",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Vermin Empathy"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Миазмы (Экс):</b> Начиная с 5-го уровня, если друид увядания соседствует с существом в начале своего хода, существо должно преуспеть в проверке Стойкости со СЛ 10 + 1/2 уровня друида + модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> друида или быть дезориентированным на 1 раунд. Существо животного, фейского или растительного типа, которому не удается пройти проверку, - подвержены тошноте на 1 раунд и дезориентированы на 1 минуту после этого. Если существо удачно проходит проверку, оно невосприимчиво к этому эффекту в течение 24 часов, как и существа, неуязвимые к болезням.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы и Неподвластный Природе.</p>",
+      "name": "Миазмы (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Blight Druid/Miasma",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Miasma"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Увядание Крови (Экс):</b> На 9-м уровне друид увядания получает иммунитет ко всем болезням, включая естественные и сверхъестественные. Он также становится невосприимчивым к эффектам дезориентации и тошноты.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость К Ядам.</p>",
+      "name": "Увядание Крови (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Blight Druid/Blightblooded",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Blightblooded"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Чумоносец (Св):</b> Начиная с 13-го уровня, любое существо, которое поражает друид увядания с помощью касательной атаки, безоружной атаки или естественного оружия, должно преуспеть в проверке Стойкости со СЛ 10 + 1/2 уровня друида + модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> друида или получить болезнь, как заклинание <a href=\"/spell/contagion\" class=\"link\">болезнь</a>. Если существо проходит испытание, оно неуязвимо для этого эффекта в течение 24 часов.</p>\n<p class=\"indent\">Эта способность заменяет Тысяча Лиц.</p>",
+      "name": "Чумоносец (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Blight Druid/Plaguebearer",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Plaguebearer"
+    }
+  ],
+  "engName": "Blight Druid",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Связь С Природой (Экс):</b> Друид увядания может не связываться с <a href=\"/bestiary/animalCompanion\" class=\"link\">Верным Зверем</a>, но может либо вызвать <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a> как <a href=\"/class/wizard\" class=\"link\">волшебник</a> равного уровня, либо выбрать из сфер <a href=\"/god/domain/darkness\" class=\"link\">Тьмы</a>, <a href=\"/god/domain/death\" class=\"link\">Смерти</a> и <a href=\"/god/domain/destruction\" class=\"link\">Разрушения</a> в дополнение к тем, которые обычно доступны.</p>\n<p class=\"indent\"><b>Эмпатия Паразитов (Св):</b> Друид увядания может улучшить отношение паразитов, как нормальный друид с животными. Паразиты имеют недружественное стартовое отношение. Друид увядания может также улучшить отношение животных и неразумной нежити, которая раньше была животным, но он получает штраф -4 на проверки, если только у животного или нежити нет особой атаки с болезнью.</p>\n<p class=\"indent\">Эта способность заменяет Понимание Животных.</p>\n<p class=\"indent\"><b>Миазмы (Экс):</b> Начиная с 5-го уровня, если друид увядания соседствует с существом в начале своего хода, существо должно преуспеть в проверке Стойкости со СЛ 10 + 1/2 уровня друида + модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> друида или быть дезориентированным на 1 раунд. Существо животного, фейского или растительного типа, которому не удается пройти проверку, - подвержены тошноте на 1 раунд и дезориентированы на 1 минуту после этого. Если существо удачно проходит проверку, оно невосприимчиво к этому эффекту в течение 24 часов, как и существа, неуязвимые к болезням.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы и Неподвластный Природе.</p>\n<p class=\"indent\"><b>Увядание Крови (Экс):</b> На 9-м уровне друид увядания получает иммунитет ко всем болезням, включая естественные и сверхъестественные. Он также становится невосприимчивым к эффектам дезориентации и тошноты.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость К Ядам.</p>\n<p class=\"indent\"><b>Чумоносец (Св):</b> Начиная с 13-го уровня, любое существо, которое поражает друид увядания с помощью касательной атаки, безоружной атаки или естественного оружия, должно преуспеть в проверке Стойкости со СЛ 10 + 1/2 уровня друида + модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> друида или получить болезнь, как заклинание <a href=\"/spell/contagion\" class=\"link\">болезнь</a>. Если существо проходит испытание, оно неуязвимо для этого эффекта в течение 24 часов.</p>\n<p class=\"indent\">Эта способность заменяет Тысяча Лиц.</p>"
 }

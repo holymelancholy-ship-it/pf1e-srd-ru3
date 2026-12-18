@@ -1,50 +1,63 @@
 {
-    "body": "<p>While all oracles possess some ability at divination, the seer is a true prophet, able to see things as they really are, or will be.</p>", 
-    "name": "Seer", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Oracle/Oracle Archetypes/Seer", 
-    "type": "class_archetype", 
-    "subtype": "oracle", 
-    "sections": [
+  "body": "<p>В то время как все оракулы обладают некоторой способностью прорицать, провидец - настоящий пророк, способный видеть вещи такими, какие они есть на самом деле, или должны быть.</p>",
+  "name": "Провидец",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Oracle/Oracle Archetypes/Seer",
+  "type": "class_archetype",
+  "subtype": "oracle",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Тайны:</b> Следующие Тайны уточняют концепцию архетипа Провидец: Знания, Природы, Времени.</p>",
+      "source": "Ultimate Magic",
+      "type": "section",
+      "name": "Тайны",
+      "engName": "Recommended Mysteries"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Бонусные Заклинания:</b> <a href=\"/spell/detectThoughts\" class=\"link\">чтение мыслей</a> (4), <a href=\"/spell/clairaudienceClairvoyance\" class=\"link\">ясновидение/яснослышание</a> (6), <a href=\"/spell/scrying\" class=\"link\">тайновидение</a> (8), <a href=\"/spell/trueSeeing\" class=\"link\">истинное зрение</a> (10), <a href=\"/spell/legendLore\" class=\"link\">знание легенд</a> (12), <a href=\"/spell/scryingGreater\" class=\"link\">высшее тайновидение</a> (14), <a href=\"/spell/vision\" class=\"link\">видение</a> (16), <a href=\"/spell/foresight\" class=\"link\">видение будущего</a> (18).</p>\n<p class=\"indent\">Эти Бонусные Заклинания заменяют Бонусные Заклинания тайн оракула на указанных уровнях.</p>",
+      "source": "Ultimate Magic",
+      "type": "section",
+      "name": "Бонусные Заклинания",
+      "engName": "Bonus Spells"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Откровения:</b> Провидец должен взять следующие откровения на перечисленных уровнях.</p>\n<p class=\"indent\"><dfn>Природная Ворожба (Экс):</dfn> Вы можете изучить потроха только что убитого животного или гуманоида, чтобы получить внутренний бонус, равный вашему модификатору <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> на одно испытание. Или изучив полет птиц, вы можете прибавить бонус Мастерства +10 к одной любой проверке навыка. Наконец, рисуя отметки на грязи или камне или наблюдая за поведением песка, когда вы развеиваете его по ветру, и получаете внутренний бонус +4 к одной проверке инициативы. Эти бонусы должны быть использованы в течение следующих 24 часов и вы должны объявить, что используете их, перед совершением броска или проверки. Совершение природной ворожбы занимает 10 минут. Вы можете использовать природную ворожбу (в любом сочетании) раз в день плюс один дополнительный раз в день за каждые четыре уровня оракула. Вы должны принять это откровение на 1-м уровне.</p>\n<p class=\"indent\"><dfn>Дар Пророчества (Св):</dfn> Однажды в день вы можете войти в транс, чтобы получить представление о будущем. Этот транс длится 1 минуту, которая должна быть непрерывной и в течение которой вы не можете предпринимать никаких других действий. На 3-м уровне вы получаете преимущества заклинания <a href=\"/spell/augury\" class=\"link\">предвидение</a> с эффективностью 90%. На 5-м уровне вы получаете преимущества заклинания <a href=\"/spell/divination\" class=\"link\">прорицание</a> с эффективностью 90%. На 9-м уровне знание, которое вы получаете, эквивалентно заклинанию <a href=\"/spell/commune\" class=\"link\">божественное откровение</a>. Ни один из этих эффектов заклинаний не требует материальных компонентов. Вы должны принять это откровения на 3-м уровне.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p id=\"recommended-mysteries\">lore, nature, time.</p>", 
-            "source": "Ultimate Magic", 
-            "type": "section", 
-            "name": "Recommended Mysteries"
-        }, 
+          "body": "<p id=\"natural-divination\">As the nature mystery revelation. You must take this revelation at 1st level.</p>",
+          "name": "Natural Divination",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Oracle/Oracle Archetypes/Seer/Revelations/Natural Divination",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Ultimate Magic",
+          "type": "ability"
+        },
         {
-            "body": "<p id=\"bonus-spells\"><i>detect thoughts</i> (4th), <i>clairaudience/clairvoyance</i> (6th), <i>scrying</i> (8th), <i>true seeing</i> (10th), <i>legend lore</i> (12th), <i>greater scrying</i> (14th), <i>vision</i> (16th), <i>foresight</i> (18th). These bonus spells replace the oracle's mystery bonus spells at these levels.</p>", 
-            "source": "Ultimate Magic", 
-            "type": "section", 
-            "name": "Bonus Spells"
-        }, 
-        {
-            "body": "<p id=\"revelations\">A seer must take the following revelations at the listed levels.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p id=\"natural-divination\">As the nature mystery revelation. You must take this revelation at 1st level.</p>", 
-                    "name": "Natural Divination", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Oracle/Oracle Archetypes/Seer/Revelations/Natural Divination", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Ultimate Magic", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"gift-of-prophecy\">Once per day, you can enter a trance to gain a glimpse of the future. This trance lasts for 1 minute, which must be uninterrupted and during which you can take no other actions. At 3rd level, you gain the benefits of an <i>augury</i> spell with 90% effectiveness. At 5th level, you gain the benefits of a <i>divination</i> spell with 90% effectiveness. At 9th level, the knowledge you gain is equivalent to a <i>commune</i> spell. None of these spell effects require material components. You must take this revelation at 3rd level.</p>", 
-                    "name": "Gift of Prophecy", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Oracle/Oracle Archetypes/Seer/Revelations/Gift of Prophecy", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Ultimate Magic", 
-                    "type": "ability"
-                }
-            ], 
-            "name": "Revelations", 
-            "source": "Ultimate Magic"
+          "body": "<p id=\"gift-of-prophecy\">Once per day, you can enter a trance to gain a glimpse of the future. This trance lasts for 1 minute, which must be uninterrupted and during which you can take no other actions. At 3rd level, you gain the benefits of an <i>augury</i> spell with 90% effectiveness. At 5th level, you gain the benefits of a <i>divination</i> spell with 90% effectiveness. At 9th level, the knowledge you gain is equivalent to a <i>commune</i> spell. None of these spell effects require material components. You must take this revelation at 3rd level.</p>",
+          "name": "Gift of Prophecy",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Oracle/Oracle Archetypes/Seer/Revelations/Gift of Prophecy",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Ultimate Magic",
+          "type": "ability"
         }
-    ]
+      ],
+      "name": "Откровения",
+      "source": "Ultimate Magic",
+      "engName": "Revelations"
+    }
+  ],
+  "engName": "Seer",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Тайны:</b> Следующие Тайны уточняют концепцию архетипа Провидец: Знания, Природы, Времени.</p>\n<p class=\"indent\"><b>Бонусные Заклинания:</b> <a href=\"/spell/detectThoughts\" class=\"link\">чтение мыслей</a> (4), <a href=\"/spell/clairaudienceClairvoyance\" class=\"link\">ясновидение/яснослышание</a> (6), <a href=\"/spell/scrying\" class=\"link\">тайновидение</a> (8), <a href=\"/spell/trueSeeing\" class=\"link\">истинное зрение</a> (10), <a href=\"/spell/legendLore\" class=\"link\">знание легенд</a> (12), <a href=\"/spell/scryingGreater\" class=\"link\">высшее тайновидение</a> (14), <a href=\"/spell/vision\" class=\"link\">видение</a> (16), <a href=\"/spell/foresight\" class=\"link\">видение будущего</a> (18).</p>\n<p class=\"indent\">Эти Бонусные Заклинания заменяют Бонусные Заклинания тайн оракула на указанных уровнях.</p>\n<p class=\"indent\"><b>Откровения:</b> Провидец должен взять следующие откровения на перечисленных уровнях.</p>\n<p class=\"indent\"><dfn>Природная Ворожба (Экс):</dfn> Вы можете изучить потроха только что убитого животного или гуманоида, чтобы получить внутренний бонус, равный вашему модификатору <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> на одно испытание. Или изучив полет птиц, вы можете прибавить бонус Мастерства +10 к одной любой проверке навыка. Наконец, рисуя отметки на грязи или камне или наблюдая за поведением песка, когда вы развеиваете его по ветру, и получаете внутренний бонус +4 к одной проверке инициативы. Эти бонусы должны быть использованы в течение следующих 24 часов и вы должны объявить, что используете их, перед совершением броска или проверки. Совершение природной ворожбы занимает 10 минут. Вы можете использовать природную ворожбу (в любом сочетании) раз в день плюс один дополнительный раз в день за каждые четыре уровня оракула. Вы должны принять это откровение на 1-м уровне.</p>\n<p class=\"indent\"><dfn>Дар Пророчества (Св):</dfn> Однажды в день вы можете войти в транс, чтобы получить представление о будущем. Этот транс длится 1 минуту, которая должна быть непрерывной и в течение которой вы не можете предпринимать никаких других действий. На 3-м уровне вы получаете преимущества заклинания <a href=\"/spell/augury\" class=\"link\">предвидение</a> с эффективностью 90%. На 5-м уровне вы получаете преимущества заклинания <a href=\"/spell/divination\" class=\"link\">прорицание</a> с эффективностью 90%. На 9-м уровне знание, которое вы получаете, эквивалентно заклинанию <a href=\"/spell/commune\" class=\"link\">божественное откровение</a>. Ни один из этих эффектов заклинаний не требует материальных компонентов. Вы должны принять это откровения на 3-м уровне.</p>"
 }

@@ -1,0 +1,217 @@
+---
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+
+export async function getStaticPaths() {
+  const safeFs = (absPath: string) =>
+    process.platform === 'win32' && !absPath.startsWith('\\\\?\\')
+      ? `\\\\?\\${absPath}`
+      : absPath;
+
+  const contentRoot = path.resolve(process.cwd(), 'src', 'content');
+  const paths: {
+    params: { lang: string; book: string; slug: string };
+    props: { filePath: string };
+  }[] = [];
+
+  for (const lang of ['RU', 'ENG']) {
+    const langRoot = path.join(contentRoot, lang);
+    const bookDirs = await fs
+      .readdir(safeFs(langRoot), { withFileTypes: true })
+      .catch(() => []);
+
+    for (const b of bookDirs) {
+      if (!b.isDirectory()) continue;
+      const archRoot = path.join(langRoot, b.name, 'class_archetype');
+
+      const walk = async (dir: string) => {
+        const entries = await fs
+          .readdir(safeFs(dir), { withFileTypes: true })
+          .catch(() => []);
+        for (const entry of entries) {
+          const full = path.join(dir, entry.name);
+          if (entry.isDirectory()) {
+            await walk(full);
+          } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.json')) {
+            const slug = path
+              .relative(archRoot, full)
+              .replace(/\\/g, '/')
+              .replace(/\.json$/i, '');
+            paths.push({
+              params: { lang, book: b.name, slug },
+              props: { filePath: full },
+            });
+          }
+        }
+      };
+
+      await walk(archRoot);
+    }
+  }
+
+  return paths;
+}
+
+const { lang = 'RU', book = '', slug = '' } = Astro.params;
+const { filePath } = Astro.props as { filePath: string };
+const isRu = lang.toUpperCase() === 'RU';
+
+const safeFs = (absPath: string) =>
+  process.platform === 'win32' && !absPath.startsWith('\\\\?\\')
+    ? `\\\\?\\${absPath}`
+    : absPath;
+
+const raw = await fs.readFile(safeFs(filePath), 'utf-8');
+const doc: Record<string, any> = JSON.parse(raw);
+
+const bookMeta = getBookMeta(book);
+const bookTitle = isRu ? bookMeta.ruTitle : bookMeta.engTitle;
+
+const title = String(doc.name || slug.split('/').pop() || 'Архетип');
+const engName = String(doc.engName || doc.eng_name || '');
+const source = String(doc.source || bookMeta.engTitle || '');
+const folderClass = slug.includes('/') ? slug.split('/')[0] : '';
+const parentClass = String(
+  doc.class || doc.parent_class || doc.subtype || folderClass || ''
+).trim();
+const translator = String(doc.translator || doc.translator_ru || '').trim();
+
+const bodyHtml =
+  typeof doc.body === 'string' && doc.body.trim()
+    ? doc.body.trim()
+    : typeof doc.description === 'string' && doc.description.trim()
+      ? doc.description.trim()
+      : '';
+
+function renderSectionsHtml(nodes: unknown): string {
+  if (!Array.isArray(nodes)) return '';
+  return nodes
+    .map((node) => {
+      if (!node || typeof node !== 'object') return '';
+      const sec = node as Record<string, any>;
+      const heading = sec.name ? `<h3>${String(sec.name)}</h3>` : '';
+      const content = typeof sec.body === 'string' ? sec.body : '';
+      const nested = sec.sections ? renderSectionsHtml(sec.sections) : '';
+      return `<section class="arch-section">${heading}${content}${nested}</section>`;
+    })
+    .join('\n');
+}
+
+const sectionsHtml = renderSectionsHtml(doc.sections);
+const otherLang = isRu ? 'ENG' : 'RU';
+const otherLangHref = `/${otherLang}/${book}/class_archetype/${slug}`;
+---
+
+<Layout title={`${title} — Архетипы классов (${bookTitle})`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}`}>{bookTitle}</AppLink> /
+    <AppLink href={`/${lang}/${book}/class_archetype`}>Архетипы классов</AppLink> /
+    <span>{title}</span>
+  </div>
+
+  <article class="card arch-card">
+    <header class="arch-banner">
+      <div>
+        <h1 class="arch-title">{title}</h1>
+        {isRu && engName && engName !== title && (
+          <div class="arch-eng">{engName}</div>
+        )}
+      </div>
+      {parentClass && (
+        <span class="arch-class-badge">{parentClass.replace(/_/g, ' ')}</span>
+      )}
+    </header>
+
+    <div class="arch-meta">
+      {source && <span><strong>Источник:</strong> {source}</span>}
+      <AppLink href={otherLangHref} class="arch-lang-switch">
+        Версия {otherLang} →
+      </AppLink>
+    </div>
+
+    {bodyHtml && <div class="arch-body" set:html={bodyHtml} />}
+    {sectionsHtml && <div class="arch-sections" set:html={sectionsHtml} />}
+
+    {translator && (
+      <footer class="arch-footer">
+        {isRu ? 'Перевод' : 'Translator'}: <strong>{translator}</strong>
+      </footer>
+    )}
+  </article>
+
+  <style>
+    .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
+    .breadcrumbs a { color: var(--accent); text-decoration: none; }
+    .arch-card { padding: 1.35rem 1.5rem; }
+    .arch-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 0.6rem;
+    }
+    .arch-title {
+      margin: 0;
+      font-size: 1.55rem;
+      line-height: 1.25;
+      color: var(--accent);
+    }
+    .arch-eng {
+      margin-top: 0.15rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .arch-class-badge {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: capitalize;
+      color: #fff;
+      background: var(--accent);
+      padding: 0.25rem 0.65rem;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .arch-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 1.15rem;
+      margin: 0.65rem 0 1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .arch-meta :global(.arch-lang-switch) {
+      margin-left: auto;
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .arch-meta :global(.arch-lang-switch:hover) { text-decoration: underline; }
+    .arch-body,
+    .arch-sections {
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+      line-height: 1.65;
+    }
+    .arch-sections :global(h3) {
+      margin: 1.1rem 0 0.35rem;
+      font-size: 1.08rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.2rem;
+    }
+    .arch-footer {
+      margin-top: 1.2rem;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+  </style>
+</Layout>

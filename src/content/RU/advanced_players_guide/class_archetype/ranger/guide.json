@@ -1,60 +1,75 @@
 {
-    "body": "<p>Many rangers are loners, but some choose to use their familiarity with the land to guide others safely through the wilderness. The guide forgoes a favored enemy to focus on the task or foe at hand, and can pass his knowledge and luck on to his charges. A guide has the following class features.</p>", 
-    "name": "Guide", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Guide", 
-    "type": "class_archetype", 
-    "subtype": "ranger", 
-    "sections": [
-        {
-            "body": "<p id=\"ranger's-focus\">At 1st level, once per day, the guide can focus on a single enemy within line of sight as a swift action. That creature remains the ranger's focus until it is reduced to 0 or fewer hit points or surrenders, or until the ranger designates a new focus, whichever occurs first. The ranger gains a +2 bonus on attack and damage rolls against the target of his focus. At 5th level, and every five levels thereafter, this bonus increases by +2.</p><p>At 4th level, and every 3 levels thereafter, the ranger can use this ability one additional time per day. This ability replaces favored enemy.</p>", 
-            "name": "Ranger's Focus", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Guide/Rangers Focus", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"terrain-bond\">At 4th level, the guide forms a bond with the land itself, enabling him to direct others in such terrain. When in his favored terrain, the ranger grants all allies within line of sight and that can hear him a +2 bonus on initiative checks and Perception, Stealth, and Survival skill checks. Also, as long as they travel with him, the ranger's allies leave no trail and can't be tracked. The ranger can choose for the group to leave a trail, or even specific members of the group to leave a trail if he so desires. This ability replaces hunter's bond.</p>", 
-            "name": "Terrain Bond", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Guide/Terrain Bond", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"ranger's-luck\">Upon reaching 9th level, once per day the guide can either reroll one of his attack rolls or force an enemy who just hit him with an attack to reroll the attack roll. The ranger must take the result of the second roll even if it is worse. A ranger can use this ability once per day at 9th level, plus one additional time per day at 14th and 19th levels. This ability replaces evasion.</p>", 
-            "name": "Ranger's Luck", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Guide/Rangers Luck", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"inspired-moment\">At 11th level, the guide can have an inspired moment once per day as a free action. The ranger gains the following benefits until the end of his next turn. His speed increases by 10 feet. He can take an extra move or swift action on his turn. He gains a +4 bonus to AC and on attack rolls, skill checks, or ability checks. Finally, he automatically confirms any critical threat he scores. He can use this ability one additional time per day at 19th level. This ability replaces quarry and improved quarry.</p>", 
-            "name": "Inspired Moment", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Guide/Inspired Moment", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"improved-ranger's-luck\">Upon reaching 16th level, the ranger's luck increases. He gains a +4 bonus on his rerolls made with the ranger's luck ability, or if he forces an enemy to reroll an attack, that enemy takes a &ndash;4 penalty on the roll. This bonus or penalty is also applied on any roll to confirm critical hits. This ability replaces improved evasion.</p>", 
-            "name": "Improved Ranger's Luck", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Guide/Improved Rangers Luck", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Многие следопыты одиночки, но некоторые предпочитают использовать свое знакомство с землей, чтобы безопасно направлять других через пустыню. Проводник воздерживается от заклятого врага, чтобы сосредоточиться на задании или на противнике, и может передать свои знания и удачу своим подопечным.</p>",
+  "name": "Проводник",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Guide",
+  "type": "class_archetype",
+  "subtype": "ranger",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Сфокусироваться (Экс):</b> На 1-м уровне, один раз в день, проводник может сосредоточиться на одном враге в пределах прямой видимости в качестве быстрого действия. Это существо остается в фокусе следопыта до тех пор, пока оно не уменьшится до 0 или меньше очков жизни или не сдастся, или пока следопыт не назначит новый фокус, в зависимости от того, что произойдет раньше.</p>\n<p class=\"indent\">Следопыт получает бонус +2 к атаке и бросок урона против цели своего фокуса. На 5-м уровне и каждые пять последующих уровней этот бонус увеличивается на +2.</p>\n<p class=\"indent\">На 4-м уровне и через каждые 3 уровня следопыт может использовать эту способность еще один раз в день.</p>\n<p class=\"indent\">Эта способность заменяет Заклятый Враг.</p>",
+      "name": "Сфокусироваться (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Guide/Rangers Focus",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Ranger's Focus"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Связь С Землей (Экс):</b> На 4-м уровне проводник формирует связь с самой землей, позволяя ему направлять других в такой местности. Находясь в своей Излюбленной Местности, следопыт дает всем союзникам в пределах прямой видимости, которые могут слышать его +2 бонус на проверки инициативы и проверки навыков <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> и <a href=\"/skill/survival\" class=\"link\">Выживание</a>. Кроме того, пока они путешествуют с ним, союзники следопыта не оставляют следов и не могут быть выслежены.</p>\n<p class=\"indent\">Следопыт может решить оставлять следы, или даже выбрать конкретных членов группы, которые будут оставлять следы, если он пожелает.</p>\n<p class=\"indent\">Эта способность заменяет Совместная Охота.</p>",
+      "name": "Связь С Землей (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Guide/Terrain Bond",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Terrain Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Удача Следопыта (Экс):</b> При достижении 9-го уровня один раз в день проводник может либо перебросить один из своих бросков атаки, либо заставить врага, который ударил его атакой, перебросить бросок атаки. Следопыт должен взять результат второго броска, даже если он хуже. Следопыт может использовать эту способность один раз в день на 9-м уровне, плюс один дополнительный раз в день на 14-м и 19-м уровнях.</p>\n<p class=\"indent\">Эта способность заменяет Уклонение.</p>",
+      "name": "Удача Следопыта (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Guide/Rangers Luck",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Ranger's Luck"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Вдохновленный Момент (Экс):</b> На 11-м уровне у проводника может быть вдохновленный момент один раз в день в качестве свободного действия. Следопыт получает следующие преимущества до конца своего следующего хода.</p>\n<p class=\"indent\">Его скорость увеличивается на 10 футов. Он может сделать дополнительный ход или быстрое действие в свой ход. Он получает бонус +4 к КБ и при бросках атаки, проверках умений или проверках способностей. Наконец, он автоматически подтверждает любую свою критическую атаку. Он может использовать эту способность еще один раз в день на 19-м уровне.</p>\n<p class=\"indent\">Эта способность заменяет Добыча и Добыча+.</p>",
+      "name": "Вдохновленный Момент (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Guide/Inspired Moment",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Inspired Moment"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Улучшенная Удача Следопыта (Экс):</b> При достижении 16-го уровня Удача Следопыта усиливается. Он получает бонус +4 к своим переброскам, сделанным с помощью способности Удача Следопыта, или, если он заставляет врага провести повторно атаку, этот враг получает штраф -4 к броску.</p>\n<p class=\"indent\">Этот бонус или штраф также применяется к любому броску, чтобы подтвердить критические попадания.</p>\n<p class=\"indent\">Эта способность заменяет Уклонение+.</p>",
+      "name": "Улучшенная Удача Следопыта (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Guide/Improved Rangers Luck",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Improved Ranger's Luck"
+    }
+  ],
+  "engName": "Guide",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Сфокусироваться (Экс):</b> На 1-м уровне, один раз в день, проводник может сосредоточиться на одном враге в пределах прямой видимости в качестве быстрого действия. Это существо остается в фокусе следопыта до тех пор, пока оно не уменьшится до 0 или меньше очков жизни или не сдастся, или пока следопыт не назначит новый фокус, в зависимости от того, что произойдет раньше.</p>\n<p class=\"indent\">Следопыт получает бонус +2 к атаке и бросок урона против цели своего фокуса. На 5-м уровне и каждые пять последующих уровней этот бонус увеличивается на +2.</p>\n<p class=\"indent\">На 4-м уровне и через каждые 3 уровня следопыт может использовать эту способность еще один раз в день.</p>\n<p class=\"indent\">Эта способность заменяет Заклятый Враг.</p>\n<p class=\"indent\"><b>Связь С Землей (Экс):</b> На 4-м уровне проводник формирует связь с самой землей, позволяя ему направлять других в такой местности. Находясь в своей Излюбленной Местности, следопыт дает всем союзникам в пределах прямой видимости, которые могут слышать его +2 бонус на проверки инициативы и проверки навыков <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> и <a href=\"/skill/survival\" class=\"link\">Выживание</a>. Кроме того, пока они путешествуют с ним, союзники следопыта не оставляют следов и не могут быть выслежены.</p>\n<p class=\"indent\">Следопыт может решить оставлять следы, или даже выбрать конкретных членов группы, которые будут оставлять следы, если он пожелает.</p>\n<p class=\"indent\">Эта способность заменяет Совместная Охота.</p>\n<p class=\"indent\"><b>Удача Следопыта (Экс):</b> При достижении 9-го уровня один раз в день проводник может либо перебросить один из своих бросков атаки, либо заставить врага, который ударил его атакой, перебросить бросок атаки. Следопыт должен взять результат второго броска, даже если он хуже. Следопыт может использовать эту способность один раз в день на 9-м уровне, плюс один дополнительный раз в день на 14-м и 19-м уровнях.</p>\n<p class=\"indent\">Эта способность заменяет Уклонение.</p>\n<p class=\"indent\"><b>Вдохновленный Момент (Экс):</b> На 11-м уровне у проводника может быть вдохновленный момент один раз в день в качестве свободного действия. Следопыт получает следующие преимущества до конца своего следующего хода.</p>\n<p class=\"indent\">Его скорость увеличивается на 10 футов. Он может сделать дополнительный ход или быстрое действие в свой ход. Он получает бонус +4 к КБ и при бросках атаки, проверках умений или проверках способностей. Наконец, он автоматически подтверждает любую свою критическую атаку. Он может использовать эту способность еще один раз в день на 19-м уровне.</p>\n<p class=\"indent\">Эта способность заменяет Добыча и Добыча+.</p>\n<p class=\"indent\"><b>Улучшенная Удача Следопыта (Экс):</b> При достижении 16-го уровня Удача Следопыта усиливается. Он получает бонус +4 к своим переброскам, сделанным с помощью способности Удача Следопыта, или, если он заставляет врага провести повторно атаку, этот враг получает штраф -4 к броску.</p>\n<p class=\"indent\">Этот бонус или штраф также применяется к любому броску, чтобы подтвердить критические попадания.</p>\n<p class=\"indent\">Эта способность заменяет Уклонение+.</p>"
 }

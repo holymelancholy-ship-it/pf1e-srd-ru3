@@ -1,447 +1,457 @@
 {
-    "body": "<p>While all paladins have their own codes of conduct, either taught by an order, handed down from the gods, or inspired by personal conviction, an oathbound paladin devotes herself to a singular cause, which grants her additional powers but also gives further edicts she must follow. An oathbound paladin swears an oath to eradicate a certain kind of evil. This powerful oath gives her access to new spells and adds to or alters typical paladin abilities.</p><p>An oathbound paladin can take multiple oaths, but none of the other oaths can replace or alter the same class feature from the paladin class as another alternate class feature. For example, a paladin cannot take the Oath against Corruption and the Oath against the Wyrm because they both replace the aura of courage class feature.</p><p>Paladins who take up an oath may make a sacred promise to their god or temple to perform some specific and grand action associated with the oath. For example, an oathbound paladin who takes the Oath of Vengeance may be tasked with killing the orc warlord who razed her home city, while a paladin with the Oath against the Wyrm may be asked to secure a nonaggression pact with a family of dragons. When a paladin completes the sacred promise, the oath is fulfilled, and she may abandon the oath if she so chooses; she may then select another oath or become a standard paladin or a different paladin archetype.</p><p>If a paladin violates the code of her oath, she loses the class abilities associated with that oath until she atones. If she violates her paladin's code, she loses her oath abilities as well as her other paladin abilities.</p><p>An oathbound paladin has the following class features.</p>", 
-    "name": "Oathbound Paladin", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin", 
-    "type": "class_archetype", 
-    "subtype": "paladin", 
-    "sections": [
+  "body": "<p>В то время как у всех паладинов есть свои собственные кодексы поведения, которые либо исходят из законов, исходят от богов, либо вдохновляются личным мировоззрением, Верный Клятве Паладин посвящает себя единственной цели, которая наделяет его дополнительными полномочиями, но также дает дополнительные указы, которым паладин должен следовать. Верный Клятве Паладин клянется, уничтожать определенный вид зла. Эта мощная клятва дает ему доступ к новым заклинаниям и добавляет или изменяет типичные способности паладина.</p>",
+  "name": "Верный Клятве Паладин",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin",
+  "type": "class_archetype",
+  "subtype": "paladin",
+  "sections": [
+    {
+      "body": "<p id=\"deity\">Some oaths are especially compatible with the faiths of certain deities; these deities are listed here. Other deities may allow these oaths as well, though only rarely do deities allow oaths conflicting with their teachings.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Deity",
+      "type": "section",
+      "name": "Deity",
+      "source": "Ultimate Magic"
+    },
+    {
+      "body": "<p id=\"code-of-conduct\">The oathbound paladin must abide by the listed tenets of her oath in addition to the specifics of her god's code of conduct. In some cases, a deity's or paladin order's code may conflict with the oath's tenets; in most cases, these conflicts mean the oath is unsuitable for a paladin of that deity or order (such as the Oath against the Wyrm with respect to a good dragon deity or a dragon-riding order of paladins) and cannot be selected by the paladin.</p>",
+      "source": "Ultimate Magic",
+      "type": "section",
+      "name": "Code of Conduct"
+    },
+    {
+      "body": "<p id=\"oath-spells\">A paladin's oath influences what magic she can perform. An oathbound paladin adds one spell to the paladin spell list at each paladin spell level she can cast (including spell levels for which she would only gain spells per day if her Charisma were high enough to grant bonus spells of that level). Her oath determines what spell is added to the spell list. If the paladin has multiple oaths, the spells from each oath are added to her spell list.</p><p>If an oathbound paladin has more than one oath, she may prepare any one of her oath's spells in that slot (similar to a cleric choosing one of her two domain spells to prepare in a domain spell slot).</p>",
+      "source": "Ultimate Magic",
+      "type": "section",
+      "name": "Oath Spells"
+    },
+    {
+      "body": "<p>The following are a selection of oaths for the oathbound paladin archetype. Other oaths may exist, particularly in regard to specific campaign enemies or events (such as elimination of an assassin's guild or the destruction of an evil temple).</p>",
+      "name": "Oaths",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths",
+      "type": "section",
+      "source": "Ultimate Magic",
+      "sections": [
         {
-            "body": "<p id=\"deity\">Some oaths are especially compatible with the faiths of certain deities; these deities are listed here. Other deities may allow these oaths as well, though only rarely do deities allow oaths conflicting with their teachings.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Deity", 
-            "type": "section", 
-            "name": "Deity", 
-            "source": "Ultimate Magic"
-        }, 
+          "body": "<p>More insidious than meddling devils and more destructive than rampaging hordes are the strange alien entities that bubble up from the deep earth and the strange places beyond the sky. When a paladin takes this oath, she becomes a hunter of aberrations, protecting the common people from these bizarre threats. Often the paladin works in secret, not wanting to spread panic about her mission. Within cities they sometimes have underground bases that give access through the sewers and passages to strange vaults where the aberrant creatures live.</p>",
+          "name": "Oath against Corruption",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Corruption",
+          "type": "section",
+          "source": "Ultimate Magic",
+          "sections": [
+            {
+              "body": "<p id=\"aura-of-purity\">At 3rd level, you gain a +4 sacred bonus on saves against spells and effects from creatures of the aberration type. Allies within 10 feet gain a +1 sacred bonus on these saves. This ability functions only while the paladin is conscious, not if she is unconscious or dead. This ability replaces aura of courage. </p>",
+              "name": "Aura of Purity",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Corruption/Aura of Purity",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"cleansing-flame\">At 11th level, you may expend two uses of your smite evil ability to ignite your weapon with a cleansing blue flame for 1 minute. This flame sheds light as a torch. Aberrations within 20 feet of the flame take a &ndash;4 penalty on attack rolls against you and your allies, and your allies within 20 feet of the flame gain a +2 sacred bonus on saving throws against spells and effects from aberrations. This ability replaces aura of justice.</p>",
+              "name": "Cleansing Flame",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Corruption/Cleansing Flame",
+              "ability_types": {
+                "ability_type": "Spell-Like"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"cast-into-the-void\">At 20th level, a paladin becomes a conduit for the power of her god. Her DR increases to 10/evil. Whenever she uses smite evil and successfully strikes an aberration, the creature must make a Will save (DC 10 + 1/2 the paladin's level + the paladin's Charisma modifier) or be banished to oblivion. This ability does not kill the creature, but it is sent to a remote place, such as deep underground or far into space (if it is a creature native to space), and cannot return under its own power for at least 100 years.</p><p>Whenever the paladin channels positive energy or uses lay on hands to heal a creature, she heals the maximum possible amount. This ability replaces holy champion.</p>",
+              "name": "Cast into the Void",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Corruption/Cast into the Void",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"code-of-conduct\">Hunt aberrations and do not allow them to roam freely or harm others. Destroy them if you can, or banish them if you cannot.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Code of Conduct"
+            },
+            {
+              "body": "<p id=\"oath-spells\">1st&mdash;<i>true strike</i>; 2nd&mdash;<i>acute senses</i>; 3rd&mdash;<i>touch of idiocy</i>; 4th&mdash;<i>spell immunity</i>.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Oath Spells"
+            }
+          ]
+        },
         {
-            "body": "<p id=\"code-of-conduct\">The oathbound paladin must abide by the listed tenets of her oath in addition to the specifics of her god's code of conduct. In some cases, a deity's or paladin order's code may conflict with the oath's tenets; in most cases, these conflicts mean the oath is unsuitable for a paladin of that deity or order (such as the Oath against the Wyrm with respect to a good dragon deity or a dragon-riding order of paladins) and cannot be selected by the paladin.</p>", 
-            "source": "Ultimate Magic", 
-            "type": "section", 
-            "name": "Code of Conduct"
-        }, 
+          "body": "<p>A paladin who takes an oath against demons, devils, daemons, and other evil outsiders is constantly on the lookout for malicious fiendish insurgence into the world, and faces it with swift and unwavering defiance. Often she works closely with inquisitors, searching for signs of outsider manipulation and possession.</p>",
+          "name": "Oath against Fiends",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Fiends",
+          "type": "section",
+          "source": "Ultimate Magic",
+          "sections": [
+            {
+              "body": "<p id=\"anchoring-aura\">At 8th level, a paladin's aura hampers extradimensional travel by evil outsiders. The aura extends 20 feet from the paladin. Evil outsiders attempting to use abilities such as <i>dimension door</i>, <i>plane shift</i>, or <i>teleport</i> to leave or enter the aura must succeed at a Will save (DC 10 + 1/2 the paladin's level + the paladin's Charisma modifier); failure means the ability does not function, as if the outsider were affected by <i>dimensional anchor</i>. The aura functions only while the paladin is conscious, not if she is unconscious or dead.</p><p>Alternatively, as an immediate action, the paladin can expend one use of her smite evil ability to target an evil outsider within 30 feet with <i>dimensional anchor</i>. A targeted <i>dimensional anchor</i> persists even if the paladin is unconscious or dead.</p><p>This ability replaces aura of resolve.</p>",
+              "name": "Anchoring Aura",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Fiends/Anchoring Aura",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"holy-vessel\">At 9th level, a paladin whose divine bond is with a weapon can also use her divine bond to augment her armor or shield with enhancement bonuses, or add any of the following armor or shield properties: <i>bashing</i>, <i>fortification</i>, and <i>spell resistance</i>. Adding these properties consumes an amount of bonus equal to the property's cost (see the armor special abilities and shield special abilities tables). She can divide her bonuses from the divine bond ability among her weapon, armor, and shield as she sees fit. This ability has no effect for a paladin whose divine bond is with a mount. This ability replaces the mercy gained at 9th level.</p>",
+              "name": "Holy Vessel",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Fiends/Holy Vessel",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"code-of-conduct\">Never suffer an evil outsider to live if it is in your power to destroy it. Banish fiends you cannot kill. Purge the evil from those possessed by fiends</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Code of Conduct"
+            },
+            {
+              "body": "<p id=\"oath-spells\">1st&mdash;<i>resist energy</i>; 2nd&mdash;<i>detect thoughts</i>; 3rd&mdash;<i>invisibility purge</i>; 4th&mdash;<i>plane shift</i>.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Oath Spells"
+            }
+          ]
+        },
         {
-            "body": "<p id=\"oath-spells\">A paladin's oath influences what magic she can perform. An oathbound paladin adds one spell to the paladin spell list at each paladin spell level she can cast (including spell levels for which she would only gain spells per day if her Charisma were high enough to grant bonus spells of that level). Her oath determines what spell is added to the spell list. If the paladin has multiple oaths, the spells from each oath are added to her spell list.</p><p>If an oathbound paladin has more than one oath, she may prepare any one of her oath's spells in that slot (similar to a cleric choosing one of her two domain spells to prepare in a domain spell slot).</p>", 
-            "source": "Ultimate Magic", 
-            "type": "section", 
-            "name": "Oath Spells"
-        }, 
+          "body": "<p>Some paladins are champions of order, pledging to battle the hordes of goblinoids, orcs, hostile barbarians, and similar savages that nip at the heels of civilization, as well as those who gnaw on society from within, such as thieves' and assassins' guilds. More so than other paladins, those who take this oath expect to fight many creatures at once, and develop special abilities to deal with these numbers.</p>",
+          "name": "Oath against Savagery",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Savagery",
+          "type": "section",
+          "source": "Ultimate Magic",
+          "sections": [
+            {
+              "body": "<p id=\"holy-reach\">At 2nd level, an oathbound paladin can expend one use of her smite evil ability to extend her natural reach by 5 feet for 1 minute. This does not stack with the Lunge feat. This ability replaces divine grace.</p>",
+              "name": "Holy Reach",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Savagery/Holy Reach",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"hordebreaker\">At 11th level, when the paladin hits an evil humanoid with an attack of opportunity, she deals an additional 1d6 points of damage. When using holy reach, the paladin may make a number of additional attacks of opportunity per round equal to her Charisma bonus. This increase stacks with similar increases from other sources such as Combat Reflexes. This ability replaces aura of justice.</p>",
+              "name": "Hordebreaker",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Savagery/Hordebreaker",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"code-of-conduct\">Always heed the call of a community in danger from savages. Be the first in line to defend a settlement and the last to retreat.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Code of Conduct"
+            },
+            {
+              "body": "<p id=\"oath-spells\">1st&mdash;<i>deathwatch</i>; 2nd&mdash;<i>protection from arrows</i>; 3rd&mdash;<i>haste</i>; 4th&mdash;<i>divine power</i>.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Oath Spells"
+            }
+          ]
+        },
         {
-            "body": "<p>The following are a selection of oaths for the oathbound paladin archetype. Other oaths may exist, particularly in regard to specific campaign enemies or events (such as elimination of an assassin's guild or the destruction of an evil temple).</p>", 
-            "name": "Oaths", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths", 
-            "type": "section", 
-            "source": "Ultimate Magic", 
-            "sections": [
-                {
-                    "body": "<p>More insidious than meddling devils and more destructive than rampaging hordes are the strange alien entities that bubble up from the deep earth and the strange places beyond the sky. When a paladin takes this oath, she becomes a hunter of aberrations, protecting the common people from these bizarre threats. Often the paladin works in secret, not wanting to spread panic about her mission. Within cities they sometimes have underground bases that give access through the sewers and passages to strange vaults where the aberrant creatures live.</p>", 
-                    "name": "Oath against Corruption", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Corruption", 
-                    "type": "section", 
-                    "source": "Ultimate Magic", 
-                    "sections": [
-                        {
-                            "body": "<p id=\"aura-of-purity\">At 3rd level, you gain a +4 sacred bonus on saves against spells and effects from creatures of the aberration type. Allies within 10 feet gain a +1 sacred bonus on these saves. This ability functions only while the paladin is conscious, not if she is unconscious or dead. This ability replaces aura of courage. </p>", 
-                            "name": "Aura of Purity", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Corruption/Aura of Purity", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"cleansing-flame\">At 11th level, you may expend two uses of your smite evil ability to ignite your weapon with a cleansing blue flame for 1 minute. This flame sheds light as a torch. Aberrations within 20 feet of the flame take a &ndash;4 penalty on attack rolls against you and your allies, and your allies within 20 feet of the flame gain a +2 sacred bonus on saving throws against spells and effects from aberrations. This ability replaces aura of justice.</p>", 
-                            "name": "Cleansing Flame", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Corruption/Cleansing Flame", 
-                            "ability_types": {
-                                "ability_type": "Spell-Like"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"cast-into-the-void\">At 20th level, a paladin becomes a conduit for the power of her god. Her DR increases to 10/evil. Whenever she uses smite evil and successfully strikes an aberration, the creature must make a Will save (DC 10 + 1/2 the paladin's level + the paladin's Charisma modifier) or be banished to oblivion. This ability does not kill the creature, but it is sent to a remote place, such as deep underground or far into space (if it is a creature native to space), and cannot return under its own power for at least 100 years.</p><p>Whenever the paladin channels positive energy or uses lay on hands to heal a creature, she heals the maximum possible amount. This ability replaces holy champion.</p>", 
-                            "name": "Cast into the Void", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Corruption/Cast into the Void", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"code-of-conduct\">Hunt aberrations and do not allow them to roam freely or harm others. Destroy them if you can, or banish them if you cannot.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Code of Conduct"
-                        }, 
-                        {
-                            "body": "<p id=\"oath-spells\">1st&mdash;<i>true strike</i>; 2nd&mdash;<i>acute senses</i>; 3rd&mdash;<i>touch of idiocy</i>; 4th&mdash;<i>spell immunity</i>.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Oath Spells"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>A paladin who takes an oath against demons, devils, daemons, and other evil outsiders is constantly on the lookout for malicious fiendish insurgence into the world, and faces it with swift and unwavering defiance. Often she works closely with inquisitors, searching for signs of outsider manipulation and possession.</p>", 
-                    "name": "Oath against Fiends", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Fiends", 
-                    "type": "section", 
-                    "source": "Ultimate Magic", 
-                    "sections": [
-                        {
-                            "body": "<p id=\"anchoring-aura\">At 8th level, a paladin's aura hampers extradimensional travel by evil outsiders. The aura extends 20 feet from the paladin. Evil outsiders attempting to use abilities such as <i>dimension door</i>, <i>plane shift</i>, or <i>teleport</i> to leave or enter the aura must succeed at a Will save (DC 10 + 1/2 the paladin's level + the paladin's Charisma modifier); failure means the ability does not function, as if the outsider were affected by <i>dimensional anchor</i>. The aura functions only while the paladin is conscious, not if she is unconscious or dead.</p><p>Alternatively, as an immediate action, the paladin can expend one use of her smite evil ability to target an evil outsider within 30 feet with <i>dimensional anchor</i>. A targeted <i>dimensional anchor</i> persists even if the paladin is unconscious or dead.</p><p>This ability replaces aura of resolve.</p>", 
-                            "name": "Anchoring Aura", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Fiends/Anchoring Aura", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"holy-vessel\">At 9th level, a paladin whose divine bond is with a weapon can also use her divine bond to augment her armor or shield with enhancement bonuses, or add any of the following armor or shield properties: <i>bashing</i>, <i>fortification</i>, and <i>spell resistance</i>. Adding these properties consumes an amount of bonus equal to the property's cost (see the armor special abilities and shield special abilities tables). She can divide her bonuses from the divine bond ability among her weapon, armor, and shield as she sees fit. This ability has no effect for a paladin whose divine bond is with a mount. This ability replaces the mercy gained at 9th level.</p>", 
-                            "name": "Holy Vessel", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Fiends/Holy Vessel", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"code-of-conduct\">Never suffer an evil outsider to live if it is in your power to destroy it. Banish fiends you cannot kill. Purge the evil from those possessed by fiends</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Code of Conduct"
-                        }, 
-                        {
-                            "body": "<p id=\"oath-spells\">1st&mdash;<i>resist energy</i>; 2nd&mdash;<i>detect thoughts</i>; 3rd&mdash;<i>invisibility purge</i>; 4th&mdash;<i>plane shift</i>.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Oath Spells"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>Some paladins are champions of order, pledging to battle the hordes of goblinoids, orcs, hostile barbarians, and similar savages that nip at the heels of civilization, as well as those who gnaw on society from within, such as thieves' and assassins' guilds. More so than other paladins, those who take this oath expect to fight many creatures at once, and develop special abilities to deal with these numbers.</p>", 
-                    "name": "Oath against Savagery", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Savagery", 
-                    "type": "section", 
-                    "source": "Ultimate Magic", 
-                    "sections": [
-                        {
-                            "body": "<p id=\"holy-reach\">At 2nd level, an oathbound paladin can expend one use of her smite evil ability to extend her natural reach by 5 feet for 1 minute. This does not stack with the Lunge feat. This ability replaces divine grace.</p>", 
-                            "name": "Holy Reach", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Savagery/Holy Reach", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"hordebreaker\">At 11th level, when the paladin hits an evil humanoid with an attack of opportunity, she deals an additional 1d6 points of damage. When using holy reach, the paladin may make a number of additional attacks of opportunity per round equal to her Charisma bonus. This increase stacks with similar increases from other sources such as Combat Reflexes. This ability replaces aura of justice.</p>", 
-                            "name": "Hordebreaker", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Savagery/Hordebreaker", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"code-of-conduct\">Always heed the call of a community in danger from savages. Be the first in line to defend a settlement and the last to retreat.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Code of Conduct"
-                        }, 
-                        {
-                            "body": "<p id=\"oath-spells\">1st&mdash;<i>deathwatch</i>; 2nd&mdash;<i>protection from arrows</i>; 3rd&mdash;<i>haste</i>; 4th&mdash;<i>divine power</i>.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Oath Spells"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>A paladin with this oath vows to restore the natural state of death to any animate corpse she encounters, and destroy the undead energy in the process. While a few paladins who take this oath recognize that not all undead are evil, others are quite willing to purge neutral and good undead along with all the evil ones.</p>", 
-                    "name": "Oath against Undeath", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Undeath", 
-                    "type": "section", 
-                    "source": "Ultimate Magic", 
-                    "sections": [
-                        {
-                            "body": "<p id=\"detect-undead\">This ability works like the standard paladin ability to detect evil, except as <i>detect undead</i> instead of <i>detect evil</i>. This ability replaces <i>detect evil</i>.</p>", 
-                            "name": "Detect Undead", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Undeath/Detect Undead", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"ghost-touch-aura\">At 3rd level, the paladin's armor is treated as if it had the <i>ghost touch</i> armor property. This does not affect the cost or effect of any other abilities of the armor. At 9th level, this ability also applies to the paladin's shield. This ability replaces the paladin's 3rd-level and 9th-level mercies.</p>", 
-                            "name": "Ghost Touch Aura", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Undeath/Ghost Touch Aura", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"aura-of-life\">At 8th level, the paladin gains a +4 morale bonus on saves against attacks that grant negative levels and saves to overcome negative levels. Each ally within 10 feet of her gains a +2 morale bonus on these saves.</p><p>This ability functions only while the paladin is conscious, not if she is unconscious or dead. This ability replaces aura of resolve.</p>", 
-                            "name": "Aura of Life", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Undeath/Aura of Life", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"superior-channeler\">At 11th level, a paladin can channel positive energy to harm undead by expending a single usage of her lay on hands ability instead of two. This ability replaces aura of justice.</p>", 
-                            "name": "Superior Channeler", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Undeath/Superior Channeler", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"code-of-conduct\">Destroy all undead. Put to rest the poor souls turned against their will. Prevent the taint of undeath from spreading to the newly dead, blessing or burning the corpses as necessary.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Code of Conduct"
-                        }, 
-                        {
-                            "body": "<p id=\"oath-spells\">1st&mdash;<i>sanctify corpse</i>; 2nd&mdash;<i>darkvision</i>; 3rd&mdash;<i>searing light</i>; 4th&mdash;<i>halt undead</i>.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Oath Spells"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>Few dragons see the smaller races of the world as their equals&mdash;to most, humanoids are either food or an annoyance. Some paladins swear to protect others against the predation of dragonkind. Some include dragon-blooded creatures (such as half-dragons or even sorcerers with the draconic bloodline) in their oath and team up with inquisitors to root out those whose ancestry carries the taint of dragon magic. Many paladins with this oath are thrill-seekers for the cause of good, channeling their divine power in ways that allow them to take on their powerful foes head on.</p>", 
-                    "name": "Oath against the Wyrm", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against the Wyrm", 
-                    "type": "section", 
-                    "source": "Ultimate Magic", 
-                    "sections": [
-                        {
-                            "body": "<p id=\"breath-evasion\">At 4th level, a paladin with this oath gains evasion, but only against the breath weapons of creatures with the dragon type. This ability replaces channel positive energy.</p>", 
-                            "name": "Breath Evasion", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against the Wyrm/Breath Evasion", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"divine-bond\">This works like the paladin's normal divine bond ability, except as follows. If the paladin's bond is with a weapon, she cannot use that ability to add the <i>brilliant energy</i>, <i>disruption</i>, or <i>merciful weapon</i> properties, but she can add the <i>bane</i> weapon property (but only against dragons). If the paladin's bond is with her steed, the steed gains the paladin's aura-based immunities and her aura does not affect allies. This replaces the standard divine bond ability.</p>", 
-                            "name": "Divine Bond", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against the Wyrm/Divine Bond", 
-                            "ability_types": {
-                                "ability_type": "Spell-Like"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"dragon-slaying-strike\">At 20th level, an oathbound paladin becomes a conduit of holy power. Her DR increases to 10/evil. Whenever she uses smite evil and successfully strikes a dragon, the dragon is also subject to a single-target <i>holy word</i>, using her paladin level +10 as the caster level. After the banishment effect and the damage from the attack are resolved, the smite immediately ends. In addition, whenever she channels positive energy or uses lay on hands to heal a creature, she heals the maximum possible amount. This ability replaces holy champion.</p>", 
-                            "name": "Dragon-Slaying Strike", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against the Wyrm/Dragon-Slaying Strike", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"code-of-conduct\">Slay evil dragons, as well as other dangerous dragons whether or not they are evil. Prevent the bloodlines of other creatures from being corrupted with draconic power. Protect the innocent against the predation of dragons.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Code of Conduct"
-                        }, 
-                        {
-                            "body": "<p id=\"oath-spells\">1st&mdash;<i>enlarge person</i>; 2nd&mdash;<i>bear's endurance</i>; 3rd&mdash;<i>fly</i>; 4th&mdash;<i>stoneskin</i>.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Oath Spells"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>Charity is more than just giving money to a temple or a cause&mdash;it is about the necessity of sacrifice to help others. Those who take this oath dedicate their lives to protecting those who can't protect themselves and giving to those who are in need. They are generous to a fault, the most steadfast of friends, and give without anyone needing to ask. Paladins who take the oath of charity often turn over a fifth or more of their acquired wealth gained through adventuring to their temples or community.</p>", 
-                    "name": "Oath of Charity", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Charity", 
-                    "type": "section", 
-                    "source": "Ultimate Magic", 
-                    "sections": [
-                        {
-                            "body": "<p id=\"charitable-hands\">At 2nd level, a paladin with this oath heals 50% less when she uses lay on hands on herself, but 50% more than the normal amount when she uses it to heal others. Using lay on hands to harm undead deals the normal amount of damage. This ability otherwise works like and replaces lay on hands.</p>", 
-                            "name": "Charitable Hands", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Charity/Charitable Hands", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"charitable-mercy\">At 5th level, a paladin with this oath is more flexible with her mercies than other paladins. At the start of each day, a paladin with this oath can select her mercies anew from the list of available mercies. This ability replaces divine bond.</p>", 
-                            "name": "Charitable Mercy", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Charity/Charitable Mercy", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"code-of-conduct\">Always offer help to good creatures who need it. Always offer help to the poor and destitute. (In settlements, this help is often handled by donating to charitable religious organizations, rather than the paladin being required to dole out coppers to every beggar in the street.)</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Code of Conduct"
-                        }, 
-                        {
-                            "body": "<p id=\"oath-spells\">1st&mdash;<i>magic stone</i>; 2nd&mdash;<i>make whole</i>; 3rd&mdash;<i>magic vestment</i>; 4th&mdash;<i>imbue with spell ability</i>.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Oath Spells"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>A chaste paladin proves her purity by way of her action and her abstinence from romantic activities. Many believe that this oath is only about sex, but it is really an oath about the romantic notion that a single person could be more important than all the evils facing the world&mdash;it is this perceived selfishness that the bearer of the Oath of Chastity strives to reject. In doing so, she gains purifying power.</p>", 
-                    "name": "Oath of Chastity", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Chastity", 
-                    "type": "section", 
-                    "source": "Ultimate Magic", 
-                    "sections": [
-                        {
-                            "body": "<p id=\"pure-of-mind\">At 2nd level, the paladin gains a +4 sacred bonus on saves against charm effects and figments, and gains a bonus equal to her Charisma modifier on Will saving throws. This ability replaces divine grace.</p>", 
-                            "name": "Pure of Mind", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Chastity/Pure of Mind", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"pure-of-body\">Upon reaching 8th level, the paladin has a 50% chance to turn any critical hit or sneak attack against her into a normal hit, as if she were wearing <i>fortification</i> armor. This ability replaces aura of resolve. </p>", 
-                            "name": "Pure of Body", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Chastity/Pure of Body", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"code-of-conduct\">Never engage in a romantic relationship or a sexual act.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Code of Conduct"
-                        }, 
-                        {
-                            "body": "<p id=\"oath-spells\">1st&mdash;<i>remove fear</i>; 2nd&mdash;<i>confess</i>; 3rd&mdash;<i>heroism</i>; 4th&mdash;<i>freedom of movement</i>.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Oath Spells"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>To most paladins, their word is everything. When they say something, it will be done. Those who take this oath put that ideal to the test every day. The oathbound paladin's word is a promise, a sacred bond, and also greater power in the cause of law and good. She is careful with her words, lest she agree to something she cannot fully support.</p>", 
-                    "name": "Oath of Loyalty", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Loyalty", 
-                    "type": "section", 
-                    "source": "Ultimate Magic", 
-                    "sections": [
-                        {
-                            "body": "<p id=\"loyal-oath\">Starting at 1st level, once per day as a swift action, an oathbound paladin can choose a willing creature within line of sight as the target of her loyal oath. When the paladin is adjacent to the target of her loyal oath, she grants the target a sacred bonus on saving throws and to Armor Class equal to the paladin's Charisma bonus. The loyal oath lasts 1 minute, or until the paladin dismisses it (a free action) or discharges it (see below), whichever comes first.</p><p>If the target is struck by an enemy and the paladin is adjacent to that enemy, as an immediate action she may make a single melee attack against that enemy; making this attack ends the loyal oath. At 4th level and every three levels thereafter, the paladin may use her loyal oath one additional time per day. This ability replaces smite evil. </p>", 
-                            "name": "Loyal Oath", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Loyalty/Loyal Oath", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"loyal-guardian\">At 8th level, whenever the target of the paladin's loyal oath is hit with a melee or ranged attack, if the paladin is adjacent to the target, she can spend an immediate action to have the attack automatically hit her instead of the intended target. This ends the loyal oath.</p>", 
-                            "name": "Loyal Guardian", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Loyalty/Loyal Guardian", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"code-of-conduct\">Keep all promises. Never make an oath or promise lightly. Never go back on an oath.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Code of Conduct"
-                        }, 
-                        {
-                            "body": "<p id=\"oath-spells\">1st&mdash;<i>wrath</i>; 2nd&mdash;<i>aid</i>; 3rd&mdash;<i>helping hand</i>; 4th&mdash;<i>sending</i>.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Oath Spells"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>While all paladins uphold the principals of law and good, sometimes these ideas must have a ruthless and dangerous side. It often falls upon a paladin to bring justice in the form of vengeance upon heinous transgressors against law and good. These oathbound paladins are always on the hunt for those who have perpetrated evil, and are the instrument of Heaven's most definitive and implacable judgment. </p>", 
-                    "name": "Oath of Vengeance", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Vengeance", 
-                    "type": "section", 
-                    "source": "Ultimate Magic", 
-                    "sections": [
-                        {
-                            "body": "<p id=\"channel-wrath\">When an oathbound paladin reach 4th level, she can spend two uses of her lay on hands ability to gain an extra use of smite evil that day. This ability has no effect for a paladin who does not have the smite evil ability. This ability replaces channel positive energy.</p>", 
-                            "name": "Channel Wrath", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Vengeance/Channel Wrath", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"powerful-justice\">At 11th level, an oathbound paladin may spends one use of her smite evil ability to grant her allies within 10 feet the ability to smite evil, except they only gain the paladin's bonus to damage, not her smite's attack bonus or ability to bypass DR. This ability replaces aura of justice.</p>", 
-                            "name": "Powerful Justice", 
-                            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Vengeance/Powerful Justice", 
-                            "ability_types": {
-                                "ability_type": "Supernatural"
-                            }, 
-                            "source": "Ultimate Magic", 
-                            "type": "ability"
-                        }, 
-                        {
-                            "body": "<p id=\"code-of-conduct\"> Never let lesser eveils distract you from your pursuit of just vengeance.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Code of Conduct"
-                        }, 
-                        {
-                            "body": "<p id=\"oath-spells\">1st&mdash;<i>wrath</i>; 2nd&mdash;<i>confess</i>; 3rd&mdash;<i>blessing of fervor</i>; 4th&mdash;<i>order's wrath</i>.</p>", 
-                            "source": "Ultimate Magic", 
-                            "type": "section", 
-                            "name": "Oath Spells"
-                        }
-                    ]
-                }
-            ]
+          "body": "<p>A paladin with this oath vows to restore the natural state of death to any animate corpse she encounters, and destroy the undead energy in the process. While a few paladins who take this oath recognize that not all undead are evil, others are quite willing to purge neutral and good undead along with all the evil ones.</p>",
+          "name": "Oath against Undeath",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Undeath",
+          "type": "section",
+          "source": "Ultimate Magic",
+          "sections": [
+            {
+              "body": "<p id=\"detect-undead\">This ability works like the standard paladin ability to detect evil, except as <i>detect undead</i> instead of <i>detect evil</i>. This ability replaces <i>detect evil</i>.</p>",
+              "name": "Detect Undead",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Undeath/Detect Undead",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"ghost-touch-aura\">At 3rd level, the paladin's armor is treated as if it had the <i>ghost touch</i> armor property. This does not affect the cost or effect of any other abilities of the armor. At 9th level, this ability also applies to the paladin's shield. This ability replaces the paladin's 3rd-level and 9th-level mercies.</p>",
+              "name": "Ghost Touch Aura",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Undeath/Ghost Touch Aura",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"aura-of-life\">At 8th level, the paladin gains a +4 morale bonus on saves against attacks that grant negative levels and saves to overcome negative levels. Each ally within 10 feet of her gains a +2 morale bonus on these saves.</p><p>This ability functions only while the paladin is conscious, not if she is unconscious or dead. This ability replaces aura of resolve.</p>",
+              "name": "Aura of Life",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Undeath/Aura of Life",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"superior-channeler\">At 11th level, a paladin can channel positive energy to harm undead by expending a single usage of her lay on hands ability instead of two. This ability replaces aura of justice.</p>",
+              "name": "Superior Channeler",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against Undeath/Superior Channeler",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"code-of-conduct\">Destroy all undead. Put to rest the poor souls turned against their will. Prevent the taint of undeath from spreading to the newly dead, blessing or burning the corpses as necessary.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Code of Conduct"
+            },
+            {
+              "body": "<p id=\"oath-spells\">1st&mdash;<i>sanctify corpse</i>; 2nd&mdash;<i>darkvision</i>; 3rd&mdash;<i>searing light</i>; 4th&mdash;<i>halt undead</i>.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Oath Spells"
+            }
+          ]
+        },
+        {
+          "body": "<p>Few dragons see the smaller races of the world as their equals&mdash;to most, humanoids are either food or an annoyance. Some paladins swear to protect others against the predation of dragonkind. Some include dragon-blooded creatures (such as half-dragons or even sorcerers with the draconic bloodline) in their oath and team up with inquisitors to root out those whose ancestry carries the taint of dragon magic. Many paladins with this oath are thrill-seekers for the cause of good, channeling their divine power in ways that allow them to take on their powerful foes head on.</p>",
+          "name": "Oath against the Wyrm",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against the Wyrm",
+          "type": "section",
+          "source": "Ultimate Magic",
+          "sections": [
+            {
+              "body": "<p id=\"breath-evasion\">At 4th level, a paladin with this oath gains evasion, but only against the breath weapons of creatures with the dragon type. This ability replaces channel positive energy.</p>",
+              "name": "Breath Evasion",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against the Wyrm/Breath Evasion",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"divine-bond\">This works like the paladin's normal divine bond ability, except as follows. If the paladin's bond is with a weapon, she cannot use that ability to add the <i>brilliant energy</i>, <i>disruption</i>, or <i>merciful weapon</i> properties, but she can add the <i>bane</i> weapon property (but only against dragons). If the paladin's bond is with her steed, the steed gains the paladin's aura-based immunities and her aura does not affect allies. This replaces the standard divine bond ability.</p>",
+              "name": "Divine Bond",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against the Wyrm/Divine Bond",
+              "ability_types": {
+                "ability_type": "Spell-Like"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"dragon-slaying-strike\">At 20th level, an oathbound paladin becomes a conduit of holy power. Her DR increases to 10/evil. Whenever she uses smite evil and successfully strikes a dragon, the dragon is also subject to a single-target <i>holy word</i>, using her paladin level +10 as the caster level. After the banishment effect and the damage from the attack are resolved, the smite immediately ends. In addition, whenever she channels positive energy or uses lay on hands to heal a creature, she heals the maximum possible amount. This ability replaces holy champion.</p>",
+              "name": "Dragon-Slaying Strike",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath against the Wyrm/Dragon-Slaying Strike",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"code-of-conduct\">Slay evil dragons, as well as other dangerous dragons whether or not they are evil. Prevent the bloodlines of other creatures from being corrupted with draconic power. Protect the innocent against the predation of dragons.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Code of Conduct"
+            },
+            {
+              "body": "<p id=\"oath-spells\">1st&mdash;<i>enlarge person</i>; 2nd&mdash;<i>bear's endurance</i>; 3rd&mdash;<i>fly</i>; 4th&mdash;<i>stoneskin</i>.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Oath Spells"
+            }
+          ]
+        },
+        {
+          "body": "<p>Charity is more than just giving money to a temple or a cause&mdash;it is about the necessity of sacrifice to help others. Those who take this oath dedicate their lives to protecting those who can't protect themselves and giving to those who are in need. They are generous to a fault, the most steadfast of friends, and give without anyone needing to ask. Paladins who take the oath of charity often turn over a fifth or more of their acquired wealth gained through adventuring to their temples or community.</p>",
+          "name": "Oath of Charity",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Charity",
+          "type": "section",
+          "source": "Ultimate Magic",
+          "sections": [
+            {
+              "body": "<p id=\"charitable-hands\">At 2nd level, a paladin with this oath heals 50% less when she uses lay on hands on herself, but 50% more than the normal amount when she uses it to heal others. Using lay on hands to harm undead deals the normal amount of damage. This ability otherwise works like and replaces lay on hands.</p>",
+              "name": "Charitable Hands",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Charity/Charitable Hands",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"charitable-mercy\">At 5th level, a paladin with this oath is more flexible with her mercies than other paladins. At the start of each day, a paladin with this oath can select her mercies anew from the list of available mercies. This ability replaces divine bond.</p>",
+              "name": "Charitable Mercy",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Charity/Charitable Mercy",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"code-of-conduct\">Always offer help to good creatures who need it. Always offer help to the poor and destitute. (In settlements, this help is often handled by donating to charitable religious organizations, rather than the paladin being required to dole out coppers to every beggar in the street.)</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Code of Conduct"
+            },
+            {
+              "body": "<p id=\"oath-spells\">1st&mdash;<i>magic stone</i>; 2nd&mdash;<i>make whole</i>; 3rd&mdash;<i>magic vestment</i>; 4th&mdash;<i>imbue with spell ability</i>.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Oath Spells"
+            }
+          ]
+        },
+        {
+          "body": "<p>A chaste paladin proves her purity by way of her action and her abstinence from romantic activities. Many believe that this oath is only about sex, but it is really an oath about the romantic notion that a single person could be more important than all the evils facing the world&mdash;it is this perceived selfishness that the bearer of the Oath of Chastity strives to reject. In doing so, she gains purifying power.</p>",
+          "name": "Oath of Chastity",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Chastity",
+          "type": "section",
+          "source": "Ultimate Magic",
+          "sections": [
+            {
+              "body": "<p id=\"pure-of-mind\">At 2nd level, the paladin gains a +4 sacred bonus on saves against charm effects and figments, and gains a bonus equal to her Charisma modifier on Will saving throws. This ability replaces divine grace.</p>",
+              "name": "Pure of Mind",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Chastity/Pure of Mind",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"pure-of-body\">Upon reaching 8th level, the paladin has a 50% chance to turn any critical hit or sneak attack against her into a normal hit, as if she were wearing <i>fortification</i> armor. This ability replaces aura of resolve. </p>",
+              "name": "Pure of Body",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Chastity/Pure of Body",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"code-of-conduct\">Never engage in a romantic relationship or a sexual act.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Code of Conduct"
+            },
+            {
+              "body": "<p id=\"oath-spells\">1st&mdash;<i>remove fear</i>; 2nd&mdash;<i>confess</i>; 3rd&mdash;<i>heroism</i>; 4th&mdash;<i>freedom of movement</i>.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Oath Spells"
+            }
+          ]
+        },
+        {
+          "body": "<p>To most paladins, their word is everything. When they say something, it will be done. Those who take this oath put that ideal to the test every day. The oathbound paladin's word is a promise, a sacred bond, and also greater power in the cause of law and good. She is careful with her words, lest she agree to something she cannot fully support.</p>",
+          "name": "Oath of Loyalty",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Loyalty",
+          "type": "section",
+          "source": "Ultimate Magic",
+          "sections": [
+            {
+              "body": "<p id=\"loyal-oath\">Starting at 1st level, once per day as a swift action, an oathbound paladin can choose a willing creature within line of sight as the target of her loyal oath. When the paladin is adjacent to the target of her loyal oath, she grants the target a sacred bonus on saving throws and to Armor Class equal to the paladin's Charisma bonus. The loyal oath lasts 1 minute, or until the paladin dismisses it (a free action) or discharges it (see below), whichever comes first.</p><p>If the target is struck by an enemy and the paladin is adjacent to that enemy, as an immediate action she may make a single melee attack against that enemy; making this attack ends the loyal oath. At 4th level and every three levels thereafter, the paladin may use her loyal oath one additional time per day. This ability replaces smite evil. </p>",
+              "name": "Loyal Oath",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Loyalty/Loyal Oath",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"loyal-guardian\">At 8th level, whenever the target of the paladin's loyal oath is hit with a melee or ranged attack, if the paladin is adjacent to the target, she can spend an immediate action to have the attack automatically hit her instead of the intended target. This ends the loyal oath.</p>",
+              "name": "Loyal Guardian",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Loyalty/Loyal Guardian",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"code-of-conduct\">Keep all promises. Never make an oath or promise lightly. Never go back on an oath.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Code of Conduct"
+            },
+            {
+              "body": "<p id=\"oath-spells\">1st&mdash;<i>wrath</i>; 2nd&mdash;<i>aid</i>; 3rd&mdash;<i>helping hand</i>; 4th&mdash;<i>sending</i>.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Oath Spells"
+            }
+          ]
+        },
+        {
+          "body": "<p>While all paladins uphold the principals of law and good, sometimes these ideas must have a ruthless and dangerous side. It often falls upon a paladin to bring justice in the form of vengeance upon heinous transgressors against law and good. These oathbound paladins are always on the hunt for those who have perpetrated evil, and are the instrument of Heaven's most definitive and implacable judgment. </p>",
+          "name": "Oath of Vengeance",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Vengeance",
+          "type": "section",
+          "source": "Ultimate Magic",
+          "sections": [
+            {
+              "body": "<p id=\"channel-wrath\">When an oathbound paladin reach 4th level, she can spend two uses of her lay on hands ability to gain an extra use of smite evil that day. This ability has no effect for a paladin who does not have the smite evil ability. This ability replaces channel positive energy.</p>",
+              "name": "Channel Wrath",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Vengeance/Channel Wrath",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"powerful-justice\">At 11th level, an oathbound paladin may spends one use of her smite evil ability to grant her allies within 10 feet the ability to smite evil, except they only gain the paladin's bonus to damage, not her smite's attack bonus or ability to bypass DR. This ability replaces aura of justice.</p>",
+              "name": "Powerful Justice",
+              "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Paladin/Paladin Archetypes/Oathbound Paladin/Oaths/Oath of Vengeance/Powerful Justice",
+              "ability_types": {
+                "ability_type": "Supernatural"
+              },
+              "source": "Ultimate Magic",
+              "type": "ability"
+            },
+            {
+              "body": "<p id=\"code-of-conduct\"> Never let lesser eveils distract you from your pursuit of just vengeance.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Code of Conduct"
+            },
+            {
+              "body": "<p id=\"oath-spells\">1st&mdash;<i>wrath</i>; 2nd&mdash;<i>confess</i>; 3rd&mdash;<i>blessing of fervor</i>; 4th&mdash;<i>order's wrath</i>.</p>",
+              "source": "Ultimate Magic",
+              "type": "section",
+              "name": "Oath Spells"
+            }
+          ]
         }
-    ]
+      ]
+    }
+  ],
+  "engName": "Oathbound Paladin",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\">Верный Клятве Паладин может принимать несколько клятв, но ни одна из клятв не может заменить или изменить ту же классовую черту из класса паладин, что и другая альтернативная классовая черта. Например, паладин не может взять Клятву Противостояния Порче и Клятву Противостояния Змеям, потому что они оба заменяют классовую черту Ауру Доблести.</p>\n<p class=\"indent\">Паладины, которые берут клятву, могут дать священное обещание своему богу или храму выступить с определенным и грандиозным действием, связанным с клятвой. Например, Верному Клятве Паладину, который берет Клятву Мести, может быть поручено убить орка Военного Лорда, который разрушил его родной город, в то время как паладину с Клятвой Противостояния Змеям можно попросить заключить договор о ненападении с драконом. Когда паладин выполняет священное обещание, клятва исполняется, и он может отказаться от клятвы, если он того пожелает; затем он может выбрать другую клятву или стать стандартным паладином или другим архетипом паладина.</p>\n<p class=\"indent\">Если паладин нарушает кодекс своей клятвы, он теряет классовые способности, связанные с этой клятвой, пока он не искупит вину. Если он нарушает кодекс паладина, он теряет свои способности, дарованные клятвой, а также другие способности паладина.</p>\n<p class=\"indent\">У Верного Клятве Паладина есть следующие классовые черты.</p>\n<p class=\"indent\"><b>Божество:</b> некоторые клятвы совместимы с верой некоторых божеств; эти божества перечислены здесь. Другие божества могут также разрешать эти клятвы, хотя лишь в редких случаях божества позволяют клятвы вступать в конфликт с их учением.</p>\n<p class=\"indent\"><b>Кодекс Поведения:</b> Верный Клятве Паладин должен соблюдать перечисленные принципы клятвы в дополнение к особенностям кодекса поведения своего бога. В некоторых случаях кодекс божества или кодекс паладина, или закон может противоречить принципам клятвы; в большинстве случаев эти конфликты означают, что клятва не подходит для паладина этого божества или закона (как Клятва Противостояния Змеям по отношению к божеству доброго-дракона или закона паладинов о драконах) и не может быть выбрана паладином.</p>\n<p class=\"indent\"><b>Заклинания Клятвы:</b> Клятва паладина влияет на то, какую Магию он может использовать. Верный Клятве Паладин добавляет одно заклинание в <a href=\"/spell/list/paladin\" class=\"link\">список заклинаний паладина</a> на каждом круге заклинаний, включая заклинания круга, за которые он получит заклинания только в день, если его <a href=\"/ability/charisma\" class=\"link\">Харизма</a> будет достаточно высока, чтобы дать дополнительные заклинания этого уровня). Его клятва определяет, какое заклинание добавляется в список заклинаний. Если у паладина несколько клятв, заклинания от каждой клятвы добавляются в его список заклинаний.</p>\n<p class=\"indent\">Если у паладина более одной клятвы, он может подготовить любое из своих заклинаний клятвы в этом слоте (аналогично тому, как <a href=\"/class/cleric\" class=\"link\">жрец</a> выбирает одно из двух своих заклинаний <a href=\"/god/domain\" class=\"link\">сферы</a> для подготовки в слоте заклинаний сферы).</p>\n<h2 class=\"commonPage\">Клятвы</h2>\n<p class=\"indent\">Ниже приводится подборка клятв для присяги архетипа Верный Клятве Паладин. Могут существовать и другие клятвы, особенно в отношении конкретных врагов кампании или событий (таких как уничтожение гильдии ассасинов или уничтожение храма зла).</p>\n<div>\n\n    <!-- Навигационные вкладки -->\n    <ul class=\"nav nav-tabs\" role=\"tablist\">\n        <li role=\"presentation\" class=\"active\"><a href=\"#oathOfLoyalty\" aria-controls=\"oathOfLoyalty\" role=\"tab\" data-toggle=\"tab\">Клятва Верности</a></li>\n        <li role=\"presentation\"><a href=\"#oathOfVengeance\" aria-controls=\"oathOfVengeance\" role=\"tab\" data-toggle=\"tab\">Клятва Мести</a></li>\n        <li role=\"presentation\"><a href=\"#oathOfCharity\" aria-controls=\"oathOfCharity\" role=\"tab\" data-toggle=\"tab\">Клятва Милосердия</a></li>\n        <li role=\"presentation\"><a href=\"#oathAgainstFiends\" aria-controls=\"oathAgainstFiends\" role=\"tab\" data-toggle=\"tab\">Клятва Противостояния Демонам</a></li>\n        <li role=\"presentation\"><a href=\"#oathAgainstSavagery\" aria-controls=\"oathAgainstSavagery\" role=\"tab\" data-toggle=\"tab\">Клятва Противостояния Дикости</a></li>\n        <li role=\"presentation\"><a href=\"#oathAgainstTheWyrm\" aria-controls=\"oathAgainstTheWyrm\" role=\"tab\" data-toggle=\"tab\">Клятва Противостояния Змеям</a></li>\n        <li role=\"presentation\"><a href=\"#oathAgainstUndeath\" aria-controls=\"oathAgainstUndeath\" role=\"tab\" data-toggle=\"tab\">Клятва Противостояния Нежити</a></li>\n        <li role=\"presentation\"><a href=\"#oathAgainstCorruption\" aria-controls=\"oathAgainstCorruption\" role=\"tab\" data-toggle=\"tab\">Клятва Противостояния Порче</a></li>\n        <li role=\"presentation\"><a href=\"#oathOfChastity\" aria-controls=\"oathOfChastity\" role=\"tab\" data-toggle=\"tab\">Клятва Целомудрия</a></li>\n    </ul>\n\n    <!-- Вкладки панелей -->\n    <div class=\"tab-content\">\n        <div role=\"tabpanel\" class=\"tab-pane fade in active\" id=\"oathOfLoyalty\">\n            <p class=\"indent\">Для большинства паладинов их слово - закон. Когда они что-то говорят, это будет сделано. Те, кто принимают эту клятву, проверяют этот идеал каждый день. Слово клятвы Паладина - это обещание, священная связь, а также большая сила в деле принципиальности и добра. Паладин осторожен со своими словами, чтобы не согласиться на что-то, что он не может полностью поддержать.</p>\n            <p class=\"indent\"><b>Божество:</b> Абадар, Иомедэй, Саренрэй, Шелин, Тораг.</p>\n            <p class=\"indent\"><b>Верная Клятва (Св):</b> Начиная с 1-го уровня, один раз в день в качестве быстрого действия, паладин может выбрать добровольное существо в пределах прямой видимости в качестве цели своей Верной Клятвы. Когда паладин находится рядом с целью своей Верной Клятвы, он дает цели священный бонус к испытаниям и классу брони, равный Бонусу <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> паладина. Верная Клятва длится 1 минуту или до тех пор, пока паладин не отменит ее (свободным действием) или не разрядит его (см. Ниже), в зависимости от того, что наступит раньше.</p>\n            <p class=\"indent\">Если цель поражена врагом и паладин находится рядом с этим врагом, то в качестве прерывающего действия он может нанести единственную рукопашную атаку против этого врага; Этой атакой заканчивается Верная Клятва. На 4-м уровне и через каждые три уровня паладин может использовать свою Верную Клятву еще один раз в день.</p>\n            <p class=\"indent\">Эта способность заменяет сокрушение зла.</p>\n            <p class=\"indent\"><b>Верный Страж (Св):</b> На 8-м уровне всякий раз, когда цель Верной Клятвы паладина поражается рукопашной или дистанционной атакой, если паладин находится рядом с целью, он может провести прерывающее действие, чтобы атака автоматически поразила паладина вместо предполагаемой цели. На этом заканчивается Верная Клятва.</p>\n            <p class=\"indent\"><b>Кодекс Поведения:</b> Сдержать все обещания. Никогда не давайте клятв если не уверены что выполните ее. Никогда не нарушайте клятв.</p>\n            <p class=\"indent\"><b>Заклинания Клятвы:</b> 1 - <a href=\"/spell/wrath\" class=\"link\">гнев</a>; 2 - <a href=\"/spell/aid\" class=\"link\">помощь</a>; 3 - <a href=\"/spell/helpingHand\" class=\"link\">рука помощи</a>; 4 - <a href=\"/spell/sending\" class=\"link\">послание</a>.</p>\n        </div>\n        <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"oathOfVengeance\">\n            <p class=\"indent\">В то время как все паладины отстаивают принципы закона и добра, иногда эти идеи должны иметь безжалостную и гибкую сторону. Часто на паладина выпадает бремя правосудия в форме мести за отвратительные поступки против закона и добра. Эти присяжные паладины всегда охотятся за теми, кто совершил зло, и являются инструментом самого окончательного и непримиримого приговора Небес.</p>\n            <p class=\"indent\"><b>Божество:</b> Иомедэй, Тораг.</p>\n            <p class=\"indent\"><b>Наложение Гнева (Св):</b> Когда паладин достигает 4-го уровня, он может потратить два использования своей способности возложение рук, чтобы дополнительно использовать Сокрушение Зла в этот день. Эта способность не действует у паладина, у которого нет способности Сокрушение Зла.</p>\n            <p class=\"indent\">Эта способность заменяет Божественную Силу.</p>\n            <p class=\"indent\"><b>Мощное Правосудие (Св):</b> На 11-м уровне паладин может потратить одно использование своей способности Сокрушение Зла, чтобы дать своим союзникам в радиусе 10 футов способность Сокрушение Зла, за исключением того, что они получают только бонус к урону, а не бонус атаки или способность обходить СУ.</p>\n            <p class=\"indent\">Эта способность заменяет Ауру Справедливости.</p>\n            <p class=\"indent\"><b>Кодекс поведения:</b> Никогда не позволяйте меньшему злу отвлекать вас от погони за местью.</p>\n            <p class=\"indent\"><b>Заклинания Клятвы:</b> 1 - <a href=\"/spell/wrath\" class=\"link\">гнев</a>; 2 - <a href=\"/spell/confess\" class=\"link\">исповедь</a>; 3 - <a href=\"/spell/blessingOfFervor\" class=\"link\">благословение рвения</a>; 4 - <a href=\"/spell/orderWrath\" class=\"link\">десница закона</a>.</p>\n        </div>\n        <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"oathOfCharity\">\n            <p class=\"indent\">Благотворительность - это больше, чем просто пожертвование денег храму или делу - речь идет о необходимости жертвовать, чтобы помочь другим. Те, кто принимает эту клятву, посвящают свою жизнь защите тех, кто не может защитить себя, и жертвуют тем, кто в них нуждается. Они щедрые, самые преданные из друзей, и жертвуют раньше, чем кто-либо попросит. Паладины, которые принимают клятву милосердия, часто отдают одну пятую или больше своего приобретенного богатства, полученного благодаря приключениям в храмы или товарищества.</p>\n            <p class=\"indent\"><b>Божество:</b> Эрастил, Иомедэй, Саренрэй, Тораг.</p>\n            <p class=\"indent\"><b>Благое Касание (Св):</b> На 2-м уровне паладин с этой клятвой лечит на 50% меньше, когда он использует возложение рук на себя, но на 50% больше, чем обычно, когда он использует возложение рук для лечения других. Возложение рук наносит урон нежити как обычно. В остальном эта способность работает аналогично и заменяет Возложение рук.</p>\n            <p class=\"indent\"><b>Благотворительное Милосердие (Св):</b> На 5-м уровне паладин с этой клятвой более гибок в своих Избавлениях, чем другие паладины. В начале каждого дня, паладин с этой клятвой может заново выбирать свои Избавления из списка доступных Избавлений.</p>\n            <p class=\"indent\">Эта способность заменяет Связь С Божеством.</p>\n            <p class=\"indent\"><b>Кодекс поведения:</b> Всегда предлагайте помощь добрым существам, которые в ней нуждаются. Всегда предлагайте помощь бедным и нуждающимся. (В населенных пунктах эта помощь часто оказывается пожертвованием благотворительным религиозным организациям, а не тем, что паладин обязан раздавать медь каждому нищему на улице.)</p>\n            <p class=\"indent\"><b>Заклинания Клятвы:</b> 1 - <a href=\"/spell/magicStone\" class=\"link\">волшебный камень</a>; 2 - <a href=\"/spell/makeWhole\" class=\"link\">ремонт</a>; 3 - <a href=\"/spell/magicVestment\" class=\"link\">волшебное одеяние</a>; 4 - <a href=\"/spell/imbueWithSpellAbility\" class=\"link\">наделение чарами</a>.</p>\n        </div>\n        <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"oathAgainstFiends\">\n            <p class=\"indent\">Паладин, который принимает клятву противостояния Демонам, Дьяволам, Демоническим силам и другим злым потусторонним существам, постоянно находится в готовности к их вторжению в мир и столкновению с ними. Часто он тесно сотрудничает с <a href=\"/class/inquisitor\" class=\"link\">инквизиторами</a>, выискивая признаки посторонних манипуляций и одержимости, ереси.</p>\n            <p class=\"indent\"><b>Божество:</b> Иомедэй, Саренрэй, Тораг.</p>\n            <p class=\"indent\"><b>Задерживающая Аура (Св):</b> На 8-м уровне аура паладина затрудняет внепространственные путешествия злых потусторонних существ. Аура распространяется на 20 футов от паладина. Злые потусторонние существа, пытающиеся использовать такие способности, как <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>, <a href=\"/spell/planeShift\" class=\"link\">планарный переход</a> или <a href=\"/spell/teleport\" class=\"link\">телепортацию</a>, чтобы покинуть или войти в ауру, должны преуспеть в испытании Воли (СЛ 10 + 1/2 уровня паладина + Модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> паладина); неудача означает, что способность не функционирует, как если бы посторонний пострадал от <a href=\"/spell/dimensionalAnchor\" class=\"link\">пространственного якоря</a>. Аура действует только тогда, когда паладин находится в сознании, а не в том случае, если он без сознания или мертв.</p>\n            <p class=\"indent\">В качестве альтернативы, в качестве прерывающего действия, паладин может расходовать одно использование своей способности Сокрушение Зла и нацеливаться в злого потустороннего существа в пределах 30 футов с <a href=\"/spell/dimensionalAnchor\" class=\"link\">пространственным якорем</a>. <a href=\"/spell/dimensionalAnchor\" class=\"link\">Пространственный якорь</a> сохраняется, даже если паладин без сознания или мертв.</p>\n            <p class=\"indent\">Эта способность заменяет ауру решимости.</p>\n            <p class=\"indent\"><b>Священный Сосуд (Св):</b> На 9-м уровне паладин, чья связь с божеством улучшает оружие, также может использовать свою связь с божеством для улучшения своей брони или щита с бонусами или добавить любое из следующих свойств брони или щита: ударный, укрепленный, и устойчивость к магии. Добавление этих свойств потребляет сумму бонуса, равную стоимости объекта. Он может делить свои бонусы от способности связи с божеством между своим оружием, доспехами и щитом так, как он их видит. Эта способность не действует для паладина, чья связь с божеством связана с верховым животным.</p>\n            <p class=\"indent\">Эта способность заменяет Избавление, полученную на 9-м уровне.</p>\n            <p class=\"indent\"><b>Кодекс Поведения:</b> Никогда не позволяйте злу постороннему жить, если вы в силах его уничтожить. Изгоните извергов, которых вы не можете убить. Очисти мир от зла одержимых демонами.</p>\n            <p class=\"indent\"><b>Заклинания Клятвы:</b> 1 - <a href=\"/spell/resistEnergy\" class=\"link\">устойчивость к стихии</a>; 2 - <a href=\"/spell/detectThoughts\" class=\"link\">чтение мыслей</a>; 3 - <a href=\"/spell/invisibilityPurge\" class=\"link\">сфера прозрения</a>; 4 - <a href=\"/spell/planeShift\" class=\"link\">планарный переход</a>.</p>\n        </div>\n        <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"oathAgainstSavagery\">\n            <p class=\"indent\">Некоторые паладины - чемпионы закона, обещающие сражаться с полчищами гоблиноидов, орков, враждебных варваров и подобных дикарей, которые бьют по пятам цивилизации, а также тех, кто грызет общество изнутри, таких как гильдии воров и ассасинов. Более того, чем другие паладины, те, кто принимает эту клятву, рассчитывают сразиться со многими существами одновременно и развить специальные способности, чтобы справиться с этими числами.</p>\n            <p class=\"indent\"><b>Божество:</b> Абадар, Эрастил, Иомедэй, Тораг.</p>\n            <p class=\"indent\"><b>Священное Достижение (Св):</b> На 2-м уровне паладин может расходовать одно использование своей способности сокрушение зла, чтобы увеличить свою естественную досягаемость на 5 футов в течение 1 минуты. Это не складывается с чертой <a href=\"/feat/lunge\" class=\"link\">Выпад</a>.</p>\n            <p class=\"indent\">Эта способность заменяет Милость Божества.</p>\n            <p class=\"indent\"><b>Ратиборец (Св):</b> На 11-м уровне, когда паладин поражает злого гуманоида с внеочередной атакой, он наносит дополнительно <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона. При использовании священной досягаемости, паладин может совершать ряд дополнительных внеочередных атак за раунд, равный его Бонусу <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>. Это увеличение складывается с аналогичным увеличением из других источников, таких как <a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>.</p>\n            <p class=\"indent\">Эта способность заменяет Ауру Справедливости.</p>\n            <p class=\"indent\"><b>Кодекс поведения:</b> Всегда прислушивайся к призыву о помощи и защите от дикарей. Будьте первым в очереди, чтобы защитить поселение и последним отступить.</p>\n            <p class=\"indent\"><b>Заклинания Клятвы:</b> 1 - <a href=\"/spell/deathwatch\" class=\"link\">зрение некроманта</a>; 2 - <a href=\"/spell/protectionFromArrows\" class=\"link\">защита от стрел</a>; 3 - <a href=\"/spell/haste\" class=\"link\">ускорение</a>; 4 - <a href=\"/spell/divinePower\" class=\"link\">божественная мощь</a>.</p>\n        </div>\n        <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"oathAgainstTheWyrm\">\n            <p class=\"indent\">Немногие драконы считают равными себе меньшие расы мира. Для большинства драконов, гуманоиды - это либо еда, либо фактор раздражения. Некоторые паладины клянутся защищать других от хищничества драконьего рода. Некоторые включают драко-кровных существ (таких как полудраконы или даже <a href=\"/class/sorcerer\" class=\"link\">чародеи</a> с <a href=\"/class/sorcerer/bloodline/draconic\" class=\"link\">драконим наследием</a>) в свои клятвы и часто работают вместе с <a href=\"/class/inquisitor\" class=\"link\">инквизиторами</a>, чтобы искоренить тех, чье происхождение несет в себе породу магии драконов. Многие паладины с этой клятвой являются искателями острых ощущений за дело добра, направляя свою божественную мощь таким образом, чтобы они могли сражаться со своими могущественными противниками.</p>\n            <p class=\"indent\"><b>Божество:</b> Абадар, Иомедэй, Тораг.</p>\n            <p class=\"indent\"><b>Уклонение От Дыхания (Св):</b> На 4-м уровне паладин с этой клятвой получает Уклонение, но только против губительного дыхания существ с типом дракона.</p>\n            <p class=\"indent\">Эта способность заменяет божественную силу.</p>\n            <p class=\"indent\"><b>Связь С Божеством (Пс):</b> Работает как способность Паладина Связь С Божеством, за исключением следующего. Если связь паладина с оружием, он не может использовать эту способность, чтобы добавить свойства сияющего, разрушительного или милосердного оружия, но он может добавить свойство оружия отповедь (но только против драконов). Если связь паладина с конем, он получает иммунитет, основанный на ауре паладина, и его аура не влияет на союзников.</p>\n            <p class=\"indent\">Это заменяет стандартную способность связи с божеством.</p>\n            <p class=\"indent\"><b>Удар Драконоборца (Св):</b> На 20-м уровне паладин становится проводником священной силы. Его СУ увеличивается до 10/Зло. Всякий раз, когда он использует сокрушение зла и успешно наносит удар дракону, он становится целью <a href=\"/spell/holyWord\" class=\"link\">святого слова</a> по одной цели, использующее уровень паладина + 10 в качестве уровня заклинателя. После того, как эффект изгнания и урон от атаки засчитывается, поражение немедленно заканчивается. Кроме того, всякий раз, когда он использует возложение рук для лечения существа, он излечивает максимально возможное число.</p>\n            <p class=\"indent\">Эта способность заменяет Ревнитель Веры.</p>\n            <p class=\"indent\"><b>Кодекс поведения:</b> Убивайте злых драконов, а также других драконов, независимо от того, являются ли они злыми. Предотвратите наследие других существ от порчи драконов. Защитите невинных от хищничества драконов.</p>\n            <p class=\"indent\"><b>Заклинания Клятвы:</b> 1 - <a href=\"/spell/enlargePerson\" class=\"link\">увеличение гуманоида</a>; 2 - <a href=\"/spell/bearEndurance\" class=\"link\">медвежья стойкость</a>; 3 - <a href=\"/spell/fly\" class=\"link\">полет</a>; 4 - <a href=\"/spell/stoneskin\" class=\"link\">каменная кожа</a>.</p>\n        </div>\n        <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"oathAgainstUndeath\">\n            <p class=\"indent\">Паладин с этой клятвой клянется восстановить естественное состояние смерти любому живому трупу, с которым он сталкивается, и уничтожить всякую нежить в процессе. В то время как некоторые паладины, которые принимают эту клятву, признают, что не вся нежить - это зло, другие вполне готовы очистить нейтральную и добрую нежить вместе со всей злой.</p>\n            <p class=\"indent\"><b>Божество:</b> Иомедэй, Саренрэй, Тораг.</p>\n            <p class=\"indent\"><b>Обнаружение Нежити (Св):</b> Эта способность работает как стандартная способность паладина определять мировоззрение (зло), за исключением того, что используется <a href=\"/spell/detectUndead\" class=\"link\">обнаружение нежити</a> вместо <a href=\"/spell/detectEvil\" class=\"link\">определения мировоззрения (зло)</a>.</p>\n            <p class=\"indent\">Эта способность заменяет Определение Мировоззрения (зло).</p>\n            <p class=\"indent\"><b>Аура Призрачного Касания (Св):</b> На 3-м уровне броня паладина рассматривается так, как если бы она обладала свойством брони призрачного касания. Это не влияет на стоимость или эффект любых других способностей брони. На 9-м уровне эта способность также применяется к щиту паладина.</p>\n            <p class=\"indent\">Эта способность заменяет Избавления паладина 3-го и 9-го уровня.</p>\n            <p class=\"indent\"><b>Аура Жизни (Св):</b> На 8-м уровне паладин получает +4 бонус боевого духа на спасброски против атак, которые дают отрицательные уровни и испытания для преодоления отрицательных уровней. Каждый союзник в пределах 10 футов от него так же получает +2 бонус боевого духа на эти испытания. Эта способность действует только тогда, когда паладин находится в сознании, но не в том случае, если он без сознания или мертв.</p>\n            <p class=\"indent\">Эта способность заменяет Ауру Решимости.</p>\n            <p class=\"indent\"><b>Превосходное Упокоение (Св):</b> На 11-м уровне паладин может с помощью божественной силы разрушать нежить, расходуя одно использование своей способности возложения рук вместо двух.</p>\n            <p class=\"indent\">Эта способность заменяет ауру справедливости.</p>\n            <p class=\"indent\"><b>Кодекс поведения:</b> Уничтожить всю нежить. Упокой несчастных чьи души вернулись к жизни против их воли. Предотвратите распространение нежити, благословляя или сжигая трупы по мере необходимости.</p>\n            <p class=\"indent\"><b>Заклинания Клятвы:</b> 1 - <a href=\"/spell/sanctifyCorpse\" class=\"link\">освящение трупа</a>; 2 - <a href=\"/spell/darkvision\" class=\"link\">ночное зрение</a>; 3 - <a href=\"/spell/searingLight\" class=\"link\">палящий свет</a>; 4 - <a href=\"/spell/haltUndead\" class=\"link\">удержание нежити</a>.</p>\n        </div>\n        <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"oathAgainstCorruption\">\n            <p class=\"indent\">Более коварные, чем вмешивающиеся дьяволы и более разрушительные, чем неистовые орды странных инопланетных существ, которые всплывают из глубины Земли и странных мест за пределами неба. Когда паладин берет эту клятву, он становится охотником за порчей, защищая простых людей от этих странных угроз. Часто Паладин работает в тайне, не желая распространять панику и слухи о своей миссии. В городах у них иногда есть подземные базы, которые дают доступ через канализацию и проходы к странным хранилищам, где живут противоестественные существа.</p>\n            <p class=\"indent\"><b>Божество:</b> Абадар, Саренрэй, Шелин, Тораг.</p>\n            <p class=\"indent\"><b>Аура Чистоты (Св):</b> На 3-м уровне вы получаете +4 священный бонус на спасброски против заклинаний и эффектов от существ типа аберрации. Союзники в пределах 10 футов получают +1 священный бонус к этим спасброскам. Эта способность действует только тогда, когда паладин находится в сознании, но не в том случае, если он без сознания или мертв.</p>\n            <p class=\"indent\">Эта способность заменяет Ауру Доблести.</p>\n            <p class=\"indent\"><b>Очищающее Пламя (Пс):</b> На 11-м уровне вы можете потратить два раза использования способности сокрушение зла, чтобы зажечь свое оружие очищающим синим пламенем в течение 1 минуты. Это пламя проливает свет как факел. Аберрации в пределах 20 футов от пламени получают штраф -4 к броскам атак против вас и ваших союзников, а ваши союзники в пределах 20 футов от пламени получают +2 священный бонус к испытаниям против заклинаний и эффектов аберраций.</p>\n            <p class=\"indent\">Эта способность заменяет Ауру Справедливости.</p>\n            <p class=\"indent\"><b>Бросок в Пустоту (Св):</b> На 20-м уровне паладин становится проводником силы своего бога. Его СУ увеличивается до 10/Зло. Всякий раз, когда он использует сокрушение зла и успешно поражает аберрацию, существо должно пройти испытание Воли (СЛ 10 + 1/2 уровня паладина + Модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> паладина) или быть изгнанным в забвение. Эта способность не убивает существо, но оно отправляется в отдаленное место, такое как глубоко под землей или далеко в космосе (если оно является существом родом из космоса), и не может вернуться под действием собственной силы в течение по крайней мере 100 лет.</p>\n            <p class=\"indent\">Всякий раз, когда паладин направляет положительную энергию или использует возложение рук для лечения существа, он лечит максимально возможное количество.</p>\n            <p class=\"indent\">Эта способность заменяет Ревнитель Веры.</p>\n            <p class=\"indent\"><b>Кодекс Поведения:</b> Охотьтесь за аберрациями и не позволяйте им бродить свободно или вредить другим. Уничтожь их, если сможешь, или прогони их, если не можешь уничтожить.</p>\n            <p class=\"indent\"><b>Заклинания Клятвы:</b> 1 - <a href=\"/spell/trueStrike\" class=\"link\">верный удар</a>; 2 - <a href=\"/spell/acuteSenses\" class=\"link\">сильные чувства</a>; 3 - <a href=\"/spell/touchOfIdiocy\" class=\"link\">отупляющее касание</a>; 4 - <a href=\"/spell/spellImmunity\" class=\"link\">невосприимчивость к заклинаниям</a>.</p>\n        </div>\n        <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"oathOfChastity\">\n            <p class=\"indent\">Паладин доказывает, чистоту своих помыслов действиями и воздержанием от романтических отношений. Многие считают, что эта клятва только о сексе, но на самом деле это клятва о романтическом представлении о том, что один человек может быть важнее всего зла, стоящего перед миром, - именно это воспринимаемое как эгоизм, от чего носитель клятвы целомудрия старается отказаться. При этом он получает очищающую силу.</p>\n            <p class=\"indent\"><b>Божество:</b> Иомедэй, Саренрэй, Тораг.</p>\n            <p class=\"indent\"><b>Чистый Разум (Св):</b> На 2-м уровне паладин получает +4 священный бонус к испытаниям против эффектов обольщения и фикций и получает бонус, равный своему Модификатору <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> к испытаниям Воли.</p>\n            <p class=\"indent\">Эта способность заменяет Милость Божества.</p>\n            <p class=\"indent\"><b>Чистое Тело (Св):</b> По достижении 8-го уровня у паладина есть 50% шанс превратить любой критический удар или атаку исподтишка против него в обычный удар, как если бы он носил укрепленную броню.</p>\n            <p class=\"indent\">Эта способность заменяет Ауру Решимости.</p>\n            <p class=\"indent\"><b>Кодекс поведения:</b> Никогда не вступайте в романтические отношения или половые акты.</p>\n            <p class=\"indent\"><b>Заклинания Клятвы:</b> 1 - <a href=\"/spell/removeFear\" class=\"link\">умиротворение</a>; 2 - <a href=\"/spell/confess\" class=\"link\">исповедь</a>; 3 - <a href=\"/spell/heroism\" class=\"link\">героизм</a>; 4 - <a href=\"/spell/freedomOfMovement\" class=\"link\">свобода движений</a>.</p>\n        </div>\n    </div>\n</div>"
 }

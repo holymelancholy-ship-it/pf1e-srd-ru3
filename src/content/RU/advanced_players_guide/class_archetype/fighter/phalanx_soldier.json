@@ -1,80 +1,97 @@
 {
-    "body": "<p>The phalanx soldier specializes in defensive tactics, using his shield to guard himself and his allies and forming a shield wall like an unbreakable anvil against which his enemies break.</p>", 
-    "name": "Phalanx Soldier", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier", 
-    "type": "class_archetype", 
-    "subtype": "fighter", 
-    "sections": [
-        {
-            "body": "<p id=\"stand-firm\">At 2nd level, a phalanx soldier gains a +1 bonus to CMD against bull rush, overrun, and trip attempts. This bonus also applies on saves against trample attacks. The bonus increases by +1 for every four levels beyond 2nd. This ability replaces bravery.</p>", 
-            "name": "Stand Firm", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Stand Firm", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"phalanx-fighting\">At 3rd level, when a phalanx soldier wields a shield, he can use any polearm or spear of his size as a one-handed weapon. This ability replaces armor training 1. </p>", 
-            "name": "Phalanx Fighting", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Phalanx Fighting", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"ready-pike\">At 5th level, a phalanx soldier can, once per day, ready a weapon with the brace property as an immediate action, gaining a +1 bonus on attack and damage rolls. For every four levels beyond 5th, this bonus increases by +1, and he can use the ability one additional time per day. He cannot use this ability when flat-footed. This ability replaces weapon training 1.</p>", 
-            "name": "Ready Pike", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Ready Pike", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"deft-shield\">At 7th level, the armor check penalty from a shield and the attack roll penalty are reduced by &ndash;1 for a phalanx soldier using a tower shield. At 11th level, these penalties are reduced by &ndash;2. This ability replaces armor training 2 and 3.</p>", 
-            "name": "Deft Shield", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Deft Shield", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"shield-ally\">At 9th level, when a phalanx fighter is using a heavy or tower shield, he can, as a move action, provide partial cover (+2 cover bonus to AC, +1 bonus on Reflex saves) to himself and all adjacent allies until the beginning of his next turn.</p><p>At 13th level, he can instead provide cover (+4 cover bonus to AC, +2 bonus on Reflex saves) and evasion (as a rogue) to one adjacent ally until the beginning of his next turn. This cover does not allow Stealth checks. </p><p>At 17th level, he can provide cover to himself and all adjacent allies, or he can provide improved cover (+8 cover bonus to AC, +4 bonus on Reflex saves, improved evasion) to a single adjacent ally. This ability replaces weapon training 2, 3, and 4.</p>", 
-            "name": "Shield Ally", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Shield Ally", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"irresistible-advance\">At 15th level, a phalanx fighter gains a bonus on bull rush and overrun CMB checks. This bonus depends on the type of shield used: +1 with a buckler, +2 with a light shield, +3 with a heavy shield, or +4 with a tower shield. This ability replaces armor training 4.</p>", 
-            "name": "Irresistible Advance", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Irresistible Advance", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"shielded-fortress\">At 20th level, a phalanx fighter's shield cannot be disarmed or sundered. He gains evasion (as a rogue) when using a shield (improved evasion when using a tower shield). As a move action, a phalanx fighter can provide evasion to all adjacent allies until the beginning of his next turn. As an immediate action, he can provide improved evasion to an adjacent ally against one attack. This ability replaces weapon mastery.</p>", 
-            "name": "Shielded Fortress", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Shielded Fortress", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Солдат фаланги специализируется на оборонительной тактике, используя свой щит для защиты себя и своих союзников и образуя стену из щита, подобную нерушимой наковальне, о которую разбиваются его враги.</p>",
+  "name": "Солдат фаланги",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier",
+  "type": "class_archetype",
+  "subtype": "fighter",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Стоять Твердо (Экс):</b> На 2-м уровне солдат фаланги получает бонус +1 к ЗБМ против тарана, вторжения и сбивания сног. Этот бонус также применяется к испытаниям против атак затаптывания. Бонус увеличивается на +1 за каждые четыре уровня после 2-го.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>",
+      "name": "Стоять Твердо (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Stand Firm",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Stand Firm"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Сражение фаланги (Экс):</b> На 3-м уровне, когда солдат фаланги использует щит, он может использовать любое древковое оружие или копье своего размера в качестве одноручного оружия.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 1.</p>",
+      "name": "Сражение фаланги (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Phalanx Fighting",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Phalanx Fighting"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Подготовка копья (Экс):</b> На 5-м уровне солдат фаланги может один раз в день готовить оружие со свойством упираемое в качестве быстрого действия, получая бонус +1 к броскам атаки и урона. За каждые четыре уровня после 5-го, этот бонус увеличивается на +1, и он может использовать эту способность один дополнительный раз в день. Он не может использовать эту способность, когда он распластан.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 1.</p>",
+      "name": "Подготовка копья (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Ready Pike",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Ready Pike"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Ловкий Щит (Экс):</b> На 7-м уровне штраф за броню от щита и штраф за атаки уменьшаются на -1 для солдата фаланги, использующего башенный щит. На 11-м уровне эти штрафы снижены на -2.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 2 и 3.</p>",
+      "name": "Ловкий Щит (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Deft Shield",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Deft Shield"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Защита союзников (Экс):</b> На 9-м уровне, когда солдат ​​фаланги использует тяжелый или башенный щит, он может в качестве действия перемещения, обеспечить частичное прикрытие (+2 бонус укрытия к КБ, +1 бонус к испытаниям Реакции) себе и всем соседним союзникам до начала своего следующего хода.</p>\n<p class=\"indent\">На 13-м уровне он может вместо этого обеспечить прикрытие (+4 бонус укрытия к КБ, +2 бонус к испытаниям Реакции) и уклонение (как у плута) одному соседнему союзнику до начала его следующего хода. Это прикрытие не позволяет делать проверки Скрытности.</p>\n<p class=\"indent\">На 17-м уровне он может обеспечить прикрытие себе и всем соседним союзникам, или он может обеспечить улучшенное прикрытие (+8 бонус укрытия к КБ, +4 бонус к испытаниям Реакции, улучшенное уклонение) одному соседнему союзнику.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 2, 3 и 4.</p>",
+      "name": "Защита союзников (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Shield Ally",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Shield Ally"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Неотразимое Продвижение (Экс):</b> На 15-м уровне солдат фаланги получает бонус на маневры таран и вторжение к МБМ. Этот бонус зависит от типа используемого щита: +1 с баклером, +2 с легким щитом, +3 с тяжелым щитом или +4 с башенным щитом.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 4.</p>",
+      "name": "Неотразимое Продвижение (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Irresistible Advance",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Irresistible Advance"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Защитная крепость (Экс):</b> На 20-м уровне щит солдата фаланги не может быть разоружен или разрушен. Он получает уклонение (как плута) при использовании щита (улучшенное уклонение при использовании башенного щита). Как действие движения, солдат ​​фаланги может обеспечить уклонение всем соседним союзникам до начала своего следующего хода. В качестве быстрого действия он может обеспечить улучшенное уклонение соседнего союзника от одной атаки.</p>\n<p class=\"indent\">Эта способность заменяет Истинный мастер оружия.</p>",
+      "name": "Защитная крепость (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Phalanx Soldier/Shielded Fortress",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Shielded Fortress"
+    }
+  ],
+  "engName": "Phalanx Soldier",
+  "translator": "Дмитрий Арепьев",
+  "helpers": [
+    {
+      "name": "Дмитрий Арепьев",
+      "alias": "https://vk.com/darkzayats",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Стоять Твердо (Экс):</b> На 2-м уровне солдат фаланги получает бонус +1 к ЗБМ против тарана, вторжения и сбивания сног. Этот бонус также применяется к испытаниям против атак затаптывания. Бонус увеличивается на +1 за каждые четыре уровня после 2-го.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>\n<p class=\"indent\"><b>Сражение фаланги (Экс):</b> На 3-м уровне, когда солдат фаланги использует щит, он может использовать любое древковое оружие или копье своего размера в качестве одноручного оружия.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 1.</p>\n<p class=\"indent\"><b>Подготовка копья (Экс):</b> На 5-м уровне солдат фаланги может один раз в день готовить оружие со свойством упираемое в качестве быстрого действия, получая бонус +1 к броскам атаки и урона. За каждые четыре уровня после 5-го, этот бонус увеличивается на +1, и он может использовать эту способность один дополнительный раз в день. Он не может использовать эту способность, когда он распластан.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 1.</p>\n<p class=\"indent\"><b>Ловкий Щит (Экс):</b> На 7-м уровне штраф за броню от щита и штраф за атаки уменьшаются на -1 для солдата фаланги, использующего башенный щит. На 11-м уровне эти штрафы снижены на -2.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 2 и 3.</p>\n<p class=\"indent\"><b>Защита союзников (Экс):</b> На 9-м уровне, когда солдат ​​фаланги использует тяжелый или башенный щит, он может в качестве действия перемещения, обеспечить частичное прикрытие (+2 бонус укрытия к КБ, +1 бонус к испытаниям Реакции) себе и всем соседним союзникам до начала своего следующего хода.</p>\n<p class=\"indent\">На 13-м уровне он может вместо этого обеспечить прикрытие (+4 бонус укрытия к КБ, +2 бонус к испытаниям Реакции) и уклонение (как у плута) одному соседнему союзнику до начала его следующего хода. Это прикрытие не позволяет делать проверки Скрытности.</p>\n<p class=\"indent\">На 17-м уровне он может обеспечить прикрытие себе и всем соседним союзникам, или он может обеспечить улучшенное прикрытие (+8 бонус укрытия к КБ, +4 бонус к испытаниям Реакции, улучшенное уклонение) одному соседнему союзнику.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 2, 3 и 4.</p>\n<p class=\"indent\"><b>Неотразимое Продвижение (Экс):</b> На 15-м уровне солдат фаланги получает бонус на маневры таран и вторжение к МБМ. Этот бонус зависит от типа используемого щита: +1 с баклером, +2 с легким щитом, +3 с тяжелым щитом или +4 с башенным щитом.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 4.</p>\n<p class=\"indent\"><b>Защитная крепость (Экс):</b> На 20-м уровне щит солдата фаланги не может быть разоружен или разрушен. Он получает уклонение (как плута) при использовании щита (улучшенное уклонение при использовании башенного щита). Как действие движения, солдат ​​фаланги может обеспечить уклонение всем соседним союзникам до начала своего следующего хода. В качестве быстрого действия он может обеспечить улучшенное уклонение соседнего союзника от одной атаки.</p>\n<p class=\"indent\">Эта способность заменяет Истинный мастер оружия.</p>"
 }

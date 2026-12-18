@@ -1,70 +1,86 @@
 {
-    "body": "<p>An arctic druid watches over the stark landscape of the far frozen reaches of the world, tending the stunted and rugged life that ekes out its survival in the least habitable climes.</p>", 
-    "name": "Arctic Druid", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid", 
-    "type": "class_archetype", 
-    "subtype": "druid", 
-    "sections": [
-        {
-            "body": "<p id=\"arctic-native\">At 2nd level, an arctic druid gains a bonus on Initiative checks and Knowledge (geography), Perception, Stealth, and Survival checks equal to 1/2 her druid level in cold or icy terrain, and she cannot be tracked in cold or icy terrain. This ability replaces woodland stride. </p>", 
-            "name": "Arctic Native", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid/Arctic Native", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"icewalking\">At 3rd level, an arctic druid suffers no penalty to speed or on Acrobatics, Climb, or Stealth checks in snowy or icy terrain or weather conditions and can walk across snow crusts or thin ice without breaking through. This ability replaces trackless step.</p>", 
-            "name": "Icewalking", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid/Icewalking", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"arctic-endurance\">At 4th level, an arctic druid ignores the effects of a cold climate as if using <i>endure elements</i>. She is also immune to being dazzled. This ability replaces resist nature's lure.</p>", 
-            "name": "Arctic Endurance", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid/Arctic Endurance", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"wild-shape\">An arctic druid gains this ability at 6th level, except that her effective druid level for this ability is equal to her druid level &ndash; 2.</p>", 
-            "name": "Wild Shape", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid/Wild Shape", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"snowcaster\">At 9th level, an arctic druid can see normally in <i>ice storm</i>, <i>sleet storm</i>, or similar natural snowstorms. In addition, she can prepare any druid spell with the fire subtype as a cold spell, with an identical effect but inflicting cold damage instead of fire damage. This ability replaces venom immunity. </p>", 
-            "name": "Snowcaster", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid/Snowcaster", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"flurry-form\">At 13th level, an arctic druid can assume the form of a swirling column of snow equivalent to <i>gaseous form</i> at will. While in this form, she gains a circumstance bonus on Stealth checks made in cold terrain equal to her druid level. This ability replaces a thousand faces. </p>", 
-            "name": "Flurry Form", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid/Flurry Form", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Арктический друид наблюдает за суровым ландшафтом далеко замерзших уголков мира, наблюдая за темной и бурной жизнью, которая ни смотря ни на что выживает в наименее пригодных для жизни местах.</p>",
+  "name": "Арктический друид",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid",
+  "type": "class_archetype",
+  "subtype": "druid",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Арктический Уроженец (Экс):</b> На 2-м уровне арктический друид получает бонус к проверкам Инициативы и проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (география), <a href=\"/skill/perception\" class=\"link\">Внимания</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> и <a href=\"/skill/survival\" class=\"link\">Выживания</a>, равный 1/2 уровня друида в холодной или ледяной местности, и его невозможно выследить в холодной или обледенелой местности.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>",
+      "name": "Арктический Уроженец (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid/Arctic Native",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Arctic Native"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Ходьба По Льду (Экс):</b> На 3-м уровне арктический друид не испытывает никаких штрафов к скорости или проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, <a href=\"/skill/climb\" class=\"link\">Лазания</a> или <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> в заснеженной или обледенелой местности или холодных погодных условиях и может проходить по снежным коркам или тонкому льду, не сломав его.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы.</p>",
+      "name": "Ходьба По Льду (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid/Icewalking",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Icewalking"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Двужильный В Арктике (Экс):</b> На 4-м уровне арктический друид игнорирует эффекты холодного климата, как будто использует <a href=\"/spell/endureElements\" class=\"link\">защиту от непогоды</a>. Он также невосприимчив к растерянности.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>",
+      "name": "Двужильный В Арктике (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid/Arctic Endurance",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Arctic Endurance"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Природный Облик (Св):</b> Арктический друид получает эту способность на 6-м уровне, за исключением того, что его эффективный уровень друида для этой способности равен его уровню друида - 2.</p>",
+      "name": "Природный Облик (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid/Wild Shape",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Wild Shape"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Снежный Заклинатель (Св):</b> На 9-м уровне арктический друид может нормально видеть в ледяной буре, пурге или подобных природных снежных явлениях. Кроме того, он может подготовить любое заклинание друида с подтипом огня как холодное заклинание с идентичным эффектом, но наносящее холодный урон вместо огненного.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость К Ядам.</p>",
+      "name": "Снежный Заклинатель (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid/Snowcaster",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Snowcaster"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Форма Вьюги (Экс):</b> На 13-м уровне арктический друид может принять форму закрученного столба снега, эквивалентного заклинанию <a href=\"/spell/gaseousForm\" class=\"link\">газообразность</a> по желанию. Находясь в этой форме, он получает ситуационный бонус к проверкам <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>, выполненных в холодной местности, равную уровню друида.</p>\n<p class=\"indent\">Эта способность заменяет Тысяча Лиц.</p>",
+      "name": "Форма Вьюги (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Arctic Druid/Flurry Form",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Flurry Form"
+    }
+  ],
+  "engName": "Arctic Druid",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Арктический Уроженец (Экс):</b> На 2-м уровне арктический друид получает бонус к проверкам Инициативы и проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (география), <a href=\"/skill/perception\" class=\"link\">Внимания</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> и <a href=\"/skill/survival\" class=\"link\">Выживания</a>, равный 1/2 уровня друида в холодной или ледяной местности, и его невозможно выследить в холодной или обледенелой местности.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>\n<p class=\"indent\"><b>Ходьба По Льду (Экс):</b> На 3-м уровне арктический друид не испытывает никаких штрафов к скорости или проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, <a href=\"/skill/climb\" class=\"link\">Лазания</a> или <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> в заснеженной или обледенелой местности или холодных погодных условиях и может проходить по снежным коркам или тонкому льду, не сломав его.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы.</p>\n<p class=\"indent\"><b>Двужильный В Арктике (Экс):</b> На 4-м уровне арктический друид игнорирует эффекты холодного климата, как будто использует <a href=\"/spell/endureElements\" class=\"link\">защиту от непогоды</a>. Он также невосприимчив к растерянности.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>\n<p class=\"indent\"><b>Природный Облик (Св):</b> Арктический друид получает эту способность на 6-м уровне, за исключением того, что его эффективный уровень друида для этой способности равен его уровню друида - 2.</p>\n<p class=\"indent\"><b>Снежный Заклинатель (Св):</b> На 9-м уровне арктический друид может нормально видеть в ледяной буре, пурге или подобных природных снежных явлениях. Кроме того, он может подготовить любое заклинание друида с подтипом огня как холодное заклинание с идентичным эффектом, но наносящее холодный урон вместо огненного.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость К Ядам.</p>\n<p class=\"indent\"><b>Форма Вьюги (Экс):</b> На 13-м уровне арктический друид может принять форму закрученного столба снега, эквивалентного заклинанию <a href=\"/spell/gaseousForm\" class=\"link\">газообразность</a> по желанию. Находясь в этой форме, он получает ситуационный бонус к проверкам <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>, выполненных в холодной местности, равную уровню друида.</p>\n<p class=\"indent\">Эта способность заменяет Тысяча Лиц.</p>"
 }

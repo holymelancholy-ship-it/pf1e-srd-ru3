@@ -1,46 +1,60 @@
 {
-    "body": "<p>Some rangers, particularly those in primitive lands or who were raised by animals, have unusually strong bonds with animals. Unique among rangers, they can bond with multiple animals of any kind, creating a menagerie of wild yet loyal creatures, like a strange family. A beast master has the following class features.</p>", 
-    "name": "Beast Master", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Beast Master", 
-    "type": "class_archetype", 
-    "subtype": "ranger", 
-    "sections": [
-        {
-            "body": "<p id=\"class-skills\">A beast master's class skills are Acrobatics (Dex), Climb (Str), Craft (Int), Escape Artist (Dex), Handle Animal (Cha), Heal (Wis), Intimidate (Cha), Knowledge (nature) (Int), Perception (Wis), Ride (Dex), Stealth (Dex), Survival (Wis), and Swim (Wis). These replace the standard ranger class skills.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Class Skills"
-        }, 
-        {
-            "body": "<p id=\"animal-companion\">A beast master forms a close bond with an animal companion. This ability functions like the druid animal companion ability except that the ranger's effective druid level is equal to his ranger level &ndash; 3. The ranger gains a +2 bonus on wild empathy and Handle Animal checks made regarding his animal companion. Unlike a normal ranger, a beast master's choice of animal companion is not limited to a subset of all possibile animal companion choices&mdash;he may choose freely among all animal companion choices, just as a druid can.</p><p>The beast master may have more than one animal companion, but he must divide up his effective druid level between his companions to determine the abilities of each companion. For example, a beast master with an effective druid level of 4 can have one 4th-level companion, two 2nd-level companions, or one 1st-level and one 3rd-level companion. Each time a beast master's effective druid level increases, he must decide how to allocate the increase among his animal companions (including the option of adding a new 1st-level companion). Once an effective druid level is allocated to a particular companion, it cannot be redistributed while that companion is in the ranger's service (he must release a companion or wait until a companion dies to allocate its levels to another companion). The share spells animal companion ability does not give the ranger the ability to cast a single spell so that it affects all of his animal companions. This ability replaces hunter's bond.</p>", 
-            "name": "Animal Companion", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Beast Master/Animal Companion", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"improved-empathic-link\">The beast master gains an empathic link with all of his animal companions. This functions like an empathic link with a familiar, except the ranger can also see through a companion's eyes as a swift action, maintaining this connection as long as he likes (as long as the companion is within 1 mile) and ending it as a free action. The ranger can only see through the eyes of one companion at a time, and is blinded while maintaining this connection. This replaces the 6th-level combat style feat.</p>", 
-            "name": "Improved Empathic Link", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Beast Master/Improved Empathic Link", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"strong-bond\">At 12th level, the ranger strengthens his bond with his animal companions. The ranger's effective druid level for his animal companions is now equal to his ranger level; he may immediately allocate these additional levels to his companions as he sees fit. This ability replaces camouflage.</p>", 
-            "name": "Strong Bond", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Beast Master/Strong Bond", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Некоторые рейнджеры, особенно те, кто живут в примитивных землях или которые были выращены животными, имеют необычайно прочные связи с животными. Уникальные среди рейнджеров, они могут связываться с несколькими животными любого рода, создавая зверинец диких, но преданных существ, как странная семья.</p>",
+  "name": "Повелитель зверей",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Beast Master",
+  "type": "class_archetype",
+  "subtype": "ranger",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Классовые Навыки:</b> Навыки класса Повелитель зверей: <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> (Лвк), <a href=\"/skill/climb\" class=\"link\">Лазание</a> (Сил), <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (Инт), <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливость</a> (Лвк), <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировка</a> (Хар), <a href=\"/skill/heal\" class=\"link\">Лечение</a> (Мдр), <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> (Хар), <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (природа) (Инт), <a href=\"/skill/perception\" class=\"link\">Внимание</a> (Мдр), <a href=\"/skill/ride\" class=\"link\">Верховая Езда</a> (Лвк), <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> (Лвк), <a href=\"/skill/survival\" class=\"link\">Выживание</a> (Мдр), и <a href=\"/skill/swim\" class=\"link\">Плавание</a> (Сил).</p>\n<p class=\"indent\">Они заменяют стандартные навыки класса следопыта.</p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Классовые Навыки",
+      "engName": "Class Skills"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Компаньон Животных (Экс):</b> Повелитель зверей создает тесную связь с животным-компаньоном. Эта способность функционирует подобно способности <a href=\"/class/druid\" class=\"link\">друида</a> Верный Зверь, за исключением того, что эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> у следопыта равен его уровню следопыта - 3.</p>\n<p class=\"indent\">Следопыт получает +2 бонус на проверки Понимание Животных и <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировка</a>, сделанные в отношении его компаньона с животными.</p>\n<p class=\"indent\">В отличие от обычного следопыта, выбор животного-компаньона у повелителя зверей не ограничен подмножеством всех возможных вариантов компаньонов-животных - он может свободно выбирать из всех вариантов компаньонов-животных, как <a href=\"/class/druid\" class=\"link\">друид</a>.</p>\n<p class=\"indent\">У повелителя зверей может быть несколько животных-компаньонов, но он должен разделить эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> между своими компаньонами, чтобы определить способности каждого из них. Например, повелитель зверей с эффективным уровнем <a href=\"/class/druid\" class=\"link\">друида</a> 4 может иметь одного компаньона 4-го уровня, двух компаньонов 2-го уровня или одного компаньона 1-го уровня и одного компаньона 3-го уровня. Каждый раз, когда эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> увеличивается, он должен решить, как распределить увеличение среди своих животных-компаньонов (включая возможность добавления нового компаньона 1-го уровня). Как только эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> назначен определенному компаньону, он не может быть перераспределен, пока этот компаньон находится на службе следопыта (он должен освободить компаньона или подождать, пока компаньон не умрет, чтобы назначить его уровни другому компаньону). Эта способность не дает следопыту возможность разыграть одно заклинание, чтобы оно воздействовало на всех его животных-компаньонов.</p>\n<p class=\"indent\">Эта способность заменяет Совместная Охота.</p>",
+      "name": "Компаньон Животных (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Beast Master/Animal Companion",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Animal Companion"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Сильная Эмпатическая Связь (Св):</b> Повелитель зверей получает эмпатическую связь со всеми своими животными-компаньонами. Эта способность функционирует как Эмпатическая Связь с <a href=\"/bestiary/familiar\" class=\"link\">фамильяром</a>, за исключением того, что следопыт может также видеть глазами <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a> как быстрое действие, поддерживая эту связь столько, сколько он хочет (пока компаньон находится в пределах 1 мили), и заканчивая ее свободным действием. Следопыт может видеть только глазами одного компаньона за раз, и остается слепым при сохранении этой связи.</p>\n<p class=\"indent\">Эта способность заменяет черту боевого стиля 6-го уровня.</p>",
+      "name": "Сильная Эмпатическая Связь (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Beast Master/Improved Empathic Link",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Improved Empathic Link"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Сильная Связь (Экс):</b> На 12-м уровне следопыт укрепляет свою связь с животными-компаньонами. Эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> у следопыта для животных-компаньонов теперь равен его уровню следопыта; он может немедленно назначить эти дополнительные уровни своим спутникам, как он посчитает нужным.</p>\n<p class=\"indent\">Эта способность заменяет Камуфляж.</p>",
+      "name": "Сильная Связь (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Ranger/Ranger Archetypes/Beast Master/Strong Bond",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Strong Bond"
+    }
+  ],
+  "engName": "Beast Master",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Классовые Навыки:</b> Навыки класса Повелитель зверей: <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> (Лвк), <a href=\"/skill/climb\" class=\"link\">Лазание</a> (Сил), <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (Инт), <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливость</a> (Лвк), <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировка</a> (Хар), <a href=\"/skill/heal\" class=\"link\">Лечение</a> (Мдр), <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> (Хар), <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (природа) (Инт), <a href=\"/skill/perception\" class=\"link\">Внимание</a> (Мдр), <a href=\"/skill/ride\" class=\"link\">Верховая Езда</a> (Лвк), <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> (Лвк), <a href=\"/skill/survival\" class=\"link\">Выживание</a> (Мдр), и <a href=\"/skill/swim\" class=\"link\">Плавание</a> (Сил).</p>\n<p class=\"indent\">Они заменяют стандартные навыки класса следопыта.</p>\n<p class=\"indent\"><b>Компаньон Животных (Экс):</b> Повелитель зверей создает тесную связь с животным-компаньоном. Эта способность функционирует подобно способности <a href=\"/class/druid\" class=\"link\">друида</a> Верный Зверь, за исключением того, что эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> у следопыта равен его уровню следопыта - 3.</p>\n<p class=\"indent\">Следопыт получает +2 бонус на проверки Понимание Животных и <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировка</a>, сделанные в отношении его компаньона с животными.</p>\n<p class=\"indent\">В отличие от обычного следопыта, выбор животного-компаньона у повелителя зверей не ограничен подмножеством всех возможных вариантов компаньонов-животных - он может свободно выбирать из всех вариантов компаньонов-животных, как <a href=\"/class/druid\" class=\"link\">друид</a>.</p>\n<p class=\"indent\">У повелителя зверей может быть несколько животных-компаньонов, но он должен разделить эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> между своими компаньонами, чтобы определить способности каждого из них. Например, повелитель зверей с эффективным уровнем <a href=\"/class/druid\" class=\"link\">друида</a> 4 может иметь одного компаньона 4-го уровня, двух компаньонов 2-го уровня или одного компаньона 1-го уровня и одного компаньона 3-го уровня. Каждый раз, когда эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> увеличивается, он должен решить, как распределить увеличение среди своих животных-компаньонов (включая возможность добавления нового компаньона 1-го уровня). Как только эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> назначен определенному компаньону, он не может быть перераспределен, пока этот компаньон находится на службе следопыта (он должен освободить компаньона или подождать, пока компаньон не умрет, чтобы назначить его уровни другому компаньону). Эта способность не дает следопыту возможность разыграть одно заклинание, чтобы оно воздействовало на всех его животных-компаньонов.</p>\n<p class=\"indent\">Эта способность заменяет Совместная Охота.</p>\n<p class=\"indent\"><b>Сильная Эмпатическая Связь (Св):</b> Повелитель зверей получает эмпатическую связь со всеми своими животными-компаньонами. Эта способность функционирует как Эмпатическая Связь с <a href=\"/bestiary/familiar\" class=\"link\">фамильяром</a>, за исключением того, что следопыт может также видеть глазами <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a> как быстрое действие, поддерживая эту связь столько, сколько он хочет (пока компаньон находится в пределах 1 мили), и заканчивая ее свободным действием. Следопыт может видеть только глазами одного компаньона за раз, и остается слепым при сохранении этой связи.</p>\n<p class=\"indent\">Эта способность заменяет черту боевого стиля 6-го уровня.</p>\n<p class=\"indent\"><b>Сильная Связь (Экс):</b> На 12-м уровне следопыт укрепляет свою связь с животными-компаньонами. Эффективный уровень <a href=\"/class/druid\" class=\"link\">друида</a> у следопыта для животных-компаньонов теперь равен его уровню следопыта; он может немедленно назначить эти дополнительные уровни своим спутникам, как он посчитает нужным.</p>\n<p class=\"indent\">Эта способность заменяет Камуфляж.</p>"
 }

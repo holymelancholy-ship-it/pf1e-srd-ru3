@@ -1,45 +1,57 @@
 {
-    "body": "<p>Known for being known, a celebrity bard is a master of performance who captures the imagination and attention of his audience. He trades on his charisma, his wit, and his exploits to build his renown&mdash;and that of his companions.</p>", 
-    "name": "Celebrity", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Celebrity", 
-    "type": "class_archetype", 
-    "subtype": "bard", 
-    "sections": [
+  "body": "<p>Знаменитость - мастер выступления, который захватывает воображение и внимание своей аудитории, он торгует своей <a href=\"/ability/charisma\" class=\"link\">Харизмой</a>, своим остроумием и своими подвигами, чтобы построить свою известность и репутацию своих компаньонов.</p>",
+  "name": "Знаменитость",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Celebrity",
+  "type": "class_archetype",
+  "subtype": "bard",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Знаменитый:</b> На 1-м уровне знаменитость может выбрать регион, в котором он знаменит, и в этом регионе местные жители, скорее всего, будут положительно реагировать на барда. Бард получает бонус на проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> в этой области и влиять на людей из этой области.</p>\n<p class=\"indent\">На 1-м уровне этот регион является поселением или поселениями с общей численностью населения 1 000 человек или менее, и модификатор проверок <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> равен +1. По мере того, как знаменитость становится все более известной, о нем узнают дополнительные области (обычно места, где он жил или путешествовал, или поселения, прилегающие к тем, где он известен), и его бонусы распространяются на еще большее количество людей. На 5-м уровне регион представляет собой поселение или поселения с общим населением не более 5 000 человек, а также модификатор <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> равен +2. На 9-м уровне регион - это населенный пункт или населенные пункты с общей численностью населения до 25 000 человек, а модификатор <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> равен +3. На 13-м уровне регион является поселением или населенные пункты с общим населением до 100 000 человек, с модификатором <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> +4. На 17-м уровне и выше, знания о барде распространились далеко, и большинство цивилизованных людей знают о нем (по усмотрению ведущего), модификатор барда к проверкам <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> равен +5.</p>\n<p class=\"indent\">Эта способность заменяет Песнь Отваги.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Celebrity/Famous",
+      "type": "section",
+      "name": "Знаменитый",
+      "source": "Ultimate Magic",
+      "engName": "Famous"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Выступление барда:</b> знаменитости получает следующие виды выступления барда.</p>\n<p class=\"indent\"><dfn>Собирающий Толпу (Экс):</dfn> На 5-м уровне знаменитость умеет привлекать аудиторию к своим выступлениям. Если он находится в поселении или населённом пункте, он может зазывать, петь или иным образом делать себя заметным, чтобы привлечь аудиторию к его импровизации. Размер толпы зависит от местного населения, но, как правило, это количество людей, равное 1/2 уровня класса барда x результат проверки <a href=\"/skill/perform\" class=\"link\">Исполнения</a> барда. Толпа собирается в течение следующих <a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a> раундов. Бард не может вовлечь толпу (например, выступая, целуя младенцев, пытаясь использовать завораживание и т. д.), эффект рассеивается в течение следующих <a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a> раундов.</p>\n<p class=\"indent\">Эта способность заменяет Хранитель Знаний.</p>\n<p class=\"indent\"><dfn>Сияющая Звезда (Св):</dfn> На 8-м уровне знаменитость научилась так тщательно концентрировать внимание на себе, что даже присутствие опасности не отвлекает его обожающую толпу. При использовании завораживания цель может пройти испытание, чтобы сломать эффект из-за потенциальной угрозы, но получает штраф -4 на этот спасбросок, и даже очевидные угрозы требуют спасброска, а не автоматического разрушения эффекта. Существа, на которых воздействует способность барда завораживание, игнорируют условие потрясения.</p>\n<p class=\"indent\">Эта способность заменяет Погребальная песнь.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p id=\"famous\">At 1st level, a celebrity bard may choose a region where he is famous, and within that region, the locals are more likely to react favorably toward the bard. The bard gains a bonus on Diplomacy and Intimidate checks in that area and to influence people from that area.</p><p>At 1st level, this region is a settlement or settlements with a total population of 1,000 or fewer people, and the modifier on Diplomacy and Intimidate checks is +1. As the celebrity grows more famous, additional areas learn of him (typically places where he has lived or traveled, or settlements adjacent to those where he is known) and his bonuses apply to even more people. At 5th level, the region is a settlement or settlements with a total population of 5,000 or fewer people, and the modifier on Diplomacy and Intimidate checks is +2. At 9th level, the region is a settlement or settlements with a total population of up to 25,000 people, and the modifier on Diplomacy and Intimidate checks is +3. At 13th level, the region is a settlement or settlements with a total population of up to 100,000 people, and the modifier to Diplomacy and Intimidate is +4. At 17th level and above, the bard's renown has spread far, and most civilized folk know of him (GM's discretion); the bard's modifier on Diplomacy and Intimidate checks is +5.</p><p>This ability replaces inspire courage.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Celebrity/Famous", 
-            "type": "section", 
-            "name": "Famous", 
-            "source": "Ultimate Magic"
-        }, 
+          "body": "<p id=\"gather-crowd\">At 5th level, the celebrity is skilled at drawing an audience to his performances. If he is in a settlement or populated area, he can shout, sing, or otherwise make himself noticed in order to attract an audience to his impromptu stage. The size of the crowd depends on the local population, but typically is a number of people equal to 1/2 the bard's class level <span class=\"char-style-override-9\">&times;</span> the result of the bard's Perform check. The crowd gathers over the next 1d10 rounds. If the bard fails to engage the crowd (such as by performing, kissing babies, trying to use fascinate, and so on), it disperses over the next 1d10 rounds. This ability replaces lore master.</p>",
+          "name": "Gather Crowd",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Celebrity/Bardic Performance/Gather Crowd",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Ultimate Magic",
+          "type": "ability"
+        },
         {
-            "body": "<p id=\"bardic-performance\">A celebrity gains the following type of bardic performance.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p id=\"gather-crowd\">At 5th level, the celebrity is skilled at drawing an audience to his performances. If he is in a settlement or populated area, he can shout, sing, or otherwise make himself noticed in order to attract an audience to his impromptu stage. The size of the crowd depends on the local population, but typically is a number of people equal to 1/2 the bard's class level <span class=\"char-style-override-9\">&times;</span> the result of the bard's Perform check. The crowd gathers over the next 1d10 rounds. If the bard fails to engage the crowd (such as by performing, kissing babies, trying to use fascinate, and so on), it disperses over the next 1d10 rounds. This ability replaces lore master.</p>", 
-                    "name": "Gather Crowd", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Celebrity/Bardic Performance/Gather Crowd", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Ultimate Magic", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"shining-star\">At 8th level, the celebrity has learned how to focus attention on himself so thoroughly that even the presence of danger does not distract his adoring crowd. When using fascinate, a target making a save to break the effect because of a potential threat takes a &ndash;4 penalty on that save, and even obvious threats require a save rather than automatically breaking the effect. Creatures affected by the bard's fascinate ability ignore the shaken condition. The ability replaces dirge of doom.</p>", 
-                    "name": "Shining Star", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Celebrity/Bardic Performance/Shining Star", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Ultimate Magic", 
-                    "type": "ability"
-                }
-            ], 
-            "name": "Bardic Performance", 
-            "source": "Ultimate Magic"
+          "body": "<p id=\"shining-star\">At 8th level, the celebrity has learned how to focus attention on himself so thoroughly that even the presence of danger does not distract his adoring crowd. When using fascinate, a target making a save to break the effect because of a potential threat takes a &ndash;4 penalty on that save, and even obvious threats require a save rather than automatically breaking the effect. Creatures affected by the bard's fascinate ability ignore the shaken condition. The ability replaces dirge of doom.</p>",
+          "name": "Shining Star",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Celebrity/Bardic Performance/Shining Star",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Ultimate Magic",
+          "type": "ability"
         }
-    ]
+      ],
+      "name": "Выступление барда",
+      "source": "Ultimate Magic",
+      "engName": "Bardic Performance"
+    }
+  ],
+  "engName": "Celebrity",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Знаменитый:</b> На 1-м уровне знаменитость может выбрать регион, в котором он знаменит, и в этом регионе местные жители, скорее всего, будут положительно реагировать на барда. Бард получает бонус на проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> в этой области и влиять на людей из этой области.</p>\n<p class=\"indent\">На 1-м уровне этот регион является поселением или поселениями с общей численностью населения 1 000 человек или менее, и модификатор проверок <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> равен +1. По мере того, как знаменитость становится все более известной, о нем узнают дополнительные области (обычно места, где он жил или путешествовал, или поселения, прилегающие к тем, где он известен), и его бонусы распространяются на еще большее количество людей. На 5-м уровне регион представляет собой поселение или поселения с общим населением не более 5 000 человек, а также модификатор <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> равен +2. На 9-м уровне регион - это населенный пункт или населенные пункты с общей численностью населения до 25 000 человек, а модификатор <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> равен +3. На 13-м уровне регион является поселением или населенные пункты с общим населением до 100 000 человек, с модификатором <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> +4. На 17-м уровне и выше, знания о барде распространились далеко, и большинство цивилизованных людей знают о нем (по усмотрению ведущего), модификатор барда к проверкам <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> равен +5.</p>\n<p class=\"indent\">Эта способность заменяет Песнь Отваги.</p>\n<p class=\"indent\"><b>Выступление барда:</b> знаменитости получает следующие виды выступления барда.</p>\n<p class=\"indent\"><dfn>Собирающий Толпу (Экс):</dfn> На 5-м уровне знаменитость умеет привлекать аудиторию к своим выступлениям. Если он находится в поселении или населённом пункте, он может зазывать, петь или иным образом делать себя заметным, чтобы привлечь аудиторию к его импровизации. Размер толпы зависит от местного населения, но, как правило, это количество людей, равное 1/2 уровня класса барда x результат проверки <a href=\"/skill/perform\" class=\"link\">Исполнения</a> барда. Толпа собирается в течение следующих <a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a> раундов. Бард не может вовлечь толпу (например, выступая, целуя младенцев, пытаясь использовать завораживание и т. д.), эффект рассеивается в течение следующих <a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a> раундов.</p>\n<p class=\"indent\">Эта способность заменяет Хранитель Знаний.</p>\n<p class=\"indent\"><dfn>Сияющая Звезда (Св):</dfn> На 8-м уровне знаменитость научилась так тщательно концентрировать внимание на себе, что даже присутствие опасности не отвлекает его обожающую толпу. При использовании завораживания цель может пройти испытание, чтобы сломать эффект из-за потенциальной угрозы, но получает штраф -4 на этот спасбросок, и даже очевидные угрозы требуют спасброска, а не автоматического разрушения эффекта. Существа, на которых воздействует способность барда завораживание, игнорируют условие потрясения.</p>\n<p class=\"indent\">Эта способность заменяет Погребальная песнь.</p>"
 }

@@ -1,60 +1,75 @@
 {
-    "body": "<p>Some magic items are heretical by nature, enabling the unfaithful to spread wickedness. Iconoclasts seek out and remove such crutches, cleansing the taint these items exude.</p>", 
-    "name": "Iconoclast", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Iconoclast", 
-    "type": "class_archetype", 
-    "subtype": "inquisitor", 
-    "sections": [
-        {
-            "body": "<p id=\"shake-effects\">At 1st level, an iconoclast gains a +2 bonus on all saving throws against effects that come from a magic item. This ability replaces monster lore.</p>", 
-            "name": "Shake Effects", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Iconoclast/Shake Effects", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"detect-magic\">At 2nd level, an iconoclast gains the ability to <i>detect magic</i> at will. This ability replaces <i>detect alignment</i>.</p>", 
-            "name": "Detect Magic", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Iconoclast/Detect Magic", 
-            "ability_types": {
-                "ability_type": "Spell-Like"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"dispelling-attack\">At 5th level, once per day as a standard action, an iconoclast can make a melee or ranged attack against an opponent, and if she hits, she can affect that opponent as if she had cast <i>dispel magic</i>, using the targeted dispel option. If she misses, this ability is wasted. Use her inquisitor level as the caster level of the <i>dispel magic</i> effect. This ability replaces <i>discern lies</i>. </p>", 
-            "name": "Dispelling Attack", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Iconoclast/Dispelling Attack", 
-            "ability_types": {
-                "ability_type": "Spell-Like"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"negating-critical\">At 14th level, when an iconoclast confirms a critical hit, the creature she hit must succeed at a Fortitude save at DC 10 + 1/2 the iconoclast's caster level + the iconoclast's Wisdom modifier for each non-artifact magic item the target is wearing or carrying. On a failed saving throw, the target of the critical hit can neither use nor gain benefit from any minor magic item for 1d4 rounds. This ability can be used in conjunction with critical feats. This ability replaces exploit weakness.</p>", 
-            "name": "Negating Critical", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Iconoclast/Negating Critical", 
-            "ability_types": {
-                "ability_type": "Spell-Like"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"destroy-artifact\">At 20th level, an iconoclast has the ability to destroy minor artifacts. The iconoclast must have possession of the minor artifact for at least a week, which she must spend in uninterrupted contemplation of the nature of the artifact. At the end of that week, she makes a DC 30 Spellcraft check to unweave the fabric of the item, and if she is successful, the artifact is destroyed. If the iconoclast fails, she cannot try to destroy the artifact again with this ability, but another iconoclast can. This ability replaces true judgment.</p>", 
-            "name": "Destroy Artifact", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Iconoclast/Destroy Artifact", 
-            "ability_types": {
-                "ability_type": "Spell-Like"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Некоторые магические изделия еретичны по своей природе, позволяя неверным распространять зло. Иконоборцы ищут и снимают такие костыли, очищая мир от загрязнения, выделяемого этими предметами.</p>",
+  "name": "Иконоборец",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Iconoclast",
+  "type": "class_archetype",
+  "subtype": "inquisitor",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Эффекты Встряхивания (Экс):</b> На 1 уровне иконоборец получает бонус +2 ко всем испытаниям против эффектов, исходящих от магического предмета.</p>\n<p class=\"indent\">Эта способность заменяет Знание Монстров.</p>",
+      "name": "Эффекты Встряхивания (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Iconoclast/Shake Effects",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Shake Effects"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Обнаружение Магии (Пс):</b> На 2 уровне иконоборец получает способность обнаруживать магию по желанию как <a href=\"/spell/detectMagic\" class=\"link\">обнаружение магии</a>.</p>\n<p class=\"indent\">Эта способность заменяет Обнаружить Мировоззрение.</p>",
+      "name": "Обнаружение Магии (Пс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Iconoclast/Detect Magic",
+      "ability_types": {
+        "ability_type": "Spell-Like"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Detect Magic"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Рассеивающая Атака (Пс):</b> на 5-м уровне один раз в день в качестве основного действия иконоборец может совершать рукопашную или дальнобойную атаку по противнику, и если он попадет, он может воздействовать на этого противника, как если бы он применил <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>, используя вариант прицельного рассеивания. Если он промахивается, эта способность теряется. Используйте его уровень инквизитора как уровень заклинателя для эффекта рассеивания магии.</p>\n<p class=\"indent\">Эта способность заменяет Выявление Лжи.</p>",
+      "name": "Рассеивающая Атака (Пс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Iconoclast/Dispelling Attack",
+      "ability_types": {
+        "ability_type": "Spell-Like"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Dispelling Attack"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Отрицание Критического Удара (Пс):</b> на 14-м уровне, когда иконоборец подтверждает критическое попадание, существо, в которое он попал, должно преуспеть в испытании Стойкости со СЛ 10 + 1/2 уровень заклинателя иконоборца + модификатор <a href=\"/skill/wisdom\" class=\"link\">Мудрости</a> иконоборца за каждый имеющийся магический предмет (не артефакт). При неудачной проверке испытания цель критического попадания не может ни использовать, ни получить выгоду от любого магического предмета в течение <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раундов. Эту способность можно использовать вместе с критическими чертами.</p>\n<p class=\"indent\">Эта способность заменяет Использовать Уязвимость.</p>",
+      "name": "Отрицание Критического Удара (Пс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Iconoclast/Negating Critical",
+      "ability_types": {
+        "ability_type": "Spell-Like"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Negating Critical"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Уничтожить Артефакт (Пс):</b> На 20-м уровне иконоборец имеет способность уничтожать малые артефакты. Иконоборец должен владеть малым артефактом не менее недели, которую он должен провести в непрерывном созерцании природы артефакта. В конце этой недели он делает проверку СЛ 30 <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a>, чтобы расплести ткань предмета, и в случае успеха артефакт уничтожается. Если иконоборец терпит неудачу, он не может попытаться снова уничтожить артефакт этой способностью, но другой иконоборец может.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Приговор.</p>",
+      "name": "Уничтожить Артефакт (Пс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Iconoclast/Destroy Artifact",
+      "ability_types": {
+        "ability_type": "Spell-Like"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Destroy Artifact"
+    }
+  ],
+  "engName": "Iconoclast",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Эффекты Встряхивания (Экс):</b> На 1 уровне иконоборец получает бонус +2 ко всем испытаниям против эффектов, исходящих от магического предмета.</p>\n<p class=\"indent\">Эта способность заменяет Знание Монстров.</p>\n<p class=\"indent\"><b>Обнаружение Магии (Пс):</b> На 2 уровне иконоборец получает способность обнаруживать магию по желанию как <a href=\"/spell/detectMagic\" class=\"link\">обнаружение магии</a>.</p>\n<p class=\"indent\">Эта способность заменяет Обнаружить Мировоззрение.</p>\n<p class=\"indent\"><b>Рассеивающая Атака (Пс):</b> на 5-м уровне один раз в день в качестве основного действия иконоборец может совершать рукопашную или дальнобойную атаку по противнику, и если он попадет, он может воздействовать на этого противника, как если бы он применил <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>, используя вариант прицельного рассеивания. Если он промахивается, эта способность теряется. Используйте его уровень инквизитора как уровень заклинателя для эффекта рассеивания магии.</p>\n<p class=\"indent\">Эта способность заменяет Выявление Лжи.</p>\n<p class=\"indent\"><b>Отрицание Критического Удара (Пс):</b> на 14-м уровне, когда иконоборец подтверждает критическое попадание, существо, в которое он попал, должно преуспеть в испытании Стойкости со СЛ 10 + 1/2 уровень заклинателя иконоборца + модификатор <a href=\"/skill/wisdom\" class=\"link\">Мудрости</a> иконоборца за каждый имеющийся магический предмет (не артефакт). При неудачной проверке испытания цель критического попадания не может ни использовать, ни получить выгоду от любого магического предмета в течение <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раундов. Эту способность можно использовать вместе с критическими чертами.</p>\n<p class=\"indent\">Эта способность заменяет Использовать Уязвимость.</p>\n<p class=\"indent\"><b>Уничтожить Артефакт (Пс):</b> На 20-м уровне иконоборец имеет способность уничтожать малые артефакты. Иконоборец должен владеть малым артефактом не менее недели, которую он должен провести в непрерывном созерцании природы артефакта. В конце этой недели он делает проверку СЛ 30 <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a>, чтобы расплести ткань предмета, и в случае успеха артефакт уничтожается. Если иконоборец терпит неудачу, он не может попытаться снова уничтожить артефакт этой способностью, но другой иконоборец может.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Приговор.</p>"
 }

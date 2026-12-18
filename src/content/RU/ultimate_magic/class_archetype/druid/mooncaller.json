@@ -1,50 +1,64 @@
 {
-    "body": "<p>A mooncaller is bound to the subtle influences of the ever-changing moon and its endless cycles from light to dark and back again. </p>", 
-    "name": "Mooncaller", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Mooncaller", 
-    "type": "class_archetype", 
-    "subtype": "druid", 
-    "sections": [
-        {
-            "body": "<p id=\"night-sight\">At 2nd level, a mooncaller gains low-light vision. If she already has low-light vision, she gains darkvision with a range of 30 feet. If she already has darkvision, the range of her darkvision is increased by 30 feet. This ability replaces woodland stride. </p>", 
-            "name": "Night Sight", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Mooncaller/Night Sight", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"resist-call-of-the-wild\">At 4th level, a mooncaller gains a +4 bonus on saving throws to avoid confusion, daze, feeblemind, and insanity effects. She also gains a +4 bonus against the exceptional, spell-like, and supernatural abilities of creatures with the shapechanger subtype. This ability replaces resist nature's lure. </p>", 
-            "name": "Resist Call of the Wild", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Mooncaller/Resist Call of the Wild", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"purity-of-body\">At 9th level, a mooncaller gains immunity to all diseases, including supernatural and magical diseases. This ability replaces venom immunity. </p>", 
-            "name": "Purity of Body", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Mooncaller/Purity of Body", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"wolfsbane\">At 13th level, a mooncaller gains DR 3/silver, increasing to DR 4/silver at 16th level and DR 5/silver at 19th level. This ability replaces a thousand faces. </p>", 
-            "name": "Wolfsbane", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Mooncaller/Wolfsbane", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Взывающий к луне связан с тонкими влияниями постоянно меняющейся луны и ее бесконечных циклов от света к темноте и обратно.</p>",
+  "name": "Взывающий К Луне",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Mooncaller",
+  "type": "class_archetype",
+  "subtype": "druid",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Ночной Прицел (Экс):</b> На 2-м уровне, взывающий к луне получает сумеречное зрение. Если у него уже есть сумеречное зрение, он получает ночное зрение с диапазоном 30 футов. Если у него уже есть ночное зрение, дальность его ночного зрения увеличивается на 30 футов.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>",
+      "name": "Ночной Прицел (Экс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Mooncaller/Night Sight",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Night Sight"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Сопротивление Зову Дикой Природы (Экс):</b> На 4-м уровне, взывающий к луне получает +4 бонус на испытания, чтобы избежать эффектов замешательства, ступора, слабоумия и безумия. Он также получает бонус +4 к экстраординарным, псевдозаклинаниям и сверхъестественным способностям существ с подтипом перевертыш.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>",
+      "name": "Сопротивление Зову Дикой Природы (Экс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Mooncaller/Resist Call of the Wild",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Resist Call of the Wild"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Чистота Тела (Экс):</b> На 9-м уровне, взывающий к луне получает иммунитет ко всем болезням, включая сверхъестественные и магические.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость К Ядам.</p>",
+      "name": "Чистота Тела (Экс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Mooncaller/Purity of Body",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Purity of Body"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Волчья Отповедь (Св):</b> На 13-м уровне, взывающий к луне получает СУ 3/серебро, увеличиваясь до СУ 4/серебро на 16-м уровне и СУ 5/серебро на 19-м уровне.</p>\n<p class=\"indent\">Эта способность заменяет Тысячу Лиц.</p>",
+      "name": "Волчья Отповедь (Св)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Mooncaller/Wolfsbane",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Wolfsbane"
+    }
+  ],
+  "engName": "Mooncaller",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Ночной Прицел (Экс):</b> На 2-м уровне, взывающий к луне получает сумеречное зрение. Если у него уже есть сумеречное зрение, он получает ночное зрение с диапазоном 30 футов. Если у него уже есть ночное зрение, дальность его ночного зрения увеличивается на 30 футов.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>\n<p class=\"indent\"><b>Сопротивление Зову Дикой Природы (Экс):</b> На 4-м уровне, взывающий к луне получает +4 бонус на испытания, чтобы избежать эффектов замешательства, ступора, слабоумия и безумия. Он также получает бонус +4 к экстраординарным, псевдозаклинаниям и сверхъестественным способностям существ с подтипом перевертыш.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>\n<p class=\"indent\"><b>Чистота Тела (Экс):</b> На 9-м уровне, взывающий к луне получает иммунитет ко всем болезням, включая сверхъестественные и магические.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость К Ядам.</p>\n<p class=\"indent\"><b>Волчья Отповедь (Св):</b> На 13-м уровне, взывающий к луне получает СУ 3/серебро, увеличиваясь до СУ 4/серебро на 16-м уровне и СУ 5/серебро на 19-м уровне.</p>\n<p class=\"indent\">Эта способность заменяет Тысячу Лиц.</p>"
 }

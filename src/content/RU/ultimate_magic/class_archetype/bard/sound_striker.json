@@ -1,38 +1,49 @@
 {
-    "body": "<p>They say that words can cut deeper than any blade, and the sound striker proves this true. Using music and words as a weapon, he can focus his performances into a deadly delivery.</p>", 
-    "name": "Sound Striker", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Sound Striker", 
-    "type": "class_archetype", 
-    "subtype": "bard", 
-    "sections": [
+  "body": "<p>Говорят, что слова могут резать глубже любого клинка, и ранящий звуком доказывает это. Используя музыку и слова в качестве оружия, он может сосредоточить свои выступления на смертельном поединке.</p>",
+  "name": "Ранящий Звуком",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Sound Striker",
+  "type": "class_archetype",
+  "subtype": "bard",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Выступление барда:</b> Ранящий звуком получает следующие типы выступлений барда. Ни одно выступление не может быть выполнено быстрее, чем основное действие.</p>\n<p class=\"indent\"><dfn>Удар Словом (Св):</dfn> На 3-м уровне ранящий звуком бард может провести 1 раунд выступления барда в качестве основного действия, чтобы направить взрыв звуковых слов на существо или объект. Это выступление наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов урона плюс уровень барда предмету или половину этого урона живому существу.</p>\n<p class=\"indent\">Это выступление заменяет Песнь Мастерства.</p>\n<p class=\"indent\"><dfn>Странные слова (Weird Words) (Св):</dfn> начиная с 6 уровня бард может начать выступление (всегда в качестве основного действия), чтобы произнести до одного слова за 4 уровня барда, наполненного звуковой энергией. Каждое слово наносит <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> урона звуком в качестве дистанционной атаки касанием с дистанцией 30 футов. Бард добавляет свой модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> к урону странными словами. Несколько слов, поражающих одну и ту же цель, складываются в одну мощную атаку, применяя устойчивость к стихии и модификаторы к проверкам урона только один раз. Бард может нацеливать все слова на одну и ту же или разные цели, но он высвобождает все слова одновременно. Каждое слово тратит 1 раунд выступления барда. Это выступление заменяет <i><a href=\"/spell/suggestion\" class=\"link\">внушение</a></i>.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p id=\"bardic-performance\">A sound striker gains the following type of bardic performance. Neither performance can be performed more quickly than a standard action.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p id=\"wordstrike\">At 3rd level, the sound striker bard can spend 1 round of bardic performance as a standard action to direct a burst of sonically charged words at a creature or object. This performance deals 1d4 points of damage plus the bard's level to an object, or half this damage to a living creature. This performance replaces inspire competence.</p>", 
-                    "name": "Wordstrike", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Sound Striker/Bardic Performance/Wordstrike", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Ultimate Magic", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"weird-words\">At 6th level, a sound striker can start a performance as a standard action, lashing out with 1 potent sound per bard level (maximum 10), each sound affecting one target within 30 feet. These are ranged touch attacks. Each weird word deals 1d8 points of damage plus the bard's Charisma bonus (Fortitude half), and the bard chooses whether it deals bludgeoning, piercing, or slashing damage for each word. This performance replaces <i>suggestion</i>. </p>", 
-                    "name": "Weird Words", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Sound Striker/Bardic Performance/Weird Words", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Ultimate Magic", 
-                    "type": "ability"
-                }
-            ], 
-            "name": "Bardic Performance", 
-            "source": "Ultimate Magic"
+          "body": "<p id=\"wordstrike\">At 3rd level, the sound striker bard can spend 1 round of bardic performance as a standard action to direct a burst of sonically charged words at a creature or object. This performance deals 1d4 points of damage plus the bard's level to an object, or half this damage to a living creature. This performance replaces inspire competence.</p>",
+          "name": "Wordstrike",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Sound Striker/Bardic Performance/Wordstrike",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Ultimate Magic",
+          "type": "ability"
+        },
+        {
+          "body": "<p id=\"weird-words\">At 6th level, a sound striker can start a performance as a standard action, lashing out with 1 potent sound per bard level (maximum 10), each sound affecting one target within 30 feet. These are ranged touch attacks. Each weird word deals 1d8 points of damage plus the bard's Charisma bonus (Fortitude half), and the bard chooses whether it deals bludgeoning, piercing, or slashing damage for each word. This performance replaces <i>suggestion</i>. </p>",
+          "name": "Weird Words",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Sound Striker/Bardic Performance/Weird Words",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Ultimate Magic",
+          "type": "ability"
         }
-    ]
+      ],
+      "name": "Выступление барда",
+      "source": "Ultimate Magic",
+      "engName": "Bardic Performance"
+    }
+  ],
+  "engName": "Sound Striker",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Выступление барда:</b> Ранящий звуком получает следующие типы выступлений барда. Ни одно выступление не может быть выполнено быстрее, чем основное действие.</p>\n<p class=\"indent\"><dfn>Удар Словом (Св):</dfn> На 3-м уровне ранящий звуком бард может провести 1 раунд выступления барда в качестве основного действия, чтобы направить взрыв звуковых слов на существо или объект. Это выступление наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов урона плюс уровень барда предмету или половину этого урона живому существу.</p>\n<p class=\"indent\">Это выступление заменяет Песнь Мастерства.</p>\n<p class=\"indent\"><dfn>Странные слова (Weird Words) (Св):</dfn> начиная с 6 уровня бард может начать выступление (всегда в качестве основного действия), чтобы произнести до одного слова за 4 уровня барда, наполненного звуковой энергией. Каждое слово наносит <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> урона звуком в качестве дистанционной атаки касанием с дистанцией 30 футов. Бард добавляет свой модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> к урону странными словами. Несколько слов, поражающих одну и ту же цель, складываются в одну мощную атаку, применяя устойчивость к стихии и модификаторы к проверкам урона только один раз. Бард может нацеливать все слова на одну и ту же или разные цели, но он высвобождает все слова одновременно. Каждое слово тратит 1 раунд выступления барда. Это выступление заменяет <i><a href=\"/spell/suggestion\" class=\"link\">внушение</a></i>.</p>"
 }

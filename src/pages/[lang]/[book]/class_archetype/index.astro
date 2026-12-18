@@ -1,0 +1,231 @@
+---
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+
+type ArchetypeRow = {
+  slug: string;
+  name: string;
+  engName: string;
+  parentClass: string;
+  source: string;
+};
+
+export async function getStaticPaths() {
+  const safeFs = (absPath: string) =>
+    process.platform === 'win32' && !absPath.startsWith('\\\\?\\')
+      ? `\\\\?\\${absPath}`
+      : absPath;
+
+  const contentRoot = path.resolve(process.cwd(), 'src', 'content');
+  const paths: { params: { lang: string; book: string } }[] = [];
+
+  for (const lang of ['RU', 'ENG']) {
+    const langRoot = path.join(contentRoot, lang);
+    const bookDirs = await fs
+      .readdir(safeFs(langRoot), { withFileTypes: true })
+      .catch(() => []);
+
+    for (const b of bookDirs) {
+      if (!b.isDirectory()) continue;
+      const archRoot = path.join(langRoot, b.name, 'class_archetype');
+      try {
+        await fs.access(safeFs(archRoot));
+        paths.push({ params: { lang, book: b.name } });
+      } catch {
+        // В книге нет раздела class_archetype
+      }
+    }
+  }
+
+  return paths;
+}
+
+const { lang = 'RU', book = '' } = Astro.params;
+const isRu = lang.toUpperCase() === 'RU';
+const bookMeta = getBookMeta(book);
+const bookTitle = isRu ? bookMeta.ruTitle : bookMeta.engTitle;
+
+const safeFs = (absPath: string) =>
+  process.platform === 'win32' && !absPath.startsWith('\\\\?\\')
+    ? `\\\\?\\${absPath}`
+    : absPath;
+
+const archRoot = path.resolve(
+  process.cwd(),
+  'src',
+  'content',
+  lang,
+  book,
+  'class_archetype'
+);
+
+const rows: ArchetypeRow[] = [];
+
+async function walk(dir: string) {
+  const entries = await fs
+    .readdir(safeFs(dir), { withFileTypes: true })
+    .catch(() => []);
+  for (const entry of entries) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      await walk(full);
+    } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.json')) {
+      try {
+        const raw = await fs.readFile(safeFs(full), 'utf-8');
+        const d = JSON.parse(raw);
+        const rel = path
+          .relative(archRoot, full)
+          .replace(/\\/g, '/')
+          .replace(/\.json$/i, '');
+        const parts = rel.split('/');
+        const folderClass = parts.length > 1 ? parts[0] : '';
+        const parentClass = String(
+          d.class || d.parent_class || d.subtype || folderClass || ''
+        ).trim();
+
+        rows.push({
+          slug: rel,
+          name: String(d.name || parts[parts.length - 1]),
+          engName: String(d.engName || d.eng_name || ''),
+          parentClass,
+          source: String(d.source || ''),
+        });
+      } catch {
+        // Пропускаем битый JSON
+      }
+    }
+  }
+}
+
+await walk(archRoot);
+rows.sort(
+  (a, b) =>
+    a.parentClass.localeCompare(b.parentClass, isRu ? 'ru' : 'en') ||
+    a.name.localeCompare(b.name, isRu ? 'ru' : 'en')
+);
+
+const classes = Array.from(
+  new Set(rows.map((r) => r.parentClass).filter(Boolean))
+).sort((a, b) => a.localeCompare(b, isRu ? 'ru' : 'en'));
+---
+
+<Layout title={`Архетипы классов — ${bookTitle} (${lang})`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}`}>{bookTitle}</AppLink> /
+    <span>Архетипы классов</span>
+  </div>
+
+  <div class="card">
+    <div class="arch-head">
+      <div>
+        <h1>{isRu ? 'Архетипы классов' : 'Class Archetypes'}</h1>
+        <p class="arch-sub">
+          {bookTitle} · найдено: <strong id="arch-count">{rows.length}</strong>
+        </p>
+      </div>
+
+      <div class="arch-filters">
+        {classes.length > 0 && (
+          <select id="arch-class">
+            <option value="">{isRu ? 'Все классы' : 'All classes'}</option>
+            {classes.map((cls) => (
+              <option value={cls}>{cls.replace(/_/g, ' ')}</option>
+            ))}
+          </select>
+        )}
+        <input
+          type="search"
+          id="arch-search"
+          placeholder={isRu ? 'Поиск по названию или классу...' : 'Search archetype...'}
+        />
+      </div>
+    </div>
+
+    <table id="arch-table">
+      <thead>
+        <tr>
+          <th>{isRu ? 'Архетип' : 'Archetype'}</th>
+          <th>{isRu ? 'Класс' : 'Class'}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr
+            data-class={r.parentClass}
+            data-q={`${r.name} ${r.engName} ${r.parentClass}`.toLowerCase()}
+          >
+            <td>
+              <AppLink href={`/${lang}/${book}/class_archetype/${r.slug}`} class="arch-link">
+                {r.name}
+              </AppLink>
+              {isRu && r.engName && r.engName !== r.name && (
+                <div class="arch-eng">{r.engName}</div>
+              )}
+            </td>
+            <td class="cap">{r.parentClass.replace(/_/g, ' ') || '—'}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <style>
+    .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
+    .breadcrumbs a { color: var(--accent); text-decoration: none; }
+    .arch-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      margin-bottom: 0.75rem;
+    }
+    .arch-head h1 { margin: 0; color: var(--accent); }
+    .arch-sub { margin: 0.2rem 0 0; font-size: 0.9rem; color: var(--muted); }
+    .arch-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .arch-filters input,
+    .arch-filters select {
+      padding: 0.42rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: #fff;
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+    .arch-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .arch-link:hover { text-decoration: underline; }
+    .arch-eng { font-size: 0.78rem; color: var(--muted); }
+    .cap { text-transform: capitalize; }
+  </style>
+
+  <script is:inline>
+    const searchEl = document.getElementById('arch-search');
+    const classEl = document.getElementById('arch-class');
+    const countEl = document.getElementById('arch-count');
+    const rows = Array.from(document.querySelectorAll('#arch-table tbody tr'));
+
+    function applyArchFilter() {
+      const q = searchEl ? searchEl.value.trim().toLowerCase() : '';
+      const cls = classEl ? classEl.value : '';
+      let visible = 0;
+
+      rows.forEach((tr) => {
+        const matchCls = !cls || tr.getAttribute('data-class') === cls;
+        const matchQ = !q || (tr.getAttribute('data-q') || '').includes(q);
+        const show = matchCls && matchQ;
+        tr.style.display = show ? '' : 'none';
+        if (show) visible += 1;
+      });
+
+      if (countEl) countEl.textContent = String(visible);
+    }
+
+    if (searchEl) searchEl.addEventListener('input', applyArchFilter);
+    if (classEl) classEl.addEventListener('change', applyArchFilter);
+  </script>
+</Layout>

@@ -1,77 +1,94 @@
 {
-    "body": "<p>Most paladins rush into battle, meeting evil toe-to-toe. The divine hunter prefers to engage evil from afar, striking down her foes before they can threaten her allies.</p>", 
-    "name": "Divine Hunter", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter", 
-    "type": "class_archetype", 
-    "subtype": "paladin", 
-    "sections": [
-        {
-            "body": "<p id=\"precise-shot\">A divine hunter gains Precise Shot as a bonus feat at 1st level, even if she doesn't meet the prerequisites. This ability replaces her Heavy Armor Proficiency.</p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Precise Shot", 
-            "type": "section", 
-            "name": "Precise Shot", 
-            "source": "Ultimate Combat"
-        }, 
-        {
-            "body": "<p id=\"shared-precision\">At 3rd level, when a divine hunter hits a creature with a ranged attack, she grants her allies within 10 feet of her the benefit of the Precise Shot feat against that target until the start of her next turn. Her allies must remain within 10 feet of her, and must be able both to see and hear the divine hunter to gain this benefit. This ability replaces aura of courage. </p>", 
-            "name": "Shared Precision", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Shared Precision", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"divine-bond\">At 5th level, a divine hunter forms a bond with her deity. This functions as the paladin's divine bond ability, except the bond must always take the form of a ranged or throwing weapon (excluding ammunition). In addition to the listed abilities, a divine hunter can add the <i>distance</i>, <i>returning</i>, or <i>seeking</i> special abilities to her weapon, but she cannot add the <i>defending</i> or <i>disruption</i> special abilities. Special abilities added to throwing weapons function normally when the weapon is used in melee. This ability replaces the standard paladin's divine bond. </p>", 
-            "name": "Divine Bond", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Divine Bond", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"distant-mercy\">At 6th level, a divine hunter can expend two uses of her lay on hand abilities to use her lay on hands ability on a target within 5 feet per paladin level. Distant mercy has no effect on creatures harmed by positive energy, such as undead. This ability replaces the paladin's 6th-level mercy. </p>", 
-            "name": "Distant Mercy", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Distant Mercy", 
-            "ability_types": {
-                "ability_type": "Spell-Like"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"aura-of-care\">At 8th level, a divine hunter and her allies gain a preternatural awareness of each other's position in battle. She and any allies within 10 feet of her no longer provide cover against each other's ranged attacks unless they wish to. Allies who cannot move or otherwise take actions still provide cover, as do flat-footed allies. The divine hunter and her allies must be able to see or hear each other to use this ability. This ability replaces aura of resolve.</p>", 
-            "name": "Aura of Care", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Aura of Care", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"hunter's-blessing\">At 11th level, a divine hunter can expend a use of her smite evil ability as a swift action to grant herself and all allies within 10 feet the Deadly Aim, Precise Shot, and Improved Precise Shot feats, even if they lack the prerequisites. The effects last for 1 minute. Evil creatures gain no benefit from this ability. This ability replaces aura of justice.</p>", 
-            "name": "Hunter's Blessing", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Hunters Blessing", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"righteous-hunter\">At 14th level, a divine hunter's ranged weapons are treated as good-aligned for the purposes of overcoming damage reduction. Any ranged attacks made by an ally within 10 feet of her are likewise treated as good-aligned for the purposes of overcoming damage reduction.</p><p>This ability functions only while the divine hunter is conscious. This ability replaces aura of faith.</p>", 
-            "name": "Righteous Hunter", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Righteous Hunter", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Большинство паладинов бросаются в бой, встречая зло. Божественный охотник предпочитает сражаться со злом издалека, поражая своих врагов, прежде чем они смогут угрожать его союзникам.</p>",
+  "name": "Божественный Охотник",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter",
+  "type": "class_archetype",
+  "subtype": "paladin",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Прицельная Стрельба:</b> Божественный охотник получает черту <a href=\"/feat/preciseShot\" class=\"link\">Прицельная Стрельба</a> в качестве дополнительной на 1-м уровне, даже если он не соответствует предварительным условиям.</p>\n<p class=\"indent\">Эта способность заменяет черту Ношение Тяжелой Брони.</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Precise Shot",
+      "type": "section",
+      "name": "Прицельная Стрельба",
+      "source": "Ultimate Combat",
+      "engName": "Precise Shot"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Общая Точность (Св):</b> На 3-м уровне, когда божественный охотник поражает существо дальнобойной атакой, он дает своим союзникам в пределах 10 футов преимущество черты <a href=\"/feat/preciseShot\" class=\"link\">Прицельная Стрельба</a> против этой цели до начала ее следующего хода. Все союзники должны оставаться в пределах 10 футов от божественного охотника и должны иметь возможность видеть и слышать его, чтобы получить это преимущество.</p>\n<p class=\"indent\">Эта способность заменяет черту Аура Доблести.</p>",
+      "name": "Общая Точность (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Shared Precision",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Shared Precision"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Связь С Божеством (Св):</b> На 5-м уровне божественный охотник устанавливает связь со своим божеством. Это действует как способность Связь С Божеством паладина, за исключением того, что связь всегда должна принимать форму дальнего или метательного оружия (за исключением боеприпасов). В дополнение к перечисленным способностям божественный охотник может добавить особые способности дальнобойное, возвращающееся или ищущее к своему оружию, но не может добавить особые способности защитное или разрушительное. Особые способности, добавленные к метательному оружию, работают нормально, когда оружие используется в рукопашной.</p>\n<p class=\"indent\">Эта способность заменяет стандартную черту Связь С Божеством.</p>",
+      "name": "Связь С Божеством (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Divine Bond",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Divine Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дистанционное Избавление (Пс):</b> На 6 уровне божественный охотник может расходовать два раза своей способности возложения рук на цель в пределах 5 футов за уровень паладина. Дистанционное Избавление не действует на существ, которым наносит вред положительная энергия, таких как нежить.</p>\n<p class=\"indent\">Эта способность заменяет черту Избавление 6-го уровня паладина.</p>",
+      "name": "Дистанционное Избавление (Пс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Distant Mercy",
+      "ability_types": {
+        "ability_type": "Spell-Like"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Distant Mercy"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Аура Заботы (Св):</b> На 8-м уровне божественный охотник и его союзники получают предварительное представление о позиции друг друга в битве. Он и любые союзники в пределах 10 футов от него больше не защищают друг друга от дальних атак, если они этого не хотят. Союзники, которые не могут двигаться или иным образом действовать, по-прежнему обеспечивают укрытие, как и застигнутые врасплох союзники. Божественный охотник и его союзники должны иметь возможность видеть или слышать друг друга, чтобы использовать эту способность.</p>\n<p class=\"indent\">Эта способность заменяет черту Аура Решимости.</p>",
+      "name": "Аура Заботы (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Aura of Care",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Aura of Care"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Благословение Охотника (Св):</b> На 11 уровне божественный охотник может расходовать использование своей способности Сокрушение Зла как быстрое действие, чтобы дать себе и всем союзникам в радиусе 10 футов черты <a href=\"/feat/deadlyAim\" class=\"link\">Убийственная Меткость</a>, <a href=\"/feat/preciseShot\" class=\"link\">Прицельная Стрельба</a> и <a href=\"/feat/improvedPreciseShot\" class=\"link\">Прицельная Стрельба+</a>, даже если им не хватает предпосылок. Эффект длится 1 минуту. Злые существа не получают никакой выгоды от этой способности.</p>\n<p class=\"indent\">Эта способность заменяет черту Аура Справедливости.</p>",
+      "name": "Благословение Охотника (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Hunters Blessing",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Hunter's Blessing"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Праведный Охотник (Св):</b> На 14-м уровне дальнобойное оружие божественного охотника рассматривается как доброе для целей преодоления снижения урона. Любые дальние атаки, совершаемые союзником в пределах 10 футов от него, также рассматриваются как добрые с точки зрения преодоления снижения урона.</p>\n<p class=\"indent\">Эта способность действует только тогда, когда божественный охотник находится в сознании.</p>\n<p class=\"indent\">Эта способность заменяет Аура Веры.</p>",
+      "name": "Праведный Охотник (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Divine Hunter/Righteous Hunter",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Righteous Hunter"
+    }
+  ],
+  "engName": "Divine Hunter",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Прицельная Стрельба:</b> Божественный охотник получает черту <a href=\"/feat/preciseShot\" class=\"link\">Прицельная Стрельба</a> в качестве дополнительной на 1-м уровне, даже если он не соответствует предварительным условиям.</p>\n<p class=\"indent\">Эта способность заменяет черту Ношение Тяжелой Брони.</p>\n<p class=\"indent\"><b>Общая Точность (Св):</b> На 3-м уровне, когда божественный охотник поражает существо дальнобойной атакой, он дает своим союзникам в пределах 10 футов преимущество черты <a href=\"/feat/preciseShot\" class=\"link\">Прицельная Стрельба</a> против этой цели до начала ее следующего хода. Все союзники должны оставаться в пределах 10 футов от божественного охотника и должны иметь возможность видеть и слышать его, чтобы получить это преимущество.</p>\n<p class=\"indent\">Эта способность заменяет черту Аура Доблести.</p>\n<p class=\"indent\"><b>Связь С Божеством (Св):</b> На 5-м уровне божественный охотник устанавливает связь со своим божеством. Это действует как способность Связь С Божеством паладина, за исключением того, что связь всегда должна принимать форму дальнего или метательного оружия (за исключением боеприпасов). В дополнение к перечисленным способностям божественный охотник может добавить особые способности дальнобойное, возвращающееся или ищущее к своему оружию, но не может добавить особые способности защитное или разрушительное. Особые способности, добавленные к метательному оружию, работают нормально, когда оружие используется в рукопашной.</p>\n<p class=\"indent\">Эта способность заменяет стандартную черту Связь С Божеством.</p>\n<p class=\"indent\"><b>Дистанционное Избавление (Пс):</b> На 6 уровне божественный охотник может расходовать два раза своей способности возложения рук на цель в пределах 5 футов за уровень паладина. Дистанционное Избавление не действует на существ, которым наносит вред положительная энергия, таких как нежить.</p>\n<p class=\"indent\">Эта способность заменяет черту Избавление 6-го уровня паладина.</p>\n<p class=\"indent\"><b>Аура Заботы (Св):</b> На 8-м уровне божественный охотник и его союзники получают предварительное представление о позиции друг друга в битве. Он и любые союзники в пределах 10 футов от него больше не защищают друг друга от дальних атак, если они этого не хотят. Союзники, которые не могут двигаться или иным образом действовать, по-прежнему обеспечивают укрытие, как и застигнутые врасплох союзники. Божественный охотник и его союзники должны иметь возможность видеть или слышать друг друга, чтобы использовать эту способность.</p>\n<p class=\"indent\">Эта способность заменяет черту Аура Решимости.</p>\n<p class=\"indent\"><b>Благословение Охотника (Св):</b> На 11 уровне божественный охотник может расходовать использование своей способности Сокрушение Зла как быстрое действие, чтобы дать себе и всем союзникам в радиусе 10 футов черты <a href=\"/feat/deadlyAim\" class=\"link\">Убийственная Меткость</a>, <a href=\"/feat/preciseShot\" class=\"link\">Прицельная Стрельба</a> и <a href=\"/feat/improvedPreciseShot\" class=\"link\">Прицельная Стрельба+</a>, даже если им не хватает предпосылок. Эффект длится 1 минуту. Злые существа не получают никакой выгоды от этой способности.</p>\n<p class=\"indent\">Эта способность заменяет черту Аура Справедливости.</p>\n<p class=\"indent\"><b>Праведный Охотник (Св):</b> На 14-м уровне дальнобойное оружие божественного охотника рассматривается как доброе для целей преодоления снижения урона. Любые дальние атаки, совершаемые союзником в пределах 10 футов от него, также рассматриваются как добрые с точки зрения преодоления снижения урона.</p>\n<p class=\"indent\">Эта способность действует только тогда, когда божественный охотник находится в сознании.</p>\n<p class=\"indent\">Эта способность заменяет Аура Веры.</p>"
 }

@@ -7,6 +7,8 @@ import { CONTENT_CATEGORIES } from '../lib/contentSchema.ts';
 const CONTENT_ROOT = path.resolve(process.cwd(), 'src', 'content');
 const ENG_ROOT = path.resolve(CONTENT_ROOT, 'ENG');
 const RU_ROOT = path.resolve(CONTENT_ROOT, 'RU');
+const CACHE_TTL_MS = 60_000;
+const READ_BATCH = 64;
 
 const CAT_LABELS: Record<string, string> = Object.fromEntries(
   Object.entries(CONTENT_CATEGORIES).map(([key, meta]) => [
@@ -16,33 +18,11 @@ const CAT_LABELS: Record<string, string> = Object.fromEntries(
 );
 
 const SKIP_KEYS = new Set([
-  'type',
-  'url',
-  'source',
-  'subtype',
-  'companion_category',
-  'alias',
-  'engName',
-  'eng_name',
-  'translator',
-  'translator_ru',
-  'helpers',
-  'cr',
-  'mr',
-  'strength',
-  'dexterity',
-  'constitution',
-  'intelligence',
-  'wisdom',
-  'charisma',
-  'base_attack',
-  'cmb',
-  'cmd',
-  'init',
-  'fortitude',
-  'reflex',
-  'will',
-  'xp',
+  'type', 'url', 'source', 'subtype', 'companion_category', 'alias',
+  'engName', 'eng_name', 'translator', 'translator_ru', 'helpers',
+  'cr', 'mr', 'strength', 'dexterity', 'constitution', 'intelligence',
+  'wisdom', 'charisma', 'base_attack', 'cmb', 'cmd', 'init',
+  'fortitude', 'reflex', 'will', 'xp',
 ]);
 
 const IGNORED_WORDS = new Set([
@@ -80,18 +60,20 @@ function getLatinWords(raw: string): string[] {
 
 function inspectJson(node: unknown): { hasCyrillic: boolean; latinFields: string[] } {
   let hasCyrillic = false;
-  const latinFields: string[] = [];
+  const latinFields = new Set<string>();
 
   const walk = (cur: unknown, fieldPath: string) => {
     if (typeof cur === 'string') {
       if (CYRILLIC_RE.test(cur)) hasCyrillic = true;
-      if (getLatinWords(cur).length > 0 && latinFields.length < 8) {
-        latinFields.push(fieldPath.replace(/\[\d+\]/g, '[]'));
+      if (latinFields.size < 8 && getLatinWords(cur).length > 0) {
+        latinFields.add(fieldPath.replace(/\[\d+\]/g, '[]'));
       }
       return;
     }
     if (Array.isArray(cur)) {
-      cur.forEach((item, idx) => walk(item, `${fieldPath}[${idx}]`));
+      for (let i = 0; i < cur.length; i += 1) {
+        walk(cur[i], `${fieldPath}[${i}]`);
+      }
       return;
     }
     if (cur && typeof cur === 'object') {
@@ -103,7 +85,7 @@ function inspectJson(node: unknown): { hasCyrillic: boolean; latinFields: string
   };
 
   walk(node, '');
-  return { hasCyrillic, latinFields: Array.from(new Set(latinFields)) };
+  return { hasCyrillic, latinFields: Array.from(latinFields) };
 }
 
 async function collectJsonFiles(rootDir: string): Promise<string[]> {
@@ -115,14 +97,16 @@ async function collectJsonFiles(rootDir: string): Promise<string[]> {
     } catch {
       return;
     }
+    const subdirs: Promise<void>[] = [];
     for (const entry of entries) {
       const full = path.join(dir, entry.name);
       if (entry.isDirectory()) {
-        await walk(full);
+        subdirs.push(walk(full));
       } else if (entry.isFile() && entry.name.endsWith('.json')) {
         out.push(path.relative(rootDir, full).replace(/\\/g, '/'));
       }
     }
+    if (subdirs.length > 0) await Promise.all(subdirs);
   }
   await walk(rootDir);
   return out;
@@ -145,100 +129,138 @@ type BookRow = {
   none: number;
 };
 
-type PartialItem = {
-  rel: string;
-  book: string;
-  category: string;
-  title: string;
-  fields: string[];
+type PartialTuple = [string, string, string, string, string];
+
+type StatusSnapshot = {
+  rows: GroupRow[];
+  bookRows: BookRow[];
+  categoryList: string[];
+  partialTuples: PartialTuple[];
+  totals: { total: number; full: number; partial: number; none: number };
 };
 
-const [engFiles, ruFiles] = await Promise.all([
-  collectJsonFiles(ENG_ROOT),
-  collectJsonFiles(RU_ROOT),
-]);
-const allFiles = Array.from(new Set([...engFiles, ...ruFiles])).sort();
+const globalCache = globalThis as typeof globalThis & {
+  __pf1eStatusCache?: { ts: number; data: StatusSnapshot };
+};
 
-const groups = new Map<string, GroupRow>();
-const booksMap = new Map<string, BookRow>();
-const categoriesSet = new Set<string>();
-const partialList: PartialItem[] = [];
-
-for (const rel of allFiles) {
-  const parts = rel.split('/');
-  if (parts.length < 3) continue;
-  const [book, category] = parts;
-
-  const groupKey = `${book}::${category}`;
-  categoriesSet.add(category);
-
-  if (!groups.has(groupKey)) {
-    groups.set(groupKey, { book, category, total: 0, full: 0, partial: 0, none: 0 });
-  }
-  if (!booksMap.has(book)) {
-    booksMap.set(book, { book, total: 0, full: 0, partial: 0, none: 0 });
-  }
-  const row = groups.get(groupKey)!;
-  const bRow = booksMap.get(book)!;
-  row.total += 1;
-  bRow.total += 1;
-
-  const ruAbs = path.resolve(RU_ROOT, rel);
-  let parsed: Record<string, any> | null = null;
-  try {
-    const raw = await fs.readFile(toSafeFsPath(ruAbs), 'utf-8');
-    parsed = JSON.parse(raw);
-  } catch {
-    parsed = null;
+async function buildStatusSnapshot(): Promise<StatusSnapshot> {
+  const now = Date.now();
+  const cached = globalCache.__pf1eStatusCache;
+  if (cached && now - cached.ts < CACHE_TTL_MS) {
+    return cached.data;
   }
 
-  if (!parsed) {
-    row.none += 1;
-    bRow.none += 1;
-    continue;
+  const [engFiles, ruFiles] = await Promise.all([
+    collectJsonFiles(ENG_ROOT),
+    collectJsonFiles(RU_ROOT),
+  ]);
+  const ruSet = new Set(ruFiles);
+  const allFiles = Array.from(new Set([...engFiles, ...ruFiles])).sort();
+
+  const groups = new Map<string, GroupRow>();
+  const booksMap = new Map<string, BookRow>();
+  const categoriesSet = new Set<string>();
+  const partialTuples: PartialTuple[] = [];
+
+  for (let i = 0; i < allFiles.length; i += READ_BATCH) {
+    const batch = allFiles.slice(i, i + READ_BATCH);
+    const results = await Promise.all(
+      batch.map(async (rel) => {
+        const parts = rel.split('/');
+        if (parts.length < 3) return null;
+        if (!ruSet.has(rel)) {
+          return { rel, book: parts[0], category: parts[1], state: 'none' as const };
+        }
+        try {
+          const raw = await fs.readFile(toSafeFsPath(path.resolve(RU_ROOT, rel)), 'utf-8');
+          const parsed = JSON.parse(raw) as Record<string, any>;
+          const { hasCyrillic, latinFields } = inspectJson(parsed);
+          if (!hasCyrillic) {
+            return { rel, book: parts[0], category: parts[1], state: 'none' as const };
+          }
+          if (latinFields.length > 0) {
+            return {
+              rel,
+              book: parts[0],
+              category: parts[1],
+              state: 'partial' as const,
+              title: String(parsed?.name || path.basename(rel, '.json')),
+              fields: latinFields.join(', '),
+            };
+          }
+          return { rel, book: parts[0], category: parts[1], state: 'full' as const };
+        } catch {
+          return { rel, book: parts[0], category: parts[1], state: 'none' as const };
+        }
+      })
+    );
+
+    for (const item of results) {
+      if (!item) continue;
+      const groupKey = `${item.book}::${item.category}`;
+      categoriesSet.add(item.category);
+      if (!groups.has(groupKey)) {
+        groups.set(groupKey, {
+          book: item.book,
+          category: item.category,
+          total: 0,
+          full: 0,
+          partial: 0,
+          none: 0,
+        });
+      }
+      if (!booksMap.has(item.book)) {
+        booksMap.set(item.book, {
+          book: item.book,
+          total: 0,
+          full: 0,
+          partial: 0,
+          none: 0,
+        });
+      }
+      const row = groups.get(groupKey)!;
+      const bRow = booksMap.get(item.book)!;
+      row.total += 1;
+      bRow.total += 1;
+      row[item.state] += 1;
+      bRow[item.state] += 1;
+      if (item.state === 'partial') {
+        partialTuples.push([item.rel, item.book, item.category, item.title, item.fields]);
+      }
+    }
   }
 
-  const { hasCyrillic, latinFields } = inspectJson(parsed);
-  if (!hasCyrillic) {
-    row.none += 1;
-    bRow.none += 1;
-  } else if (latinFields.length > 0) {
-    row.partial += 1;
-    bRow.partial += 1;
-    partialList.push({
-      rel,
-      book,
-      category,
-      title: String(parsed?.name || path.basename(rel, '.json')),
-      fields: latinFields,
-    });
-  } else {
-    row.full += 1;
-    bRow.full += 1;
-  }
+  const rows = Array.from(groups.values()).sort(
+    (a, b) => a.book.localeCompare(b.book) || a.category.localeCompare(b.category)
+  );
+  const bookRows = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(b.book));
+  const categoryList = Array.from(categoriesSet).sort((a, b) =>
+    (CAT_LABELS[a] || a).localeCompare(CAT_LABELS[b] || b, 'ru')
+  );
+  const totals = bookRows.reduce(
+    (acc, r) => ({
+      total: acc.total + r.total,
+      full: acc.full + r.full,
+      partial: acc.partial + r.partial,
+      none: acc.none + r.none,
+    }),
+    { total: 0, full: 0, partial: 0, none: 0 }
+  );
+
+  const data: StatusSnapshot = { rows, bookRows, categoryList, partialTuples, totals };
+  globalCache.__pf1eStatusCache = { ts: now, data };
+  return data;
 }
 
-const rows = Array.from(groups.values()).sort(
-  (a, b) => a.book.localeCompare(b.book) || a.category.localeCompare(b.category)
-);
+const forceRefresh = Astro.url.searchParams.get('refresh') === '1';
+if (forceRefresh) {
+  delete globalCache.__pf1eStatusCache;
+}
 
-const bookRows = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(b.book));
-const categoryList = Array.from(categoriesSet).sort((a, b) =>
-  (CAT_LABELS[a] || a).localeCompare(CAT_LABELS[b] || b, 'ru')
-);
-
-const totals = bookRows.reduce(
-  (acc, r) => ({
-    total: acc.total + r.total,
-    full: acc.full + r.full,
-    partial: acc.partial + r.partial,
-    none: acc.none + r.none,
-  }),
-  { total: 0, full: 0, partial: 0, none: 0 }
-);
-
+const { rows, bookRows, categoryList, partialTuples, totals } = await buildStatusSnapshot();
 const pct = (n: number, d: number) => (d > 0 ? ((n / d) * 100).toFixed(1) : '0.0');
 const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
+const partialPayloadJson = JSON.stringify(partialTuples).replace(/</g, '\\u003c');
 ---
 <Layout title="Статус перевода">
   <div class="card">
@@ -349,7 +371,7 @@ const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
     </table>
 
     <details class="st-details" id="partial-details">
-      <summary id="partial-summary">Частично переведённые файлы ({partialList.length})</summary>
+      <summary id="partial-summary">Частично переведённые файлы ({partialTuples.length})</summary>
       <div class="st-filter-row">
         <input
           type="search"
@@ -366,30 +388,15 @@ const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
             <th>Правка</th>
           </tr>
         </thead>
-        <tbody>
-          {partialList.map((item) => (
-            <tr
-              data-book={item.book}
-              data-category={item.category}
-              data-q={`${item.rel} ${item.title} ${item.fields.join(' ')}`.toLowerCase()}
-            >
-              <td class="mono">{item.rel}</td>
-              <td>{item.title}</td>
-              <td class="mono">{item.fields.join(', ')}</td>
-              <td>
-                <a
-                  class="ed-go"
-                  href={`${basePrefix}/editor?path=${encodeURIComponent(`RU/${item.rel}`)}`}
-                >
-                  Редактировать JSON
-                </a>
-              </td>
-            </tr>
-          ))}
-        </tbody>
+        <tbody id="partial-tbody"></tbody>
       </table>
+      <div class="st-more-row">
+        <button type="button" id="partial-more" class="st-reset" hidden>Показать ещё</button>
+      </div>
     </details>
   </div>
+
+  <script type="application/json" id="partial-data" data-base={basePrefix} set:html={partialPayloadJson} />
   <style>
     .st-summary {
       display: grid;
@@ -516,6 +523,7 @@ const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
       border-radius: 4px;
       font-size: 0.9rem;
     }
+    .st-more-row { margin-top: 0.75rem; }
     .mono { font-family: monospace; font-size: 0.82rem; overflow-wrap: anywhere; }
     .ed-go {
       color: var(--accent);
@@ -527,15 +535,75 @@ const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
   </style>
 
   <script is:inline>
+    const PAGE_SIZE = 100;
     const bookSelect = document.getElementById('book-filter');
     const categorySelect = document.getElementById('category-filter');
     const resetBtn = document.getElementById('book-reset');
     const bookCards = document.querySelectorAll('#book-grid .book-card');
     const sectionRows = document.querySelectorAll('#sections-table tbody tr');
     const filterInput = document.getElementById('partial-search');
-    const partialRows = document.querySelectorAll('#partial-table tbody tr');
+    const partialTbody = document.getElementById('partial-tbody');
     const partialSummary = document.getElementById('partial-summary');
     const partialDetails = document.getElementById('partial-details');
+    const partialMoreBtn = document.getElementById('partial-more');
+    const payloadEl = document.getElementById('partial-data');
+
+    const basePrefix = payloadEl ? payloadEl.getAttribute('data-base') || '' : '';
+    const rawItems = payloadEl ? JSON.parse(payloadEl.textContent || '[]') : [];
+    const items = rawItems.map(([rel, book, category, title, fields]) => ({
+      rel,
+      book,
+      category,
+      title,
+      fields,
+      hay: `${rel} ${title} ${fields}`.toLowerCase(),
+    }));
+
+    let filteredPartial = items;
+    let renderedCount = 0;
+    let searchTimer = null;
+
+    function createRow(item) {
+      const tr = document.createElement('tr');
+      const tdFile = document.createElement('td');
+      tdFile.className = 'mono';
+      tdFile.textContent = item.rel;
+
+      const tdTitle = document.createElement('td');
+      tdTitle.textContent = item.title;
+
+      const tdFields = document.createElement('td');
+      tdFields.className = 'mono';
+      tdFields.textContent = item.fields;
+
+      const tdAct = document.createElement('td');
+      const link = document.createElement('a');
+      link.className = 'ed-go';
+      link.href = `${basePrefix}/editor?path=${encodeURIComponent(`RU/${item.rel}`)}`;
+      link.textContent = 'Редактировать JSON';
+      tdAct.appendChild(link);
+
+      tr.append(tdFile, tdTitle, tdFields, tdAct);
+      return tr;
+    }
+
+    function appendNextChunk() {
+      if (!partialTbody || !partialDetails || !partialDetails.open) return;
+      const slice = filteredPartial.slice(renderedCount, renderedCount + PAGE_SIZE);
+      if (slice.length > 0) {
+        const frag = document.createDocumentFragment();
+        for (const item of slice) frag.appendChild(createRow(item));
+        partialTbody.appendChild(frag);
+        renderedCount += slice.length;
+      }
+      if (partialMoreBtn) {
+        const left = filteredPartial.length - renderedCount;
+        partialMoreBtn.hidden = left <= 0;
+        if (left > 0) {
+          partialMoreBtn.textContent = `Показать ещё (${Math.min(PAGE_SIZE, left)} из ${left})`;
+        }
+      }
+    }
 
     function syncUrl(book, category) {
       const next = new URLSearchParams();
@@ -567,21 +635,23 @@ const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
         tr.style.display = show ? '' : 'none';
       });
 
-      let visiblePartial = 0;
-      partialRows.forEach((tr) => {
-        const rowBook = tr.getAttribute('data-book') || '';
-        const rowCat = tr.getAttribute('data-category') || '';
-        const hay = tr.getAttribute('data-q') || '';
-        const show =
-          (!selectedBook || rowBook === selectedBook) &&
-          (!selectedCategory || rowCat === selectedCategory) &&
-          (!q || hay.includes(q));
-        tr.style.display = show ? '' : 'none';
-        if (show) visiblePartial += 1;
-      });
+      filteredPartial = items.filter(
+        (item) =>
+          (!selectedBook || item.book === selectedBook) &&
+          (!selectedCategory || item.category === selectedCategory) &&
+          (!q || item.hay.includes(q))
+      );
 
       if (partialSummary) {
-        partialSummary.textContent = `Частично переведённые файлы (${visiblePartial})`;
+        partialSummary.textContent = `Частично переведённые файлы (${filteredPartial.length})`;
+      }
+
+      renderedCount = 0;
+      if (partialTbody) partialTbody.textContent = '';
+      if (partialDetails && partialDetails.open) {
+        appendNextChunk();
+      } else if (partialMoreBtn) {
+        partialMoreBtn.hidden = true;
       }
     }
 
@@ -597,7 +667,18 @@ const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
 
     if (bookSelect) bookSelect.addEventListener('change', applyFilters);
     if (categorySelect) categorySelect.addEventListener('change', applyFilters);
-    if (filterInput) filterInput.addEventListener('input', applyFilters);
+    if (partialDetails) {
+      partialDetails.addEventListener('toggle', () => {
+        if (partialDetails.open && renderedCount === 0) appendNextChunk();
+      });
+    }
+    if (partialMoreBtn) partialMoreBtn.addEventListener('click', appendNextChunk);
+    if (filterInput) {
+      filterInput.addEventListener('input', () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(applyFilters, 150);
+      });
+    }
     if (resetBtn) {
       resetBtn.addEventListener('click', () => {
         if (bookSelect) bookSelect.value = '';

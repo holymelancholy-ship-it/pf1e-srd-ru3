@@ -1,49 +1,64 @@
 {
-    "body": "<p>The knife master is a trained killer who specializes in close-up combat and the wave and weave of knife fighting. In her hands, daggers and other similar light blades become truly deadly instruments..</p>", 
-    "name": "Knife master", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Knife master", 
-    "type": "class_archetype", 
-    "subtype": "rogue", 
-    "sections": [
-        {
-            "body": "<p id=\"hidden-blade\">A knife master adds 1/2 her level on Sleight of Hand checks made to conceal a light blade.  This ability replaces trapfinding.</p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Knife master/Hidden Blade", 
-            "type": "section", 
-            "name": "Hidden Blade", 
-            "source": "Ultimate Combat"
-        }, 
-        {
-            "body": "<p id=\"sneak-stab\">A knife master focuses her ability to deal sneak attack damage with daggers and similar weapons to such a degree that she can deal more sneak attack damage with those weapons at the expense of sneak attacks with other weapons. When she makes a sneak attack with a dagger, kerambit, kukri, punching daggers, starknife, or swordbreaker dagger (<i>Advanced Player's Guide</i> 178), she uses d8s to roll sneak attack damage instead of d6s. For sneak attacks with all other weapons, she uses d4s instead of d6s. This ability is identical in all other ways to sneak attack, and supplements that ability.</p>", 
-            "name": "Sneak Stab", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Knife master/Sneak Stab", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"blade-sense\">At 3rd level, a knife master is so skilled in combat involving light blades that she gains a +1 dodge bonus to AC against attacks made against her with light blades. This bonus increases by +1 for every three levels, to a maximum of +6 at 18th level. This ability replaces trap sense.</p>", 
-            "name": "Blade Sense", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Knife master/Blade Sense", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"rogue-talents\">The following rogue talents complement the knife master archetype: befuddling strike, combat trick, offensive defense, surprise attack, underhanded*, and weapon training.</p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Rogue Talents"
-        }, 
-        {
-            "body": "<p id=\"advanced-talents\">The following advanced rogue talents complement the knife master archetype: another day, confounding blades*, deadly sneak, entanglement of blades, and unwitting ally*.</p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Advanced Talents"
-        }
-    ]
+  "body": "<p>Мастер кинжала - обученный убийца, специализирующийся на рукопашном бою, а также на плавности и переплетениях ножевого боя. В его руках кинжалы и другие подобные легкие клинки становятся поистине смертельным орудием.</p>",
+  "name": "Мастер Кинжала",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Knife master",
+  "type": "class_archetype",
+  "subtype": "rogue",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Скрытый Клинок:</b> Мастер кинжала добавляет 1/2 своего уровня к проверкам <a href=\"/skill/sleightOfHand\" class=\"link\">Ловкости рук</a>, сделанным, чтобы скрыть легкий клинок.</p>\n<p class=\"indent\">Эта способность заменяет Поиск Ловушек.</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Knife master/Hidden Blade",
+      "type": "section",
+      "name": "Скрытый Клинок",
+      "source": "Ultimate Combat",
+      "engName": "Hidden Blade"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Удар Исподтишка (Экс):</b> Мастер кинжала фокусирует свою способность наносить урон от атаки исподтишка кинжалами и подобным оружием до такой степени, что он может нанести больше урона от атаки исподтишка этим оружием за счет атаки исподтишка другим оружием. Когда он делает атаки исподтишка кинжалом, керамбитом, кукри, ударными кинжалами, старкнифом или кинжалом «Разрушитель Мечей», он использует <a href=\"/dice?notation=d8&roll\" class=\"link\">d8</a>, чтобы узнать урон атаки исподтишка вместо <a href=\"/dice?notation=d6&roll\" class=\"link\">d6</a>. Для атаки исподтишка со всем остальным оружием он использует <a href=\"/dice?notation=d4&roll\" class=\"link\">d4</a> вместо <a href=\"/dice?notation=d6&roll\" class=\"link\">d6</a>. Эта способность во всех других отношениях идентична атаке исподтишка и дополняет эту способность.</p>",
+      "name": "Удар Исподтишка (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Knife master/Sneak Stab",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Sneak Stab"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Чувство Клинка (Экс):</b> На 3-м уровне мастер кинжала настолько опытен в бою с использованием легких клинков, что получает +1 Бонус уклонения к КБ против атак, нанесенных против него легкими клинками. Этот бонус увеличивается на +1 за каждые три уровня, до максимума +6 на 18 уровне.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>",
+      "name": "Чувство Клинка (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Knife master/Blade Sense",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Blade Sense"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Воровские Приемы:</b> Следующие Воровские приемы дополняют архетип Мастер Кинжала: обескураживающий удар, боевой прием, наступательная защита, внезапная атака, коварный и Уверенное Владение Оружием.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Воровские Приемы",
+      "engName": "Rogue Talents"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Продвинутые Приемы:</b> Следующие продвинутые Воровские приемы дополняют архетип Мастер Кинжала: другой день, смущающие клинки, смертельный проклятие, запутывание лезвием и невольный союзник.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Продвинутые Приемы",
+      "engName": "Advanced Talents"
+    }
+  ],
+  "engName": "Knife master",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Скрытый Клинок:</b> Мастер кинжала добавляет 1/2 своего уровня к проверкам <a href=\"/skill/sleightOfHand\" class=\"link\">Ловкости рук</a>, сделанным, чтобы скрыть легкий клинок.</p>\n<p class=\"indent\">Эта способность заменяет Поиск Ловушек.</p>\n<p class=\"indent\"><b>Удар Исподтишка (Экс):</b> Мастер кинжала фокусирует свою способность наносить урон от атаки исподтишка кинжалами и подобным оружием до такой степени, что он может нанести больше урона от атаки исподтишка этим оружием за счет атаки исподтишка другим оружием. Когда он делает атаки исподтишка кинжалом, керамбитом, кукри, ударными кинжалами, старкнифом или кинжалом «Разрушитель Мечей», он использует <a href=\"/dice?notation=d8&roll\" class=\"link\">d8</a>, чтобы узнать урон атаки исподтишка вместо <a href=\"/dice?notation=d6&roll\" class=\"link\">d6</a>. Для атаки исподтишка со всем остальным оружием он использует <a href=\"/dice?notation=d4&roll\" class=\"link\">d4</a> вместо <a href=\"/dice?notation=d6&roll\" class=\"link\">d6</a>. Эта способность во всех других отношениях идентична атаке исподтишка и дополняет эту способность.</p>\n<p class=\"indent\"><b>Чувство Клинка (Экс):</b> На 3-м уровне мастер кинжала настолько опытен в бою с использованием легких клинков, что получает +1 Бонус уклонения к КБ против атак, нанесенных против него легкими клинками. Этот бонус увеличивается на +1 за каждые три уровня, до максимума +6 на 18 уровне.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>\n<p class=\"indent\"><b>Воровские Приемы:</b> Следующие Воровские приемы дополняют архетип Мастер Кинжала: обескураживающий удар, боевой прием, наступательная защита, внезапная атака, коварный и Уверенное Владение Оружием.</p>\n<p class=\"indent\"><b>Продвинутые Приемы:</b> Следующие продвинутые Воровские приемы дополняют архетип Мастер Кинжала: другой день, смущающие клинки, смертельный проклятие, запутывание лезвием и невольный союзник.</p>"
 }

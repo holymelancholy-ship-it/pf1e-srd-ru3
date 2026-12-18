@@ -1,80 +1,97 @@
 {
-    "body": "<p>Shepherds of the lakes and seas, aquatic druids guard ecosystems ranging from shallows streams to deep ocean trenches, ministering to their residents and communing with the tides.</p>", 
-    "name": "Aquatic Druid", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid", 
-    "type": "class_archetype", 
-    "subtype": "druid", 
-    "sections": [
-        {
-            "body": "<p id=\"wild-empathy\">An aquatic druid's wild empathy functions only on creatures that have a swim speed or the aquatic or water subtype; however, she can improve the attitude of any such creature with Intelligence 2 or less regardless of type, including mindless creatures.</p>", 
-            "name": "Wild Empathy", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Wild Empathy", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"aquatic-adaptation\">At 2nd level, an aquatic druid gains an insight bonus on Initiative checks and Knowledge (geography), Perception, Stealth, Survival, and Swim checks equal to 1/2 her druid level in aquatic terrain, and she cannot be tracked such environments. This ability replaces woodland stride. </p>", 
-            "name": "Aquatic Adaptation", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Aquatic Adaptation", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"natural-swimmer\">At 3rd level, an aquatic druid gains a swim speed equal to half her land speed. This ability replaces trackless step.</p>", 
-            "name": "Natural Swimmer", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Natural Swimmer", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"resist-ocean's-fury\">At 4th level, an aquatic druid gains a +4 bonus on saving throws against spells of the water type or the exceptional or supernatural abilities of creatures with the aquatic or water subtype. This ability replaces resist nature's lure.</p>", 
-            "name": "Resist Ocean's Fury", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Resist Oceans Fury", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"wild-shape\">An aquatic druid gains this ability at 6th level, except that her effective druid level for the ability is equal to her druid level &ndash; 2.</p>", 
-            "name": "Wild Shape", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Wild Shape", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"seaborn\">At 9th level, an aquatic druid gains the aquatic subtype, the amphibious trait, and a swim speed equal to her land speed. She also can endure cold climate effects as if using <i>endure elements</i>. This ability replaces venom immunity.</p>", 
-            "name": "Seaborn", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Seaborn", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"deep-diver\">At 13th level, an aquatic druid gains DR/slashing or piercing equal to 1/2 her level. This damage reduction also applies against spells and spell-like abilities that inflict damage by grappling or crushing (e.g., <i>black tentacles</i>, <i>crushing hand</i>). She never takes pressure damage from deep water. This ability replaces a thousand faces. </p>", 
-            "name": "Deep Diver", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Deep Diver", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Глубины озер и морей, населяют водные друиды. Они охраняют экосистемы, начиная от ручьев и заканчивая глубокими океанскими впадинами, служа их жителям и управляя приливами.</p>",
+  "name": "Водный друид",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid",
+  "type": "class_archetype",
+  "subtype": "druid",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Понимание Животных (Экс):</b> Понимание животных водного друида действует только на существ, имеющих скорость Плавания или подводный или водяной подтип; однако, он может улучшить отношение любого такого существа с <a href=\"/ability/intelligence\" class=\"link\">Интеллектом</a> 2 или меньше, независимо от типа, включая неразумных существ.</p>",
+      "name": "Понимание Животных (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Wild Empathy",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Wild Empathy"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Водная Адаптация (Экс):</b> На 2-м уровне водный друид получает интуитивный бонус на проверки Инициативы и проверки умений <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (география), <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a>, <a href=\"/skill/survival\" class=\"link\">Выживание</a> и <a href=\"/skill/swim\" class=\"link\"><a href=\"/skill/swim\" class=\"link\">Плавание</a></a>, равный 1/2 уровня друида в водной местности, и его невозможно выследть в такой среде.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>",
+      "name": "Водная Адаптация (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Aquatic Adaptation",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Aquatic Adaptation"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Естественный Пловец (Экс):</b> На 3-м уровне водный друид получает скорость Плавания, равную половине его скорости на суше.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы.</p>",
+      "name": "Естественный Пловец (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Natural Swimmer",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Natural Swimmer"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Сопротивление Ярости Океана (Экс):</b> На 4-м уровне водный друид получает +4 бонус на испытания против заклинаний, псевдозаклинаний или сверхъестественных способностей водного типа существ подводного или водяного подтипа.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>",
+      "name": "Сопротивление Ярости Океана (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Resist Oceans Fury",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Resist Ocean's Fury"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Природный Облик (Св):</b> Водный друид получает эту способность на 6-м уровне, за исключением того, что эффективный уровень друида для способности равен его уровню друида - 2.</p>",
+      "name": "Природный Облик (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Wild Shape",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Wild Shape"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Морерожденный (Экс):</b> На 9-м уровне водный друид приобретает подводный подтип, штрих Амфибия и скорость Плавания, равную его скорости на суше. Он также может переносить холодные климатические эффекты, как будто использует <a href=\"/spell/endureElements\" class=\"link\">защиту от непогоды</a>.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость К Ядам.</p>",
+      "name": "Морерожденный (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Seaborn",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Seaborn"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Глубоководный (Экс):</b> На 13-м уровне водный друид получает СУ/режущее или колющее, равное 1/2 его уровня. Это снижение урона также применяется к заклинаниям и псевдозаклинаниям, которые наносят урон захватом или сокрушением (например, <a href=\"/spell/blackTentacles\" class=\"link\">черные щупальца</a>, <a href=\"/spell/crushingHand\" class=\"link\">сокрушительная рука</a>). Она никогда не получает урон от давления глубокой воды.</p>\n<p class=\"indent\">Эта способность заменяет Тысяча Лиц.</p>",
+      "name": "Глубоководный (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Aquatic Druid/Deep Diver",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Deep Diver"
+    }
+  ],
+  "engName": "Aquatic Druid",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Понимание Животных (Экс):</b> Понимание животных водного друида действует только на существ, имеющих скорость Плавания или подводный или водяной подтип; однако, он может улучшить отношение любого такого существа с <a href=\"/ability/intelligence\" class=\"link\">Интеллектом</a> 2 или меньше, независимо от типа, включая неразумных существ.</p>\n<p class=\"indent\"><b>Водная Адаптация (Экс):</b> На 2-м уровне водный друид получает интуитивный бонус на проверки Инициативы и проверки умений <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (география), <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a>, <a href=\"/skill/survival\" class=\"link\">Выживание</a> и <a href=\"/skill/swim\" class=\"link\"><a href=\"/skill/swim\" class=\"link\">Плавание</a></a>, равный 1/2 уровня друида в водной местности, и его невозможно выследть в такой среде.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>\n<p class=\"indent\"><b>Естественный Пловец (Экс):</b> На 3-м уровне водный друид получает скорость Плавания, равную половине его скорости на суше.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы.</p>\n<p class=\"indent\"><b>Сопротивление Ярости Океана (Экс):</b> На 4-м уровне водный друид получает +4 бонус на испытания против заклинаний, псевдозаклинаний или сверхъестественных способностей водного типа существ подводного или водяного подтипа.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>\n<p class=\"indent\"><b>Природный Облик (Св):</b> Водный друид получает эту способность на 6-м уровне, за исключением того, что эффективный уровень друида для способности равен его уровню друида - 2.</p>\n<p class=\"indent\"><b>Морерожденный (Экс):</b> На 9-м уровне водный друид приобретает подводный подтип, штрих Амфибия и скорость Плавания, равную его скорости на суше. Он также может переносить холодные климатические эффекты, как будто использует <a href=\"/spell/endureElements\" class=\"link\">защиту от непогоды</a>.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость К Ядам.</p>\n<p class=\"indent\"><b>Глубоководный (Экс):</b> На 13-м уровне водный друид получает СУ/режущее или колющее, равное 1/2 его уровня. Это снижение урона также применяется к заклинаниям и псевдозаклинаниям, которые наносят урон захватом или сокрушением (например, <a href=\"/spell/blackTentacles\" class=\"link\">черные щупальца</a>, <a href=\"/spell/crushingHand\" class=\"link\">сокрушительная рука</a>). Она никогда не получает урон от давления глубокой воды.</p>\n<p class=\"indent\">Эта способность заменяет Тысяча Лиц.</p>"
 }

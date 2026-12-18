@@ -1,50 +1,64 @@
 {
-    "body": "<p>All fighters have two main tools of their trade&mdash;weapons and armor. While many fighters hone their weapon skills to a point of inescapable grace and lethality, there are those who live under the maxim that a good offense can be accomplished though an impenetrable defense. To these fighters, proper use of armor and shields ensures that they can fight another day, and that the frustration of enemies who can't seem to crack an armor master's superior defenses is just the first symptom of his foes' eventual defeat.</p>", 
-    "name": "Armor Master", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Armor Master", 
-    "type": "class_archetype", 
-    "subtype": "fighter", 
-    "sections": [
-        {
-            "body": "<p id=\"deflective-shield\">At 2nd level, an armor master specializes in using his shield to deflect attacks. He gains a +1 bonus to his touch AC, and this bonus increases for every four levels beyond 2nd (to a maximum of +6 at 20th level); however, this bonus cannot exceed the sum of the armor and enhancement bonus to AC provided by the shield that the armor master is currently carrying. This ability replaces bravery. </p>", 
-            "name": "Deflective Shield", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Armor Master/Deflective Shield", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"armored-defense\">At 5th level, an armor master gains DR 1/&mdash; when wearing light armor, DR 2/&mdash; when wearing medium armor, and DR 3/&mdash; when wearing heavy armor. At 19th level, this damage reduction increases to DR 4/&mdash; when wearing light armor, DR 8/&mdash; when wearing medium armor, and DR 12/&mdash; when wearing heavy armor. This damage reduction stacks with that provided by adamantine armor, but not with other forms of damage reduction. This damage reduction does not apply if the armor master is stunned, unconscious, or helpless. This ability replaces weapon training 1 and 3, and armor mastery.</p>", 
-            "name": "Armored Defense", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Armor Master/Armored Defense", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"fortification\">At 9th level, an armor master can use his armor to shield critical areas from injury. He treats any armor he wears as if it had the <i>light fortification</i> special ability. At 13th level, his armor gains the <i>moderate fortification</i> special ability. This fortification does not stack in any way with armor that has these special abilities. In these cases the armor master takes the better of the two fortifications. This ability replaces weapon training 2 and 4. </p>", 
-            "name": "Fortification", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Armor Master/Fortification", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"indestructible\">At 20th level, an armor master gains complete immunity to critical hits and sneak attacks while he is wearing armor. In addition, unless his armor has the fragile armor quality, it cannot be sundered while he is wearing it. This ability replaces weapon mastery.</p>", 
-            "name": "Indestructible", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Armor Master/Indestructible", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>У всех воинов есть два основных инструмента их ремесла - оружие и броня. В то время как многие воины оттачивают свои навыки владения оружием до непревзойденного уровня, есть те, кто живет по принципу, что хорошее нападение может быть достигнуто через непроницаемую защиту. Для этих воинов правильное использование брони и щитов гарантирует, что они могут сражаться, и что разочарование врагов, которые, кажется, не могут сломать превосходную защиту мастера брони, является лишь первым признаком возможного поражения противников.</p>",
+  "name": "Мастер Брони",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Armor Master",
+  "type": "class_archetype",
+  "subtype": "fighter",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Отражающий Щит (Экс):</b> На 2-м уровне мастер брони специализируется на использовании своего щита для отражения атак. Он получает бонус +1 к своему КБ касания, и этот бонус увеличивается за каждые четыре уровня после 2-го (максимум +5 на 18-м уровне); однако, этот бонус не может превышать сумму брони и бонуса к КБ, предоставляемых щитом, который в данный момент носит мастер брони.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>",
+      "name": "Отражающий Щит (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Armor Master/Deflective Shield",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Deflective Shield"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Бронированная Защита (Экс):</b> На 5-м уровне мастер брони получает СУ 1/- при ношении легких доспехов, СУ 2/- при ношении средней брони и СУ 3/- при ношении тяжелой брони.</p>\n<p class=\"indent\">На 19-м уровне это сопротивление урону увеличивается до СУ 4/- при ношении легких доспехов, СУ 8/- при ношении средней брони и СУ 12/- при ношении тяжелой брони.</p>\n<p class=\"indent\">Это сопротивление урону складывается с тем, что обеспечивает адамантиновая броня, но не с другими формами сопротивления урону. Это сопротивление урону не применяется, если мастер брони - шокирован, без сознания или беспомощен.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 1 и 3, а Истинный Мастер Брони.</p>",
+      "name": "Бронированная Защита (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Armor Master/Armored Defense",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Armored Defense"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Укрепление (Экс):</b> На 9-м уровне мастер брони может использовать свою броню для защиты критических областей от травм. Он обращается с любой броней, которую носит, так, как если бы она имела особую способность - легко укрепленный. На 13-м уровне его броня получает способность - средне укрепленный. Это укрепление никак не складывается с броней, обладающей этими особыми способностями. В этих случаях мастер брони берет лучшее из двух укреплений.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 2 и 4.</p>",
+      "name": "Укрепление (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Armor Master/Fortification",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Fortification"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Неразрушимый (Экс):</b> На 20-м уровне мастер брони получает полный иммунитет к критическим ударам и атакам исподтишка, когда носит броню. Кроме того, если его броня не имеет качество брони - хрупкое, ее нельзя расколоть, пока он ее носит.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Мастер Оружия.</p>",
+      "name": "Неразрушимый (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Armor Master/Indestructible",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Indestructible"
+    }
+  ],
+  "engName": "Armor Master",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Отражающий Щит (Экс):</b> На 2-м уровне мастер брони специализируется на использовании своего щита для отражения атак. Он получает бонус +1 к своему КБ касания, и этот бонус увеличивается за каждые четыре уровня после 2-го (максимум +5 на 18-м уровне); однако, этот бонус не может превышать сумму брони и бонуса к КБ, предоставляемых щитом, который в данный момент носит мастер брони.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>\n<p class=\"indent\"><b>Бронированная Защита (Экс):</b> На 5-м уровне мастер брони получает СУ 1/- при ношении легких доспехов, СУ 2/- при ношении средней брони и СУ 3/- при ношении тяжелой брони.</p>\n<p class=\"indent\">На 19-м уровне это сопротивление урону увеличивается до СУ 4/- при ношении легких доспехов, СУ 8/- при ношении средней брони и СУ 12/- при ношении тяжелой брони.</p>\n<p class=\"indent\">Это сопротивление урону складывается с тем, что обеспечивает адамантиновая броня, но не с другими формами сопротивления урону. Это сопротивление урону не применяется, если мастер брони - шокирован, без сознания или беспомощен.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 1 и 3, а Истинный Мастер Брони.</p>\n<p class=\"indent\"><b>Укрепление (Экс):</b> На 9-м уровне мастер брони может использовать свою броню для защиты критических областей от травм. Он обращается с любой броней, которую носит, так, как если бы она имела особую способность - легко укрепленный. На 13-м уровне его броня получает способность - средне укрепленный. Это укрепление никак не складывается с броней, обладающей этими особыми способностями. В этих случаях мастер брони берет лучшее из двух укреплений.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 2 и 4.</p>\n<p class=\"indent\"><b>Неразрушимый (Экс):</b> На 20-м уровне мастер брони получает полный иммунитет к критическим ударам и атакам исподтишка, когда носит броню. Кроме того, если его броня не имеет качество брони - хрупкое, ее нельзя расколоть, пока он ее носит.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Мастер Оружия.</p>"
 }

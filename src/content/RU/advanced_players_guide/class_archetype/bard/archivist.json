@@ -1,88 +1,103 @@
 {
-    "body": "<p>Some bards greatly prefer academic pursuits to the drama (and sometimes melodrama) of their artistic brethren. </p>", 
-    "name": "Archivist", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist", 
-    "type": "class_archetype", 
-    "subtype": "bard", 
-    "sections": [
+  "body": "<p>Некоторые барды предпочитают академические знания вместо занятий по актерскому мастерству.</p>",
+  "name": "Архивариус",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist",
+  "type": "class_archetype",
+  "subtype": "bard",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Выступление Барда:</b> архивариус получает следующие типы Выступлений Барда. </p>\n<p class=\"indent\"><dfn>Натуралист (Экс):</dfn> Архивариус, который идентифицировал существо с проверкой <a href=\"/skill/knowledge\" class=\"link\">Знания</a>, соответствующей его типу, может использовать выступление, чтобы делиться стратегиями противостояния с союзниками в бою. Архивариус и все его союзники в радиусе 30 футов получают +1 интуитивный бонус к КБ, а также к броскам атаки и испытаниям против необычных, сверхъестественных способностей и псевдозаклинаний, используемых существами этого специфического вида монстров (например, <a href=\"/bestiary/beast/frostGiant\" class=\"link\">морозный великан</a>, но не все великаны или все гуманоиды). Этот бонус увеличивается на +1 на 5-м уровне и каждые шесть уровней после этого. Эта языковая способность требует визуальных и звуковых компонентов.</p>\n<p class=\"indent\">Это выступление заменяет Песнь Отваги.</p>\n<p class=\"indent\"><dfn>Промывка Мозгов (Экс):</dfn> На 6-м уровне архивариус может сбить с толку существо, уже завороженное его действием. Использование этой способности не нарушает эффект Завораживания, но для его активации требуется основное действие (в дополнение к свободному действию, чтобы продолжить эффект Завораживания). Цель должна пройти испытание Воли со СЛ 10 + 1/2 уровня барда + модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> барда. Успех делает цель невосприимчивой к этой силе в течение 24 часов, но неудача оставляет цель либо в ступоре, либо в замешательстве (по выбору архивариуса) на время действия. Если цель получает урон, этот эффект немедленно прекращается. Это является эффектом, действующим на разум, и требующим звукового компонента.</p>\n<p class=\"indent\">Это выступление заменяет Внушение.</p>\n<p class=\"indent\"><dfn>Скучная Лекция (Св):</dfn> На 18-м уровне архивариус может затронуть столько существ Промывкой Мозгов, сколько он в настоящее время может Завораживать. Кроме того, он может выбрать, чтобы цели заснули, а не только впали в ступор или замешательство.</p>\n<p class=\"indent\">Это выступление заменяет Массовое Внушение.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p id=\"bardic-performance\">An archivist gains the following types of bardic performance.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p id=\"naturalist\">An archivist who has identified a creature with a Knowledge check appropriate to its type can use performance to share strategies for defeating it with allies in combat. The archivist and any allies within 30 feet gain a +1 insight bonus to AC and on attack rolls and saving throws against exceptional, supernatural, and spell-like abilities used by creatures of that specific kind of monster (e.g., frost giants, not all giants or all humanoids). This bonus increases by +1 at 5th level and every six levels thereafter. This language-dependent ability requires visual and audible components. This ability replaces inspire courage. </p>", 
-                    "name": "Naturalist", 
-                    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Bardic Performance/Naturalist", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Advanced Player's Guide", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"lamentable-belaborment\">At 6th level, an archivist can bewilder a creature already fascinated by his performance. Using this ability does not disrupt the fascinate effect, but it does require a standard action to activate (in addition to the free action to continue the fascinate effect). The target must make a Will save (DC 10 + 1/2 the bard's level + the bard's Cha modifier). Success renders the target immune to this power for 24 hours, but failure leaves the target either dazed or confused (archivist's choice) for as long as the performance continues. If the target takes damage, this effect ends immediately. This mind-affecting ability relies on audible components. This ability replaces suggestion. </p>", 
-                    "name": "Lamentable Belaborment", 
-                    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Bardic Performance/Lamentable Belaborment", 
-                    "ability_types": {
-                        "ability_type": "Extraordinary"
-                    }, 
-                    "source": "Advanced Player's Guide", 
-                    "type": "ability"
-                }, 
-                {
-                    "body": "<p id=\"pedantic-lecture\">At 18th level, an archivist can affect as many creatures with lamentable belaborment as he currently has fascinated. In addition, he may choose to cause targets to fall asleep rather than be dazed or confused. This ability replaces mass suggestion.</p>", 
-                    "name": "Pedantic Lecture", 
-                    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Bardic Performance/Pedantic Lecture", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Advanced Player's Guide", 
-                    "type": "ability"
-                }
-            ], 
-            "name": "Bardic Performance", 
-            "source": "Advanced Player's Guide"
-        }, 
+          "body": "<p id=\"naturalist\">An archivist who has identified a creature with a Knowledge check appropriate to its type can use performance to share strategies for defeating it with allies in combat. The archivist and any allies within 30 feet gain a +1 insight bonus to AC and on attack rolls and saving throws against exceptional, supernatural, and spell-like abilities used by creatures of that specific kind of monster (e.g., frost giants, not all giants or all humanoids). This bonus increases by +1 at 5th level and every six levels thereafter. This language-dependent ability requires visual and audible components. This ability replaces inspire courage. </p>",
+          "name": "Naturalist",
+          "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Bardic Performance/Naturalist",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Advanced Player's Guide",
+          "type": "ability"
+        },
         {
-            "body": "<p id=\"lore-master\">At 2nd level, an archivist may take 20 on Knowledge checks once per day, plus once per six levels beyond 2nd. This ability replaces versatile performance. </p>", 
-            "name": "Lore Master", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Lore Master", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
+          "body": "<p id=\"lamentable-belaborment\">At 6th level, an archivist can bewilder a creature already fascinated by his performance. Using this ability does not disrupt the fascinate effect, but it does require a standard action to activate (in addition to the free action to continue the fascinate effect). The target must make a Will save (DC 10 + 1/2 the bard's level + the bard's Cha modifier). Success renders the target immune to this power for 24 hours, but failure leaves the target either dazed or confused (archivist's choice) for as long as the performance continues. If the target takes damage, this effect ends immediately. This mind-affecting ability relies on audible components. This ability replaces suggestion. </p>",
+          "name": "Lamentable Belaborment",
+          "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Bardic Performance/Lamentable Belaborment",
+          "ability_types": {
+            "ability_type": "Extraordinary"
+          },
+          "source": "Advanced Player's Guide",
+          "type": "ability"
+        },
         {
-            "body": "<p id=\"magic-lore\">At 2nd level, an archivist gains a bonus on Spellcraft checks to identify magic items or decipher scrolls equal to half his bard level and may take 10 on such checks. An archivist can use Disable Device to disarm magical traps as per a rogue's trapfinding ability and gains a +4 bonus on saves against magical traps, language-dependent effects, and symbols, glyphs, and magical writings of any kind. This ability replaces well-versed.</p>", 
-            "name": "Magic Lore", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Magic Lore", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"jack-of-all-trades\">At 5th level, an archivist can use any skill, even if the skill normally requires him to be trained. At 11th level, he considers all skills to be class skills, and at 17th level he can take 10 on any skill check, even if it is not normally allowed. This ability replaces lore master. </p>", 
-            "name": "Jack of All Trades", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Jack of All Trades", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"probable-path\">At 10th level, an archivist can calculate the action likely to bring success with the least risk. Once per day, he can take 10 on any d20 roll. He may use this ability one additional time per day for every three levels after 10th. This ability replaces jack of all trades. </p>", 
-            "name": "Probable Path", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Probable Path", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
+          "body": "<p id=\"pedantic-lecture\">At 18th level, an archivist can affect as many creatures with lamentable belaborment as he currently has fascinated. In addition, he may choose to cause targets to fall asleep rather than be dazed or confused. This ability replaces mass suggestion.</p>",
+          "name": "Pedantic Lecture",
+          "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Bardic Performance/Pedantic Lecture",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Advanced Player's Guide",
+          "type": "ability"
         }
-    ]
+      ],
+      "name": "Выступление Барда",
+      "source": "Advanced Player's Guide",
+      "engName": "Bardic Performance"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Хранитель Знаний (Экс):</b> На 2-м уровне архивариус может брать 20 на проверку <a href=\"/skill/knowledge\" class=\"link\">Знаний</a> один раз в день, плюс один раз на шесть уровней после 2-го.</p>\n<p class=\"indent\">Эта способность заменяет Прикладное Искусство.</p>",
+      "name": "Хранитель Знаний (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Lore Master",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Lore Master"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Магические Знания (Экс):</b> На 2-м уровне архивариус получает бонус за проверки <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> на опознание магических предметов или расшифровку свитков, равный половине его уровня барда, и может брать 10 на такие проверки. Архивариус может использовать <a href=\"/skill/disableDevice\" class=\"link\">Механику</a> для обезвреживания магических ловушек в соответствии со способностью <a href=\"/class/rogue\" class=\"link\">плута</a> Поиск Ловушек и получает +4 бонус на испытания против магических ловушек, зависящих от языковых эффектов, а также символов, глифов и магических писем любого рода.</p>\n<p class=\"indent\">Эта способность заменяет Музыкальный Слух.</p>",
+      "name": "Магические Знания (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Magic Lore",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Magic Lore"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Мастер На Все Руки (Экс):</b> На 5-м уровне архивариус может использовать любой навык, даже если навык обычно требует его обучения. На 11-м уровне он считает все навыки классовыми, а на 17-м уровне он может получить 10 на любой проверке навыков, даже если это обычно не разрешено.</p>\n<p class=\"indent\">Эта способность заменяет Хранитель Знаний.</p>",
+      "name": "Мастер На Все Руки (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Jack of All Trades",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Jack of All Trades"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Вероятный Путь (Экс):</b> На 10-м уровне архивариус может рассчитать действие, которое может привести к успеху с наименьшим риском. Один раз в день он может взять 10 на любом броске <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a>. Он может использовать эту способность один раз в день на каждые три уровня после 10-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастер На Все Руки.</p>",
+      "name": "Вероятный Путь (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Bard/Bard Archetypes/Archivist/Probable Path",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Probable Path"
+    }
+  ],
+  "engName": "Archivist",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Выступление Барда:</b> архивариус получает следующие типы Выступлений Барда. </p>\n<p class=\"indent\"><dfn>Натуралист (Экс):</dfn> Архивариус, который идентифицировал существо с проверкой <a href=\"/skill/knowledge\" class=\"link\">Знания</a>, соответствующей его типу, может использовать выступление, чтобы делиться стратегиями противостояния с союзниками в бою. Архивариус и все его союзники в радиусе 30 футов получают +1 интуитивный бонус к КБ, а также к броскам атаки и испытаниям против необычных, сверхъестественных способностей и псевдозаклинаний, используемых существами этого специфического вида монстров (например, <a href=\"/bestiary/beast/frostGiant\" class=\"link\">морозный великан</a>, но не все великаны или все гуманоиды). Этот бонус увеличивается на +1 на 5-м уровне и каждые шесть уровней после этого. Эта языковая способность требует визуальных и звуковых компонентов.</p>\n<p class=\"indent\">Это выступление заменяет Песнь Отваги.</p>\n<p class=\"indent\"><dfn>Промывка Мозгов (Экс):</dfn> На 6-м уровне архивариус может сбить с толку существо, уже завороженное его действием. Использование этой способности не нарушает эффект Завораживания, но для его активации требуется основное действие (в дополнение к свободному действию, чтобы продолжить эффект Завораживания). Цель должна пройти испытание Воли со СЛ 10 + 1/2 уровня барда + модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> барда. Успех делает цель невосприимчивой к этой силе в течение 24 часов, но неудача оставляет цель либо в ступоре, либо в замешательстве (по выбору архивариуса) на время действия. Если цель получает урон, этот эффект немедленно прекращается. Это является эффектом, действующим на разум, и требующим звукового компонента.</p>\n<p class=\"indent\">Это выступление заменяет Внушение.</p>\n<p class=\"indent\"><dfn>Скучная Лекция (Св):</dfn> На 18-м уровне архивариус может затронуть столько существ Промывкой Мозгов, сколько он в настоящее время может Завораживать. Кроме того, он может выбрать, чтобы цели заснули, а не только впали в ступор или замешательство.</p>\n<p class=\"indent\">Это выступление заменяет Массовое Внушение.</p>\n<p class=\"indent\"><b>Хранитель Знаний (Экс):</b> На 2-м уровне архивариус может брать 20 на проверку <a href=\"/skill/knowledge\" class=\"link\">Знаний</a> один раз в день, плюс один раз на шесть уровней после 2-го.</p>\n<p class=\"indent\">Эта способность заменяет Прикладное Искусство.</p>\n<p class=\"indent\"><b>Магические Знания (Экс):</b> На 2-м уровне архивариус получает бонус за проверки <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> на опознание магических предметов или расшифровку свитков, равный половине его уровня барда, и может брать 10 на такие проверки. Архивариус может использовать <a href=\"/skill/disableDevice\" class=\"link\">Механику</a> для обезвреживания магических ловушек в соответствии со способностью <a href=\"/class/rogue\" class=\"link\">плута</a> Поиск Ловушек и получает +4 бонус на испытания против магических ловушек, зависящих от языковых эффектов, а также символов, глифов и магических писем любого рода.</p>\n<p class=\"indent\">Эта способность заменяет Музыкальный Слух.</p>\n<p class=\"indent\"><b>Мастер На Все Руки (Экс):</b> На 5-м уровне архивариус может использовать любой навык, даже если навык обычно требует его обучения. На 11-м уровне он считает все навыки классовыми, а на 17-м уровне он может получить 10 на любой проверке навыков, даже если это обычно не разрешено.</p>\n<p class=\"indent\">Эта способность заменяет Хранитель Знаний.</p>\n<p class=\"indent\"><b>Вероятный Путь (Экс):</b> На 10-м уровне архивариус может рассчитать действие, которое может привести к успеху с наименьшим риском. Один раз в день он может взять 10 на любом броске <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a>. Он может использовать эту способность один раз в день на каждые три уровня после 10-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастер На Все Руки.</p>"
 }

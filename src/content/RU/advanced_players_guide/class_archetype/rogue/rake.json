@@ -1,42 +1,56 @@
 {
-    "body": "<p>The rake is a rogue who is open about her skills and talents, often to the point of being boastful. Usually she has the protection of an important figure who finds her services useful, but sometimes her bravado is enough to keep enemies away. She is often used as a face for the group for diplomacy, gathering information, negotiations, or to gain the most lucrative contracts and quests from local authorities.</p>", 
-    "name": "Rake", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Rogue/Rogue Archetypes/Rake", 
-    "type": "class_archetype", 
-    "subtype": "rogue", 
-    "sections": [
-        {
-            "body": "<p id=\"bravado's-blade\">When a rake hits an opponent and deals sneak attack damage, she can forgo 1d6 points of that damage and make a free Intimidate check to demoralize the foe. For every additional 1d6 points of sneak attack damage she forgoes, she receives a +5 circumstance bonus on this check. This ability replaces trapfinding.</p>", 
-            "name": "Bravado's Blade", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Rogue/Rogue Archetypes/Rake/Bravados Blade", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"rake's-smile\">At 3rd level, a rake gains a +1 morale bonus on Bluff and Diplomacy checks. This bonus increases by +1 for every 3 levels beyond 3rd. This ability replaces trap sense.</p>", 
-            "name": "Rake's Smile", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Rogue/Rogue Archetypes/Rake/Rakes Smile", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p>The following rogue talents complement the rake archetype: befuddling strike, charmer, honeyed words, and surprise attack*.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Rogue Talents"
-        }, 
-        {
-            "body": "<p>The following advanced rogue talents complement the rake archetype: another day, redirect attack, and skill mastery*.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Advanced Talents"
-        }
-    ]
+  "body": "<p>Повеса - это плут, который открыто рассказывает о своих навыках и приемах, часто до такой степени, чтобы быть хвастливым. Обычно у него есть покровитель - важная фигура, которая считает его услуги полезными, но иногда его бравады достаточно, чтобы держать врагов подальше. Он часто используется в качестве важного лица в переговорах, для сбора информации, или для получения наиболее выгодных контрактов и заданий от местных властей.</p>",
+  "name": "Повеса",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Rogue/Rogue Archetypes/Rake",
+  "type": "class_archetype",
+  "subtype": "rogue",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Клинок Бравадо (Экс):</b> Когда повеса поражает противника и наносит урон Атакой Исподтишка, он может отказаться от <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов этого урона и сделать бесплатную проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы деморализовать противника. За каждый дополнительный <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона Атаки Исподтишка, от которого он отказывается, он получает ситуативный бонус +5 к этой проверке.</p>\n<p class=\"indent\">Эта способность заменяет Поиск Ловушек.</p>",
+      "name": "Клинок Бравадо (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Rogue/Rogue Archetypes/Rake/Bravados Blade",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Bravado's Blade"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Улыбка Альфонса (Экс):</b> На 3-м уровне повеса получает +1 бонус боевого духа на проверки <a href=\"/skill/bluff\" class=\"link\">Блефа</a> и <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>. Этот бонус увеличивается на +1 за каждые 3 уровня после 3-го.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>",
+      "name": "Улыбка Альфонса (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Rogue/Rogue Archetypes/Rake/Rakes Smile",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Rake's Smile"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Воровские приемы:</b> Следующие воровские приемы уточняют концепцию архетипа повесы: Обескураживающий Удар, Чаровник, Сладкие Речи и Внезапная Атака.</p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Воровские приемы",
+      "engName": "Rogue Talents"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Продвинутые приемы:</b> Следующие продвинутые воровские приемы уточняют концепцию архетипа повесы: Другой День, Перенаправление Атаки и Виртуоз.</p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Продвинутые приемы",
+      "engName": "Advanced Talents"
+    }
+  ],
+  "engName": "Rake",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Клинок Бравадо (Экс):</b> Когда повеса поражает противника и наносит урон Атакой Исподтишка, он может отказаться от <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов этого урона и сделать бесплатную проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы деморализовать противника. За каждый дополнительный <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона Атаки Исподтишка, от которого он отказывается, он получает ситуативный бонус +5 к этой проверке.</p>\n<p class=\"indent\">Эта способность заменяет Поиск Ловушек.</p>\n<p class=\"indent\"><b>Улыбка Альфонса (Экс):</b> На 3-м уровне повеса получает +1 бонус боевого духа на проверки <a href=\"/skill/bluff\" class=\"link\">Блефа</a> и <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>. Этот бонус увеличивается на +1 за каждые 3 уровня после 3-го.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>\n<p class=\"indent\"><b>Воровские приемы:</b> Следующие воровские приемы уточняют концепцию архетипа повесы: Обескураживающий Удар, Чаровник, Сладкие Речи и Внезапная Атака.</p>\n<p class=\"indent\"><b>Продвинутые приемы:</b> Следующие продвинутые воровские приемы уточняют концепцию архетипа повесы: Другой День, Перенаправление Атаки и Виртуоз.</p>"
 }

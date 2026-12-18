@@ -1,36 +1,49 @@
 {
-    "body": "<p>While most barbarians are skilled at breaking things, some find the need to destroy their surroundings an almost uncontrollable urge when in the middle of a rage. These barbarians are a danger not only to their foes, but also to the very environment around them. A breaker barbarian has the following class features.</p>", 
-    "name": "Breaker", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Breaker", 
-    "type": "class_archetype", 
-    "subtype": "barbarian", 
-    "sections": [
-        {
-            "body": "<p id=\"destructive\">Whenever the breaker barbarian makes a melee attack that targets an unattended object or makes a sunder combat maneuver, she adds half her barbarian level (minimum +1) on the damage roll. This ability replaces fast movement.</p>", 
-            "name": "Destructive", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Breaker/Destructive", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"battle-scavenger\">At 3rd level, the breaker barbarian suffers no penalty on attack rolls when using an improvised weapon or a weapon with the broken condition. In addition, she gains a +1 bonus on damage rolls with improvised or broken weapons for every three levels beyond 3rd. This ability replaces trap sense.</p>", 
-            "name": "Battle Scavenger", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Breaker/Battle Scavenger", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p>The following rage powers complement the breaker archetype: ground breaker, smasher, and strength surge*.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Rage Powers"
-        }
-    ]
+  "body": "<p>Обычные варвары умеют ломать вещи, другие считают необходимым уничтожать все вокруг себя в приступе ярости. Эти варвары представляют опасность не только для врагов, но и для окружающих их вещей.</p>",
+  "name": "Разрушитель",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Breaker",
+  "type": "class_archetype",
+  "subtype": "barbarian",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Разрушительный (Экс):</b> Всякий раз, когда Разрушитель совершает рукопашную атаку, которая нацелена на оставленный без присмотра объект или совершает боевой маневр, он добавляет половину своего уровня варвара (минимум +1) к броску урона.</p>\n<p class=\"indent\">Эта способность заменяет Быстрое Перемещение.</p>",
+      "name": "Разрушительный (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Breaker/Destructive",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Destructive"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Боевой Падальщик (Экс):</b> На 3-м уровне Разрушитель не получает штрафа за броски атаки при использовании импровизированного оружия или поломанного оружия. Кроме того, он получает бонус +1 к броскам урона с подручным или сломанным оружием за каждые три уровня после 3-го.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>",
+      "name": "Боевой Падальщик (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Breaker/Battle Scavenger",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Battle Scavenger"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дары Ярости:</b> Следующие силы ярости уточняют концепцию архетипа разрушителя: Землелом, Разгромитель и Прилив Сил.</p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Дары Ярости",
+      "engName": "Rage Powers"
+    }
+  ],
+  "engName": "Breaker",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Разрушительный (Экс):</b> Всякий раз, когда Разрушитель совершает рукопашную атаку, которая нацелена на оставленный без присмотра объект или совершает боевой маневр, он добавляет половину своего уровня варвара (минимум +1) к броску урона.</p>\n<p class=\"indent\">Эта способность заменяет Быстрое Перемещение.</p>\n<p class=\"indent\"><b>Боевой Падальщик (Экс):</b> На 3-м уровне Разрушитель не получает штрафа за броски атаки при использовании импровизированного оружия или поломанного оружия. Кроме того, он получает бонус +1 к броскам урона с подручным или сломанным оружием за каждые три уровня после 3-го.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>\n<p class=\"indent\"><b>Дары Ярости:</b> Следующие силы ярости уточняют концепцию архетипа разрушителя: Землелом, Разгромитель и Прилив Сил.</p>"
 }

@@ -1,83 +1,98 @@
 {
-    "body": "<p>Armies need clean water, safe routes, and intelligence about their enemies. Though regular outdoorsmen might suffice in many cases, some large forces look to battle scouts to keep the body of their troops safe and prepared for the terrain and whatever dangers that terrain hides. </p>", 
-    "name": "Battle Scout", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout", 
-    "type": "class_archetype", 
-    "subtype": "ranger", 
-    "sections": [
+  "body": "<p>Армии нужна чистая вода, безопасные маршруты и знания о своих врагах. Хотя во многих случаях может хватить и обычных людей на открытом воздухе, некоторые крупные силы стремятся не пренебрегать Боевыми Разведчиками, чтобы сохранить целостность своих войск в безопасности и подготовиться на местности к любым опасностям, которые ожидают впереди.</p>",
+  "name": "Боевой Разведчик",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout",
+  "type": "class_archetype",
+  "subtype": "ranger",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Совместная Охота (Экс):</b> На 4-м уровне, когда Боевой Разведчик получает способность Совместная Охота, он должен выбрать связь со своими товарищами. У Боевых Разведчиков нет животных-спутников.</p>",
+      "name": "Совместная Охота (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Hunters Bond",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Hunter's Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Выгодная Местность (Экс):</b> На 5-м уровне, когда Боевой Разведчик сражается в пределах одной из его излюбленных местностей, он может провести до 3 последовательных раундов, исследуя область местности, чтобы получить указанные ниже преимущества. Каждый раунд изучения местности - это основное действие. Во время первого раунда изучения местности, в битве Боевой Разведчик обозначает зону взрыва в радиусе 60 футов из любой точки в пределах прямой видимости. В зависимости от того, сколько раундов в битве проводит Боевой Разведчик, исследуя область, он или его союзники получают следующие преимущества в течение 10 минут за каждый уровень следопыта, которым он обладает. (Например, если он проводит 2 раунда, он или его союзники получают первые два преимущества.)</p>\n<p class=\"indent\"><dfn>1-й раунд:</dfn> Союзники в пределах прямой видимости и слышащие Боевого Разведчика получают бонус +2 к проверкам инициативы, находясь в выгодной местности.</p>\n<p class=\"indent\"><dfn>2-й раунд:</dfn> Союзники в пределах прямой видимости и слышащие Боевого Разведчика получают бонус +2 к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> и <a href=\"/skill/survival\" class=\"link\">Выживания</a>, находясь в выгодной местности.</p>\n<p class=\"indent\"><dfn>3-й раунд:</dfn> Движение Боевого Разведчика не затруднено из-за труднопроходимой местности, в то время как он находится в пределах выгодной местности. Кроме того, Боевой Разведчик может взять 10 на проверки <a href=\"/skill/climb\" class=\"link\">Лазания</a> и <a href=\"/skill/swim\" class=\"link\">Плавание</a> и проверки прыжков, находясь в пределах области, даже в случае непосредственной опасности или отвлечения внимания.</p>\n<p class=\"indent\">Эта способность заменяет вторую способность Заклятый Враг.</p>",
+      "name": "Выгодная Местность (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Advantageous Terrain",
+      "sections": [
         {
-            "body": "<p id=\"hunter's-bond\">At 4th level, when a battle scout gains the hunter's bond ability, he must choose to bond with his companions. Battle scouts do not have animal companions. </p>", 
-            "name": "Hunter's Bond", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Hunters Bond", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
+          "body": "<p id=\"1st-round\" class=\"stat-block-2\">Allies within line of sight and that can hear the battle scout gain a +2 bonus on initiative checks while within the advantageous terrain area. </p>",
+          "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Advantageous Terrain/1st Round",
+          "type": "section",
+          "name": "1st Round",
+          "source": "Ultimate Combat"
+        },
         {
-            "body": "<p id=\"advantageous-terrain\">At 5th level, when a battle scout is within one of his favorite terrains, he can spend up to 3 consecutive rounds studying an area of terrain to gain the benefits below. Each round of studying terrain is a standard action. During the first round of studying terrain, the battle scout designates a 60-foot-radius-burst area from a single square within line of sight. Depending on how many rounds the battle scout spends studying the area, he or his allies gain the following benefits for 10 minutes per ranger level he possesses. (For example, if he spends 2 rounds, he or his allies gain the first two benefits.)</p>", 
-            "name": "Advantageous Terrain", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Advantageous Terrain", 
-            "sections": [
-                {
-                    "body": "<p id=\"1st-round\" class=\"stat-block-2\">Allies within line of sight and that can hear the battle scout gain a +2 bonus on initiative checks while within the advantageous terrain area. </p>", 
-                    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Advantageous Terrain/1st Round", 
-                    "type": "section", 
-                    "name": "1st Round", 
-                    "source": "Ultimate Combat"
-                }, 
-                {
-                    "body": "<p id=\"2nd-round\" class=\"stat-block-2\">Allies within line of sight and that can hear the battle scout gain a +2 on Perception, Stealth, and Survival checks while within the advantageous terrain area. </p>", 
-                    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Advantageous Terrain/2nd Round", 
-                    "type": "section", 
-                    "name": "2nd Round", 
-                    "source": "Ultimate Combat"
-                }, 
-                {
-                    "body": "<p id=\"3rd-round\" class=\"stat-block-2\">The battle scout's movement is not hampered by difficult terrain while within the advantageous terrain area. Furthermore, the battle scout can take 10 on Climb and Swim checks and checks to jump while within the area, even when in immediate danger or distracted. This ability replaces the ranger's second favored enemy. </p>", 
-                    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Advantageous Terrain/3rd Round", 
-                    "type": "section", 
-                    "name": "3rd Round", 
-                    "source": "Ultimate Combat"
-                }
-            ], 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
+          "body": "<p id=\"2nd-round\" class=\"stat-block-2\">Allies within line of sight and that can hear the battle scout gain a +2 on Perception, Stealth, and Survival checks while within the advantageous terrain area. </p>",
+          "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Advantageous Terrain/2nd Round",
+          "type": "section",
+          "name": "2nd Round",
+          "source": "Ultimate Combat"
+        },
         {
-            "body": "<p id=\"infiltration\">At 10th level, once per day, a battle scout can choose a single terrain type that is not his favored terrain. For the next hour per ranger level, he treats that terrain as if it were one of his favored terrains. This ability replaces the ranger's third favorite enemy.</p>", 
-            "name": "Infiltration", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Infiltration", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"superior-tactics\">At 15th level, once per day, after a battle scout and his allies roll initiative, the battle scout can arrange his and his allies' initiative rolls any way he wishes. If he has already taken 3 rounds to scout out the terrain with his advantageous terrain ability and both he and his allies are within the effect area, they gain a +2 bonus to initiative checks. Using this ability is not an action. This ability replaces the ranger's fourth favored enemy.</p>", 
-            "name": "Superior Tactics", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Superior Tactics", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"perfect-advantage\">At 20th level, when using his advantageous terrain ability, a battle scout needs only to study the terrain as a standard action to gain all of the benefits. Furthermore, the area of his advantageous terrain increases to a 1-mile-radius spread from the single square within line of sight. This ability replaces master hunter.</p>", 
-            "name": "Perfect Advantage", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Perfect Advantage", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
+          "body": "<p id=\"3rd-round\" class=\"stat-block-2\">The battle scout's movement is not hampered by difficult terrain while within the advantageous terrain area. Furthermore, the battle scout can take 10 on Climb and Swim checks and checks to jump while within the area, even when in immediate danger or distracted. This ability replaces the ranger's second favored enemy. </p>",
+          "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Advantageous Terrain/3rd Round",
+          "type": "section",
+          "name": "3rd Round",
+          "source": "Ultimate Combat"
         }
-    ]
+      ],
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Advantageous Terrain"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Проникновение (Экс):</b> На 10-м уровне один раз в день Боевой Разведчик может выбрать один тип местности, который не является его излюбленной местностью. В течение следующего часа за уровень следопыта он рассматривает эту местность, как если бы это была его излюбленной местностью.</p>\n<p class=\"indent\">Эта способность заменяет третью способность Заклятый Враг.</p>",
+      "name": "Проникновение (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Infiltration",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Infiltration"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Превосходная Тактика (Экс):</b> На 15-м уровне, один раз в день, когда Боевой Разведчик и его союзники проверяют инициативу, Боевой Разведчик может расположить проверки инициативы его и своих союзников по своему желанию. Если Боевой Разведчик уже провел 3 раунда в выгодной местности и он, и его союзники находятся в зоне действия, они получают бонус +2 к проверкам инициативы. Использование этой способности не является действием.</p>\n<p class=\"indent\">Эта способность заменяет четвертую способность Заклятый Враг.</p>",
+      "name": "Превосходная Тактика (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Superior Tactics",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Superior Tactics"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Идеальное Преимущество (Экс):</b> На 20-м уровне, когда Боевой Разведчик использует свою способность выгодной местности, Боевой Разведчик должен только изучить местность в качестве основного действия, чтобы получить все преимущества. Кроме того, площадь его выгодной местности увеличивается на радиус 1 милю от единственного квадрата в пределах прямой видимости.</p>\n<p class=\"indent\">Эта способность заменяет способность Великий Охотник.</p>",
+      "name": "Идеальное Преимущество (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Battle Scout/Perfect Advantage",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Perfect Advantage"
+    }
+  ],
+  "engName": "Battle Scout",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Совместная Охота (Экс):</b> На 4-м уровне, когда Боевой Разведчик получает способность Совместная Охота, он должен выбрать связь со своими товарищами. У Боевых Разведчиков нет животных-спутников.</p>\n<p class=\"indent\"><b>Выгодная Местность (Экс):</b> На 5-м уровне, когда Боевой Разведчик сражается в пределах одной из его излюбленных местностей, он может провести до 3 последовательных раундов, исследуя область местности, чтобы получить указанные ниже преимущества. Каждый раунд изучения местности - это основное действие. Во время первого раунда изучения местности, в битве Боевой Разведчик обозначает зону взрыва в радиусе 60 футов из любой точки в пределах прямой видимости. В зависимости от того, сколько раундов в битве проводит Боевой Разведчик, исследуя область, он или его союзники получают следующие преимущества в течение 10 минут за каждый уровень следопыта, которым он обладает. (Например, если он проводит 2 раунда, он или его союзники получают первые два преимущества.)</p>\n<p class=\"indent\"><dfn>1-й раунд:</dfn> Союзники в пределах прямой видимости и слышащие Боевого Разведчика получают бонус +2 к проверкам инициативы, находясь в выгодной местности.</p>\n<p class=\"indent\"><dfn>2-й раунд:</dfn> Союзники в пределах прямой видимости и слышащие Боевого Разведчика получают бонус +2 к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> и <a href=\"/skill/survival\" class=\"link\">Выживания</a>, находясь в выгодной местности.</p>\n<p class=\"indent\"><dfn>3-й раунд:</dfn> Движение Боевого Разведчика не затруднено из-за труднопроходимой местности, в то время как он находится в пределах выгодной местности. Кроме того, Боевой Разведчик может взять 10 на проверки <a href=\"/skill/climb\" class=\"link\">Лазания</a> и <a href=\"/skill/swim\" class=\"link\">Плавание</a> и проверки прыжков, находясь в пределах области, даже в случае непосредственной опасности или отвлечения внимания.</p>\n<p class=\"indent\">Эта способность заменяет вторую способность Заклятый Враг.</p>\n<p class=\"indent\"><b>Проникновение (Экс):</b> На 10-м уровне один раз в день Боевой Разведчик может выбрать один тип местности, который не является его излюбленной местностью. В течение следующего часа за уровень следопыта он рассматривает эту местность, как если бы это была его излюбленной местностью.</p>\n<p class=\"indent\">Эта способность заменяет третью способность Заклятый Враг.</p>\n<p class=\"indent\"><b>Превосходная Тактика (Экс):</b> На 15-м уровне, один раз в день, когда Боевой Разведчик и его союзники проверяют инициативу, Боевой Разведчик может расположить проверки инициативы его и своих союзников по своему желанию. Если Боевой Разведчик уже провел 3 раунда в выгодной местности и он, и его союзники находятся в зоне действия, они получают бонус +2 к проверкам инициативы. Использование этой способности не является действием.</p>\n<p class=\"indent\">Эта способность заменяет четвертую способность Заклятый Враг.</p>\n<p class=\"indent\"><b>Идеальное Преимущество (Экс):</b> На 20-м уровне, когда Боевой Разведчик использует свою способность выгодной местности, Боевой Разведчик должен только изучить местность в качестве основного действия, чтобы получить все преимущества. Кроме того, площадь его выгодной местности увеличивается на радиус 1 милю от единственного квадрата в пределах прямой видимости.</p>\n<p class=\"indent\">Эта способность заменяет способность Великий Охотник.</p>"
 }

@@ -1,36 +1,49 @@
 {
-    "body": "<p>Some barbarians learn to take whatever comes their way, shrugging off mortal wounds with ease. These barbarians invite their enemies to attack them, and use pain to fuel their rage. An invulnerable rager has the following class features.</p>", 
-    "name": "Invulnerable Rager", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Invulnerable Rager", 
-    "type": "class_archetype", 
-    "subtype": "barbarian", 
-    "sections": [
-        {
-            "body": "<p id=\"invulnerability\">At 2nd level, the invulnerable rager gains DR/&mdash; equal to half her barbarian level. This damage reduction is doubled against nonlethal damage. This ability replaces uncanny dodge, improved uncanny dodge, and damage reduction.</p>", 
-            "name": "Invulnerability", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Invulnerable Rager/Invulnerability", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"extreme-endurance\">At 3rd level, the invulnerable rager is inured to either hot or cold climate effects (choose one) as if using <i>endure elements</i>. In addition, the barbarian gains 1 point of fire or cold resistance for every three levels beyond 3rd. This ability replaces trap sense.</p>", 
-            "name": "Extreme Endurance", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Invulnerable Rager/Extreme Endurance", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p>The following rage powers complement the invulnerable rager archetype: come and get me, guarded life, increased damage reduction*, inspire ferocity, reckless abandon, and renewed vigor*.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Rage Powers"
-        }
-    ]
+  "body": "<p>Некоторые варвары учатся брать все, что попадается им на пути, с легкостью переживая смертельные раны. Эти варвары бросают вызов врагам и используют боль, чтобы питать свою ярость.</p>",
+  "name": "Неуязвимый бычара",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Invulnerable Rager",
+  "type": "class_archetype",
+  "subtype": "barbarian",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Неуязвимость (Экс):</b> На 2-м уровне Неуязвимый Бычара получает СУ/- равный половине его уровня варвара. Это уменьшение урона удваивается против несмертельного урона.</p>\n<p class=\"indent\">Эта способность заменяет невероятное уклонение, невероятное уклонение+ и снижение урона.</p>",
+      "name": "Неуязвимость (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Invulnerable Rager/Invulnerability",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Invulnerability"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Экстремальная Выносливость (Экс):</b> На 3-м уровне Неуязвимый Бычара подвергается воздействию жаркого или холодного климата (выберите один), как если бы он использовал заклинание <a href=\"/spell/endureElements\" class=\"link\">защиты от непогоды</a>. Кроме того, варвар получает 1 очко сопротивления огню или холоду за каждые три уровня после 3-го.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>",
+      "name": "Экстремальная Выносливость (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Invulnerable Rager/Extreme Endurance",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Extreme Endurance"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дары Ярости:</b> Следующие силы ярости уточняют концепцию архетипа Неуязвимый Бычара: Приди И Возьми Меня, Охраняемая Жизнь, Снижение Урона+, Вдохновляющая Свирепость, Безрассудство, и Восстановление Сил. </p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Дары Ярости",
+      "engName": "Rage Powers"
+    }
+  ],
+  "engName": "Invulnerable Rager",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Неуязвимость (Экс):</b> На 2-м уровне Неуязвимый Бычара получает СУ/- равный половине его уровня варвара. Это уменьшение урона удваивается против несмертельного урона.</p>\n<p class=\"indent\">Эта способность заменяет невероятное уклонение, невероятное уклонение+ и снижение урона.</p>\n<p class=\"indent\"><b>Экстремальная Выносливость (Экс):</b> На 3-м уровне Неуязвимый Бычара подвергается воздействию жаркого или холодного климата (выберите один), как если бы он использовал заклинание <a href=\"/spell/endureElements\" class=\"link\">защиты от непогоды</a>. Кроме того, варвар получает 1 очко сопротивления огню или холоду за каждые три уровня после 3-го.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>\n<p class=\"indent\"><b>Дары Ярости:</b> Следующие силы ярости уточняют концепцию архетипа Неуязвимый Бычара: Приди И Возьми Меня, Охраняемая Жизнь, Снижение Урона+, Вдохновляющая Свирепость, Безрассудство, и Восстановление Сил. </p>"
 }

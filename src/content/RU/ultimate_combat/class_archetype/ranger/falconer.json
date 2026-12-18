@@ -1,65 +1,78 @@
 {
-    "body": "<p>Rangers have always enjoyed a special bond with a specific animal, but the falconer takes this bond to a deeper level. Falconers begin with their companion earlier than other rangers, and have the ability to teach their companions special tricks. </p>", 
-    "name": "Falconer", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer", 
-    "type": "class_archetype", 
-    "subtype": "ranger", 
-    "sections": [
+  "body": "<p>Следопыты всегда имели особую связь с конкретным животным, но сокольничий выводит эту связь на более глубокий уровень. Сокольничие начинают со своим верным зверем раньше, чем другие следопыты, и могут обучать своих верных зверей особым командам.</p>",
+  "name": "Сокольничий",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer",
+  "type": "class_archetype",
+  "subtype": "ranger",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Пернатый Верный Зверь (Экс):</b> На 1-м уровне сокольничий заслуживает доверие хищной птицы. Птица может относиться к любому типу крупных охотничьих или падальщиков (даже стервятников). Эта способность функционирует подобно способности <a href=\"/class/druid\" class=\"link\">друида</a> Верный Зверь (которая является частью классовой черты Связь с Природой), но сокольничий должен взять в качестве верного зверя птицу, и у этого верного зверя есть только половина обычных пунктов здоровья. Сокольничий не может научить хищную птицу команде Тащи, но может бесплатно научить ее либо скитаться, либо отвлекать. Вне зависимости от того, какую команду выберет сокольничий, другую он может выбрать в качестве команды по обычным правилам позже.</p>\n<p class=\"indent\"><dfn>«Скитаться» (СЛ 15):</dfn> Сокольничий может позволить своему верному зверю свободно скитаться и добывать корм. Он должен позволить ему скитаться не больше недели. Когда сокольничий позволяет птице скитаться, она возвращается в то место, из которого он ее выпустил, в течение указанного им периода времени.</p>\n<p class=\"indent\"><dfn>«Отвлекать» (СЛ 20; только птица):</dfn> верный зверь дико порхает вокруг любого врага, которого обычно атакует с помощью команды Фас. Он делает бросок атаки против этого врага. При попадании враг потрясен на 1 раунд.</p>\n<p class=\"indent\">Это заменяет способность Понимание Животных.</p>",
+      "name": "Пернатый Верный Зверь (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer/Feathered Companion",
+      "sections": [
         {
-            "body": "<p id=\"feathered-companion\">At 1st level, a falconer earns the trust and companionship of a bird of prey. The bird can be of any type of large hunting or scavenging bird (even a vulture). This ability functions like the druid animal companion ability (which is part of the nature bond class feature), but the falconer must take the bird animal companion, and that companion has only half the normal hit points.</p><p>The falconer cannot teach the bird of prey the work trick, but can teach it either the roam or distract trick for free. Whichever trick the falconer does not pick then can be picked as a trick later.</p>", 
-            "name": "Feathered Companion", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer/Feathered Companion", 
-            "sections": [
-                {
-                    "body": "<p id=\"roam-(dc-15)\" class=\"stat-block-2\">The falconer can let his animal companion loose to roam and forage. He must let it roam for no more than a week. When the falconer lets it roam, it agrees to return to the place he let it loose within the time period he designates.</p>", 
-                    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer/Feathered Companion/Roam (DC 15)", 
-                    "type": "section", 
-                    "name": "Roam (DC 15)", 
-                    "source": "Ultimate Combat"
-                }, 
-                {
-                    "body": "<p id=\"distract-(dc-20;-bird-only)\" class=\"stat-block-2\">The animal companion flutters wildly around any enemy it would normally attack with the attack trick. It makes an attack roll against that enemy. On a hit, the enemy is shaken for 1 round. This ability replaces wild empathy.</p>", 
-                    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer/Feathered Companion/Distract (DC 20; bird only)", 
-                    "type": "section", 
-                    "name": "Distract (DC 20; bird only)", 
-                    "source": "Ultimate Combat"
-                }
-            ], 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
+          "body": "<p id=\"roam-(dc-15)\" class=\"stat-block-2\">The falconer can let his animal companion loose to roam and forage. He must let it roam for no more than a week. When the falconer lets it roam, it agrees to return to the place he let it loose within the time period he designates.</p>",
+          "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer/Feathered Companion/Roam (DC 15)",
+          "type": "section",
+          "name": "Roam (DC 15)",
+          "source": "Ultimate Combat"
+        },
         {
-            "body": "<p id=\"hunter's-bond\">At 4th level, a falconer must select an animal companion when he gains hunter's bond. He does not gain a new companion at 4th level; rather, his feathered companion gains full hit points. </p>", 
-            "name": "Hunter's Bond", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer/Hunters Bond", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"swoop-for-the-kill\">At 6th level, when outdoors, a falconer can direct his feathered companion to strike an enemy from high above. His feathered companion gains the following trick as a bonus trick. </p>", 
-            "name": "Swoop for the Kill", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer/Swoop for the Kill", 
-            "sections": [
-                {
-                    "body": "<p id=\"swooping-charge-(dc-20;-bird)\" class=\"stat-block-2\">The falconer's bird companion flies up and then swoops down into a charge. To perform this trick, the companion must be able to fly, and it must be outdoors or someplace with enough room for the bird to fly great distances in (a grand cathedral may have enough room, but dungeons usually do not). It spends a full-round action flying to a high vantage point, and on the next round makes a charge attack upon an enemy the falconer designates. If that charge attack hits, the bird deals 2d4 points of damage instead of 1d4 with its bite and gains a <span class=\"char-style-override-9\">&times;</span>4 critical modifier when making the attack. If the bird hits, the target is staggered for 1 round. This ability replaces the combat style feat the ranger gains at 6th level. </p>", 
-                    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer/Swoop for the Kill/Swooping Charge (DC 20; bird)", 
-                    "type": "section", 
-                    "name": "Swooping Charge (DC 20; bird)", 
-                    "source": "Ultimate Combat"
-                }
-            ], 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
+          "body": "<p id=\"distract-(dc-20;-bird-only)\" class=\"stat-block-2\">The animal companion flutters wildly around any enemy it would normally attack with the attack trick. It makes an attack roll against that enemy. On a hit, the enemy is shaken for 1 round. This ability replaces wild empathy.</p>",
+          "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer/Feathered Companion/Distract (DC 20; bird only)",
+          "type": "section",
+          "name": "Distract (DC 20; bird only)",
+          "source": "Ultimate Combat"
         }
-    ]
+      ],
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Feathered Companion"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Совместная охота (Экс):</b> На 4 уровне сокольничий должен выбрать верного зверя, когда он получает Совместную охоту. Он не получает нового спутника на 4-м уровне - его верный зверь птица получает полное число пунктов здоровья.</p>",
+      "name": "Совместная охота (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer/Hunters Bond",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Hunter's Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Налет для Убийства (Экс):</b> На 6 уровне, находясь на открытом воздухе, сокольничий может направить своего верного зверя, чтобы он ударил врага сверху с помощью способности Совместная Охота. Его обученный верный зверь получает следующую команду в качестве бонусной команды.</p>\n<p class=\"indent\"><dfn>«Парящий Натиск» (СЛ 20; птица):</dfn> Птица-верный зверь сокольничего взлетает и затем падает с неба в атаке с разбега. Чтобы выступить с этой командой, верный зверь должен уметь летать, и он должен находиться на открытом воздухе или в каком-то месте, где птице достаточно места для высокого полета (в большом соборе может быть достаточно места, но в подземельях обычно нет). Он совершает действие полного хода, взлетая к высшей точке обзора, а в следующем раунде совершает атаку с разбега на врага, которого назначил сокольничий. Если атака с разбега попадает в цель, птица наносит <a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> пунктов урона вместо <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> своим клювом и получает критический модификатор x4 при атаке. Если птица попадает, цель - ошеломлена на 1 раунд.</p>\n<p class=\"indent\">Это заменяет способность Черта Боевого Стиля следопыта, получаемую на 6 уровне.</p>",
+      "name": "Налет для Убийства (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer/Swoop for the Kill",
+      "sections": [
+        {
+          "body": "<p id=\"swooping-charge-(dc-20;-bird)\" class=\"stat-block-2\">The falconer's bird companion flies up and then swoops down into a charge. To perform this trick, the companion must be able to fly, and it must be outdoors or someplace with enough room for the bird to fly great distances in (a grand cathedral may have enough room, but dungeons usually do not). It spends a full-round action flying to a high vantage point, and on the next round makes a charge attack upon an enemy the falconer designates. If that charge attack hits, the bird deals 2d4 points of damage instead of 1d4 with its bite and gains a <span class=\"char-style-override-9\">&times;</span>4 critical modifier when making the attack. If the bird hits, the target is staggered for 1 round. This ability replaces the combat style feat the ranger gains at 6th level. </p>",
+          "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Ranger/Ranger Archetypes/Falconer/Swoop for the Kill/Swooping Charge (DC 20; bird)",
+          "type": "section",
+          "name": "Swooping Charge (DC 20; bird)",
+          "source": "Ultimate Combat"
+        }
+      ],
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Swoop for the Kill"
+    }
+  ],
+  "engName": "Falconer",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Пернатый Верный Зверь (Экс):</b> На 1-м уровне сокольничий заслуживает доверие хищной птицы. Птица может относиться к любому типу крупных охотничьих или падальщиков (даже стервятников). Эта способность функционирует подобно способности <a href=\"/class/druid\" class=\"link\">друида</a> Верный Зверь (которая является частью классовой черты Связь с Природой), но сокольничий должен взять в качестве верного зверя птицу, и у этого верного зверя есть только половина обычных пунктов здоровья. Сокольничий не может научить хищную птицу команде Тащи, но может бесплатно научить ее либо скитаться, либо отвлекать. Вне зависимости от того, какую команду выберет сокольничий, другую он может выбрать в качестве команды по обычным правилам позже.</p>\n<p class=\"indent\"><dfn>«Скитаться» (СЛ 15):</dfn> Сокольничий может позволить своему верному зверю свободно скитаться и добывать корм. Он должен позволить ему скитаться не больше недели. Когда сокольничий позволяет птице скитаться, она возвращается в то место, из которого он ее выпустил, в течение указанного им периода времени.</p>\n<p class=\"indent\"><dfn>«Отвлекать» (СЛ 20; только птица):</dfn> верный зверь дико порхает вокруг любого врага, которого обычно атакует с помощью команды Фас. Он делает бросок атаки против этого врага. При попадании враг потрясен на 1 раунд.</p>\n<p class=\"indent\">Это заменяет способность Понимание Животных.</p>\n<p class=\"indent\"><b>Совместная охота (Экс):</b> На 4 уровне сокольничий должен выбрать верного зверя, когда он получает Совместную охоту. Он не получает нового спутника на 4-м уровне - его верный зверь птица получает полное число пунктов здоровья.</p>\n<p class=\"indent\"><b>Налет для Убийства (Экс):</b> На 6 уровне, находясь на открытом воздухе, сокольничий может направить своего верного зверя, чтобы он ударил врага сверху с помощью способности Совместная Охота. Его обученный верный зверь получает следующую команду в качестве бонусной команды.</p>\n<p class=\"indent\"><dfn>«Парящий Натиск» (СЛ 20; птица):</dfn> Птица-верный зверь сокольничего взлетает и затем падает с неба в атаке с разбега. Чтобы выступить с этой командой, верный зверь должен уметь летать, и он должен находиться на открытом воздухе или в каком-то месте, где птице достаточно места для высокого полета (в большом соборе может быть достаточно места, но в подземельях обычно нет). Он совершает действие полного хода, взлетая к высшей точке обзора, а в следующем раунде совершает атаку с разбега на врага, которого назначил сокольничий. Если атака с разбега попадает в цель, птица наносит <a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> пунктов урона вместо <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> своим клювом и получает критический модификатор x4 при атаке. Если птица попадает, цель - ошеломлена на 1 раунд.</p>\n<p class=\"indent\">Это заменяет способность Черта Боевого Стиля следопыта, получаемую на 6 уровне.</p>"
 }

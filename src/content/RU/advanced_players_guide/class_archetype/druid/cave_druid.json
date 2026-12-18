@@ -1,76 +1,93 @@
 {
-    "body": "<p>Far from the green fields of the world above lies a lightless expanse beneath the surface. This darkling fairyland is not without beauty and natural wonders of its own, and a few druids seek to preserve this hidden realm and purge it of the fell horrors that creep up from below. </p>", 
-    "name": "Cave Druid", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid", 
-    "type": "class_archetype", 
-    "subtype": "druid", 
-    "sections": [
-        {
-            "body": "<p id=\"cavesense\">A underground druid adds Knowledge (dungeoneering) rather than Knowledge (geography) as a class skill and gains a +2 bonus on Knowledge (dungeoneering) and Survival skill checks. This ability replaces the nature sense ability. </p>", 
-            "name": "Cavesense", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid/Cavesense", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"nature-bond\">A cave druid may select the Darkness domain in addition to the choices normally allowed, but may not select the Air or Weather domains.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Nature Bond"
-        }, 
-        {
-            "body": "<p id=\"wild-empathy\">A cave druid can influence oozes, rather than magical beasts, with a &ndash;4 penalty on her wild empathy check. </p>", 
-            "name": "Wild Empathy", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid/Wild Empathy", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"tunnelrunner\">At 2nd level, a cave druid can move through areas of rubble or narrow passages that require squeezing at her normal movement rate and without penalty. This ability replaces woodland stride. </p>", 
-            "name": "Tunnelrunner", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid/Tunnelrunner", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"lightfoot\">At 3rd level, a cave druid cannot be detected with tremorsense. This ability replaces trackless step. </p>", 
-            "name": "Lightfoot", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid/Lightfoot", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"resist-subterranean-corruption\">At 4th level, a cave druid gains a +2 bonus on saves against exceptional, supernatural, and spell-like abilities of oozes and aberrations. This ability replaces resist nature's lure. </p>", 
-            "name": "Resist Subterranean Corruption", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid/Resist Subterranean Corruption", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"wild-shape\">A cave druid gains this ability at 6th level, except that her effective druid level for this ability is equal to her druid level &ndash; 2. She cannot use wild shape to adopt a plant form. At 10th level, the cave druid can assume the form of a Small or Medium ooze as if using <i>beast shape III</i>, and at 12th level that of a Tiny or Large ooze as if using <i>beast shape IV</i> (treating the ooze as if it were a magical beast without a natural armor bonus). When in ooze form, the cave druid has no discernible anatomy and is immune to poison, sneak attacks, and critical hits.</p>", 
-            "name": "Wild Shape", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid/Wild Shape", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Вдали от зеленых полей мира на поверхности лежит огромное пространство подземелья. Эта темная сказочная страна не лишена собственной красоты и природных чудес, и некоторые друиды стремятся сохранить это скрытое царство и очистить его от ужасов, которые ползут снизу.</p>",
+  "name": "Пещерный друид",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid",
+  "type": "class_archetype",
+  "subtype": "druid",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Пещерное Чувство (Экс):</b> Пещерный друид добавляет <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (подземелья) вместо <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (география) как классовое умение и получает +2 бонус на проверки <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (подземелья) и <a href=\"/skill/survival\" class=\"link\">Выживание</a>.</p>\n<p class=\"indent\">Эта способность заменяет способность Чувство Природы.</p>",
+      "name": "Пещерное Чувство (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid/Cavesense",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Cavesense"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Связь С Природой:</b> Пещерный друид может выбрать сферу <a href=\"/god/domain/darkness\" class=\"link\">Тьмы</a> в дополнение к обычно разрешенным вариантам, но не может выбирать сферы <a href=\"/god/domain/air\" class=\"link\">Воздуха</a> или <a href=\"/god/domain/weather\" class=\"link\">Погоды</a>.</p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Связь С Природой",
+      "engName": "Nature Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Понимание Животных (Экс):</b> Пещерный друид может влиять на жиж, а не на магических зверей, со штрафом -4 к проверке Понимания Животных.</p>",
+      "name": "Понимание Животных (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid/Wild Empathy",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Wild Empathy"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Туннельный Бегун (Экс):</b> На 2-м уровне пещерный друид может перемещаться по областям щебня или узких проходов, которые требуют сжатия с его нормальной скоростью передвижения и без штрафов.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>",
+      "name": "Туннельный Бегун (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid/Tunnelrunner",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Tunnelrunner"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Легконог (Экс):</b> На 3-м уровне пещерный друид не может быть обнаружен виброчувствительностью.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы.</p>",
+      "name": "Легконог (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid/Lightfoot",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Lightfoot"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Сопротивление Подземному Разрушению (Экс):</b> На 4-м уровне пещерный друид получает +2 бонус на испытания против особых, сверхъестественные способностей и псевдозаклинаний жиж и аберраций.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>",
+      "name": "Сопротивление Подземному Разрушению (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid/Resist Subterranean Corruption",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Resist Subterranean Corruption"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Природный Облик (Св):</b> Пещерный друид получает эту способность на 6-м уровне, за исключением того, что его эффективный уровень друида для этой способности равен его уровню друида - 2. Он не может использовать Природный Облик, чтобы принять форму растения. На 10-м уровне пещерный друид может принять форму небольшой или средней жижи, как если бы он использовал <a href=\"/spell/beastShapeIII\" class=\"link\">облик зверя III</a>, а на 12-м уровне - как маленькая или крупная жижа, как если бы он использовал <a href=\"/spell/beastShapeIV\" class=\"link\">облик зверя IV</a> (рассматривая жижу, как если бы она была волшебным зверем без бонуса естественной брони). Находясь в форме жижи, пещерный друид не имеет заметной анатомии и неуязвим для яда, атак исподтишка и критических ударов.</p>",
+      "name": "Природный Облик (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Cave Druid/Wild Shape",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Wild Shape"
+    }
+  ],
+  "engName": "Cave Druid",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Пещерное Чувство (Экс):</b> Пещерный друид добавляет <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (подземелья) вместо <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (география) как классовое умение и получает +2 бонус на проверки <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (подземелья) и <a href=\"/skill/survival\" class=\"link\">Выживание</a>.</p>\n<p class=\"indent\">Эта способность заменяет способность Чувство Природы.</p>\n<p class=\"indent\"><b>Связь С Природой:</b> Пещерный друид может выбрать сферу <a href=\"/god/domain/darkness\" class=\"link\">Тьмы</a> в дополнение к обычно разрешенным вариантам, но не может выбирать сферы <a href=\"/god/domain/air\" class=\"link\">Воздуха</a> или <a href=\"/god/domain/weather\" class=\"link\">Погоды</a>.</p>\n<p class=\"indent\"><b>Понимание Животных (Экс):</b> Пещерный друид может влиять на жиж, а не на магических зверей, со штрафом -4 к проверке Понимания Животных.</p>\n<p class=\"indent\"><b>Туннельный Бегун (Экс):</b> На 2-м уровне пещерный друид может перемещаться по областям щебня или узких проходов, которые требуют сжатия с его нормальной скоростью передвижения и без штрафов.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>\n<p class=\"indent\"><b>Легконог (Экс):</b> На 3-м уровне пещерный друид не может быть обнаружен виброчувствительностью.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы.</p>\n<p class=\"indent\"><b>Сопротивление Подземному Разрушению (Экс):</b> На 4-м уровне пещерный друид получает +2 бонус на испытания против особых, сверхъестественные способностей и псевдозаклинаний жиж и аберраций.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>\n<p class=\"indent\"><b>Природный Облик (Св):</b> Пещерный друид получает эту способность на 6-м уровне, за исключением того, что его эффективный уровень друида для этой способности равен его уровню друида - 2. Он не может использовать Природный Облик, чтобы принять форму растения. На 10-м уровне пещерный друид может принять форму небольшой или средней жижи, как если бы он использовал <a href=\"/spell/beastShapeIII\" class=\"link\">облик зверя III</a>, а на 12-м уровне - как маленькая или крупная жижа, как если бы он использовал <a href=\"/spell/beastShapeIV\" class=\"link\">облик зверя IV</a> (рассматривая жижу, как если бы она была волшебным зверем без бонуса естественной брони). Находясь в форме жижи, пещерный друид не имеет заметной анатомии и неуязвим для яда, атак исподтишка и критических ударов.</p>"
 }

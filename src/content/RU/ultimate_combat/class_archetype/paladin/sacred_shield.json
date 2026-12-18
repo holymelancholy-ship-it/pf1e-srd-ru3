@@ -1,54 +1,69 @@
 {
-    "body": "<p>When faced by evil, the sacred shield reaches first not for a weapon, but for her trusty shield. With her faith, she can ward others from harm. </p>", 
-    "name": "Sacred Shield", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Sacred Shield", 
-    "type": "class_archetype", 
-    "subtype": "paladin", 
-    "sections": [
-        {
-            "body": "<p id=\"bastion-of-good\">At 1st level, a sacred shield can call upon the powers of good to defend her and her allies against evil. This ability functions as smite evil, except that the paladin gains no benefit on attack or damage rolls against her target. Instead, any attacks the target makes against allies within 10 feet of the paladin deal half damage. Attacks against the paladin deal full damage, but the paladin gains a deflection bonus to her AC equal to her Charisma bonus (if any) against attacks made by the target of the smite. This bonus increases by +1 for every four paladin levels (to a maximum of +6 at 20th level). As with smite evil, if the paladin targets a creature that is not evil, her bastion of good ability is wasted with no effect. Feats, abilities, and the like that increase a paladin's number of uses of smite evil per day increase a sacred shield's uses of bastion of good per day. This ability replaces smite evil.</p>", 
-            "name": "Bastion of Good", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Sacred Shield/Bastion of Good", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"holy-shield\">At 4th level, a sacred shield can channel her faith into her shield, protecting any nearby allies. All allies adjacent to the paladin gain a shield bonus equal to the sacred shield's own shield bonus, including any increase from the shield's enhancement bonus. This bonus does not stack with any existing shield bonuses. The paladin herself radiates light as a <i>light</i> spell while the shielding is active. At 11th level, this protection expands to cover any allies within 10 feet and the radiance increases to the effects of a <i>daylight</i> spell. At 20th level, any allies within 20 feet are protected. Using this ability consumes two uses of the sacred shield's lay on hands ability, and the effects last for 3 rounds plus a number of rounds equal to her Charisma bonus (if any). This ability replaces channel positive energy.</p>", 
-            "name": "Holy Shield", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Sacred Shield/Holy Shield", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"divine-bond\">At 5th level, instead of forming a divine bond with her weapon or a mount, a sacred shield forms a bond with her shield. As a standard action, a sacred shield can enhance her shield by calling on the aid of a celestial spirit. This bond lasts for 1 minute per paladin level. When called, the spirit causes the shield to shed light like a torch. At 5th level, the spirit grants the shield a +1 enhancement bonus. For every three levels beyond 5th, the shield gains another +1 enhancement bonus, to a maximum of +6 at 20th level. These bonuses can be added to the shield, stacking with existing enhancement bonuses to a maximum of +5, or they can be used to add any of the following armor special abilities: <i>arrow deflection</i>, <i>bashing</i>, <i>blinding</i>, <i>fortification</i> (any), <i>reflecting</i>, and <i>spell resistance</i> (any). The <i>reflecting</i> enhancement may be used once each time the sacred shield makes use of her divine bond. Adding these armor special abilities consumes an amount of bonus equal to the property's cost. These bonuses are added to any properties the shield already has, but duplicate special abilities do not grant any extra benefit. If the shield is not magical, at least a +1 enhancement bonus must be added before any other special abilities can be added. The bonus and special abilities granted by the spirit are determined when the spirit is called and cannot be changed until the spirit is called again. The celestial spirit imparts no bonuses if the shield is used by anyone other than the sacred shield, but it resumes giving bonuses if the sacred shield resumes using the shield. A sacred shield can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a maximum of four times per day at 17th level.</p><p>If a shield with a celestial spirit is destroyed, the sacred shield loses the use of this ability for 30 days, or until she gains a level, whichever comes first. During this period, the sacred shield takes a &ndash;1 penalty to her armor class and on saving throws.</p>", 
-            "name": "Divine Bond", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Sacred Shield/Divine Bond", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"improved-bastion\">At 11th level, the radius of a sacred shield's bastion of good ability increases to 20 feet. This ability replaces the paladin's aura of justice. </p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Sacred Shield/Improved Bastion", 
-            "type": "section", 
-            "name": "Improved Bastion", 
-            "source": "Ultimate Combat"
-        }, 
-        {
-            "body": "<p id=\"perfect-bastion\">At 20th level, a sacred shield and her allies within 20 feet gain regeneration 10 against the target of her bastion of good ability (essentially regeneration that is overcome by any damage not caused by the target). This ability replaces the sacred shield's holy champion ability.</p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Sacred Shield/Perfect Bastion", 
-            "type": "section", 
-            "name": "Perfect Bastion", 
-            "source": "Ultimate Combat"
-        }
-    ]
+  "body": "<p>Столкнувшись со злом, священный щит сначала тянется не за оружием, а за своим верным щитом. Своей верой он может уберечь других от вреда.</p>",
+  "name": "Священный Щит",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Sacred Shield",
+  "type": "class_archetype",
+  "subtype": "paladin",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Бастион Добра (Св):</b> На 1 уровне священный щит может призывать силы добра для защиты себя и ее союзников от зла. Эта способность действует как Сокрушение Зла, за исключением того, что паладин не получает выгоды при бросках атаки или урона по своей цели. Вместо этого любые атаки цели по союзникам в пределах 10 футов от паладина наносят половину урона. Атаки против паладина наносят полный урон, но паладин получает Бонус отражения к КБ, равный его модификатору <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (если есть) против атак, совершаемых целью. Этот бонус увеличивается на +1 за каждые четыре уровня паладина (максимум +6 на 20 уровне). Как и в случае с Сокрушением Зла, если паладин нацелен на существо, которое не является злым, его Бастион Добра тратится без какого-либо эффекта. Черты, способности и тому подобное увеличивают количество ежедневных применений Сокрушение Зла паладином, увеличивают ежедневное использование священным щитом Бастиона Добра.</p>\n<p class=\"indent\">Эта способность заменяет Сокрушение Зла.</p>",
+      "name": "Бастион Добра (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Sacred Shield/Bastion of Good",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Bastion of Good"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Святой Щит (Св):</b> На 4-м уровне священный щит может направить свою веру в свой щит, защищая ближайших союзников. Все союзники, находящиеся рядом с паладином, получают бонус, равный бонусу собственного щита священного щита, включая любое усиление от бонуса усиления щита. Этот бонус не суммируется с имеющимися бонусами щита. Сам паладин излучает свет как заклинание <a href=\"/spell/light\" class=\"link\">свет</a>, пока активен щит.</p>\n<p class=\"indent\">На 11-м уровне эта защита распространяется на всех союзников в пределах 10 футов, а сияние увеличивается до эффектов заклинания <a href=\"/spell/daylight\" class=\"link\">дневной свет</a>. На 20-м уровне все союзники в пределах 20 футов защищены. Использование этой способности требует двух использований способности Возложения Рук священного щита, и эффект длится 3 раунда плюс количество раундов, равное его модификатору <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (если есть).</p>\n<p class=\"indent\">Эта способность заменяет Божественную Силу.</p>",
+      "name": "Святой Щит (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Sacred Shield/Holy Shield",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Holy Shield"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Связь С Божеством (Св):</b> На 5-м уровне, вместо образования божественной связи с оружием или скакуном, священный щит образует связь с щитом. Священный щит в качестве основного действия может усилить свой щит, взывая к помощи небесного духа. Эта связь длится 1 минуту на каждый уровень паладина. При вызове дух заставляет щит светиться как факел. На 5-м уровне дух дает щиту +1 бонус усиления. На каждые три уровня после 5-го щит получает еще +1 бонус усиления, до максимума +6 на 20-м уровне. Эти бонусы могут быть добавлены к щиту, складываясь с улучшением бонусного усиления до максимума +5, или они могут использоваться для добавления любой из следующих особых способностей брони: отбивающий стрелы, ударный, ослепительный, укрепленный (любое), зеркальный, и чароустойчивый (любая). Зеркальное усиление можно использовать один раз, когда священный щит использует свои божественные узы. Добавление этих особых способностей брони потребляет количество бонуса, равное стоимости особенности. Эти бонусы добавляются к любым свойствам, уже имеющимся у щита, но дублирующие особые способности не дают никаких дополнительных преимуществ. Если щит не магический, необходимо добавить как минимум +1 бонус усиления, прежде чем можно будет добавить какие-либо другие особые способности. Бонус и особые способности, дарованные духом, определяются, когда дух вызывается, и не могут быть изменены, пока дух не будет вызван снова. Небесный дух не предоставляет бонусы, если щит используется кем-либо, кроме священного щита, но он возобновляет предоставление бонусов, если священный щит снова владеет щитом. Священный щит может использовать эту способность один раз в день на 5-м уровне и еще один раз в день на каждые четыре уровня после 5-го, максимум четыре раза в день на 17-м уровне.</p>\n<p class=\"indent\">Если щит с небесным духом разрушен, священный щит теряет способность использовать эту способность на 30 дней или до тех пор, пока не получит уровень, в зависимости от того, что наступит раньше. В этот период священный щит получает штраф -1 к своему классу брони и к испытаниям.</p>",
+      "name": "Связь С Божеством (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Sacred Shield/Divine Bond",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Divine Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Улучшенный Бастион:</b> На 11 уровне радиус способности Бастион Добра увеличивается до 20 футов.</p>\n<p class=\"indent\">Эта способность заменяет способность Аура Справедливости.</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Sacred Shield/Improved Bastion",
+      "type": "section",
+      "name": "Улучшенный Бастион",
+      "source": "Ultimate Combat",
+      "engName": "Improved Bastion"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Идеальный Бастион:</b> На 20 уровне священный щит и его союзники в пределах 20 футов получают регенерацию 10 против цели его способности Бастион Добра (по сути, регенерация, которая преодолевается любым повреждением, нанесенным не целью).</p>\n<p class=\"indent\">Эта способность заменяет способность Ревнитель Веры.</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Paladin/Paladin Archetypes/Sacred Shield/Perfect Bastion",
+      "type": "section",
+      "name": "Идеальный Бастион",
+      "source": "Ultimate Combat",
+      "engName": "Perfect Bastion"
+    }
+  ],
+  "engName": "Sacred Shield",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Бастион Добра (Св):</b> На 1 уровне священный щит может призывать силы добра для защиты себя и ее союзников от зла. Эта способность действует как Сокрушение Зла, за исключением того, что паладин не получает выгоды при бросках атаки или урона по своей цели. Вместо этого любые атаки цели по союзникам в пределах 10 футов от паладина наносят половину урона. Атаки против паладина наносят полный урон, но паладин получает Бонус отражения к КБ, равный его модификатору <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (если есть) против атак, совершаемых целью. Этот бонус увеличивается на +1 за каждые четыре уровня паладина (максимум +6 на 20 уровне). Как и в случае с Сокрушением Зла, если паладин нацелен на существо, которое не является злым, его Бастион Добра тратится без какого-либо эффекта. Черты, способности и тому подобное увеличивают количество ежедневных применений Сокрушение Зла паладином, увеличивают ежедневное использование священным щитом Бастиона Добра.</p>\n<p class=\"indent\">Эта способность заменяет Сокрушение Зла.</p>\n<p class=\"indent\"><b>Святой Щит (Св):</b> На 4-м уровне священный щит может направить свою веру в свой щит, защищая ближайших союзников. Все союзники, находящиеся рядом с паладином, получают бонус, равный бонусу собственного щита священного щита, включая любое усиление от бонуса усиления щита. Этот бонус не суммируется с имеющимися бонусами щита. Сам паладин излучает свет как заклинание <a href=\"/spell/light\" class=\"link\">свет</a>, пока активен щит.</p>\n<p class=\"indent\">На 11-м уровне эта защита распространяется на всех союзников в пределах 10 футов, а сияние увеличивается до эффектов заклинания <a href=\"/spell/daylight\" class=\"link\">дневной свет</a>. На 20-м уровне все союзники в пределах 20 футов защищены. Использование этой способности требует двух использований способности Возложения Рук священного щита, и эффект длится 3 раунда плюс количество раундов, равное его модификатору <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (если есть).</p>\n<p class=\"indent\">Эта способность заменяет Божественную Силу.</p>\n<p class=\"indent\"><b>Связь С Божеством (Св):</b> На 5-м уровне, вместо образования божественной связи с оружием или скакуном, священный щит образует связь с щитом. Священный щит в качестве основного действия может усилить свой щит, взывая к помощи небесного духа. Эта связь длится 1 минуту на каждый уровень паладина. При вызове дух заставляет щит светиться как факел. На 5-м уровне дух дает щиту +1 бонус усиления. На каждые три уровня после 5-го щит получает еще +1 бонус усиления, до максимума +6 на 20-м уровне. Эти бонусы могут быть добавлены к щиту, складываясь с улучшением бонусного усиления до максимума +5, или они могут использоваться для добавления любой из следующих особых способностей брони: отбивающий стрелы, ударный, ослепительный, укрепленный (любое), зеркальный, и чароустойчивый (любая). Зеркальное усиление можно использовать один раз, когда священный щит использует свои божественные узы. Добавление этих особых способностей брони потребляет количество бонуса, равное стоимости особенности. Эти бонусы добавляются к любым свойствам, уже имеющимся у щита, но дублирующие особые способности не дают никаких дополнительных преимуществ. Если щит не магический, необходимо добавить как минимум +1 бонус усиления, прежде чем можно будет добавить какие-либо другие особые способности. Бонус и особые способности, дарованные духом, определяются, когда дух вызывается, и не могут быть изменены, пока дух не будет вызван снова. Небесный дух не предоставляет бонусы, если щит используется кем-либо, кроме священного щита, но он возобновляет предоставление бонусов, если священный щит снова владеет щитом. Священный щит может использовать эту способность один раз в день на 5-м уровне и еще один раз в день на каждые четыре уровня после 5-го, максимум четыре раза в день на 17-м уровне.</p>\n<p class=\"indent\">Если щит с небесным духом разрушен, священный щит теряет способность использовать эту способность на 30 дней или до тех пор, пока не получит уровень, в зависимости от того, что наступит раньше. В этот период священный щит получает штраф -1 к своему классу брони и к испытаниям.</p>\n<p class=\"indent\"><b>Улучшенный Бастион:</b> На 11 уровне радиус способности Бастион Добра увеличивается до 20 футов.</p>\n<p class=\"indent\">Эта способность заменяет способность Аура Справедливости.</p>\n<p class=\"indent\"><b>Идеальный Бастион:</b> На 20 уровне священный щит и его союзники в пределах 20 футов получают регенерацию 10 против цели его способности Бастион Добра (по сути, регенерация, которая преодолевается любым повреждением, нанесенным не целью).</p>\n<p class=\"indent\">Эта способность заменяет способность Ревнитель Веры.</p>"
 }

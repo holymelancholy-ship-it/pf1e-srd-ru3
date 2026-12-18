@@ -1,62 +1,78 @@
 {
-    "body": "<p>The monk of the empty hand eschews normal weapons in favor of whatever is lying around&mdash;rocks, chair legs, flagons of ale, even a simple quill pen all become deadly weapons in the hands of such a monk. A monk of the empty hand draws on his own <i>ki</i> to infuse his improvised weapons with power, and can transform a broken bottle into a magical weapon.</p>", 
-    "name": "Monk of the Empty Hand", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Empty Hand", 
-    "type": "class_archetype", 
-    "subtype": "monk", 
-    "sections": [
-        {
-            "body": "<p id=\"weapon-and-armor-proficiency\">Monks of the empty hand are proficient with the shuriken only. A monk of the empty hand treats normal weapons as improvised weapons with the following equivalencies (substituting all of their statistics for the listed weapon): a light weapon functions as a light hammer, a one-handed weapon functions as a club, and a two-handed weapon functions as a quarterstaff. This replaces the normal monk weapon proficiencies.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Weapon and Armor Proficiency"
-        }, 
-        {
-            "body": "<p id=\"flurry-of-blows\">Starting at 1st level, a monk of the empty hand can make a flurry of blows using any combination of unarmed strikes or attacks with an improvised weapon. He may not make a flurry of blows with any other weapons, including special monk weapons. A monk of the empty hand's flurry of blows otherwise functions as normal for a monk of his level.</p>", 
-            "name": "Flurry of Blows", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Empty Hand/Flurry of Blows", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"bonus-feat\">A monk of the empty hand adds the following feats to his list of bonus feats at 6th level: Improved Dirty Trick*, Improved Steal*, and Improvised Weapon Mastery.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Bonus Feat"
-        }, 
-        {
-            "body": "<p id=\"versatile-improvisation\">At 3rd level, as a swift action, a monk of the empty hand may use an improvised weapon to deal damage as if it were another type (bludgeoning, piercing, or slashing) for 1 round, regardless of the weapon's normal damage type. This ability replaces still mind.</p>", 
-            "name": "Versatile Improvisation", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Empty Hand/Versatile Improvisation", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"ki-pool\">At 4th level, in addition to the normal abilities of his <i>ki</i> pool, a monk of the empty hand may spend 1 point from his <i>ki</i> pool to increase the range increment for an improvised thrown weapon or shuriken by 20 feet for 1 round.</p>", 
-            "name": "Ki Pool", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Empty Hand/Ki Pool", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"ki-weapons\">At 5th level, a monk of the empty hand may spend 1 point from his <i>ki</i> pool as a swift action to deal damage equal to his unarmed strike damage with an improvised weapon for 1 round. At 11th level, the monk may spend <i>ki</i> to grant an enhancement bonus or magical weapon abilities to an improvised weapon for 1 round, at the rate of 1 point of <i>ki</i> per +1 bonus or its equivalent. The monk may not spend more than 3 points of <i>ki</i> at one time for this purpose. For example, a monk can spend 2 points of <i>ki</i> to give his improvised weapon a +1 enhancement bonus and the <i>ki focus</i> quality, or just the <i>flaming burst</i> quality. At 15th level, the limit increases to 5 <i>ki</i> per round. The monk may use this ability to add magical weapon qualities to improvised weapons that could not normally have such a quality, such as adding the <i>disruption</i> quality to a slashing weapon, or the <i>vorpal</i> quality to a bludgeoning weapon. This ability replaces purity of body and diamond body.</p>", 
-            "name": "Ki Weapons", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Empty Hand/Ki Weapons", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Монах пустой руки избегает обычного оружия в пользу того, что лежит вокруг: камни, ножки стульев, боченки эля, даже простая перьевая ручка становятся смертельным оружием в руках такого монаха. Монах пустой руки использует свой собственный ци, чтобы наполнить свое импровизированное оружие силой, и может превратить разбитую бутылку в волшебное оружие.</p>",
+  "name": "Монах пустой руки",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Empty Hand",
+  "type": "class_archetype",
+  "subtype": "monk",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Монахи пустой руки владеют только сюрикенами. Монах пустой руки рассматривает обычное оружие как импровизированное оружие со следующими эквивалентами (заменяя всю их статистику указанным оружием): легкое оружие функционирует как Легкий Молот, одноручное оружие действует как Дубинка, и два оружие функционирует как Боевой Посох.</p>\n<p class=\"indent\">Это заменяет обычные навыки оружия монаха.</p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Ношение брони и обращение с оружием",
+      "engName": "Weapon and Armor Proficiency"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Град Ударов (Экс):</b> Начиная с 1-го уровня, монах пустой руки может наносить массу ударов, используя любую комбинацию невооруженных ударов или атак с применением самодельного оружия. Он не может наносить удары любым другим оружием, включая специальное оружие монахов. В остальном монах пустой руки действует как обычный монах его уровня.</p>",
+      "name": "Град Ударов (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Empty Hand/Flurry of Blows",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Flurry of Blows"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дополнительная черта:</b> Монах пустой руки добавляет следующие черты в свой список дополнительной черты на 6-м уровне: <a href=\"/feat/improvedDirtyTrick\" class=\"link\">Грязный Трюк+</a>, <a href=\"/fet/improvedSteal\" class=\"link\">Кража+</a> и <a href=\"/feat/improvisedWeaponMastery\" class=\"link\">Смертоносная Импровизация</a>.</p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Дополнительная черта",
+      "engName": "Bonus Feat"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Универсальная Импровизация (Экс):</b> На 3-м уровне, как быстрое действие, монах пустой руки может использовать импровизированное оружие для нанесения урона, как если бы это был другой тип (Дробящее, Колющее или Режущее) в течение 1 раунда, независимо от обычного типа урона оружия.</p>\n<p class=\"indent\">Эта способность заменяет Непоколебимый Разум.</p>",
+      "name": "Универсальная Импровизация (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Empty Hand/Versatile Improvisation",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Versatile Improvisation"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Запас Энергии Ци (Св):</b> На 4-м уровне, в дополнение к обычным способностям своего запаса энергии ци, монах пустой руки может потратить 1 очко из запаса энергии ци, чтобы увеличить прирост дальности для импровизированного метательного оружия или сюрикена на 20 футов на 1 раунд.</p>",
+      "name": "Запас Энергии Ци (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Empty Hand/Ki Pool",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Ki Pool"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Оружие Ци (Св):</b> На 5-м уровне монах пустой руки может потратить 1 очко ци в качестве быстрого действия, чтобы нанести урон, равный его урону от невооруженного удара, импровизированным оружием в течение 1 раунда. На 11-м уровне монах может потратить ци на предоставление бонуса усиления или магического качества к оружию на 1 раунд из расчета 1 очко ци за +1 бонус усиления или его эквивалент. Для этого монах не может тратить больше 3 очков ци за один раз. Например, монах может потратить 2 очка ци, чтобы дать своему импровизированному оружию +1 бонус усиления, а также качество Ци-Фокусирующее или только качество Огненного Взрыва. На 15-м уровне лимит увеличивается до 5 ци за раунд. Монах может использовать эту способность для добавления качеств магического оружия к оружию, которое обычно не может иметь такого качества, например, добавление качества Разрушительное к режущему оружию или качества Стрижающее к дробящему оружию.</p>\n<p class=\"indent\">Эта способность заменяет Чистоту Тела и Алмазное Тело.</p>",
+      "name": "Оружие Ци (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Monk/Monk Archetypes/Monk of the Empty Hand/Ki Weapons",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Ki Weapons"
+    }
+  ],
+  "engName": "Monk of the Empty Hand",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Монахи пустой руки владеют только сюрикенами. Монах пустой руки рассматривает обычное оружие как импровизированное оружие со следующими эквивалентами (заменяя всю их статистику указанным оружием): легкое оружие функционирует как Легкий Молот, одноручное оружие действует как Дубинка, и два оружие функционирует как Боевой Посох.</p>\n<p class=\"indent\">Это заменяет обычные навыки оружия монаха.</p>\n<p class=\"indent\"><b>Град Ударов (Экс):</b> Начиная с 1-го уровня, монах пустой руки может наносить массу ударов, используя любую комбинацию невооруженных ударов или атак с применением самодельного оружия. Он не может наносить удары любым другим оружием, включая специальное оружие монахов. В остальном монах пустой руки действует как обычный монах его уровня.</p>\n<p class=\"indent\"><b>Дополнительная черта:</b> Монах пустой руки добавляет следующие черты в свой список дополнительной черты на 6-м уровне: <a href=\"/feat/improvedDirtyTrick\" class=\"link\">Грязный Трюк+</a>, <a href=\"/fet/improvedSteal\" class=\"link\">Кража+</a> и <a href=\"/feat/improvisedWeaponMastery\" class=\"link\">Смертоносная Импровизация</a>.</p>\n<p class=\"indent\"><b>Универсальная Импровизация (Экс):</b> На 3-м уровне, как быстрое действие, монах пустой руки может использовать импровизированное оружие для нанесения урона, как если бы это был другой тип (Дробящее, Колющее или Режущее) в течение 1 раунда, независимо от обычного типа урона оружия.</p>\n<p class=\"indent\">Эта способность заменяет Непоколебимый Разум.</p>\n<p class=\"indent\"><b>Запас Энергии Ци (Св):</b> На 4-м уровне, в дополнение к обычным способностям своего запаса энергии ци, монах пустой руки может потратить 1 очко из запаса энергии ци, чтобы увеличить прирост дальности для импровизированного метательного оружия или сюрикена на 20 футов на 1 раунд.</p>\n<p class=\"indent\"><b>Оружие Ци (Св):</b> На 5-м уровне монах пустой руки может потратить 1 очко ци в качестве быстрого действия, чтобы нанести урон, равный его урону от невооруженного удара, импровизированным оружием в течение 1 раунда. На 11-м уровне монах может потратить ци на предоставление бонуса усиления или магического качества к оружию на 1 раунд из расчета 1 очко ци за +1 бонус усиления или его эквивалент. Для этого монах не может тратить больше 3 очков ци за один раз. Например, монах может потратить 2 очка ци, чтобы дать своему импровизированному оружию +1 бонус усиления, а также качество Ци-Фокусирующее или только качество Огненного Взрыва. На 15-м уровне лимит увеличивается до 5 ци за раунд. Монах может использовать эту способность для добавления качеств магического оружия к оружию, которое обычно не может иметь такого качества, например, добавление качества Разрушительное к режущему оружию или качества Стрижающее к дробящему оружию.</p>\n<p class=\"indent\">Эта способность заменяет Чистоту Тела и Алмазное Тело.</p>"
 }

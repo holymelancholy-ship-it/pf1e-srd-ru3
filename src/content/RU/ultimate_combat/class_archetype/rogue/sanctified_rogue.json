@@ -1,42 +1,56 @@
 {
-    "body": "<p>The sanctified rogue serves a higher purpose, acting as a representative of a church or cult, or following the tenets of a specific faith or deity. While most sanctified rogues share the beliefs or ideals of the religions they represent, not all of them are necessarily pious. A handful of disreputable holy thieves serve purely as mercenaries. At the other end of spectrum, however, more sanctified rogues adhere to the tenets of their faith with fanatical devotion. Regardless, all seem blessed with the ability to call upon divine favor to aid them in times of need.</p>", 
-    "name": "Sanctified Rogue", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Sanctified Rogue", 
-    "type": "class_archetype", 
-    "subtype": "rogue", 
-    "sections": [
-        {
-            "body": "<p id=\"divine-purpose\">At 4th level, the favor of a deity or religious institution grants a special blessing on a sanctified rogue, shoring up some of her weaknesses. She gains a +1 sacred bonus on Fortitude and Will saving throws. This ability replaces uncanny dodge.</p>", 
-            "name": "Divine Purpose", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Sanctified Rogue/Divine Purpose", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"divine-epiphany\">At 8th level, once per day, a sanctified rogue can peer into the immediate future and predict the results of a specific action as if she had cast an <i>augury</i> spell. The caster level of this spell is equal to the sanctified rogue's rogue class level. This ability replaces improved uncanny dodge. </p>", 
-            "name": "Divine Epiphany", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Sanctified Rogue/Divine Epiphany", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"rogue-talents\">The following rogue talents complement the sanctified rogue archetype: esoteric scholar*, major magic, and minor magic.</p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Rogue Talents"
-        }, 
-        {
-            "body": "<p id=\"advanced-talents\">The following advanced rogue talents complement the sanctified rogue archetype: feat and skill mastery.</p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Advanced Talents"
-        }
-    ]
+  "body": "<p>Освященный плут служит высшей цели, выступая в качестве представителя церкви или культа или следуя принципам определенной веры или божества. Хотя большинство освященных плутов разделяют верования или идеалы религий, которые они представляют, не все из них обязательно благочестивы. Горстка воров с дурной репутацией служит исключительно наемниками. На другом конце спектра, однако, более освященные плуты с фанатичной преданностью придерживаются принципов своей веры. Тем не менее, все, кажется, благословенными способностью призывать милость божества на помощь им в трудную минуту.</p>",
+  "name": "Освященный Плут",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Sanctified Rogue",
+  "type": "class_archetype",
+  "subtype": "rogue",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Божественная Цель (Св):</b> На 4 уровне благосклонность божества или религиозного учреждения дает особое благословение освященному плуту, укрепляя некоторые из его слабостей. Он получает +1 священный бонус на испытания Стойкости и Воли.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение.</p>",
+      "name": "Божественная Цель (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Sanctified Rogue/Divine Purpose",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Divine Purpose"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Божественное Богоявление (Св):</b> На 8-м уровне один раз в день освященный плут может заглядывать в ближайшее будущее и предсказывать результаты определенного действия, как если бы он наложил заклинание <a href=\"/spell/augury\" class=\"link\">предвидение</a>. Уровень заклинателя этого заклинания равен уровню класса плута.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение+.</p>",
+      "name": "Божественное Богоявление (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Sanctified Rogue/Divine Epiphany",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Divine Epiphany"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Воровские Приемы:</b> Следующие Воровские приемы дополняют архетип Освященный Плут: эзотерический ученый, серьезная магия и фокус-покус.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Воровские Приемы",
+      "engName": "Rogue Talents"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Продвинутые Приемы:</b> Следующие продвинутые Воровские приемы дополняют архетип Освященный Плут: черта и виртуоз.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Продвинутые Приемы",
+      "engName": "Advanced Talents"
+    }
+  ],
+  "engName": "Sanctified Rogue",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Божественная Цель (Св):</b> На 4 уровне благосклонность божества или религиозного учреждения дает особое благословение освященному плуту, укрепляя некоторые из его слабостей. Он получает +1 священный бонус на испытания Стойкости и Воли.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение.</p>\n<p class=\"indent\"><b>Божественное Богоявление (Св):</b> На 8-м уровне один раз в день освященный плут может заглядывать в ближайшее будущее и предсказывать результаты определенного действия, как если бы он наложил заклинание <a href=\"/spell/augury\" class=\"link\">предвидение</a>. Уровень заклинателя этого заклинания равен уровню класса плута.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение+.</p>\n<p class=\"indent\"><b>Воровские Приемы:</b> Следующие Воровские приемы дополняют архетип Освященный Плут: эзотерический ученый, серьезная магия и фокус-покус.</p>\n<p class=\"indent\"><b>Продвинутые Приемы:</b> Следующие продвинутые Воровские приемы дополняют архетип Освященный Плут: черта и виртуоз.</p>"
 }

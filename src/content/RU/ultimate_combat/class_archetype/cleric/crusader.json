@@ -1,33 +1,46 @@
 {
-    "body": "<p>Crusaders serve the militant arm of a church, ready to stand guard over the religion's holy places and to be its swift, avenging arm against those who resist its truth. </p>", 
-    "name": "Crusader", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cleric/Cleric Archetypes/Crusader", 
-    "type": "class_archetype", 
-    "subtype": "cleric", 
-    "sections": [
-        {
-            "body": "<p id=\"diminished-spellcasting\">A crusader chooses only one domain and gains one fewer spell of each level than normal. If this reduces the number to 0, she may cast spells of that level only if they are domain spells or if her Wisdom allows bonus spells of that level. </p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cleric/Cleric Archetypes/Crusader/Diminished Spellcasting", 
-            "type": "section", 
-            "name": "Diminished Spellcasting", 
-            "source": "Ultimate Combat"
-        }, 
-        {
-            "body": "<p id=\"bonus-feat\">A crusader gains a bonus feat at 1st level, then again at 5th level and every five levels thereafter (to a maximum of six at 20th level). These bonus feats must be chosen from the following list: Heavy Armor Proficiency, Improved Shield Bash, Martial Weapon Proficiency, Saving Shield, Shield Focus, Tower Shield Proficiency, and Weapon Focus*. At 10th level, a crusader may also choose from the following feats: Exotic Weapon Proficiency, Greater Shield Focus, Greater Weapon Focus*, Improved Critical*, Shield Slam, Shield Specialization, and Weapon Specialization*. At 20th level, a crusader may also choose from the following feats: Greater Shield Specialization and Greater Weapon Specialization*. Bonus feats marked with an asterisk (*) must be applied to the favored weapon of the crusader's deity. A crusader need not meet the normal class- or level-based prerequisites for these bonus feats. </p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Bonus Feat"
-        }, 
-        {
-            "body": "<p id=\"legion's-blessing\">At 8th level, a crusader gains the ability to confer beneficial spells quickly to a large group of allies. As a full-round action, the crusader may confer the effects of a single harmless spell with a range of touch to a number of creatures equal to half her cleric level. The spell's range remains touch, so all intended recipients must be within the crusader's reach when the spell is cast. Using the legion's blessing expends the prepared spell, but it also requires the crusader to sacrifice another prepared spell three levels higher, as when spontaneously using a cure or inflict spell. The higher-level spell is not cast but is simply lost, its magical energy used to power the legion's blessing.</p>", 
-            "name": "Legion's Blessing", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cleric/Cleric Archetypes/Crusader/Legions Blessing", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Крестоносцы служат воинствующему подразделению церкви, готовому охранять священные места религии и быть ее быстрым, мстительным оружием против тех, кто противостоит ее истине.</p>",
+  "name": "Крестоносец",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cleric/Cleric Archetypes/Crusader",
+  "type": "class_archetype",
+  "subtype": "cleric",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Слабое Колдовство:</b> Крестоносец выбирает только одну <a href=\"/god/domain\" class=\"link\">сферу</a> и получает на одно заклинание меньше каждого уровеня чем обычно. Если это уменьшает число до 0, он может разыгрывать заклинания этого уровня, только если они являются заклинаниями <a href=\"/god/domain\" class=\"link\">сферы</a> или если его <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> допускает дополнительные заклинания этого уровня.</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cleric/Cleric Archetypes/Crusader/Diminished Spellcasting",
+      "type": "section",
+      "name": "Слабое Колдовство",
+      "source": "Ultimate Combat",
+      "engName": "Diminished Spellcasting"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дополнительная Черта:</b> Крестоносец получает дополнительную черту на 1-м уровне, затем снова на 5-м уровне и каждые пять уровней после этого (максимум до пяти на 20-м уровне). Эти дополнительные черты должны быть выбраны из следующего списка: <a href=\"/feat/armorProficiencyHeavy\" class=\"link\">Ношение Тяжелой Брони</a>, <a href=\"/feat/improvedShieldBash\" class=\"link\">Удар Щитом+</a>, <a href=\"/feat/martialWeaponProficiency\" class=\"link\">Обращение С Особым Оружием</a>, <a href=\"/feat/savingShield\" class=\"link\">Спасительный Щит</a>, <a href=\"/feat/shieldFocus\" class=\"link\">Уверенное Владение Щитом</a>, <a href=\"/feat/towerShieldProficiency\" class=\"link\">Обращение С Башенным Щитом</a> и <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>*.</p>\n<p class=\"indent\">На 10-м уровне крестоносец также может выбирать из следующих черт: <a href=\"/feat/exoticWeaponProficiency\" class=\"link\">Обращение С Экзотическим Оружием</a>, <a href=\"/feat/greaterShieldFocus\" class=\"link\">Уверенное Владение Щитом+</a>, <a href=\"/feat/greaterWeaponFocus\" class=\"link\">Уверенное Владение Оружием+</a>*, <a href=\"/feat/improvedCritical\" class=\"link\">Улучшенный Критический Удар</a>*, <a href=\"/feat/shieldSlam\" class=\"link\">Таран Щитом</a>, <a href=\"/feat/shieldSpecialization\" class=\"link\">Специализация На Щите</a> и <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное Оружие</a>*</p>\n<p class=\"indent\">На 20-м уровне крестоносец также может выбирать из следующих черт: <a href=\"/feat/greaterShieldSpecialization\" class=\"link\">Специализация На Щите+</a> и <a href=\"/feat/greaterWeaponSpecialization\" class=\"link\">Привычное Оружие+</a>*.</p>\n<p class=\"indent\">Дополнительная черта, отмеченная звездочкой (*), должна применяться к любимому оружию божества крестоносца. Крестоносцу не нужно отвечать обычным требованиям класса или уровня для этих дополнительных черт.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Дополнительная Черта",
+      "engName": "Bonus Feat"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Благословение Легиона (Св):</b> На 8-м уровне крестоносец получает способность быстро применять полезные заклинания к большой группе союзников. Как действие полного хода, крестоносец может передать эффекты одиночного безвредного заклинания с диапазоном касания количеству существ, равному половине его уровня жреца. Диапазон заклинания остается касательным, поэтому все предполагаемые получатели должны быть в пределах досягаемости крестоносца, когда заклинание прочитано. Использование Благословения Легиона расходует подготовленное заклинание, но также требует, чтобы крестоносец пожертвовал другим подготовленным заклинанием на три уровня выше, как при спонтанном использовании заклинания лечения или нанесения ранений. Заклинание более высокого уровня не разыгрывается, а просто теряется, его магическая энергия используется для усиления Благословения Легиона.</p>",
+      "name": "Благословение Легиона (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cleric/Cleric Archetypes/Crusader/Legions Blessing",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Legion's Blessing"
+    }
+  ],
+  "engName": "Crusader",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Слабое Колдовство:</b> Крестоносец выбирает только одну <a href=\"/god/domain\" class=\"link\">сферу</a> и получает на одно заклинание меньше каждого уровеня чем обычно. Если это уменьшает число до 0, он может разыгрывать заклинания этого уровня, только если они являются заклинаниями <a href=\"/god/domain\" class=\"link\">сферы</a> или если его <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> допускает дополнительные заклинания этого уровня.</p>\n<p class=\"indent\"><b>Дополнительная Черта:</b> Крестоносец получает дополнительную черту на 1-м уровне, затем снова на 5-м уровне и каждые пять уровней после этого (максимум до пяти на 20-м уровне). Эти дополнительные черты должны быть выбраны из следующего списка: <a href=\"/feat/armorProficiencyHeavy\" class=\"link\">Ношение Тяжелой Брони</a>, <a href=\"/feat/improvedShieldBash\" class=\"link\">Удар Щитом+</a>, <a href=\"/feat/martialWeaponProficiency\" class=\"link\">Обращение С Особым Оружием</a>, <a href=\"/feat/savingShield\" class=\"link\">Спасительный Щит</a>, <a href=\"/feat/shieldFocus\" class=\"link\">Уверенное Владение Щитом</a>, <a href=\"/feat/towerShieldProficiency\" class=\"link\">Обращение С Башенным Щитом</a> и <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>*.</p>\n<p class=\"indent\">На 10-м уровне крестоносец также может выбирать из следующих черт: <a href=\"/feat/exoticWeaponProficiency\" class=\"link\">Обращение С Экзотическим Оружием</a>, <a href=\"/feat/greaterShieldFocus\" class=\"link\">Уверенное Владение Щитом+</a>, <a href=\"/feat/greaterWeaponFocus\" class=\"link\">Уверенное Владение Оружием+</a>*, <a href=\"/feat/improvedCritical\" class=\"link\">Улучшенный Критический Удар</a>*, <a href=\"/feat/shieldSlam\" class=\"link\">Таран Щитом</a>, <a href=\"/feat/shieldSpecialization\" class=\"link\">Специализация На Щите</a> и <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное Оружие</a>*</p>\n<p class=\"indent\">На 20-м уровне крестоносец также может выбирать из следующих черт: <a href=\"/feat/greaterShieldSpecialization\" class=\"link\">Специализация На Щите+</a> и <a href=\"/feat/greaterWeaponSpecialization\" class=\"link\">Привычное Оружие+</a>*.</p>\n<p class=\"indent\">Дополнительная черта, отмеченная звездочкой (*), должна применяться к любимому оружию божества крестоносца. Крестоносцу не нужно отвечать обычным требованиям класса или уровня для этих дополнительных черт.</p>\n<p class=\"indent\"><b>Благословение Легиона (Св):</b> На 8-м уровне крестоносец получает способность быстро применять полезные заклинания к большой группе союзников. Как действие полного хода, крестоносец может передать эффекты одиночного безвредного заклинания с диапазоном касания количеству существ, равному половине его уровня жреца. Диапазон заклинания остается касательным, поэтому все предполагаемые получатели должны быть в пределах досягаемости крестоносца, когда заклинание прочитано. Использование Благословения Легиона расходует подготовленное заклинание, но также требует, чтобы крестоносец пожертвовал другим подготовленным заклинанием на три уровня выше, как при спонтанном использовании заклинания лечения или нанесения ранений. Заклинание более высокого уровня не разыгрывается, а просто теряется, его магическая энергия используется для усиления Благословения Легиона.</p>"
 }

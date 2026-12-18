@@ -1,70 +1,86 @@
 {
-    "body": "<p>Warriors' might is not measured only by their skill with steel, but also by their ability to inflict death with fang and claw, horn and hoof, and every exotic appendage the natural and unnatural world has to offer.</p>", 
-    "name": "Savage Warrior", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior", 
-    "type": "class_archetype", 
-    "subtype": "fighter", 
-    "sections": [
-        {
-            "body": "<p id=\"spark-of-life\">At 2nd level, a savage warrior gains a +1 bonus on saving throws made against energy drain and death effects. This bonus increases by +1 for every four levels beyond 2nd. This ability replaces bravery.</p>", 
-            "name": "Spark of Life", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior/Spark of Life", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"natural-savagery\">At 5th level, a savage warrior gains a +1 bonus on attack and damage rolls with natural weapons. This bonus also applies to CMB and CMD for grappling. This bonus increases by +1 for every four levels beyond 5th. This ability replaces weapon training 1.</p>", 
-            "name": "Natural Savagery", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior/Natural Savagery", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"savage-charge\">At 9th level, when a savage warrior attacks with a natural weapon at the end of a charge, he gains a bonus on his natural weapon attack rolls equal to half his fighter level, while suffering a penalty to his AC equal to half his fighter level. These replace the normal attack roll bonus and AC penalty for charging. This bonus also applies to his CMB for a bull rush or overrun combat maneuvers made when charging. This ability replaces weapon training 2.</p>", 
-            "name": "Savage Charge", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior/Savage Charge", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"careful-claw\">At 13th level, when using a natural weapon to attack a creature using <i>fire shield</i> or a similar effect that damages creatures attacking it (such as a barbed devil's barbed defense), a savage warrior reduces the damage from such effects by an amount equal to 1/2 his fighter level. This ability replaces weapon training 3.</p>", 
-            "name": "Careful Claw", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior/Careful Claw", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"greater-savage-charge\">At 17th level, when using savage charge, the AC penalty is reduced to 1/4 his fighter level instead of 1/2 his fighter level. In addition, a savage warrior can charge through friendly creatures and difficult terrain. This ability replaces weapon training 4.</p>", 
-            "name": "Greater Savage Charge", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior/Greater Savage Charge", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"natural-weapon-mastery\">At 20th level, a savage warrior must choose one natural weapon. This ability replaces weapon mastery.</p>", 
-            "name": "Natural Weapon Mastery", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior/Natural Weapon Mastery", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Сила воинов измеряется не только их умением обращаться со сталью, но и способностью причинять смерть с помощью зубов и когтей, рогов и копыт и всех прочих экзотических придатков, которые могут быть у воина в этом фантастическом мире.</p>",
+  "name": "Дикий воин",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior",
+  "type": "class_archetype",
+  "subtype": "fighter",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Искра Жизни (Экс):</b> На 2-м уровне дикий воин получает +1 бонус к испытаниям, сделанным против вытягивания жизни и эффектов смерти. Этот бонус увеличивается на +1 за каждые четыре уровня после 2-го.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>",
+      "name": "Искра Жизни (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior/Spark of Life",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Spark of Life"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Естественная Дикость (Экс):</b> На 5-м уровне дикий воин получает +1 бонус к атаке и броскам урона с естественным оружием. Этот бонус также распространяется на МБМ и ЗБМ для борьбы. Этот бонус увеличивается на +1 за каждые четыре уровня после 5-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 1.</p>",
+      "name": "Естественная Дикость (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior/Natural Savagery",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Natural Savagery"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дикий Разбег (Экс):</b> На 9-м уровне, когда дикий воин атакует с помощью естественного оружия в конце атаки с разбега, он получает бонус на свои броски атаки естественным оружием, равный половине его уровня воина, в то же время получая штраф к своему КБ равный половине его уровня воина. Они заменяют обычный бонус броска атаки и штраф КБ за атаку с разбега. Этот бонус также распространяется на его МБМ на боевые маневры тарана или вторжения, сделанные при атаке с разбега.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 2.</p>",
+      "name": "Дикий Разбег (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior/Savage Charge",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Savage Charge"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Осторожный Коготь (Экс):</b> На 13-м уровне при использовании естественного оружия для атаки существа с <a href=\"/spell/fireShield\" class=\"link\">огненным щитом</a> или аналогичным эффектом, который наносит урон атакующим существам (таким как колючая защита), дикий воин уменьшает урон от таких эффектов на число, равное 1/2 его уровня воина.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 3.</p>",
+      "name": "Осторожный Коготь (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior/Careful Claw",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Careful Claw"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Высший Дикий Разбег (Экс):</b> На 17-м уровне, когда используется Дикий Разбег, штраф к КБ уменьшается до 1/4 уровня воина вместо 1/2. Кроме того, дикий воин может атаковать с разбега с вторжением, не смотря на то что на пути дружественные существа и не смотря на труднопроходимый ландшафт.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 4.</p>",
+      "name": "Высший Дикий Разбег (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior/Greater Savage Charge",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Greater Savage Charge"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Истинный Мастер Естественного Оружия (Экс):</b> На 20-м уровне дикий воин должен выбрать одно естественное оружие.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Мастер Оружия.</p>",
+      "name": "Истинный Мастер Естественного Оружия (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Savage Warrior/Natural Weapon Mastery",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Natural Weapon Mastery"
+    }
+  ],
+  "engName": "Savage Warrior",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Искра Жизни (Экс):</b> На 2-м уровне дикий воин получает +1 бонус к испытаниям, сделанным против вытягивания жизни и эффектов смерти. Этот бонус увеличивается на +1 за каждые четыре уровня после 2-го.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>\n<p class=\"indent\"><b>Естественная Дикость (Экс):</b> На 5-м уровне дикий воин получает +1 бонус к атаке и броскам урона с естественным оружием. Этот бонус также распространяется на МБМ и ЗБМ для борьбы. Этот бонус увеличивается на +1 за каждые четыре уровня после 5-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 1.</p>\n<p class=\"indent\"><b>Дикий Разбег (Экс):</b> На 9-м уровне, когда дикий воин атакует с помощью естественного оружия в конце атаки с разбега, он получает бонус на свои броски атаки естественным оружием, равный половине его уровня воина, в то же время получая штраф к своему КБ равный половине его уровня воина. Они заменяют обычный бонус броска атаки и штраф КБ за атаку с разбега. Этот бонус также распространяется на его МБМ на боевые маневры тарана или вторжения, сделанные при атаке с разбега.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 2.</p>\n<p class=\"indent\"><b>Осторожный Коготь (Экс):</b> На 13-м уровне при использовании естественного оружия для атаки существа с <a href=\"/spell/fireShield\" class=\"link\">огненным щитом</a> или аналогичным эффектом, который наносит урон атакующим существам (таким как колючая защита), дикий воин уменьшает урон от таких эффектов на число, равное 1/2 его уровня воина.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 3.</p>\n<p class=\"indent\"><b>Высший Дикий Разбег (Экс):</b> На 17-м уровне, когда используется Дикий Разбег, штраф к КБ уменьшается до 1/4 уровня воина вместо 1/2. Кроме того, дикий воин может атаковать с разбега с вторжением, не смотря на то что на пути дружественные существа и не смотря на труднопроходимый ландшафт.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 4.</p>\n<p class=\"indent\"><b>Истинный Мастер Естественного Оружия (Экс):</b> На 20-м уровне дикий воин должен выбрать одно естественное оружие.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Мастер Оружия.</p>"
 }

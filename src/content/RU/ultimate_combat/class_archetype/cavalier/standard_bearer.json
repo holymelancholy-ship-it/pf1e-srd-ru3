@@ -1,50 +1,64 @@
 {
-    "body": "<p>Not all cavaliers are content to ride at the head of a charge, leading from the front and facing down their enemies directly. Some prefer to stand away from the fray, their banners a beacon shining brightly over the battlefield, rallying their troops to victory. The standard bearer employs the banner of his order, his lord, or his own house to raise the spirits of his allies and warns enemies of impending doom.</p>", 
-    "name": "Standard Bearer", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Standard Bearer", 
-    "type": "class_archetype", 
-    "subtype": "cavalier", 
-    "sections": [
-        {
-            "body": "<p id=\"banner\">At 1st level, a standard bearer gains the banner ability. This ability is identical to the standard cavalier's banner ability, except that the morale bonuses on saving throws against fear effects and on attack rolls made as part of a charge increase at 5th level, and every five levels thereafter. This ability replaces the standard cavalier's mount ability.</p>", 
-            "name": "Banner", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Standard Bearer/Banner", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"mount\">At 5th level, a standard bearer gains the service of a loyal and trusted mount. This mount is identical in all ways to the standard cavalier's mount. This ability replaces the standard cavalier's banner ability.</p>", 
-            "name": "Mount", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Standard Bearer/Mount", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"banner-of-solace\">At 11th level, a standard bearer's banner becomes an even more potent symbol of protection and inspiration to those around him. Once per day, while his banner is displayed, the standard bearer can wave it through the air as a full-round action, granting all allies within 60 feet temporary hit points equal to 1/2 his cavalier level, and a +2 morale bonus on their next damage rolls. At 15th level, and every four levels thereafter, this bonus increases by +1 (to a maximum of +4 at 19th level). The temporary hit points last for 10 minutes or until depleted, whichever occurs first. This ability replaces mighty charge. </p>", 
-            "name": "Banner of Solace", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Standard Bearer/Banner of Solace", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"awesome-pennon\">At 20th level, a standard bearer's banner has become a powerful rallying point to his allies, and a bane to his foes. Whenever his banner is visible, allies of the standard bearer within 60 feet gain a +1 morale bonus on attack rolls, immunity to fear effects, and a +3 morale bonus on saving throws against mind-affecting effects. This ability replaces supreme charge.</p>", 
-            "name": "Awesome Pennon", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Standard Bearer/Awesome Pennon", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Не все кавалеристы считают, что конница возглавляет атаку, ведя вперед и заставляя своих врагов умирать. Некоторые предпочитают держаться подальше от драки, их знамена маяком ярко светят над полем битвы, ведя их союзные войска к победе. Знаменосец использует знамя своего ордена, своего лорда или своего собственного дома, чтобы поднять дух своих союзников и предупреждает врагов о надвигающейся погибели.</p>",
+  "name": "Знаменосец",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Standard Bearer",
+  "type": "class_archetype",
+  "subtype": "cavalier",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Знамя (Экс):</b> На 1-м уровне знаменосец получает способность Знамя. Эта особенность идентична стандартной способности кавалериста, за исключением того, что она дает бонус боевого духа +2 к испытаниям против ужаса и +1 к проверкам атак, которые выполняются при атаках с разбега. На 5 уровне и каждые 5 уровней впоследствии, эти бонусы увеличиваются на +1.</p>\n<p class=\"indent\">Эта способность заменяет стандартную способность кавалериста Скакун.</p>",
+      "name": "Знамя (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Standard Bearer/Banner",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Banner"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Скакун (Экс):</b> На 5-м уровне знаменосец получает верного и преданного скакуна. Этот скакун во всех отношениях идентичен стандартному скакуну кавалериста.</p>\n<p class=\"indent\">Эта способность заменяет стандартную способность кавалериста Знамя.</p>",
+      "name": "Скакун (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Standard Bearer/Mount",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Mount"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Знамя Утешения (Экс):</b> На 11-м уровне знаменосец становится еще более мощным символом защиты и вдохновения для окружающих. Один раз в день, пока отображается его знамя, знаменосец может махать им по воздуху в качестве действия полного хода, предоставляя всем союзникам в пределах 60 футов временные пункты здоровья, равные 1/2 его уровня кавалериста и +2 бонус боевого духа к их следующим броскам урона. На 15-м уровне и через каждые четыре уровня этот бонус увеличивается на +1 (максимум +4 на 19-м уровне). Временные пункты здоровья сохраняются в течение 10 минут или до истощения, в зависимости от того, что произойдет раньше.</p>\n<p class=\"indent\">Эта способность заменяет Мощный Натиск.</p>",
+      "name": "Знамя Утешения (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Standard Bearer/Banner of Solace",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Banner of Solace"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Устрашающий Флаг (Экс):</b> На 20-м уровне знамя знаменосца становится мощным оружием союзников и ужасом для его противников. Всякий раз, когда его знамя видно, союзники знаменосца в пределах 60 футов получают +1 бонус боевого духа на броски атаки, иммунитет к эффектам ужаса и +3 бонус боевого духа при испытаниях против эффектов, влияющих на разум.</p>\n<p class=\"indent\">Эта способность заменяет Величайший натиск.</p>",
+      "name": "Устрашающий Флаг (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Cavalier/Cavalier Archetypes/Standard Bearer/Awesome Pennon",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Awesome Pennon"
+    }
+  ],
+  "engName": "Standard Bearer",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Знамя (Экс):</b> На 1-м уровне знаменосец получает способность Знамя. Эта особенность идентична стандартной способности кавалериста, за исключением того, что она дает бонус боевого духа +2 к испытаниям против ужаса и +1 к проверкам атак, которые выполняются при атаках с разбега. На 5 уровне и каждые 5 уровней впоследствии, эти бонусы увеличиваются на +1.</p>\n<p class=\"indent\">Эта способность заменяет стандартную способность кавалериста Скакун.</p>\n<p class=\"indent\"><b>Скакун (Экс):</b> На 5-м уровне знаменосец получает верного и преданного скакуна. Этот скакун во всех отношениях идентичен стандартному скакуну кавалериста.</p>\n<p class=\"indent\">Эта способность заменяет стандартную способность кавалериста Знамя.</p>\n<p class=\"indent\"><b>Знамя Утешения (Экс):</b> На 11-м уровне знаменосец становится еще более мощным символом защиты и вдохновения для окружающих. Один раз в день, пока отображается его знамя, знаменосец может махать им по воздуху в качестве действия полного хода, предоставляя всем союзникам в пределах 60 футов временные пункты здоровья, равные 1/2 его уровня кавалериста и +2 бонус боевого духа к их следующим броскам урона. На 15-м уровне и через каждые четыре уровня этот бонус увеличивается на +1 (максимум +4 на 19-м уровне). Временные пункты здоровья сохраняются в течение 10 минут или до истощения, в зависимости от того, что произойдет раньше.</p>\n<p class=\"indent\">Эта способность заменяет Мощный Натиск.</p>\n<p class=\"indent\"><b>Устрашающий Флаг (Экс):</b> На 20-м уровне знамя знаменосца становится мощным оружием союзников и ужасом для его противников. Всякий раз, когда его знамя видно, союзники знаменосца в пределах 60 футов получают +1 бонус боевого духа на броски атаки, иммунитет к эффектам ужаса и +3 бонус боевого духа при испытаниях против эффектов, влияющих на разум.</p>\n<p class=\"indent\">Эта способность заменяет Величайший натиск.</p>"
 }

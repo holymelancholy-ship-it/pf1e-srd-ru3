@@ -1,64 +1,80 @@
 {
-    "body": "<p>A shaman with this focus calls upon the primeval dinosaur, the archaic terror that lingers as a hungering, atavistic stranger at the fringes of the ecosystem, a destroyer and despoiler whose coming other animals dread. </p>", 
-    "name": "Saurian Shaman", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman", 
-    "type": "class_archetype", 
-    "subtype": "druid", 
-    "sections": [
-        {
-            "body": "<p id=\"nature-bond\">A saurian shaman who chooses an animal companion must select a dinosaur. If choosing a domain, a saurian shaman must choose from the Animal, Destruction, Strength, and War domains.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman/Nature Bond", 
-            "type": "section", 
-            "name": "Nature Bond", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"wild-empathy\">A saurian shaman can use wild empathy with dinosaurs and reptiles as a full-round action with a +4 bonus. </p>", 
-            "name": "Wild Empathy", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman/Wild Empathy", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"totem-transformation\">At 2nd level, a saurian shaman may adopt an aspect of the saurian while retaining her normal form. This ability functions as the dragon shaman's totem transformation ability, but the druid may select from the following bonuses: movement (+10 enhancement bonus to land speed), scales (+2 natural armor bonus to AC), senses (low-light vision, scent), or natural weapons (bite [1d6], 2 claws [1d4] for a Medium druid, rake, +2 CMB to grapple). While using totem transformation, a saurian shaman may speak normally and can cast <i>speak with animals</i> (reptiles and dinosaurs only) at will. </p>", 
-            "name": "Totem Transformation", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman/Totem Transformation", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"totemic-summons\">At 5th level, a saurian shaman may cast <i>summon nature's ally</i> as a standard action when summoning reptiles and dinosaurs, and these summoned creatures gain temporary hit points equal to her druid level. This ability otherwise functions as the dragon shaman's totemic summons ability. </p>", 
-            "name": "Totemic Summons", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman/Totemic Summons", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"wild-shape\">At 6th level, a saurian shaman's wild shape ability functions at her druid level &ndash;2. If she takes on the form of a reptile or a dinosaur, she instead uses her druid level +2.</p>", 
-            "name": "Wild Shape", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman/Wild Shape", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"bonus-feat\">At 9th level and every 4 levels thereafter, a saurian shaman gains one of the following bonus feats: Improved Overrun, Nimble Moves, Power Attack, Skill Focus (Intimidate), or Vital Strike. She must meet the prerequisites for these bonus feats. This ability replaces venom immunity. </p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman/Bonus Feat", 
-            "type": "section", 
-            "name": "Bonus Feat", 
-            "source": "Ultimate Magic"
-        }
-    ]
+  "body": "<p>Шаман с таким фокусом призывает первобытного динозавра, архаичный террор, голодный, атавистический следопыт на окраинах экосистемы, разрушитель и опустошитель, которого боятся другие животные.</p>",
+  "name": "Шаман-сауриан",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman",
+  "type": "class_archetype",
+  "subtype": "druid",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Связь С Природой:</b> Шаман, который выбирает <a href=\"/bestiary/animalCompanion\" class=\"link\">верного зверя</a>, должен выбрать <a href=\"/bestiary/beast/dinosaur\" class=\"link\">динозавра</a>. При выборе <a href=\"/god/domain\" class=\"link\">сферы</a> шаман-сауриан должен выбрать из сферы <a href=\"/god/domain/war\" class=\"link\">Войны</a>, <a href=\"/god/domain/animal\" class=\"link\">Животных</a>, <a href=\"/god/domain/destruction\" class=\"link\">Разрушения</a> и <a href=\"/god/domain/strength\" class=\"link\">Силы</a>.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman/Nature Bond",
+      "type": "section",
+      "name": "Связь С Природой",
+      "source": "Ultimate Magic",
+      "engName": "Nature Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Понимание Животных (Экс):</b> Шаман-сауриан может использовать понимание животных с динозаврами и рептилиями в качестве действия полного хода с бонусом +4.</p>",
+      "name": "Понимание Животных (Экс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman/Wild Empathy",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Wild Empathy"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Тотем Трансформации (Св):</b> На 2-м уровне шаман-сауриан может принять аспект сауриана, сохранив при этом обычную форму. Он получает один из следующих бонусов: движение (+10 бонус усиления к перемещению по земле), броня (+2 бонус естественной брони к КБ), чувства (сумеречное зрение, нюх) или естественное оружие (укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>), 2 когтя (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>) для Среднего друида, полосование, +2 МБМ, чтобы схватиться). При использовании тотема трансформации, шаман может говорить и может вести разговор с животными (только для рептилий и динозавров) по желанию. Использование этой способности - основное действие на 2-м уровне, действие движения на 7-м уровне и быстрое действие на 12-м уровне. Шаман-сауриан может использовать эту способность количество минут в день, равное его уровню друида. Эти минуты не обязательно должны быть последовательными, но они должны использоваться с шагом в 1 минуту. Это эффект полиморфа и его нельзя использовать, пока друид использует другой эффект полиморфа, такой как природный облик.</p>",
+      "name": "Тотем Трансформации (Св)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman/Totem Transformation",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Totem Transformation"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Тотем Вызова (Св):</b> На 5-м уровне шаман-сауриан может использовать призыв природного союзника как основное действие при призывании рептилий и динозавров, и эти призванные существа получают временные очки здоровья, равные уровню друида. Он может применить <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">молодой шаблон</a> к любой рептилии или динозавру, чтобы уменьшить требуемый уровень заклинания призывания. Он также может повысить требуемый уровень призывания, чтобы применить <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">усиленный</a> или <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">великанский</a> шаблон, или увеличить его на два, чтобы применить как <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">усиленный</a>, так и <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">великанский</a> шаблоны.</p>\n<p class=\"indent\">Эта способность заменяет Тысячу Лиц.</p>",
+      "name": "Тотем Вызова (Св)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman/Totemic Summons",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Totemic Summons"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Природный Облик (Св):</b> На 6-м уровне способность естественного облика шамана действует на уровне друидов -2. Если он принимает форму рептилии или динозавра, она вместо этого использует свой уровень друида +2.</p>",
+      "name": "Природный Облик (Св)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman/Wild Shape",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Wild Shape"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дополнительная Черта:</b> На 9-м уровне и каждые 4 уровня после этого шаман-сауриан получает одно из следующих дополнительных черт: <a href=\"/feat/improvedOverrun\" class=\"link\">Вторжение+</a>, <a href=\"/feat/nimbleMoves\" class=\"link\">Легкая Поступь</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, <a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/intimidate\" class=\"link\">Запугивание</a>) или <a href=\"/feat/vitalStrike\" class=\"link\">Жестокий Удар</a>. Он должен соответствовать требованиям для этих дополнительных черт.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость К Ядам.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Druid/Druid Archetypes/Saurian Shaman/Bonus Feat",
+      "type": "section",
+      "name": "Дополнительная Черта",
+      "source": "Ultimate Magic",
+      "engName": "Bonus Feat"
+    }
+  ],
+  "engName": "Saurian Shaman",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Связь С Природой:</b> Шаман, который выбирает <a href=\"/bestiary/animalCompanion\" class=\"link\">верного зверя</a>, должен выбрать <a href=\"/bestiary/beast/dinosaur\" class=\"link\">динозавра</a>. При выборе <a href=\"/god/domain\" class=\"link\">сферы</a> шаман-сауриан должен выбрать из сферы <a href=\"/god/domain/war\" class=\"link\">Войны</a>, <a href=\"/god/domain/animal\" class=\"link\">Животных</a>, <a href=\"/god/domain/destruction\" class=\"link\">Разрушения</a> и <a href=\"/god/domain/strength\" class=\"link\">Силы</a>.</p>\n<p class=\"indent\"><b>Понимание Животных (Экс):</b> Шаман-сауриан может использовать понимание животных с динозаврами и рептилиями в качестве действия полного хода с бонусом +4.</p>\n<p class=\"indent\"><b>Тотем Трансформации (Св):</b> На 2-м уровне шаман-сауриан может принять аспект сауриана, сохранив при этом обычную форму. Он получает один из следующих бонусов: движение (+10 бонус усиления к перемещению по земле), броня (+2 бонус естественной брони к КБ), чувства (сумеречное зрение, нюх) или естественное оружие (укус (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>), 2 когтя (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>) для Среднего друида, полосование, +2 МБМ, чтобы схватиться). При использовании тотема трансформации, шаман может говорить и может вести разговор с животными (только для рептилий и динозавров) по желанию. Использование этой способности - основное действие на 2-м уровне, действие движения на 7-м уровне и быстрое действие на 12-м уровне. Шаман-сауриан может использовать эту способность количество минут в день, равное его уровню друида. Эти минуты не обязательно должны быть последовательными, но они должны использоваться с шагом в 1 минуту. Это эффект полиморфа и его нельзя использовать, пока друид использует другой эффект полиморфа, такой как природный облик.</p>\n<p class=\"indent\"><b>Тотем Вызова (Св):</b> На 5-м уровне шаман-сауриан может использовать призыв природного союзника как основное действие при призывании рептилий и динозавров, и эти призванные существа получают временные очки здоровья, равные уровню друида. Он может применить <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">молодой шаблон</a> к любой рептилии или динозавру, чтобы уменьшить требуемый уровень заклинания призывания. Он также может повысить требуемый уровень призывания, чтобы применить <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">усиленный</a> или <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">великанский</a> шаблон, или увеличить его на два, чтобы применить как <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">усиленный</a>, так и <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">великанский</a> шаблоны.</p>\n<p class=\"indent\">Эта способность заменяет Тысячу Лиц.</p>\n<p class=\"indent\"><b>Природный Облик (Св):</b> На 6-м уровне способность естественного облика шамана действует на уровне друидов -2. Если он принимает форму рептилии или динозавра, она вместо этого использует свой уровень друида +2.</p>\n<p class=\"indent\"><b>Дополнительная Черта:</b> На 9-м уровне и каждые 4 уровня после этого шаман-сауриан получает одно из следующих дополнительных черт: <a href=\"/feat/improvedOverrun\" class=\"link\">Вторжение+</a>, <a href=\"/feat/nimbleMoves\" class=\"link\">Легкая Поступь</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, <a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/intimidate\" class=\"link\">Запугивание</a>) или <a href=\"/feat/vitalStrike\" class=\"link\">Жестокий Удар</a>. Он должен соответствовать требованиям для этих дополнительных черт.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость К Ядам.</p>"
 }

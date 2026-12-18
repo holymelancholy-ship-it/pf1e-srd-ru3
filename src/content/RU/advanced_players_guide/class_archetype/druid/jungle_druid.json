@@ -1,60 +1,75 @@
 {
-    "body": "<p>The fecund jungles of the equatorial regions are rich in life and ancient tradition; druidical guardians of sacred pools, elder trees, and trembling volcanoes watch over crumbling temples and the inevitable reclamation of lost civilizations by the beating heart of nature untamed. </p>", 
-    "name": "Jungle Druid", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Jungle Druid", 
-    "type": "class_archetype", 
-    "subtype": "druid", 
-    "sections": [
-        {
-            "body": "<p id=\"jungle-guardian\">At 2nd level, a jungle druid gains a bonus on Initiative checks and Climb, Knowledge (geography), Perception, Stealth, and Survival checks equal to 1/2 her druid level in jungle terrain, and she cannot be tracked in such environments. This ability replaces woodland stride. </p>", 
-            "name": "Jungle Guardian", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Jungle Druid/Jungle Guardian", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"woodland-stride\">A jungle druid gains this ability at 3rd level. This ability replaces trackless step.</p>", 
-            "name": "Woodland Stride", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Jungle Druid/Woodland Stride", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"torrid-endurance\">At 4th level, a jungle druid ignores the effects of a hot climate as if under the effects of <i>endure elements</i>. She also gains a +4 bonus on saves against disease and the exceptional abilities of animals and magical beasts. This ability replaces resist nature's lure. </p>", 
-            "name": "Torrid Endurance", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Jungle Druid/Torrid Endurance", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"wild-shape\">A jungle druid gains this ability at 6th level, except that her effective druid level for the ability is equal to her druid level &ndash; 2.</p>", 
-            "name": "Wild Shape", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Jungle Druid/Wild Shape", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"verdant-sentinel\">At 13th level, a jungle druid can cast<i> tree shape</i> at will. This ability replaces a thousand faces. </p>", 
-            "name": "Verdant Sentinel", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Jungle Druid/Verdant Sentinel", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Плодородные джунгли экваториальных регионов богаты жизнью и древними развалинами; Друидические стражи джунглей, древних деревьев и спящих вулканов следят за разрушающимися храмами и неизбежным возвращением дикой природы в утраченные цивилизацией места.</p>",
+  "name": "Джунглевый друид",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Jungle Druid",
+  "type": "class_archetype",
+  "subtype": "druid",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Хранитель Джунглей (Экс):</b> На 2-м уровне джунглевый друид получает бонус на проверки Инициативы и проверки <a href=\"/skill/climb\" class=\"link\">Лазания</a>, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (география), <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> и <a href=\"/skill/survival\" class=\"link\">Выживание</a>, равный 1/2 его уровню друида в местности джунглей, и его невозможно выследить в таких условиях.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>",
+      "name": "Хранитель Джунглей (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Jungle Druid/Jungle Guardian",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Jungle Guardian"
+    },
+    {
+      "body": "<p class=\"indent\"><b>В Лесу Как Дома (Экс):</b> Джунглевый друид получает эту способность на 3-м уровне.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы.</p>",
+      "name": "В Лесу Как Дома (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Jungle Druid/Woodland Stride",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Woodland Stride"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Двужильный в Джунглях (Экс):</b> На 4-м уровне джунглевый друид игнорирует эффекты жаркого климата, как будто под воздействием <a href=\"/spell/endureElements\" class=\"link\">защиты от непогоды</a>. Он также получает +4 бонус на испытания от болезней и необычных способностей животных и магических зверей.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>",
+      "name": "Двужильный в Джунглях (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Jungle Druid/Torrid Endurance",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Torrid Endurance"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Природный Облик (Св):</b> Джунглевый друид получает эту способность на 6-м уровне, за исключением того, что его эффективный уровень друида для способности равен уровню друида - 2.</p>",
+      "name": "Природный Облик (Св)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Jungle Druid/Wild Shape",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Wild Shape"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Зелёный Страж (Экс):</b> На 13-м уровне джунглевый друид может сотворить <a href=\"/spell/treeShape\" class=\"link\">облик дерева</a> по желанию.</p>\n<p class=\"indent\">Эта способность заменяет Тысяча Лиц.</p>",
+      "name": "Зелёный Страж (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Druid/Druid Archetypes/Jungle Druid/Verdant Sentinel",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Verdant Sentinel"
+    }
+  ],
+  "engName": "Jungle Druid",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Хранитель Джунглей (Экс):</b> На 2-м уровне джунглевый друид получает бонус на проверки Инициативы и проверки <a href=\"/skill/climb\" class=\"link\">Лазания</a>, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (география), <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> и <a href=\"/skill/survival\" class=\"link\">Выживание</a>, равный 1/2 его уровню друида в местности джунглей, и его невозможно выследить в таких условиях.</p>\n<p class=\"indent\">Эта способность заменяет В Лесу Как Дома.</p>\n<p class=\"indent\"><b>В Лесу Как Дома (Экс):</b> Джунглевый друид получает эту способность на 3-м уровне.</p>\n<p class=\"indent\">Эта способность заменяет Тайные Тропы.</p>\n<p class=\"indent\"><b>Двужильный в Джунглях (Экс):</b> На 4-м уровне джунглевый друид игнорирует эффекты жаркого климата, как будто под воздействием <a href=\"/spell/endureElements\" class=\"link\">защиты от непогоды</a>. Он также получает +4 бонус на испытания от болезней и необычных способностей животных и магических зверей.</p>\n<p class=\"indent\">Эта способность заменяет Неподвластный Природе.</p>\n<p class=\"indent\"><b>Природный Облик (Св):</b> Джунглевый друид получает эту способность на 6-м уровне, за исключением того, что его эффективный уровень друида для способности равен уровню друида - 2.</p>\n<p class=\"indent\"><b>Зелёный Страж (Экс):</b> На 13-м уровне джунглевый друид может сотворить <a href=\"/spell/treeShape\" class=\"link\">облик дерева</a> по желанию.</p>\n<p class=\"indent\">Эта способность заменяет Тысяча Лиц.</p>"
 }

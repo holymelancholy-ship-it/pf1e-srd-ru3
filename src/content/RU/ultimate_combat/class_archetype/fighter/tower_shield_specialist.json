@@ -1,70 +1,121 @@
 {
-    "body": "<p>Many fighters believe the tower shield is a tool suitable only for troops on the battlefield, claiming it is too large and bulky to use in skirmishes or within dungeon corridors. Tower shield specialists defy those notions, using their massive shields with startling skill and incredible effect. They use these seemingly clumsy shields to perform deft maneuvers that confound their enemies.</p>", 
-    "name": "Tower Shield Specialist", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist", 
-    "type": "class_archetype", 
-    "subtype": "fighter", 
-    "sections": [
-        {
-            "body": "<p id=\"burst-barrier\">At 2nd level, a tower shield specialist can use his shield to screen himself from burst spells and effects, gaining a +1 bonus on Reflex saves against them while employing a tower shield. This bonus increases by +1 for every four levels after 2nd (to a maximum of +5 at 18th level). This ability replaces bravery.</p>", 
-            "name": "Burst Barrier", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist/Burst Barrier", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"tower-shield-training\">At 3rd level, a tower shield specialist gains armor training as normal, but while he employs a tower shield, the armor penalty is reduced by 3 and the maximum Dexterity bonus allowed by his armor increases by 2. The benefit increases every four levels thereafter as per standard armor training; if the tower shield specialist is not employing a tower shield, the benefits to armor training revert to the normal bonuses. </p>", 
-            "name": "Tower Shield Training", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist/Tower Shield Training", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"tower-shield-specialist\">At 5th level, when a tower shield specialist employs a tower shield in combat, he does not take the &ndash;2 penalty on attack rolls because of the shield's encumbrance. This ability replaces weapon training 1.</p>", 
-            "name": "Tower Shield Specialist", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist/Tower Shield Specialist", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"tower-shield-defense\">At 9th level, while using a tower shield, a tower shield specialist gains his shield bonus against touch attacks. This ability replaces weapon training 2. </p>", 
-            "name": "Tower Shield Defense", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist/Tower Shield Defense", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"immediate-repositioning\">At 13th level, as an immediate action, a tower shield specialist can reposition his tower shield to another facing, but he cannot use this ability to interrupt an attack. This ability replaces weapon training 3. </p>", 
-            "name": "Immediate Repositioning", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist/Immediate Repositioning", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"tower-shield-evasion\">At 16th level, while using a tower shield, the tower shield specialist gains evasion, as the rogue class ability. At 20th level, the shield specialist gains improved evasion, as the rogue advanced talent, while using a tower shield. This ability replaces both weapon training 4 and weapon mastery.</p>", 
-            "name": "Tower Shield Evasion", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist/Tower Shield Evasion", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Многие воины уверены в том, что башенные щиты - это инструмент, пригодный лишь для войск на полях боя, утверждая, что он слишком велик и громоздок, чтобы использовать его в стычках или в коридорах подземелий. Мастера башенных щитов бросают вызов этим представлениям, используя свои массивные щиты с поразительным мастерством и невероятной эффективностью. Они используют эти кажущиеся неуклюжими щиты для выполнения ловких маневров, которые сбивают с толку их врагов.</p>",
+  "name": "Мастер башенного щита",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist",
+  "type": "class_archetype",
+  "subtype": "fighter",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Взрывной Барьер (Экс):</b> На втором уровне Мастер башенного щита при использовании башенного щита может использовать свой щит, чтобы защитить себя от взрывных заклинаний и эффектов, получая бонус +1 к испытаниям Реакции против них. Этот бонус увеличивается на +1 за каждые четыре уровня после 2-го (максимум на +5 на 18-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>",
+      "name": "Взрывной Барьер (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist/Burst Barrier",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Burst Barrier"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Мастерство ношения башенного щита (Экс):</b> На 3-м уровне Мастер башенного щита получает обычную способность Мастерство ношения брони (Экс), но в то время как он использует башенный щит, штраф за броню уменьшается на 3, а максимальный бонус Ловкости, разрешенный его броней, увеличивается на 2. Бонус увеличивается каждые четыре уровня в соответствии со стандартным Мастерством ношения брони; если специалист по башенному щиту не использует башенный щит, преимущества Мастерства ношения брони возвращаются к обычным бонусам.</p>",
+      "name": "Мастерство ношения башенного щита (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist/Tower Shield Training",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Tower Shield Training"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Мастер башенного щита (Экс):</b> На 5-м уровне, когда Мастер башенного щита использует башенный щит в бою, он не получает штраф -2 на броски атаки из-за неудобности щита.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 1.</p>",
+      "name": "Мастер башенного щита (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist/Tower Shield Specialist",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Tower Shield Specialist"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Оборона башенным щитом (Экс):</b> На 9-м уровне, при использовании башенного щита, Мастер башенного щита получает свой бонус щита против атак касанием.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 2.</p>",
+      "name": "Оборона башенным щитом (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist/Tower Shield Defense",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Tower Shield Defense"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Прерывающая перестановка (Экс):</b> На 13-м уровне, в качестве прерывающего действия, Мастер башенного щита может переместить свой башенный щит на другую сторону, но он не может использовать эту способность, чтобы прервать атаку.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 3.</p>",
+      "name": "Прерывающая перестановка (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist/Immediate Repositioning",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Immediate Repositioning"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Уклонение с помощью башенного щита (Экс):</b> На 16-м уровне, при использовании башенного щита, Мастер башенного щита получает уклонение, как способность класса Плут. На 20-м уровне специалист по щиту получает уклонение+, такое же как в продвинутом воровском приёме, используя башенный щит.</p>\n<p class=\"indent\">Эта способность заменяет как Мастерство владения оружием 4, так и Истинный мастер оружия.</p>",
+      "name": "Уклонение с помощью башенного щита (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Tower Shield Specialist/Tower Shield Evasion",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Tower Shield Evasion"
+    }
+  ],
+  "engName": "Tower Shield Specialist",
+  "translator": "Никита Денисов",
+  "helpers": [
+    {
+      "name": "Антон Лобанов",
+      "alias": "https://vk.com/planswalker",
+      "isMain": null
+    },
+    {
+      "name": "Булат Хафизов",
+      "alias": "https://vk.com/id_iforgotmyid",
+      "isMain": null
+    },
+    {
+      "name": "Григорий Шишкин",
+      "alias": "https://vk.com/saniiro",
+      "isMain": null
+    },
+    {
+      "name": "Евгений Юрьевич",
+      "alias": "https://vk.com/vincentpraise",
+      "isMain": null
+    },
+    {
+      "name": "Марк Ивасев",
+      "alias": "https://vk.com/id228751848",
+      "isMain": null
+    },
+    {
+      "name": "Никита Денисов",
+      "alias": "https://vk.com/wajtan",
+      "isMain": true
+    },
+    {
+      "name": "Сергей Шарапов",
+      "alias": "https://vk.com/standing_by",
+      "isMain": null
+    },
+    {
+      "name": "Юлия Ребриева",
+      "alias": "https://vk.com/id72908988",
+      "isMain": null
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Взрывной Барьер (Экс):</b> На втором уровне Мастер башенного щита при использовании башенного щита может использовать свой щит, чтобы защитить себя от взрывных заклинаний и эффектов, получая бонус +1 к испытаниям Реакции против них. Этот бонус увеличивается на +1 за каждые четыре уровня после 2-го (максимум на +5 на 18-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>\n<p class=\"indent\"><b>Мастерство ношения башенного щита (Экс):</b> На 3-м уровне Мастер башенного щита получает обычную способность Мастерство ношения брони (Экс), но в то время как он использует башенный щит, штраф за броню уменьшается на 3, а максимальный бонус Ловкости, разрешенный его броней, увеличивается на 2. Бонус увеличивается каждые четыре уровня в соответствии со стандартным Мастерством ношения брони; если специалист по башенному щиту не использует башенный щит, преимущества Мастерства ношения брони возвращаются к обычным бонусам.</p>\n<p class=\"indent\"><b>Мастер башенного щита (Экс):</b> На 5-м уровне, когда Мастер башенного щита использует башенный щит в бою, он не получает штраф -2 на броски атаки из-за неудобности щита.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 1.</p>\n<p class=\"indent\"><b>Оборона башенным щитом (Экс):</b> На 9-м уровне, при использовании башенного щита, Мастер башенного щита получает свой бонус щита против атак касанием.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 2.</p>\n<p class=\"indent\"><b>Прерывающая перестановка (Экс):</b> На 13-м уровне, в качестве прерывающего действия, Мастер башенного щита может переместить свой башенный щит на другую сторону, но он не может использовать эту способность, чтобы прервать атаку.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 3.</p>\n<p class=\"indent\"><b>Уклонение с помощью башенного щита (Экс):</b> На 16-м уровне, при использовании башенного щита, Мастер башенного щита получает уклонение, как способность класса Плут. На 20-м уровне специалист по щиту получает уклонение+, такое же как в продвинутом воровском приёме, используя башенный щит.</p>\n<p class=\"indent\">Эта способность заменяет как Мастерство владения оружием 4, так и Истинный мастер оружия.</p>"
 }

@@ -29,13 +29,15 @@ const isRu = lang.toUpperCase() === 'RU';
 
 const GROUP_ORDER: BookGroup[] = [
   'rulebook',
-  'campaign_setting',
   'player_companion',
+  'campaign_setting',
   'adventure_path',
   'module',
   'society',
+  '3pp',
   'other',
 ];
+
 
 const SECTION_LABELS: Record<string, string> = {
   ...Object.fromEntries(

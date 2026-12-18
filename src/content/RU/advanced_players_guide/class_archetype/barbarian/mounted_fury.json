@@ -1,36 +1,49 @@
 {
-    "body": "<p>Many barbarian tribes are masters of the horse, teaching their members how to ride from a young age. As a result, barbarians from such tribes are even more terrifying when mounted, using their steeds' speed and strength to great advantage. A mounted fury has the following class features.</p>", 
-    "name": "Mounted Fury", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Mounted Fury", 
-    "type": "class_archetype", 
-    "subtype": "barbarian", 
-    "sections": [
-        {
-            "body": "<p id=\"fast-rider\">The speed of any mount the barbarian rides is increased by 10 feet. This ability replaces fast movement.</p>", 
-            "name": "Fast Rider", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Mounted Fury/Fast Rider", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"bestial-mount\">At 5th level, the mounted fury gains the service of a feral mount. This ability functions as a druid's animal companion, using the barbarian's level &ndash;4 as her effective druid level. This companion must be one that she is capable of riding and is suitable as a mount. A Medium barbarian can select a camel or a horse. A Small barbarian can select a pony or a wolf, but can also select a boar or a dog if she is at least 8th level. Whenever a barbarian is raging while mounted on her bestial mount, the mount gains a +2 morale bonus to its Strength. This ability replaces uncanny dodge and improved uncanny dodge.</p>", 
-            "name": "Bestial Mount", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Mounted Fury/Bestial Mount", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p>The following rage powers complement the mounted fury archetype: ferocious mount, ferocious trample, greater ferocious mount, greater ferocious trample, and spirit steed.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Rage Powers"
-        }
-    ]
+  "body": "<p>Многие варварские племена являются конными кочевниками и учат своих соплеменников ездить верхом с юных лет. В результате варвары из таких племен становятся еще страшнее, когда, используют скорость и силу своих скакунов с большим преимуществом.</p>",
+  "name": "Яростный всадник",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Mounted Fury",
+  "type": "class_archetype",
+  "subtype": "barbarian",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Быстрый Наездник (Экс):</b> Скорость любого существа, на котором едет варвар, увеличивается на 10 футов.</p>\n<p class=\"indent\">Эта способность заменяет Быстрое перемещение.</p>",
+      "name": "Быстрый Наездник (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Mounted Fury/Fast Rider",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Fast Rider"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Звериный Всадник (Экс):</b> На 5-м уровне Яростный Всадник получает услугу дикого скакуна. Эта способность действует как навык <a href=\"/class/druid\" class=\"link\">друида</a> <a href=\"/bestiary/animalCompanion\" class=\"link\">Верный Зверь</a>, используя уровень варвара -4 в качестве своего эффективного уровня <a href=\"/class/druid\" class=\"link\">друида</a>. Этот <a href=\"/bestiary/animalCompanion\" class=\"link\">Верный Зверь</a> должен быть тем, на ком варвар способен ездить и подходит как верховое животное. Обычный варвар может выбрать верблюда или <a href=\"/bestiary/beast/horse\" class=\"link\">лошадь</a>. Маленький варвар может выбрать <a href=\"/bestiary/beast/pony\" class=\"link\">пони</a> или <a href=\"/bestiary/beast/wolf\" class=\"link\">волка</a>, но также может выбрать <a href=\"/bestiary/beast/boar\" class=\"link\">кабана</a> или <a href=\"/bestiary/beast/dog\" class=\"link\">собаку</a>, если он по крайней мере 8-го уровня. Всякий раз, когда варвар в ярости во время верховой езды на своем зверином скакуне, скакун получает +2 бонус боевого духа к <a href=\"/ability/strength\" class=\"link\">Силе</a>.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение и Невероятное Уклонение+.</p>",
+      "name": "Звериный Всадник (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Mounted Fury/Bestial Mount",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Bestial Mount"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дары Ярости:</b> Следующие силы ярости уточняют концепцию архетипа Яростный Всадник: Свирепый Скакун, Свирепое Затаптывание, Высший Свирепый Скакун, Высшее Свирепое Затаптывание, и Конский Дух. </p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Дары Ярости",
+      "engName": "Rage Powers"
+    }
+  ],
+  "engName": "Mounted Fury",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Быстрый Наездник (Экс):</b> Скорость любого существа, на котором едет варвар, увеличивается на 10 футов.</p>\n<p class=\"indent\">Эта способность заменяет Быстрое перемещение.</p>\n<p class=\"indent\"><b>Звериный Всадник (Экс):</b> На 5-м уровне Яростный Всадник получает услугу дикого скакуна. Эта способность действует как навык <a href=\"/class/druid\" class=\"link\">друида</a> <a href=\"/bestiary/animalCompanion\" class=\"link\">Верный Зверь</a>, используя уровень варвара -4 в качестве своего эффективного уровня <a href=\"/class/druid\" class=\"link\">друида</a>. Этот <a href=\"/bestiary/animalCompanion\" class=\"link\">Верный Зверь</a> должен быть тем, на ком варвар способен ездить и подходит как верховое животное. Обычный варвар может выбрать верблюда или <a href=\"/bestiary/beast/horse\" class=\"link\">лошадь</a>. Маленький варвар может выбрать <a href=\"/bestiary/beast/pony\" class=\"link\">пони</a> или <a href=\"/bestiary/beast/wolf\" class=\"link\">волка</a>, но также может выбрать <a href=\"/bestiary/beast/boar\" class=\"link\">кабана</a> или <a href=\"/bestiary/beast/dog\" class=\"link\">собаку</a>, если он по крайней мере 8-го уровня. Всякий раз, когда варвар в ярости во время верховой езды на своем зверином скакуне, скакун получает +2 бонус боевого духа к <a href=\"/ability/strength\" class=\"link\">Силе</a>.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение и Невероятное Уклонение+.</p>\n<p class=\"indent\"><b>Дары Ярости:</b> Следующие силы ярости уточняют концепцию архетипа Яростный Всадник: Свирепый Скакун, Свирепое Затаптывание, Высший Свирепый Скакун, Высшее Свирепое Затаптывание, и Конский Дух. </p>"
 }

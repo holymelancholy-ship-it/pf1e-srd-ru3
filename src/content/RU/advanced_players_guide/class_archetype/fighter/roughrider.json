@@ -1,90 +1,108 @@
 {
-    "body": "<p>Roughriders study and practice the fine points of mounted combat, drilling endlessly with warbeasts&mdash;from noble thoroughbreds to trained monsters&mdash;to form a perfect synergy between rider and steed.</p>", 
-    "name": "Roughrider", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider", 
-    "type": "class_archetype", 
-    "subtype": "fighter", 
-    "sections": [
-        {
-            "body": "<p id=\"steadfast-mount\">At 2nd level, after a roughrider has spent 1 hour practicing with a mount, the mount gains a +1 dodge bonus to AC and a +1 morale bonus on saves, but only while the roughrider is mounted on it or adjacent to it. This bonus increases by +1 for every four levels after 2nd. This ability replaces bravery.</p>", 
-            "name": "Steadfast Mount", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Steadfast Mount", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"armored-charger\">At 3rd level, a roughrider no longer suffers armor check penalties on Ride skill checks. His mount's speed is not reduced when carrying a medium load or wearing medium barding. This ability replaces armor training 1.</p>", 
-            "name": "Armored Charger", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Armored Charger", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"mounted-mettle\">At 5th level, a roughrider and his mount gain a +1 bonus on attack and damage rolls when he is mounted or adjacent to his mount. This bonus increases by +1 for every four levels after 5th. This ability replaces weapon training 1, 2, 3, and 4.</p>", 
-            "name": "Mounted Mettle", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Mounted Mettle", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"leap-from-the-saddle\">At 7th level, after a roughrider's mount takes a single move, he may attempt a fast dismount (DC 20 Ride check). If he succeeds, he can take a full attack action. This ability replaces armor training 2.</p>", 
-            "name": "Leap from the Saddle", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Leap from the Saddle", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"relentless-steed\">At 11th level, a roughrider's mount does not reduce its speed when wearing heavy barding or carrying a heavy load. The roughrider may also reroll a Ride skill check or a saving throw made by the mount once per day, but must use the second roll even if it is worse. This ability may be used one additional time per day for every four levels beyond 11th. This ability replaces armor training 3.</p>", 
-            "name": "Relentless Steed", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Relentless Steed", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"ride-them-down\">At 15th level, can spur his mount on while readying an attack. If a roughrider's mount takes a single move, the roughrider can make a full attack, taking his attacks at any point during his mount's movement. If he has the Trample feat, he may substitute an overrun combat maneuver for each of his attacks. This movement provokes attacks of opportunity against the roughrider but not his mount. This ability replaces armor training 4.</p>", 
-            "name": "Ride Them Down", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Ride Them Down", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"unavoidable-onslaught\">At 15th level, a roughrider's mounted charge is not blocked by friendly creatures or difficult terrain. This ability replaces armor training 4.</p>", 
-            "name": "Unavoidable Onslaught", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Unavoidable Onslaught", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"indomitable-steed\">At 19th level, a roughrider and his steed gain DR 5/&mdash; when mounted. This ability replaces armor mastery.</p>", 
-            "name": "Indomitable Steed", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Indomitable Steed", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Берейтор изучает и практикует верховой бой, бесконечно тренируя боевых скакунов - от благородных чистокровных до обученных диких - чтобы сформировать идеальное взаимодействие между всадником и его скакуном.</p>",
+  "name": "Берейтор",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider",
+  "type": "class_archetype",
+  "subtype": "fighter",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Стойкий Скакун (Экс):</b> На 2-м уровне, после того, как берейтор потратил 1 час, тренируясь со Скакуном, Скакун получает бонус уклонения +1 к КБ и +1 бонус боевого духа на испытания, но только тогда, когда берейтор на нем или рядом с ним. Этот бонус увеличивается на +1 для каждых четырех уровней после 2-го.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>",
+      "name": "Стойкий Скакун (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Steadfast Mount",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Steadfast Mount"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Привычный к Броне (Экс):</b> На 3-м уровне берейтор больше не получает штрафы проверки в броне на проверки умения <a href=\"/skill/ride\" class=\"link\">Верховая Езда</a>. Скорость его скакуна не уменьшается при ношении среднего груза или ношении средней конной брони.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 1.</p>",
+      "name": "Привычный к Броне (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Armored Charger",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Armored Charger"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Единый Организм (Экс):</b> На 5-м уровне берейтор и его скакун получают +1 бонус к броскам атаки и урона, когда берейтор на скакуне или рядом с ним. Этот бонус увеличивается на +1 для каждых четырех уровней после 5-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 1, 2, 3 и 4.</p>",
+      "name": "Единый Организм (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Mounted Mettle",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Mounted Mettle"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Прыжок Из Седла (Экс):</b> На 7-м уровне, после того, как скакун берейтора делает одно движение, воин может попытаться быстро спешиться (проверка СЛ 20 <a href=\"/skill/ride\" class=\"link\">Верховая Езда</a>). Если ему это удастся, он может предпринять полную атаку.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 2.</p>",
+      "name": "Прыжок Из Седла (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Leap from the Saddle",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Leap from the Saddle"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Безжалостный Конь (Экс):</b> На 11-м уровне скакун берейтора не уменьшает скорость при ношении тяжелой конной брони или тяжелом грузе. Берейтор может также перебросить проверку навыка <a href=\"/skill/ride\" class=\"link\">Верховая Езда</a> или испытания, сделанный Скакуном, один раз в день, но должен использовать второй бросок, даже если он хуже. Эта способность может использоваться один раз в день на каждые четыре уровня после 11-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 3.</p>",
+      "name": "Безжалостный Конь (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Relentless Steed",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Relentless Steed"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Затопчи Их! (Экс):</b> На 15-м уровне берейтор может подстегнуть скакуна, готовясь к атаке. Если скакун берейтора делает одно движение, берейтор может совершить полную атаку, выполняя свои атаки в любой точке во время движения своего скакуна. Если у него есть черта <a href=\"/feat/trample\" class=\"link\">Затаптывание</a>, он может заменить каждую свою атаку на боевой маневр Вторжение. Это движение провоцирует внеочередные атаки на берейтора, но не на его скакуна.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 4.</p>",
+      "name": "Затопчи Их! (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Ride Them Down",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Ride Them Down"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Неизбежный Натиск (Экс):</b> На 15-м уровне атака с разбега скакуна не блокируется дружественными существами или сложной местностью.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 4.</p>",
+      "name": "Неизбежный Натиск (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Unavoidable Onslaught",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Unavoidable Onslaught"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Неукротимый Конь (Экс):</b> На 19-м уровне берейтор и его конь получают СУ 5/- когда берейтор в седле.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Мастер Брони.</p>",
+      "name": "Неукротимый Конь (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Roughrider/Indomitable Steed",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Indomitable Steed"
+    }
+  ],
+  "engName": "Roughrider",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Стойкий Скакун (Экс):</b> На 2-м уровне, после того, как берейтор потратил 1 час, тренируясь со Скакуном, Скакун получает бонус уклонения +1 к КБ и +1 бонус боевого духа на испытания, но только тогда, когда берейтор на нем или рядом с ним. Этот бонус увеличивается на +1 для каждых четырех уровней после 2-го.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>\n<p class=\"indent\"><b>Привычный к Броне (Экс):</b> На 3-м уровне берейтор больше не получает штрафы проверки в броне на проверки умения <a href=\"/skill/ride\" class=\"link\">Верховая Езда</a>. Скорость его скакуна не уменьшается при ношении среднего груза или ношении средней конной брони.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 1.</p>\n<p class=\"indent\"><b>Единый Организм (Экс):</b> На 5-м уровне берейтор и его скакун получают +1 бонус к броскам атаки и урона, когда берейтор на скакуне или рядом с ним. Этот бонус увеличивается на +1 для каждых четырех уровней после 5-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 1, 2, 3 и 4.</p>\n<p class=\"indent\"><b>Прыжок Из Седла (Экс):</b> На 7-м уровне, после того, как скакун берейтора делает одно движение, воин может попытаться быстро спешиться (проверка СЛ 20 <a href=\"/skill/ride\" class=\"link\">Верховая Езда</a>). Если ему это удастся, он может предпринять полную атаку.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 2.</p>\n<p class=\"indent\"><b>Безжалостный Конь (Экс):</b> На 11-м уровне скакун берейтора не уменьшает скорость при ношении тяжелой конной брони или тяжелом грузе. Берейтор может также перебросить проверку навыка <a href=\"/skill/ride\" class=\"link\">Верховая Езда</a> или испытания, сделанный Скакуном, один раз в день, но должен использовать второй бросок, даже если он хуже. Эта способность может использоваться один раз в день на каждые четыре уровня после 11-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 3.</p>\n<p class=\"indent\"><b>Затопчи Их! (Экс):</b> На 15-м уровне берейтор может подстегнуть скакуна, готовясь к атаке. Если скакун берейтора делает одно движение, берейтор может совершить полную атаку, выполняя свои атаки в любой точке во время движения своего скакуна. Если у него есть черта <a href=\"/feat/trample\" class=\"link\">Затаптывание</a>, он может заменить каждую свою атаку на боевой маневр Вторжение. Это движение провоцирует внеочередные атаки на берейтора, но не на его скакуна.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 4.</p>\n<p class=\"indent\"><b>Неизбежный Натиск (Экс):</b> На 15-м уровне атака с разбега скакуна не блокируется дружественными существами или сложной местностью.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 4.</p>\n<p class=\"indent\"><b>Неукротимый Конь (Экс):</b> На 19-м уровне берейтор и его конь получают СУ 5/- когда берейтор в седле.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Мастер Брони.</p>"
 }

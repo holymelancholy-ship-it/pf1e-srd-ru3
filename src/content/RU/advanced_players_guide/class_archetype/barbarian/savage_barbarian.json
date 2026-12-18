@@ -1,36 +1,49 @@
 {
-    "body": "<p>Some barbarians are truly savage, having little training in modern arms. These savage barbarians learn to avoid blows and toughen up their skin. A savage barbarian has the following class features.</p>", 
-    "name": "Savage Barbarian", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Savage Barbarian", 
-    "type": "class_archetype", 
-    "subtype": "barbarian", 
-    "sections": [
-        {
-            "body": "<p id=\"naked-courage\">At 3rd level, the savage barbarian gains a +1 dodge bonus to AC and a +1 morale bonus on saving throws against fear when wearing no armor (shields are allowed). This bonus increases by +1 for every six levels after 3rd. This ability replaces trap sense.</p>", 
-            "name": "Naked Courage", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Savage Barbarian/Naked Courage", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"natural-toughness\">At 7th level, the savage barbarian gains a +1 natural armor bonus to AC when wearing no armor (shields are allowed). This bonus increases by +1 for every three levels beyond 7th. This ability replaces damage reduction.</p>", 
-            "name": "Natural Toughness", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Savage Barbarian/Natural Toughness", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p>The following rage powers complement the savage barbarian archetype: flesh wound, guarded stance*, increased damage reduction*, intimidating glare*, rolling dodge*, superstition*, and terrifying howl*.</p>", 
-            "source": "Advanced Player's Guide", 
-            "type": "section", 
-            "name": "Rage Powers"
-        }
-    ]
+  "body": "<p>Некоторые варвары действительно дикари, мало обученные современному оружию. Эти дикие варвары учатся избегать ударов и имеют крепкую шкуру.</p>",
+  "name": "Дикий варвар",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Savage Barbarian",
+  "type": "class_archetype",
+  "subtype": "barbarian",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Естественная Храбрость (Экс):</b> На 3-м уровне Дикий Варвар получает +1 бонус уклонения к КБ и +1 бонус боевого духа на испытания против страха, находясь без доспехов (щиты разрешены). Этот бонус увеличивается на +1 для каждых шести уровней после 3-го.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>",
+      "name": "Естественная Храбрость (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Savage Barbarian/Naked Courage",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Naked Courage"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Естественная Прочность (Экс):</b> На 7-м уровне Дикий Варвар получает +1 бонус естественной брони к КБ находясь без доспехов (щиты разрешены). Этот бонус увеличивается на +1 за каждые три уровня после 7-го.</p>\n<p class=\"indent\">Эта способность заменяет Снижение Урона.</p>",
+      "name": "Естественная Прочность (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Barbarian/Barbarian Archetypes/Savage Barbarian/Natural Toughness",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Natural Toughness"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дары Ярости:</b> Следующие силы ярости уточняют концепцию архетипа Дикий Варвар: Телесная Рана, Оборонительная Стойка, Снижение Урона+, Устрашающий Взгляд, Уклонение От Выстрелов, Суеверие, и Ужасный Вой. </p>",
+      "source": "Advanced Player's Guide",
+      "type": "section",
+      "name": "Дары Ярости",
+      "engName": "Rage Powers"
+    }
+  ],
+  "engName": "Savage Barbarian",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Естественная Храбрость (Экс):</b> На 3-м уровне Дикий Варвар получает +1 бонус уклонения к КБ и +1 бонус боевого духа на испытания против страха, находясь без доспехов (щиты разрешены). Этот бонус увеличивается на +1 для каждых шести уровней после 3-го.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>\n<p class=\"indent\"><b>Естественная Прочность (Экс):</b> На 7-м уровне Дикий Варвар получает +1 бонус естественной брони к КБ находясь без доспехов (щиты разрешены). Этот бонус увеличивается на +1 за каждые три уровня после 7-го.</p>\n<p class=\"indent\">Эта способность заменяет Снижение Урона.</p>\n<p class=\"indent\"><b>Дары Ярости:</b> Следующие силы ярости уточняют концепцию архетипа Дикий Варвар: Телесная Рана, Оборонительная Стойка, Снижение Урона+, Устрашающий Взгляд, Уклонение От Выстрелов, Суеверие, и Ужасный Вой. </p>"
 }

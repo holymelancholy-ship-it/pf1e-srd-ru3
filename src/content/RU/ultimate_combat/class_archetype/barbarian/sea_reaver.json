@@ -1,62 +1,78 @@
 {
-    "body": "<p>Not all barbarians hunt forests, plains, and mountains. Some are raiding terrors on the sea and coasts, pillaging those who hoard treasure and pursuing monsters of the deep. Some sea reavers are no more than hunters of the open sea, while others are raiders striking fear into coastal settlements within reach of the sea reavers' longships. </p>", 
-    "name": "Sea Reaver", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Sea Reaver", 
-    "type": "class_archetype", 
-    "subtype": "barbarian", 
-    "sections": [
-        {
-            "body": "<p id=\"weapon-and-armor-proficiency\">A sea reaver is not proficient with medium armor. </p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Weapon and Armor Proficiency"
-        }, 
-        {
-            "body": "<p id=\"marine-terror\">A sea reaver can hold her breath for a number of rounds equal to four times her Constitution score. In addition, a sea reaver can move normally though squares of standing water or bog that is 1 foot deep. It does not cost her extra movement to traverse these terrains. Lastly, a sea reaver ignores the normal cover bonus to AC when attacking creatures that are partially immersed in water. This ability replaces fast movement. </p>", 
-            "name": "Marine Terror", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Sea Reaver/Marine Terror", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"eyes-of-the-storm\">At 2nd level, a sea reaver ignores any concealment provided by fog, rain, sleet, mist, wind, or other weather effects that is less than total concealment, and any penalties weather applies on Perception checks are halved. This ability replaces uncanny dodge.</p>", 
-            "name": "Eyes of the Storm", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Sea Reaver/Eyes of the Storm", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"savage-sailor\">At 3rd level, a sea reaver gains a +1 bonus on Acrobatics, Climb, Profession (sailor), Survival, and Swim checks made in aquatic terrain, including aboard a ship or along shorelines. These bonuses improve by +1 every three levels after 3rd. This ability replaces trap sense.</p>", 
-            "name": "Savage Sailor", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Sea Reaver/Savage Sailor", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"sure-footed\">At 5th level, a sea reaver takes no penalties when moving across slick surfaces, whether natural or magical (e.g., <i>grease</i>, <i>ice storm</i>, and <i>sleet storm</i>). She is not at risk of falling, is not denied her Dexterity bonus when moving across such areas, and does not treat them as difficult terrain. This ability replaces improved uncanny dodge.</p>", 
-            "name": "Sure-Footed", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Sea Reaver/Sure-Footed", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"rage-powers\">The following rage powers complement the sea reaver archetype: bestial leaper, bestial swimmer, come and get me, hurling charge, raging leaper, raging swimmer, rolling dodge, and smasher.</p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Rage Powers"
-        }
-    ]
+  "body": "<p>Не все варвары лесные охотники и равнинные наездники. Есть те, кто предпочитает морские берега и грабящие тех, кто копит сокровища и преследующие монстров из глубин. Некоторые морские разбойники являются не более чем охотниками в открытом море, в то время как другие наводят ужас на прибрежные поселения в пределах досягаемости длинных кораблей морских охотников.</p>",
+  "name": "Морской Разбойник",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Sea Reaver",
+  "type": "class_archetype",
+  "subtype": "barbarian",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Морской разбойник не владеет Средней броней.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Ношение брони и обращение с оружием",
+      "engName": "Weapon and Armor Proficiency"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Морской террор (Экс):</b> Морской разбойник может задерживать дыхание на количество раундов, в четыре раза превышающее его <a href=\"/ability/constitution\" class=\"link\">Выносливость</a>. Кроме того, морской разбойник может двигаться нормально, несмотря на стоячую воду или болото глубиной 1 фут. Ему не требуется дополнительных усилий, чтобы пересечь эту местность. Наконец, морской разбойник игнорирует нормальный бонус укрытия к КБ при атаке существ, которые частично погружены в воду.</p>\n<p class=\"indent\">Эта способность заменяет Быстрое Перемещение.</p>",
+      "name": "Морской террор (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Sea Reaver/Marine Terror",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Marine Terror"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Око Шторма (Экс):</b> На 2-м уровне морской разбойник игнорирует плохую видимость, создаваемую туманом, дождем, мокрым снегом, дымкой, ветром или другими погодными эффектами, которое меньше, чем отсутствие видимости и любые штрафы, налагаемые погодой на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a> в два раза.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение.</p>",
+      "name": "Око Шторма (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Sea Reaver/Eyes of the Storm",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Eyes of the Storm"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дикий Моряк (Экс):</b> На 3-м уровне морской разбойник получает бонус +1 к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, <a href=\"/skill/climb\" class=\"link\">Лазания</a>, <a href=\"/skill/profession\" class=\"link\">Профессии</a> (матрос), <a href=\"/skill/survival\" class=\"link\">Выживания</a> и <a href=\"/skill/swim\" class=\"link\">Плавания</a>, выполненным в водной местности, в том числе на борту корабля или вдоль береговой линии. Эти бонусы улучшаются на +1 каждые три уровня после 3-го.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>",
+      "name": "Дикий Моряк (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Sea Reaver/Savage Sailor",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Savage Sailor"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Устойчивый (Экс):</b> На 5-м уровне морской разбойник не получает штрафов при перемещении по скользким поверхностям, будь то естественные или магические (например, <a href=\"/spell/grease\" class=\"link\">масло</a>, <a href=\"/spell/iceStorm\" class=\"link\">ледяная буря</a> и <a href=\"/spell/sleetStorm\" class=\"link\">пурга</a>). Он не подвержен риску падения, не лишен бонуса <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> при перемещении по таким участкам и не относится к ним как к труднопроходимой местности.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение+.</p>",
+      "name": "Устойчивый (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Barbarian/Barbarian Archetypes/Sea Reaver/Sure-Footed",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Sure-Footed"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Дары Ярости:</b> Следующие дары ярости уточняют концепцию архетипа Морской Разбойник: Звериный Прыгун, Звериный Пловец, Приди И Возьми Меня, Метание С Разбега, Бешеный Прыгун, Бешеный Пловец, Уклонение От Выстрелов и Разгромитель.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Дары Ярости",
+      "engName": "Rage Powers"
+    }
+  ],
+  "engName": "Sea Reaver",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Морской разбойник не владеет Средней броней.</p>\n<p class=\"indent\"><b>Морской террор (Экс):</b> Морской разбойник может задерживать дыхание на количество раундов, в четыре раза превышающее его <a href=\"/ability/constitution\" class=\"link\">Выносливость</a>. Кроме того, морской разбойник может двигаться нормально, несмотря на стоячую воду или болото глубиной 1 фут. Ему не требуется дополнительных усилий, чтобы пересечь эту местность. Наконец, морской разбойник игнорирует нормальный бонус укрытия к КБ при атаке существ, которые частично погружены в воду.</p>\n<p class=\"indent\">Эта способность заменяет Быстрое Перемещение.</p>\n<p class=\"indent\"><b>Око Шторма (Экс):</b> На 2-м уровне морской разбойник игнорирует плохую видимость, создаваемую туманом, дождем, мокрым снегом, дымкой, ветром или другими погодными эффектами, которое меньше, чем отсутствие видимости и любые штрафы, налагаемые погодой на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a> в два раза.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение.</p>\n<p class=\"indent\"><b>Дикий Моряк (Экс):</b> На 3-м уровне морской разбойник получает бонус +1 к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, <a href=\"/skill/climb\" class=\"link\">Лазания</a>, <a href=\"/skill/profession\" class=\"link\">Профессии</a> (матрос), <a href=\"/skill/survival\" class=\"link\">Выживания</a> и <a href=\"/skill/swim\" class=\"link\">Плавания</a>, выполненным в водной местности, в том числе на борту корабля или вдоль береговой линии. Эти бонусы улучшаются на +1 каждые три уровня после 3-го.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>\n<p class=\"indent\"><b>Устойчивый (Экс):</b> На 5-м уровне морской разбойник не получает штрафов при перемещении по скользким поверхностям, будь то естественные или магические (например, <a href=\"/spell/grease\" class=\"link\">масло</a>, <a href=\"/spell/iceStorm\" class=\"link\">ледяная буря</a> и <a href=\"/spell/sleetStorm\" class=\"link\">пурга</a>). Он не подвержен риску падения, не лишен бонуса <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> при перемещении по таким участкам и не относится к ним как к труднопроходимой местности.</p>\n<p class=\"indent\">Эта способность заменяет Невероятное Уклонение+.</p>\n<p class=\"indent\"><b>Дары Ярости:</b> Следующие дары ярости уточняют концепцию архетипа Морской Разбойник: Звериный Прыгун, Звериный Пловец, Приди И Возьми Меня, Метание С Разбега, Бешеный Прыгун, Бешеный Пловец, Уклонение От Выстрелов и Разгромитель.</p>"
 }

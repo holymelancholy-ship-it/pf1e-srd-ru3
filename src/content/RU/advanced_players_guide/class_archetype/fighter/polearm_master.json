@@ -1,90 +1,108 @@
 {
-    "body": "<p>The polearm master is schooled in the ancient wisdom that enemies are best faced at the end of long striking pole, lashing like a serpent before clumsy swords and axes can even be brought to bear.</p>", 
-    "name": "Polearm Master", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master", 
-    "type": "class_archetype", 
-    "subtype": "fighter", 
-    "sections": [
-        {
-            "body": "<p id=\"pole-fighting\">At 2nd level, as an immediate action, a polearm master can shorten the grip on his spear or polearm with reach and use it against adjacent targets. This action results in a &ndash;4 penalty on attack rolls with that weapon until he spends another immediate action to return to the normal grip. The penalty is reduced by &ndash;1 for every four levels beyond 2nd. This ability replaces bravery.</p>", 
-            "name": "Pole Fighting", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Pole Fighting", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"steadfast-pike\">At 3rd level, a polearm master gains a +1 bonus on attack rolls with readied attacks and attacks of opportunity made with a spear or polearm. The bonus increases by +1 for every four levels beyond 3rd. This ability replaces armor training 1, 2, 3, and 4.</p>", 
-            "name": "Steadfast Pike", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Steadfast Pike", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"polearm-training\">At 5th level, a polearm master gains a +1 bonus on attack and damage rolls with spears and polearms. The bonus increases by +1 for every four levels beyond 5th. This ability replaces weapon training 1.</p>", 
-            "name": "Polearm Training", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Polearm Training", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"flexible-flanker\">At 9th level, a polearm master may choose any square adjacent to him and treat that square as his location for determining who he is flanking, even if that square is occupied by a creature, object, or solid barrier. This ability replaces weapon training 2.</p>", 
-            "name": "Flexible Flanker", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Flexible Flanker", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"sweeping-fend\">At 13th level, a polearm master can use any spear or pole arm to make a bull rush or trip maneuver, though he takes a &ndash;4 penalty to his CMB when making such attempts. Weapons with the trip property do not incur this penalty on trip maneuvers. This ability replaces weapon training 3.</p>", 
-            "name": "Sweeping Fend", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Sweeping Fend", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"step-aside\">At 17th level, when a creature threatened by a polearm master takes a 5-foot step into a square adjacent to him, he can take a 5-foot step as an immediate action. This 5-foot step must be subtracted from his movement on the next turn. He also gains a +2 dodge bonus to his AC against that opponent until the end of his next turn. This ability replaces weapon training 4.</p>", 
-            "name": "Step Aside", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Step Aside", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"polearm-parry\">At 19th level, when an opponent threatened by a polearm master makes a melee attack against an ally, he may take an immediate action to grant his ally a +2 shield bonus to AC and DR 5/&mdash; against that attack. He may use this ability to protect himself, but only if the attacking creature is not adjacent to him. This ability replaces armor mastery.</p>", 
-            "name": "Polearm Parry", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Polearm Parry", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"weapon-mastery\">A polearm master must choose a spear or polearm.</p>", 
-            "name": "Weapon Mastery", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Weapon Mastery", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Мастер древкового оружия обучен древней мудрости, согласно которой врагов лучше всего держать на расстоянии длинного острого копья, ловкий как змея он смеется над неуклюжими мечами и топорами в бою.</p>",
+  "name": "Мастер копья",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master",
+  "type": "class_archetype",
+  "subtype": "fighter",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Воин С Копьем (Экс):</b> На 2-м уровне, прерывающим действием, мастер копья может укоротить хватку на своем копье или другом древковом оружии изменив досягаемость и использовать его против соседних целей. Это действие приводит к штрафу -4 на броски атаки с этим оружием, пока он не потратит другое прерывающее действие, чтобы вернуться к нормальному хвату. Штраф уменьшается на -1 за каждые четыре уровня, кроме 2-го.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>",
+      "name": "Воин С Копьем (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Pole Fighting",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Pole Fighting"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Стойкий Копейщик (Экс):</b> На 3-м уровне мастер копья получает +1 бонус к броскам атаки на подготовленные атаки и внеочередные атаки, выполненными с копьем или другим древковым оружием. Бонус увеличивается на +1 за каждые четыре уровня после 3-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 1, 2, 3 и 4.</p>",
+      "name": "Стойкий Копейщик (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Steadfast Pike",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Steadfast Pike"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Тренировка С Древком (Экс):</b> На 5-м уровне мастер копья получает +1 бонус к броскам атаки и урона с копьем или другим древковым оружием. Бонус увеличивается на +1 за каждые четыре уровня после 5-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 1.</p>",
+      "name": "Тренировка С Древком (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Polearm Training",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Polearm Training"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Гибкий Фланкер (Экс):</b> На 9-м уровне мастер копья может выбрать любой квадрат рядом с собой и использовать этот квадрат в качестве своего местоположения для определения того, кого он окружает, даже если этот квадрат занят существом, объектом или твердым барьером.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 2.</p>",
+      "name": "Гибкий Фланкер (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Flexible Flanker",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Flexible Flanker"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Решительное Парирование (Экс):</b> На 13-м уровне мастер копья может использовать любое копье или другое древковое оружие, чтобы совершить таран или сбивание с ног, но при этом он получает штраф -4 к МБМ при таких попытках. Оружие со свойством сбивающее не получает этот штраф при маневрах сбивания с ног.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 3.</p>",
+      "name": "Решительное Парирование (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Sweeping Fend",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Sweeping Fend"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Посторониться (Экс):</b> На 17-м уровне, когда существо, которому угрожает мастер копья, делает 5-футовый шаг в соседнюю с ним клетку, он может сделать 5-футовый шаг прерывающим действием. Этот 5-футовый шаг должен быть вычтен из его движения в следующем ходу. Он также получает бонус уклонения +2 к своему КБ против этого противника до конца своего следующего хода.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 4.</p>",
+      "name": "Посторониться (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Step Aside",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Step Aside"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Древковое Парирование (Экс):</b> На 19-м уровне, когда противник, которому угрожает мастер копья, проводит рукопашную атаку против союзника мастера, тот может предпринять прерывающее действие, чтобы дать своему союзнику бонус щита +2 к КБ и СУ 5/- против этой атаки. Он может использовать эту способность, чтобы защитить себя, но только если атакующее существо не находится рядом с ним.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Мастер Брони.</p>",
+      "name": "Древковое Парирование (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Polearm Parry",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Polearm Parry"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Истинный Мастер Оружия (Экс):</b> Мастер копья должен выбрать копье или древковое оружие.</p>",
+      "name": "Истинный Мастер Оружия (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Polearm Master/Weapon Mastery",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Weapon Mastery"
+    }
+  ],
+  "engName": "Polearm Master",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Воин С Копьем (Экс):</b> На 2-м уровне, прерывающим действием, мастер копья может укоротить хватку на своем копье или другом древковом оружии изменив досягаемость и использовать его против соседних целей. Это действие приводит к штрафу -4 на броски атаки с этим оружием, пока он не потратит другое прерывающее действие, чтобы вернуться к нормальному хвату. Штраф уменьшается на -1 за каждые четыре уровня, кроме 2-го.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>\n<p class=\"indent\"><b>Стойкий Копейщик (Экс):</b> На 3-м уровне мастер копья получает +1 бонус к броскам атаки на подготовленные атаки и внеочередные атаки, выполненными с копьем или другим древковым оружием. Бонус увеличивается на +1 за каждые четыре уровня после 3-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 1, 2, 3 и 4.</p>\n<p class=\"indent\"><b>Тренировка С Древком (Экс):</b> На 5-м уровне мастер копья получает +1 бонус к броскам атаки и урона с копьем или другим древковым оружием. Бонус увеличивается на +1 за каждые четыре уровня после 5-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 1.</p>\n<p class=\"indent\"><b>Гибкий Фланкер (Экс):</b> На 9-м уровне мастер копья может выбрать любой квадрат рядом с собой и использовать этот квадрат в качестве своего местоположения для определения того, кого он окружает, даже если этот квадрат занят существом, объектом или твердым барьером.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 2.</p>\n<p class=\"indent\"><b>Решительное Парирование (Экс):</b> На 13-м уровне мастер копья может использовать любое копье или другое древковое оружие, чтобы совершить таран или сбивание с ног, но при этом он получает штраф -4 к МБМ при таких попытках. Оружие со свойством сбивающее не получает этот штраф при маневрах сбивания с ног.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 3.</p>\n<p class=\"indent\"><b>Посторониться (Экс):</b> На 17-м уровне, когда существо, которому угрожает мастер копья, делает 5-футовый шаг в соседнюю с ним клетку, он может сделать 5-футовый шаг прерывающим действием. Этот 5-футовый шаг должен быть вычтен из его движения в следующем ходу. Он также получает бонус уклонения +2 к своему КБ против этого противника до конца своего следующего хода.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 4.</p>\n<p class=\"indent\"><b>Древковое Парирование (Экс):</b> На 19-м уровне, когда противник, которому угрожает мастер копья, проводит рукопашную атаку против союзника мастера, тот может предпринять прерывающее действие, чтобы дать своему союзнику бонус щита +2 к КБ и СУ 5/- против этой атаки. Он может использовать эту способность, чтобы защитить себя, но только если атакующее существо не находится рядом с ним.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Мастер Брони.</p>\n<p class=\"indent\"><b>Истинный Мастер Оружия (Экс):</b> Мастер копья должен выбрать копье или древковое оружие.</p>"
 }

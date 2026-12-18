@@ -1,50 +1,64 @@
 {
-    "body": "<p>The world is full of dangerous magic, and many recoil in the face of such power. The spellbreaker, by contrast, learns to recognize and resist certain types of magic, wading through waves of magic to reach her foes.</p>", 
-    "name": "Spellbreaker", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Spellbreaker", 
-    "type": "class_archetype", 
-    "subtype": "inquisitor", 
-    "sections": [
-        {
-            "body": "<p id=\"strong-willed\">At 1st level, a spellbreaker is able to stand strong against magical effects that seek to control, compel, or persuade her. The spellbreaker rolls twice and takes the best result when making a Will saving throw against a mind-affecting effect. This ability replaces monster lore.</p>", 
-            "name": "Strong-Willed", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Spellbreaker/Strong-Willed", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"defense-against-magic\">At 3rd level, a spellbreaker picks a single wizard school. She gains a +1 bonus on saving throws against arcane spells of that school. Every four levels beyond 3rd, the spellbreaker picks a new school and gains this bonus against arcane spells of that school (to a maximum of five schools of magic at 19th level). Furthermore, each time the spellbreaker picks a new school, the bonuses for the schools she has already chosen increase by 1. This ability replaces all bonus teamwork feats.</p>", 
-            "name": "Defense against Magic", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Spellbreaker/Defense against Magic", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"foil-casting\">At 3rd level, when an opponent tries to cast an arcane spell within a spellbreaker's threatened area, the DC for that caster to cast defensively increases by 2. This increase stacks with the effects of the Disruptive feat. Furthermore, the spellbreaker knows where to hit foes to foil casting from a distance. Each time she hits an arcane spellcaster or a creature that uses spell-like abilities with a ranged weapon attack, the DC of any Concentration checks the caster makes increases by 2 for 1 round. This ability replaces solo tactics. </p>", 
-            "name": "Foil Casting", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Spellbreaker/Foil Casting", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"impervious\">At 20th level, a spellbreaker becomes immune to the effects of a single school of arcane magic. That school of magic must be the first one she picked for defense against magic (see above). Neither harmful nor helpful arcane spells of that school have an effect on the spellbreaker. If a spell of that school is an area of effect spell, the spell goes off as normal, but the spellbreaker is untouched by its effects. Once per day, as a swift action, the spellbreaker can grant this imperviousness to all allies in a 60-foot burst for 1 minute. This ability replaces final judgment.</p>", 
-            "name": "Impervious", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Spellbreaker/Impervious", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Мир полон опасной магии, и многие отступают перед такой силой. Разрушитель заклинаний, напротив, учится распознавать определенные типы магии и сопротивляться им, пробираясь сквозь волны магии, чтобы достичь своих врагов.</p>",
+  "name": "Разрушитель Заклинаний",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Spellbreaker",
+  "type": "class_archetype",
+  "subtype": "inquisitor",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Сильный Духом (Экс):</b> На 1-м уровне, разрушитель заклинаний способен противостоять магическим эффектам, стремящимся контролировать, принуждать или убеждать его. Заклинатель делает бросок дважды и получает лучший результат при проверках испытаний Воля против воздействующих на разум эффектов.</p>\n<p class=\"indent\">Эта способность заменяет Знание Монстров.</p>",
+      "name": "Сильный Духом (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Spellbreaker/Strong-Willed",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Strong-Willed"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Защита от Магии (Экс):</b> На 3 уровне разрушитель заклинаний выбирает одну <a href=\"/spell/schools\" class=\"link\">школу</a> волшебника. Он получает бонус +1 к испытаниям против мистических заклинания этой <a href=\"/spell/schools\" class=\"link\">школы</a>. Каждые четыре уровня после 3-го заклинатель выбирает новую <a href=\"/spell/schools\" class=\"link\">школу</a> и получает этот бонус против мистических заклинания этой <a href=\"/spell/schools\" class=\"link\">школы</a> (максимум пять <a href=\"/spell/schools\" class=\"link\">школ</a> магии на 19-м уровне). Кроме того, каждый раз, когда разрушитель заклинаний выбирает новую <a href=\"/spell/schools\" class=\"link\">школу</a>, бонусы уже выбранных школ увеличиваются на 1.</p>\n<p class=\"indent\">Эта способность заменяет все Командные Черты.</p>",
+      "name": "Защита от Магии (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Spellbreaker/Defense against Magic",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Defense against Magic"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Срыв Заклинания (Св):</b> На 3-м уровне, когда оппонент пытается сотворить мистическое заклинание в зоне угрозы разрушителя заклинаний, СЛ оборонительного применение для этого заклинателя, увеличивается на 2. Это увеличение складывается с эффектами черты <a href=\"/feat/disruptive\" class=\"link\">Помеха Для Заклинаний</a>. Более того, разрушитель заклинаний знает, где поразить врагов, чтобы помешать заклинанию из дальнобойного оружия. Каждый раз, когда он поражает мистического заклинателя или существо, которое использует псевдозаклинания с дистанционной атакой, СЛ любой проверки Концентрации, которую делает заклинатель, увеличивает на 2 на 1 раунд.</p>\n<p class=\"indent\">Эта способность заменяет Сольная Тактика.</p>",
+      "name": "Срыв Заклинания (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Spellbreaker/Foil Casting",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Foil Casting"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Непроницаемый (Экс):</b> На 20-м уровне разрушитель заклинаний становится невосприимчивым к эффектам одной <a href=\"/spell/schools\" class=\"link\">школы</a> мистической магии. Эта <a href=\"/spell/schools\" class=\"link\">школа</a> магии должна быть первой, которую он выбрал при получении защиты от магии. Ни вредные, ни полезные мистические заклинания этой <a href=\"/spell/schools\" class=\"link\">школы</a> не действуют на заклинателя. Если заклинание этой <a href=\"/spell/schools\" class=\"link\">школы</a> является заклинанием с областью действия, заклинание срабатывает как обычно, но заклинатель не затрагивается его эффектами. Один раз в день, как быстрое действие, заклинатель может дать эту непроницаемость всем союзникам в 60-футвом взрыве на 1 минуту.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Приговор.</p>",
+      "name": "Непроницаемый (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Spellbreaker/Impervious",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Impervious"
+    }
+  ],
+  "engName": "Spellbreaker",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Сильный Духом (Экс):</b> На 1-м уровне, разрушитель заклинаний способен противостоять магическим эффектам, стремящимся контролировать, принуждать или убеждать его. Заклинатель делает бросок дважды и получает лучший результат при проверках испытаний Воля против воздействующих на разум эффектов.</p>\n<p class=\"indent\">Эта способность заменяет Знание Монстров.</p>\n<p class=\"indent\"><b>Защита от Магии (Экс):</b> На 3 уровне разрушитель заклинаний выбирает одну <a href=\"/spell/schools\" class=\"link\">школу</a> волшебника. Он получает бонус +1 к испытаниям против мистических заклинания этой <a href=\"/spell/schools\" class=\"link\">школы</a>. Каждые четыре уровня после 3-го заклинатель выбирает новую <a href=\"/spell/schools\" class=\"link\">школу</a> и получает этот бонус против мистических заклинания этой <a href=\"/spell/schools\" class=\"link\">школы</a> (максимум пять <a href=\"/spell/schools\" class=\"link\">школ</a> магии на 19-м уровне). Кроме того, каждый раз, когда разрушитель заклинаний выбирает новую <a href=\"/spell/schools\" class=\"link\">школу</a>, бонусы уже выбранных школ увеличиваются на 1.</p>\n<p class=\"indent\">Эта способность заменяет все Командные Черты.</p>\n<p class=\"indent\"><b>Срыв Заклинания (Св):</b> На 3-м уровне, когда оппонент пытается сотворить мистическое заклинание в зоне угрозы разрушителя заклинаний, СЛ оборонительного применение для этого заклинателя, увеличивается на 2. Это увеличение складывается с эффектами черты <a href=\"/feat/disruptive\" class=\"link\">Помеха Для Заклинаний</a>. Более того, разрушитель заклинаний знает, где поразить врагов, чтобы помешать заклинанию из дальнобойного оружия. Каждый раз, когда он поражает мистического заклинателя или существо, которое использует псевдозаклинания с дистанционной атакой, СЛ любой проверки Концентрации, которую делает заклинатель, увеличивает на 2 на 1 раунд.</p>\n<p class=\"indent\">Эта способность заменяет Сольная Тактика.</p>\n<p class=\"indent\"><b>Непроницаемый (Экс):</b> На 20-м уровне разрушитель заклинаний становится невосприимчивым к эффектам одной <a href=\"/spell/schools\" class=\"link\">школы</a> мистической магии. Эта <a href=\"/spell/schools\" class=\"link\">школа</a> магии должна быть первой, которую он выбрал при получении защиты от магии. Ни вредные, ни полезные мистические заклинания этой <a href=\"/spell/schools\" class=\"link\">школы</a> не действуют на заклинателя. Если заклинание этой <a href=\"/spell/schools\" class=\"link\">школы</a> является заклинанием с областью действия, заклинание срабатывает как обычно, но заклинатель не затрагивается его эффектами. Один раз в день, как быстрое действие, заклинатель может дать эту непроницаемость всем союзникам в 60-футвом взрыве на 1 минуту.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Приговор.</p>"
 }

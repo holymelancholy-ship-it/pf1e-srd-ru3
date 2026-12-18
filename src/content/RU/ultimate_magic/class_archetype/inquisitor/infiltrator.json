@@ -1,50 +1,64 @@
 {
-    "body": "<p>This inquisitor uses guile and deception to blend in among the enemies of the faith rather than confronting them head-on.</p>", 
-    "name": "Infiltrator", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Inquisitor/Inquisitor Archetypes/Infiltrator", 
-    "type": "class_archetype", 
-    "subtype": "inquisitor", 
-    "sections": [
-        {
-            "body": "<p id=\"misdirection\">At 1st level, each day when the infiltrator prepares spells, she may choose an alignment. She detects as that alignment as if she had used <i>misdirection</i> on a creature with that alignment (this does not change any divination results about her other than her alignment). This power replaces stern gaze.</p>", 
-            "name": "Misdirection", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Inquisitor/Inquisitor Archetypes/Infiltrator/Misdirection", 
-            "ability_types": {
-                "ability_type": "Spell-Like"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"guileful-lore\">At 1st level, the infiltrator's will is bent toward subterfuge and deception. She adds her Wisdom modifier on Bluff and Diplomacy skill checks in addition to the normal ability score modifiers. This ability replaces monster lore.</p>", 
-            "name": "Guileful Lore", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Inquisitor/Inquisitor Archetypes/Infiltrator/Guileful Lore", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"forbidden-lore\">While other inquisitors learned to track unbelievers, an infiltrator learns how to cast their spells. An infiltrator can cast spells of an alignment opposed to her or her deity (ignoring the restriction in the Chaotic, Evil, Good, and Lawful Spells class ability). This ability replaces track.</p>", 
-            "name": "Forbidden Lore", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Inquisitor/Inquisitor Archetypes/Infiltrator/Forbidden Lore", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"necessary-lies\">An infiltrator adds her class level on saving throws against abilities that detect lies or reveal or force the truth, such as <i>detect lies</i> and <i>zone of truth</i>. This power replaces discern lies.</p>", 
-            "name": "Necessary Lies", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Inquisitor/Inquisitor Archetypes/Infiltrator/Necessary Lies", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Этот инквизитор использует коварство и обман, чтобы смешаться с врагами веры, а не противостоять им в лоб.</p>",
+  "name": "Проникший",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Inquisitor/Inquisitor Archetypes/Infiltrator",
+  "type": "class_archetype",
+  "subtype": "inquisitor",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Перенаправление (Пс):</b> На 1-м уровне, каждый день, когда проникший готовит заклинания, может выбрать мировоззрение. Это работает как заклинание <a href=\"/spell/misdirection\" class=\"link\">перенаправление</a> но затрагивает только мировоззрение (это не меняет результатов прорицания о нем, кроме мировоззрения).</p>\n<p class=\"indent\">Эта способность заменяет Непреклонный Взор.</p>",
+      "name": "Перенаправление (Пс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Inquisitor/Inquisitor Archetypes/Infiltrator/Misdirection",
+      "ability_types": {
+        "ability_type": "Spell-Like"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Misdirection"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Коварное Знание (Экс):</b> На 1-м уровне воля проникшего тяготеет к коварству и обману. Он добавляет свой модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> к проверкам умений <a href=\"/skill/bluff\" class=\"link\">Блеф</a> и <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> в дополнение к модификаторам обычных характеристик.</p>\n<p class=\"indent\">Эта способность заменяет Знание Монстров.</p>",
+      "name": "Коварное Знание (Экс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Inquisitor/Inquisitor Archetypes/Infiltrator/Guileful Lore",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Guileful Lore"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Запретные Знания (Экс):</b> В то время как другие инквизиторы учились выслеживать неверующих, проникший изучает, как читать свои заклинания. Проникший может разыгрывать заклинания недоступные ранее из-за того, что они противоречат мировоззрению его божества (игнорируя ограничение в способности класса Заклинания хаоса, зла, добра и принципиальности).</p>\n<p class=\"indent\">Эта способность заменяет След.</p>",
+      "name": "Запретные Знания (Экс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Inquisitor/Inquisitor Archetypes/Infiltrator/Forbidden Lore",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Forbidden Lore"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Необходимая Ложь (Св):</b> Проникший добавляет свой уровень класса к испытаниям против способностей, которые обнаруживают ложь или раскрывают истину, такие как <a href=\"/spell/discernLies\" class=\"link\">выявление лжи</a> и <a href=\"/spell/zoneOfTruth\" class=\"link\">место истины</a>.</p>\n<p class=\"indent\">Эта способность заменяет Выявление Лжи.</p>",
+      "name": "Необходимая Ложь (Св)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Inquisitor/Inquisitor Archetypes/Infiltrator/Necessary Lies",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Necessary Lies"
+    }
+  ],
+  "engName": "Infiltrator",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Перенаправление (Пс):</b> На 1-м уровне, каждый день, когда проникший готовит заклинания, может выбрать мировоззрение. Это работает как заклинание <a href=\"/spell/misdirection\" class=\"link\">перенаправление</a> но затрагивает только мировоззрение (это не меняет результатов прорицания о нем, кроме мировоззрения).</p>\n<p class=\"indent\">Эта способность заменяет Непреклонный Взор.</p>\n<p class=\"indent\"><b>Коварное Знание (Экс):</b> На 1-м уровне воля проникшего тяготеет к коварству и обману. Он добавляет свой модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> к проверкам умений <a href=\"/skill/bluff\" class=\"link\">Блеф</a> и <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> в дополнение к модификаторам обычных характеристик.</p>\n<p class=\"indent\">Эта способность заменяет Знание Монстров.</p>\n<p class=\"indent\"><b>Запретные Знания (Экс):</b> В то время как другие инквизиторы учились выслеживать неверующих, проникший изучает, как читать свои заклинания. Проникший может разыгрывать заклинания недоступные ранее из-за того, что они противоречат мировоззрению его божества (игнорируя ограничение в способности класса Заклинания хаоса, зла, добра и принципиальности).</p>\n<p class=\"indent\">Эта способность заменяет След.</p>\n<p class=\"indent\"><b>Необходимая Ложь (Св):</b> Проникший добавляет свой уровень класса к испытаниям против способностей, которые обнаруживают ложь или раскрывают истину, такие как <a href=\"/spell/discernLies\" class=\"link\">выявление лжи</a> и <a href=\"/spell/zoneOfTruth\" class=\"link\">место истины</a>.</p>\n<p class=\"indent\">Эта способность заменяет Выявление Лжи.</p>"
 }

@@ -1,71 +1,88 @@
 {
-    "body": "<p>While all witches are intimately tied to their familiars, a beast-bonded witch's craft focuses specifically on her familiar bond and developing the relationship with her patron through her familiar.</p>", 
-    "name": "Beast-Bonded", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded", 
-    "type": "class_archetype", 
-    "subtype": "witch", 
-    "sections": [
-        {
-            "body": "<p id=\"transfer-feats\">Whenever the beast-bonded witch is capable of learning a new feat, she may choose to instead have her familiar learn the feat as a bonus feat. The familiar must meet the prerequisites for any feats that it learns this way. If her familiar is lost or dies, the witch can reclaim the feat slots and select new feats for herself, or apply the slots toward her new familiar. </p>", 
-            "name": "Transfer Feats", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Transfer Feats", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"enhanced-familiar\">At 4th level, the beast-bonded witch's connection with her familiar strengthens. For the purposes of determining her familiar's powers and abilities, she treats her familiar as if she were one level higher than her actual witch level. This ability replaces the witch's 4th-level hex.</p>", 
-            "name": "Enhanced Familiar", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Enhanced Familiar", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"familiar-form\">At 8th level, a beast-bonded witch may take the shape of her familiar (or a giant version of her familiar or a similar kind of animal) as if using <i>beast shape II</i>. For example, a witch with a rat familiar can turn into a Tiny rat, Small dire rat, or a larger rodent; one with a cat familiar can turn into a Tiny cat or a Large feline such as a tiger or lion; one with a monkey familiar can turn into a Tiny monkey or a Large gorilla, and so on. The witch can remain in animal form for a number of minutes per day equal to her level. This ability replaces the witch's 8th-level hex.</p>", 
-            "name": "Familiar Form", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Familiar Form", 
-            "ability_types": {
-                "ability_type": "Spell-Like"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"twin-soul\">At 10th-level,  if the witch or her familiar is gravely injured or about to die, the soul of the dying one immediately transfers to the other's body. The two souls share the surviving body peaceably, can communicate freely, and both retain their ability to think and reason. The host may allow the guest soul to take over the body temporarily or reclaim it as a move action. They can persist in this state indefinitely, or the guest can return to its own body (if available) by touch, transfer into a suitable vessel (such as a clone), or take over another body as if using <i>magic jar</i> (with no receptacle). This replaces the witch's major hex at 10th-level.</p>", 
-            "name": "Twin Soul", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Twin Soul", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"hexes\">The following witch hexes complement the beast-bonded archetype: beast of ill omen, charm, feral speech, ward.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Hexes", 
-            "type": "section", 
-            "name": "Hexes", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"major-hexes\">The following major hex complements the beast-bonded archetype: beast eye.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Major Hexes", 
-            "type": "section", 
-            "name": "Major Hexes", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"grand-hexes\">The following grand hex complements the beast-bonded archetype: forced reincarnation.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Grand Hexes", 
-            "type": "section", 
-            "name": "Grand Hexes", 
-            "source": "Ultimate Magic"
-        }
-    ]
+  "body": "<p>В то время как все ведьмы тесно связаны с их <a href=\"/bestiary/familiar\" class=\"link\">фамильярами</a>, ремесло ведьмы, связанной со зверем, фокусируется именно на ее фамильярской связи и развитии отношений со своим покровителем через ее <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a>.</p>",
+  "name": "Связанная Со Зверем",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded",
+  "type": "class_archetype",
+  "subtype": "witch",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Передача Черты (Экс):</b> Всякий раз, когда связанная со зверем ведьма способна выучить новую черту, она может вместо этого выбрать, чтобы ее <a href=\"/bestiary/familiar\" class=\"link\">фамильяр</a> изучал черту как дополнительную черту. <a href=\"/bestiary/familiar\" class=\"link\">Фамилияр</a> должен выполнить предварительные условия для любой черты, которые он изучает таким образом. Если ее <a href=\"/bestiary/familiar\" class=\"link\">фамильяр</a> потерян или умирает, ведьма может вернуть слоты черт и выбрать новые черты для себя, или применить слоты к своему новому <a href=\"/bestiary/familiar\" class=\"link\">фамильяру</a>.</p>",
+      "name": "Передача Черты (Экс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Transfer Feats",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Transfer Feats"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Усовершенствованный Фамильяр (Св):</b> На 4-м уровне связь ведьмы, связанной со зверем с ее <a href=\"/bestiary/familiar\" class=\"link\">фамильяром</a> крепнет. В целях определения способностей и способностей ее <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a>, она обращается со своим <a href=\"/bestiary/familiar\" class=\"link\">фамильяр</a>, как если бы она была на один уровень выше ее фактического уровня ведьмы.</p>\n<p class=\"indent\">Эта способность заменяет наговор 4-го уровня ведьмы.</p>",
+      "name": "Усовершенствованный Фамильяр (Св)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Enhanced Familiar",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Enhanced Familiar"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Форма Фамильяра (Пс):</b> На 8-м уровне ведьма, связанная со зверем, может принять форму своего <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a> (или гигантской версии своего <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a> или подобного вида животного), как если бы она использовала <a href=\"/spell/beastShapeII\" class=\"link\">облик зверя II</a>. Например, ведьма с <a href=\"/bestiary/familiar\" class=\"link\">фамильяром</a> <a href=\"/bestiary/beast/rat\" class=\"link\">крысой</a> может превратиться в крошечную крысу, небольшую <a href=\"/bestiary/beast/direRat\" class=\"link\">свирепую крысу</a> или более крупного грызуна; с <a href=\"/bestiary/familiar\" class=\"link\">фамильяром</a> <a href=\"/bestiary/beast/cat\" class=\"link\">котом</a> может превратиться в маленького кота или большую кошку, такую как <a href=\"/bestiary/beast/tiger\" class=\"link\">тигр</a> или <a href=\"/bestiary/beast/lion\" class=\"link\">лев</a>; с <a href=\"/bestiary/familiar\" class=\"link\">фамильяром</a> <a href=\"/bestiary/beast/monkey\" class=\"link\">обезьянкой</a> может превратиться в крошечного капуцина или большую <a href=\"/bestiary/beast/gorilla\" class=\"link\">гориллу</a> и так далее. Ведьма может оставаться в форме животного в течение количества минут в день, равного ее уровню.</p>\n<p class=\"indent\">Эта способность заменяет наговор 8-го уровня ведьмы.</p>",
+      "name": "Форма Фамильяра (Пс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Familiar Form",
+      "ability_types": {
+        "ability_type": "Spell-Like"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Familiar Form"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Двойная Душа (Св):</b> На 10-м уровне, если ведьма или ее <a href=\"/bestiary/familiar\" class=\"link\">фамильяр</a> серьезно ранены или умирают, душа первой смерти немедленно переходит в тело другого. Две души мирно разделяют выжившее тело, могут свободно общаться, и обе сохраняют способность мыслить и рассуждать. Хозяин может позволить гостевой душе временно принять контроль над телом или вернуть его обратно. Они могут сохраняться в этом состоянии до бесконечности, или гость может вернуться к своему собственному телу (если доступно) прикосновением, перенести в подходящий сосуд (например, клон) или захватить другое тело, как если бы он использовал <a href=\"/spell/magicJar\" class=\"link\">колдовской сосуд</a> (без сосуда)).</p>\n<p class=\"indent\">Эта способность заменяет старшие наговоры ведьмы на 10-м уровне.</p>",
+      "name": "Двойная Душа (Св)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Twin Soul",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Twin Soul"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Наговоры:</b> Следующие наговоры уточняют концепцию архетипа Связанная Со Зверем: Зверь дурного предзнаменования, очарование, дикая речь, Защита.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Hexes",
+      "type": "section",
+      "name": "Наговоры",
+      "source": "Ultimate Magic",
+      "engName": "Hexes"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Старшие наговоры:</b> Следующие старшие наговоры уточняют концепцию архетипа Связанная Со Зверем: глаз зверя.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Major Hexes",
+      "type": "section",
+      "name": "Старшие наговоры",
+      "source": "Ultimate Magic",
+      "engName": "Major Hexes"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Великие наговоры:</b> Следующие великие наговоры уточняют концепцию архетипа Связанная Со Зверем: принудительная реинкарнация.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Witch/Witch Archetypes/Beast-Bonded/Grand Hexes",
+      "type": "section",
+      "name": "Великие наговоры",
+      "source": "Ultimate Magic",
+      "engName": "Grand Hexes"
+    }
+  ],
+  "engName": "Beast-Bonded",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Передача Черты (Экс):</b> Всякий раз, когда связанная со зверем ведьма способна выучить новую черту, она может вместо этого выбрать, чтобы ее <a href=\"/bestiary/familiar\" class=\"link\">фамильяр</a> изучал черту как дополнительную черту. <a href=\"/bestiary/familiar\" class=\"link\">Фамилияр</a> должен выполнить предварительные условия для любой черты, которые он изучает таким образом. Если ее <a href=\"/bestiary/familiar\" class=\"link\">фамильяр</a> потерян или умирает, ведьма может вернуть слоты черт и выбрать новые черты для себя, или применить слоты к своему новому <a href=\"/bestiary/familiar\" class=\"link\">фамильяру</a>.</p>\n<p class=\"indent\"><b>Усовершенствованный Фамильяр (Св):</b> На 4-м уровне связь ведьмы, связанной со зверем с ее <a href=\"/bestiary/familiar\" class=\"link\">фамильяром</a> крепнет. В целях определения способностей и способностей ее <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a>, она обращается со своим <a href=\"/bestiary/familiar\" class=\"link\">фамильяр</a>, как если бы она была на один уровень выше ее фактического уровня ведьмы.</p>\n<p class=\"indent\">Эта способность заменяет наговор 4-го уровня ведьмы.</p>\n<p class=\"indent\"><b>Форма Фамильяра (Пс):</b> На 8-м уровне ведьма, связанная со зверем, может принять форму своего <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a> (или гигантской версии своего <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a> или подобного вида животного), как если бы она использовала <a href=\"/spell/beastShapeII\" class=\"link\">облик зверя II</a>. Например, ведьма с <a href=\"/bestiary/familiar\" class=\"link\">фамильяром</a> <a href=\"/bestiary/beast/rat\" class=\"link\">крысой</a> может превратиться в крошечную крысу, небольшую <a href=\"/bestiary/beast/direRat\" class=\"link\">свирепую крысу</a> или более крупного грызуна; с <a href=\"/bestiary/familiar\" class=\"link\">фамильяром</a> <a href=\"/bestiary/beast/cat\" class=\"link\">котом</a> может превратиться в маленького кота или большую кошку, такую как <a href=\"/bestiary/beast/tiger\" class=\"link\">тигр</a> или <a href=\"/bestiary/beast/lion\" class=\"link\">лев</a>; с <a href=\"/bestiary/familiar\" class=\"link\">фамильяром</a> <a href=\"/bestiary/beast/monkey\" class=\"link\">обезьянкой</a> может превратиться в крошечного капуцина или большую <a href=\"/bestiary/beast/gorilla\" class=\"link\">гориллу</a> и так далее. Ведьма может оставаться в форме животного в течение количества минут в день, равного ее уровню.</p>\n<p class=\"indent\">Эта способность заменяет наговор 8-го уровня ведьмы.</p>\n<p class=\"indent\"><b>Двойная Душа (Св):</b> На 10-м уровне, если ведьма или ее <a href=\"/bestiary/familiar\" class=\"link\">фамильяр</a> серьезно ранены или умирают, душа первой смерти немедленно переходит в тело другого. Две души мирно разделяют выжившее тело, могут свободно общаться, и обе сохраняют способность мыслить и рассуждать. Хозяин может позволить гостевой душе временно принять контроль над телом или вернуть его обратно. Они могут сохраняться в этом состоянии до бесконечности, или гость может вернуться к своему собственному телу (если доступно) прикосновением, перенести в подходящий сосуд (например, клон) или захватить другое тело, как если бы он использовал <a href=\"/spell/magicJar\" class=\"link\">колдовской сосуд</a> (без сосуда)).</p>\n<p class=\"indent\">Эта способность заменяет старшие наговоры ведьмы на 10-м уровне.</p>\n<p class=\"indent\"><b>Наговоры:</b> Следующие наговоры уточняют концепцию архетипа Связанная Со Зверем: Зверь дурного предзнаменования, очарование, дикая речь, Защита.</p>\n<p class=\"indent\"><b>Старшие наговоры:</b> Следующие старшие наговоры уточняют концепцию архетипа Связанная Со Зверем: глаз зверя.</p>\n<p class=\"indent\"><b>Великие наговоры:</b> Следующие великие наговоры уточняют концепцию архетипа Связанная Со Зверем: принудительная реинкарнация.</p>"
 }

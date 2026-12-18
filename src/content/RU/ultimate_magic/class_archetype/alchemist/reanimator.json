@@ -1,44 +1,59 @@
 {
-    "body": "<p>A reanimator is an alchemist who has discovered how to infuse a corpse with a semblance of life. Many work in tandem with necromancers to explore the fine border between the worlds of the living and the dead. A reanimator has the following class features.</p>", 
-    "name": "Reanimator", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Reanimator", 
-    "type": "class_archetype", 
-    "subtype": "alchemist", 
-    "sections": [
-        {
-            "body": "<p id=\"bomb\">A reanimator's bombs deal damage one die step lower than normal (regular bombs deal d4s, concussive bombs deal 1d3s, and so on). This ability otherwise functions as and replaces the standard alchemist bomb class feature.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Reanimator/Bomb", 
-            "type": "section", 
-            "name": "Bomb", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"simple-reanimation\">At 7th level, a reanimator adds <i>lesser animate dead*</i> to his formula book as a 3rd-level extract. When he uses that extract, rather than drinking it, he injects it into the corpse he intends to animate, which rises as an undead creature under his control 1 hour later. The extract can only create zombies (including variant zombies). This ability replaces the increase to bomb damage at this level.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Reanimator/Simple Reanimation", 
-            "type": "section", 
-            "name": "Simple Reanimation", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"create-undead\">At 13th level, a reanimator adds <i>create undead</i> to his formula book as a 4th-level extract. When he uses that extract, rather than drinking it, he injects it into the corpse he intends to animate, which rises as an uncontrolled undead 1 hour later. The extract can only create corporeal undead. This ability replaces the increase to bomb damage at this level.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Reanimator/Create Undead", 
-            "type": "section", 
-            "name": "Create Undead", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"create-greater-undead\">At 15th level, a reanimator adds <i>create greater undead</i> to his formula book as a 5th-level extract. This otherwise acts similarly to a <i>create undead</i> extract. This ability replaces the increase to bomb damage at this level.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Reanimator/Create Greater Undead", 
-            "type": "section", 
-            "name": "Create Greater Undead", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"discoveries\">The following discoveries complement the reanimator archetype: alchemical zombie*, elixir of life, eternal potion, mummification*, and preserve organs*.</p>", 
-            "source": "Ultimate Magic", 
-            "type": "section", 
-            "name": "Discoveries"
-        }
-    ]
+  "body": "<p>Реаниматор - это алхимик, который обнаружил, как вселить в труп подобие жизни. Многие работают в тандеме с некромантами, чтобы исследовать тонкую границу между мирами живых и мертвых.</p>",
+  "name": "Реаниматор",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Reanimator",
+  "type": "class_archetype",
+  "subtype": "alchemist",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Бомба:</b> бомбы реаниматора наносят урон на один шаг ниже, чем обычно (обычные бомбы наносят урон <a href=\"/dice?notation=d4&roll\" class=\"link\">d4</a>, сотрясающая бомба наносит <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> и т. д.). В остальном она функционирует как стандартная способность Бомба.</p>\n<p class=\"indent\">Эта способность заменяет Бомба.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Reanimator/Bomb",
+      "type": "section",
+      "name": "Бомба",
+      "source": "Ultimate Magic",
+      "engName": "Bomb"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Простая Реанимация:</b> на 7-м уровне реаниматор добавляет <a href=\"/spell/animateDead\" class=\"link\">оживить мертвецов, низшее</a> в свою книгу формул как экстракт 3-го уровня. Когда он использует этот экстракт, вместо того, чтобы пить его, он вводит его в труп, который он намеревается оживить, который поднимается как нежить под его контролем через 1 час. Из экстракта можно создавать только <a href=\"/bestiary/beast/zombie\" class=\"link\">зомби</a> (в том числе вариант зомби).</p>\n<p class=\"indent\">Эта способность заменяет увеличение урона от бомб на этом уровне.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Reanimator/Simple Reanimation",
+      "type": "section",
+      "name": "Простая Реанимация",
+      "source": "Ultimate Magic",
+      "engName": "Simple Reanimation"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Создание Нежити:</b> На 13-м уровне реаниматор добавляет <a href=\"/spell/createUndead\" class=\"link\">создание нежити</a> в свою книгу формул как экстракт 4-го уровня. Когда он использует этот экстракт, вместо того, чтобы пить его, он вводит его в труп, который он намеревается оживить, который поднимается как неконтролируемая нежить через 1 час. Из экстракта можно создать только телесную нежить.</p>\n<p class=\"indent\">Эта способность заменяет увеличение урона от бомб на этом уровне.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Reanimator/Create Undead",
+      "type": "section",
+      "name": "Создание Нежити",
+      "source": "Ultimate Magic",
+      "engName": "Create Undead"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Создание Высшей Нежити:</b> На 15-м уровне реаниматор добавляет <a href=\"/spell/createGreaterUndead\" class=\"link\">создание высшей нежити</a> в свою книгу формул как экстракт 5-го уровня. В остальном это действует аналогично экстракту создания нежити.</p>\n<p class=\"indent\">Эта способность заменяет увеличение урона от бомб на этом уровне.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Reanimator/Create Greater Undead",
+      "type": "section",
+      "name": "Создание Высшей Нежити",
+      "source": "Ultimate Magic",
+      "engName": "Create Greater Undead"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Открытия:</b> Следующие открытия уточняют концепцию архетипа Реаниматор: алхимический зомби, эликсир жизни, вечное зелье, мумификация и сохраненные органы.</p>",
+      "source": "Ultimate Magic",
+      "type": "section",
+      "name": "Открытия",
+      "engName": "Discoveries"
+    }
+  ],
+  "engName": "Reanimator",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Бомба:</b> бомбы реаниматора наносят урон на один шаг ниже, чем обычно (обычные бомбы наносят урон <a href=\"/dice?notation=d4&roll\" class=\"link\">d4</a>, сотрясающая бомба наносит <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> и т. д.). В остальном она функционирует как стандартная способность Бомба.</p>\n<p class=\"indent\">Эта способность заменяет Бомба.</p>\n<p class=\"indent\"><b>Простая Реанимация:</b> на 7-м уровне реаниматор добавляет <a href=\"/spell/animateDead\" class=\"link\">оживить мертвецов, низшее</a> в свою книгу формул как экстракт 3-го уровня. Когда он использует этот экстракт, вместо того, чтобы пить его, он вводит его в труп, который он намеревается оживить, который поднимается как нежить под его контролем через 1 час. Из экстракта можно создавать только <a href=\"/bestiary/beast/zombie\" class=\"link\">зомби</a> (в том числе вариант зомби).</p>\n<p class=\"indent\">Эта способность заменяет увеличение урона от бомб на этом уровне.</p>\n<p class=\"indent\"><b>Создание Нежити:</b> На 13-м уровне реаниматор добавляет <a href=\"/spell/createUndead\" class=\"link\">создание нежити</a> в свою книгу формул как экстракт 4-го уровня. Когда он использует этот экстракт, вместо того, чтобы пить его, он вводит его в труп, который он намеревается оживить, который поднимается как неконтролируемая нежить через 1 час. Из экстракта можно создать только телесную нежить.</p>\n<p class=\"indent\">Эта способность заменяет увеличение урона от бомб на этом уровне.</p>\n<p class=\"indent\"><b>Создание Высшей Нежити:</b> На 15-м уровне реаниматор добавляет <a href=\"/spell/createGreaterUndead\" class=\"link\">создание высшей нежити</a> в свою книгу формул как экстракт 5-го уровня. В остальном это действует аналогично экстракту создания нежити.</p>\n<p class=\"indent\">Эта способность заменяет увеличение урона от бомб на этом уровне.</p>\n<p class=\"indent\"><b>Открытия:</b> Следующие открытия уточняют концепцию архетипа Реаниматор: алхимический зомби, эликсир жизни, вечное зелье, мумификация и сохраненные органы.</p>"
 }

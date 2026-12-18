@@ -1,76 +1,93 @@
 {
-    "body": "<p>The maneuver master specializes in more complicated moves than simple damage-dealing strikes. </p>", 
-    "name": "Maneuver Master", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master", 
-    "type": "class_archetype", 
-    "subtype": "monk", 
-    "sections": [
-        {
-            "body": "<p id=\"bonus-feat\">In addition to normal monk bonus feats, a maneuver master may select any Improved combat maneuver feat (such as Improved Overrun) as a bonus feat. At 6th level and above, he may select any Greater combat maneuver feat (such as Greater Grapple) as a bonus feat. At 10th level and above, he may select any maneuver Strike feat (such as Tripping Strike) as a bonus feat. </p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Bonus Feat"
-        }, 
-        {
-            "body": "<p id=\"flurry-of-maneuvers\">At 1st level, as part of a full-attack action, a maneuver master can make one additional combat maneuver, regardless of whether the maneuver normally replaces a melee attack or requires a standard action. The maneuver master uses his monk level in place of his base attack bonus to determine his CMB for the bonus maneuvers, though all combat maneuver checks suffer a &ndash;2 penalty when using a flurry. At 8th level, a maneuver master may attempt a second additional combat maneuver, with an additional &ndash;3 penalty on combat maneuver checks. At 15th level, a maneuver master may attempt a third additional combat maneuver, with an additional &ndash;7 penalty on combat maneuver checks. This ability replaces flurry of blows. </p>", 
-            "name": "Flurry of Maneuvers", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master/Flurry of Maneuvers", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"maneuver-defense\">At 3rd level, if a maneuver master has an Improved combat maneuver feat, any creature attempting that maneuver against the maneuver master provokes an attack of opportunity, even if it would not normally do so. This ability replaces still mind<span class=\"char-style-override-12\">.</span></p>", 
-            "name": "Maneuver Defense", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master/Maneuver Defense", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"reliable-maneuver\">At 4th level, as a swift action, a maneuver master may spend 1 point from his <i>ki</i> pool before attempting a combat maneuver. He can roll his combat maneuver check for that maneuver twice and use the better result. This ability replaces slow fall. </p>", 
-            "name": "Reliable Maneuver", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master/Reliable Maneuver", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"meditative-maneuver\">At 5th level, as a swift action, a maneuver master can add his Wisdom modifier on any combat maneuver check he makes before the beginning of his next turn. He must choose which combat maneuver check to grant the bonus to before making the combat maneuver check. This ability replaces purity of body. </p>", 
-            "name": "Meditative Maneuver", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master/Meditative Maneuver", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"sweeping-maneuver\">At 11th level, a maneuver master can make two combat maneuvers as a standard action, as long as neither maneuver requires the maneuver master to move. He may perform two identical maneuvers against two adjacent enemies, or he may perform two different combat maneuvers against the same target. This ability replaces diamond body.</p>", 
-            "name": "Sweeping Maneuver", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master/Sweeping Maneuver", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"whirlwind-maneuver\">At 15th level, once per day as a full-round action, a maneuver master can attempt a single combat maneuver against every opponent he threatens, as long as the combat maneuver does not require movement.<span class=\"char-style-override-12\"> </span>He makes a single combat maneuver check, and it applies to all targets. This ability replaces quivering palm.</p>", 
-            "name": "Whirlwind Maneuver", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master/Whirlwind Maneuver", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Мастер маневров специализируется на более сложных приемах, чем простые наносящие урон удары.</p>",
+  "name": "Мастер Маневров",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master",
+  "type": "class_archetype",
+  "subtype": "monk",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Дополнительные Черты:</b> Помимо обычных дополнительных черт, мастер маневров может выбрать любую черту боевых маневров со знаком + (например, <a href=\"/feat/improvedOverrun\" class=\"link\">Вторжение+</a>) в качестве дополнительной черты. На 6 уровне и выше он может выбрать любую черту боевых маневров со знаком ++ (например, <a href=\"/feat/greaterGrapple\" class=\"link\">Захват++</a>) в качестве дополнительной черты. На 10 уровне и выше он может выбрать любую черту маневра имеющую в наименовании Удар (например, <a href=\"/feat/trippingStrike\" class=\"link\">Сбивающий Удар</a>) в качестве дополнительной черты.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Дополнительные Черты",
+      "engName": "Bonus Feat"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Град Маневров (Экс):</b> На 1 уровне, как часть действия полной атаки, мастер маневров может сделать один дополнительный боевой маневр, независимо от того, заменяет ли маневр обычную рукопашную атаку или требует специального действия. Мастер маневров использует свой уровень монаха вместо своего БМА, чтобы определить свой МБМ для бонусных маневров, хотя все проверки боевого маневра переносят штраф -2 при использовании Града. На 8-м уровне мастер маневров может попытаться выполнить второй дополнительный боевой маневр с дополнительным штрафом -3 на проверки боевого маневра. На 15-м уровне мастер маневров может попытаться выполнить третий дополнительный боевой маневр с дополнительным штрафом -7 на проверки боевых маневров.</p>\n<p class=\"indent\">Мастер маневров теряет эту способность при ношении брони, использовании щита, ношении Среднего или тяжелого груза.</p>\n<p class=\"indent\">Эта способность заменяет Град Ударов.</p>",
+      "name": "Град Маневров (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master/Flurry of Maneuvers",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Flurry of Maneuvers"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Маневренная Защита (Экс):</b> На 3-м уровне, если у мастера маневров есть любая черта боевых маневров со знаком +, любое существо, пытающееся выполнить этот маневр против мастера маневров, провоцирует внеочередную атаку, даже если обычно это не происходит.</p>\n<p class=\"indent\">Эта способность заменяет Непоколебимый Разум.</p>",
+      "name": "Маневренная Защита (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master/Maneuver Defense",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Maneuver Defense"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Надежный Маневр (Экс):</b> На 4-м уровне в качестве быстрого действия мастер маневров может потратить 1 очко из своего запаса ци, прежде чем пытаться применить боевой маневр. Он может дважды пройти проверку боевого маневра на этот маневр и использовать лучший результат.</p>\n<p class=\"indent\">Эта способность заменяет Замедление Падения.</p>",
+      "name": "Надежный Маневр (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master/Reliable Maneuver",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Reliable Maneuver"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Медитативный Маневр (Экс):</b> На 5-м уровне в качестве быстрого действия мастер маневров может добавить свой модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> к любой проверке боевого маневра, которую он делает перед началом своего следующего хода. Он должен выбрать, на какую проверку боевого маневра предоставить бонус, прежде чем делать проверку боевого маневра.</p>\n<p class=\"indent\">Эта способность заменяет Чистота Тела.</p>",
+      "name": "Медитативный Маневр (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master/Meditative Maneuver",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Meditative Maneuver"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Широкий Маневр (Экс):</b> На 11 уровне мастер маневров может сделать два боевых маневра как основное действие, если ни один из маневров не требует от мастера маневров движения. Он может использовать два одинаковых маневра против двух соседних врагов, или он может использовать два разных боевых маневра против одной и той же цели.</p>\n<p class=\"indent\">Эта способность заменяет Алмазное Тело.</p>",
+      "name": "Широкий Маневр (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master/Sweeping Maneuver",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Sweeping Maneuver"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Вихрь Маневров (Экс):</b> На 15-м уровне один раз в день в качестве действия полного хода мастер маневров может попытаться применить один боевой маневр против каждого противника, которому он угрожает, если боевой маневр не требует движения. Он делает единственную проверку боевого маневра, и она распространяется на все цели.</p>\n<p class=\"indent\">Эта способность заменяет Дрожащая Ладонь.</p>",
+      "name": "Вихрь Маневров (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Monk/Monk Archetypes/Maneuver Master/Whirlwind Maneuver",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Whirlwind Maneuver"
+    }
+  ],
+  "engName": "Maneuver Master",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Дополнительные Черты:</b> Помимо обычных дополнительных черт, мастер маневров может выбрать любую черту боевых маневров со знаком + (например, <a href=\"/feat/improvedOverrun\" class=\"link\">Вторжение+</a>) в качестве дополнительной черты. На 6 уровне и выше он может выбрать любую черту боевых маневров со знаком ++ (например, <a href=\"/feat/greaterGrapple\" class=\"link\">Захват++</a>) в качестве дополнительной черты. На 10 уровне и выше он может выбрать любую черту маневра имеющую в наименовании Удар (например, <a href=\"/feat/trippingStrike\" class=\"link\">Сбивающий Удар</a>) в качестве дополнительной черты.</p>\n<p class=\"indent\"><b>Град Маневров (Экс):</b> На 1 уровне, как часть действия полной атаки, мастер маневров может сделать один дополнительный боевой маневр, независимо от того, заменяет ли маневр обычную рукопашную атаку или требует специального действия. Мастер маневров использует свой уровень монаха вместо своего БМА, чтобы определить свой МБМ для бонусных маневров, хотя все проверки боевого маневра переносят штраф -2 при использовании Града. На 8-м уровне мастер маневров может попытаться выполнить второй дополнительный боевой маневр с дополнительным штрафом -3 на проверки боевого маневра. На 15-м уровне мастер маневров может попытаться выполнить третий дополнительный боевой маневр с дополнительным штрафом -7 на проверки боевых маневров.</p>\n<p class=\"indent\">Мастер маневров теряет эту способность при ношении брони, использовании щита, ношении Среднего или тяжелого груза.</p>\n<p class=\"indent\">Эта способность заменяет Град Ударов.</p>\n<p class=\"indent\"><b>Маневренная Защита (Экс):</b> На 3-м уровне, если у мастера маневров есть любая черта боевых маневров со знаком +, любое существо, пытающееся выполнить этот маневр против мастера маневров, провоцирует внеочередную атаку, даже если обычно это не происходит.</p>\n<p class=\"indent\">Эта способность заменяет Непоколебимый Разум.</p>\n<p class=\"indent\"><b>Надежный Маневр (Экс):</b> На 4-м уровне в качестве быстрого действия мастер маневров может потратить 1 очко из своего запаса ци, прежде чем пытаться применить боевой маневр. Он может дважды пройти проверку боевого маневра на этот маневр и использовать лучший результат.</p>\n<p class=\"indent\">Эта способность заменяет Замедление Падения.</p>\n<p class=\"indent\"><b>Медитативный Маневр (Экс):</b> На 5-м уровне в качестве быстрого действия мастер маневров может добавить свой модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> к любой проверке боевого маневра, которую он делает перед началом своего следующего хода. Он должен выбрать, на какую проверку боевого маневра предоставить бонус, прежде чем делать проверку боевого маневра.</p>\n<p class=\"indent\">Эта способность заменяет Чистота Тела.</p>\n<p class=\"indent\"><b>Широкий Маневр (Экс):</b> На 11 уровне мастер маневров может сделать два боевых маневра как основное действие, если ни один из маневров не требует от мастера маневров движения. Он может использовать два одинаковых маневра против двух соседних врагов, или он может использовать два разных боевых маневра против одной и той же цели.</p>\n<p class=\"indent\">Эта способность заменяет Алмазное Тело.</p>\n<p class=\"indent\"><b>Вихрь Маневров (Экс):</b> На 15-м уровне один раз в день в качестве действия полного хода мастер маневров может попытаться применить один боевой маневр против каждого противника, которому он угрожает, если боевой маневр не требует движения. Он делает единственную проверку боевого маневра, и она распространяется на все цели.</p>\n<p class=\"indent\">Эта способность заменяет Дрожащая Ладонь.</p>"
 }

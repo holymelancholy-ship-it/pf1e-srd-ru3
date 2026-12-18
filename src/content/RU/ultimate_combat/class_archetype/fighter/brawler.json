@@ -1,67 +1,83 @@
 {
-    "body": "<p>All melee is up close and personal, but some warriors bring it as close as they can get. Brawlers can be found anywhere, among all races and societies. A brawler could be hired muscle in a tavern, a local crime syndicate enforcer, or a hotheaded recruit among the ranks of a baron's guard. Often brawlers' in-your-face attitudes are as powerful as their tactics. </p>", 
-    "name": "Brawler", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler", 
-    "type": "class_archetype", 
-    "subtype": "fighter", 
-    "sections": [
-        {
-            "body": "<p id=\"close-control\">At 2nd level, a brawler becomes skilled at forcefully moving his opponent around the battlefield. The brawler gains a +1 bonus on bull rush, drag, and reposition combat maneuver checks. The brawler also gains a +1 bonus to CMD when attacked with the bull rush, drag, and reposition maneuvers. These bonuses increase by +1 for every four levels after 2nd (to a maximum of +5 at 18th level). This ability replaces armor training 1. </p>", 
-            "name": "Close Control", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler/Close Control", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"close-combatant\">At 3rd level, a brawler gains a +1 bonus on attack rolls and a +3 bonus on damage rolls with weapons in the close weapon group. Both of these bonuses increase by +1 for every four levels beyond 3rd (to a maximum of +5 on attack rolls and +7 on damage rolls at 19th level). This ability replaces weapon training 1 and 2.</p>", 
-            "name": "Close Combatant", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler/Close Combatant", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"menacing-stance\">At 7th level, a brawler constantly harries and distracts his enemies. While adjacent to the brawler, enemies take a &ndash;1 penalty on attack rolls and a &ndash;4 penalty on concentration checks. These penalties increase by 1 for every four levels after 7th level (to a maximum of &ndash;4 on attack rolls and &ndash;7 on concentration checks at 19th level). Creatures do not take these penalties if the brawler is dazed, helpless, staggered, stunned, or unconscious. This ability replaces armor training 2, 3, and 4 and armor mastery. </p>", 
-            "name": "Menacing Stance", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler/Menacing Stance", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"no-escape\">At 9th level, taking a 5-foot step out of the area of a brawler's menacing stance or moving out of the area of a brawler's menacing stance with a withdraw action provokes an attack of opportunity from the brawler. This ability replaces weapon training 3 and 4. </p>", 
-            "name": "No Escape", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler/No Escape", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"stand-still\">At 13th level, a brawler gains Stand Still as a bonus feat, even if he does not have the Combat Reflexes feat. If the brawler already has the Stand Still feat, he can take any other combat feat instead. Furthermore, he gains a bonus equal to 1/2 his fighter level on combat maneuver checks when using the Stand Still feat.</p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler/Stand Still", 
-            "type": "section", 
-            "name": "Stand Still", 
-            "source": "Ultimate Combat"
-        }, 
-        {
-            "body": "<p id=\"weapon-mastery\">A brawler must select a close weapon for this ability.</p>", 
-            "name": "Weapon Mastery", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler/Weapon Mastery", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Все рукопашные бои - близкие и личные, но некоторые бойцы приближают ее как можно ближе. Скандалистов можно найти где угодно, среди всех народов и обществ. Драку провоцирует ссора качков наемников в таверне, или спор местного преступника Страхолюдины, вызвать ее может и горячий новобранец в рядах охранников барона. Часто неприязненная позиция скандалистов столь же сильна, как и их тактика.</p>",
+  "name": "Скандалист",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler",
+  "type": "class_archetype",
+  "subtype": "fighter",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Близкий Контроль (Экс):</b> На 2-м уровне Скандалист приобретает навыки принудительного перемещения противника по полю битвы. Скандалист получает бонус +1 к проверкам боевых маневров тарана, перетаскивания и перемещения. Скандалист также получает бонус +1 к ЗБМ при атаке тараном, перетаскиванием и перемещением. Эти бонусы увеличиваются на +1 для каждых четырех уровней после 2-го (максимум +5 на 18-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 1.</p>",
+      "name": "Близкий Контроль (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler/Close Control",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Close Control"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Ближний Бой (Экс):</b> На 3-м уровне Скандалист получает +1 бонус на броски атаки и +3 бонус на броски урона с оружием из группы оружия ближнего боя. Оба этих бонуса увеличиваются на +1 за каждые четыре уровня после 3-го (максимум +5 при бросках атаки и +7 при бросках урона на 19-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 1 и 2.</p>",
+      "name": "Ближний Бой (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler/Close Combatant",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Close Combatant"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Угрожающая Стойка (Экс):</b> На 7-м уровне Скандалист постоянно преследует и отвлекает своих врагов. Находясь рядом с Скандалистом, враги получают штраф -1 к броскам атаки и штраф -4 к проверкам концентрации. Эти штрафы увеличиваются на 1 для каждых четырех уровней после 7-го уровня (максимум -4 при бросках атаки и -7 при проверках концентрации на 19-м уровне). Существа не получают эти штрафы, если Скандалист в ступоре, беспомощен, ошеломлен, шокирован или без сознания.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 2, 3 и 4 и Истинный Мастер Брони.</p>",
+      "name": "Угрожающая Стойка (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler/Menacing Stance",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Menacing Stance"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Побег Невозможен (Экс):</b> На 9-м уровне, широкий шаг из области угрозы Скандалиста или выход из области угрозы Скандалиста действием отступления, провоцирует внеочередную атаку со стороны Скандалиста.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 3 и 4.</p>",
+      "name": "Побег Невозможен (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler/No Escape",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "No Escape"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Задержание:</b> На 13-м уровне Скандалист получает <a href=\"/feat/standStill\" class=\"link\">Задержание</a> как дополнительную черту, даже если у него нет черты <a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>. Если у Скандалиста уже есть черта <a href=\"/feat/standStill\" class=\"link\">Задержание</a>, он может взять на себя любую другую боевую черту. Кроме того, он получает бонус, равный 1/2 его уровня воина на проверках боевого маневра при использовании черты <a href=\"/feat/standStill\" class=\"link\">Задержание</a>.</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler/Stand Still",
+      "type": "section",
+      "name": "Задержание",
+      "source": "Ultimate Combat",
+      "engName": "Stand Still"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Истинный Мастер Оружия (Экс):</b> Для этой способности Скандалист должен выбрать оружие ближнего боя.</p>",
+      "name": "Истинный Мастер Оружия (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Brawler/Weapon Mastery",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Weapon Mastery"
+    }
+  ],
+  "engName": "Brawler",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Близкий Контроль (Экс):</b> На 2-м уровне Скандалист приобретает навыки принудительного перемещения противника по полю битвы. Скандалист получает бонус +1 к проверкам боевых маневров тарана, перетаскивания и перемещения. Скандалист также получает бонус +1 к ЗБМ при атаке тараном, перетаскиванием и перемещением. Эти бонусы увеличиваются на +1 для каждых четырех уровней после 2-го (максимум +5 на 18-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 1.</p>\n<p class=\"indent\"><b>Ближний Бой (Экс):</b> На 3-м уровне Скандалист получает +1 бонус на броски атаки и +3 бонус на броски урона с оружием из группы оружия ближнего боя. Оба этих бонуса увеличиваются на +1 за каждые четыре уровня после 3-го (максимум +5 при бросках атаки и +7 при бросках урона на 19-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 1 и 2.</p>\n<p class=\"indent\"><b>Угрожающая Стойка (Экс):</b> На 7-м уровне Скандалист постоянно преследует и отвлекает своих врагов. Находясь рядом с Скандалистом, враги получают штраф -1 к броскам атаки и штраф -4 к проверкам концентрации. Эти штрафы увеличиваются на 1 для каждых четырех уровней после 7-го уровня (максимум -4 при бросках атаки и -7 при проверках концентрации на 19-м уровне). Существа не получают эти штрафы, если Скандалист в ступоре, беспомощен, ошеломлен, шокирован или без сознания.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 2, 3 и 4 и Истинный Мастер Брони.</p>\n<p class=\"indent\"><b>Побег Невозможен (Экс):</b> На 9-м уровне, широкий шаг из области угрозы Скандалиста или выход из области угрозы Скандалиста действием отступления, провоцирует внеочередную атаку со стороны Скандалиста.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 3 и 4.</p>\n<p class=\"indent\"><b>Задержание:</b> На 13-м уровне Скандалист получает <a href=\"/feat/standStill\" class=\"link\">Задержание</a> как дополнительную черту, даже если у него нет черты <a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>. Если у Скандалиста уже есть черта <a href=\"/feat/standStill\" class=\"link\">Задержание</a>, он может взять на себя любую другую боевую черту. Кроме того, он получает бонус, равный 1/2 его уровня воина на проверках боевого маневра при использовании черты <a href=\"/feat/standStill\" class=\"link\">Задержание</a>.</p>\n<p class=\"indent\"><b>Истинный Мастер Оружия (Экс):</b> Для этой способности Скандалист должен выбрать оружие ближнего боя.</p>"
 }

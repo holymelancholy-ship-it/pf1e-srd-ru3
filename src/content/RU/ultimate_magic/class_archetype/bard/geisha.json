@@ -1,41 +1,55 @@
 {
-    "body": "<p>In some cultures, the professional entertainer is a prestigious role. Specially trained entertainers called geisha are praised for their appearance and skill at conversation, music, dancing, singing, poetry, and calligraphy. A geisha provides social intimacy and status but not physical intimacy.</p>", 
-    "name": "Geisha", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Geisha", 
-    "type": "class_archetype", 
-    "subtype": "bard", 
-    "sections": [
-        {
-            "body": "<p id=\"weapon-and-armor-proficiency\">Geisha are proficient in all simple weapons and one monk weapon. Geisha are not proficient in any armor or shield; unlike bards, geisha are subject to arcane spell failure even when casting in light armor or when using a shield. This replaces the normal bard armor and weapon proficiencies.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Geisha/Weapon and Armor Proficiency", 
-            "type": "section", 
-            "name": "Weapon and Armor Proficiency", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"tea-ceremony\">By spending 10 minutes preparing an elaborate tea ceremony, a geisha may affect her allies with inspire courage, inspire competence, inspire greatness, or inspire heroics. The ceremony's effects last 10 minutes. The geisha must spend 4 rounds of bardic performance for each creature to be affected.</p>", 
-            "name": "Tea Ceremony", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Geisha/Tea Ceremony", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"geisha-knowledge\">A geisha adds half her class level (minimum 1) on Craft (calligraphy) checks, Diplomacy checks, Knowledge (nobility) checks, and one type of Perform check (act, dance, oratory, percussion, string instruments, or sing); she may make checks with these skills untrained. This replaces bardic knowledge.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Geisha/Geisha Knowledge", 
-            "type": "section", 
-            "name": "Geisha Knowledge", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"scribe-scroll\">A geisha gains Scribe Scroll as a bonus feat.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Geisha/Scribe Scroll", 
-            "type": "section", 
-            "name": "Scribe Scroll", 
-            "source": "Ultimate Magic"
-        }
-    ]
+  "body": "<p>В некоторых культурах профессиональные создатели атмосферы играют престижную роль. Специально обученные артисты, называемые гейшами, которых хвалят за их внешность и умение разговаривать, заниматься музыкой, танцами, пением, поэзией и каллиграфией. Гейша обеспечивает социальную близость и состояние, но не физическую близость.</p>",
+  "name": "Гейша",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Geisha",
+  "type": "class_archetype",
+  "subtype": "bard",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Гейши владеют всем простым оружием и одним оружием монаха. Гейши не владеют никакими доспехами или щитами; в отличие от бардов, гейши подвержены провалу магических заклинаний даже при использовании легких доспехов или при использовании щита.</p>\n<p class=\"indent\">Эта способность заменяет Ношение брони и обращение с оружием.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Geisha/Weapon and Armor Proficiency",
+      "type": "section",
+      "name": "Ношение брони и обращение с оружием",
+      "source": "Ultimate Magic",
+      "engName": "Weapon and Armor Proficiency"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Чайная церемония (Св):</b> Потратив 10 минут на подготовку сложной чайной церемонии, гейша может повлиять на своих союзников с помощью песни отваги, песни мастерства, боевого вдохновения или героического воодушевления. Эффекты церемонии длятся 10 минут. Гейша должна потратить 4 раунда выступление барда на каждое существо, которое будет затронуто.</p>",
+      "name": "Чайная церемония (Св)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Geisha/Tea Ceremony",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Tea Ceremony"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Знание Гейши:</b> Гейша добавляет половину своего уровня класса (минимум 1) на проверки <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (каллиграф), проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>, проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (высший свет) и один тип проверки <a href=\"/skill/perform\" class=\"link\">Исполнения</a> (лицедейство, танец, красноречие, ударные, струнные инструменты или пение); она может делать проверки с этими навыками необученной.</p>\n<p class=\"indent\">Эта способность заменяет Эрудиция Барда.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Geisha/Geisha Knowledge",
+      "type": "section",
+      "name": "Знание Гейши",
+      "source": "Ultimate Magic",
+      "engName": "Geisha Knowledge"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Написание Свитков:</b> Гейша получает <a href=\"/feat/scribeScroll\" class=\"link\">Написание Свитков</a> как дополнительную черту.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Bard/Bard Archetypes/Geisha/Scribe Scroll",
+      "type": "section",
+      "name": "Написание Свитков",
+      "source": "Ultimate Magic",
+      "engName": "Scribe Scroll"
+    }
+  ],
+  "engName": "Geisha",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Гейши владеют всем простым оружием и одним оружием монаха. Гейши не владеют никакими доспехами или щитами; в отличие от бардов, гейши подвержены провалу магических заклинаний даже при использовании легких доспехов или при использовании щита.</p>\n<p class=\"indent\">Эта способность заменяет Ношение брони и обращение с оружием.</p>\n<p class=\"indent\"><b>Чайная церемония (Св):</b> Потратив 10 минут на подготовку сложной чайной церемонии, гейша может повлиять на своих союзников с помощью песни отваги, песни мастерства, боевого вдохновения или героического воодушевления. Эффекты церемонии длятся 10 минут. Гейша должна потратить 4 раунда выступление барда на каждое существо, которое будет затронуто.</p>\n<p class=\"indent\"><b>Знание Гейши:</b> Гейша добавляет половину своего уровня класса (минимум 1) на проверки <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (каллиграф), проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>, проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (высший свет) и один тип проверки <a href=\"/skill/perform\" class=\"link\">Исполнения</a> (лицедейство, танец, красноречие, ударные, струнные инструменты или пение); она может делать проверки с этими навыками необученной.</p>\n<p class=\"indent\">Эта способность заменяет Эрудиция Барда.</p>\n<p class=\"indent\"><b>Написание Свитков:</b> Гейша получает <a href=\"/feat/scribeScroll\" class=\"link\">Написание Свитков</a> как дополнительную черту.</p>"
 }

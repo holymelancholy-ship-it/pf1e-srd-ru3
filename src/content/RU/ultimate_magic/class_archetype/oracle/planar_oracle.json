@@ -1,46 +1,60 @@
 {
-    "body": "<p>A planar oracle has an affinity with one of the Outer Planes. She is at home on the multiple planes of the Great Beyond, and can eventually become an outsider herself.</p>", 
-    "name": "Planar Oracle", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Oracle/Oracle Archetypes/Planar Oracle", 
-    "type": "class_archetype", 
-    "subtype": "oracle", 
-    "sections": [
+  "body": "<p>Планарный оракул имеет родство с одним из Внешних Планов. Его дом находится на нескольких планах Великого Запределья, а сам он может стать внеплановым.</p>",
+  "name": "Планарный Оракул",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Oracle/Oracle Archetypes/Planar Oracle",
+  "type": "class_archetype",
+  "subtype": "oracle",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Тайны:</b> Следующие Тайны уточняют концепцию архетипа Планарный Оракул: Темной Завесы, Пламени, Небес, Камня, Волны, Ветра.</p>",
+      "source": "Ultimate Magic",
+      "type": "section",
+      "name": "Тайны",
+      "engName": "Recommended Mysteries"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Бонусные Заклинания:</b> <a href=\"/spell/endureElements\" class=\"link\">защита от непогоды</a> (2), <a href=\"/spell/elementalSpeech\" class=\"link\">стихийная речь</a> (4), <a href=\"/spell/tongues\" class=\"link\">полиглот</a> (6), <a href=\"/spell/planarAdaptation\" class=\"link\">потусторонняя адаптация</a> (8), <a href=\"/spell/planeShift\" class=\"link\">планарный переход</a> (10), <a href=\"/spell/planarAdaptationMass\" class=\"link\">массовая потусторонняя адаптация</a> (12), <a href=\"/spell/shadowWalk\" class=\"link\">путь в тенях</a> (14), <a href=\"/spell/etherealness\" class=\"link\">выход в эфир</a> (16), <a href=\"/spell/gate\" class=\"link\">врата</a> (18).</p>\n<p class=\"indent\">Эти Бонусные Заклинания заменяют Бонусные Заклинания тайн оракула на указанных уровнях.</p>",
+      "source": "Ultimate Magic",
+      "type": "section",
+      "name": "Бонусные Заклинания",
+      "engName": "Bonus Spells"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Откровения:</b> На 1-м уровне вы должны выбрать один Внешний План, с которым у вас есть близость. Этот выбор не может быть изменен. Планарный оракул должен взять следующее откровение на 3-м уровне.</p>\n<p class=\"indent\"><dfn>Планарная Сопротивляемость (Св):</dfn> На 3-м уровне вы получаете энергию сопротивляемости 10 против одного типа энергии, связанного с выбранным вами планом. На 11-м уровне ваша энергия сопротивляемости увеличивается до 20.</p>",
+      "type": "section",
+      "sections": [
         {
-            "body": "<p id=\"recommended-mysteries\">dark tapestry, flame, heavens, stone, waves, wind.</p>", 
-            "source": "Ultimate Magic", 
-            "type": "section", 
-            "name": "Recommended Mysteries"
-        }, 
-        {
-            "body": "<p id=\"bonus-spells\"><i>endure elements</i> (2nd), <i>elemental speech</i> (4th), <i>tongues</i> (6th), <i>planar adaptation</i> (8th), <i>plane shift</i> (10th), <i>mass planar adaptation</i> (12th), <i>shadow walk</i> (14th), <i>etherealness</i> (16th), <i>gate</i> (18th). These bonus spells replace the oracle's mystery bonus spells at these levels.</p>", 
-            "source": "Ultimate Magic", 
-            "type": "section", 
-            "name": "Bonus Spells"
-        }, 
-        {
-            "body": "<p id=\"revelations\">At 1st level, you must choose one Outer Plane with which you have an affinity. This choice cannot be changed. A planar oracle must take the following revelation at 3rd level.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p id=\"planar-resistance\">At 3rd level, you gain energy resistance 10 against one energy type associated with your chosen plane. At 11th level, your energy resistance increases to 20.</p>", 
-                    "name": "Planar Resistance", 
-                    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Oracle/Oracle Archetypes/Planar Oracle/Revelations/Planar Resistance", 
-                    "ability_types": {
-                        "ability_type": "Supernatural"
-                    }, 
-                    "source": "Ultimate Magic", 
-                    "type": "ability"
-                }
-            ], 
-            "name": "Revelations", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"final-revelation\">At 20th level, you become an extraplanar creature. Choose one outer plane, such as Heaven or the Abyss. You gain superficial physical characteristics as appropriate to natives of your chosen outer plane. For example, if your chosen plane is Heaven, you gain angelic features such as a halo and metallic skin. This change does not alter your Hit Dice, hit points, saving throws, skill points, class skills, or proficiencies. Your type changes to &ldquo;outsider (extraplanar),&rdquo; except on your associated plane, where your type is &ldquo;outsider (native).&rdquo; In addition, you gain immunity to your associated energy type and gain damage reduction 10/magic. Unlike other outsiders, you can still be brought back from the dead as if you were a member of your previous creature type. This replaces the final revelation of the oracle's mystery.</p>", 
-            "source": "Ultimate Magic", 
-            "type": "section", 
-            "name": "Final Revelation"
+          "body": "<p id=\"planar-resistance\">At 3rd level, you gain energy resistance 10 against one energy type associated with your chosen plane. At 11th level, your energy resistance increases to 20.</p>",
+          "name": "Planar Resistance",
+          "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Oracle/Oracle Archetypes/Planar Oracle/Revelations/Planar Resistance",
+          "ability_types": {
+            "ability_type": "Supernatural"
+          },
+          "source": "Ultimate Magic",
+          "type": "ability"
         }
-    ]
+      ],
+      "name": "Откровения",
+      "source": "Ultimate Magic",
+      "engName": "Revelations"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Последнее откровение:</b> На 20-м уровне вы становитесь внеплановым существом. Выберите один внешний план, такой как Небеса или Бездна. Вы получаете поверхностные физические характеристики в соответствии с жителями выбранного вами внешнего плана. Например, если выбранный вами план - Небеса, вы получаете ангельские черты, такие как нимб и металлический цвет кожи. Это изменение не изменяет ваши Кости Здоровья, пункты здоровья, испытания, очки умений, навыки класса или умения. Ваш тип меняется на «потустороннее существо (экстрапланарный)», за исключением связанной с вами плоскости, где ваш тип «потустороннее существо (обыватель)». Кроме того, вы получаете иммунитет к связанному с вами типу энергии и получаете снижение урона 10/Магия. В отличие от других потусторонних существа, вы все равно можете быть возвращены из мертвых, как если бы вы были членом вашего предыдущего типа существ.</p>\n<p class=\"indent\">Это заменяет последнее откровение тайны оракула.</p>",
+      "source": "Ultimate Magic",
+      "type": "section",
+      "name": "Последнее откровение",
+      "engName": "Final Revelation"
+    }
+  ],
+  "engName": "Planar Oracle",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Тайны:</b> Следующие Тайны уточняют концепцию архетипа Планарный Оракул: Темной Завесы, Пламени, Небес, Камня, Волны, Ветра.</p>\n<p class=\"indent\"><b>Бонусные Заклинания:</b> <a href=\"/spell/endureElements\" class=\"link\">защита от непогоды</a> (2), <a href=\"/spell/elementalSpeech\" class=\"link\">стихийная речь</a> (4), <a href=\"/spell/tongues\" class=\"link\">полиглот</a> (6), <a href=\"/spell/planarAdaptation\" class=\"link\">потусторонняя адаптация</a> (8), <a href=\"/spell/planeShift\" class=\"link\">планарный переход</a> (10), <a href=\"/spell/planarAdaptationMass\" class=\"link\">массовая потусторонняя адаптация</a> (12), <a href=\"/spell/shadowWalk\" class=\"link\">путь в тенях</a> (14), <a href=\"/spell/etherealness\" class=\"link\">выход в эфир</a> (16), <a href=\"/spell/gate\" class=\"link\">врата</a> (18).</p>\n<p class=\"indent\">Эти Бонусные Заклинания заменяют Бонусные Заклинания тайн оракула на указанных уровнях.</p>\n<p class=\"indent\"><b>Откровения:</b> На 1-м уровне вы должны выбрать один Внешний План, с которым у вас есть близость. Этот выбор не может быть изменен. Планарный оракул должен взять следующее откровение на 3-м уровне.</p>\n<p class=\"indent\"><dfn>Планарная Сопротивляемость (Св):</dfn> На 3-м уровне вы получаете энергию сопротивляемости 10 против одного типа энергии, связанного с выбранным вами планом. На 11-м уровне ваша энергия сопротивляемости увеличивается до 20.</p>\n<p class=\"indent\"><b>Последнее откровение:</b> На 20-м уровне вы становитесь внеплановым существом. Выберите один внешний план, такой как Небеса или Бездна. Вы получаете поверхностные физические характеристики в соответствии с жителями выбранного вами внешнего плана. Например, если выбранный вами план - Небеса, вы получаете ангельские черты, такие как нимб и металлический цвет кожи. Это изменение не изменяет ваши Кости Здоровья, пункты здоровья, испытания, очки умений, навыки класса или умения. Ваш тип меняется на «потустороннее существо (экстрапланарный)», за исключением связанной с вами плоскости, где ваш тип «потустороннее существо (обыватель)». Кроме того, вы получаете иммунитет к связанному с вами типу энергии и получаете снижение урона 10/Магия. В отличие от других потусторонних существа, вы все равно можете быть возвращены из мертвых, как если бы вы были членом вашего предыдущего типа существ.</p>\n<p class=\"indent\">Это заменяет последнее откровение тайны оракула.</p>"
 }

@@ -1,34 +1,47 @@
 {
-    "body": "<p>Most summoners forge a bond with a single, powerful eidolon, but some summoners seek to control a variety of creatures. The master summoner sacrifices the power of his eidolon in favor of summoning a plethora of otherworldly creatures to aid him.</p>", 
-    "name": "Master Summoner", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Summoner/Summoner Archetypes/Master Summoner", 
-    "type": "class_archetype", 
-    "subtype": "summoner", 
-    "sections": [
-        {
-            "body": "<p id=\"lesser-eidolon\">A master summoner's class level is halved (minimum 1) for the purposes of determining his eidolon's abilities, Hit Dice, evolution pool, and so on. The eidolon otherwise functions as normal. This ability replaces the summoner's normal eidolon ability.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Summoner/Summoner Archetypes/Master Summoner/Lesser Eidolon", 
-            "type": "section", 
-            "name": "Lesser Eidolon", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"summoning-mastery\">Starting at 1st level, a master summoner can cast <i>summon monster I</i> as a spell-like ability a number of times per day equal to 5 + his Charisma modifier. The summoner can use this ability when his eidolon is summoned. Only one <i>summon monster</i> spell may be in effect while the eidolon is summoned. If the summoner's eidolon is not summoned, the number of creatures that can be summoned with this ability is only limited by its uses per day. This ability otherwise functions as the summoner's normal <i>summon monster I</i> ability. Other than these restrictions, there is no limit to how many <i>summon monster</i> or <i>gate</i> spells the summoner can have active at one time. This ability replaces the summoner's normal <i>summon monster I</i> ability and shield ally.</p>", 
-            "name": "Summoning Mastery", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Summoner/Summoner Archetypes/Master Summoner/Summoning Mastery", 
-            "ability_types": {
-                "ability_type": "Spell-Like"
-            }, 
-            "source": "Ultimate Magic", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"augment-summoning\">At 2nd level, a master summoner gains Augment Summoning as a bonus feat. He does not have to meet any requirements for this feat. This ability replaces bond senses.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Summoner/Summoner Archetypes/Master Summoner/Augment Summoning", 
-            "type": "section", 
-            "name": "Augment Summoning", 
-            "source": "Ultimate Magic"
-        }
-    ]
+  "body": "<p>Большинство призывателей устанавливают связь с одним мощным эйдолоном, но некоторые призыватели стремятся контролировать множество существ. Мастер призыватель жертвует силой своего эйдолона в пользу призывания множества потусторонних существ, чтобы помочь ему.</p>",
+  "name": "Мастер Призыватель",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Summoner/Summoner Archetypes/Master Summoner",
+  "type": "class_archetype",
+  "subtype": "summoner",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Меньший Эйдолон:</b> Уровень класса мастера призывателя уменьшается вдвое (минимум 1) для определения способностей его эйдолона, Кости Здоровья, пула эволюции и так далее. В остальном эйдолон функционирует как обычно.</p>\n<p class=\"indent\">Эта способность заменяет обычную способность призывателя Эйдолон.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Summoner/Summoner Archetypes/Master Summoner/Lesser Eidolon",
+      "type": "section",
+      "name": "Меньший Эйдолон",
+      "source": "Ultimate Magic",
+      "engName": "Lesser Eidolon"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Мастерское Призывание (Пс):</b> Начиная с 1-го уровня, мастер призыватель может разыграть <a href=\"/spell/summonMonsterI\" class=\"link\">призыв чудовища I</a> как псевдозаклинание, количество раз в день, равное 5 + его Модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>. Призыватель может использовать эту способность, когда его эйдолон вызван. Пока вызыван эйдолон, может действовать только одно заклинание призыв чудовища. Если эйдолон призывателя не вызван, количество существ, которых можно вызвать с помощью этой способности, ограничено только его использованием в день. В остальном эта способность действует как обычная способность <a href=\"/spell/summonMonsterI\" class=\"link\">призыв чудовища I</a>. Помимо этих ограничений, не существует ограничения на количество призывов чудовищ или заклинаний <a href=\"/spell/gate\" class=\"link\">врата</a>, которые призыватель может активировать одновременно.</p>\n<p class=\"indent\">Эта способность заменяет обычную способность призывателя Призыв Чудовища I и Защита Союзника.</p>",
+      "name": "Мастерское Призывание (Пс)",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Summoner/Summoner Archetypes/Master Summoner/Summoning Mastery",
+      "ability_types": {
+        "ability_type": "Spell-Like"
+      },
+      "source": "Ultimate Magic",
+      "type": "ability",
+      "engName": "Summoning Mastery"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Усиленный Призыв:</b> На 2-м уровне мастер призыватель получает <a href=\"/feat/augmentSummoning\" class=\"link\">Усиленный Призыв</a> в качестве дополнительной черты. Он не должен отвечать никаким требованиям для этого.</p>\n<p class=\"indent\">Эта способность заменяет Связь Чувств.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Summoner/Summoner Archetypes/Master Summoner/Augment Summoning",
+      "type": "section",
+      "name": "Усиленный Призыв",
+      "source": "Ultimate Magic",
+      "engName": "Augment Summoning"
+    }
+  ],
+  "engName": "Master Summoner",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Меньший Эйдолон:</b> Уровень класса мастера призывателя уменьшается вдвое (минимум 1) для определения способностей его эйдолона, Кости Здоровья, пула эволюции и так далее. В остальном эйдолон функционирует как обычно.</p>\n<p class=\"indent\">Эта способность заменяет обычную способность призывателя Эйдолон.</p>\n<p class=\"indent\"><b>Мастерское Призывание (Пс):</b> Начиная с 1-го уровня, мастер призыватель может разыграть <a href=\"/spell/summonMonsterI\" class=\"link\">призыв чудовища I</a> как псевдозаклинание, количество раз в день, равное 5 + его Модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>. Призыватель может использовать эту способность, когда его эйдолон вызван. Пока вызыван эйдолон, может действовать только одно заклинание призыв чудовища. Если эйдолон призывателя не вызван, количество существ, которых можно вызвать с помощью этой способности, ограничено только его использованием в день. В остальном эта способность действует как обычная способность <a href=\"/spell/summonMonsterI\" class=\"link\">призыв чудовища I</a>. Помимо этих ограничений, не существует ограничения на количество призывов чудовищ или заклинаний <a href=\"/spell/gate\" class=\"link\">врата</a>, которые призыватель может активировать одновременно.</p>\n<p class=\"indent\">Эта способность заменяет обычную способность призывателя Призыв Чудовища I и Защита Союзника.</p>\n<p class=\"indent\"><b>Усиленный Призыв:</b> На 2-м уровне мастер призыватель получает <a href=\"/feat/augmentSummoning\" class=\"link\">Усиленный Призыв</a> в качестве дополнительной черты. Он не должен отвечать никаким требованиям для этого.</p>\n<p class=\"indent\">Эта способность заменяет Связь Чувств.</p>"
 }

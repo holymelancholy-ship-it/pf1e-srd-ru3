@@ -1,53 +1,67 @@
 {
-    "body": "<p>When pursuing justice for their faith, inquisitors sometimes hunt sorcerers, witches, wizards, and other practitioners of arcane magic&mdash;but especially witches, since their devotion to a patron is often seen as suspect by many religions. </p>", 
-    "name": "Witch Hunter", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Witch Hunter", 
-    "type": "class_archetype", 
-    "subtype": "inquisitor", 
-    "sections": [
+  "body": "<p>Преследуя догматы собственной веры, инквизиторы иногда охотятся на <a href=\"/class/sorcerer\" class=\"link\">чародеев</a>, <a href=\"/class/magus\" class=\"link\">магусов</a>, <a href=\"/class/wizard\" class=\"link\">волшебников</a> и других практикующих мистическую магию, но особенно на <a href=\"/class/witch\" class=\"link\">ведьм</a>, поскольку их преданность покровителю часто рассматривается как подозрительная во многих религиях.</p>",
+  "name": "Охотник На Ведьм",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Witch Hunter",
+  "type": "class_archetype",
+  "subtype": "inquisitor",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Мудрое Заклинание (Экс):</b> на 1-м уровне охотник на ведьм добавляет свой модификатор <a href=\"/skill/wisdom\" class=\"link\">Мудрости</a> на проверки <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> в дополнение к модификатору <a href=\"/skill/intelligence\" class=\"link\">Интеллекта</a> при попытке опознания заклинания во время его произнесения, чтобы опознать свойства магического предмета с помощью <a href=\"/spell/detectMagic\" class=\"link\">обнаружения магии</a> или расшифровки свитка.</p>\n<p class=\"indent\">Эта способность заменяет Знание Монстров.</p>",
+      "name": "Мудрое Заклинание (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Witch Hunter/Spell Sage",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Spell Sage"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Знающая Защита:</b> на 2-м уровне охотник на ведьм, который идентифицирует заклинание с помощью <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a>, получает бонус против его эффектов - либо бонус +1 к испытаниям, либо +1 Бонус уклонения к КБ против этого заклинания. Этот бонус увеличивается каждые четыре уровня (максимум +5 на 18 уровне). На 20-м уровне один раз в день он может предоставить этот бонус всем своим союзникам в пределах 60 футов в течение 1 минуты. Союзники получают бонус, когда охотник на ведьм идентифицирует заклинание, и те из союзников, которые имеют хотя бы 1 ранг в <a href=\"/skill/spellcraft\" class=\"link\">Колдовстве</a>, могут помочь следующей проверке <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> охотника на ведьм как быстрое действие, находясь под действием этой способности.</p>\n<p class=\"indent\">Эта способность заменяет Обнаружить Мировоззрение, Выявление Лжи и Истинный Приговор.</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Witch Hunter/Knowledgeable Defense",
+      "type": "section",
+      "name": "Знающая Защита",
+      "source": "Ultimate Combat",
+      "engName": "Knowledgeable Defense"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Запах Заклинаний:</b> на 6-м уровне охотник на ведьм учится ощущать уникальные сигнатуры заклинаний и может следовать по следу сотворенного заклинания или эффекта заклинания, к его источнику. Один раз в день, когда охотник на ведьм входит в контакт или подвергается воздействию эффекта заклинания или магического предмета, он может провести действие полного хода, чтобы исследовать эффект заклинания или магический предмет, а затем получает эффект заклинания <a href=\"/spell/locateCreature\" class=\"link\">поиск существа</a>. Он может сделать это, даже если эффект заклинания был мгновенным, но он должен начать свой поиск в течение 1 раунда после того, как испытал эффект заклинания. Вместо того, чтобы найти известное существо, охотник на ведьм находит заклинателя эффекта заклинания или магического предмета, который он исследовал. Это не позволяет охотнику на ведьм получить какие-либо знания о заклинателе, кроме его местоположения.</p>\n<p class=\"indent\">Эта способность заменяет След.</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Witch Hunter/Spell Scent",
+      "type": "section",
+      "name": "Запах Заклинаний",
+      "source": "Ultimate Combat",
+      "engName": "Spell Scent"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Приговор Отповеди Ведьмы (Экс):</b> На 14-м уровне охотник на ведьм получает следующий приговор.</p>\n<p class=\"indent\"><dfn>Отповедь Ведьмы:</dfn> Любое существо, которое произносит мистическое заклинание в пределах 30 футов от охотника на ведьм, получает штраф -2 к КБ против его атак и штраф -2 к испытаниям против его заклинаний, пока этот приговор остается в силе.</p>\n<p class=\"indent\">Эта способность заменяет Использовать Уязвимость.</p>",
+      "name": "Приговор Отповеди Ведьмы (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Witch Hunter/Witchs Bane Judgment",
+      "sections": [
         {
-            "body": "<p id=\"spell-sage\">At 1st level, a witch hunter adds her Wisdom modifier on Spellcraft checks in addition to her Intelligence modifier when attempting to identify a spell as it is being cast, to identify the properties of a magic item using <i>detect magic</i>, or to decipher a scroll. This ability replaces monster lore. </p>", 
-            "name": "Spell Sage", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Witch Hunter/Spell Sage", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"knowledgeable-defense\">At 2nd level, a witch hunter who identifies a spell with Spellcraft gains a bonus against its effects, either a +1 bonus on saving throws or a +1 dodge bonus to AC against this spell. This bonus increases every four levels (to a maximum of +5 at 18th level). At 20th level, once per day as a swift action, she can grant this bonus to all her allies within 60 feet, for 1 minute. The allies gain the bonus when the witch hunter identifies the spell, and those among the allies who have at least 1 rank in Spellcraft can aid the witch hunter's next Spellcraft check as a swift action while under the effect of this ability. This ability replaces <i>detect alignment</i>, <i>discern lies</i>, and true judgment. </p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Witch Hunter/Knowledgeable Defense", 
-            "type": "section", 
-            "name": "Knowledgeable Defense", 
-            "source": "Ultimate Combat"
-        }, 
-        {
-            "body": "<p id=\"spell-scent\">At 6th level, the witch hunter learns how to sense unique spell signatures, and can follow the trail of a cast spell or spell effect cast back to its source. Once per day, when the witch hunter comes into contact with or is exposed to a spell effect or a magic item, she can spend a full-round action to examine the spell effect or magic item, and then gains the effect of a <i>locate creature</i> spell. She can do this even if the spell effect was instantaneous, but must start her examination within 1 round after she experienced the spell's effect. Instead of locating a known creature, the witch hunter locates the caster of the spell effect or magic item she examined. Doing so does not allow the witch hunter to gain any intelligence about the spellcaster other than its location. This ability replaces track.</p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Witch Hunter/Spell Scent", 
-            "type": "section", 
-            "name": "Spell Scent", 
-            "source": "Ultimate Combat"
-        }, 
-        {
-            "body": "<p id=\"witch's-bane-judgment\">At 14th level, a witch hunter gains the following judgment.</p>", 
-            "name": "Witch's Bane Judgment", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Witch Hunter/Witchs Bane Judgment", 
-            "sections": [
-                {
-                    "body": "<p id=\"witch's-bane\" class=\"stat-block-2\">Any creature that casts an arcane spell within 30 feet of the witch hunter takes a &ndash;2 penalty to AC against her attacks and a &ndash;2 penalty on saving throws against her spells while this judgment remains in effect. This ability replaces exploit weakness.</p>", 
-                    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Witch Hunter/Witchs Bane Judgment/Witchs Bane", 
-                    "type": "section", 
-                    "name": "Witch's Bane", 
-                    "source": "Ultimate Combat"
-                }
-            ], 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
+          "body": "<p id=\"witch's-bane\" class=\"stat-block-2\">Any creature that casts an arcane spell within 30 feet of the witch hunter takes a &ndash;2 penalty to AC against her attacks and a &ndash;2 penalty on saving throws against her spells while this judgment remains in effect. This ability replaces exploit weakness.</p>",
+          "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Inquisitor/Inquisitor Archetypes/Witch Hunter/Witchs Bane Judgment/Witchs Bane",
+          "type": "section",
+          "name": "Witch's Bane",
+          "source": "Ultimate Combat"
         }
-    ]
+      ],
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Witch's Bane Judgment"
+    }
+  ],
+  "engName": "Witch Hunter",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Мудрое Заклинание (Экс):</b> на 1-м уровне охотник на ведьм добавляет свой модификатор <a href=\"/skill/wisdom\" class=\"link\">Мудрости</a> на проверки <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> в дополнение к модификатору <a href=\"/skill/intelligence\" class=\"link\">Интеллекта</a> при попытке опознания заклинания во время его произнесения, чтобы опознать свойства магического предмета с помощью <a href=\"/spell/detectMagic\" class=\"link\">обнаружения магии</a> или расшифровки свитка.</p>\n<p class=\"indent\">Эта способность заменяет Знание Монстров.</p>\n<p class=\"indent\"><b>Знающая Защита:</b> на 2-м уровне охотник на ведьм, который идентифицирует заклинание с помощью <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a>, получает бонус против его эффектов - либо бонус +1 к испытаниям, либо +1 Бонус уклонения к КБ против этого заклинания. Этот бонус увеличивается каждые четыре уровня (максимум +5 на 18 уровне). На 20-м уровне один раз в день он может предоставить этот бонус всем своим союзникам в пределах 60 футов в течение 1 минуты. Союзники получают бонус, когда охотник на ведьм идентифицирует заклинание, и те из союзников, которые имеют хотя бы 1 ранг в <a href=\"/skill/spellcraft\" class=\"link\">Колдовстве</a>, могут помочь следующей проверке <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> охотника на ведьм как быстрое действие, находясь под действием этой способности.</p>\n<p class=\"indent\">Эта способность заменяет Обнаружить Мировоззрение, Выявление Лжи и Истинный Приговор.</p>\n<p class=\"indent\"><b>Запах Заклинаний:</b> на 6-м уровне охотник на ведьм учится ощущать уникальные сигнатуры заклинаний и может следовать по следу сотворенного заклинания или эффекта заклинания, к его источнику. Один раз в день, когда охотник на ведьм входит в контакт или подвергается воздействию эффекта заклинания или магического предмета, он может провести действие полного хода, чтобы исследовать эффект заклинания или магический предмет, а затем получает эффект заклинания <a href=\"/spell/locateCreature\" class=\"link\">поиск существа</a>. Он может сделать это, даже если эффект заклинания был мгновенным, но он должен начать свой поиск в течение 1 раунда после того, как испытал эффект заклинания. Вместо того, чтобы найти известное существо, охотник на ведьм находит заклинателя эффекта заклинания или магического предмета, который он исследовал. Это не позволяет охотнику на ведьм получить какие-либо знания о заклинателе, кроме его местоположения.</p>\n<p class=\"indent\">Эта способность заменяет След.</p>\n<p class=\"indent\"><b>Приговор Отповеди Ведьмы (Экс):</b> На 14-м уровне охотник на ведьм получает следующий приговор.</p>\n<p class=\"indent\"><dfn>Отповедь Ведьмы:</dfn> Любое существо, которое произносит мистическое заклинание в пределах 30 футов от охотника на ведьм, получает штраф -2 к КБ против его атак и штраф -2 к испытаниям против его заклинаний, пока этот приговор остается в силе.</p>\n<p class=\"indent\">Эта способность заменяет Использовать Уязвимость.</p>"
 }

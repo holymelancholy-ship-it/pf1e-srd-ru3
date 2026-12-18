@@ -1,42 +1,56 @@
 {
-    "body": "<p>A charlatan is a master of lies and deception. Whether creating simple cons or elaborately woven hoaxes capable of swaying the masses and those in positions of power, a charlatan is often a purveyor of snake-oil, forgeries, and rumormongering. </p>", 
-    "name": "Charlatan", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Charlatan", 
-    "type": "class_archetype", 
-    "subtype": "rogue", 
-    "sections": [
-        {
-            "body": "<p id=\"natural-born-liar\">At 1st level, when a charlatan successfully deceives a creature with a Bluff, that creature takes a &shy;&ndash;2 penalty on the charlatan's Bluff checks for the next 24 hours. This ability does not stack with itself. This ability replaces trapfinding. </p>", 
-            "name": "Natural Born Liar", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Charlatan/Natural Born Liar", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"grand-hoax\">At 3rd level, the charlatan begins to master the art of the grand hoax and learns to create deceptions designed to bestow harm upon her foes. She gains the rumormonger advanced talent, even though she is not yet 10th level. This ability takes the place of trap sense.</p>", 
-            "name": "Grand Hoax", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Charlatan/Grand Hoax", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"rogue-talents\">The following rogue talents complement the charlatan archetype: black market connections*, coax information, cunning lie*, honeyed words, and underhanded*.</p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Rogue Talents"
-        }, 
-        {
-            "body": "<p id=\"advanced-talents\">The following advanced rogue talents complement the charlatan archetype: hard to fool*, skill mastery, and unwitting ally*.</p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Advanced Talents"
-        }
-    ]
+  "body": "<p>Шарлатан - мастер лжи и обмана. Создавая простые мошеннические схемы или тщательно сплетенные мистификации, способные поколебать массы и тех, кто находится у власти, шарлатан часто является поставщиком змеиного яда, подделок и распространения слухов.</p>",
+  "name": "Шарлатан",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Charlatan",
+  "type": "class_archetype",
+  "subtype": "rogue",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Прирожденный Лжец (Экс):</b> На 1 уровне, когда шарлатан успешно обманывает существо с помощью <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, это существо получает штраф -2 к проверкам против <a href=\"/skill/bluff\" class=\"link\">Блефа</a> шарлатана в течение следующих 24 часов. Эта способность не суммируется сама с собой.</p>\n<p class=\"indent\">Эта способность заменяет Поиск Ловушек.</p>",
+      "name": "Прирожденный Лжец (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Charlatan/Natural Born Liar",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Natural Born Liar"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Великий Обман (Экс):</b> На 3-м уровне шарлатан начинает овладевать искусством грандиозного обмана и учится создавать обманы, предназначенные для того, чтобы повредить своих врагов. Он получает продвинутый талант Сплетник, хотя он еще не достиг 10-го уровня.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>",
+      "name": "Великий Обман (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Rogue/Rogue Archetypes/Charlatan/Grand Hoax",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Grand Hoax"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Воровские Приемы:</b> Следующие Воровские приемы дополняют архетип Шарлатан: связи с черным рынком, задабривание, убедительная ложь, сладкие речи и коварный.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Воровские Приемы",
+      "engName": "Rogue Talents"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Продвинутые Приемы:</b> Следующие продвинутые Воровские приемы дополняют архетип Шарлатан: трудно одурачить, виртуоз и невольный союзник.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Продвинутые Приемы",
+      "engName": "Advanced Talents"
+    }
+  ],
+  "engName": "Charlatan",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Прирожденный Лжец (Экс):</b> На 1 уровне, когда шарлатан успешно обманывает существо с помощью <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, это существо получает штраф -2 к проверкам против <a href=\"/skill/bluff\" class=\"link\">Блефа</a> шарлатана в течение следующих 24 часов. Эта способность не суммируется сама с собой.</p>\n<p class=\"indent\">Эта способность заменяет Поиск Ловушек.</p>\n<p class=\"indent\"><b>Великий Обман (Экс):</b> На 3-м уровне шарлатан начинает овладевать искусством грандиозного обмана и учится создавать обманы, предназначенные для того, чтобы повредить своих врагов. Он получает продвинутый талант Сплетник, хотя он еще не достиг 10-го уровня.</p>\n<p class=\"indent\">Эта способность заменяет Чутье На Ловушки.</p>\n<p class=\"indent\"><b>Воровские Приемы:</b> Следующие Воровские приемы дополняют архетип Шарлатан: связи с черным рынком, задабривание, убедительная ложь, сладкие речи и коварный.</p>\n<p class=\"indent\"><b>Продвинутые Приемы:</b> Следующие продвинутые Воровские приемы дополняют архетип Шарлатан: трудно одурачить, виртуоз и невольный союзник.</p>"
 }

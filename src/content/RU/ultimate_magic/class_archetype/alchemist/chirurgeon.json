@@ -1,37 +1,51 @@
 {
-    "body": "<p>An alchemist who studies anatomy and uses this knowledge to heal is a chirurgeon. A chirurgeon has the following class features.</p>", 
-    "name": "Chirurgeon", 
-    "source": "Ultimate Magic", 
-    "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Chirurgeon", 
-    "type": "class_archetype", 
-    "subtype": "alchemist", 
-    "sections": [
-        {
-            "body": "<p id=\"infused-curative\">At 2nd level, a chirurgeon's extracts of <i>cure</i> spells automatically act as infusions, and can be used by non-alchemists. When a chirurgeon prepares his extracts, he may choose to render any or all of his infused curatives inert and prepare other extracts to replace them (unlike infusions, which continue to occupy the alchemist's daily extract slots until consumed or used). This ability replaces poison use.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Chirurgeon/Infused Curative", 
-            "type": "section", 
-            "name": "Infused Curative", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"anaesthetic\">At 5th level, a chirurgeon learns how to supplement uses of the Heal skill with pain-killing drugs. He gains Skill Focus (Heal) as a bonus feat. Any use of the Heal skill that has a risk of harming the patient (such as extracting a barb) only deals the minimum damage when performed by a chirurgeon. This ability replaces poison resistance +4.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Chirurgeon/Anaesthetic", 
-            "type": "section", 
-            "name": "Anaesthetic", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"power-over-death\">At 10th level, a chirurgeon adds <i>breath of life</i> to his formula book as a 4th-level extract. His infused curative ability applies to this extract. This ability replaces poison immunity.</p>", 
-            "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Chirurgeon/Power Over Death", 
-            "type": "section", 
-            "name": "Power Over Death", 
-            "source": "Ultimate Magic"
-        }, 
-        {
-            "body": "<p id=\"discoveries\">The following discoveries complement the chirurgeon archetype: elixir of life, healing touch*, infusion, and spontaneous healing*.</p>", 
-            "source": "Ultimate Magic", 
-            "type": "section", 
-            "name": "Discoveries"
-        }
-    ]
+  "body": "<p>Алхимик, который изучает анатомию и использует это знание для лечения, - хирург.</p>",
+  "name": "Хирург",
+  "source": "Ultimate Magic",
+  "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Chirurgeon",
+  "type": "class_archetype",
+  "subtype": "alchemist",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Лечебное Исцеление:</b> на 2-м уровне экстракты заклинаний исцеления хирурга автоматически действуют как элексиры и могут использоваться неалхимиками. Когда хирург готовит свои экстракты, он может сделать инертными любые или все свои настоящие лечебные средства и подготовить другие экстракты для их замены (в отличие от настоев, которые продолжают занимать ячейки ежедневного экстракта алхимика до тех пор, пока они не будут использованы).</p>\n<p class=\"indent\">Эта способность заменяет Специалист по ядам.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Chirurgeon/Infused Curative",
+      "type": "section",
+      "name": "Лечебное Исцеление",
+      "source": "Ultimate Magic",
+      "engName": "Infused Curative"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Анестетик:</b> На 5-м уровне хирург изучает, как дополнить использование навыка <a href=\"/skill/heal\" class=\"link\">Лечение</a> обезболивающими препаратами. Он получает <a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/heal\" class=\"link\">Лечение</a>) как дополнительную черту. Любое использование хирургом навыка <a href=\"/skill/heal\" class=\"link\">Лечение</a>, в котором есть риск повреждения пациента (например, извлечение колючки), наносит минимальный урон.</p>\n<p class=\"indent\">Эта способность заменяет Сопротивление яду +4.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Chirurgeon/Anaesthetic",
+      "type": "section",
+      "name": "Анестетик",
+      "source": "Ultimate Magic",
+      "engName": "Anaesthetic"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Власть Над Смертью:</b> на 10-м уровне хирург добавляет дыхание жизни в свою книгу формул как отрывок 4-го уровня. Его настоящие лечебные способности относятся к этому экстракту.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость к яду.</p>",
+      "url": "pfsrd://Ultimate Magic/Rules/Spellcasting Class Options/Alchemist/Alchemist Archetypes/Chirurgeon/Power Over Death",
+      "type": "section",
+      "name": "Власть Над Смертью",
+      "source": "Ultimate Magic",
+      "engName": "Power Over Death"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Открытия:</b> Следующие открытия уточняют концепцию архетипа хирурга: эликсир жизни, исцеляющее прикосновение, настаивание и спонтанное излечение.</p>",
+      "source": "Ultimate Magic",
+      "type": "section",
+      "name": "Открытия",
+      "engName": "Discoveries"
+    }
+  ],
+  "engName": "Chirurgeon",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Лечебное Исцеление:</b> на 2-м уровне экстракты заклинаний исцеления хирурга автоматически действуют как элексиры и могут использоваться неалхимиками. Когда хирург готовит свои экстракты, он может сделать инертными любые или все свои настоящие лечебные средства и подготовить другие экстракты для их замены (в отличие от настоев, которые продолжают занимать ячейки ежедневного экстракта алхимика до тех пор, пока они не будут использованы).</p>\n<p class=\"indent\">Эта способность заменяет Специалист по ядам.</p>\n<p class=\"indent\"><b>Анестетик:</b> На 5-м уровне хирург изучает, как дополнить использование навыка <a href=\"/skill/heal\" class=\"link\">Лечение</a> обезболивающими препаратами. Он получает <a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/heal\" class=\"link\">Лечение</a>) как дополнительную черту. Любое использование хирургом навыка <a href=\"/skill/heal\" class=\"link\">Лечение</a>, в котором есть риск повреждения пациента (например, извлечение колючки), наносит минимальный урон.</p>\n<p class=\"indent\">Эта способность заменяет Сопротивление яду +4.</p>\n<p class=\"indent\"><b>Власть Над Смертью:</b> на 10-м уровне хирург добавляет дыхание жизни в свою книгу формул как отрывок 4-го уровня. Его настоящие лечебные способности относятся к этому экстракту.</p>\n<p class=\"indent\">Эта способность заменяет Невосприимчивость к яду.</p>\n<p class=\"indent\"><b>Открытия:</b> Следующие открытия уточняют концепцию архетипа хирурга: эликсир жизни, исцеляющее прикосновение, настаивание и спонтанное излечение.</p>"
 }

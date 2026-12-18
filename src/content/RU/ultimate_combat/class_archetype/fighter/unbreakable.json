@@ -1,103 +1,123 @@
 {
-    "body": "<p>The unbreakable is a warrior of indomitable will, unstoppable and implacable once he has set his mind upon a course of action. The unbreakable endures any trial to do what must be done, and when his mind is set toward a goal, nothing can stop him from achieving it, though many may try. He is a juggernaut and a zealot, supremely confident in his own abilities. </p>", 
-    "name": "Unbreakable", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable", 
-    "type": "class_archetype", 
-    "subtype": "fighter", 
-    "sections": [
-        {
-            "body": "<p id=\"weapon-and-armor-proficiency\">An unbreakable is not proficient with tower shields. </p>", 
-            "source": "Ultimate Combat", 
-            "type": "section", 
-            "name": "Weapon and Armor Proficiency"
-        }, 
-        {
-            "body": "<p id=\"tough-as-nails\">An unbreakable gains Endurance and Die Hard as bonus feats. This ability replaces the fighter's 1st-level bonus feat. </p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Tough as Nails", 
-            "type": "section", 
-            "name": "Tough as Nails", 
-            "source": "Ultimate Combat"
-        }, 
-        {
-            "body": "<p id=\"unflinching\">At 2nd level, an unbreakable gains a +1 bonus on Will saves against mind-affecting effects. This bonus increases by +1 for every four levels after 2nd level (to a maximum of +5 at 18th level). This ability replaces bravery. </p>", 
-            "name": "Unflinching", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Unflinching", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"heroic-recovery\">At 5th level, an unbreakable gains the Heroic Recovery feat as a bonus feat, if he does not have it already. If he already has this feat, the unbreakable can choose any combat feat instead. In addition, he may use this feat one additional time per day for every four levels after 5th (to a maximum of 4 times per day at 17th level). This ability replaces weapon training 1.</p>", 
-            "name": "Heroic Recovery", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Heroic Recovery", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"heroic-defiance\">At 9th level, an unbreakable gains the Heroic Defiance feat as a bonus feat, if he does not have it already. If he already has this feat, the unbreakable can choose any combat feat instead. In addition, he may use this feat one additional time per day for every four levels after 9th (to a maximum of 3 times per day at 19th level). This ability replaces weapon training 2.</p>", 
-            "name": "Heroic Defiance", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Heroic Defiance", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"quick-recovery\">At 11th level, an unbreakable needs only 15 minutes of rest or to be subject to a healing spell or effect to recover from the fatigued condition. This ability replaces armor training 3. </p>", 
-            "name": "Quick Recovery", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Quick Recovery", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"stalwart\">At 13th level, when an unbreakable succeeds on a Fortitude or Will save against a spell or spell-like ability that has a partial effect even on a successful save, he is completely unaffected by it. This ability replaces weapon training 3.</p>", 
-            "name": "Stalwart", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Stalwart", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"unlimited-endurance\">At 15th level, when an unbreakable is exhausted, he only suffers the effects of the fatigued condition instead, but does require 1 hour of rest to reduce this condition to the actual fatigued condition. This ability replaces armor training 4. </p>", 
-            "name": "Unlimited Endurance", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Unlimited Endurance", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"miraculous-recovery\">At 17th level, when an unbreakable makes a saving throw to recover from an ongoing effect, he may roll twice and choose the better roll. This ability replaces weapon training 4.</p>", 
-            "name": "Miraculous Recovery", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Miraculous Recovery", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"unbreakable-mind\">At 20th level, an unbreakable becomes nearly impossible to sway with honeyed words or magic. He gains immunity to mind-affecting effects. This ability replaces weapon mastery.</p>", 
-            "name": "Unbreakable Mind", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Unbreakable Mind", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Несокрушимый - это воин неукротимой воли, неудержимый и неумолимый, когда он выберет курс действий. Несокрушимый выдерживает любые испытания, чтобы сделать то, что должно быть сделано, и когда его ум направлен на достижение цели, ничто не может помешать ему достичь её, хотя многие могут попытаться. Он сокрушительная, неостоновимая сила и фанатик, в высшей степени уверенный в своих силах.</p>",
+  "name": "Несокрушимый",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable",
+  "type": "class_archetype",
+  "subtype": "fighter",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Ношение Брони И Обращение С Оружием:</b> Несокрушимый не умеет использовать башенные щиты.</p>",
+      "source": "Ultimate Combat",
+      "type": "section",
+      "name": "Ношение Брони И Обращение С Оружием",
+      "engName": "Weapon and Armor Proficiency"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Крепкий Как Гвозди:</b> Несокрушимый получает <a href=\"/feat/endurance\" class=\"link\">Двужильный</a> и <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a> как дополнительные черты.</p>\n<p class=\"indent\">Эта способность заменяет дополнительные черты 1-го уровня Воина.</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Tough as Nails",
+      "type": "section",
+      "name": "Крепкий Как Гвозди",
+      "source": "Ultimate Combat",
+      "engName": "Tough as Nails"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Непоколебимый (Экс):</b> На 2-м уровне несокрушимый получает +1 бонус на испытания Воли против эффекта, воздействующего на разум. Этот бонус увеличивается на +1 для каждых четырех уровней после 2-го уровня (максимум +5 на 18-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>",
+      "name": "Непоколебимый (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Unflinching",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Unflinching"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Героическое Восстановление (Экс):</b> На 5-м уровне несокрушимый получает черту <a href=\"/feat/heroicRecovery\" class=\"link\">Героическое Восстановление</a> в качестве дополнительной черты, если у него ее еще нет. Если у него уже есть эта черта, то несокрушимый может выбрать любую боевую черту. Кроме того, он может использовать эту черту один раз в день для каждых четырех уровней после 5-го (максимум 4 раза в день на 17-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 1.</p>",
+      "name": "Героическое Восстановление (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Heroic Recovery",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Heroic Recovery"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Героическое Неповиновение (Экс):</b> На 9-м уровне несокрушимый получает черту <a href=\"/feat/heroicDefiance\" class=\"link\">Героическое Неповиновение</a> в качестве дополнительной черты, если у него ее еще нет. Если у него уже есть эта черта, то несокрушимый может выбрать любую боевую черту. Кроме того, он может использовать эту черту один раз в день для каждых четырех уровней после 9-го (максимум 3 раза в день на 17-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 2.</p>",
+      "name": "Героическое Неповиновение (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Heroic Defiance",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Heroic Defiance"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Быстрое Восстановление (Экс):</b> На 11-м уровне несокрушимому требуется только 15 минут отдыха или действие целительного заклинания или эффекта для восстановления состояния утомление.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 3.</p>",
+      "name": "Быстрое Восстановление (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Quick Recovery",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Quick Recovery"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Стойкий (Экс):</b> На 13-м уровне, когда несокрушимый преуспевает в испытании Стойкости или Воли против заклинания или псевдозаклинанию, которые имеют частичный эффект даже при успешном испытании, он полностью на него не влияет.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 3.</p>",
+      "name": "Стойкий (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Stalwart",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Stalwart"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Неограниченная Выносливость (Экс):</b> На 15-м уровне, когда несокрушимый в бессилии, он вместо этого страдает только от эффекта состояния утомления, но ему требуется 1 час отдыха, чтобы свести это условие к фактическому состоянию утомления.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 4.</p>",
+      "name": "Неограниченная Выносливость (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Unlimited Endurance",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Unlimited Endurance"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Чудесное Восстановление (Экс):</b> На 17-м уровне, когда несокрушимый делает испытание, чтобы оправиться от продолжающегося эффекта, он может бросить дважды и выбрать лучший бросок.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 4.</p>",
+      "name": "Чудесное Восстановление (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Miraculous Recovery",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Miraculous Recovery"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Неуязвимый Разум (Экс):</b> На 20-м уровне практически невозможно повлиять на несокрушимого с помощью лестных слов или магии. Он приобретает иммунитет к эффектам, влияющим на разум.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Мастер Оружия.</p>",
+      "name": "Неуязвимый Разум (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Fighter/Fighter Archetypes/Unbreakable/Unbreakable Mind",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Unbreakable Mind"
+    }
+  ],
+  "engName": "Unbreakable",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Ношение Брони И Обращение С Оружием:</b> Несокрушимый не умеет использовать башенные щиты.</p>\n<p class=\"indent\"><b>Крепкий Как Гвозди:</b> Несокрушимый получает <a href=\"/feat/endurance\" class=\"link\">Двужильный</a> и <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a> как дополнительные черты.</p>\n<p class=\"indent\">Эта способность заменяет дополнительные черты 1-го уровня Воина.</p>\n<p class=\"indent\"><b>Непоколебимый (Экс):</b> На 2-м уровне несокрушимый получает +1 бонус на испытания Воли против эффекта, воздействующего на разум. Этот бонус увеличивается на +1 для каждых четырех уровней после 2-го уровня (максимум +5 на 18-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>\n<p class=\"indent\"><b>Героическое Восстановление (Экс):</b> На 5-м уровне несокрушимый получает черту <a href=\"/feat/heroicRecovery\" class=\"link\">Героическое Восстановление</a> в качестве дополнительной черты, если у него ее еще нет. Если у него уже есть эта черта, то несокрушимый может выбрать любую боевую черту. Кроме того, он может использовать эту черту один раз в день для каждых четырех уровней после 5-го (максимум 4 раза в день на 17-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 1.</p>\n<p class=\"indent\"><b>Героическое Неповиновение (Экс):</b> На 9-м уровне несокрушимый получает черту <a href=\"/feat/heroicDefiance\" class=\"link\">Героическое Неповиновение</a> в качестве дополнительной черты, если у него ее еще нет. Если у него уже есть эта черта, то несокрушимый может выбрать любую боевую черту. Кроме того, он может использовать эту черту один раз в день для каждых четырех уровней после 9-го (максимум 3 раза в день на 17-м уровне).</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 2.</p>\n<p class=\"indent\"><b>Быстрое Восстановление (Экс):</b> На 11-м уровне несокрушимому требуется только 15 минут отдыха или действие целительного заклинания или эффекта для восстановления состояния утомление.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 3.</p>\n<p class=\"indent\"><b>Стойкий (Экс):</b> На 13-м уровне, когда несокрушимый преуспевает в испытании Стойкости или Воли против заклинания или псевдозаклинанию, которые имеют частичный эффект даже при успешном испытании, он полностью на него не влияет.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 3.</p>\n<p class=\"indent\"><b>Неограниченная Выносливость (Экс):</b> На 15-м уровне, когда несокрушимый в бессилии, он вместо этого страдает только от эффекта состояния утомления, но ему требуется 1 час отдыха, чтобы свести это условие к фактическому состоянию утомления.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Ношения Брони 4.</p>\n<p class=\"indent\"><b>Чудесное Восстановление (Экс):</b> На 17-м уровне, когда несокрушимый делает испытание, чтобы оправиться от продолжающегося эффекта, он может бросить дважды и выбрать лучший бросок.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство Владения Оружием 4.</p>\n<p class=\"indent\"><b>Неуязвимый Разум (Экс):</b> На 20-м уровне практически невозможно повлиять на несокрушимого с помощью лестных слов или магии. Он приобретает иммунитет к эффектам, влияющим на разум.</p>\n<p class=\"indent\">Эта способность заменяет Истинный Мастер Оружия.</p>"
 }

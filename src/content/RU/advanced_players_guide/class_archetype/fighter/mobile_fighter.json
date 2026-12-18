@@ -1,60 +1,75 @@
 {
-    "body": "<p>Where some fighters focus on strength and raw power, the mobile fighter relies on swiftness and mobility, gliding across the battlefield like a steel whirlwind and leaving destruction in his wake. </p>", 
-    "name": "Mobile Fighter", 
-    "source": "Advanced Player's Guide", 
-    "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Mobile Fighter", 
-    "type": "class_archetype", 
-    "subtype": "fighter", 
-    "sections": [
-        {
-            "body": "<p id=\"agility\">At 2nd level, a mobile fighter gains a +1 bonus on saving throws made against effects that cause him to become paralyzed, slowed, or entangled. This bonus increases by +1 for every four levels beyond 2nd. This ability replaces bravery.</p>", 
-            "name": "Agility", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Mobile Fighter/Agility", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"leaping-attack\">At 5th level, when a mobile fighter moves at least 5 feet prior to attacking, he gains a +1 bonus on attack and damage rolls. This bonus increases by +1 for every four levels beyond 5th. This ability replaces weapon training 1, 2, 3, and 4.</p>", 
-            "name": "Leaping Attack", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Mobile Fighter/Leaping Attack", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"rapid-attack\">At 11th level, a mobile fighter can combine a full attack action with a single move. He must forgo the attack at his highest bonus but may take the remaining attacks at any point during his movement. This movement provokes attacks of opportunity as normal. This ability replaces armor training 3.</p>", 
-            "name": "Rapid Attack", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Mobile Fighter/Rapid Attack", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"fleet-footed\">At 15th level, the mobile fighter's speed increases by 10 feet. He can take 10 on Acrobatics checks even while distracted or threatened, and can take 20 on an Acrobatics check once per day for every five fighter levels he possesses. This ability replaces armor training 4.</p>", 
-            "name": "Fleet Footed", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Mobile Fighter/Fleet Footed", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"whirlwind-blitz\">At 20th level, a mobile fighter can make a full-attack action as a standard action. He may also use the Whirlwind Attack feat as a standard action. This ability replaces weapon mastery.</p>", 
-            "name": "Whirlwind Blitz", 
-            "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Mobile Fighter/Whirlwind Blitz", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Advanced Player's Guide", 
-            "type": "ability"
-        }
-    ]
+  "body": "<p>Там, где некоторые бойцы сосредотачиваются на силе и необузданной мощи, мобильный воин полагается на быстроту и мобильность, скользя по полю боя, как стальной вихрь, и оставляя разрушение на своем пути.</p>",
+  "name": "Мобильный воин",
+  "source": "Advanced Player's Guide",
+  "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Mobile Fighter",
+  "type": "class_archetype",
+  "subtype": "fighter",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Ловкость (Экс):</b> На 2-м уровне мобильный воин получает бонус +1 на испытания, сделанные против эффектов, которые заставляют его стать парализованным, замедленным или запутанным. Этот бонус увеличивается на +1 за каждые четыре уровня после 2-го.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>",
+      "name": "Ловкость (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Mobile Fighter/Agility",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Agility"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Прыгающая Атака (Экс):</b> На 5-м уровне, когда мобильный воин перемещается по крайней мере на 5 футов до атаки, он получает бонус +1 к атакам и урону. Этот бонус увеличивается на +1 за каждые четыре уровня после 5-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 1, 2, 3 и 4.</p>",
+      "name": "Прыгающая Атака (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Mobile Fighter/Leaping Attack",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Leaping Attack"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Быстрая Атака (Экс):</b> На 11-м уровне мобильный воин может сочетать действие полной атаки с передвижением. Он должен отказаться от атаки со своим самым высоким БМА, но может применить оставшиеся атаки в любой момент его движения. Это движение провоцирует внеочередные атаки, как обычно.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 3.</p>",
+      "name": "Быстрая Атака (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Mobile Fighter/Rapid Attack",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Rapid Attack"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Быстроногий (Экс):</b> На 15-м уровне скорость мобильного воина увеличивается на 10 футов. Он может взять 10 на проверку Акробатики, даже когда отвлекается или ему что-то угрожает, и может взять 20 на проверку Акробатики один раз в день за каждые 5 уровней война, которыми он обладает.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 4.</p>",
+      "name": "Быстроногий (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Mobile Fighter/Fleet Footed",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Fleet Footed"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Истребляющий вихрь (Экс):</b> На 20-м уровне мобильный воин может совершать полную атаку в качестве основного действия. Он также может использовать навык Вихрь ударов в качестве основного действия.</p>\n<p class=\"indent\">Эта способность заменяет Истинный мастер оружия.</p>",
+      "name": "Истребляющий вихрь (Экс)",
+      "url": "pfsrd://Advanced Players Guide/Rules/Core Classes/Fighter/Fighter Archetypes/Mobile Fighter/Whirlwind Blitz",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Advanced Player's Guide",
+      "type": "ability",
+      "engName": "Whirlwind Blitz"
+    }
+  ],
+  "engName": "Mobile Fighter",
+  "translator": "Дмитрий Арепьев",
+  "helpers": [
+    {
+      "name": "Дмитрий Арепьев",
+      "alias": "https://vk.com/darkzayats",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Ловкость (Экс):</b> На 2-м уровне мобильный воин получает бонус +1 на испытания, сделанные против эффектов, которые заставляют его стать парализованным, замедленным или запутанным. Этот бонус увеличивается на +1 за каждые четыре уровня после 2-го.</p>\n<p class=\"indent\">Эта способность заменяет Храбрость.</p>\n<p class=\"indent\"><b>Прыгающая Атака (Экс):</b> На 5-м уровне, когда мобильный воин перемещается по крайней мере на 5 футов до атаки, он получает бонус +1 к атакам и урону. Этот бонус увеличивается на +1 за каждые четыре уровня после 5-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 1, 2, 3 и 4.</p>\n<p class=\"indent\"><b>Быстрая Атака (Экс):</b> На 11-м уровне мобильный воин может сочетать действие полной атаки с передвижением. Он должен отказаться от атаки со своим самым высоким БМА, но может применить оставшиеся атаки в любой момент его движения. Это движение провоцирует внеочередные атаки, как обычно.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 3.</p>\n<p class=\"indent\"><b>Быстроногий (Экс):</b> На 15-м уровне скорость мобильного воина увеличивается на 10 футов. Он может взять 10 на проверку Акробатики, даже когда отвлекается или ему что-то угрожает, и может взять 20 на проверку Акробатики один раз в день за каждые 5 уровней война, которыми он обладает.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 4.</p>\n<p class=\"indent\"><b>Истребляющий вихрь (Экс):</b> На 20-м уровне мобильный воин может совершать полную атаку в качестве основного действия. Он также может использовать навык Вихрь ударов в качестве основного действия.</p>\n<p class=\"indent\">Эта способность заменяет Истинный мастер оружия.</p>"
 }

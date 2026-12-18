@@ -1,101 +1,121 @@
 {
-    "body": "<p>Sometimes called a shield-vassal or shieldmaiden, the skirnir has learned to infuse his power into his shield.</p>", 
-    "name": "Skirnir", 
-    "source": "Ultimate Combat", 
-    "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir", 
-    "type": "class_archetype", 
-    "subtype": "magus", 
-    "sections": [
-        {
-            "body": "<p id=\"diminished-spellcasting\">A skirnir casts one fewer spell of each level than normal. If this reduces the number to 0, he may cast spells of that level only if his Intelligence allows bonus spells of that level. </p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Diminished Spellcasting", 
-            "type": "section", 
-            "name": "Diminished Spellcasting", 
-            "source": "Ultimate Combat"
-        }, 
-        {
-            "body": "<p id=\"arcane-bond\">At 1st level, a skirnir gains a shield (except for a tower shield) as an arcane bond item. This is identical to the wizard class ability, but the skirnir may only bond with a shield, not a familiar or other item. </p>", 
-            "name": "Arcane Bond", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Arcane Bond", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"arcane-pool\">At 1st level, a skirnir can use his arcane pool to grant an enhancement bonus to a weapon as normal, as well as to his shield, paying the arcane pool cost separately for each. At 5th level and above, he can also add the following shield special abilities: <i>animated</i>, <i>arrow catching</i>, <i>arrow deflection</i>, <i>bashing</i>, <i>blinding</i>, <i>fortification</i> (any), <i>reflecting</i>, <i>spell resistance</i> (any). </p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Arcane Pool", 
-            "type": "section", 
-            "name": "Arcane Pool", 
-            "source": "Ultimate Combat"
-        }, 
-        {
-            "body": "<p id=\"sorcerous-shield\">At 1st level, skirnirs are proficient with all types of shields, including tower shields, and do not suffer an arcane spell failure chance when casting magus spells while using a shield. They treat their magus levels as their fighter levels for the purpose of qualifying for shield-related feats. This ability replaces spell combat.</p>", 
-            "name": "Sorcerous Shield", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Sorcerous Shield", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"spellstrike\">At 1st level, a skirnir may use this ability with a weapon or shield bash attack.</p>", 
-            "name": "Spellstrike", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Spellstrike", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"shield-pool\">At 4th level, as a free action, a skirnir may spend 1 point from his arcane pool to add his shield bonus to AC (not including enhancement bonuses) on a concentration check to cast defensively. He may also use a touch attack or shield bash with his shield in conjunction with any pool strike magus arcana. This ability replaces spell recall.</p>", 
-            "name": "Shield Pool", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Shield Pool", 
-            "ability_types": {
-                "ability_type": "Extraordinary"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"spellshield\">At 7th level, as a standard action, a skirnir may store a magus spell in his shield by spending 1 point from his arcane pool per level of the spell. This functions as the <i>spell storing</i> weapon special ability, but activates only on a successful shield bash by the skirnir and is not limited to spells of 3rd level or less. This ability replaces knowledge pool.</p>", 
-            "name": "Spellshield", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Spellshield", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"shielded-spell-combat\">At 8th level, a skirnir gains the spell combat ability, but only when wielding his bonded shield. A skirnir may use his shield hand to perform somatic components for magus spells, forfeiting the shield's bonus to AC until the beginning of his next turn; if the bonded shield is a buckler, he retains its bonus to AC. At 14th level, he gains the benefits of improved spell combat.</p><p>At 19th level, he retains his shield's bonus to AC when using any type of shield with spell combat. This ability replaces improved spell combat, greater spell combat, and greater spell access.</p>", 
-            "name": "Shielded Spell Combat", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Shielded Spell Combat", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"greater-spellshield\">At 16th level, a skirnir may activate a stored spell as an immediate action after being struck in combat. He may choose to have the spell affect himself or the creature that struck him. This ability replaces counterstrike.</p>", 
-            "name": "Greater Spellshield", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Greater Spellshield", 
-            "ability_types": {
-                "ability_type": "Supernatural"
-            }, 
-            "source": "Ultimate Combat", 
-            "type": "ability"
-        }, 
-        {
-            "body": "<p id=\"magus-arcana\">The following magus arcana complement the skirnir archetype: arcane redoubt, arcane redoubt (greater), enduring blade (may use on weapon or shield), pool strike, pool strike (arcing, clinging, thundering), prescient defense, reflection. </p>", 
-            "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Magus Arcana", 
-            "type": "section", 
-            "name": "Magus Arcana", 
-            "source": "Ultimate Combat"
-        }
-    ]
+  "body": "<p>Иногда называемый Магическим Щитом, скирнир научился вливать свою силу в свой щит.</p>",
+  "name": "Скирнир",
+  "source": "Ultimate Combat",
+  "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir",
+  "type": "class_archetype",
+  "subtype": "magus",
+  "sections": [
+    {
+      "body": "<p class=\"indent\"><b>Слабое Колдовство (Diminished Spellcasting):</b> Скирнир произносит на одно заклинание каждого уровня меньше, чем обычно. Если это уменьшит число до 0, он может читать заклинания этого уровня, только если его <a href=\"/skill/intelligence\" class=\"link\">Интеллект</a> позволяет дополнительные заклинания этого уровня.</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Diminished Spellcasting",
+      "type": "section",
+      "name": "Слабое Колдовство (Diminished Spellcasting)",
+      "source": "Ultimate Combat",
+      "engName": "Diminished Spellcasting"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Мистическая Связь (Arcane Bond) (Св):</b> На 1-м уровне скирнир получает щит (кроме башенного щита) как предмет мистической связи. Это идентично способности класса <a href=\"/class/wizard\" class=\"link\">волшебник</a>, но скирнир может создать связь только со щитом, а не фамильяром или другим предметом.</p>",
+      "name": "Мистическая Связь (Arcane Bond) (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Arcane Bond",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Arcane Bond"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Магический Запас (Arcane Pool):</b> На 1-м уровне скирнир может использовать свой магический запас, чтобы дать бонус усиления как обычному оружию, так и своему щиту, оплачивая стоимость мистического пула отдельно для каждого. На 5-м уровне и выше он также может добавить щиту следующие особые способности: оживший, ловящий стрелы, отбивающий стрелы, ударный, ослепительный, укрепленный (любой), зеркальный, чароустойчивый (любой).</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Arcane Pool",
+      "type": "section",
+      "name": "Магический Запас (Arcane Pool)",
+      "source": "Ultimate Combat",
+      "engName": "Arcane Pool"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Волшебный Щит (Sorcerous Shield) (Экс):</b> На 1-м уровне скирниры владеют всеми типами щитов, включая башенные, и не получают шанс провала тайного заклинания при использовании заклинаний Колдуна при использовании щита. Они рассматривают свои уровни Колдуна как уровни <a href=\"/class/fighter\" class=\"link\">Воина</a>, для требований черт, связанные со щитом.</p>\n<p class=\"indent\">Эта способность заменяет Бой заклинанием.</p>",
+      "name": "Волшебный Щит (Sorcerous Shield) (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Sorcerous Shield",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Sorcerous Shield"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Удар заклинанием (Spellstrike) (Св):</b> На 1 уровне скирнир может использовать эту способность с оружием или щитом.</p>",
+      "name": "Удар заклинанием (Spellstrike) (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Spellstrike",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Spellstrike"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Запас Защиты (Shield Pool) (Экс):</b> На 4-м уровне в качестве свободного действия скирнир может потратить 1 очко из своего бонуса магического запаса, чтобы добавить свой бонус щита к КБ (не включая усиления) на проверку концентрации для защиты. Он также может использовать атаку касанием или удар щитом своим щитом в сочетании с любым вариантом магической тайной Удар Магического Запаса.</p>\n<p class=\"indent\">Эта способность заменяет Возвращение заклинания.</p>",
+      "name": "Запас Защиты (Shield Pool) (Экс)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Shield Pool",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Shield Pool"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Магия Щита (Spellshield) (Св):</b> На 7-м уровне в качестве основного действия скирнир может хранить заклинание Колдуна на своем щите, тратя 1 очко своего магического запаса на уровень заклинания. Это действует как особая способность оружия хранения чар, но активируется только при успешном ударе щитом скирнира и не ограничивается заклинаниями 3-го уровня или ниже.</p>\n<p class=\"indent\">Эта способность заменяет Запас Знаний. </p>",
+      "name": "Магия Щита (Spellshield) (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Spellshield",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Spellshield"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Бой заклинанием в Защите (Shielded Spell Combat) (Св):</b> На 8-м уровне скирнир получает боевую способность Бой заклинанием, но только когда он владеет своим связанным щитом. Скирнир может использовать свою руку со щитом для активации жестового компонента для заклинаний Колдуна, теряя бонус щита к КБ до начала своего следующего хода; если связанный щит является баклером, он сохраняет свой бонус к КБ. На 14-м уровне он получает преимущества способности Высшее Знание Заклинаний.</p>\n<p class=\"indent\">На 19 уровне он сохраняет бонус своего щита к КБ при использовании любого типа щита со способностью Бой заклинанием.</p>\n<p class=\"indent\">Эта способность заменяет Улучшенный бой заклинанием, Высший бой заклинанием и Высшее Знание Заклинаний.</p>",
+      "name": "Бой заклинанием в Защите (Shielded Spell Combat) (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Shielded Spell Combat",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Shielded Spell Combat"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Высшая Магия Щита (Greater Spellshield) (Св):</b> На 16 уровне скирнир может активировать сохраненное заклинание как прерывающее действие после удара в бою. Он может выбрать, чтобы заклинание воздействовало на себя или на существо, которое он поразил.</p>\n<p class=\"indent\">Эта способность заменяет Контрудар.</p>",
+      "name": "Высшая Магия Щита (Greater Spellshield) (Св)",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Greater Spellshield",
+      "ability_types": {
+        "ability_type": "Supernatural"
+      },
+      "source": "Ultimate Combat",
+      "type": "ability",
+      "engName": "Greater Spellshield"
+    },
+    {
+      "body": "<p class=\"indent\"><b>Mагические Тайны (Magus Arcana):</b> Следующие Mагические Тайны уточняют концепцию архетипа Скирнир: мистическая цитадель, высшая мистическая цитадель, несокрушимый клинок (можно использовать на оружии или щите), удар магического запаса, удар магического запаса (дуговой, долгий, громовой), предсказанная защита, отражение.</p>",
+      "url": "pfsrd://Ultimate Combat/Rules/Class Archetypes/Magus/Magus Archetypes/Skirnir/Magus Arcana",
+      "type": "section",
+      "name": "Mагические Тайны (Magus Arcana)",
+      "source": "Ultimate Combat",
+      "engName": "Magus Arcana"
+    }
+  ],
+  "engName": "Skirnir",
+  "translator": "Максим Максименко",
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ],
+  "description": "<p class=\"indent\"><b>Слабое Колдовство (Diminished Spellcasting):</b> Скирнир произносит на одно заклинание каждого уровня меньше, чем обычно. Если это уменьшит число до 0, он может читать заклинания этого уровня, только если его <a href=\"/skill/intelligence\" class=\"link\">Интеллект</a> позволяет дополнительные заклинания этого уровня.</p>\n<p class=\"indent\"><b>Мистическая Связь (Arcane Bond) (Св):</b> На 1-м уровне скирнир получает щит (кроме башенного щита) как предмет мистической связи. Это идентично способности класса <a href=\"/class/wizard\" class=\"link\">волшебник</a>, но скирнир может создать связь только со щитом, а не фамильяром или другим предметом.</p>\n<p class=\"indent\"><b>Магический Запас (Arcane Pool):</b> На 1-м уровне скирнир может использовать свой магический запас, чтобы дать бонус усиления как обычному оружию, так и своему щиту, оплачивая стоимость мистического пула отдельно для каждого. На 5-м уровне и выше он также может добавить щиту следующие особые способности: оживший, ловящий стрелы, отбивающий стрелы, ударный, ослепительный, укрепленный (любой), зеркальный, чароустойчивый (любой).</p>\n<p class=\"indent\"><b>Волшебный Щит (Sorcerous Shield) (Экс):</b> На 1-м уровне скирниры владеют всеми типами щитов, включая башенные, и не получают шанс провала тайного заклинания при использовании заклинаний Колдуна при использовании щита. Они рассматривают свои уровни Колдуна как уровни <a href=\"/class/fighter\" class=\"link\">Воина</a>, для требований черт, связанные со щитом.</p>\n<p class=\"indent\">Эта способность заменяет Бой заклинанием.</p>\n<p class=\"indent\"><b>Удар заклинанием (Spellstrike) (Св):</b> На 1 уровне скирнир может использовать эту способность с оружием или щитом.</p>\n<p class=\"indent\"><b>Запас Защиты (Shield Pool) (Экс):</b> На 4-м уровне в качестве свободного действия скирнир может потратить 1 очко из своего бонуса магического запаса, чтобы добавить свой бонус щита к КБ (не включая усиления) на проверку концентрации для защиты. Он также может использовать атаку касанием или удар щитом своим щитом в сочетании с любым вариантом магической тайной Удар Магического Запаса.</p>\n<p class=\"indent\">Эта способность заменяет Возвращение заклинания.</p>\n<p class=\"indent\"><b>Магия Щита (Spellshield) (Св):</b> На 7-м уровне в качестве основного действия скирнир может хранить заклинание Колдуна на своем щите, тратя 1 очко своего магического запаса на уровень заклинания. Это действует как особая способность оружия хранения чар, но активируется только при успешном ударе щитом скирнира и не ограничивается заклинаниями 3-го уровня или ниже.</p>\n<p class=\"indent\">Эта способность заменяет Запас Знаний. </p>\n<p class=\"indent\"><b>Бой заклинанием в Защите (Shielded Spell Combat) (Св):</b> На 8-м уровне скирнир получает боевую способность Бой заклинанием, но только когда он владеет своим связанным щитом. Скирнир может использовать свою руку со щитом для активации жестового компонента для заклинаний Колдуна, теряя бонус щита к КБ до начала своего следующего хода; если связанный щит является баклером, он сохраняет свой бонус к КБ. На 14-м уровне он получает преимущества способности Высшее Знание Заклинаний.</p>\n<p class=\"indent\">На 19 уровне он сохраняет бонус своего щита к КБ при использовании любого типа щита со способностью Бой заклинанием.</p>\n<p class=\"indent\">Эта способность заменяет Улучшенный бой заклинанием, Высший бой заклинанием и Высшее Знание Заклинаний.</p>\n<p class=\"indent\"><b>Высшая Магия Щита (Greater Spellshield) (Св):</b> На 16 уровне скирнир может активировать сохраненное заклинание как прерывающее действие после удара в бою. Он может выбрать, чтобы заклинание воздействовало на себя или на существо, которое он поразил.</p>\n<p class=\"indent\">Эта способность заменяет Контрудар.</p>\n<p class=\"indent\"><b>Mагические Тайны (Magus Arcana):</b> Следующие Mагические Тайны уточняют концепцию архетипа Скирнир: мистическая цитадель, высшая мистическая цитадель, несокрушимый клинок (можно использовать на оружии или щите), удар магического запаса, удар магического запаса (дуговой, долгий, громовой), предсказанная защита, отражение.</p>"
 }
