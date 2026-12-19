@@ -1,12 +1,13 @@
 export type BookGroup =
-  | 'rulebook'
-  | 'player_companion'
-  | 'campaign_setting'
+  | 'core'
+  | 'setting'
+  | 'companion'
   | 'adventure_path'
   | 'module'
-  | 'society'
+  | 'pfs'
+  | '3pp'
   | 'other';
-
+  
 export interface BookMeta {
   abbr: string;
   engTitle: string;
@@ -30,8 +31,10 @@ export const BOOK_GROUP_LABELS: Record<BookGroup, string> = {
   adventure_path: 'Пути приключений (Adventure Path)',
   module: 'Модули (Module)',
   society: 'Общество Следопытов (PFS)',
+  '3pp': 'Сторонние издательства (3pp)',
   other: 'Прочие источники',
 };
+
 
 
 export const BOOKS_CATALOG: Record<string, BookMeta> = {
@@ -383,7 +386,7 @@ export const BOOKS_CATALOG: Record<string, BookMeta> = {
   dragons_demand: {
     abbr: "DD",
     engTitle: "The Dragon's Demand",
-    ruTitle: "Требование дракона",
+    ruTitle: "Ультиматум дракона",
     group: "module",
     year: 2013,
     description: "This article is about the Pathfinder Modules adventure for the Pathfinder Roleplaying Game. For the Pathfinder Adventure Card Game adventure path, see Core Set. The Dragon's Demand, a dungeon and wilderness adventure for 1st-level characters written by Mike Shel, was released in July 2013. This adventure marks a...",
@@ -657,7 +660,7 @@ export const BOOKS_CATALOG: Record<string, BookMeta> = {
     abbr: "LM",
     engTitle: "Legendary Mediums",
     ruTitle: "Легендарные медиумы",
-    group: "other",
+    group: "3pp",
     year: null,
     description: "For other meanings of \"spirit\", please see spirit (disambiguation). A spirit is part of a broad classification of creatures that defies precise definition. Some are composed of and defined by their spiritual essence, and often lack a corporeal form.⁠⁠⁠ Some are ephemeral,⁠⁠ others are not.⁠ In other definitions, such...",
   },
@@ -1141,6 +1144,151 @@ export const BOOKS_CATALOG: Record<string, BookMeta> = {
     year: 2015,
     description: "Weapon Master's Handbook, a Pathfinder Player Companion written by Alexander Augunas and David N. Ross, was released on November 18, 2015.",
   },
+    villain_codex: {
+    abbr: "VC",
+    engTitle: "Villain Codex",
+    ruTitle: "Кодекс злодеев",
+    group: "rulebook",
+    year: 2016,
+    description: "Справочник основной линейки Pathfinder RPG с организациями антагонистов, блоками параметров и архетипами злодеев.",
+  },
+  construct_handbook: {
+    abbr: "CH",
+    engTitle: "Construct Handbook",
+    ruTitle: "Справочник по конструктам",
+    group: "campaign_setting",
+    year: 2018,
+    description: "Дополнение линейки Campaign Setting, посвящённое созданию, модификации и применению конструктов.",
+  },
+  path_of_the_hellknight: {
+    abbr: "PotH",
+    engTitle: "Path of the Hellknight",
+    ruTitle: "Путь Рыцаря Преисподней",
+    group: "campaign_setting",
+    year: 2016,
+    description: "Книга линейки Campaign Setting об орденах Рыцарей Преисподней, их цитаделях, догмах и опциях персонажей.",
+  },
+  pathfinder_society_field_guide: {
+    abbr: "PSFG",
+    engTitle: "Pathfinder Society Field Guide",
+    ruTitle: "Полевое руководство Общества Следопытов",
+    group: "campaign_setting",
+    year: 2011,
+    description: "Руководство линейки Campaign Setting по фракциям, снаряжению, архетипам и престиж-классам Общества Следопытов.",
+  },
+  qadira_jewel_of_the_east: {
+    abbr: "QJoE",
+    engTitle: "Qadira, Jewel of the East",
+    ruTitle: "Кадира, жемчужина Востока",
+    group: "campaign_setting",
+    year: 2017,
+    description: "Региональный справочник линейки Campaign Setting о Кадире, её культуре, магии и архетипах.",
+  },
+  antihero_handbook: {
+    abbr: "AH",
+    engTitle: "Antihero's Handbook",
+    ruTitle: "Справочник антигероя",
+    group: "player_companion",
+    year: 2017,
+    description: "Дополнение линейки Player Companion с чертами, архетипами и опциями для неоднозначных и тёмных героев.",
+  },
+  blood_of_beasts: {
+    abbr: "BotB",
+    engTitle: "Blood of the Beast",
+    ruTitle: "Кровь зверя",
+    group: "player_companion",
+    year: 2016,
+    description: "Дополнение линейки Player Companion, посвящённое звероподобным народам Голариона и их архетипам.",
+  },
+  blood_of_the_coven: {
+    abbr: "BotC",
+    engTitle: "Blood of the Coven",
+    ruTitle: "Кровь ковена",
+    group: "player_companion",
+    year: 2017,
+    description: "Дополнение линейки Player Companion о ведьмах, подменышах, ковенах, ритуалах и проклятиях.",
+  },
+  dragon_empires_primer: {
+    abbr: "DEP",
+    engTitle: "Dragon Empires Primer",
+    ruTitle: "Введение в Империи Драконов",
+    group: "player_companion",
+    year: 2012,
+    description: "Дополнение линейки Player Companion для создания персонажей родом с континента Тянь-Ша.",
+  },
+  haunted_heroes_handbook: {
+    abbr: "HHH",
+    engTitle: "Haunted Heroes Handbook",
+    ruTitle: "Справочник одержимых героев",
+    group: "player_companion",
+    year: 2016,
+    description: "Дополнение линейки Player Companion об одержимости, проклятых реликвиях и связи с миром духов.",
+  },
+  heroes_from_the_fringe: {
+    abbr: "HftF",
+    engTitle: "Heroes from the Fringe",
+    ruTitle: "Герои окраин",
+    group: "player_companion",
+    year: 2018,
+    description: "Дополнение линейки Player Companion о нечеловеческих культурах за пределами региона Внутреннего моря.",
+  },
+  heroes_of_golarion: {
+    abbr: "HoG",
+    engTitle: "Heroes of Golarion",
+    ruTitle: "Герои Голариона",
+    group: "player_companion",
+    year: 2019,
+    description: "Дополнение линейки Player Companion с опциями персонажей из отдалённых уголков Голариона.",
+  },
+  heroes_of_the_darklands: {
+    abbr: "HotD",
+    engTitle: "Heroes of the Darklands",
+    ruTitle: "Герои Темноземья",
+    group: "player_companion",
+    year: 2017,
+    description: "Дополнение линейки Player Companion для выживания и приключений в подземных царствах Темноземья.",
+  },
+  heroes_of_the_high_court: {
+    abbr: "HotHC",
+    engTitle: "Heroes of the High Court",
+    ruTitle: "Герои высшего двора",
+    group: "player_companion",
+    year: 2017,
+    description: "Дополнение линейки Player Companion о придворных интригах, дипломатии и архетипах знати.",
+  },
+  inner_sea_premier: {
+    abbr: "ISP",
+    engTitle: "Inner Sea Primer",
+    ruTitle: "Введение во Внутреннее море",
+    group: "player_companion",
+    year: 2010,
+    description: "Дополнение линейки Player Companion с обзором народов, стран и архетипов региона Внутреннего моря.",
+  },
+  potions_and_poisons: {
+    abbr: "PP",
+    engTitle: "Potions & Poisons",
+    ruTitle: "Зелья и яды",
+    group: "player_companion",
+    year: 2017,
+    description: "Дополнение линейки Player Companion об эликсирах, настойках, ядах, снадобьях и связанных архетипах.",
+  },
+  everyman_minis_investigator_options: {
+    abbr: "EMIO",
+    engTitle: "Everyman Minis - Investigator Options",
+    ruTitle: "Everyman Minis: Опции следователя",
+    group: "3pp",
+    year: null,
+    description: "Дополнение стороннего издательства (3pp) с дополнительными архетипами и опциями для класса следователя.",
+  },
+  starter: {
+    abbr: "BB",
+    engTitle: "Beginner Box",
+    ruTitle: "Стартовый набор",
+    group: "rulebook",
+    year: 2011,
+    description: "The Beginner Box, a Pathfinder Roleplaying Game product designed for new players, was released in October 2011. It won the Gold 2012 Product of the Year ENnie Award, as well as Gold ENnie Awards for best cover art and best production values. It is in its second printing, which was published in November 2013.",
+  },
+
   wilderness_origins: {
     abbr: "WO",
     engTitle: "Wilderness Origins",
@@ -1168,6 +1316,7 @@ const KNOWN_GROUPS = new Set<BookGroup>([
   'adventure_path',
   'module',
   'society',
+  '3pp',
 ]);
 
 function makeFallbackAbbr(words: string[]): string {

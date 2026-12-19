@@ -1,1079 +1,155 @@
 {
-    "body": "<p>Наследники врожденной магии, избранники богов, потомки чудовищ, пешки судьбы или просто ошибки природы - чародеи носят в себе магию и обладают силой, доступной мало кому из смертных.</p><p>Их врожденная магия опасна и в любой момент может вырваться из-под контроля, поэтому они неустанно работают над собой, постепенно усмиряя и раскрывая свой дар и достигая небывалых высот на поприще колдовства. Чародеи наделены очень разными способностями - и очень по-разному ими пользуются. Одни пытаются контролировать свои силы при помощи медитаций и железной дисциплины, становясь в итоге хозяевами своего дара; другие полностью отдаются магии, позволяя ей управлять своей жизнью, что нередко приводит к разрушительным последствиям.</p><p>В любом случае чародеи живут тем, что другие заклинатели с трудом осваивают за многие годы: для них магия - это сама жизнь, а не искусство, которому они учились с большим трудом.</p>", 
-    "name": "Чародей", 
-    "source": "Core Rulebook", 
-    "url": "pfsrd://Core Rulebook/Classes/Sorcerer", 
-    "type": "class", 
-    "image": "Sorcerer.png", 
-    "subtype": "core", 
-    "hit_die": "d6", 
-    "alt": "Seoni", 
-    "sections": [
-        {
-            "body": "<p>Чародеи знают мало заклинаний, но умеют применять их часто, что делает их устрашающей боевой силой. По мере расширения своего репертуара чар они обнаруживают новые и необычные способы их применения, редко замечаемые другими заклинателями. Благодаря своему наследию чародеи получают дополнительные способности, отличающие их друг от друга.</p>", 
-            "source": "Core Rulebook", 
-            "type": "section", 
-            "name": "Роль"
-        }, 
-        {
-            "body": "<p>В следующей таблице указано начальное количество золотых монет для персонажей-чародеев. Кроме того, каждый персонаж начинает игру с одеждой стоимостью 10 зм или меньше.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<table><caption>Таблица: Стартовое богатство</caption><thead><tr><th>Класс</th><th>Стартовое богатство</th><th>В среднем</th></tr></thead><tr class=\"even\"><td>Чародей</td><td>2d6 x 10 зм</td><td>70 зм</td></tr></table>", 
-                    "source": "Core Rulebook", 
-                    "type": "table"
-                }
-            ], 
-            "name": "Стартовое богатство", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>Блеф (Хар), Запугивание (Хар), Знание (магия) (Инт), Использование магических устройств (Хар), Колдовство (Инт), Оценка (Инт), Полет (Лвк), Профессия (Мдр), Ремесло (Инт)</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p>2 + модификатор Интеллекта.</p>", 
-                    "type": "section", 
-                    "sections": [
-                        {
-                            "body": "<table id=\"table-3-14-sorcerer\"><caption>Таблица: Чародей</caption><thead><tr><th rowspan=\"2\">Уровень</th><th rowspan=\"2\">БМА</th><th rowspan=\"2\">Стойкость</th><th rowspan=\"2\">Реакция</th><th rowspan=\"2\">Воля</th><th rowspan=\"2\">Прочее</th><th colspan=\"9\">Заклинания в день (по кругам)</th></tr><tr><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead><tr class=\"odd\"><td>1</td><td>+0</td><td>+0</td><td>+0</td><td>+2</td><td style=\"white-space: normal;\">Дар наследия, фокусы, заклинания без реагентов</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>2</td><td>+1</td><td>+0</td><td>+0</td><td>+3</td><td style=\"white-space: normal;\"></td><td>4</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>3</td><td>+1</td><td>+1</td><td>+1</td><td>+3</td><td style=\"white-space: normal;\">Дар наследия, заклинание наследия</td><td>5</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>4</td><td>+2</td><td>+1</td><td>+1</td><td>+4</td><td style=\"white-space: normal;\"></td><td>6</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>5</td><td>+2</td><td>+1</td><td>+1</td><td>+4</td><td style=\"white-space: normal;\">Заклинание наследия</td><td>6</td><td>4</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>6</td><td>+3</td><td>+2</td><td>+2</td><td>+5</td><td style=\"white-space: normal;\"></td><td>6</td><td>5</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>7</td><td>+3</td><td>+2</td><td>+2</td><td>+5</td><td style=\"white-space: normal;\">Черта наследия, заклинание наследия</td><td>6</td><td>6</td><td>4</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>8</td><td>+4</td><td>+2</td><td>+2</td><td>+6</td><td style=\"white-space: normal;\"></td><td>6</td><td>6</td><td>5</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>9</td><td>+4</td><td>+3</td><td>+3</td><td>+6</td><td style=\"white-space: normal;\">Дар наследия, заклинание наследия</td><td>6</td><td>6</td><td>6</td><td>4</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>10</td><td>+5</td><td>+3</td><td>+3</td><td>+7</td><td style=\"white-space: normal;\"></td><td>6</td><td>6</td><td>6</td><td>5</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>11</td><td>+5</td><td>+3</td><td>+3</td><td>+7</td><td style=\"white-space: normal;\">Заклинание наследия</td><td>6</td><td>6</td><td>6</td><td>6</td><td>4</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>12</td><td>+6/+1</td><td>+4</td><td>+4</td><td>+8</td><td style=\"white-space: normal;\"></td><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>13</td><td>+6/+1</td><td>+4</td><td>+4</td><td>+8</td><td style=\"white-space: normal;\">Черта наследия, заклинание наследия</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>4</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>14</td><td>+7/+2</td><td>+4</td><td>+4</td><td>+9</td><td style=\"white-space: normal;\"></td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td><td>3</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>15</td><td>+7/+2</td><td>+5</td><td>+5</td><td>+9</td><td style=\"white-space: normal;\">Дар наследия, заклинание наследия</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>4</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>16</td><td>+8/+3</td><td>+5</td><td>+5</td><td>+10</td><td style=\"white-space: normal;\"></td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td><td>3</td><td>&mdash;</td></tr><tr class=\"odd\"><td>17</td><td>+8/+3</td><td>+5</td><td>+5</td><td>+10</td><td style=\"white-space: normal;\">Заклинание наследия</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>4</td><td>&mdash;</td></tr><tr class=\"even\"><td>18</td><td>+9/+4</td><td>+6</td><td>+6</td><td>+11</td><td style=\"white-space: normal;\"></td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td><td>3</td></tr><tr class=\"odd\"><td>19</td><td>+9/+4</td><td>+6</td><td>+6</td><td>+11</td><td style=\"white-space: normal;\">Черта наследия, заклинание наследия</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>4</td></tr><tr class=\"even\"><td>20</td><td>+10/+5</td><td>+6</td><td>+6</td><td>+12</td><td style=\"white-space: normal;\">Дар наследия</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td></tr></table>", 
-                            "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Class Skills/Skill Ranks per Level/Table Sorcerer", 
-                            "type": "table", 
-                            "name": "Таблица: Чародей", 
-                            "source": "Core Rulebook"
-                        }, 
-                        {
-                            "body": "<table id=\"table-3-15-sorcerer-spells-known\"><caption>Таблица: Количество известных чародею заклинаний</caption><thead><tr><th rowspan=\"2\">Уровень</th><th colspan=\"10\">Число известных заклинаний (по кругам)</th></tr><tr><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead><tr class=\"odd\"><td>1</td><td>4</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>2</td><td>5</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>3</td><td>5</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>4</td><td>6</td><td>3</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>5</td><td>6</td><td>4</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>6</td><td>7</td><td>4</td><td>2</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>7</td><td>7</td><td>5</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>8</td><td>8</td><td>5</td><td>3</td><td>2</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>9</td><td>8</td><td>5</td><td>4</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>10</td><td>9</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>11</td><td>9</td><td>5</td><td>5</td><td>4</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>12</td><td>9</td><td>5</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>13</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>14</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>3</td><td>2</td><td>1</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>15</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>16</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td>2</td><td>1</td><td>&mdash;</td></tr><tr class=\"odd\"><td>17</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td>3</td><td>2</td><td>&mdash;</td></tr><tr class=\"even\"><td>18</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td>3</td><td>2</td><td>1</td></tr><tr class=\"odd\"><td>19</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td></tr><tr class=\"even\"><td>20</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td></tr></table>", 
-                            "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Class Skills/Skill Ranks per Level/Table Sorcerer Spells Known", 
-                            "type": "table", 
-                            "name": "Таблица: Количество известных чародею заклинаний", 
-                            "source": "Core Rulebook"
-                        }
-                    ], 
-                    "name": "Пункты навыков за уровень", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Классовые навыки", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>У класса Чародей есть следующие особенности.</p>", 
-            "type": "section", 
-            "sections": [
-                {
-                    "body": "<p>Чародей умеет обращаться со всем простым оружием, но не может использовать доспехи и щиты. Доспехи мешают чародеям делать жесты, необходимые для применения заклинаний, что может привести к провалу при их сотворении.</p>", 
-                    "source": "Core Rulebook", 
-                    "type": "section", 
-                    "name": "Ношение брони и обращение с оружием"
-                }, 
-                {
-                    "body": "<p id=\"spells-sorcerer\">Чародей умеет творить мистические заклинания из списка. Он может сотворить любое известное ему заклинание, не готовя его заранее. Чтобы освоить или применить заклинание, чародею нужно значение Харизмы, равное минимум 10 + круг заклинания. СЛ испытания против заклинаний чародея равна 10 + круг заклинания + модификатор его Харизмы.</p><p>Подобно другим заклинателям, чародей может применять ограниченное количество заклинаний каждого круга в день. Его базовый дневной запас заклинаний приведен в таблице «Чародей».</p><p>Кроме того, он получает дополнительные заклинания в день, если у него достаточно высокая Харизма (см. таблицу «Модификаторы характеристики и дополнительные заклинания»).</p><p>Каждый чародей знает весьма ограниченное количество заклинаний. На 1 уровне он узнает четыре заклинания 0 круга и два - 1 круга (по своему выбору). На каждом следующем уровне он изучает одно или более новых заклинаний, как показано в таблице «Количество известных чародею заклинаний». В отличие от количества заклинаний в день, количество известных чародею заклинаний от его Харизмы не зависит: цифры в таблице фиксированные. Эти заклинания можно взять как из общего списка чародея/волшебника, так и получить из необычных источников.</p><p>Начиная с 4 уровня и далее на каждом четном уровне (6, 8 и т. д.) чародей может заменить одно из известных ему заклинаний каким-то другим. При этом он теряет прежнее и получает взамен новое. Круг обоих заклинаний должен быть одинаковым. Каждый раз чародей может заменить только одно заклинание и выбирает, делать ли это, в тот момент, когда получает новые заклинания на этом уровне.</p><p>В отличие от волшебника или жреца, чародею нет нужды заранее готовить свои заклинания. Он всегда может сотворить любое известное ему заклинание, если еще не израсходовал свой дневной запас чар соответствующего круга.</p>", 
-                    "source": "Core Rulebook", 
-                    "type": "section", 
-                    "name": "Заклинания"
-                }, 
-                {
-                    "body": "<p id=\"bloodline\">У каждого чародея есть внутренний источник магии, от которого исходят его заклинания, дополнительные черты, дополнительный классовый навык и другие способности. Этот источник обычно появляется благодаря кровному родству с волшебным существом или особым его участием в семейной истории чародея. Возможно, чародей состоит в дальнем родстве с драконом, а быть может, его дедушка заключил сделку с дьяволом. Каким бы ни был источник, влияние наследия проявляется по мере набора чародеем опыта. Свое наследие он выбирает на 1 уровне чародея, и этот выбор нельзя впоследствии изменить.</p><p>На 3 уровне и каждые два уровня после этого чародей получает дополнительное заклинание, зависящее от его наследия. Эти чары идут в дополнение к тем, что указаны в таблице «Количество известных чародею заклинаний». Их нельзя заменять на другие на более высоких уровнях.</p><p>На 7 уровне и каждые шесть уровней после этого чародей получает дополнительную черту, выбранную из списка, соответствующего его наследию. Чародей должен соответствовать всем требованиям такой черты.</p>", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Class Features/Bloodline", 
-                    "type": "section", 
-                    "name": "Наследие", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p id=\"cantrips-sorcerer\">Чародеи знают некоторое количество фокусов (заклинаний 0 круга), как указано в таблице «Количество известных чародею заклинаний». Эти заклинания похожи на любые другие, но они не тратятся при применении, и их можно использовать сколько угодно раз в день.</p>", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Class Features/Cantrips", 
-                    "type": "section", 
-                    "name": "Фокусы", 
-                    "source": "Core Rulebook"
-                }, 
-                {
-                    "body": "<p id=\"eschew-materials\">На 1 уровне чародей получает черту Заклинания без реагентов в качестве дополнительной.</p>", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Class Features/Eschew Materials", 
-                    "type": "section", 
-                    "name": "Заклинания без реагентов", 
-                    "source": "Core Rulebook"
-                }
-            ], 
-            "name": "Классовые особенности", 
-            "source": "Core Rulebook"
-        }, 
-        {
-            "body": "<p>Приведенные примеры наследия представляют лишь некоторые из возможных источников сил чародеев. Если не указано иного, то считается, что у большинства чародеев мистическое наследие.</p>", 
-            "name": "Наследия чародеев", 
-            "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines", 
-            "type": "section", 
-            "source": "Core Rulebook", 
-            "sections": [
-                {
-                    "body": "<p>В вас течет кровь странных и чуждых существ. Вы причудливо мыслите и находите неожиданные решения проблем. Со временем наследие начинает проявляться и в самом вашем теле.</p>", 
-                    "name": "Противоестественное наследие", 
-                    "source": "Core Rulebook", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Aberrant", 
-                    "type": "section", 
-                    "subtype": "sorcerer_bloodline", 
-                    "sections": [
-                        {
-                            "body": "<p>Знание (подземелья).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Классовый навык"
-                        }, 
-                        {
-                            "body": "<p><i>увеличение гуманоида</i> (3), <i>увидеть невидимое</i> (5), <i>полиглот</i> (7), <i>черные щупальца</i> (9), <i>слабоумие</i> (11), <i>вуаль</i> (13), <i>планарный переход</i> (15), <i>сокрытие разума</i> (17), <i>метаморфоза</i> (19)</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные заклинания"
-                        }, 
-                        {
-                            "body": "<p>Безмолвное заклинание, Боевая магия, Захват+, Мастер кулачного боя, Разоружение+, Стальная воля, Улучшенная инициатива, Эксперт (Знание (подземелья)).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные черты"
-                        }, 
-                        {
-                            "body": "<p>Когда вы применяете заклинание подшколы полиморфизма, увеличивайте его длительность на 50% (минимум 1 раунд).</p><p>Этот эффект не складывается с эффектом, полученным от черты Длительного заклинания.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Талант наследия"
-                        }, 
-                        {
-                            "body": "<p>Чародеи с противоестественным наследием постепенно проявляют свою чуждость все больше и больше, хотя заметить это можно, только когда они активно используют свои способности.</p>", 
-                            "type": "section", 
-                            "sections": [
-                                {
-                                    "body": "<p>Начиная с 1 уровня вы можете в качестве основного действия выпустить в цель в радиусе 30 футов от вас кислотный луч. Это является дистанционной атакой касанием. Луч наносит 1d6 урона кислотой + 1 за каждые два уровня чародея.</p><p>Вы можете применять эту способность 3 + модификатор вашей Харизмы раз в день.</p>", 
-                                    "name": "Кислотный луч", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Aberrant/Bloodline Powers/Acidic Ray", 
-                                    "ability_types": {
-                                        "ability_type": "Spell-Like"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 3 уровне ваша зона досягаемости увеличивается на 5 футов для атак касанием в ближнем бою. Контролируемая вами зона при этом не увеличивается. На 11 уровне она увеличивается еще на 5 футов (суммарно 10), а на 17 - еще на 5 (суммарно на 15).</p>", 
-                                    "name": "Длинные конечности", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Aberrant/Bloodline Powers/Long Limbs", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 9 уровне ваша анатомия меняется, что дает вам 25%-ный шанс избежать критического удара или атаки исподтишка (они будут считаться обычным попаданием). На 13 уровне этот шанс возрастает до 50%.</p>", 
-                                    "name": "Необычная анатомия", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Aberrant/Bloodline Powers/Unusual Anatomy", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 15 уровне вы получаете УкМ, равную уровню чародея + 10.</p>", 
-                                    "name": "Противоестественное сопротивление", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Aberrant/Bloodline Powers/Alien Resistance", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 20 уровне строение вашего тела неестественно преображается. Теперь вы невосприимчивы к критическим ударам и атакам исподтишка. Кроме того, у вас появляется слепозрение (60 футов) и снижение урона 5/-.</p>", 
-                                    "name": "Неестественное тело", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Aberrant/Bloodline Powers/Aberrant Form", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }
-                            ], 
-                            "name": "Дары наследия", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>Несколько поколений назад ваши предки подверглись демоническому влиянию. Оно проявляется во всех ваших родственниках, но в вас особенно сильно. Такое наследие часто подталкивает к хаосу или злу, но ваша собственная судьба (и мировоззрение) зависят только от вас.</p>", 
-                    "name": "Демоническое наследие", 
-                    "source": "Core Rulebook", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Abyssal", 
-                    "type": "section", 
-                    "subtype": "sorcerer_bloodline", 
-                    "sections": [
-                        {
-                            "body": "<p>Знание (планы).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Классовый навык"
-                        }, 
-                        {
-                            "body": "<p><i>устрашение</i> (3), <i>бычья сила</i> (5), <i>ярость</i> (7), <i>каменная кожа</i> (9), <i>возвращение</i> (11), <i>трансформация</i> (13), <i>высшая телепортация</i> (15), <i>нечестивая аура</i> (17), <i>призыв чудовища IX</i> (19).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные заклинания"
-                        }, 
-                        {
-                            "body": "<p>Бойня, Внушительная стойкость, Мощное заклинание, Разрушение+, Сокрушительный удар, Таран+, Усиленный призыв, Эксперт (Знание (планы)).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные черты"
-                        }, 
-                        {
-                            "body": "<p>Когда вы применяете заклинание подшкоды призывания, все призванные существа получают СУ/добро, равное 1/2 вашего уровня чародея (минимум 1). Это СУ не складывается с любым имеющимся у таких существ СУ.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Талант наследия"
-                        }, 
-                        {
-                            "body": "<p>Некоторые считают вас одержимым, но вы-то знаете, что это не так. Демоническое влияние вашей крови растет, и вы обретаете все новые силы.</p>", 
-                            "type": "section", 
-                            "sections": [
-                                {
-                                    "body": "<p>На 1 уровне вы можете отращивать когти в качестве свободного действия. Они считаются естественным оружием и позволяют вам проводить в качестве полной атаки две атаки с вашим полным БМА. При попадании когти наносят 1d4 урона каждый (1d3, если вы небольшого размера) плюс модификатор Силы.</p><p>На 5 уровне эти когти становятся магическим оружием, что учитывается при преодолении СУ.</p><p>На 7 уровне базовый урон от когтей возрастает до 1d6, если вы среднего размера, и до 1d4, если небольшого.</p><p>На 11 уровне эти когти становятся огненным оружием и наносят при попадании дополнительно 1d6 урона огнем.</p><p>Вы можете применять эту способность 3 + модификатор вашей Харизмы раундов в день. Эти раунды необязательно должны идти подряд.</p>", 
-                                    "name": "Когти", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Abyssal/Bloodline Powers/Claws", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 3 уровне вы получаете устойчивость 5 к электричеству и +2 к испытаниям против яда.</p><p>На 9 уровне устойчивость к электричеству увеличивается до 10, а бонус к испытаниям против яда до +4.</p>", 
-                                    "name": "Демоническая устойчивость", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Abyssal/Bloodline Powers/Demon Resistances", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 9 уровне вы получаете +2 (врожденый) к Силе. Этот модификатор возрастает до +4 на 13 уровне и до +6 на 17.</p>", 
-                                    "name": "Сила Бездны", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Abyssal/Bloodline Powers/Strength of the Abyss", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 15 уровня, когда вы используете заклинание призыв чудовища и призываете существ подтипа «демон» или с шаблоном «бестия», появляется на одно соответствующее существо больше.</p>", 
-                                    "name": "Больше призванных", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Abyssal/Bloodline Powers/Added Summonings", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 20 уровне сила Бездны преисполняет вас. У вас появляется невосприимчивость к электричеству и яду, устойчивость 10 к кислоте, холоду и огню, а также телепатия, позволяющая вам общаться с любым существом, говорящим на каком-либо языке, в пределах 60 футов.</p>", 
-                                    "name": "Демоническая мощь", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Abyssal/Bloodline Powers/Demonic Might", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }
-                            ], 
-                            "name": "Дары наследия", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>Ваша семья издавна занималась магией и мистическими искусствами. Хотя многие из ваших родственников были волшебниками, сами вы освоили магию без специального обучения.</p>", 
-                    "name": "Мистическое наследие", 
-                    "source": "Core Rulebook", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Arcane", 
-                    "type": "section", 
-                    "subtype": "sorcerer_bloodline", 
-                    "sections": [
-                        {
-                            "body": "<p>Знание (одно любое).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Классовый навык"
-                        }, 
-                        {
-                            "body": "<p><i>опознание</i> (3), <i>невидимость</i> (5), <i>рассеивание магии</i> (7), <i>дверь в пространстве</i> (9), <i>дальний перелет</i> (11), <i>истинное зрение</i> (13), <i>высшая телепортация</i> (15), <i>слово силы: шок</i> (17), <i>желание</i> (19).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные заклинания"
-                        }, 
-                        {
-                            "body": "<p>Безжестовое заклинание, Боевая магия, Любимая школа магии, Мастер контрзаклинаний, Написание свитков, Стальная воля, Улучшенная инициатива, Эксперт (Знание (магия)).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные черты"
-                        }, 
-                        {
-                            "body": "<p>Когда вы применяете метамагическую черту, увеличивающую круг заклинания хотя бы на один, СЛ испытаний против этого заклинания возрастает на +1. Этот модификатор не применяется дважды к одному заклинанию и не складывается с полученным от черты Повышенное заклинание.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Талант наследия"
-                        }, 
-                        {
-                            "body": "<p>Magic comes naturally to you, but as you gain levels you must take care to prevent the power from overwhelming you. </p>", 
-                            "type": "section", 
-                            "sections": [
-                                {
-                                    "body": "<p>На 1 уровне вы обретаете мистическую связь, как у волшебника уровня, равного вашему уровню чародея. Классы чародея и волшебника для вас складываются при определении свойств вашего фамильяра или предмета силы. Вы не можете при этом иметь одновременно и фамильяра, и предмет силы.</p><p>Раз в день ваш предмет силы позволяет вам дополнительный раз применить любое известное вам заклинание (в отличие от волшебника, который с помощью предмета силы может применить любое заклинание из своей книги заклинаний).</p>", 
-                                    "name": "Мистическая связь", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Arcane/Bloodline Powers/Arcane Bond", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 3 уровне вы можете применять одну известную вам метамагическую черту, не увеличивая время сотворения заклинания. При этом вы все равно используете ячейку более высокого круга. Эту способность вы можете применять один раз в день на З уровне и еще по разу в день за каждые четыре уровня чародея выше 3, до максимума в 5 раз в день на 19 уровне.</p><p>На 20 уровне эта способность заменяется мистическим апофеозом.</p>", 
-                                    "name": "Адепт метамагии", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Arcane/Bloodline Powers/Metamagic Adept", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 9 уровне вы можете добавить к известным вам заклинаниям любое из списка чародея/волшебника. Это заклинание должно быть доступного вам круга.</p><p>Вы также осваиваете одно дополнительное заклинание на 13 и 17 уровнях.</p>", 
-                                    "name": "Новые чары", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Arcane/Bloodline Powers/New Arcana", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 15 уровне вы выбираете одну школу магии. СЛ испытаний против ваших заклинаний этой школы увеличивается на 2. Этот бонус складывается с полученным от черты Любимой школы магии.</p>", 
-                                    "name": "Сильная школа", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Arcane/Bloodline Powers/School Power", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 20 уровне ваше тело наполняется мистической силой. Вы можете применять любые метамагические черты, не увеличивая время сотворения заклинания, хотя вам по-прежнему нужны для этого ячейки более высокого круга. Применяя волшебные предметы с зарядами, вы можете вместо их зарядов применять ячейки заклинаний. За каждые три круга потраченных ячеек вы экономите один заряд многозарядного предмета.</p>", 
-                                    "name": "Мистический апофеоз", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Arcane/Bloodline Powers/Arcane Apotheosis", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }
-                            ], 
-                            "name": "Дары наследия", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>Ваш род благословили небесные силы, воплотившись в вашем предке или как-то иначе вмешавшись в вашу жизнь. Хотя их дары подталкивают вас к пути добра, вы все же сами являетесь владыкой своей судьбы (и мировоззрения).</p>", 
-                    "name": "Небесное наследие", 
-                    "source": "Core Rulebook", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Celestial", 
-                    "type": "section", 
-                    "subtype": "sorcerer_bloodline", 
-                    "sections": [
-                        {
-                            "body": "<p>Лечение.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Классовый навык"
-                        }, 
-                        {
-                            "body": "<p><i>благословение</i> (3), <i>устойчивость к стихии</i> (5), <i>магический круг против зла</i> (7), <i>снятие проклятия</i> (9), <i>огненный столп</i> (11), <i>высшее рассеивание магии</i> (13), <i>изгнание</i> (15), <i>солнечная вспышка</i> (17), <i>врата</i> (19).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные заклинания"
-                        }, 
-                        {
-                            "body": "<p>Бой верхом, Длительное заклинание, Подвижность, Стальная воля, Уворот, Удар на скаку, Фехтование, Эксперт (Знание (религия)).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные черты"
-                        }, 
-                        {
-                            "body": "<p>Когда вы применяете заклинание подшколы призывания, все призванные существа получают СУ/зло, равное 1/2 вашего уровня чародея (минимум 1). Оно не складывается с любым имеющимся у таких существ СУ.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Талант наследия"
-                        }, 
-                        {
-                            "body": "<p>Ваше небесное наследие дает вам великие силы, но у них есть цена. Существа с Верхних планов пристально следят за вашими действиями.</p>", 
-                            "type": "section", 
-                            "sections": [
-                                {
-                                    "body": "<p>Начиная с 1 уровня вы можете в качестве основного действия выпустить луч небесного огня в любого противника в радиусе 30 футов от вас, попав по нему дистанционной атакой касанием. Злым существам этот луч наносит 1d4 урона + 1 за каждые два уровня чародея. Этот урон является сакральным, от него не защищают устойчивость или невосприимчивость к какой-либо энергии.</p><p>Добрым существам такой луч восстанавливает 1d4 П3 + 1 за каждые два уровня чародея; каждое доброе существо может таким образом быть исцелено не более одного раза в день. На нейтральных существ этот луч не действует. Вы можете применять эту способность 3 + модификатор вашей Харизмы раз в день.</p>", 
-                                    "name": "Небесный огонь", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Celestial/Bloodline Powers/Heavenly Fire", 
-                                    "ability_types": {
-                                        "ability_type": "Spell-Like"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 3 уровне вы получаете устойчивость 5 к кислоте и холоду. На 9 уровне она увеличивается до 10.</p>", 
-                                    "name": "Небесная устойчивость", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Celestial/Bloodline Powers/Celestial Resistances", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 9 уровне вы получаете способность ненадолго обретать перистые крылья и летать в течение количества минут в день, равного уровню чародея, со скоростью 60 и хорошей маневренностью. Эти минуты необязательно должны идти подряд, но общее время нельзя дробить на интервалы менее минуты.</p>", 
-                                    "name": "Небесные крылья", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Celestial/Bloodline Powers/Wings of Heaven", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 15 уровня вы можете перебросить только что брошенную кость при совершении одного из следующих действий: атака, прохождение испытания, проверка навыка или характеристики.</p><p>Эту способность можно применять после броска игральной кости, но только перед тем, как ведущий объявит результаты.</p><p>Вы принимаете результат второго броска, даже если он хуже. Эту способность можно применять 1 раз в день.</p>", 
-                                    "name": "Непреклонность", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Celestial/Bloodline Powers/Conviction", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 20 уровне небесная сила преисполняет вас. Вы становитесь невосприимчивы к кислоте, холоду и окаменению. Вы также получаете устойчивость 10 к электричеству и огню, а также бонус +4 (народ) к испытаниям против ядов. Теперь вы можете пользоваться способностью небесных крыльев сколько угодно времени.</p><p>Наконец, вы обретаете способность беседовать с любым существом, которое умеет говорить на каком-либо языке (как под действием заклинания полиглот).</p>", 
-                                    "name": "Вознесение", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Celestial/Bloodline Powers/Ascension", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }
-                            ], 
-                            "name": "Дары наследия", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>У вашего рода великая судьба. Возможно, ваше рождение было предсказано или оно случилось во время знаменательного события вроде солнечного затмения. Вне зависимости от того, как именно проявилось ваше наследие, оно сулит вам великое будущее.</p>", 
-                    "name": "Судьбоносное наследие", 
-                    "source": "Core Rulebook", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Destined", 
-                    "type": "section", 
-                    "subtype": "sorcerer_bloodline", 
-                    "sections": [
-                        {
-                            "body": "<p>Знание (история).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Классовый навык"
-                        }, 
-                        {
-                            "body": "<p><i>сигнал тревоги</i> (З), <i>расплывчатость</i> (5), <i>защита от стихии</i> (7), <i>свобода движений</i> (9), <i>разрушение чар</i> (11), <i>обманка</i> (13), <i>отражение заклинаний</i> (15), <i>миг предвидения</i> (17), <i>видение будущего</i> (19).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные заклинания"
-                        }, 
-                        {
-                            "body": "<p>Волшебный удар, Двужильный, Крепкий орешек, Лидерство, Максимизированное заклинание, Молниеносная реакция, Уверенное владение оружием, Эксперт (Знание (история)).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные черты"
-                        }, 
-                        {
-                            "body": "<p>Когда вы применяете заклинание с дистанцией «на себя», то получаете на 1 раунд бонус удачи ко всем испытаниям, равный кругу этого заклинания.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Талант наследия"
-                        }, 
-                        {
-                            "body": "<p>Вас ждет великая судьба, и мистические силы берегут вас для встречи с ней.</p>", 
-                            "type": "section", 
-                            "sections": [
-                                {
-                                    "body": "<p>На 1 уровне вы можете в качестве основного действия коснуться существа, давая ему на 1 раунд бонус (интуитивный), равный 1/2 вашего уровня чародея (минимум 1), к испытаниям, проверкам попадания, навыков и характеристик. Вы можете применять эту способность 3 + модификатор вашей Харизмы раз в день.</p>", 
-                                    "name": "Прикосновение судьбы", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Destined/Bloodline Powers/Touch of Destiny", 
-                                    "ability_types": {
-                                        "ability_type": "Spell-Like"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 3 уровня вы получаете бонус +1 (удача) ко всем испытаниям, а также к КБ в предбоевом раунде и от всех атак, о которых вы еще не знаете. На 7 уровне и каждые четыре уровня спустя этот модификатор увеличивается на 1, до максимума в +5 на 19.</p>", 
-                                    "name": "Хранимый судьбой", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Destined/Bloodline Powers/Fated", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 9 уровня вы можете один раз в день перебросить кость при атаке, подтверждении критического удара или проверке УЗ для преодоления УкМ. Эту способность можно применять после того, как кость брошена, но перед объявлением результатов.</p><p>Вы принимаете результат второго броска, даже если он хуже.</p><p>Начиная с 17 уровня вы можете применять эту способность дважды в день.</p>", 
-                                    "name": "Так было суждено", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Destined/Bloodline Powers/It Was Meant To Be", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 15 уровне судьба уверенно ведет вас. Раз в день, когда нанесенный вам урон должен убить вас, вы имеете право пройти испытание Воли со СЛ 20. При успехе вы остаетесь с -1 ПЗ и автоматически стабилизируетесь. К этому испытанию могут применяться модификаторы от способности хранимый судьбой.</p>", 
-                                    "name": "Цель близка", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Destined/Bloodline Powers/Within Reach", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 20 уровне вы совсем близки к исполнению своего предназначения. Любые критические удары, нанесенные вам, подтверждаются только при выпадении 20 на d20. Любые ваши критические удары заклинаниями подтверждаются автоматически. Раз в день вы можете автоматически пройти любую проверку УЗ для преодоления УкМ. О применении этой способности вы обязаны объявлять до того, как бросите игральную кость для проверки УЗ.</p>", 
-                                    "name": "Неотвратимость", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Destined/Bloodline Powers/Destiny Realized", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }
-                            ], 
-                            "name": "Дары наследия", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>Среди ваших предков был дракон, и его древняя магия течет в ваших жилах.</p>", 
-                    "name": "Драконье наследие", 
-                    "source": "Core Rulebook", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Draconic", 
-                    "type": "section", 
-                    "subtype": "sorcerer_bloodline", 
-                    "sections": [
-                        {
-                            "body": "<p>Внимание.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Классовый навык"
-                        }, 
-                        {
-                            "body": "<p><i>магический доспех</i> (3), <i>устойчивость к стихии</i> (5), <i>полет</i> (7), <i>ужас</i> (9), <i>устойчивость к магии</i> (11), <i>облик дракона I</i> (13), <i>облик дракона II</i> (15), <i>облик дракона III</i> (17), <i>желание</i> (19).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные заклинания"
-                        }, 
-                        {
-                            "body": "<p>Бой вслепую, Быстрое заклинание, Внушительная стойкость, Живучесть, Сокрушительный удар, Улучшенная инициатива, Эксперт (Знание (магия)), Эксперт (Полет).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные черты"
-                        }, 
-                        {
-                            "body": "<p>Когда вы творите заклинание с дескриптором стихии, соответствующим виду вашего драконьего наследия, это заклинание наносит +1 пункт урона за каждую кость, бросаемую при определении урона.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Талант наследия"
-                        }, 
-                        {
-                            "body": "<p>Вы носитель силы дракона, которая может проявиться по-разному. На 1 уровне вы выбираете один вид цветного или металлического дракона. Изменить этот выбор впоследствии нельзя. В зависимости от выбранного вида дракона вы получаете устойчивость к определенным типам стихий, а также возможность наносить дополнительный урон.</p>", 
-                            "type": "section", 
-                            "sections": [
-                                {
-                                    "body": "<table><thead><tr><th>Вид дракона</th><th>Вид стихии</th><th>Форма дыхания</th></tr></thead><tbody><tr class=\"odd\"><td>Черный</td><td>Кислота</td><td>60-футовая линия</td></tr><tr class=\"even\"><td>Синий</td><td>Электричество</td><td>60-футовая линия</td></tr><tr class=\"odd\"><td>Зеленый</td><td>Кислота</td><td>30-футовый конус</td></tr><tr class=\"even\"><td>Красный</td><td>Огонь</td><td>30-футовый конус</td></tr><tr class=\"odd\"><td>Белый</td><td>Холод</td><td>30-футовый конус</td></tr><tr class=\"even\"><td>Латунный</td><td>Огонь</td><td>60-футовая линия</td></tr><tr class=\"odd\"><td>Бронзовый</td><td>Электричество</td><td>60-футовая линия</td></tr><tr class=\"even\"><td>Медный</td><td>Кислота</td><td>60-футовая линия</td></tr><tr class=\"odd\"><td>Золотой</td><td>Огонь</td><td>30-футовый конус</td></tr><tr class=\"even\"><td>Серебряный</td><td>Холод</td><td>30-футовый конус</td></tr></tbody></table>", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Draconic/Bloodline Powers/Dragon Type", 
-                                    "type": "table", 
-                                    "name": "Вид дракона", 
-                                    "source": "Core Rulebook"
-                                }, 
-                                {
-                                    "body": "<p>На 1 уровне вы можете отращивать когти в качестве свободного действия. Они считаются естественным оружием и позволяют вам наносить в качестве полной атаки две атаки с вашим полным БМА. При попадании когти наносят 1d4 урона (1d3, если вы небольшого размера), плюс модификатор Силы.</p><p>На 5 уровне эти когти становятся волшебными и учитываются при преодолении СУ как магическое оружие.</p><p>На 7 уровне базовый урон от них возрастает до 1d6, если вы среднего размера, и до 1d4, если небольшого.</p><p>На 11 уровне при попадании эти когти наносят дополнительно 1d6 урона от стихии, соответствующей вашему дракону-предку.</p><p>Вы можете применять эту способность 3 + модификатор вашей Харизмы раундов в день. Эти раунды необязательно должны идти подряд.</p>", 
-                                    "name": "Когти", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Draconic/Bloodline Powers/Claws", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 3 уровне вы получаете устойчивость 5 к стихии, соответствующей вашему виду дракона, и бонус +1 (естественная броня) к КБ.</p><p>На 9 уровне ваша устойчивость к стихии возрастает до 10, а бонус к КБ до +2.</p><p>На 15 уровне ваш бонус к КБ возрастает до +4.</p>", 
-                                    "name": "Драконья устойчивость", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Draconic/Bloodline Powers/Dragon Resistances", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 9 уровне у вас появляется губительное дыхание, способное нанести 1d6 урона за уровень чародея стихией, соответствующей вашему виду дракона. Попавшие в зону губительного дыхания проходят испытание Реакции, чтобы уменьшить урон вдвое. СЛ испытания равна 10 + 1/2 уровня чародея + модификатор вашей Харизмы. Форма губительного дыхания зависит от вида дракона (как указано в таблице выше). На 9 уровне вы можете применять эту способность один раз в день, на 17 уровне - два раза в день, на 20 уровне - три раза в день.</p>", 
-                                    "name": "Губительное дыхание", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Draconic/Bloodline Powers/Breath Weapon", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 15 уровне у вас на спине вырастают кожистые драконьи крылья (основное действие), дающие вам скорость полета 60 футов и среднюю маневренность. Вы можете убирать эти крылья (свободное действие).</p>", 
-                                    "name": "Крылья", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Draconic/Bloodline Powers/Wings", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 20 уровне ваше драконье наследие проявляется в полной мере. Вы получаете слепое чутье (60 футов), невосприимчивость к параличу, сну и урону от стихии, соответствующей вашему виду дракона.</p>", 
-                                    "name": "Мощь змея", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Draconic/Bloodline Powers/Power of Wyrms", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }
-                            ], 
-                            "name": "Дары наследия", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>Сила стихии живет в вас, и вам непросто управлять ее яростью. Возможно, среди ваших предков было потустороннее существо-элементаль или же ваши родственники попади под воздействие редкого стихийного эффекта.</p>", 
-                    "name": "Стихийное наследие", 
-                    "source": "Core Rulebook", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Elemental", 
-                    "type": "section", 
-                    "subtype": "sorcerer_bloodline", 
-                    "sections": [
-                        {
-                            "body": "<p>Знание (планы).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Классовый навык"
-                        }, 
-                        {
-                            "body": "<p><i>пылающие руки</i>* (3), <i>опаляющий луч</i>* (5), <i>защита от стихии</i> (7), <i>стихийная форма I</i> (9), <i>стихийная форма II</i> (11), <i>стихийная форма III</i> (13), <i>стихийная форма IV</i> (15), <i>призыв чудовища VIII</i> (только элементалей) (17), <i>туча элементалей</i> (19).</p><p>* Эти заклинания всегда наносят урон, соответствующий вашей стихии, и имеют соответствующий дескриптор.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные заклинания"
-                        }, 
-                        {
-                            "body": "<p>Внушительная стойкость, Молниеносная реакция, Мощное заклинание, Сокрушительный удар, Уворот, Улучшенная инициатива, Фехтование, Эксперт (Знание (планы)).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные черты"
-                        }, 
-                        {
-                            "body": "<p>Когда вы применяете заклинание, наносящее урон стихией, вы можете изменить тип урона, чтобы он соответствовал вашему наследию. При этом дескриптор заклинания меняется соответственно.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Талант наследия"
-                        }, 
-                        {
-                            "body": "<p>В вас живет сила одной из четырех стихий, и в час нужды вы обращаетесь к ней. На 1 уровне вы выбираете одну из стихий: воду, воздух, землю или огонь. В дальнейшем этот выбор изменить нельзя. Вы также получаете устойчивость и иные способности, связанные с этой стихией.</p>", 
-                            "type": "section", 
-                            "sections": [
-                                {
-                                    "body": "<table><thead><tr><th>Вид стихии</th><th>Урон стихией</th><th>Путь стихии</th></tr></thead><tbody><tr class=\"odd\"><td>Воздух</td><td>Электричество</td><td>Полет 60 футов (средняя)</td></tr><tr class=\"even\"><td>Земля</td><td>Кислота</td><td>Рытье 30 футов</td></tr><tr class=\"odd\"><td>Огонь</td><td>Огонь</td><td>Базовая скорость +30 футов</td></tr><tr class=\"even\"><td>Вода</td><td>Холод</td><td>Плавание 60 футов</td></tr></tbody></table>", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Elemental/Bloodline Powers/Element", 
-                                    "type": "table", 
-                                    "name": "Вид стихии", 
-                                    "source": "Core Rulebook"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 1 уровня вы можете в качестве основного действия выпускать стихийный луч в любого противника в радиусе 30 футов от вас. Попав дистанционной атакой касанием, вы наносите 1d6 урона от вида энергии, соответствующей вашей стихии, +1 за каждые два уровня чародея. Вы можете применять эту способность 3 + модификатор вашей Харизмы раз в день.</p>", 
-                                    "name": "Стихийный луч", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Elemental/Bloodline Powers/Elemental Ray", 
-                                    "ability_types": {
-                                        "ability_type": "Spell-Like"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 3 уровне вы получаете устойчивость 10 к своему виду стихии. На 9 уровне эта устойчивость увеличивается до 20.</p>", 
-                                    "name": "Устойчивость к стихии", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Elemental/Bloodline Powers/Elemental Resistance", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 9 уровня вы можете один раз в день производить стихийный взрыв радиусом в 20 футов в пределах дистанции до 60 футов. Этот взрыв наносит 1d6 урона за уровень чародея от вашей стихии. Попавшие в зону взрыва получают возможность пройти испытание Реакции, чтобы уменьшить урон вдвое. Провалившие испытание становятся уязвимы к вашей стихии до конца вашего следующего хода. СЛ такого испытания равна 10 + 1/2 вашего уровня чародея + модификатор вашей Харизмы. На 9 уровне вы можете применять эту способность один раз в день, на 17 уровне - два раза в день, на 20 уровне - три раза в день.</p>", 
-                                    "name": "Стихийный взрыв", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Elemental/Bloodline Powers/Elemental Blast", 
-                                    "ability_types": {
-                                        "ability_type": "Spell-Like"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 15 уровне вы получаете новый способ перемещения или улучшение уже имеющегося в зависимости от выбранной стихии (см. таблицу выше).</p>", 
-                                    "name": "Путь стихии", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Elemental/Bloodline Powers/Elemental Movement", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 20 уровне все ваше тело наполняется энергией стихии. Вы становитесь невосприимчивы к атакам исподтишка, критическим ударам и урону от своего типа стихии.</p>", 
-                                    "name": "Стихийная форма", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Elemental/Bloodline Powers/Elemental Body", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }
-                            ], 
-                            "name": "Дары наследия", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>Переменчивая и капризная сила фей передается в вашей семье либо благодаря родству с волшебным народом, либо благодаря его чарам. Вы эмоциональнее многих и с одинаковой легкостью впадаете в ярость и предаетесь радости.</p>", 
-                    "name": "Наследие фей", 
-                    "source": "Core Rulebook", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Fey", 
-                    "type": "section", 
-                    "subtype": "sorcerer_bloodline", 
-                    "sections": [
-                        {
-                            "body": "<p>Знание (природа).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Классовый навык"
-                        }, 
-                        {
-                            "body": "<p><i>опутывание</i> (3), <i>безудержный смех</i> (5), <i>глубокий сон</i> (7), <i>яд</i> (9), <i>древесный путь</i> (11), <i>обманка</i> (13), <i>эфирная дверь</i> (15), <i>безудержная пляска</i> (17), <i>метаморфоза</i> (19).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные заклинания"
-                        }, 
-                        {
-                            "body": "<p>Быстрое заклинание, Стрельба вблизи, Подвижность, Молниеносная реакция, Прицельная стрельба, Уворот, Улучшенная инициатива, Эксперт (Знание (природа)).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные черты"
-                        }, 
-                        {
-                            "body": "<p>Когда вы творите заклинание подшколы принуждения, увеличьте СЛ испытания против этого заклинания на 2.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Талант наследия"
-                        }, 
-                        {
-                            "body": "<p>У вас особая связь с природой, и со временем она становится только сильнее, влияя на вашу магию.</p>", 
-                            "type": "section", 
-                            "sections": [
-                                {
-                                    "body": "<p>На 1 уровне вы можете атакой касанием в ближнем бою заставить существо безудержно смеяться 1 раунд. Оно при этом может предпринять только сопутствующее действие, но защищается как обычно. Существо, попавшее под действие смешинки, становится невосприимчивым к ее эффектам на 24 часа. Вы можете применять эту способность 3 + модификатор вашей Харизмы раз в день. Это эффект, действующий на разум.</p>", 
-                                    "name": "Смешинка", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Fey/Bloodline Powers/Laughing Touch", 
-                                    "ability_types": {
-                                        "ability_type": "Spell-Like"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 3 уровня вы можете беспрепятственно двигаться по любому подлеску (включая колючие кустарники, заросли и иную подобную местность) со своей обычной скоростью, не получая урона. Магически созданные или заколдованные заросли и колючки действуют на вас по обычным правилам.</p>", 
-                                    "name": "В лесу как дома", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Fey/Bloodline Powers/Woodland Stride", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 9 уровня вы можете становиться невидимым (как при действии заклинания высшая невидимость) на количество раундов в день, равное вашему уровню чародея. Эти раунды необязательно должны идти подряд.</p>", 
-                                    "name": "Отвод глаз", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Fey/Bloodline Powers/Fleeting Glance", 
-                                    "ability_types": {
-                                        "ability_type": "Spell-Like"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 15 уровня вы можете перебросить кость при любой проверке УЗ для преодоления УкМ. Применять эту способность можно после броска кости, но перед объявлением результатов. Вы принимаете результат второго броска, даже если он хуже. Применять эту способность вы можете неограниченное количество раз в день.</p>", 
-                                    "name": "Магия фей", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Fey/Bloodline Powers/Fey Magic", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 20 уровня мир фей окончательно овладевает вашей душой. У вас появляется невосприимчивость к яду и СУ 10/холодное железо. Существа с типом «животное» на вас не нападают, если их к этому не принуждают магически. Один раз в день вы можете применять путь в тенях в качестве псевдозаклинания, используя свой уровень чародея в качестве УЗ.</p>", 
-                                    "name": "Душа феи", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Fey/Bloodline Powers/Soul of the Fey", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }
-                            ], 
-                            "name": "Дары наследия", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>Когда-то ваш предок заключил сделку с дьяволом, и это до сих пор влияет на жизнь вашей семьи. Вам это влияние дает особые силы и способности. Хотя вы все еще хозяин своей судьбы, всегда есть риск, что ваш путь все-таки приведет вас в Преисподнюю.</p>", 
-                    "name": "Дьявольское наследие", 
-                    "source": "Core Rulebook", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Infernal", 
-                    "type": "section", 
-                    "subtype": "sorcerer_bloodline", 
-                    "sections": [
-                        {
-                            "body": "<p>Дипломатия.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Классовый навык"
-                        }, 
-                        {
-                            "body": "<p><i>защита от добра</i> (3), <i>опаляющий луч</i> (5), <i>внушение</i> (7), <i>приворот (чудовище)</i> (9), <i>подчинение гуманоида</i> (11), <i>потусторонний слуга</i> (только дьяволы и существа с шаблоном «бестия») (13), <i>высшая телепортация</i> (15), <i>слово силы: шок</i> (17), <i>метеориты</i> (19).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные заклинания"
-                        }, 
-                        {
-                            "body": "<p>Бой вслепую, Длительное заклинание, Защитная стойка, Обманщик, Преодолевающая магия, Разоружение+, Стальная воля, Эксперт (Знание (планы)).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные черты"
-                        }, 
-                        {
-                            "body": "<p>Когда вы творите заклинание подшколы обольщения, СЛ испытаний им возрастает на +2.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Талант наследия"
-                        }, 
-                        {
-                            "body": "<p>Вы можете обращаться к силам Преисподней, однако вы не защищены от ее тлетворного влияния. Все имеет свою цену.</p>", 
-                            "type": "section", 
-                            "sections": [
-                                {
-                                    "body": "<p>На 1 уровне вы можете, проведя по противнику в ближнем бою атаку касанием, ввести его в состояние потрясения на количество раундов, равное 1/2 вашего уровня чародея (минимум 1). Потрясенные существа при этом излучают ауру зла, как если бы они были злыми потусторонними существами (см. определение мировоззрения: зло). Эффекты нескольких тлетворных прикосновений не складываются, но увеличивают длительность. Вы можете применять эту способность 3 + модификатор вашей Харизмы раз в день.</p>", 
-                                    "name": "Тлетворное прикосновение", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Infernal/Bloodline Powers/Corrupting Touch", 
-                                    "ability_types": {
-                                        "ability_type": "Spell-Like"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 3 уровне вы получаете устойчивость 5 к огню и +2 к испытаниям против ядов. На 9 уровне ваша устойчивость к огню возрастает до 10, а модификатор к испытаниям против ядов до +4.</p>", 
-                                    "name": "Дьявольская устойчивость", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Infernal/Bloodline Powers/Infernal Resistances", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 9 уровне вы можете вызвать столп адского пламени - взрыв радиусом 10 футов, наносящий 1d6 урона от огня за уровень чародея. Все, кто оказываются в этом столпе, должны пройти испытание Реакции, чтобы уменьшить урон вдвое. Добрые существа, провалившие испытание, оказываются потрясены на количество раундов, равное вашему уровню чародея. СЛ испытания равна 10 + 1/2 вашего уровня чародея + модификатор вашей Харизмы. На 9 уровне вы можете применять эту способность один раз в день, на 17 уровне - два раза в день, на 20 уровне - три раза в день. Дистанция действия этой способности равна 60 футам.</p>", 
-                                    "name": "Адское пламя", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Infernal/Bloodline Powers/Hellfire", 
-                                    "ability_types": {
-                                        "ability_type": "Spell-Like"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 15 уровне вы можете в качестве основного действия отращивать кожистые крылья, как у летучей мыши, позволяющие летать со скоростью 60 футов и средней маневренностью. Эти крылья можно убрать (свободное действие).</p>", 
-                                    "name": "Черные крылья", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Infernal/Bloodline Powers/On Dark Wings", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 20 уровне вы преисполняетесь темной силы, обретая невосприимчивость к огню и яду, устойчивость 10 к кислоте и холоду, а также способность видеть в любой темноте на расстоянии до 60 футов.</p>", 
-                                    "name": "Мощь Преисподней", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Infernal/Bloodline Powers/Power of the Pit", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }
-                            ], 
-                            "name": "Дары наследия", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }, 
-                {
-                    "body": "<p>Ваше наследие - могильный холод. Возможно, кто-то из ваших предков стал личем или вампиром, а может, вы сами родились мертвым и только потом ожили. В любом случае смерть теперь сопровождает вас всюду.</p>", 
-                    "name": "Загробное наследие", 
-                    "source": "Core Rulebook", 
-                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Undead", 
-                    "type": "section", 
-                    "subtype": "sorcerer_bloodline", 
-                    "sections": [
-                        {
-                            "body": "<p>Знание (религия).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Классовый навык"
-                        }, 
-                        {
-                            "body": "<p><i>ледяное прикосновение</i> (3), <i>ложная жизнь</i> (5), <i>касание вампира</i> (7), <i>оживить мертвецов</i> (9), <i>волна усталости</i> (11), <i>упокоение нежити</i> (13), <i>палец смерти</i> (15), <i>жуткое иссушение</i> (17), <i>вытягивание жизни</i> (19).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные заклинания"
-                        }, 
-                        {
-                            "body": "<p>Безжестовое заклинание, Боевая магия, Двужильный, Живучесть, Крепкий орешек, Любимая школа магии, Стальная воля, Эксперт (Знание (религия)).</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Дополнительные черты"
-                        }, 
-                        {
-                            "body": "<p>Ваши заклинания, действующие на разум гуманоидов, могут производить эффект и на нежить, если она материальна и при жизни была гуманоидом.</p>", 
-                            "source": "Core Rulebook", 
-                            "type": "section", 
-                            "name": "Талант наследия"
-                        }, 
-                        {
-                            "body": "<p>Вы можете обращаться к силам смерти. Однако чем больше вы обращаетесь к ним, тем больше рискуете сами превратиться в умертвие.</p>", 
-                            "type": "section", 
-                            "sections": [
-                                {
-                                    "body": "<p>Начиная с 1 уровня вы можете в качестве основного действия совершить в ближнем бою атаку касанием, от которой живое существо становится потрясенным на количество раундов, равное 1/2 вашего уровня чародея (минимум 1). Если вы касаетесь уже потрясенного существа, оно становится напуганным на 1 раунд, если кодичество его КЗ меньше, чем ваш уровень чародея. Вы можете применять эту способность 3 + модификатор вашей Харизмы раз в день.</p>", 
-                                    "name": "Могильное прикосновение", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Undead/Bloodline Powers/Grave Touch", 
-                                    "ability_types": {
-                                        "ability_type": "Spell-Like"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>На 3 уровне у вас появляется устойчивость 5 к холоду и СУ 5/- от несмертельного урона. На 9 уровне ваша устойчивость к холоду увеличивается до 10, а СУ от несмертельного урона до 10/-.</p>", 
-                                    "name": "Дар смерти", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Undead/Bloodline Powers/Deaths Gift", 
-                                    "ability_types": {
-                                        "ability_type": "Supernatural"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 9 уровня вы можете призывать из земли множество костяных рук, хватающих и рвущих когтями ваших врагов. Они появляются из-под земли в пределах дистанции 60 футов от вас в виде взрыва радиусом 20 футов. Все в этой области получают 1d6 режущего урона за ваш уровень чародея. Если они успешно проходят испытание Реакции, то получают только половину урона. Те, кто не прошел испытание, теряют способность перемещаться на 1 раунд. СЛ испытания равна 10 + 1/2 вашего уровня чародея + модификатор вашей Харизмы. Через 1 раунд руки исчезают. Руки могут появиться только из твердой поверхности. С 9 уровня вы можете применять эту способность один раз в день, с 17 уровня - два раза в день, с 20 уровня - три раза в день.</p>", 
-                                    "name": "Мертвая хватка", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Undead/Bloodline Powers/Grasp of the Dead", 
-                                    "ability_types": {
-                                        "ability_type": "Spell-Like"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 15 уровня вы можете становиться бестелесным на 1 раунд за уровень чародея. При этом вы временно начинаете относиться к подтипу «бестелесный».</p><p>Будучи бестелесным, вы получаете только половину урона от волшебных материальных источников и не получаете урона от неволшебного оружия и предметов. Ваши собственные заклинания также наносят лишь половину обычного урона материальным существам; те, что урона не наносят, работают как обычно. Вы можете применять эту способность один раз в день.</p>", 
-                                    "name": "Бесплотная форма", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Undead/Bloodline Powers/Incorporeal Form", 
-                                    "ability_types": {
-                                        "ability_type": "Spell-Like"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }, 
-                                {
-                                    "body": "<p>Начиная с 20 уровня ваше тело подвергается тлению (как именно это выгдядит, вы определяете сами). Нежить считает вас за своего. У вас появляется невосприимчивость к холоду, несмертельному урону, параличу и сну. Кроме того, вы получаете СУ 5/-. Неразумная нежить вас не замечает, если вы ее не атакуете. Также у вас появляется бонус +4 (боевой дух) к испытаниям против заклинаний и псевдозаклинаний нежити.</p>", 
-                                    "name": "Один из нас", 
-                                    "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines/Undead/Bloodline Powers/One of Us", 
-                                    "ability_types": {
-                                        "ability_type": "Extraordinary"
-                                    }, 
-                                    "source": "Core Rulebook", 
-                                    "type": "ability"
-                                }
-                            ], 
-                            "name": "Дары наследия", 
-                            "source": "Core Rulebook"
-                        }
-                    ]
-                }
-            ]
-        }, 
-        {
-            "body": "<p>Sorcerers gain access to the following spells.</p>", 
-            "name": "Sorcerer Spells", 
-            "source": "Core Rulebook", 
-            "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Spells", 
-            "subtype": "spell_list", 
-            "type": "embed", 
-            "description": "sorcerer"
-        }, 
-        {
-            "source": "Advanced Player's Guide", 
-            "type": "link", 
-            "name": "Наследия чародеев: Advanced Player's Guide"
-        }, 
-        {
-            "source": "Ultimate Magic", 
-            "type": "link", 
-            "name": "Наследия чародеев: Ultimate Magic"
-        }, 
-        {
-            "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Archetypes", 
-            "type": "section", 
-            "sections": [
-                {
-                    "source": "Ultimate Magic", 
-                    "type": "link", 
-                    "name": "Чародей. Архетипы: Ultimate Magic"
-                }
-            ], 
-            "name": "Чародей. Архетипы", 
-            "source": "Core Rulebook"
-        }
-    ], 
-    "alignment": "Любое."
+  "body": "<p>Наследники врожденной магии, избранники богов, потомки чудовищ, пешки судьбы или просто ошибки природы - чародеи носят в себе магию и обладают силой, доступной мало кому из смертных.</p><p>Их врожденная магия опасна и в любой момент может вырваться из-под контроля, поэтому они неустанно работают над собой, постепенно усмиряя и раскрывая свой дар и достигая небывалых высот на поприще колдовства. Чародеи наделены очень разными способностями - и очень по-разному ими пользуются. Одни пытаются контролировать свои силы при помощи медитаций и железной дисциплины, становясь в итоге хозяевами своего дара; другие полностью отдаются магии, позволяя ей управлять своей жизнью, что нередко приводит к разрушительным последствиям.</p><p>В любом случае чародеи живут тем, что другие заклинатели с трудом осваивают за многие годы: для них магия - это сама жизнь, а не искусство, которому они учились с большим трудом.</p>",
+  "name": "Чародей",
+  "source": "Core Rulebook",
+  "url": "pfsrd://Core Rulebook/Classes/Sorcerer",
+  "type": "class",
+  "image": "Sorcerer.png",
+  "subtype": "core",
+  "hit_die": "d6",
+  "alt": "Seoni",
+  "alignment": "Любое.",
+  "role": {
+    "body": "<p>Чародеи знают мало заклинаний, но умеют применять их часто, что делает их устрашающей боевой силой. По мере расширения своего репертуара чар они обнаруживают новые и необычные способы их применения, редко замечаемые другими заклинателями. Благодаря своему наследию чародеи получают дополнительные способности, отличающие их друг от друга.</p>",
+    "source": "Core Rulebook",
+    "type": "section",
+    "name": "Роль"
+  },
+  "starting_wealth": {
+    "body": "<p>В следующей таблице указано начальное количество золотых монет для персонажей-чародеев. Кроме того, каждый персонаж начинает игру с одеждой стоимостью 10 зм или меньше.</p>",
+    "type": "section",
+    "name": "Стартовое богатство",
+    "source": "Core Rulebook"
+  },
+  "class_skills": {
+    "body": "<p>Блеф (Хар), Запугивание (Хар), Знание (магия) (Инт), Использование магических устройств (Хар), Колдовство (Инт), Оценка (Инт), Полет (Лвк), Профессия (Мдр), Ремесло (Инт)</p>",
+    "type": "section",
+    "name": "Классовые навыки",
+    "source": "Core Rulebook"
+  },
+  "skill_ranks_per_level": {
+    "body": "<p>2 + модификатор Интеллекта.</p>",
+    "type": "section",
+    "name": "Пункты навыков за уровень",
+    "source": "Core Rulebook"
+  },
+  "tables": [
+    {
+      "body": "<table><caption>Таблица: Стартовое богатство</caption><thead><tr><th>Класс</th><th>Стартовое богатство</th><th>В среднем</th></tr></thead><tr class=\"even\"><td>Чародей</td><td>2d6 x 10 зм</td><td>70 зм</td></tr></table>",
+      "source": "Core Rulebook",
+      "type": "table"
+    },
+    {
+      "body": "<table id=\"table-3-14-sorcerer\"><caption>Таблица: Чародей</caption><thead><tr><th rowspan=\"2\">Уровень</th><th rowspan=\"2\">БМА</th><th rowspan=\"2\">Стойкость</th><th rowspan=\"2\">Реакция</th><th rowspan=\"2\">Воля</th><th rowspan=\"2\">Прочее</th><th colspan=\"9\">Заклинания в день (по кругам)</th></tr><tr><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead><tr class=\"odd\"><td>1</td><td>+0</td><td>+0</td><td>+0</td><td>+2</td><td style=\"white-space: normal;\">Дар наследия, фокусы, заклинания без реагентов</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>2</td><td>+1</td><td>+0</td><td>+0</td><td>+3</td><td style=\"white-space: normal;\"></td><td>4</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>3</td><td>+1</td><td>+1</td><td>+1</td><td>+3</td><td style=\"white-space: normal;\">Дар наследия, заклинание наследия</td><td>5</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>4</td><td>+2</td><td>+1</td><td>+1</td><td>+4</td><td style=\"white-space: normal;\"></td><td>6</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>5</td><td>+2</td><td>+1</td><td>+1</td><td>+4</td><td style=\"white-space: normal;\">Заклинание наследия</td><td>6</td><td>4</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>6</td><td>+3</td><td>+2</td><td>+2</td><td>+5</td><td style=\"white-space: normal;\"></td><td>6</td><td>5</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>7</td><td>+3</td><td>+2</td><td>+2</td><td>+5</td><td style=\"white-space: normal;\">Черта наследия, заклинание наследия</td><td>6</td><td>6</td><td>4</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>8</td><td>+4</td><td>+2</td><td>+2</td><td>+6</td><td style=\"white-space: normal;\"></td><td>6</td><td>6</td><td>5</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>9</td><td>+4</td><td>+3</td><td>+3</td><td>+6</td><td style=\"white-space: normal;\">Дар наследия, заклинание наследия</td><td>6</td><td>6</td><td>6</td><td>4</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>10</td><td>+5</td><td>+3</td><td>+3</td><td>+7</td><td style=\"white-space: normal;\"></td><td>6</td><td>6</td><td>6</td><td>5</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>11</td><td>+5</td><td>+3</td><td>+3</td><td>+7</td><td style=\"white-space: normal;\">Заклинание наследия</td><td>6</td><td>6</td><td>6</td><td>6</td><td>4</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>12</td><td>+6/+1</td><td>+4</td><td>+4</td><td>+8</td><td style=\"white-space: normal;\"></td><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>13</td><td>+6/+1</td><td>+4</td><td>+4</td><td>+8</td><td style=\"white-space: normal;\">Черта наследия, заклинание наследия</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>4</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>14</td><td>+7/+2</td><td>+4</td><td>+4</td><td>+9</td><td style=\"white-space: normal;\"></td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td><td>3</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>15</td><td>+7/+2</td><td>+5</td><td>+5</td><td>+9</td><td style=\"white-space: normal;\">Дар наследия, заклинание наследия</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>4</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>16</td><td>+8/+3</td><td>+5</td><td>+5</td><td>+10</td><td style=\"white-space: normal;\"></td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td><td>3</td><td>&mdash;</td></tr><tr class=\"odd\"><td>17</td><td>+8/+3</td><td>+5</td><td>+5</td><td>+10</td><td style=\"white-space: normal;\">Заклинание наследия</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>4</td><td>&mdash;</td></tr><tr class=\"even\"><td>18</td><td>+9/+4</td><td>+6</td><td>+6</td><td>+11</td><td style=\"white-space: normal;\"></td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td><td>3</td></tr><tr class=\"odd\"><td>19</td><td>+9/+4</td><td>+6</td><td>+6</td><td>+11</td><td style=\"white-space: normal;\">Черта наследия, заклинание наследия</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>4</td></tr><tr class=\"even\"><td>20</td><td>+10/+5</td><td>+6</td><td>+6</td><td>+12</td><td style=\"white-space: normal;\">Дар наследия</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td></tr></table>",
+      "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Class Skills/Skill Ranks per Level/Table Sorcerer",
+      "type": "table",
+      "name": "Таблица: Чародей",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<table id=\"table-3-15-sorcerer-spells-known\"><caption>Таблица: Количество известных чародею заклинаний</caption><thead><tr><th rowspan=\"2\">Уровень</th><th colspan=\"10\">Число известных заклинаний (по кругам)</th></tr><tr><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead><tr class=\"odd\"><td>1</td><td>4</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>2</td><td>5</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>3</td><td>5</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>4</td><td>6</td><td>3</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>5</td><td>6</td><td>4</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>6</td><td>7</td><td>4</td><td>2</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>7</td><td>7</td><td>5</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>8</td><td>8</td><td>5</td><td>3</td><td>2</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>9</td><td>8</td><td>5</td><td>4</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>10</td><td>9</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>11</td><td>9</td><td>5</td><td>5</td><td>4</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>12</td><td>9</td><td>5</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>13</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>14</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>3</td><td>2</td><td>1</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"odd\"><td>15</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td></tr><tr class=\"even\"><td>16</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td>2</td><td>1</td><td>&mdash;</td></tr><tr class=\"odd\"><td>17</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td>3</td><td>2</td><td>&mdash;</td></tr><tr class=\"even\"><td>18</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td>3</td><td>2</td><td>1</td></tr><tr class=\"odd\"><td>19</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td></tr><tr class=\"even\"><td>20</td><td>9</td><td>5</td><td>5</td><td>4</td><td>4</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td></tr></table>",
+      "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Class Skills/Skill Ranks per Level/Table Sorcerer Spells Known",
+      "type": "table",
+      "name": "Таблица: Количество известных чародею заклинаний",
+      "source": "Core Rulebook"
+    }
+  ],
+  "features": [
+    {
+      "body": "<p>У класса Чародей есть следующие особенности.</p>",
+      "type": "section",
+      "name": "Классовые особенности",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p>Чародей умеет обращаться со всем простым оружием, но не может использовать доспехи и щиты. Доспехи мешают чародеям делать жесты, необходимые для применения заклинаний, что может привести к провалу при их сотворении.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Ношение брони и обращение с оружием"
+    },
+    {
+      "body": "<p id=\"spells-sorcerer\">Чародей умеет творить мистические заклинания из списка. Он может сотворить любое известное ему заклинание, не готовя его заранее. Чтобы освоить или применить заклинание, чародею нужно значение Харизмы, равное минимум 10 + круг заклинания. СЛ испытания против заклинаний чародея равна 10 + круг заклинания + модификатор его Харизмы.</p><p>Подобно другим заклинателям, чародей может применять ограниченное количество заклинаний каждого круга в день. Его базовый дневной запас заклинаний приведен в таблице «Чародей».</p><p>Кроме того, он получает дополнительные заклинания в день, если у него достаточно высокая Харизма (см. таблицу «Модификаторы характеристики и дополнительные заклинания»).</p><p>Каждый чародей знает весьма ограниченное количество заклинаний. На 1 уровне он узнает четыре заклинания 0 круга и два - 1 круга (по своему выбору). На каждом следующем уровне он изучает одно или более новых заклинаний, как показано в таблице «Количество известных чародею заклинаний». В отличие от количества заклинаний в день, количество известных чародею заклинаний от его Харизмы не зависит: цифры в таблице фиксированные. Эти заклинания можно взять как из общего списка чародея/волшебника, так и получить из необычных источников.</p><p>Начиная с 4 уровня и далее на каждом четном уровне (6, 8 и т. д.) чародей может заменить одно из известных ему заклинаний каким-то другим. При этом он теряет прежнее и получает взамен новое. Круг обоих заклинаний должен быть одинаковым. Каждый раз чародей может заменить только одно заклинание и выбирает, делать ли это, в тот момент, когда получает новые заклинания на этом уровне.</p><p>В отличие от волшебника или жреца, чародею нет нужды заранее готовить свои заклинания. Он всегда может сотворить любое известное ему заклинание, если еще не израсходовал свой дневной запас чар соответствующего круга.</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Заклинания"
+    },
+    {
+      "body": "<p id=\"bloodline\">У каждого чародея есть внутренний источник магии, от которого исходят его заклинания, дополнительные черты, дополнительный классовый навык и другие способности. Этот источник обычно появляется благодаря кровному родству с волшебным существом или особым его участием в семейной истории чародея. Возможно, чародей состоит в дальнем родстве с драконом, а быть может, его дедушка заключил сделку с дьяволом. Каким бы ни был источник, влияние наследия проявляется по мере набора чародеем опыта. Свое наследие он выбирает на 1 уровне чародея, и этот выбор нельзя впоследствии изменить.</p><p>На 3 уровне и каждые два уровня после этого чародей получает дополнительное заклинание, зависящее от его наследия. Эти чары идут в дополнение к тем, что указаны в таблице «Количество известных чародею заклинаний». Их нельзя заменять на другие на более высоких уровнях.</p><p>На 7 уровне и каждые шесть уровней после этого чародей получает дополнительную черту, выбранную из списка, соответствующего его наследию. Чародей должен соответствовать всем требованиям такой черты.</p>",
+      "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Class Features/Bloodline",
+      "type": "section",
+      "name": "Наследие",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p id=\"cantrips-sorcerer\">Чародеи знают некоторое количество фокусов (заклинаний 0 круга), как указано в таблице «Количество известных чародею заклинаний». Эти заклинания похожи на любые другие, но они не тратятся при применении, и их можно использовать сколько угодно раз в день.</p>",
+      "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Class Features/Cantrips",
+      "type": "section",
+      "name": "Фокусы",
+      "source": "Core Rulebook"
+    },
+    {
+      "body": "<p id=\"eschew-materials\">На 1 уровне чародей получает черту Заклинания без реагентов в качестве дополнительной.</p>",
+      "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Class Features/Eschew Materials",
+      "type": "section",
+      "name": "Заклинания без реагентов",
+      "source": "Core Rulebook"
+    }
+  ],
+  "spell_list": [
+    {
+      "body": "<p>Sorcerers gain access to the following spells.</p>",
+      "name": "Sorcerer Spells",
+      "source": "Core Rulebook",
+      "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Spells",
+      "subtype": "spell_list",
+      "type": "embed",
+      "description": "sorcerer"
+    }
+  ],
+  "options": {
+    "sorcerer_bloodline": [
+      "entry",
+      "entry_2",
+      "entry_3",
+      "entry_4",
+      "entry_5",
+      "entry_6",
+      "entry_7",
+      "entry_8",
+      "entry_9",
+      "entry_10"
+    ]
+  },
+  "extra_sections": [
+    {
+      "body": "<p>Приведенные примеры наследия представляют лишь некоторые из возможных источников сил чародеев. Если не указано иного, то считается, что у большинства чародеев мистическое наследие.</p>",
+      "name": "Наследия чародеев",
+      "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Bloodlines",
+      "type": "section",
+      "source": "Core Rulebook"
+    },
+    {
+      "url": "pfsrd://Core Rulebook/Classes/Sorcerer/Sorcerer Archetypes",
+      "type": "section",
+      "name": "Чародей. Архетипы",
+      "source": "Core Rulebook"
+    }
+  ],
+  "see_also": [
+    {
+      "source": "Advanced Player's Guide",
+      "type": "link",
+      "name": "Наследия чародеев: Advanced Player's Guide"
+    },
+    {
+      "source": "Ultimate Magic",
+      "type": "link",
+      "name": "Наследия чародеев: Ultimate Magic"
+    },
+    {
+      "source": "Ultimate Magic",
+      "type": "link",
+      "name": "Чародей. Архетипы: Ultimate Magic"
+    }
+  ]
 }

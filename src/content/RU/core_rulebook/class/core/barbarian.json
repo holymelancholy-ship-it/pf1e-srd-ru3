@@ -8,508 +8,206 @@
   "subtype": "core",
   "hit_die": "d12",
   "alt": "Amiri",
-  "sections": [
+  "alignment": "Любое не принципиальное.",
+  "role": {
+    "body": "<p>Варвары — превосходные бойцы, чья стойкость и воинственность позволяют справляться с врагами, кажущимися превосходящими их силой. Ярость дарует им мощь и храбрость, равных которым нет. Варвары устремляются в бой, сметая все на своем пути.</p>",
+    "source": "Core Rulebook",
+    "type": "section",
+    "name": "Роль"
+  },
+  "starting_wealth": {
+    "body": "<p>В таблице ниже указано стартовое богатство персонажей-варваров. Кроме того, каждый персонаж начинает игру с экипировкой на сумму 10 зм или меньше.</p>",
+    "type": "section",
+    "name": "Стартовое богатство",
+    "source": "Core Rulebook"
+  },
+  "class_skills": {
+    "body": "<p>Классовыми навыками варвара являются: Акробатика (Лвк), Верховая езда (Лвк), Внимание (Мдр), Выживание (Мдр), Дрессировка (Хар), Запугивание (Хар), Знание (природа) (Инт), Лазание (Сил), Плавание (Сил), Ремесло (Инт).</p>",
+    "type": "section",
+    "name": "Классовые навыки",
+    "source": "Core Rulebook"
+  },
+  "skill_ranks_per_level": {
+    "body": "<p>4 + модификатор Интеллекта.</p>",
+    "type": "section",
+    "name": "Пункты навыков за уровень",
+    "source": "Core Rulebook"
+  },
+  "tables": [
     {
-      "body": "<p>Варвары — превосходные бойцы, чья стойкость и воинственность позволяют справляться с врагами, кажущимися превосходящими их силой. Ярость дарует им мощь и храбрость, равных которым нет. Варвары устремляются в бой, сметая все на своем пути.</p>",
+      "body": "<table><caption>Таблица: Стартовое богатство</caption><thead><tr><th>Класс</th><th>Стартовое богатство</th><th>Среднее</th></tr></thead><tr class=\"even\"><td>Варвар</td><td>3d6 × 10 зм</td><td>105 зм</td></tr></table>",
       "source": "Core Rulebook",
-      "type": "section",
-      "name": "Роль"
+      "type": "table"
     },
     {
-      "body": "<p>В таблице ниже указано стартовое богатство персонажей-варваров. Кроме того, каждый персонаж начинает игру с экипировкой на сумму 10 зм или меньше.</p>",
-      "type": "section",
-      "sections": [
-        {
-          "body": "<table><caption>Таблица: Стартовое богатство</caption><thead><tr><th>Класс</th><th>Стартовое богатство</th><th>Среднее</th></tr></thead><tr class=\"even\"><td>Варвар</td><td>3d6 × 10 зм</td><td>105 зм</td></tr></table>",
-          "source": "Core Rulebook",
-          "type": "table"
-        }
-      ],
-      "name": "Стартовое богатство",
+      "body": "<table id=\"table-3-2-barbarian\"><caption>Таблица: Варвар</caption><thead><tr><th>Уровень</th><th>БМА</th><th>Стойкость</th><th>Реакция</th><th>Воля</th><th>Special</th></tr></thead><tr class=\"odd\"><td>1st</td><td>+1</td><td>+2</td><td>+0</td><td>+0</td><td>Быстрое перемещение, ярость</td></tr><tr class=\"even\"><td>2nd</td><td>+2</td><td>+3</td><td>+0</td><td>+0</td><td>Дар ярости, невероятное уклонение</td></tr><tr class=\"odd\"><td>3rd</td><td>+3</td><td>+3</td><td>+1</td><td>+1</td><td>Чутье на ловушки +1</td></tr><tr class=\"even\"><td>4th</td><td>+4</td><td>+4</td><td>+1</td><td>+1</td><td>Дар ярости</td></tr><tr class=\"odd\"><td>5th</td><td>+5</td><td>+4</td><td>+1</td><td>+1</td><td>Невероятное уклонение+</td></tr><tr class=\"even\"><td>6th</td><td>+6/+1</td><td>+5</td><td>+2</td><td>+2</td><td>Дар ярости, чутье на ловушки +2</td></tr><tr class=\"odd\"><td>7th</td><td>+7/+2</td><td>+5</td><td>+2</td><td>+2</td><td>Снижение урона 1/-</td></tr><tr class=\"even\"><td>8th</td><td>+8/+3</td><td>+6</td><td>+2</td><td>+2</td><td>Дар ярости</td></tr><tr class=\"odd\"><td>9th</td><td>+9/+4</td><td>+6</td><td>+3</td><td>+3</td><td>Чутье на ловушки +3</td></tr><tr class=\"even\"><td>10th</td><td>+10/+5</td><td>+7</td><td>+3</td><td>+3</td><td>Снижение урона 2/—, Дар ярости</td></tr><tr class=\"odd\"><td>11th</td><td>+11/+6/+1</td><td>+7</td><td>+3</td><td>+3</td><td>Бешеная ярость</td></tr><tr class=\"even\"><td>12th</td><td>+12/+7/+2</td><td>+8</td><td>+4</td><td>+4</td><td>Дар ярости, Чутье на ловушки +4</td></tr><tr class=\"odd\"><td>13th</td><td>+13/+8/+3</td><td>+8</td><td>+4</td><td>+4</td><td>Снижение урона 3/—</td></tr><tr class=\"even\"><td>14th</td><td>+14/+9/+4</td><td>+9</td><td>+4</td><td>+4</td><td>Несокрушимая воля, дар ярости</td></tr><tr class=\"odd\"><td>15th</td><td>+15/+10/+5</td><td>+9</td><td>+5</td><td>+5</td><td>Чутье на ловушки +5</td></tr><tr class=\"even\"><td>16th</td><td>+16/+11/+6/+1</td><td>+10</td><td>+5</td><td>+5</td><td>Снижение урона 4/—, Дар ярости</td></tr><tr class=\"odd\"><td>17th</td><td>+17/+12/+7/+2</td><td>+10</td><td>+5</td><td>+5</td><td>Безмерная ярость</td></tr><tr class=\"even\"><td>18th</td><td>+18/+13/+8/+3</td><td>+11</td><td>+6</td><td>+6</td><td>Дар ярости, Чутье на ловушки +6</td></tr><tr class=\"odd\"><td>19th</td><td>+19/+14/+9/+4</td><td>+11</td><td>+6</td><td>+6</td><td>Снижение урона 5/—</td></tr><tr class=\"even\"><td>20th</td><td>+20/+15/+10/+5</td><td>+12</td><td>+6</td><td>+6</td><td>Сокрушительная ярость, Дар ярости</td></tr></table>",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Skills/Skill Ranks per Level/Table Barbarian",
+      "type": "table",
+      "name": "Table: Barbarian",
       "source": "Core Rulebook"
-    },
-    {
-      "body": "<p>Классовыми навыками варвара являются: Акробатика (Лвк), Верховая езда (Лвк), Внимание (Мдр), Выживание (Мдр), Дрессировка (Хар), Запугивание (Хар), Знание (природа) (Инт), Лазание (Сил), Плавание (Сил), Ремесло (Инт).</p>",
-      "type": "section",
-      "sections": [
-        {
-          "body": "<p>4 + модификатор Интеллекта.</p>",
-          "type": "section",
-          "sections": [
-            {
-              "body": "<table id=\"table-3-2-barbarian\"><caption>Таблица: Варвар</caption><thead><tr><th>Уровень</th><th>БМА</th><th>Стойкость</th><th>Реакция</th><th>Воля</th><th>Special</th></tr></thead><tr class=\"odd\"><td>1st</td><td>+1</td><td>+2</td><td>+0</td><td>+0</td><td>Быстрое перемещение, ярость</td></tr><tr class=\"even\"><td>2nd</td><td>+2</td><td>+3</td><td>+0</td><td>+0</td><td>Дар ярости, невероятное уклонение</td></tr><tr class=\"odd\"><td>3rd</td><td>+3</td><td>+3</td><td>+1</td><td>+1</td><td>Чутье на ловушки +1</td></tr><tr class=\"even\"><td>4th</td><td>+4</td><td>+4</td><td>+1</td><td>+1</td><td>Дар ярости</td></tr><tr class=\"odd\"><td>5th</td><td>+5</td><td>+4</td><td>+1</td><td>+1</td><td>Невероятное уклонение+</td></tr><tr class=\"even\"><td>6th</td><td>+6/+1</td><td>+5</td><td>+2</td><td>+2</td><td>Дар ярости, чутье на ловушки +2</td></tr><tr class=\"odd\"><td>7th</td><td>+7/+2</td><td>+5</td><td>+2</td><td>+2</td><td>Снижение урона 1/-</td></tr><tr class=\"even\"><td>8th</td><td>+8/+3</td><td>+6</td><td>+2</td><td>+2</td><td>Дар ярости</td></tr><tr class=\"odd\"><td>9th</td><td>+9/+4</td><td>+6</td><td>+3</td><td>+3</td><td>Чутье на ловушки +3</td></tr><tr class=\"even\"><td>10th</td><td>+10/+5</td><td>+7</td><td>+3</td><td>+3</td><td>Снижение урона 2/—, Дар ярости</td></tr><tr class=\"odd\"><td>11th</td><td>+11/+6/+1</td><td>+7</td><td>+3</td><td>+3</td><td>Бешеная ярость</td></tr><tr class=\"even\"><td>12th</td><td>+12/+7/+2</td><td>+8</td><td>+4</td><td>+4</td><td>Дар ярости, Чутье на ловушки +4</td></tr><tr class=\"odd\"><td>13th</td><td>+13/+8/+3</td><td>+8</td><td>+4</td><td>+4</td><td>Снижение урона 3/—</td></tr><tr class=\"even\"><td>14th</td><td>+14/+9/+4</td><td>+9</td><td>+4</td><td>+4</td><td>Несокрушимая воля, дар ярости</td></tr><tr class=\"odd\"><td>15th</td><td>+15/+10/+5</td><td>+9</td><td>+5</td><td>+5</td><td>Чутье на ловушки +5</td></tr><tr class=\"even\"><td>16th</td><td>+16/+11/+6/+1</td><td>+10</td><td>+5</td><td>+5</td><td>Снижение урона 4/—, Дар ярости</td></tr><tr class=\"odd\"><td>17th</td><td>+17/+12/+7/+2</td><td>+10</td><td>+5</td><td>+5</td><td>Безмерная ярость</td></tr><tr class=\"even\"><td>18th</td><td>+18/+13/+8/+3</td><td>+11</td><td>+6</td><td>+6</td><td>Дар ярости, Чутье на ловушки +6</td></tr><tr class=\"odd\"><td>19th</td><td>+19/+14/+9/+4</td><td>+11</td><td>+6</td><td>+6</td><td>Снижение урона 5/—</td></tr><tr class=\"even\"><td>20th</td><td>+20/+15/+10/+5</td><td>+12</td><td>+6</td><td>+6</td><td>Сокрушительная ярость, Дар ярости</td></tr></table>",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Skills/Skill Ranks per Level/Table Barbarian",
-              "type": "table",
-              "name": "Table: Barbarian",
-              "source": "Core Rulebook"
-            }
-          ],
-          "name": "Пункты навыков за уровень",
-          "source": "Core Rulebook"
-        }
-      ],
-      "name": "Классовые навыки",
-      "source": "Core Rulebook"
-    },
+    }
+  ],
+  "features": [
     {
       "body": "<p>У класса Варвар есть следующие особенности.</p>",
       "type": "section",
-      "sections": [
-        {
-          "body": "<p>Варвар умеет обращаться со всем простым и особым оружием, использовать легкие и средние доспехи, а также щиты (кроме башенных).</p>",
-          "source": "Core Rulebook",
-          "type": "section",
-          "name": "Ношение брони и обращение с оружием"
-        },
-        {
-          "body": "<p id=\"fast-movement\">Базовая скорость варвара увеличивается по сравнению с обычной для его народа на 10 футов. Это преимущество теряется, если на варваре тяжелый доспех или персонаж тяжело нагружен. Этот модификатор применяется до того, как скорость варвара модифицируется доспехом или нагрузкой. Он складывается с любыми другими модификаторами скорости.</p>",
-          "name": "Быстрое перемещение",
-          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Fast Movement",
-          "ability_types": {
-            "ability_type": "Extraordinary"
-          },
-          "source": "Core Rulebook",
-          "type": "ability"
-        },
-        {
-          "body": "<p id=\"rage\">Варвар может пробуждать в себе мощь и свирепость, дающие ему преимущество в бою. Начиная с 1 уровня варвар каждый день может пребывать в ярости количество раундов, равное 4 + модификатор Выносливости. За каждый уровень после первого он может проводить в ярости на 2 раунда в день больше. Временные увеличения Выносливости (например, полученные от приступа ярости или заклинаний вроде медвежьей стойкости) не увеличивают это значение. Впадение в ярость — свободное действие. Количество доступных варвару раундов ярости возвращается к максимуму после 8 часов отдыха, но этот отдых необязательно должен быть непрерывным.</p><p>Пока варвар в ярости, он получает +4 (боевой дух) к Силе и Выносливости, а также +2 (боевой дух) к испытаниям Воли. Кроме того, он получает -2 к КБ. Увеличение Выносливости дает ему +2 ПЗ за каждую КЗ, но эти ПЗ пропадают, когда кончается ярость. Они не теряются первыми, как временные ПЗ. Варвар в ярости неспособен применять навыки, зависящие от Харизмы, Ловкости или Интеллекта (кроме Акробатики, Полета, Запугивания и Верховой езды), а также любые способности, требующие терпения или концентрации. Варвар может в любой момент прервать приступ ярости (свободное действие); по его окончании он считается утомленным в течение вдвое большего количества раундов, чем провел в ярости. Варвар не может впасть в ярость снова, пока он утомлен или обессилен, но других ограничений на повторное впадение в ярость в течение одного боя или иной ситуации у него нет. Если варвар оказывается без сознания, его ярость мгновенно проходит, что нередко грозит смертью.</p>",
-          "name": "Ярость",
-          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage",
-          "ability_types": {
-            "ability_type": "Extraordinary"
-          },
-          "source": "Core Rulebook",
-          "type": "ability"
-        },
-        {
-          "body": "<p id=\"rage-powers\">По мере роста в уровне варвар находит для своей ярости новые применения. На 2 уровне он получает дар ярости и далее приобретает по дару ярости за каждые последующие два уровня. Все преимущества даров работают только во время приступа ярости, а для некоторых из них требуются еще и определенные действия самого варвара. Если не сказано иное, варвар может выбрать любой дар ярости только один раз.</p>",
-          "name": "Дары ярости",
-          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers",
-          "sections": [
-            {
-              "body": "<p id=\"rage-powers-animal-fury\">Звериная ярость (Экс): Находясь в ярости, варвар может атаковать укусом. Если он наносит укус как часть полной атаки, то проверка попадания делается с БМА варвара -5. При попадании варвар среднего размера наносит 1d4 урона, небольшого размера - 1d3 урона, плюс половина модификатора Силы в обоих случаях. Варвар также может укусить в качестве части действия по удержанию захвата или выходу из него. Укус при этом наносится до того, как варвар производит проверку маневра. В случае попадания персонаж получает до конца раунда +2 ко всем таким проверкам.</p>",
-              "name": "Звериная ярость",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Animal Fury",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-clear-mind\">Ясный разум (Экс): Варвар может пройти заново одно испытание Воли. Это требует прерывающего действия, которое совершается сразу после первой попытки пройти испытание, но до того, как ведущий объявит результаты. Варвар должен принять результат второго броска, даже если он окажется хуже. Выбрать этот дар ярости варвар может не раньше 8 уровня. Этот дар применяется только один раз за приступ ярости.</p>",
-              "name": "Ясный разум",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Clear Mind",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-fearless-rage\">Безоглядная ярость (Экс): В ярости варвар невосприимчив к состояниям потрясения и испуга. Выбрать этот дар ярости можно не раньше 12 уровня.</p>",
-              "name": "Безоглядная ярость",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Fearless Rage",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-guarded-stance-copy-346\">Оборонительная стойка (Экс): Варвар получает +1 (уклонение) к КБ против атак в ближнем бою на количество раундов, равное его текущему модификатору Выносливости (минимум +1). Этот бонус возрастает на 1 за каждые шесть уровней варвара. Применение этой способности требует сопутствующего действия и не провоцирует внеочередные атаки.</p>",
-              "name": "Оборонительная стойка",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Guarded Stance",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-increased-damage-reduction\">Снижение урона+ (Экс): Снижение урона варвара увеличивается на 1/-. Оно работает все время, пока варвар в ярости. Этот дар можно брать до трех раз, а его эффекты складываются. Варвар может выбрать этот дар ярости не раньше 8 уровня.</p>",
-              "name": "Снижение урона+",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Increased Damage Reduction",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-internal-fortitude\">Крепость тела (Экс): В ярости варвар невосприимчив к дезориентации и тошноте. Выбрать этот дар ярости варвар может не раньше 8 уровня.</p>",
-              "name": "Крепость тела",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Internal Fortitude",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-intimidating-glare\">Устрашающий взгляд (Экс): В качестве сопутствующего действия варвар может совершить проверку Запугивания против врага на соседней клетке. Если он успешно деморализует противника, тот оказывается потрясен на 1d4 раунда + 1 раунд за каждые 5 пунктов, на которые результат проверки Запугивания превысил СЛ.</p>",
-              "name": "Устрашающий взгляд",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Intimidating Glare",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-knockback\">Отбрасывание (Экс): Один раз в раунд варвар вместо атаки в ближнем бою может попытаться протаранить одного противника. При успехе его жертва получает урон, равный модификатору Силы варвара, и ее отбрасывает прочь по обычным правилам. Варвар не обязан двигаться вслед за противником. Это действие не провоцирует внеочередные атаки.</p>",
-              "name": "Отбрасывание",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Knockback",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-low-light-vision\">Сумеречное зрение (Экс): Когда варвар находится в ярости, его чувства обостряются и он обретает сумеречное зрение.</p>",
-              "name": "Сумеречное зрение",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Low-Light Vision",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-mighty-swing\">Могучий замах (Экс): Варвар автоматически подтверждает критический удар. Этот дар используется в качестве прерывающего действия в тот момент, когда возникает шанс нанести критический удар. Выбрать этот дар ярости варвар может не раньше 12 уровня. Могучий замах применяется только раз за приступ ярости.</p>",
-              "name": "Могучий замах",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Mighty Swing",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-moment-of-clarity\">Мгновение ясности (Экс): Варвар в течение одного раунда не получает ни преимуществ, ни штрафов за ярость (включая штраф к КБ и ограничения на действия). Активация этой способности требует быстрого действия. Раунд мгновенной ясности вычитается из общего числа доступных раундов ярости в день. Этот дар можно применять только один раз за приступ ярости.</p>",
-              "name": "Мгновение ясности",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Moment of Clarity",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-night-vision\">Ночное зрение (Экс): В ярости варвар обретает небывалую зоркость, получая ночное зрение 60 футов. Варвар может выбрать этот дар, только если у него уже есть дар ярости - сумеречное зрение или одноименная особенность народа.</p>",
-              "name": "Ночное зрение",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Night Vision",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-no-escape\">Враг не уйдет (Экс): В качестве прерывающего действия варвар может переместиться на расстояние вплоть до его удвоенной скорости, но только в случае, когда стоящий рядом с ним противник предпринимает отступление. Варвар должен закончить свое перемещение рядом с этим противником. Варвар при этом провоцирует внеочередные атаки по обычным правилам. Этот дар можно использовать только один раз за приступ ярости.</p>",
-              "name": "Враг не уйдет",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/No Escape",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-powerful-blow\">Могучий удар (Экс): Варвар получает +1 к одной проверке урона и еще +1 за каждые четыре уровня. Этот дар требует быстрого действия и применяется перед проверкой попадания. Его можно использовать только один раз за приступ ярости.</p>",
-              "name": "Могучий удар",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Powerful Blow",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-quick-reflexes\">Быстрая реакция (Экс): В ярости варвар может совершать одну дополнительную внеочередную атаку в раунд.</p>",
-              "name": "Быстрая реакция",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Quick Reflexes",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-raging-climber\">Бешеный верхолаз (Экс): В ярости варвар добавляет свой уровень в качестве бонуса (усиление) ко всем проверкам Лазания.</p>",
-              "name": "Бешеный верхолаз",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Raging Climber",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-raging-leaper\">Бешеный прыгун (Экс): В ярости варвар добавляет свой уровень в качестве бонуса (усиление) ко всем проверкам Акробатики при прыжках. При этом варвар всегда считается прыгающим с разбега.</p>",
-              "name": "Бешеный прыгун",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Raging Leaper",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-raging-swimmer\">Бешеный пловец (Экс): В ярости варвар добавляет свой уровень в качестве бонуса (усиление) ко всем проверкам Плавания.</p>",
-              "name": "Бешеный пловец",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Raging Swimmer",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-renewed-vigor\">Восстановление сил (Экс): В качестве основного действия варвар может восстановить себе 1d8 + модификатор Выносливости потерянных ПЗ. За каждые четыре уровня варвара выше 4 он восстанавливает еще +1d8 ПЗ до максимума в 5d8 ПЗ на 20 уровне. Выбрать этот дар ярости варвар может не раньше 4 уровня. Применяется он только раз в день и только когда варвар в ярости.</p>",
-              "name": "Восстановление сил",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Renewed Vigor",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-rolling-dodge\">Уклонение от выстрелов (Экс): Варвар получает +1 (уклонение) к своему КБ против дистанционных атак на количество раундов, равное его текущему модификатору Выносливости (минимум 1). Этот бонус увеличивается на 1 за каждые шесть уровней варвара. Применение этой способности является сопутствующим действием, не провоцирующим внеочередных атак.</p>",
-              "name": "Уклонение от выстрелов",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Rolling Dodge",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-roused-anger\">Ярость с недосыпа (Экс): Варвар может впадать в ярость, даже если он утомлен. После применения этой способности персонаж становится невосприимчив к эффектам утомления, пока пребывает в ярости. По окончании приступа ярости он обессилен на 10 минут за каждый раунд, который провел в ярости.</p>",
-              "name": "Ярость с недосыпа",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Roused Anger",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-scent\">Нюх (Экс): Варвар в ярости обретает способность нюх и может с ее помощью находить невидимых врагов.</p>",
-              "name": "Нюх",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Scent",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-strength-surge\">Прилив сил (Экс): Один раз за приступ ярости варвар может в качестве прерывающего действия добавить свой уровень варвара к проверке Силы, боевому маневру или ЗБМ.</p>",
-              "name": "Прилив сил",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Strength Surge",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-superstition\">Суеверие (Экс): Варвар получает +2 (боевой дух) ко всем испытаниям против заклинаний, сверхъестественных способностей и псевдозаклинаний. Этот бонус возрастает на 1 за каждые четыре уровня варвара. Пока варвар с этим даром находится в ярости, он не может стать добровольной целью любого заклинания и должен проходить испытания, сопротивляясь любым чарам, в том числе заклинаниям союзников.</p>",
-              "name": "Суеверие",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Superstition",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-surprise-accuracy\">Внезапная точность (Экс): Варвар получает +1 (боевой дух) к одной атаке. Этот бонус увеличивается на 1 за каждые четыре уровня варвара. Этот дар применяется в качестве быстрого действия непосредственно перед атакой. Его можно применять только один раз за приступ ярости.</p>",
-              "name": "Внезапная точность",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Surprise Accuracy",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-swift-foot\">Резвый (Экс): Варвар получает бонус (усиление) +5 футов к своей базовой скорости, пока находится в ярости. Этот дар можно брать до трех раз, а его эффекты складываются.</p>",
-              "name": "Резвый",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Swift Foot",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-terrifying-howl\">Ужасный вой (Экс): В качестве основного действия варвар может испустить ужасный вой. Все потрясенные противники в радиусе 30 футов от него должны пройти испытание Воли (СЛ равна 10 + 1/2 уровня варвара + модификатор Силы варвара) и в случае провала впасть в панику на 1d4+1 раунда. Существо, уже прошедшее такое испытание (вне зависимости от результата), становится невосприимчивым к ужасному вою на 24 часа. Выбрать этот дар ярости варвар может не раньше 8 уровня и только если у него уже есть дар ярости устрашающий взгляд.</p>",
-              "name": "Ужасный вой",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Terrifying Howl",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            },
-            {
-              "body": "<p id=\"rage-powers-unexpected-strike\">Неожиданный удар (Экс): Варвар может совершить внеочередную атаку по противнику, вошедшему на контролируемую варваром клетку, независимо от того, дают ли правила возможность совершить такую атаку в обычном случае. Этот дар применяется только один раз за приступ ярости. Выбрать этот дар ярости варвар может не раньше 8 уровня.</p>",
-              "name": "Неожиданный удар",
-              "source": "Core Rulebook",
-              "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers/Unexpected Strike",
-              "ability_types": {
-                "ability_type": "Extraordinary"
-              },
-              "subtype": "barbarian_rage_power",
-              "type": "ability"
-            }
-          ],
-          "ability_types": {
-            "ability_type": "Extraordinary"
-          },
-          "source": "Core Rulebook",
-          "type": "ability"
-        },
-        {
-          "source": "Advanced Player's Guide",
-          "type": "link",
-          "name": "Дары ярости: Advanced Player's Guide"
-        },
-        {
-          "source": "Ultimate Combat",
-          "type": "link",
-          "name": "Дары ярости: Ultimate Combat"
-        },
-        {
-          "body": "<p id=\"uncanny-dodge-barbarian\">На 2 уровне варвар обретает способность реагировать на опасность быстрее мысли. Его нельзя застать врасплох и он не теряет бонус Ловкости к КБ, если противник невидим. Но он все же теряет этот бонус, если не может двигаться, а также если противник успешно применит против него финт. Если варвар уже получил эту особенность от другого класса, он автоматически приобретает вместо нее особенность невероятное уклонение+ (см. ниже).</p>",
-          "name": "Невероятное уклонение",
-          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Uncanny Dodge",
-          "ability_types": {
-            "ability_type": "Extraordinary"
-          },
-          "source": "Core Rulebook",
-          "type": "ability"
-        },
-        {
-          "body": "<p id=\"trap-sense-barbarian\">На 3 уровне варвар получает +1 к испытаниям Реакции против ловушек и бонус +1 (уклонение) к КБ от атак ловушек. Эти бонусы увеличиваются на 1 за каждые три уровня варвара после 3 (на уровнях 6, 9, 12, 15 и 18). Преимущества чутья на ловушки, полученные от разных классов, складываются.</p>",
-          "name": "Чутье на ловушки",
-          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Trap Sense",
-          "ability_types": {
-            "ability_type": "Extraordinary"
-          },
-          "source": "Core Rulebook",
-          "type": "ability"
-        },
-        {
-          "body": "<p id=\"improved-uncanny-dodge-barbarian\">С 5 уровня варвара нельзя взять в тиски. Плут при этом не может атаковать варвара исподтишка, взяв его в тиски, если только его уровень плута не превышает уровень варвара на 4. Если у персонажа уже есть полученная от другого класса особенность невероятное уклонение (см. выше), уровни в этих классах складываются для определения того, какой минимальный уровень плута нужен для взятия персонажа в тиски.</p>",
-          "name": "Невероятное уклонение+",
-          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Improved Uncanny Dodge",
-          "ability_types": {
-            "ability_type": "Extraordinary"
-          },
-          "source": "Core Rulebook",
-          "type": "ability"
-        },
-        {
-          "body": "<p id=\"damage-reduction-barbarian\">На 7 уровне у варвара появляется способность снижать полученный урон. Из любого урона, нанесенного ему естественным или рукотворным оружием, вычитается 1. На 10 уровне - и каждом третьем уровне варвара после этого (уровни 13, 16 и 19) - это снижение урона возрастает еще на 1. Снижение урона может уменьшить урон до нуля, но не до отрицательных величин.</p>",
-          "name": "Снижение урона",
-          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Damage Reduction",
-          "ability_types": {
-            "ability_type": "Extraordinary"
-          },
-          "source": "Core Rulebook",
-          "type": "ability"
-        },
-        {
-          "body": "<p id=\"greater-rage\">Начиная с 11 уровня варвар, впадая в ярость, получает бонус +6 (боевой дух) к Силе и Выносливости и +3 (боевой дух) к испытаниям Воли. Эти числа заменяют прежние соответствующие модификаторы.</p>",
-          "name": "Бешеная ярость",
-          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Greater Rage",
-          "ability_types": {
-            "ability_type": "Extraordinary"
-          },
-          "source": "Core Rulebook",
-          "type": "ability"
-        },
-        {
-          "body": "<p id=\"indomitable-will\">Варвар 14 уровня и выше, пребывая в ярости, получает +4 к испытаниям Воли против заклинаний школы очарования. Этот модификатор суммируется со всеми прочими, включая полученные от ярости.</p>",
-          "name": "Несокрушимая воля",
-          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Indomitable Will",
-          "ability_types": {
-            "ability_type": "Extraordinary"
-          },
-          "source": "Core Rulebook",
-          "type": "ability"
-        },
-        {
-          "body": "<p id=\"tireless-rage\">Начиная с 17 уровня варвар не утомляется после приступа ярости.</p>",
-          "name": "Безмерная ярость",
-          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Tireless Rage",
-          "ability_types": {
-            "ability_type": "Extraordinary"
-          },
-          "source": "Core Rulebook",
-          "type": "ability"
-        },
-        {
-          "body": "<p id=\"mighty-rage\">Начиная с 20 уровня варвар, впадая в ярость, получает бонус +8 (боевой дух) к Силе и Выносливости, и +4 (боевой дух) к испытаниям Воли. Эти числа заменяют прежние соответствующие модификаторы.</p>",
-          "name": "Сокрушительная ярость",
-          "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Mighty Rage",
-          "ability_types": {
-            "ability_type": "Extraordinary"
-          },
-          "source": "Core Rulebook",
-          "type": "ability"
-        }
-      ],
       "name": "Классовые особенности",
       "source": "Core Rulebook"
     },
     {
+      "body": "<p>Варвар умеет обращаться со всем простым и особым оружием, использовать легкие и средние доспехи, а также щиты (кроме башенных).</p>",
+      "source": "Core Rulebook",
+      "type": "section",
+      "name": "Ношение брони и обращение с оружием"
+    },
+    {
+      "body": "<p id=\"fast-movement\">Базовая скорость варвара увеличивается по сравнению с обычной для его народа на 10 футов. Это преимущество теряется, если на варваре тяжелый доспех или персонаж тяжело нагружен. Этот модификатор применяется до того, как скорость варвара модифицируется доспехом или нагрузкой. Он складывается с любыми другими модификаторами скорости.</p>",
+      "name": "Быстрое перемещение",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Fast Movement",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Core Rulebook",
+      "type": "ability"
+    },
+    {
+      "body": "<p id=\"rage\">Варвар может пробуждать в себе мощь и свирепость, дающие ему преимущество в бою. Начиная с 1 уровня варвар каждый день может пребывать в ярости количество раундов, равное 4 + модификатор Выносливости. За каждый уровень после первого он может проводить в ярости на 2 раунда в день больше. Временные увеличения Выносливости (например, полученные от приступа ярости или заклинаний вроде медвежьей стойкости) не увеличивают это значение. Впадение в ярость — свободное действие. Количество доступных варвару раундов ярости возвращается к максимуму после 8 часов отдыха, но этот отдых необязательно должен быть непрерывным.</p><p>Пока варвар в ярости, он получает +4 (боевой дух) к Силе и Выносливости, а также +2 (боевой дух) к испытаниям Воли. Кроме того, он получает -2 к КБ. Увеличение Выносливости дает ему +2 ПЗ за каждую КЗ, но эти ПЗ пропадают, когда кончается ярость. Они не теряются первыми, как временные ПЗ. Варвар в ярости неспособен применять навыки, зависящие от Харизмы, Ловкости или Интеллекта (кроме Акробатики, Полета, Запугивания и Верховой езды), а также любые способности, требующие терпения или концентрации. Варвар может в любой момент прервать приступ ярости (свободное действие); по его окончании он считается утомленным в течение вдвое большего количества раундов, чем провел в ярости. Варвар не может впасть в ярость снова, пока он утомлен или обессилен, но других ограничений на повторное впадение в ярость в течение одного боя или иной ситуации у него нет. Если варвар оказывается без сознания, его ярость мгновенно проходит, что нередко грозит смертью.</p>",
+      "name": "Ярость",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Core Rulebook",
+      "type": "ability"
+    },
+    {
+      "body": "<p id=\"rage-powers\">По мере роста в уровне варвар находит для своей ярости новые применения. На 2 уровне он получает дар ярости и далее приобретает по дару ярости за каждые последующие два уровня. Все преимущества даров работают только во время приступа ярости, а для некоторых из них требуются еще и определенные действия самого варвара. Если не сказано иное, варвар может выбрать любой дар ярости только один раз.</p>",
+      "name": "Дары ярости",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Rage Powers",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Core Rulebook",
+      "type": "ability"
+    },
+    {
+      "body": "<p id=\"uncanny-dodge-barbarian\">На 2 уровне варвар обретает способность реагировать на опасность быстрее мысли. Его нельзя застать врасплох и он не теряет бонус Ловкости к КБ, если противник невидим. Но он все же теряет этот бонус, если не может двигаться, а также если противник успешно применит против него финт. Если варвар уже получил эту особенность от другого класса, он автоматически приобретает вместо нее особенность невероятное уклонение+ (см. ниже).</p>",
+      "name": "Невероятное уклонение",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Uncanny Dodge",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Core Rulebook",
+      "type": "ability"
+    },
+    {
+      "body": "<p id=\"trap-sense-barbarian\">На 3 уровне варвар получает +1 к испытаниям Реакции против ловушек и бонус +1 (уклонение) к КБ от атак ловушек. Эти бонусы увеличиваются на 1 за каждые три уровня варвара после 3 (на уровнях 6, 9, 12, 15 и 18). Преимущества чутья на ловушки, полученные от разных классов, складываются.</p>",
+      "name": "Чутье на ловушки",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Trap Sense",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Core Rulebook",
+      "type": "ability"
+    },
+    {
+      "body": "<p id=\"improved-uncanny-dodge-barbarian\">С 5 уровня варвара нельзя взять в тиски. Плут при этом не может атаковать варвара исподтишка, взяв его в тиски, если только его уровень плута не превышает уровень варвара на 4. Если у персонажа уже есть полученная от другого класса особенность невероятное уклонение (см. выше), уровни в этих классах складываются для определения того, какой минимальный уровень плута нужен для взятия персонажа в тиски.</p>",
+      "name": "Невероятное уклонение+",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Improved Uncanny Dodge",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Core Rulebook",
+      "type": "ability"
+    },
+    {
+      "body": "<p id=\"damage-reduction-barbarian\">На 7 уровне у варвара появляется способность снижать полученный урон. Из любого урона, нанесенного ему естественным или рукотворным оружием, вычитается 1. На 10 уровне - и каждом третьем уровне варвара после этого (уровни 13, 16 и 19) - это снижение урона возрастает еще на 1. Снижение урона может уменьшить урон до нуля, но не до отрицательных величин.</p>",
+      "name": "Снижение урона",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Damage Reduction",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Core Rulebook",
+      "type": "ability"
+    },
+    {
+      "body": "<p id=\"greater-rage\">Начиная с 11 уровня варвар, впадая в ярость, получает бонус +6 (боевой дух) к Силе и Выносливости и +3 (боевой дух) к испытаниям Воли. Эти числа заменяют прежние соответствующие модификаторы.</p>",
+      "name": "Бешеная ярость",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Greater Rage",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Core Rulebook",
+      "type": "ability"
+    },
+    {
+      "body": "<p id=\"indomitable-will\">Варвар 14 уровня и выше, пребывая в ярости, получает +4 к испытаниям Воли против заклинаний школы очарования. Этот модификатор суммируется со всеми прочими, включая полученные от ярости.</p>",
+      "name": "Несокрушимая воля",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Indomitable Will",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Core Rulebook",
+      "type": "ability"
+    },
+    {
+      "body": "<p id=\"tireless-rage\">Начиная с 17 уровня варвар не утомляется после приступа ярости.</p>",
+      "name": "Безмерная ярость",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Tireless Rage",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Core Rulebook",
+      "type": "ability"
+    },
+    {
+      "body": "<p id=\"mighty-rage\">Начиная с 20 уровня варвар, впадая в ярость, получает бонус +8 (боевой дух) к Силе и Выносливости, и +4 (боевой дух) к испытаниям Воли. Эти числа заменяют прежние соответствующие модификаторы.</p>",
+      "name": "Сокрушительная ярость",
+      "url": "pfsrd://Core Rulebook/Classes/Barbarian/Class Features/Mighty Rage",
+      "ability_types": {
+        "ability_type": "Extraordinary"
+      },
+      "source": "Core Rulebook",
+      "type": "ability"
+    }
+  ],
+  "spell_list": [],
+  "options": {
+    "barbarian_rage_power": [
+      "entry",
+      "entry_2",
+      "entry_3",
+      "entry_4",
+      "entry_5",
+      "entry_6",
+      "entry_7",
+      "entry_8",
+      "entry_9",
+      "entry_10",
+      "entry_11",
+      "entry_12",
+      "entry_13",
+      "entry_14",
+      "entry_15",
+      "entry_16",
+      "entry_17",
+      "entry_18",
+      "entry_19",
+      "entry_20",
+      "entry_21",
+      "entry_22",
+      "entry_23",
+      "entry_24",
+      "entry_25",
+      "entry_26",
+      "entry_27",
+      "entry_28"
+    ]
+  },
+  "extra_sections": [
+    {
       "url": "pfsrd://Core Rulebook/Classes/Barbarian/Barbarian Archetypes",
       "type": "section",
-      "sections": [
-        {
-          "source": "Advanced Player's Guide",
-          "type": "link",
-          "name": "Архетипы варвара: Advanced Player's Guide"
-        },
-        {
-          "source": "Ultimate Combat",
-          "type": "link",
-          "name": "Архетипы варвара: Ultimate Combat"
-        }
-      ],
       "name": "Архетипы варвара",
       "source": "Core Rulebook"
     },
@@ -521,5 +219,26 @@
       "source": "Core Rulebook"
     }
   ],
-  "alignment": "Любое не принципиальное."
+  "see_also": [
+    {
+      "source": "Advanced Player's Guide",
+      "type": "link",
+      "name": "Дары ярости: Advanced Player's Guide"
+    },
+    {
+      "source": "Ultimate Combat",
+      "type": "link",
+      "name": "Дары ярости: Ultimate Combat"
+    },
+    {
+      "source": "Advanced Player's Guide",
+      "type": "link",
+      "name": "Архетипы варвара: Advanced Player's Guide"
+    },
+    {
+      "source": "Ultimate Combat",
+      "type": "link",
+      "name": "Архетипы варвара: Ultimate Combat"
+    }
+  ]
 }
