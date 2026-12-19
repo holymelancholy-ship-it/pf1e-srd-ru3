@@ -1,111 +1,42 @@
 ---
-import fs from 'node:fs/promises';
-import path from 'node:path';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+import { getDbClassArchetypes } from '../../../../lib/psrdDb.ts';
 
-type ArchetypeRow = {
-  slug: string;
-  name: string;
-  engName: string;
-  parentClass: string;
-  source: string;
-};
-
-export async function getStaticPaths() {
-  const safeFs = (absPath: string) =>
-    process.platform === 'win32' && !absPath.startsWith('\\\\?\\')
-      ? `\\\\?\\${absPath}`
-      : absPath;
-
-  const contentRoot = path.resolve(process.cwd(), 'src', 'content');
+export function getStaticPaths() {
+  const all = getDbClassArchetypes();
+  const seen = new Set<string>();
   const paths: { params: { lang: string; book: string } }[] = [];
 
-  for (const lang of ['RU', 'ENG']) {
-    const langRoot = path.join(contentRoot, lang);
-    const bookDirs = await fs
-      .readdir(safeFs(langRoot), { withFileTypes: true })
-      .catch(() => []);
-
-    for (const b of bookDirs) {
-      if (!b.isDirectory()) continue;
-      const archRoot = path.join(langRoot, b.name, 'class_archetype');
-      try {
-        await fs.access(safeFs(archRoot));
-        paths.push({ params: { lang, book: b.name } });
-      } catch {
-        // В книге нет раздела class_archetype
-      }
-    }
+  for (const item of all) {
+    if (!item.lang || !item.book) continue;
+    const key = `${item.lang.toLowerCase()}/${item.book.toLowerCase()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({ params: { lang: item.lang, book: item.book } });
   }
 
   return paths;
 }
 
 const { lang = 'RU', book = '' } = Astro.params;
-const isRu = lang.toUpperCase() === 'RU';
+const langUpper = lang.toUpperCase();
+const bookLower = book.toLowerCase();
+const isRu = langUpper === 'RU';
 const bookMeta = getBookMeta(book);
 const bookTitle = isRu ? bookMeta.ruTitle : bookMeta.engTitle;
 
-const safeFs = (absPath: string) =>
-  process.platform === 'win32' && !absPath.startsWith('\\\\?\\')
-    ? `\\\\?\\${absPath}`
-    : absPath;
-
-const archRoot = path.resolve(
-  process.cwd(),
-  'src',
-  'content',
-  lang,
-  book,
-  'class_archetype'
-);
-
-const rows: ArchetypeRow[] = [];
-
-async function walk(dir: string) {
-  const entries = await fs
-    .readdir(safeFs(dir), { withFileTypes: true })
-    .catch(() => []);
-  for (const entry of entries) {
-    const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) {
-      await walk(full);
-    } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.json')) {
-      try {
-        const raw = await fs.readFile(safeFs(full), 'utf-8');
-        const d = JSON.parse(raw);
-        const rel = path
-          .relative(archRoot, full)
-          .replace(/\\/g, '/')
-          .replace(/\.json$/i, '');
-        const parts = rel.split('/');
-        const folderClass = parts.length > 1 ? parts[0] : '';
-        const parentClass = String(
-          d.class || d.parent_class || d.subtype || folderClass || ''
-        ).trim();
-
-        rows.push({
-          slug: rel,
-          name: String(d.name || parts[parts.length - 1]),
-          engName: String(d.engName || d.eng_name || ''),
-          parentClass,
-          source: String(d.source || ''),
-        });
-      } catch {
-        // Пропускаем битый JSON
-      }
-    }
-  }
-}
-
-await walk(archRoot);
-rows.sort(
-  (a, b) =>
-    a.parentClass.localeCompare(b.parentClass, isRu ? 'ru' : 'en') ||
-    a.name.localeCompare(b.name, isRu ? 'ru' : 'en')
-);
+const rows = getDbClassArchetypes()
+  .filter(
+    (r) =>
+      r.lang.toUpperCase() === langUpper && r.book.toLowerCase() === bookLower
+  )
+  .sort(
+    (a, b) =>
+      a.parentClass.localeCompare(b.parentClass, isRu ? 'ru' : 'en') ||
+      a.title.localeCompare(b.title, isRu ? 'ru' : 'en')
+  );
 
 const classes = Array.from(
   new Set(rows.map((r) => r.parentClass).filter(Boolean))
@@ -157,13 +88,13 @@ const classes = Array.from(
         {rows.map((r) => (
           <tr
             data-class={r.parentClass}
-            data-q={`${r.name} ${r.engName} ${r.parentClass}`.toLowerCase()}
+            data-q={`${r.title} ${r.engName} ${r.parentClass}`.toLowerCase()}
           >
             <td>
               <AppLink href={`/${lang}/${book}/class_archetype/${r.slug}`} class="arch-link">
-                {r.name}
+                {r.title}
               </AppLink>
-              {isRu && r.engName && r.engName !== r.name && (
+              {isRu && r.engName && r.engName !== r.title && (
                 <div class="arch-eng">{r.engName}</div>
               )}
             </td>

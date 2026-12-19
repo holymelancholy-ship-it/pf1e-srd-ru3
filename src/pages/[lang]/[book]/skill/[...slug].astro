@@ -1,59 +1,42 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import PsrdSections from '../../../../components/PsrdSections.astro';
+import { getDbSkills, type DbSkillEntry } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const items = await getCollection('skill');
+export function getStaticPaths() {
+  const items = getDbSkills();
   const seen = new Set<string>();
-  const paths = [];
+  const paths: {
+    params: { lang: string; book: string; slug: string };
+    props: { current: DbSkillEntry; ruPeer?: DbSkillEntry; engPeer?: DbSkillEntry };
+  }[] = [];
 
   for (const item of items) {
-    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const idx = parts.findIndex((p) => p.toLowerCase() === 'skill');
-    if (idx < 2) continue;
+    const key = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
 
-    const lang = parts[0];
-    const book = parts[1];
-    const slug = parts.slice(idx + 1).join('/');
-    if (!lang || !book || !slug) continue;
-
-    const routeKey = `${lang.toLowerCase()}/${book.toLowerCase()}/${slug.toLowerCase()}`;
-    if (seen.has(routeKey)) continue;
-    seen.add(routeKey);
+    const ruPeer = items.find(
+      (s) => s.lang === 'RU' && s.book === item.book && s.slug === item.slug
+    );
+    const engPeer = items.find(
+      (s) => s.lang === 'ENG' && s.book === item.book && s.slug === item.slug
+    );
 
     paths.push({
-      params: { lang, book, slug },
-      props: { item },
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item, ruPeer, engPeer },
     });
   }
 
   return paths;
 }
 
-const { lang, book, slug } = Astro.params;
-const { item } = Astro.props;
+const { lang = 'RU', book = '' } = Astro.params;
+const { current, ruPeer, engPeer } = Astro.props;
 
-const allItems = await getCollection('skill');
-const findPeer = (targetLang: string) =>
-  allItems.find((entry) => {
-    const parts = entry.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const idx = parts.findIndex((p) => p.toLowerCase() === 'skill');
-    if (idx < 2) return false;
-    const entrySlug = parts.slice(idx + 1).join('/');
-    return (
-      parts[0]?.toUpperCase() === targetLang &&
-      parts[1]?.toLowerCase() === book?.toLowerCase() &&
-      entrySlug?.toLowerCase() === slug?.toLowerCase()
-    );
-  });
-
-const ruPeer = lang?.toUpperCase() === 'RU' ? item : findPeer('RU');
-const engPeer = lang?.toUpperCase() === 'ENG' ? item : findPeer('ENG');
-
-const ruData: Record<string, any> = ruPeer?.data || item.data;
-const engData: Record<string, any> = engPeer?.data || item.data;
+const ruData = ruPeer || current;
+const engData = engPeer || current;
 
 const ATTR_LABELS: Record<string, string> = {
   strength: 'Сила',
@@ -70,15 +53,13 @@ const ATTR_LABELS: Record<string, string> = {
   cha: 'Харизма',
 };
 
-const isFlagTrue = (val: any) =>
-  val === true || val === 1 || String(val || '').toLowerCase() === 'true' || String(val || '').toLowerCase() === 'yes';
-
-const ruTitle = ruData.name_ru || ruData.name || slug;
-const engTitle = engData.name || ruData.engName || ruData.name || slug;
-const rawAttr = (ruData.attribute_ru || ruData.attribute || '').toString().trim();
+const ruTitle = ruData.title;
+const engTitle = engData.engName || engData.title;
+const rawAttr = ruData.attribute.trim();
 const attrBadge = ATTR_LABELS[rawAttr.toLowerCase()] || rawAttr;
-const translator = ruData.translator || ruData.translator_ru;
-const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
+const translator = ruPeer?.translator || current.translator || '';
+const initialMode = lang.toUpperCase() === 'ENG' ? 'eng' : 'ru';
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 
 <Layout title={`${ruTitle} (${engTitle})`}>
@@ -98,12 +79,17 @@ const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
           <div class="eng-subtitle">{engTitle}</div>
         )}
         <div class="meta-badges">
+          {showLocalEditor && (
+            <AppLink href={`/editor?category=skill&slug=${encodeURIComponent(current.slug)}`} class="badge">
+              Редактировать
+            </AppLink>
+          )}
           <span class="badge">Источник: {ruData.source || book}</span>
           {attrBadge && <span class="badge badge-attr">{attrBadge}</span>}
-          {isFlagTrue(ruData.trained_only) && (
+          {ruData.trainedOnly && (
             <span class="badge">Только изученный</span>
           )}
-          {isFlagTrue(ruData.armor_check_penalty) && (
+          {ruData.armorCheckPenalty && (
             <span class="badge">Штраф за доспех</span>
           )}
           {translator && (
@@ -121,12 +107,11 @@ const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
 
     <div class="bilingual-grid">
       <div class="col-ru">
-        {(ruData.description_ru || ruData.description) && (
-          <div class="short-summary" set:html={ruData.description_ru || ruData.description} />
+        {ruData.description && (
+          <div class="short-summary" set:html={ruData.description} />
         )}
         <div class="skill-body">
-          {(ruData.body_ru || ruData.body) && <div set:html={ruData.body_ru || ruData.body} />}
-          {Array.isArray(ruData.sections) && <PsrdSections sections={ruData.sections} />}
+          {ruData.body && <div set:html={ruData.body} />}
         </div>
       </div>
 
@@ -136,21 +121,11 @@ const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
         )}
         <div class="skill-body">
           {engData.body && <div set:html={engData.body} />}
-          {Array.isArray(engData.sections) && (
-            <PsrdSections
-              sections={engData.sections.map((s: any) => ({
-                ...s,
-                name_ru: '',
-                text_ru: '',
-                body_ru: '',
-                description_ru: '',
-              }))}
-            />
-          )}
         </div>
       </div>
     </div>
   </article>
+
   <style>
     .breadcrumbs {
       margin-bottom: 1rem;
@@ -240,6 +215,13 @@ const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
     }
     .skill-body {
       line-height: 1.65;
+    }
+    .skill-body :global(h3) {
+      margin: 1.1rem 0 0.35rem;
+      font-size: 1.08rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.2rem;
     }
     .skill-card[data-view="ru"] .col-eng {
       display: none;

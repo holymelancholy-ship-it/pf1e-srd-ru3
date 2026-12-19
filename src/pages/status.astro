@@ -1,130 +1,39 @@
 ﻿---
-import fs from 'node:fs/promises';
-import path from 'node:path';
 import Layout from '@layouts/Layout.astro';
 import { CONTENT_CATEGORIES } from '../lib/contentSchema.ts';
+import { getDbSearchIndex } from '../lib/psrdDb.ts';
 
-const CONTENT_ROOT = path.resolve(process.cwd(), 'src', 'content');
-const ENG_ROOT = path.resolve(CONTENT_ROOT, 'ENG');
-const RU_ROOT = path.resolve(CONTENT_ROOT, 'RU');
-const CACHE_TTL_MS = 60_000;
-const READ_BATCH = 64;
-
-const CAT_LABELS: Record<string, string> = Object.fromEntries(
-  Object.entries(CONTENT_CATEGORIES).map(([key, meta]) => [
-    key,
-    meta.label.replace(/\s*\([^)]+\)\s*$/, ''),
-  ])
-);
-
-const SKIP_KEYS = new Set([
-  'type', 'url', 'source', 'subtype', 'companion_category', 'alias',
-  'engName', 'eng_name', 'translator', 'translator_ru', 'helpers',
-  'cr', 'mr', 'strength', 'dexterity', 'constitution', 'intelligence',
-  'wisdom', 'charisma', 'base_attack', 'cmb', 'cmd', 'init',
-  'fortitude', 'reflex', 'will', 'xp',
-]);
+const CAT_LABELS: Record<string, string> = {
+  ...Object.fromEntries(
+    Object.entries(CONTENT_CATEGORIES).map(([key, meta]) => [
+      key,
+      meta.label.replace(/\s*\([^)]+\)\s*$/, ''),
+    ])
+  ),
+  prestige: 'Престиж-классы',
+  npc: 'Персонажи ведущего',
+  race: 'Народы',
+  class_archetype: 'Архетипы классов',
+  ability: 'Способности и дары',
+  resource: 'Постройки и комнаты',
+  kingdom_resource: 'Ресурсы королевства',
+  army: 'Армии',
+};
 
 const IGNORED_WORDS = new Set([
   'd', 'x', 'ft', 'lb', 'lbs', 'gp', 'sp', 'cp', 'pp', 'dc', 'cl', 'hd', 'hp', 'ac',
 ]);
-
 const ROMAN_NUMERALS = new Set([
   'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X',
   'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX',
 ]);
 
 const CYRILLIC_RE = /[А-Яа-яЁё]/;
-const LATIN_WORD_RE = /[A-Za-z]+/g;
-const TAG_RE = /<[\s\S]*?>/g;
-const DICE_RE = /\b\d+d\d+\b/gi;
-
-function toSafeFsPath(absPath: string): string {
-  if (process.platform === 'win32' && !absPath.startsWith('\\\\?\\')) {
-    return `\\\\?\\${absPath}`;
-  }
-  return absPath;
-}
-
-function getLatinWords(raw: string): string[] {
-  const plain = raw
-    .replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, ' ')
-    .replace(TAG_RE, ' ')
-    .replace(/&[a-z0-9#]+;/gi, ' ')
-    .replace(DICE_RE, ' ');
-  const matches = plain.match(LATIN_WORD_RE) || [];
-  return matches.filter(
+const getLatinWords = (raw: string) =>
+  (raw.replace(/\b\d+d\d+\b/gi, ' ').match(/[A-Za-z]+/g) || []).filter(
     (w) => !IGNORED_WORDS.has(w.toLowerCase()) && !ROMAN_NUMERALS.has(w)
   );
-}
 
-function inspectJson(node: unknown): { hasCyrillic: boolean; latinFields: string[] } {
-  let hasCyrillic = false;
-  const latinFields = new Set<string>();
-  const rootObj =
-    node && typeof node === 'object' && !Array.isArray(node)
-      ? (node as Record<string, any>)
-      : null;
-  const hasTranslatedRootBody =
-    typeof rootObj?.body === 'string' && CYRILLIC_RE.test(rootObj.body);
-
-  const walk = (cur: unknown, fieldPath: string) => {
-    if (typeof cur === 'string') {
-      if (CYRILLIC_RE.test(cur)) hasCyrillic = true;
-      if (latinFields.size < 8 && getLatinWords(cur).length > 0) {
-        latinFields.add(fieldPath.replace(/\[\d+\]/g, '[]'));
-      }
-      return;
-    }
-    if (Array.isArray(cur)) {
-      for (let i = 0; i < cur.length; i += 1) {
-        walk(cur[i], `${fieldPath}[${i}]`);
-      }
-      return;
-    }
-    if (cur && typeof cur === 'object') {
-      for (const [k, v] of Object.entries(cur as Record<string, unknown>)) {
-        if (SKIP_KEYS.has(k)) continue;
-        if (
-          fieldPath === '' &&
-          k === 'sections' &&
-          hasTranslatedRootBody &&
-          rootObj?.type === 'item'
-        ) {
-          continue;
-        }
-        walk(v, fieldPath ? `${fieldPath}.${k}` : k);
-      }
-    }
-  };
-
-  walk(node, '');
-  return { hasCyrillic, latinFields: Array.from(latinFields) };
-}
-
-async function collectJsonFiles(rootDir: string): Promise<string[]> {
-  const out: string[] = [];
-  async function walk(dir: string) {
-    let entries;
-    try {
-      entries = await fs.readdir(toSafeFsPath(dir), { withFileTypes: true });
-    } catch {
-      return;
-    }
-    const subdirs: Promise<void>[] = [];
-    for (const entry of entries) {
-      const full = path.join(dir, entry.name);
-      if (entry.isDirectory()) {
-        subdirs.push(walk(full));
-      } else if (entry.isFile() && entry.name.endsWith('.json')) {
-        out.push(path.relative(rootDir, full).replace(/\\/g, '/'));
-      }
-    }
-    if (subdirs.length > 0) await Promise.all(subdirs);
-  }
-  await walk(rootDir);
-  return out;
-}
 type GroupRow = {
   book: string;
   category: string;
@@ -133,7 +42,6 @@ type GroupRow = {
   partial: number;
   none: number;
 };
-
 type BookRow = {
   book: string;
   total: number;
@@ -141,181 +49,98 @@ type BookRow = {
   partial: number;
   none: number;
 };
-
 type IssueTuple = [string, string, string, string, string, 'partial' | 'none'];
 
-type StatusSnapshot = {
-  rows: GroupRow[];
-  bookRows: BookRow[];
-  categoryList: string[];
-  issueTuples: IssueTuple[];
-  totals: { total: number; full: number; partial: number; none: number };
-};
+const docs = getDbSearchIndex();
+const ruByKey = new Map<string, typeof docs[number]>();
+const engByKey = new Map<string, typeof docs[number]>();
 
-const globalCache = globalThis as typeof globalThis & {
-  __pf1eStatusCache?: { ts: number; data: StatusSnapshot };
-};
-
-async function readFallbackTitle(absPath: string, fallback: string): Promise<string> {
-  try {
-    const raw = await fs.readFile(toSafeFsPath(absPath), 'utf-8');
-    const parsed = JSON.parse(raw) as Record<string, any>;
-    return String(parsed?.name || fallback);
-  } catch {
-    return fallback;
-  }
+for (const d of docs) {
+  const slug = d.u.split('/').pop() || '';
+  const key = `${d.b}::${d.c}::${slug}`;
+  if (d.l === 'RU') ruByKey.set(key, d);
+  else engByKey.set(key, d);
 }
 
-async function buildStatusSnapshot(): Promise<StatusSnapshot> {
-  const now = Date.now();
-  const cached = globalCache.__pf1eStatusCache;
-  if (cached && now - cached.ts < CACHE_TTL_MS) {
-    return cached.data;
-  }
+const allKeys = Array.from(new Set([...engByKey.keys(), ...ruByKey.keys()])).sort();
+const groups = new Map<string, GroupRow>();
+const booksMap = new Map<string, BookRow>();
+const categoriesSet = new Set<string>();
+const issueTuples: IssueTuple[] = [];
 
-  const [engFiles, ruFiles] = await Promise.all([
-    collectJsonFiles(ENG_ROOT),
-    collectJsonFiles(RU_ROOT),
-  ]);
-  const ruSet = new Set(ruFiles);
-  const allFiles = Array.from(new Set([...engFiles, ...ruFiles])).sort();
+for (const key of allKeys) {
+  const [book, category, slug] = key.split('::');
+  const rel = `${book}/${category}/${slug}`;
+  const ru = ruByKey.get(key);
+  const eng = engByKey.get(key);
+  categoriesSet.add(category);
 
-  const groups = new Map<string, GroupRow>();
-  const booksMap = new Map<string, BookRow>();
-  const categoriesSet = new Set<string>();
-  const issueTuples: IssueTuple[] = [];
+  let state: 'full' | 'partial' | 'none' = 'none';
+  let title = ru?.t || eng?.t || slug;
+  let fields = '';
 
-  for (let i = 0; i < allFiles.length; i += READ_BATCH) {
-    const batch = allFiles.slice(i, i + READ_BATCH);
-    const results = await Promise.all(
-      batch.map(async (rel) => {
-        const parts = rel.split('/');
-        if (parts.length < 3) return null;
-        const baseName = path.basename(rel, '.json');
-        if (!ruSet.has(rel)) {
-          const engTitle = await readFallbackTitle(path.resolve(ENG_ROOT, rel), baseName);
-          return {
-            rel,
-            book: parts[0],
-            category: parts[1],
-            state: 'none' as const,
-            title: engTitle,
-            fields: 'нет файла в RU',
-          };
-        }
-        try {
-          const raw = await fs.readFile(toSafeFsPath(path.resolve(RU_ROOT, rel)), 'utf-8');
-          const parsed = JSON.parse(raw) as Record<string, any>;
-          const title = String(parsed?.name || baseName);
-          const { hasCyrillic, latinFields } = inspectJson(parsed);
-          if (!hasCyrillic) {
-            return {
-              rel,
-              book: parts[0],
-              category: parts[1],
-              state: 'none' as const,
-              title,
-              fields: 'без кириллицы',
-            };
-          }
-          if (latinFields.length > 0) {
-            return {
-              rel,
-              book: parts[0],
-              category: parts[1],
-              state: 'partial' as const,
-              title,
-              fields: latinFields.join(', '),
-            };
-          }
-          return { rel, book: parts[0], category: parts[1], state: 'full' as const };
-        } catch {
-          return {
-            rel,
-            book: parts[0],
-            category: parts[1],
-            state: 'none' as const,
-            title: baseName,
-            fields: 'ошибка чтения JSON',
-          };
-        }
-      })
-    );
-
-    for (const item of results) {
-      if (!item) continue;
-      const groupKey = `${item.book}::${item.category}`;
-      categoriesSet.add(item.category);
-      if (!groups.has(groupKey)) {
-        groups.set(groupKey, {
-          book: item.book,
-          category: item.category,
-          total: 0,
-          full: 0,
-          partial: 0,
-          none: 0,
-        });
-      }
-      if (!booksMap.has(item.book)) {
-        booksMap.set(item.book, {
-          book: item.book,
-          total: 0,
-          full: 0,
-          partial: 0,
-          none: 0,
-        });
-      }
-      const row = groups.get(groupKey)!;
-      const bRow = booksMap.get(item.book)!;
-      row.total += 1;
-      bRow.total += 1;
-      row[item.state] += 1;
-      bRow[item.state] += 1;
-      if (item.state === 'partial' || item.state === 'none') {
-        issueTuples.push([
-          item.rel,
-          item.book,
-          item.category,
-          item.title,
-          item.fields,
-          item.state,
-        ]);
-      }
+  if (!ru) {
+    state = 'none';
+    fields = 'нет перевода в translations.db';
+  } else {
+    const sample = `${ru.t} ${ru.s}`;
+    const hasCyr = CYRILLIC_RE.test(sample);
+    const latin = getLatinWords(sample);
+    if (!hasCyr) {
+      state = 'none';
+      fields = 'без кириллицы';
+    } else if (latin.length > 0) {
+      state = 'partial';
+      fields = Array.from(new Set(latin)).slice(0, 6).join(', ');
+    } else {
+      state = 'full';
     }
   }
 
-  const rows = Array.from(groups.values()).sort(
-    (a, b) => a.book.localeCompare(b.book) || a.category.localeCompare(b.category)
-  );
-  const bookRows = Array.from(booksMap.values()).sort((a, b) => a.book.localeCompare(b.book));
-  const categoryList = Array.from(categoriesSet).sort((a, b) =>
-    (CAT_LABELS[a] || a).localeCompare(CAT_LABELS[b] || b, 'ru')
-  );
-  const totals = bookRows.reduce(
-    (acc, r) => ({
-      total: acc.total + r.total,
-      full: acc.full + r.full,
-      partial: acc.partial + r.partial,
-      none: acc.none + r.none,
-    }),
-    { total: 0, full: 0, partial: 0, none: 0 }
-  );
+  const groupKey = `${book}::${category}`;
+  if (!groups.has(groupKey)) {
+    groups.set(groupKey, { book, category, total: 0, full: 0, partial: 0, none: 0 });
+  }
+  if (!booksMap.has(book)) {
+    booksMap.set(book, { book, total: 0, full: 0, partial: 0, none: 0 });
+  }
 
-  const data: StatusSnapshot = { rows, bookRows, categoryList, issueTuples, totals };
-  globalCache.__pf1eStatusCache = { ts: now, data };
-  return data;
+  const row = groups.get(groupKey)!;
+  const bRow = booksMap.get(book)!;
+  row.total += 1;
+  bRow.total += 1;
+  row[state] += 1;
+  bRow[state] += 1;
+
+  if (state === 'partial' || state === 'none') {
+    issueTuples.push([rel, book, category, title, fields, state]);
+  }
 }
 
-const forceRefresh = Astro.url.searchParams.get('refresh') === '1';
-if (forceRefresh) {
-  delete globalCache.__pf1eStatusCache;
-}
+const rows = Array.from(groups.values()).sort(
+  (a, b) => a.book.localeCompare(b.book) || a.category.localeCompare(b.category)
+);
+const bookRows = Array.from(booksMap.values()).sort((a, b) =>
+  a.book.localeCompare(b.book)
+);
+const categoryList = Array.from(categoriesSet).sort((a, b) =>
+  (CAT_LABELS[a] || a).localeCompare(CAT_LABELS[b] || b, 'ru')
+);
+const totals = bookRows.reduce(
+  (acc, r) => ({
+    total: acc.total + r.total,
+    full: acc.full + r.full,
+    partial: acc.partial + r.partial,
+    none: acc.none + r.none,
+  }),
+  { total: 0, full: 0, partial: 0, none: 0 }
+);
 
-const { rows, bookRows, categoryList, issueTuples, totals } = await buildStatusSnapshot();
 const pct = (n: number, d: number) => (d > 0 ? ((n / d) * 100).toFixed(1) : '0.0');
 const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
 const issuePayloadJson = JSON.stringify(issueTuples).replace(/</g, '\\u003c');
 ---
+
 <Layout title="Статус перевода">
   <div class="card">
     <h1>Статус перевода</h1>
@@ -666,7 +491,7 @@ const issuePayloadJson = JSON.stringify(issueTuples).replace(/</g, '\\u003c');
       const link = document.createElement('a');
       link.className = 'ed-go';
       link.href = `${basePrefix}/editor?path=${encodeURIComponent(`RU/${item.rel}`)}`;
-      link.textContent = 'Редактировать JSON';
+      link.textContent = 'Редактировать';
       tdAct.appendChild(link);
 
       tr.append(tdFile, tdState, tdTitle, tdFields, tdAct);

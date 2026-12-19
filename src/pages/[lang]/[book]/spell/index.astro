@@ -1,36 +1,43 @@
 ---
-import { getCollection } from 'astro:content';
-import Layout from '@layouts/Layout.astro'
+import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import { getDbSpells } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const spells = await getCollection('spell');
-  const pairs = new Set<string>();
+export function getStaticPaths() {
+  const spells = getDbSpells();
+  const seen = new Set<string>();
+  const paths: Array<{ params: { lang: string; book: string } }> = [];
 
   for (const spell of spells) {
-    const [lang, book] = spell.id.split('/');
-    if (lang && book) pairs.add(`${lang}/${book}`);
+    if (!spell.lang || !spell.book) continue;
+    const key = `${spell.lang.toLowerCase()}/${spell.book.toLowerCase()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({ params: { lang: spell.lang, book: spell.book } });
   }
 
-  return Array.from(pairs).map((pair) => {
-    const [lang, book] = pair.split('/');
-    return { params: { lang, book } };
-  });
+  return paths;
 }
 
-const { lang, book } = Astro.params;
+const { lang = 'RU', book = '' } = Astro.params;
+const langUpper = lang.toUpperCase();
+const bookLower = book.toLowerCase();
 
-// Загружаем все заклинания текущей книги и языка
-const spells = await getCollection('spell', ({ id }) =>
-  id.startsWith(`${lang}/${book}/spell/`)
-);
-
-// Сортируем по алфавиту (учитывая name_ru, если он заполнен)
-const sortedSpells = spells.sort((a, b) => {
-  const nameA = (a.data.name_ru || a.data.name || '').toString();
-  const nameB = (b.data.name_ru || b.data.name || '').toString();
-  return nameA.localeCompare(nameB, 'ru');
-});
+const seenSlugs = new Set<string>();
+const sortedSpells = getDbSpells()
+  .filter((spell) => {
+    if (
+      spell.lang.toUpperCase() !== langUpper ||
+      spell.book.toLowerCase() !== bookLower
+    ) {
+      return false;
+    }
+    const key = spell.slug.toLowerCase();
+    if (seenSlugs.has(key)) return false;
+    seenSlugs.add(key);
+    return true;
+  })
+  .sort((a, b) => a.title.localeCompare(b.title, langUpper === 'RU' ? 'ru' : 'en'));
 ---
 
 <Layout title={`Заклинания — ${book} (${lang})`}>
@@ -58,20 +65,20 @@ const sortedSpells = spells.sort((a, b) => {
       </thead>
       <tbody id="spells-tbody">
         {sortedSpells.map((spell) => {
-          const slug = spell.id.replace(`${lang}/${book}/spell/`, '');
-          const ruTitle = spell.data.name_ru || spell.data.name;
-          const engTitle = spell.data.name;
-          const school = spell.data.school_ru || spell.data.school || '—';
-          const levelText = spell.data.level_text_ru || spell.data.level_text || '—';
+          const school = spell.school || '—';
+          const levelText = spell.levelText || '—';
 
           return (
-            <tr data-search={`${ruTitle} ${engTitle}`.toLowerCase()}>
+            <tr data-search={`${spell.title} ${spell.engName}`.toLowerCase()}>
               <td>
-                <AppLink href={`/${lang}/${book}/spell/${slug}`} style="font-weight: 600; color: var(--accent);">
-                  {ruTitle}
+                <AppLink
+                  href={`/${lang}/${book}/spell/${spell.slug}`}
+                  style="font-weight: 600; color: var(--accent);"
+                >
+                  {spell.title}
                 </AppLink>
-                {ruTitle !== engTitle && (
-                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                {spell.engName && spell.title !== spell.engName && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{spell.engName}</div>
                 )}
               </td>
               <td>{school}</td>

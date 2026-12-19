@@ -1,58 +1,48 @@
 ---
-import { getCollection, getEntry } from 'astro:content';
-import Layout from '@layouts/Layout.astro'
-import PsrdSections from '../../../../components/PsrdSections.astro';
+import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import { getDbSpells, type DbSpellEntry } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const spells = await getCollection('spell');
+export function getStaticPaths() {
+  const spells = getDbSpells();
+  const seen = new Set<string>();
+  const paths: Array<{
+    params: { lang: string; book: string; slug: string };
+    props: { current: DbSpellEntry; ruPeer?: DbSpellEntry; engPeer?: DbSpellEntry };
+  }> = [];
 
-  return spells.map((spell) => {
-    const parts = spell.id.split('/');
-    const [lang, book, , ...slugParts] = parts;
-    return {
-      params: {
-        lang,
-        book,
-        slug: slugParts.join('/'),
-      },
-      props: { spell },
-    };
-  });
+  for (const spell of spells) {
+    const key = `${spell.lang}/${spell.book}/${spell.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+
+    const ruPeer = spells.find(
+      (s) => s.lang === 'RU' && s.book === spell.book && s.slug === spell.slug
+    );
+    const engPeer = spells.find(
+      (s) => s.lang === 'ENG' && s.book === spell.book && s.slug === spell.slug
+    );
+
+    paths.push({
+      params: { lang: spell.lang, book: spell.book, slug: spell.slug },
+      props: { current: spell, ruPeer, engPeer },
+    });
+  }
+
+  return paths;
 }
 
-const { lang, book, slug } = Astro.params;
-const { spell } = Astro.props;
+const { lang = 'RU', book = '' } = Astro.params;
+const { current, ruPeer, engPeer } = Astro.props;
 
-const ruPeer = lang === 'RU' ? spell : await getEntry('spell', `RU/${book}/spell/${slug}`);
-const engPeer = lang === 'ENG' ? spell : await getEntry('spell', `ENG/${book}/spell/${slug}`);
+const ruData = ruPeer || current;
+const engData = engPeer || current;
 
-const ruData = ruPeer?.data || spell.data;
-const engData = engPeer?.data || spell.data;
-
-const ruTitle = ruData.name_ru || ruData.name;
-const engTitle = engData.name || ruData.engName || ruData.name;
-const translator = ruData.translator || ruData.translator_ru;
-const shortDesc = ruData.description_ru || ruData.description;
-const mainBody = ruData.body_ru || ruData.body;
-
-const ruEffects = Array.isArray(ruData.effects) && ruData.effects.length > 0
-  ? ruData.effects
-  : [
-      ruData.target ? { name: 'Цель', text: ruData.target } : null,
-      ruData.area ? { name: 'Область', text: ruData.area } : null,
-      ruData.effect ? { name: 'Эффект', text: ruData.effect } : null,
-    ].filter(Boolean);
-
-const engEffects = Array.isArray(engData.effects) && engData.effects.length > 0
-  ? engData.effects
-  : [
-      engData.target ? { name: 'Target', text: engData.target } : null,
-      engData.area ? { name: 'Area', text: engData.area } : null,
-      engData.effect ? { name: 'Effect', text: engData.effect } : null,
-    ].filter(Boolean);
-
-const initialMode = lang === 'ENG' ? 'eng' : 'ru';
+const ruTitle = ruData.title;
+const engTitle = engData.engName || engData.title;
+const translator = ruPeer?.translator || current.translator || '';
+const initialMode = lang.toUpperCase() === 'ENG' ? 'eng' : 'ru';
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 
 <Layout title={`${ruTitle} (${engTitle})`}>
@@ -70,6 +60,11 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
           <div class="eng-subtitle">{engTitle}</div>
         )}
         <div class="meta-badges">
+          {showLocalEditor && (
+            <AppLink href={`/editor?category=spell&slug=${encodeURIComponent(current.slug)}`} class="badge">
+              Редактировать
+            </AppLink>
+          )}
           <span class="badge">Источник: {ruData.source || book}</span>
           {translator && (
             <span class="badge badge-translator">Перевод: {translator}</span>
@@ -86,45 +81,40 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
 
     <div class="bilingual-grid">
       <div class="col-ru">
-        {shortDesc && (
-          <div class="short-summary">{shortDesc}</div>
+        {ruData.description && (
+          <div class="short-summary">{ruData.description}</div>
         )}
 
         <dl class="stats-grid">
-          {(ruData.school || ruData.subschool_text || ruData.descriptor_text) && (
+          {(ruData.school || ruData.subschoolText || ruData.descriptorText) && (
             <>
               <dt>Школа</dt>
               <dd>
                 {ruData.school}
-                {ruData.subschool_text && ` (${ruData.subschool_text})`}
-                {ruData.descriptor_text && ` [${ruData.descriptor_text}]`}
+                {ruData.subschoolText && ` (${ruData.subschoolText})`}
+                {ruData.descriptorText && ` [${ruData.descriptorText}]`}
               </dd>
             </>
           )}
 
-          {ruData.level_text && (
+          {ruData.levelText && (
             <>
               <dt>Круг</dt>
-              <dd>{ruData.level_text}</dd>
+              <dd>{ruData.levelText}</dd>
             </>
           )}
 
-          {ruData.casting_time && (
+          {ruData.castingTime && (
             <>
               <dt>Время сотворения</dt>
-              <dd>{ruData.casting_time}</dd>
+              <dd>{ruData.castingTime}</dd>
             </>
           )}
 
-          {(ruData.component_text || Array.isArray(ruData.components)) && (
+          {ruData.componentText && (
             <>
               <dt>Компоненты</dt>
-              <dd>
-                {ruData.component_text ||
-                  (Array.isArray(ruData.components)
-                    ? ruData.components.map((c: any) => (typeof c === 'string' ? c : c.type)).join(', ')
-                    : '')}
-              </dd>
+              <dd>{ruData.componentText}</dd>
             </>
           )}
 
@@ -135,7 +125,7 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
             </>
           )}
 
-          {ruEffects.map((eff: any) => (
+          {ruData.effects.map((eff) => (
             <>
               <dt>{eff.name}</dt>
               <dd>{eff.text}</dd>
@@ -149,24 +139,23 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
             </>
           )}
 
-          {ruData.saving_throw && (
+          {ruData.savingThrow && (
             <>
               <dt>Испытание</dt>
-              <dd>{ruData.saving_throw}</dd>
+              <dd>{ruData.savingThrow}</dd>
             </>
           )}
 
-          {ruData.spell_resistance && (
+          {ruData.spellResistance && (
             <>
               <dt>Устойчивость к магии</dt>
-              <dd>{ruData.spell_resistance}</dd>
+              <dd>{ruData.spellResistance}</dd>
             </>
           )}
         </dl>
 
         <div class="spell-body">
-          {mainBody && <div set:html={mainBody} />}
-          {Array.isArray(ruData.sections) && <PsrdSections sections={ruData.sections} />}
+          {ruData.body && <div set:html={ruData.body} />}
         </div>
       </div>
 
@@ -176,40 +165,35 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
         )}
 
         <dl class="stats-grid">
-          {(engData.school || engData.subschool_text || engData.descriptor_text) && (
+          {(engData.school || engData.subschoolText || engData.descriptorText) && (
             <>
               <dt>School</dt>
               <dd>
                 {engData.school}
-                {engData.subschool_text && ` (${engData.subschool_text})`}
-                {engData.descriptor_text && ` [${engData.descriptor_text}]`}
+                {engData.subschoolText && ` (${engData.subschoolText})`}
+                {engData.descriptorText && ` [${engData.descriptorText}]`}
               </dd>
             </>
           )}
 
-          {engData.level_text && (
+          {engData.levelText && (
             <>
               <dt>Level</dt>
-              <dd>{engData.level_text}</dd>
+              <dd>{engData.levelText}</dd>
             </>
           )}
 
-          {engData.casting_time && (
+          {engData.castingTime && (
             <>
               <dt>Casting Time</dt>
-              <dd>{engData.casting_time}</dd>
+              <dd>{engData.castingTime}</dd>
             </>
           )}
 
-          {(engData.component_text || Array.isArray(engData.components)) && (
+          {engData.componentText && (
             <>
               <dt>Components</dt>
-              <dd>
-                {engData.component_text ||
-                  (Array.isArray(engData.components)
-                    ? engData.components.map((c: any) => (typeof c === 'string' ? c : c.type)).join(', ')
-                    : '')}
-              </dd>
+              <dd>{engData.componentText}</dd>
             </>
           )}
 
@@ -220,7 +204,7 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
             </>
           )}
 
-          {engEffects.map((eff: any) => (
+          {engData.effects.map((eff) => (
             <>
               <dt>{eff.name}</dt>
               <dd>{eff.text}</dd>
@@ -234,37 +218,28 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
             </>
           )}
 
-          {engData.saving_throw && (
+          {engData.savingThrow && (
             <>
               <dt>Saving Throw</dt>
-              <dd>{engData.saving_throw}</dd>
+              <dd>{engData.savingThrow}</dd>
             </>
           )}
 
-          {engData.spell_resistance && (
+          {engData.spellResistance && (
             <>
               <dt>Spell Resistance</dt>
-              <dd>{engData.spell_resistance}</dd>
+              <dd>{engData.spellResistance}</dd>
             </>
           )}
         </dl>
 
         <div class="spell-body">
           {engData.body && <div set:html={engData.body} />}
-          {Array.isArray(engData.sections) && (
-            <PsrdSections
-              sections={engData.sections.map((s: any) => ({
-                ...s,
-                name_ru: '',
-                text_ru: '',
-                body_ru: '',
-              }))}
-            />
-          )}
         </div>
       </div>
     </div>
   </article>
+
   <style>
     .breadcrumbs {
       margin-bottom: 1rem;
@@ -404,5 +379,6 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
         btn.classList.add('active');
       });
     });
+
   </script>
 </Layout>

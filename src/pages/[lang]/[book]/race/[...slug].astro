@@ -1,186 +1,48 @@
 ---
-import fs from 'node:fs/promises';
-import path from 'node:path';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import { getDbRaces, type DbRaceEntry } from '../../../../lib/psrdDb.ts';
 
-function toSafeFsPath(absPath: string): string {
-  if (process.platform === 'win32' && absPath.length > 240 && !absPath.startsWith('\\\\?\\')) {
-    return `\\\\?\\${absPath}`;
-  }
-  return absPath;
-}
-
-async function readJsonFile(absPath: string): Promise<Record<string, any> | null> {
-  try {
-    const raw = await fs.readFile(toSafeFsPath(absPath), 'utf-8');
-    return JSON.parse(raw.replace(/^\uFEFF/, '')) as Record<string, any>;
-  } catch {
-    return null;
-  }
-}
-
-export async function getStaticPaths() {
-  const safePath = (p: string) =>
-    process.platform === 'win32' && p.length > 240 && !p.startsWith('\\\\?\\')
-      ? `\\\\?\\${p}`
-      : p;
-
-  const readJson = async (absPath: string): Promise<Record<string, any> | null> => {
-    try {
-      const raw = await fs.readFile(safePath(absPath), 'utf-8');
-      return JSON.parse(raw.replace(/^\uFEFF/, '')) as Record<string, any>;
-    } catch {
-      return null;
-    }
-  };
-
-  const contentRoot = path.resolve(process.cwd(), 'src', 'content');
+export function getStaticPaths() {
+  const all = getDbRaces();
   const seen = new Set<string>();
   const paths: {
     params: { lang: string; book: string; slug: string };
-    props: { data: Record<string, any> };
+    props: { current: DbRaceEntry; ruPeer?: DbRaceEntry; engPeer?: DbRaceEntry };
   }[] = [];
 
-  async function scan(baseDir: string, dir: string, lang: string, book: string) {
-    let entries;
-    try {
-      entries = await fs.readdir(safePath(dir), { withFileTypes: true });
-    } catch {
-      return;
-    }
-    for (const entry of entries) {
-      const full = path.join(dir, entry.name);
-      if (entry.isDirectory()) {
-        await scan(baseDir, full, lang, book);
-      } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.json')) {
-        const slug = path
-          .relative(baseDir, full)
-          .replace(/\\/g, '/')
-          .replace(/\.json$/i, '');
-        if (!slug) continue;
-        const key = `${lang.toLowerCase()}/${book.toLowerCase()}/${slug.toLowerCase()}`;
-        if (seen.has(key)) continue;
-        seen.add(key);
-        const data = (await readJson(full)) || {};
-        paths.push({ params: { lang, book, slug }, props: { data } });
-      }
-    }
-  }
+  for (const item of all) {
+    const key = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
 
-  for (const lang of ['RU', 'ENG']) {
-    const langDir = path.join(contentRoot, lang);
-    let books;
-    try {
-      books = await fs.readdir(safePath(langDir), { withFileTypes: true });
-    } catch {
-      continue;
-    }
-    for (const entry of books) {
-      if (!entry.isDirectory()) continue;
-      const raceDir = path.join(langDir, entry.name, 'race');
-      await scan(raceDir, raceDir, lang, entry.name);
-    }
+    const ruPeer = all.find(
+      (r) => r.lang === 'RU' && r.book === item.book && r.slug === item.slug
+    );
+    const engPeer = all.find(
+      (r) => r.lang === 'ENG' && r.book === item.book && r.slug === item.slug
+    );
+
+    paths.push({
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item, ruPeer, engPeer },
+    });
   }
 
   return paths;
 }
-const { lang = 'RU', book = '', slug = '' } = Astro.params;
-const { data } = Astro.props;
 
-const loadPeer = async (targetLang: string) => {
-  const peerPath = path.resolve(
-    process.cwd(),
-    'src',
-    'content',
-    targetLang,
-    book,
-    'race',
-    `${slug}.json`
-  );
-  return readJsonFile(peerPath);
-};
+const { lang = 'RU', book = '' } = Astro.params;
+const { current, ruPeer, engPeer } = Astro.props;
 
-const ruData: Record<string, any> =
-  lang.toUpperCase() === 'RU' ? data : (await loadPeer('RU')) || data;
-const engData: Record<string, any> =
-  lang.toUpperCase() === 'ENG' ? data : (await loadPeer('ENG')) || data;
+const ruData = ruPeer || current;
+const engData = engPeer || current;
+const translator = ruPeer?.translator || current.translator || '';
 
-const esc = (v: unknown) =>
-  String(v ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
-
-function renderMetaLine(pairs: Array<[string, unknown]>): string {
-  const valid = pairs.filter(([, val]) => val !== null && val !== undefined && String(val).trim() !== '');
-  if (!valid.length) return '';
-  return `<div class="rc-meta">${valid.map(([k, v]) => `<span><strong>${esc(k)}:</strong> ${esc(v)}</span>`).join(' · ')}</div>`;
-}
-
-function renderMisc(misc: Record<string, any> | undefined): string {
-  if (!misc || typeof misc !== 'object') return '';
-  const parts: string[] = [];
-  for (const [groupKey, groupVal] of Object.entries(misc)) {
-    if (!groupVal || typeof groupVal !== 'object') continue;
-    const line = renderMetaLine(Object.entries(groupVal as Record<string, unknown>));
-    if (!line) continue;
-    const head = groupKey && groupKey !== 'null' ? `<div class="rc-misc-h">${esc(groupKey)}</div>` : '';
-    parts.push(`${head}${line}`);
-  }
-  return parts.join('');
-}
-
-function renderTree(nodes: unknown, depth: number, isRuCol: boolean): string {
-  if (!Array.isArray(nodes) || !nodes.length) return '';
-  const tag = `h${Math.min(6, Math.max(2, depth))}`;
-  return nodes
-    .map((sec: any) => {
-      if (!sec || typeof sec !== 'object') return '';
-      const heading = isRuCol ? sec.name_ru || sec.name : sec.name;
-      const body = isRuCol ? sec.body_ru || sec.body : sec.body;
-      const desc = isRuCol ? sec.description_ru || sec.description : sec.description;
-      const featBadge = sec.feat_types?.feat_type
-        ? ` <span class="rc-badge">${esc(sec.feat_types.feat_type)}</span>`
-        : '';
-      const abBadge = sec.ability_types?.ability_type
-        ? ` <span class="rc-badge">${esc(sec.ability_types.ability_type)}</span>`
-        : '';
-      const meta = renderMetaLine([
-        [isRuCol ? 'Аура' : 'Aura', sec.aura],
-        [isRuCol ? 'УЗ' : 'CL', sec.cl],
-        [isRuCol ? 'Ячейка' : 'Slot', sec.slot],
-        [isRuCol ? 'Цена' : 'Price', sec.price],
-        [isRuCol ? 'Вес' : 'Weight', sec.weight],
-        [isRuCol ? 'Школа' : 'School', sec.school],
-        [isRuCol ? 'Подшкола' : 'Subschool', sec.subschool_text],
-        [isRuCol ? 'Дескриптор' : 'Descriptor', sec.descriptor_text],
-        [isRuCol ? 'Круг' : 'Level', sec.level_text],
-        [isRuCol ? 'Сотворение' : 'Casting Time', sec.casting_time],
-        [isRuCol ? 'Компоненты' : 'Components', sec.component_text],
-        [isRuCol ? 'Дистанция' : 'Range', sec.range],
-        [isRuCol ? 'Длительность' : 'Duration', sec.duration],
-        [isRuCol ? 'Испытание' : 'Saving Throw', sec.saving_throw],
-        [isRuCol ? 'Уст. к магии' : 'Spell Resistance', sec.spell_resistance],
-      ]);
-      const effects = Array.isArray(sec.effects)
-        ? renderMetaLine(sec.effects.map((e: any) => [String(e?.name || 'Effect'), e?.text]))
-        : '';
-      const children = renderTree(sec.sections, depth + 1, isRuCol);
-      const cls = ['feat', 'item', 'spell', 'affliction'].includes(sec.type)
-        ? 'rc-sec rc-subcard'
-        : 'rc-sec';
-      return `<section class="${cls}">${heading ? `<${tag}>${esc(heading)}${featBadge}${abBadge}</${tag}>` : ''}${meta}${effects}${renderMisc(sec.misc)}${desc ? `<p><em>${esc(desc)}</em></p>` : ''}${body || ''}${children}</section>`;
-    })
-    .join('');
-}
-
-const ruTitle = ruData.name_ru || ruData.name || slug;
-const engTitle = engData.name || ruData.engName || ruData.eng_name || ruData.name || slug;
+const ruTitle = ruData.title;
+const engTitle = engData.engName || engData.title;
 const initialMode = lang.toUpperCase() === 'ENG' ? 'eng' : 'ru';
-const ruSectionsHtml = renderTree(ruData.sections, 2, true);
-const engSectionsHtml = renderTree(engData.sections, 2, false);
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 <Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
@@ -198,6 +60,17 @@ const engSectionsHtml = renderTree(engData.sections, 2, false);
         {engTitle && engTitle !== ruTitle && (
           <div style="color: var(--muted); font-style: italic;">{engTitle}</div>
         )}
+        <div class="meta-badges">
+          {showLocalEditor && (
+            <AppLink href={`/editor?category=race&slug=${encodeURIComponent(current.slug)}`} class="badge">
+              Редактировать
+            </AppLink>
+          )}
+          <span class="badge">Источник: {book}</span>
+          {translator && (
+            <span class="badge badge-translator">Перевод: {translator}</span>
+          )}
+        </div>
       </div>
       <div class="lang-switcher">
         <button type="button" data-mode="ru" class={initialMode === 'ru' ? 'active' : ''}>RU</button>
@@ -208,12 +81,10 @@ const engSectionsHtml = renderTree(engData.sections, 2, false);
 
     <div class="bilingual-grid">
       <div class="col-ru">
-        {(ruData.body_ru || ruData.body) && <div set:html={ruData.body_ru || ruData.body} />}
-        {ruSectionsHtml && <div set:html={ruSectionsHtml} />}
+        {ruData.body && <div set:html={ruData.body} />}
       </div>
       <div class="col-eng">
         {engData.body && <div set:html={engData.body} />}
-        {engSectionsHtml && <div set:html={engSectionsHtml} />}
       </div>
     </div>
   </article>
@@ -225,21 +96,23 @@ const engSectionsHtml = renderTree(engData.sections, 2, false);
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
       gap: 1rem; padding-bottom: 1rem; margin-bottom: 1.25rem; border-bottom: 2px solid var(--accent);
     }
+    .meta-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
+    .badge {
+      display: inline-block; font-size: 0.8rem; padding: 0.2rem 0.6rem;
+      border-radius: 4px; background: #efeae1; color: var(--text); border: 1px solid var(--border);
+    }
+    .badge-translator {
+      background: #f3e8e8; border-color: #d8bcbc; color: var(--accent); font-weight: 500;
+    }
     .lang-switcher { display: inline-flex; border: 1px solid var(--accent); border-radius: 4px; overflow: hidden; }
     .lang-switcher button { background: transparent; color: var(--accent); border: none; padding: 0.45rem 0.9rem; font-weight: 600; cursor: pointer; }
     .lang-switcher button.active { background: var(--accent); color: #fff; }
     .rc-card[data-view="ru"] .col-eng,
     .rc-card[data-view="eng"] .col-ru { display: none; }
     .rc-card[data-view="both"] .bilingual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-    .rc-card :global(.rc-subcard) {
-      border: 1px solid var(--border); border-left: 3px solid var(--accent);
-      border-radius: 4px; padding: 0.65rem 0.9rem; margin: 0.75rem 0; background: #faf7f2;
-    }
-    .rc-card :global(.rc-meta) { font-size: 0.86rem; color: var(--muted); margin: 0.25rem 0; }
-    .rc-card :global(.rc-misc-h) { font-size: 0.82rem; font-weight: 700; margin-top: 0.3rem; }
-    .rc-card :global(.rc-badge) {
-      font-size: 0.75rem; font-weight: 600; padding: 0.1rem 0.4rem;
-      border-radius: 4px; background: #e9dfd0; color: var(--accent);
+    .rc-card :global(h3) {
+      margin: 1.1rem 0 0.35rem; font-size: 1.08rem; color: var(--accent);
+      border-bottom: 1px solid var(--border); padding-bottom: 0.2rem;
     }
   </style>
 

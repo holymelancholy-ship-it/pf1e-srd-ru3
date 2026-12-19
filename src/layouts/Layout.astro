@@ -238,9 +238,9 @@ const catLabels: Record<string, string> = Object.fromEntries(
         <AppLink href="/RU" class={isRu ? 'active' : ''}>Русский (RU)</AppLink>
         <AppLink href="/ENG" class={isEng ? 'active' : ''}>English (ENG)</AppLink>
         <AppLink href="/status" class={pathname.endsWith('/STATUS') ? 'active' : ''}>Статус</AppLink>
-        <AppLink href="/new" class={pathname.endsWith('/NEW') ? 'active' : ''}>+ JSON</AppLink>
+        <AppLink href="/new" class={pathname.endsWith('/NEW') ? 'active' : ''}>Новая</AppLink>
         {editorHref && (
-          <a href={editorHref} class="editor-nav-btn">Редактировать JSON</a>
+          <a href={editorHref} class="editor-nav-btn">Редактировать</a>
         )}
       </nav>
     </header>

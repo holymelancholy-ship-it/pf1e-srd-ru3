@@ -1,34 +1,27 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import {
-  detectClassOrCreatureBucket,
-  getBucketSlug,
-  parseEntryPath,
-} from '../../../../lib/entryBuckets.ts';
+import { getDbCreatures } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const items = await getCollection('creature');
+export function getStaticPaths() {
+  const items = getDbCreatures();
   const seen = new Set<string>();
-  const paths = [];
+  const paths: Array<{ params: { lang: string; book: string } }> = [];
 
   for (const item of items) {
-    if (detectClassOrCreatureBucket(item) !== 'creature') continue;
-    const { lang, book } = parseEntryPath(item.id);
-    if (!lang || !book) continue;
-
-    const key = `${lang.toLowerCase()}/${book.toLowerCase()}`;
+    if (!item.lang || !item.book) continue;
+    const key = `${item.lang.toLowerCase()}/${item.book.toLowerCase()}`;
     if (seen.has(key)) continue;
     seen.add(key);
-
-    paths.push({ params: { lang, book } });
+    paths.push({ params: { lang: item.lang, book: item.book } });
   }
 
   return paths;
 }
 
 const { lang, book } = Astro.params;
+const langUpper = (lang || 'ENG').toUpperCase();
+const bookLower = (book || '').toLowerCase();
 
 const GROUP_LABELS: Record<string, string> = {
   base: 'Бестиарий',
@@ -36,47 +29,48 @@ const GROUP_LABELS: Record<string, string> = {
   familiar: 'Фамильяры',
 };
 
-const detectGroup = (slug: string, d: Record<string, any>) => {
+const detectGroup = (slug: string, subtype: string) => {
   const first = slug.split('/')[0]?.toLowerCase() || '';
-  const sub = String(d.subtype || '').toLowerCase();
+  const sub = subtype.toLowerCase();
   if (first === 'mythic' || sub === 'mythic') return 'mythic';
   if (first === 'familiar' || sub === 'familiar') return 'familiar';
   return 'base';
 };
 
-const rawItems = await getCollection('creature');
 const seenSlugs = new Set<string>();
-const uniqueItems: { slug: string; group: string; data: Record<string, any> }[] = [];
+const uniqueItems: { slug: string; group: string; title: string; engName: string; data: Record<string, any> }[] = [];
 
-for (const item of rawItems) {
-  if (detectClassOrCreatureBucket(item) !== 'creature') continue;
-  const parsed = parseEntryPath(item.id);
-  if (parsed.lang !== lang || parsed.book !== book) continue;
+for (const item of getDbCreatures()) {
+  if (
+    item.lang.toUpperCase() !== langUpper ||
+    item.book.toLowerCase() !== bookLower
+  ) {
+    continue;
+  }
+  const key = item.slug.toLowerCase();
+  if (seenSlugs.has(key)) continue;
+  seenSlugs.add(key);
 
-  const slug = getBucketSlug(item, 'creature');
-  if (!slug || seenSlugs.has(slug.toLowerCase())) continue;
-
-  seenSlugs.add(slug.toLowerCase());
   uniqueItems.push({
-    slug,
-    group: detectGroup(slug, item.data as Record<string, any>),
-    data: item.data as Record<string, any>,
+    slug: item.slug,
+    group: detectGroup(item.slug, item.subtype),
+    title: item.title,
+    engName: item.engName,
+    data: item.data,
   });
 }
 
-uniqueItems.sort((a, b) => {
-  const nameA = String(a.data.name_ru || a.data.name || a.slug);
-  const nameB = String(b.data.name_ru || b.data.name || b.slug);
-  return nameA.localeCompare(nameB, 'ru');
-});
+uniqueItems.sort((a, b) =>
+  a.title.localeCompare(b.title, langUpper === 'RU' ? 'ru' : 'en')
+);
 
 const presentGroups = Array.from(new Set(uniqueItems.map((i) => i.group)));
 ---
 
 <Layout title={`Существа — ${book} (${lang})`}>
   <div class="card">
-    <AppLink href={`/${lang}/${book}`}>← К книге {book.replace(/_/g, ' ')} ({lang})</AppLink>
-    <h1 style="margin: 0.5rem 0;">Существа: {book.replace(/_/g, ' ')} ({lang})</h1>
+    <AppLink href={`/${lang}/${book}`}>← К книге {(book || '').replace(/_/g, ' ')} ({lang})</AppLink>
+    <h1 style="margin: 0.5rem 0;">Существа: {(book || '').replace(/_/g, ' ')} ({lang})</h1>
     <p>Всего в разделе: <strong>{uniqueItems.length}</strong></p>
 
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.75rem;">
@@ -111,15 +105,13 @@ const presentGroups = Array.from(new Set(uniqueItems.map((i) => i.group)));
         </tr>
       </thead>
       <tbody id="cr-tbody">
-        {uniqueItems.map(({ slug, group, data: d }) => {
-          const ruTitle = d.name_ru || d.name || slug;
-          const engTitle = d.engName || d.name || slug;
+        {uniqueItems.map(({ slug, group, title, engName, data: d }) => {
           const cr = d.cr ?? '—';
           const cType = d.creature_type_ru || d.creature_type || '—';
 
           return (
             <tr
-              data-search={`${ruTitle} ${engTitle} ${cr} ${cType}`.toLowerCase()}
+              data-search={`${title} ${engName} ${cr} ${cType}`.toLowerCase()}
               data-group={group}
             >
               <td>
@@ -127,10 +119,10 @@ const presentGroups = Array.from(new Set(uniqueItems.map((i) => i.group)));
                   href={`/${lang}/${book}/creature/${slug}`}
                   style="font-weight: 600; color: var(--accent);"
                 >
-                  {ruTitle}
+                  {title}
                 </AppLink>
-                {ruTitle !== engTitle && (
-                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                {engName && title !== engName && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{engName}</div>
                 )}
               </td>
               <td>{cr}</td>

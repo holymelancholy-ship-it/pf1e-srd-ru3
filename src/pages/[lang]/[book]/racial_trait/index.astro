@@ -1,58 +1,46 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import { getDbRacialTraits } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const items = await getCollection('racial_trait');
+export function getStaticPaths() {
+  const items = getDbRacialTraits();
   const seen = new Set<string>();
-  const paths = [];
+  const paths: { params: { lang: string; book: string } }[] = [];
 
   for (const item of items) {
-    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const idx = parts.findIndex((p) => p.toLowerCase() === 'racial_trait');
-    if (idx < 2) continue;
-
-    const lang = parts[0];
-    const book = parts[1];
-    if (!lang || !book) continue;
-
-    const key = `${lang.toLowerCase()}/${book.toLowerCase()}`;
+    if (!item.lang || !item.book) continue;
+    const key = `${item.lang.toLowerCase()}/${item.book.toLowerCase()}`;
     if (seen.has(key)) continue;
     seen.add(key);
-
-    paths.push({ params: { lang, book } });
+    paths.push({ params: { lang: item.lang, book: item.book } });
   }
 
   return paths;
 }
 
-const { lang, book } = Astro.params;
+const { lang = 'RU', book = '' } = Astro.params;
+const langUpper = lang.toUpperCase();
+const bookLower = book.toLowerCase();
 
-const rawItems = await getCollection('racial_trait');
 const seenSlugs = new Set<string>();
-const uniqueItems: { slug: string; raceFolder: string; data: Record<string, any> }[] = [];
-
-for (const item of rawItems) {
-  const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-  const idx = parts.findIndex((p) => p.toLowerCase() === 'racial_trait');
-  if (idx < 2) continue;
-  if (parts[0] !== lang || parts[1] !== book) continue;
-
-  const slug = parts.slice(idx + 1).join('/');
-  if (!slug || seenSlugs.has(slug.toLowerCase())) continue;
-
-  seenSlugs.add(slug.toLowerCase());
-  const raceFolder = (item.data.subtype || parts[idx + 1] || '—').toString();
-  uniqueItems.push({ slug, raceFolder, data: item.data });
-}
+const uniqueItems = getDbRacialTraits().filter((item) => {
+  if (
+    item.lang.toUpperCase() !== langUpper ||
+    item.book.toLowerCase() !== bookLower
+  ) {
+    return false;
+  }
+  const key = item.slug.toLowerCase();
+  if (seenSlugs.has(key)) return false;
+  seenSlugs.add(key);
+  return true;
+});
 
 uniqueItems.sort((a, b) => {
   const raceCmp = a.raceFolder.localeCompare(b.raceFolder, 'ru');
   if (raceCmp !== 0) return raceCmp;
-  const nameA = (a.data.name_ru || a.data.name || a.slug).toString();
-  const nameB = (b.data.name_ru || b.data.name || b.slug).toString();
-  return nameA.localeCompare(nameB, 'ru');
+  return a.title.localeCompare(b.title, 'ru');
 });
 
 const uniqueRaces = Array.from(
@@ -106,31 +94,28 @@ const uniqueRaces = Array.from(
         </tr>
       </thead>
       <tbody id="rt-tbody">
-        {uniqueItems.map(({ slug, raceFolder, data: d }) => {
-          const ruTitle = d.name_ru || d.name || slug;
-          const engTitle = d.engName || d.name || slug;
-          const isBase = d.is_base === true;
-          const bodyHtml = d.body_ru || d.body || d.description_ru || d.description || '—';
+        {uniqueItems.map((item) => {
+          const bodyHtml = item.body || '—';
 
           return (
             <tr
-              data-search={`${ruTitle} ${engTitle} ${raceFolder} ${bodyHtml}`.toLowerCase()}
-              data-race={raceFolder.toLowerCase()}
-              data-kind={isBase ? 'base' : 'alt'}
+              data-search={`${item.title} ${item.engName} ${item.raceFolder} ${bodyHtml}`.toLowerCase()}
+              data-race={item.raceFolder.toLowerCase()}
+              data-kind={item.isBase ? 'base' : 'alt'}
             >
               <td>
                 <AppLink
-                  href={`/${lang}/${book}/racial_trait/${slug}`}
+                  href={`/${lang}/${book}/racial_trait/${item.slug}`}
                   style="font-weight: 600; color: var(--accent);"
                 >
-                  {ruTitle}
+                  {item.title}
                 </AppLink>
-                {ruTitle !== engTitle && (
-                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                {item.engName && item.title !== item.engName && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{item.engName}</div>
                 )}
               </td>
-              <td>{isBase ? 'Базовая' : 'Альтернативная'}</td>
-              <td style="text-transform: capitalize;">{raceFolder.replace(/[_-]/g, ' ')}</td>
+              <td>{item.isBase ? 'Базовая' : 'Альтернативная'}</td>
+              <td style="text-transform: capitalize;">{item.raceFolder.replace(/[_-]/g, ' ')}</td>
               <td><span set:html={bodyHtml} /></td>
             </tr>
           );

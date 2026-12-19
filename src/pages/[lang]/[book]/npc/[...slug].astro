@@ -1,56 +1,47 @@
 ﻿---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import PsrdSections from '../../../../components/PsrdSections.astro';
-import {
-  detectClassOrCreatureBucket,
-  getBucketSlug,
-  parseEntryPath,
-} from '../../../../lib/entryBuckets.ts';
+import { getDbNpcs, type DbNpcEntry } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const combined = [...(await getCollection('class')), ...(await getCollection('creature'))];
+export function getStaticPaths() {
+  const npcs = getDbNpcs();
   const seen = new Set<string>();
-  const paths = [];
+  const paths: Array<{
+    params: { lang: string; book: string; slug: string };
+    props: { current: DbNpcEntry; ruPeer?: DbNpcEntry; engPeer?: DbNpcEntry };
+  }> = [];
 
-  for (const item of combined) {
-    if (detectClassOrCreatureBucket(item) !== 'npc') continue;
-    const { lang, book } = parseEntryPath(item.id);
-    const slug = getBucketSlug(item, 'npc');
-    if (!lang || !book || !slug) continue;
-    const key = `${lang.toLowerCase()}/${book.toLowerCase()}/${slug.toLowerCase()}`;
+  for (const item of npcs) {
+    const key = `${item.lang}/${item.book}/${item.slug}`;
     if (seen.has(key)) continue;
     seen.add(key);
-    paths.push({ params: { lang, book, slug }, props: { item } });
+
+    const ruPeer = npcs.find(
+      (n) => n.lang === 'RU' && n.book === item.book && n.slug === item.slug
+    );
+    const engPeer = npcs.find(
+      (n) => n.lang === 'ENG' && n.book === item.book && n.slug === item.slug
+    );
+
+    paths.push({
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item, ruPeer, engPeer },
+    });
   }
 
   return paths;
 }
 
-const { lang, book, slug } = Astro.params;
-const { item } = Astro.props;
+const { lang, book } = Astro.params;
+const { current, ruPeer, engPeer } = Astro.props;
 
-const combined = [...(await getCollection('class')), ...(await getCollection('creature'))];
-const findPeer = (targetLang: string) =>
-  combined.find((entry) => {
-    if (detectClassOrCreatureBucket(entry) !== 'npc') return false;
-    const parsed = parseEntryPath(entry.id);
-    return (
-      parsed.lang.toUpperCase() === targetLang &&
-      parsed.book.toLowerCase() === book?.toLowerCase() &&
-      getBucketSlug(entry, 'npc').toLowerCase() === slug?.toLowerCase()
-    );
-  });
+const ruData = ruPeer || current;
+const engData = engPeer || current;
 
-const ruPeer = lang?.toUpperCase() === 'RU' ? item : findPeer('RU');
-const engPeer = lang?.toUpperCase() === 'ENG' ? item : findPeer('ENG');
-const ruData: Record<string, any> = ruPeer?.data || item.data;
-const engData: Record<string, any> = engPeer?.data || item.data;
-
-const ruTitle = ruData.name_ru || ruData.name || slug;
-const engTitle = engData.name || ruData.engName || ruData.name || slug;
+const ruTitle = ruData.title;
+const engTitle = engData.engName || engData.title;
 const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 
 <Layout title={`${ruTitle} (${engTitle})`}>
@@ -58,7 +49,7 @@ const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
     <AppLink href="/">Главная</AppLink> /
     <AppLink href={`/${lang}`}>{lang}</AppLink> /
     <AppLink href={`/${lang}/${book}/npc`}>
-      Персонажи ведущего ({book.replace(/_/g, ' ')})
+      Персонажи ведущего ({(book || '').replace(/_/g, ' ')})
     </AppLink>
   </div>
 
@@ -68,6 +59,16 @@ const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
         <h1 style="margin: 0; color: var(--accent);">{ruTitle}</h1>
         {engTitle && engTitle !== ruTitle && (
           <div style="color: var(--muted); font-style: italic;">{engTitle}</div>
+        )}
+        {ruData.translator && (
+          <div class="meta-badges">
+          {showLocalEditor && (
+            <AppLink href={`/editor?category=npc&slug=${encodeURIComponent(current.slug)}`} class="badge">
+              Редактировать
+            </AppLink>
+          )}
+            <span class="badge badge-translator">Перевод: {ruData.translator}</span>
+          </div>
         )}
       </div>
       <div class="lang-switcher">
@@ -79,28 +80,16 @@ const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
 
     <div class="bilingual-grid">
       <div class="col-ru">
-        {(ruData.description_ru || ruData.description) && (
-          <div style="font-style: italic; margin-bottom: 0.75rem;" set:html={ruData.description_ru || ruData.description} />
+        {ruData.description && (
+          <div style="font-style: italic; margin-bottom: 0.75rem;" set:html={ruData.description} />
         )}
-        {(ruData.body_ru || ruData.body) && <div set:html={ruData.body_ru || ruData.body} />}
-        {Array.isArray(ruData.sections) && <PsrdSections sections={ruData.sections} />}
+        {ruData.body && <div set:html={ruData.body} />}
       </div>
       <div class="col-eng">
         {engData.description && (
           <div style="font-style: italic; margin-bottom: 0.75rem;" set:html={engData.description} />
         )}
         {engData.body && <div set:html={engData.body} />}
-        {Array.isArray(engData.sections) && (
-          <PsrdSections
-            sections={engData.sections.map((s: any) => ({
-              ...s,
-              name_ru: '',
-              text_ru: '',
-              body_ru: '',
-              description_ru: '',
-            }))}
-          />
-        )}
       </div>
     </div>
   </article>
@@ -118,7 +107,23 @@ const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
     .npc-card[data-view="ru"] .col-eng,
     .npc-card[data-view="eng"] .col-ru { display: none; }
     .npc-card[data-view="both"] .bilingual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-  </style>
+      .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.6rem;
+    }
+    .badge-translator {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      background: #f3e8e8;
+      border: 1px solid #d8bcbc;
+      color: var(--accent);
+      font-weight: 500;
+    }
+</style>
 
   <script>
     const card = document.querySelector('.npc-card');

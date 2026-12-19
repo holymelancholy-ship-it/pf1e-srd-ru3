@@ -1,129 +1,86 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import PsrdSections from '../../../../components/PsrdSections.astro';
+import {
+  getDbAnimalCompanions,
+  type AnimalCompanionStats,
+  type DbAnimalCompanionEntry,
+} from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const items = await getCollection('animal_companion');
+export function getStaticPaths() {
+  const items = getDbAnimalCompanions();
   const seen = new Set<string>();
-  const paths = [];
+  const paths: Array<{
+    params: { lang: string; book: string; slug: string };
+    props: {
+      current: DbAnimalCompanionEntry;
+      ruPeer?: DbAnimalCompanionEntry;
+      engPeer?: DbAnimalCompanionEntry;
+    };
+  }> = [];
 
   for (const item of items) {
-    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const acIdx = parts.findIndex((p) => p.toLowerCase() === 'animal_companion');
-    if (acIdx < 2) continue;
+    const key = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
 
-    const lang = parts[0];
-    const book = parts[1];
-    const slugParts = parts.slice(acIdx + 1);
-    const slug = slugParts[slugParts.length - 1];
-    if (!lang || !book || !slug) continue;
-
-    const routeKey = `${lang.toLowerCase()}/${book.toLowerCase()}/${slug.toLowerCase()}`;
-    if (seen.has(routeKey)) continue;
-    seen.add(routeKey);
+    const ruPeer = items.find(
+      (i) => i.lang === 'RU' && i.book === item.book && i.slug === item.slug
+    );
+    const engPeer = items.find(
+      (i) => i.lang === 'ENG' && i.book === item.book && i.slug === item.slug
+    );
 
     paths.push({
-      params: { lang, book, slug },
-      props: { item },
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item, ruPeer, engPeer },
     });
   }
 
   return paths;
 }
 
-const { lang, book, slug } = Astro.params;
-const { item } = Astro.props;
+const { lang, book } = Astro.params;
+const { current, ruPeer, engPeer } = Astro.props;
 
-// Ищем парную запись по тому же book и имени файла slug без учёта подпапок и регистра
-const allItems = await getCollection('animal_companion');
-const findPeer = (targetLang: string) =>
-  allItems.find((entry) => {
-    const parts = entry.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const acIdx = parts.findIndex((p) => p.toLowerCase() === 'animal_companion');
-    if (acIdx < 2) return false;
-    const entrySlug = parts[parts.length - 1];
-    return (
-      parts[0]?.toUpperCase() === targetLang &&
-      parts[1]?.toLowerCase() === book?.toLowerCase() &&
-      entrySlug?.toLowerCase() === slug?.toLowerCase()
-    );
-  });
+const ruData = ruPeer || current;
+const engData = engPeer || current;
 
-const ruPeer = lang?.toUpperCase() === 'RU' ? item : findPeer('RU');
-const engPeer = lang?.toUpperCase() === 'ENG' ? item : findPeer('ENG');
-
-const ruData: Record<string, any> = ruPeer?.data || item.data;
-const engData: Record<string, any> = engPeer?.data || item.data;
-
-const COMPANION_TYPES: Record<string, string> = {
-  animalCompanion: 'Верные звери',
-  verminCompanion: 'Верные вредители',
-  plantCompanion: 'Верные растения',
-  monstrousMount: 'Чудовищные скакуны',
-};
-
-const ruTitle = ruData.name_ru || ruData.name || slug;
-const engTitle = engData.name || ruData.engName || ruData.name || slug;
-const typeBadge =
-  COMPANION_TYPES[ruData.companion_category || ruData.type || ''] || 'Верные звери';
-const sourceLabel = typeof ruData.source === 'string' ? ruData.source : book;
-const translator = ruData.translator || ruData.translator_ru;
+const ruTitle = ruData.title;
+const engTitle = engData.engName || engData.title;
 const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
 
-const getAdvancement = (d: Record<string, any>) =>
-  Array.isArray(d.sections)
-    ? d.sections.find((s: any) => s?.subtype === 'advancement') || null
-    : null;
-
-const getExtraSections = (d: Record<string, any>) =>
-  Array.isArray(d.sections)
-    ? d.sections.filter((s: any) => s?.subtype !== 'advancement')
-    : [];
-
-const buildRows = (d: Record<string, any>, isRu: boolean) =>
+const buildRows = (s: AnimalCompanionStats, isRu: boolean) =>
   (isRu
     ? [
-        ['Требования', d.prerequisites],
-        ['Размер', d.size_ru || d.size],
-        ['Скорость', d.speed_ru || d.speed],
-        ['Класс брони', d.ac_ru || d.ac],
-        ['Атака', d.attack_ru || d.attack],
-        ['Характеристики', d.ability_scores_ru || d.ability_scores],
-        ['Особые атаки', d.special_attacks_ru || d.special_attacks],
-        ['Особые качества', d.special_qualities_ru || d.special_qualities],
-        ['ЗБМ', d.cmd],
-        ['Дополнительная черта', d.bonus_feat],
-        ['Модификаторы навыков народа', d.racial_skill_modifiers],
-        ['Языки', d.languages],
+        ['Размер', s.size],
+        ['Скорость', s.speed],
+        ['Класс брони', s.ac],
+        ['Атака', s.attack],
+        ['Характеристики', s.ability_scores],
+        ['Особые атаки', s.special_attacks],
+        ['Особые качества', s.special_qualities],
+        ['ЗБМ', s.cmd],
+        ['Дополнительная черта', s.bonus_feat],
       ]
     : [
-        ['Prerequisites', d.prerequisites],
-        ['Size', d.size],
-        ['Speed', d.speed],
-        ['AC', d.ac],
-        ['Attack', d.attack],
-        ['Ability Scores', d.ability_scores],
-        ['Special Attacks', d.special_attacks],
-        ['Special Qualities', d.special_qualities],
-        ['CMD', d.cmd],
-        ['Bonus Feat', d.bonus_feat],
-        ['Racial Skill Modifiers', d.racial_skill_modifiers],
-        ['Languages', d.languages],
+        ['Size', s.size],
+        ['Speed', s.speed],
+        ['AC', s.ac],
+        ['Attack', s.attack],
+        ['Ability Scores', s.ability_scores],
+        ['Special Attacks', s.special_attacks],
+        ['Special Qualities', s.special_qualities],
+        ['CMD', s.cmd],
+        ['Bonus Feat', s.bonus_feat],
       ]
   ).filter(([, val]) => Boolean(val));
 
-const ruAdv = getAdvancement(ruData);
-const engAdv = getAdvancement(engData);
-
-const ruStart = buildRows(ruData, true);
-const ruUpdate = ruAdv ? buildRows(ruAdv, true) : [];
-const engStart = buildRows(engData, false);
-const engUpdate = engAdv ? buildRows(engAdv, false) : [];
-
-const ruExtra = getExtraSections(ruData);
-const engExtra = getExtraSections(engData);
+const ruStart = buildRows(ruData.start, true);
+const ruUpdate = ruData.advancement ? buildRows(ruData.advancement, true) : [];
+const engStart = buildRows(engData.start, false);
+const engUpdate = engData.advancement ? buildRows(engData.advancement, false) : [];
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 
 <Layout title={`${ruTitle} (${engTitle})`}>
@@ -131,7 +88,7 @@ const engExtra = getExtraSections(engData);
     <AppLink href="/">Главная</AppLink> /
     <AppLink href={`/${lang}`}>{lang}</AppLink> /
     <AppLink href={`/${lang}/${book}/animal_companion`}>
-      Верные звери ({book.replace(/_/g, ' ')})
+      Верные звери ({(book || '').replace(/_/g, ' ')})
     </AppLink>
   </div>
 
@@ -143,11 +100,16 @@ const engExtra = getExtraSections(engData);
           <div class="eng-subtitle">{engTitle}</div>
         )}
         <div class="meta-badges">
-          <span class="badge">Источник: {sourceLabel}</span>
-          <span class="badge badge-type">{typeBadge}</span>
-          {translator && (
-            <span class="badge badge-translator">Перевод: {translator}</span>
+          {showLocalEditor && (
+            <AppLink href={`/editor?category=animal_companion&slug=${encodeURIComponent(current.slug)}`} class="badge">
+              Редактировать
+            </AppLink>
           )}
+          <span class="badge">Источник: {book}</span>
+          {ruData.translator && (
+            <span class="badge badge-translator">Перевод: {ruData.translator}</span>
+          )}
+          <span class="badge badge-type">Верные звери</span>
         </div>
       </div>
 
@@ -160,10 +122,6 @@ const engExtra = getExtraSections(engData);
 
     <div class="bilingual-grid">
       <div class="col-ru">
-        {(ruData.description_ru || ruData.description) && (
-          <div class="ac-body" style="margin-bottom: 1rem;" set:html={ruData.description_ru || ruData.description} />
-        )}
-
         {ruStart.length > 0 && (
           <>
             <h2 class="subhead">Начальные параметры</h2>
@@ -180,7 +138,7 @@ const engExtra = getExtraSections(engData);
 
         {ruUpdate.length > 0 && (
           <>
-            <h2 class="subhead">Улучшение ({ruAdv?.level || '—'} уровень)</h2>
+            <h2 class="subhead">Улучшение ({ruData.advancement?.level || '—'} уровень)</h2>
             <dl class="stats-grid">
               {ruUpdate.map(([label, val]) => (
                 <>
@@ -192,18 +150,8 @@ const engExtra = getExtraSections(engData);
           </>
         )}
 
-        {ruData.mastery_description && (
-          <>
-            <h2 class="subhead">
-              Мастерство{ruData.mastery_level ? ` (${ruData.mastery_level} уровень)` : ''}
-            </h2>
-            <div class="ac-body" set:html={ruData.mastery_description} />
-          </>
-        )}
-
         <div class="ac-body">
-          {(ruData.body_ru || ruData.body) && <div set:html={ruData.body_ru || ruData.body} />}
-          {ruExtra.length > 0 && <PsrdSections sections={ruExtra} />}
+          {ruData.body && <div set:html={ruData.body} />}
         </div>
       </div>
 
@@ -224,7 +172,7 @@ const engExtra = getExtraSections(engData);
 
         {engUpdate.length > 0 && (
           <>
-            <h2 class="subhead">{engAdv?.level || ''} Advancement</h2>
+            <h2 class="subhead">{engData.advancement?.level || ''} Advancement</h2>
             <dl class="stats-grid">
               {engUpdate.map(([label, val]) => (
                 <>
@@ -238,22 +186,11 @@ const engExtra = getExtraSections(engData);
 
         <div class="ac-body">
           {engData.body && <div set:html={engData.body} />}
-          {engData.description && !engData.body && <div set:html={engData.description} />}
-          {engExtra.length > 0 && (
-            <PsrdSections
-              sections={engExtra.map((s: any) => ({
-                ...s,
-                name_ru: '',
-                text_ru: '',
-                body_ru: '',
-                description_ru: '',
-              }))}
-            />
-          )}
         </div>
       </div>
     </div>
   </article>
+
   <style>
     .breadcrumbs {
       margin-bottom: 1rem;
@@ -307,12 +244,6 @@ const engExtra = getExtraSections(engData);
       border-color: #c8d8b4;
       color: #355914;
       font-weight: 600;
-    }
-    .badge-translator {
-      background: #f3e8e8;
-      border-color: #d8bcbc;
-      color: var(--accent);
-      font-weight: 500;
     }
     .lang-switcher {
       display: inline-flex;
@@ -381,7 +312,17 @@ const engExtra = getExtraSections(engData);
         padding-top: 1.5rem;
       }
     }
-  </style>
+      .badge-translator {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      background: #f3e8e8;
+      border: 1px solid #d8bcbc;
+      color: var(--accent);
+      font-weight: 500;
+    }
+</style>
 
   <script>
     const card = document.querySelector('.ac-card');

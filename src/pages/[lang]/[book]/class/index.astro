@@ -1,20 +1,16 @@
 ﻿---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import {
-  detectClassOrCreatureBucket,
-  parseEntryPath,
-} from '../../../../lib/entryBuckets.ts';
+import { getDbClasses } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const classes = await getCollection('class');
+export function getStaticPaths() {
+  const classes = getDbClasses('class');
   const pairs = new Set<string>();
 
   for (const entry of classes) {
-    if (detectClassOrCreatureBucket(entry) !== 'class') continue;
-    const { lang, book } = parseEntryPath(entry.id);
-    if (lang && book) pairs.add(`${lang}/${book}`);
+    if (entry.lang && entry.book) {
+      pairs.add(`${entry.lang}/${entry.book}`);
+    }
   }
 
   return Array.from(pairs).map((pair) => {
@@ -24,18 +20,16 @@ export async function getStaticPaths() {
 }
 
 const { lang, book } = Astro.params;
+const langUpper = (lang || 'RU').toUpperCase();
+const bookLower = (book || '').toLowerCase();
 
-const classes = await getCollection('class', (entry) => {
-  if (detectClassOrCreatureBucket(entry) !== 'class') return false;
-  const parsed = parseEntryPath(entry.id);
-  return parsed.lang === lang && parsed.book === book;
-});
-
-const sortedClasses = classes.sort((a, b) => {
-  const nameA = (a.data.name_ru || a.data.name || '').toString();
-  const nameB = (b.data.name_ru || b.data.name || '').toString();
-  return nameA.localeCompare(nameB, 'ru');
-});
+const sortedClasses = getDbClasses('class')
+  .filter(
+    (entry) =>
+      entry.lang.toUpperCase() === langUpper &&
+      entry.book.toLowerCase() === bookLower
+  )
+  .sort((a, b) => a.title.localeCompare(b.title, langUpper === 'RU' ? 'ru' : 'en'));
 
 const SUBTYPE_LABELS: Record<string, string> = {
   core: 'Основные классы',
@@ -48,7 +42,7 @@ const SUBTYPE_LABELS: Record<string, string> = {
 <Layout title={`Классы — ${book} (${lang})`}>
   <div class="card">
     <AppLink href={`/${lang}`}>← К списку книг ({lang})</AppLink>
-    <h1 style="margin: 0.5rem 0;">Классы: {book.replace(/_/g, ' ')} ({lang})</h1>
+    <h1 style="margin: 0.5rem 0;">Классы: {(book || '').replace(/_/g, ' ')} ({lang})</h1>
     <p>Всего классов в книге: <strong>{sortedClasses.length}</strong></p>
 
     <input
@@ -71,22 +65,19 @@ const SUBTYPE_LABELS: Record<string, string> = {
       </thead>
       <tbody id="classes-tbody">
         {sortedClasses.map((cls) => {
-          const slug = parseEntryPath(cls.id).tail.join('/');
-          const ruTitle = cls.data.name_ru || cls.data.name;
-          const engTitle = cls.data.engName || cls.data.name;
-          const rawSubtype = (cls.data.subtype || slug.split('/')[0] || '').toLowerCase();
+          const rawSubtype = cls.subtype.toLowerCase();
           const subtypeLabel = SUBTYPE_LABELS[rawSubtype] || rawSubtype || '—';
-          const hitDie = cls.data.hit_die || '—';
-          const alignment = cls.data.alignment_ru || cls.data.alignment || '—';
+          const hitDie = cls.hitDie || '—';
+          const alignment = cls.alignment || '—';
 
           return (
-            <tr data-search={`${ruTitle} ${engTitle} ${subtypeLabel}`.toLowerCase()}>
+            <tr data-search={`${cls.title} ${cls.engName} ${subtypeLabel}`.toLowerCase()}>
               <td>
-                <AppLink href={`/${lang}/${book}/class/${slug}`} style="font-weight: 600; color: var(--accent);">
-                  {ruTitle}
+                <AppLink href={`/${lang}/${book}/class/${cls.slug}`} style="font-weight: 600; color: var(--accent);">
+                  {cls.title}
                 </AppLink>
-                {ruTitle !== engTitle && (
-                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                {cls.engName && cls.title !== cls.engName && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{cls.engName}</div>
                 )}
               </td>
               <td>{subtypeLabel}</td>

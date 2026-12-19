@@ -16,6 +16,7 @@ import {
   type BookGroup,
   type SeriesMeta,
 } from '../../lib/booksCatalog.ts';
+import { getDbHomeRows } from '../../lib/psrdDb.ts';
 
 export function getStaticPaths() {
   return [
@@ -25,7 +26,8 @@ export function getStaticPaths() {
 }
 
 const { lang } = Astro.params;
-const isRu = lang.toUpperCase() === 'RU';
+const langUpper = lang.toUpperCase() as 'RU' | 'ENG';
+const isRu = langUpper === 'RU';
 
 const GROUP_ORDER: BookGroup[] = [
   'rulebook',
@@ -38,7 +40,6 @@ const GROUP_ORDER: BookGroup[] = [
   'other',
 ];
 
-
 const SECTION_LABELS: Record<string, string> = {
   ...Object.fromEntries(
     Object.entries(CONTENT_CATEGORIES).map(([key, meta]) => [
@@ -48,7 +49,13 @@ const SECTION_LABELS: Record<string, string> = {
   ),
   prestige: 'Престиж-классы',
   npc: 'Персонажи ведущего',
+  race: 'Народы',
+  ability: 'Способности и дары',
+  resource: 'Постройки и комнаты',
+  kingdom_resource: 'Ресурсы королевства',
+  army: 'Армии',
 };
+
 
 const PILL_CLASSES: Record<string, string> = {
   class: 'pill-class',
@@ -82,38 +89,50 @@ const safeGetCollection = async (name: string): Promise<any[]> => {
 
 const booksMap = new Map<string, Record<string, number>>();
 const inc = (book: string, section: string) => {
+  if (!book) return;
   if (!booksMap.has(book)) booksMap.set(book, {});
   const row = booksMap.get(book)!;
   row[section] = (row[section] || 0) + 1;
 };
 
-const [allClasses, allCreatures] = await Promise.all([
-  safeGetCollection('class'),
-  safeGetCollection('creature'),
-]);
+const dbData = getDbHomeRows();
+const hasCurrentLangInDb = isRu ? dbData.hasRu : dbData.hasEng;
 
-for (const entry of [...allClasses, ...allCreatures]) {
-  const parsed = parseEntryPath(entry.id);
-  if (parsed.lang.toUpperCase() !== lang.toUpperCase() || !parsed.book) continue;
-  const bucket = detectClassOrCreatureBucket(entry);
-  if (bucket) inc(parsed.book, bucket);
-}
+if (hasCurrentLangInDb) {
+  for (const item of dbData.items) {
+    if (item.lang === langUpper && item.book) {
+      inc(item.book, item.section);
+    }
+  }
+} else {
+  const [allClasses, allCreatures] = await Promise.all([
+    safeGetCollection('class'),
+    safeGetCollection('creature'),
+  ]);
 
-const directKeys = Object.keys(CONTENT_CATEGORIES).filter(
-  (k) => k !== 'class' && k !== 'creature'
-);
-
-for (const key of directKeys) {
-  const entries = await safeGetCollection(key);
-  for (const entry of entries) {
+  for (const entry of [...allClasses, ...allCreatures]) {
     const parsed = parseEntryPath(entry.id);
-    if (parsed.lang.toUpperCase() === lang.toUpperCase() && parsed.book) {
-      inc(parsed.book, key);
+    if (parsed.lang.toUpperCase() !== langUpper || !parsed.book) continue;
+    const bucket = detectClassOrCreatureBucket(entry);
+    if (bucket) inc(parsed.book, bucket);
+  }
+
+  const directKeys = Object.keys(CONTENT_CATEGORIES).filter(
+    (k) => k !== 'class' && k !== 'creature'
+  );
+
+  for (const key of directKeys) {
+    const entries = await safeGetCollection(key);
+    for (const entry of entries) {
+      const parsed = parseEntryPath(entry.id);
+      if (parsed.lang.toUpperCase() === langUpper && parsed.book) {
+        inc(parsed.book, key);
+      }
     }
   }
 }
 
-const langDir = path.resolve(process.cwd(), 'src', 'content', lang.toUpperCase());
+const langDir = path.resolve(process.cwd(), 'src', 'content', langUpper);
 try {
   const diskBooks = await fs.readdir(langDir, { withFileTypes: true });
   for (const dir of diskBooks) {

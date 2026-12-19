@@ -1,12 +1,8 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import {
-  detectClassOrCreatureBucket,
-  parseEntryPath,
-} from '../../../lib/entryBuckets.ts';
 import { CONTENT_CATEGORIES } from '../../../lib/contentSchema.ts';
+import { getDbHomeRows } from '../../../lib/psrdDb.ts';
 
 const SECTION_LABELS: Record<string, string> = {
   ...Object.fromEntries(
@@ -17,7 +13,13 @@ const SECTION_LABELS: Record<string, string> = {
   ),
   prestige: 'Престиж-классы',
   npc: 'Персонажи ведущего',
+  race: 'Народы',
+  ability: 'Способности и дары',
+  resource: 'Постройки и комнаты',
+  kingdom_resource: 'Ресурсы королевства',
+  army: 'Армии',
 };
+
 
 const PILL_CLASSES: Record<string, string> = {
   class: 'pill-class',
@@ -33,36 +35,23 @@ const PILL_CLASSES: Record<string, string> = {
   npc: 'pill-npc',
 };
 
-const DIRECT_KEYS = Object.keys(CONTENT_CATEGORIES).filter(
-  (k) => k !== 'class' && k !== 'creature'
-);
+const SECTION_ORDER = [
+  'class',
+  'prestige',
+  ...Object.keys(CONTENT_CATEGORIES).filter((k) => k !== 'class' && k !== 'creature'),
+  'creature',
+  'npc',
+];
 
-const safeGetCollection = async (
-  name: string,
-  filter?: (entry: any) => boolean
-): Promise<any[]> => {
-  try {
-    return filter ? await getCollection(name as any, filter) : await getCollection(name as any);
-  } catch {
-    return [];
-  }
-};
-
-export async function getStaticPaths() {
-  const allKeys = Object.keys(CONTENT_CATEGORIES);
+export function getStaticPaths() {
+  const { items } = getDbHomeRows();
   const pairs = new Map<string, { lang: string; book: string }>();
 
-  for (const key of allKeys) {
-    let entries: any[] = [];
-    try {
-      entries = await getCollection(key as any);
-    } catch {
-      continue;
-    }
-    for (const entry of entries) {
-      const { lang, book } = parseEntryPath(entry.id);
-      if (!lang || !book) continue;
-      pairs.set(`${lang.toLowerCase()}/${book.toLowerCase()}`, { lang, book });
+  for (const item of items) {
+    if (!item.lang || !item.book) continue;
+    const key = `${item.lang.toLowerCase()}/${item.book.toLowerCase()}`;
+    if (!pairs.has(key)) {
+      pairs.set(key, { lang: item.lang, book: item.book });
     }
   }
 
@@ -72,44 +61,25 @@ export async function getStaticPaths() {
 }
 
 const { lang, book } = Astro.params;
-const matchesBook = (id: string) => {
-  const parsed = parseEntryPath(id);
-  return (
-    parsed.lang.toLowerCase() === lang?.toLowerCase() &&
-    parsed.book.toLowerCase() === book?.toLowerCase()
-  );
-};
+const langUpper = (lang || '').toUpperCase();
+const bookLower = (book || '').toLowerCase();
 
-const bucketCounts = { class: 0, prestige: 0, creature: 0, npc: 0 };
-const rawClassAndCreature = [
-  ...(await safeGetCollection('class', ({ id }) => matchesBook(id))),
-  ...(await safeGetCollection('creature', ({ id }) => matchesBook(id))),
-];
-
-for (const entry of rawClassAndCreature) {
-  const bucket = detectClassOrCreatureBucket(entry);
-  if (bucket) bucketCounts[bucket]++;
+const counts: Record<string, number> = {};
+for (const item of getDbHomeRows().items) {
+  if (item.lang.toUpperCase() === langUpper && item.book.toLowerCase() === bookLower) {
+    counts[item.section] = (counts[item.section] || 0) + 1;
+  }
 }
 
-const directCounts = await Promise.all(
-  DIRECT_KEYS.map(async (key) => {
-    const entries = await safeGetCollection(key, ({ id }) => matchesBook(id));
-    return {
-      key,
-      label: SECTION_LABELS[key] || key,
-      pillClass: PILL_CLASSES[key] || 'pill-default',
-      count: entries.length,
-    };
-  })
-);
-
-const availableSections = [
-  { key: 'class', label: SECTION_LABELS.class, pillClass: 'pill-class', count: bucketCounts.class },
-  { key: 'prestige', label: SECTION_LABELS.prestige, pillClass: 'pill-prestige', count: bucketCounts.prestige },
-  ...directCounts,
-  { key: 'creature', label: SECTION_LABELS.creature, pillClass: 'pill-creature', count: bucketCounts.creature },
-  { key: 'npc', label: SECTION_LABELS.npc, pillClass: 'pill-npc', count: bucketCounts.npc },
-].filter((item) => item.count > 0);
+const extraKeys = Object.keys(counts).filter((k) => !SECTION_ORDER.includes(k));
+const availableSections = [...SECTION_ORDER, ...extraKeys]
+  .filter((key) => (counts[key] || 0) > 0)
+  .map((key) => ({
+    key,
+    label: SECTION_LABELS[key] || key,
+    pillClass: PILL_CLASSES[key] || 'pill-default',
+    count: counts[key],
+  }));
 
 const bookTitle = (book || '').replace(/_/g, ' ');
 ---

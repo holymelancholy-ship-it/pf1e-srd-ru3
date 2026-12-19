@@ -1,62 +1,49 @@
 ﻿---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import {
-  detectClassOrCreatureBucket,
-  getBucketSlug,
-  parseEntryPath,
-} from '../../../../lib/entryBuckets.ts';
+import { getDbNpcs } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const combined = [...(await getCollection('class')), ...(await getCollection('creature'))];
+export function getStaticPaths() {
+  const npcs = getDbNpcs();
   const seen = new Set<string>();
-  const paths = [];
+  const paths: Array<{ params: { lang: string; book: string } }> = [];
 
-  for (const entry of combined) {
-    if (detectClassOrCreatureBucket(entry) !== 'npc') continue;
-    const { lang, book } = parseEntryPath(entry.id);
-    if (!lang || !book) continue;
-    const key = `${lang.toLowerCase()}/${book.toLowerCase()}`;
+  for (const entry of npcs) {
+    if (!entry.lang || !entry.book) continue;
+    const key = `${entry.lang.toLowerCase()}/${entry.book.toLowerCase()}`;
     if (seen.has(key)) continue;
     seen.add(key);
-    paths.push({ params: { lang, book } });
+    paths.push({ params: { lang: entry.lang, book: entry.book } });
   }
 
   return paths;
 }
 
 const { lang, book } = Astro.params;
-const combined = [...(await getCollection('class')), ...(await getCollection('creature'))];
-const seen = new Set<string>();
-const items: { slug: string; kind: 'class' | 'creature'; data: Record<string, any> }[] = [];
+const langUpper = (lang || 'ENG').toUpperCase();
+const bookLower = (book || '').toLowerCase();
 
-for (const entry of combined) {
-  if (detectClassOrCreatureBucket(entry) !== 'npc') continue;
-  const parsed = parseEntryPath(entry.id);
-  if (parsed.lang !== lang || parsed.book !== book) continue;
-  const slug = getBucketSlug(entry, 'npc');
-  if (!slug || seen.has(slug.toLowerCase())) continue;
-  seen.add(slug.toLowerCase());
-  items.push({
-    slug,
-    kind: parsed.folder === 'class' ? 'class' : 'creature',
-    data: entry.data,
-  });
-}
-
-items.sort((a, b) =>
-  String(a.data.name_ru || a.data.name || a.slug).localeCompare(
-    String(b.data.name_ru || b.data.name || b.slug),
-    'ru'
-  )
-);
+const seenSlugs = new Set<string>();
+const items = getDbNpcs()
+  .filter((entry) => {
+    if (
+      entry.lang.toUpperCase() !== langUpper ||
+      entry.book.toLowerCase() !== bookLower
+    ) {
+      return false;
+    }
+    const key = entry.slug.toLowerCase();
+    if (seenSlugs.has(key)) return false;
+    seenSlugs.add(key);
+    return true;
+  })
+  .sort((a, b) => a.title.localeCompare(b.title, langUpper === 'RU' ? 'ru' : 'en'));
 ---
 
 <Layout title={`Персонажи ведущего — ${book} (${lang})`}>
   <div class="card">
-    <AppLink href={`/${lang}/${book}`}>← К книге {book.replace(/_/g, ' ')} ({lang})</AppLink>
-    <h1 style="margin: 0.5rem 0;">Персонажи ведущего: {book.replace(/_/g, ' ')} ({lang})</h1>
+    <AppLink href={`/${lang}/${book}`}>← К книге {(book || '').replace(/_/g, ' ')} ({lang})</AppLink>
+    <h1 style="margin: 0.5rem 0;">Персонажи ведущего: {(book || '').replace(/_/g, ' ')} ({lang})</h1>
     <p>Всего в разделе: <strong>{items.length}</strong></p>
 
     <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
@@ -87,27 +74,23 @@ items.sort((a, b) =>
         </tr>
       </thead>
       <tbody id="npc-tbody">
-        {items.map(({ slug, kind, data: d }) => {
-          const ruTitle = d.name_ru || d.name || slug;
-          const engTitle = d.engName || d.name || slug;
-          return (
-            <tr data-search={`${ruTitle} ${engTitle} ${d.cr ?? ''}`.toLowerCase()} data-kind={kind}>
-              <td>
-                <AppLink
-                  href={`/${lang}/${book}/npc/${slug}`}
-                  style="font-weight: 600; color: var(--accent);"
-                >
-                  {ruTitle}
-                </AppLink>
-                {ruTitle !== engTitle && (
-                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
-                )}
-              </td>
-              <td>{kind === 'class' ? 'Класс ПВ' : 'Статблок ПВ'}</td>
-              <td>{kind === 'class' ? d.hit_die || '—' : d.cr ?? '—'}</td>
-            </tr>
-          );
-        })}
+        {items.map((item) => (
+          <tr data-search={`${item.title} ${item.engName} ${item.cr}`.toLowerCase()} data-kind={item.kind}>
+            <td>
+              <AppLink
+                href={`/${lang}/${book}/npc/${item.slug}`}
+                style="font-weight: 600; color: var(--accent);"
+              >
+                {item.title}
+              </AppLink>
+              {item.engName && item.title !== item.engName && (
+                <div style="font-size: 0.85rem; color: var(--muted);">{item.engName}</div>
+              )}
+            </td>
+            <td>{item.kind === 'class' ? 'Класс ПВ' : 'Статблок ПВ'}</td>
+            <td>{item.kind === 'class' ? item.hitDie || '—' : item.cr || '—'}</td>
+          </tr>
+        ))}
       </tbody>
     </table>
   </div>

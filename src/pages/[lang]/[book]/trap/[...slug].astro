@@ -152,6 +152,7 @@ const effectText =
 
 const otherLang = isRu ? 'ENG' : 'RU';
 const otherLangHref = `/${otherLang}/${book}/trap/${slug}`;
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 <Layout title={`${title} — Ловушки (${bookTitle})`}>
   <div class="breadcrumbs">
@@ -170,6 +171,11 @@ const otherLangHref = `/${otherLang}/${book}/trap/${slug}`;
     </header>
 
     <div class="trap-meta">
+          {showLocalEditor && (
+            <AppLink href={`/editor?category=trap&slug=${encodeURIComponent(doc.slug)}`} class="badge">
+              Редактировать
+            </AppLink>
+          )}
       {source && <span><strong>Источник:</strong> {source}</span>}
       {categoryType && <span><strong>Раздел:</strong> {categoryType}</span>}
       {subtypeLabel && <span><strong>Подтип:</strong> {subtypeLabel}</span>}

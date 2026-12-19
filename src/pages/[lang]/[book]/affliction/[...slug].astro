@@ -1,38 +1,45 @@
 ---
-import { getCollection, getEntry } from 'astro:content';
-import Layout from '@layouts/Layout.astro'
+import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import PsrdSections from '../../../../components/PsrdSections.astro';
+import { getDbAfflictions, type DbAfflictionEntry } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const items = await getCollection('affliction');
+export function getStaticPaths() {
+  const items = getDbAfflictions();
+  const seen = new Set<string>();
+  const paths: Array<{
+    params: { lang: string; book: string; slug: string };
+    props: { current: DbAfflictionEntry; ruPeer?: DbAfflictionEntry; engPeer?: DbAfflictionEntry };
+  }> = [];
 
-  return items.map((item) => {
-    const parts = item.id.split('/');
-    const [lang, book, , ...slugParts] = parts;
-    return {
-      params: {
-        lang,
-        book,
-        slug: slugParts.join('/'),
-      },
-      props: { item },
-    };
-  });
+  for (const item of items) {
+    const key = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+
+    const ruPeer = items.find(
+      (i) => i.lang === 'RU' && i.book === item.book && i.slug === item.slug
+    );
+    const engPeer = items.find(
+      (i) => i.lang === 'ENG' && i.book === item.book && i.slug === item.slug
+    );
+
+    paths.push({
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item, ruPeer, engPeer },
+    });
+  }
+
+  return paths;
 }
 
-const { lang, book, slug } = Astro.params;
-const { item } = Astro.props;
+const { lang, book } = Astro.params;
+const { current, ruPeer, engPeer } = Astro.props;
 
-const ruPeer = lang === 'RU' ? item : await getEntry('affliction', `RU/${book}/affliction/${slug}`);
-const engPeer = lang === 'ENG' ? item : await getEntry('affliction', `ENG/${book}/affliction/${slug}`);
+const ruData = ruPeer || current;
+const engData = engPeer || current;
 
-const ruData = ruPeer?.data || item.data;
-const engData = engPeer?.data || item.data;
-
-const ruTitle = ruData.name_ru || ruData.name;
-const engTitle = engData.name || ruData.engName || ruData.name;
-const translator = ruData.translator || ruData.translator_ru;
+const ruTitle = ruData.title;
+const engTitle = engData.engName || engData.title;
 
 const SUBTYPE_LABELS: Record<string, string> = {
   disease: 'Болезнь',
@@ -43,16 +50,17 @@ const SUBTYPE_LABELS: Record<string, string> = {
   drug: 'Наркотик',
 };
 
-const rawSubRu = (ruData.subtype || '').toString().toLowerCase();
+const rawSubRu = ruData.subtype.toLowerCase();
 const ruSubtypeLabel = SUBTYPE_LABELS[rawSubRu] || ruData.subtype;
 const initialMode = lang === 'ENG' ? 'eng' : 'ru';
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 
 <Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
     <AppLink href="/">Главная</AppLink> /
     <AppLink href={`/${lang}`}>{lang}</AppLink> /
-    <AppLink href={`/${lang}/${book}/affliction`}>Недуги ({book.replace(/_/g, ' ')})</AppLink>
+    <AppLink href={`/${lang}/${book}/affliction`}>Недуги ({(book || '').replace(/_/g, ' ')})</AppLink>
   </div>
 
   <article class="card aff-card" data-view={initialMode}>
@@ -63,12 +71,17 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
           <div class="eng-subtitle">{engTitle}</div>
         )}
         <div class="meta-badges">
-          <span class="badge">Источник: {ruData.source || book}</span>
+          {showLocalEditor && (
+            <AppLink href={`/editor?category=affliction&slug=${encodeURIComponent(current.slug)}`} class="badge">
+              Редактировать
+            </AppLink>
+          )}
+          <span class="badge">Источник: {book}</span>
+          {ruData.translator && (
+            <span class="badge badge-translator">Перевод: {ruData.translator}</span>
+          )}
           {ruSubtypeLabel && (
             <span class="badge badge-type">{ruSubtypeLabel}</span>
-          )}
-          {translator && (
-            <span class="badge badge-translator">Перевод: {translator}</span>
           )}
         </div>
       </div>
@@ -128,11 +141,7 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
         </dl>
 
         <div class="aff-body">
-          {(ruData.body_ru || ruData.body) && <div set:html={ruData.body_ru || ruData.body} />}
-          {(ruData.description_ru || ruData.description) && !(ruData.body_ru || ruData.body) && (
-            <div set:html={ruData.description_ru || ruData.description} />
-          )}
-          {Array.isArray(ruData.sections) && <PsrdSections sections={ruData.sections} />}
+          {ruData.body && <div set:html={ruData.body} />}
         </div>
       </div>
 
@@ -184,22 +193,11 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
 
         <div class="aff-body">
           {engData.body && <div set:html={engData.body} />}
-          {engData.description && !engData.body && <div set:html={engData.description} />}
-          {Array.isArray(engData.sections) && (
-            <PsrdSections
-              sections={engData.sections.map((s: any) => ({
-                ...s,
-                name_ru: '',
-                text_ru: '',
-                body_ru: '',
-                description_ru: '',
-              }))}
-            />
-          )}
         </div>
       </div>
     </div>
   </article>
+
   <style>
     .breadcrumbs {
       margin-bottom: 1rem;
@@ -253,12 +251,6 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
       border-color: #d8c4bc;
       color: #6b2d14;
       font-weight: 600;
-    }
-    .badge-translator {
-      background: #f3e8e8;
-      border-color: #d8bcbc;
-      color: var(--accent);
-      font-weight: 500;
     }
     .lang-switcher {
       display: inline-flex;
@@ -322,7 +314,17 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
         padding-top: 1.5rem;
       }
     }
-  </style>
+      .badge-translator {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      background: #f3e8e8;
+      border: 1px solid #d8bcbc;
+      color: var(--accent);
+      font-weight: 500;
+    }
+</style>
 
   <script>
     const card = document.querySelector('.aff-card');

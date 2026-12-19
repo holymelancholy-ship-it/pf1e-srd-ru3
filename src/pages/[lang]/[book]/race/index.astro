@@ -1,8 +1,7 @@
 ---
-import fs from 'node:fs/promises';
-import path from 'node:path';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import { getDbRaces } from '../../../../lib/psrdDb.ts';
 
 const SUBTYPE_LABELS: Record<string, string> = {
   core_race: 'Основной народ',
@@ -12,96 +11,41 @@ const SUBTYPE_LABELS: Record<string, string> = {
   monster_race: 'Чудовищный народ',
 };
 
-function toSafeFsPath(absPath: string): string {
-  if (process.platform === 'win32' && absPath.length > 240 && !absPath.startsWith('\\\\?\\')) {
-    return `\\\\?\\${absPath}`;
-  }
-  return absPath;
-}
-
-async function readJsonFile(absPath: string): Promise<Record<string, any> | null> {
-  try {
-    const raw = await fs.readFile(toSafeFsPath(absPath), 'utf-8');
-    return JSON.parse(raw.replace(/^\uFEFF/, '')) as Record<string, any>;
-  } catch {
-    return null;
-  }
-}
-
-export async function getStaticPaths() {
-  const safePath = (p: string) =>
-    process.platform === 'win32' && p.length > 240 && !p.startsWith('\\\\?\\')
-      ? `\\\\?\\${p}`
-      : p;
-
-  const contentRoot = path.resolve(process.cwd(), 'src', 'content');
+export function getStaticPaths() {
+  const all = getDbRaces();
   const seen = new Set<string>();
   const paths: { params: { lang: string; book: string } }[] = [];
 
-  for (const lang of ['RU', 'ENG']) {
-    const langDir = path.join(contentRoot, lang);
-    let books;
-    try {
-      books = await fs.readdir(safePath(langDir), { withFileTypes: true });
-    } catch {
-      continue;
-    }
-    for (const entry of books) {
-      if (!entry.isDirectory()) continue;
-      const raceDir = path.join(langDir, entry.name, 'race');
-      try {
-        await fs.readdir(safePath(raceDir));
-      } catch {
-        continue;
-      }
-      const key = `${lang.toLowerCase()}/${entry.name.toLowerCase()}`;
-      if (seen.has(key)) continue;
-      seen.add(key);
-      paths.push({ params: { lang, book: entry.name } });
-    }
+  for (const item of all) {
+    if (!item.lang || !item.book) continue;
+    const key = `${item.lang.toLowerCase()}/${item.book.toLowerCase()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({ params: { lang: item.lang, book: item.book } });
   }
 
   return paths;
 }
+
 const { lang = 'RU', book = '' } = Astro.params;
-const raceDir = path.resolve(process.cwd(), 'src', 'content', lang, book, 'race');
+const langUpper = lang.toUpperCase();
+const bookLower = book.toLowerCase();
+
 const seen = new Set<string>();
-const items: { slug: string; groupKey: string; data: Record<string, any> }[] = [];
-
-async function walk(dir: string) {
-  let entries;
-  try {
-    entries = await fs.readdir(toSafeFsPath(dir), { withFileTypes: true });
-  } catch {
-    return;
-  }
-  for (const entry of entries) {
-    const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) {
-      await walk(full);
-    } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.json')) {
-      const slug = path
-        .relative(raceDir, full)
-        .replace(/\\/g, '/')
-        .replace(/\.json$/i, '');
-      if (!slug || seen.has(slug.toLowerCase())) continue;
-      seen.add(slug.toLowerCase());
-      const data = (await readJsonFile(full)) || {};
-      const parts = slug.split('/');
-      const groupKey = parts.length > 1 ? parts[0] : String(data.subtype || '');
-      items.push({ slug, groupKey, data });
+const items = getDbRaces()
+  .filter((entry) => {
+    if (
+      entry.lang.toUpperCase() !== langUpper ||
+      entry.book.toLowerCase() !== bookLower
+    ) {
+      return false;
     }
-  }
-}
-
-await walk(raceDir);
-
-items.sort((a, b) =>
-  String(a.data.name_ru || a.data.name || a.slug).localeCompare(
-    String(b.data.name_ru || b.data.name || b.slug),
-    'ru'
-  )
-);
+    const key = entry.slug.toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  })
+  .sort((a, b) => a.title.localeCompare(b.title, langUpper === 'RU' ? 'ru' : 'en'));
 ---
 <Layout title={`Народы — ${book} (${lang})`}>
   <div class="card">
@@ -125,21 +69,20 @@ items.sort((a, b) =>
         </tr>
       </thead>
       <tbody id="race-tbody">
-        {items.map(({ slug, groupKey, data: d }) => {
-          const ruTitle = d.name_ru || d.name || slug;
-          const engTitle = d.engName || d.eng_name || d.name || slug;
-          const groupLabel = SUBTYPE_LABELS[groupKey] || groupKey.replace(/_/g, ' ') || '—';
+        {items.map((item) => {
+          const groupLabel =
+            SUBTYPE_LABELS[item.subtype] || item.subtype.replace(/_/g, ' ') || '—';
           return (
-            <tr data-search={`${ruTitle} ${engTitle} ${groupLabel}`.toLowerCase()}>
+            <tr data-search={`${item.title} ${item.engName} ${groupLabel}`.toLowerCase()}>
               <td>
                 <AppLink
-                  href={`/${lang}/${book}/race/${slug}`}
+                  href={`/${lang}/${book}/race/${item.slug}`}
                   style="font-weight: 600; color: var(--accent);"
                 >
-                  {ruTitle}
+                  {item.title}
                 </AppLink>
-                {ruTitle !== engTitle && (
-                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                {item.engName && item.title !== item.engName && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{item.engName}</div>
                 )}
               </td>
               <td>{groupLabel}</td>

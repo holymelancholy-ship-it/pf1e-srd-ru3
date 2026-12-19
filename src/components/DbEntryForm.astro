@@ -1,0 +1,249 @@
+---
+import { DB_ENTITY_SCHEMAS } from '../lib/dbFormSchemas.ts';
+
+interface Props {
+  mode: 'new' | 'edit';
+}
+const { mode } = Astro.props;
+const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
+---
+
+<div class="card dbf-wrap" data-mode={mode}>
+  <h1>{mode === 'new' ? 'Новая запись в БД' : 'Редактирование перевода в БД'}</h1>
+
+  <form id="dbf-form" class="dbf-form">
+    <input type="hidden" id="dbf-source-key" />
+
+    <div class="dbf-grid">
+      <label class="dbf-field">
+        <span>Тип записи</span>
+        <select id="dbf-type" required>
+          {Object.entries(DB_ENTITY_SCHEMAS).map(([val, meta]) => (
+            <option value={val}>{meta.label}</option>
+          ))}
+        </select>
+      </label>
+
+      <label class="dbf-field">
+        <span>Книга (слаг)</span>
+        <input id="dbf-book" placeholder="core_rulebook" required />
+      </label>
+
+      <label class="dbf-field">
+        <span>Русское название</span>
+        <input id="dbf-name-ru" required />
+      </label>
+
+      <label class="dbf-field">
+        <span>Английское название</span>
+        <input id="dbf-name-en" />
+      </label>
+
+      <label class="dbf-field">
+        <span>Алиас / slug</span>
+        <input id="dbf-alias" placeholder="auto из названия" />
+      </label>
+
+      <label class="dbf-field">
+        <span>Переводчик</span>
+        <input id="dbf-translator" placeholder="Имя или ник" />
+      </label>
+    </div>
+
+    <div id="dbf-extra" class="dbf-grid"></div>
+
+    <label class="dbf-field">
+      <span>Основной текст (HTML)</span>
+      <textarea id="dbf-body" rows="10"></textarea>
+    </label>
+
+    <div id="dbf-status" class="dbf-status" aria-live="polite"></div>
+
+    <div class="dbf-actions">
+      <button type="submit" class="dbf-btn">Сохранить</button>
+      <a id="dbf-open-card" href="#" class="dbf-link" hidden>Открыть карточку →</a>
+    </div>
+  </form>
+</div>
+
+<script type="application/json" id="dbf-schemas" set:html={schemasJson} />
+
+<style>
+  .dbf-wrap { max-width: 960px; margin: 0 auto; }
+  .dbf-wrap h1 { margin-top: 0; color: var(--accent); }
+  .dbf-form { display: grid; gap: 0.9rem; }
+  .dbf-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.75rem;
+  }
+  .dbf-field { display: grid; gap: 0.25rem; font-size: 0.9rem; font-weight: 600; }
+  .dbf-field input,
+  .dbf-field select,
+  .dbf-field textarea {
+    padding: 0.5rem 0.65rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font: inherit;
+    font-weight: 400;
+    background: #fff;
+    color: var(--text);
+  }
+  .dbf-status { font-size: 0.9rem; font-weight: 600; color: var(--accent); min-height: 1.2rem; }
+  .dbf-actions { display: flex; align-items: center; gap: 1rem; }
+  .dbf-btn {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 0.55rem 1.2rem;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .dbf-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+</style>
+
+<script is:inline>
+  const schemas = JSON.parse(document.getElementById('dbf-schemas').textContent || '{}');
+  const sitePrefix = window.location.pathname.startsWith('/pf1e-srd-ru3')
+    ? '/pf1e-srd-ru3'
+    : '';
+  const apiUrl = `${sitePrefix}/api/db-editor`;
+
+  const form = document.getElementById('dbf-form');
+  const keyEl = document.getElementById('dbf-source-key');
+  const typeEl = document.getElementById('dbf-type');
+  const bookEl = document.getElementById('dbf-book');
+  const nameRuEl = document.getElementById('dbf-name-ru');
+  const nameEnEl = document.getElementById('dbf-name-en');
+  const aliasEl = document.getElementById('dbf-alias');
+  const translatorEl = document.getElementById('dbf-translator');
+  const extraEl = document.getElementById('dbf-extra');
+  const bodyEl = document.getElementById('dbf-body');
+  const statusEl = document.getElementById('dbf-status');
+  const openLink = document.getElementById('dbf-open-card');
+
+  function renderExtraFields(values = {}) {
+    const def = schemas[typeEl.value] || { fields: [] };
+    extraEl.innerHTML = '';
+    for (const f of def.fields) {
+      const lbl = document.createElement('label');
+      lbl.className = 'dbf-field';
+      const span = document.createElement('span');
+      span.textContent = f.label;
+      const inp = document.createElement('input');
+      inp.setAttribute('data-extra-key', f.key);
+      inp.value = values[f.key] || '';
+      if (f.placeholder) inp.placeholder = f.placeholder;
+      lbl.append(span, inp);
+      extraEl.appendChild(lbl);
+    }
+  }
+
+  function extractMetaFromBody(html) {
+    const values = {};
+    const m = html.match(/<dl class="stats-grid" data-db-meta="1">([\s\S]*?)<\/dl>/i);
+    if (!m) return { values, rest: html };
+    const pairRe = /<dt data-k="([^"]+)">[^<]*<\/dt>\s*<dd>([\s\S]*?)<\/dd>/gi;
+    let pm;
+    while ((pm = pairRe.exec(m[1])) !== null) {
+      values[pm[1]] = pm[2].trim();
+    }
+    return { values, rest: html.replace(m[0], '').trim() };
+  }
+
+  function buildBodyWithMeta() {
+    const def = schemas[typeEl.value] || { fields: [] };
+    const rows = [];
+    extraEl.querySelectorAll('input[data-extra-key]').forEach((inp) => {
+      const k = inp.getAttribute('data-extra-key');
+      const v = inp.value.trim();
+      if (!v) return;
+      const meta = def.fields.find((f) => f.key === k);
+      rows.push(`<dt data-k="${k}">${meta ? meta.label : k}</dt><dd>${v}</dd>`);
+    });
+    const metaBlock = rows.length
+      ? `<dl class="stats-grid" data-db-meta="1">${rows.join('')}</dl>\n`
+      : '';
+    return `${metaBlock}${bodyEl.value.trim()}`.trim();
+  }
+
+  typeEl.addEventListener('change', () => renderExtraFields());
+  renderExtraFields();
+
+  const params = new URLSearchParams(window.location.search);
+  let qKey = params.get('key') || '';
+  let qSlug = params.get('slug') || '';
+  let qCat = params.get('category') || '';
+
+  const qPath = params.get('path') || '';
+  if (!qSlug && qPath) {
+    const clean = qPath
+      .replace(/\\/g, '/')
+      .replace(/^\/+/, '')
+      .replace(/^(RU|ENG)\//i, '')
+      .replace(/\.json$/i, '');
+    const parts = clean.split('/').filter(Boolean);
+    if (parts.length >= 3) {
+      qCat = parts[1];
+      qSlug = parts[parts.length - 1];
+    }
+  }
+
+  if (qKey || (qSlug && qCat)) {
+    const qs = new URLSearchParams();
+    if (qKey) qs.set('key', qKey);
+    if (qSlug) qs.set('slug', qSlug);
+    if (qCat) qs.set('category', qCat);
+    fetch(`${apiUrl}?${qs.toString()}`)
+      .then((r) => r.json())
+      .then(({ row }) => {
+        if (!row) {
+          if (qCat && schemas[qCat]) {
+            typeEl.value = qCat;
+            renderExtraFields();
+          }
+          return;
+        }
+        keyEl.value = row.source_key || '';
+        if (schemas[row.entity_type]) typeEl.value = row.entity_type;
+        bookEl.value = row.source_book || '';
+        nameRuEl.value = row.name_ru || '';
+        nameEnEl.value = row.name_en || '';
+        aliasEl.value = row.alias || '';
+        translatorEl.value = row.translator || '';
+        const parsed = extractMetaFromBody(row.body_ru || '');
+        renderExtraFields(parsed.values);
+        bodyEl.value = parsed.rest;
+      });
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    statusEl.textContent = 'Сохранение...';
+    const resp = await fetch(apiUrl, {
+      method: keyEl.value ? 'PUT' : 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        source_key: keyEl.value,
+        entity_type: typeEl.value,
+        source_book: bookEl.value,
+        name_ru: nameRuEl.value,
+        name_en: nameEnEl.value,
+        alias: aliasEl.value,
+        translator: translatorEl.value,
+        body_ru: buildBodyWithMeta(),
+      }),
+    });
+    const res = await resp.json();
+    if (!resp.ok) {
+      statusEl.textContent = `Ошибка: ${res.error}`;
+      return;
+    }
+    keyEl.value = res.source_key;
+    statusEl.textContent = 'Сохранено в data/translations.db';
+    openLink.href = `${sitePrefix}${res.url}`;
+    openLink.hidden = false;
+  });
+</script>

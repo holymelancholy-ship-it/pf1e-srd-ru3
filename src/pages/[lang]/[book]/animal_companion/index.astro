@@ -1,78 +1,41 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import { getDbAnimalCompanions } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const items = await getCollection('animal_companion');
+export function getStaticPaths() {
+  const items = getDbAnimalCompanions();
   const seen = new Set<string>();
-  const paths = [];
+  const paths: Array<{ params: { lang: string; book: string } }> = [];
 
   for (const item of items) {
-    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const acIdx = parts.findIndex((p) => p.toLowerCase() === 'animal_companion');
-    if (acIdx < 2) continue;
-
-    const lang = parts[0];
-    const book = parts[1];
-    if (!lang || !book) continue;
-
-    const key = `${lang.toLowerCase()}/${book.toLowerCase()}`;
+    if (!item.lang || !item.book) continue;
+    const key = `${item.lang.toLowerCase()}/${item.book.toLowerCase()}`;
     if (seen.has(key)) continue;
     seen.add(key);
-
-    paths.push({ params: { lang, book } });
+    paths.push({ params: { lang: item.lang, book: item.book } });
   }
 
   return paths;
 }
 
 const { lang, book } = Astro.params;
+const langUpper = (lang || 'ENG').toUpperCase();
+const bookLower = (book || '').toLowerCase();
 
-const COMPANION_TYPES: Record<string, string> = {
-  animalCompanion: 'Верные звери',
-  verminCompanion: 'Верные вредители',
-  plantCompanion: 'Верные растения',
-  monstrousMount: 'Чудовищные скакуны',
-};
-
-const rawItems = await getCollection('animal_companion');
-const seenSlugs = new Set<string>();
-const uniqueItems: { slug: string; data: Record<string, any> }[] = [];
-
-for (const item of rawItems) {
-  const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-  const acIdx = parts.findIndex((p) => p.toLowerCase() === 'animal_companion');
-  if (acIdx < 2) continue;
-  if (parts[0] !== lang || parts[1] !== book) continue;
-
-  const slugParts = parts.slice(acIdx + 1);
-  const slug = slugParts[slugParts.length - 1];
-  if (!slug || seenSlugs.has(slug.toLowerCase())) continue;
-
-  seenSlugs.add(slug.toLowerCase());
-  uniqueItems.push({ slug, data: item.data });
-}
-
-uniqueItems.sort((a, b) => {
-  const nameA = (a.data.name_ru || a.data.name || a.slug).toString();
-  const nameB = (b.data.name_ru || b.data.name || b.slug).toString();
-  return nameA.localeCompare(nameB, 'ru');
-});
-
-const uniqueTypes = Array.from(
-  new Set(
-    uniqueItems
-      .map((i) => COMPANION_TYPES[i.data.companion_category || i.data.type || ''] || '')
-      .filter(Boolean)
+const uniqueItems = getDbAnimalCompanions()
+  .filter(
+    (item) =>
+      item.lang.toUpperCase() === langUpper &&
+      item.book.toLowerCase() === bookLower
   )
-).sort((a, b) => a.localeCompare(b, 'ru'));
+  .sort((a, b) => a.title.localeCompare(b.title, langUpper === 'RU' ? 'ru' : 'en'));
 ---
 
 <Layout title={`Верные звери — ${book} (${lang})`}>
   <div class="card">
     <AppLink href={`/${lang}`}>← К списку книг ({lang})</AppLink>
-    <h1 style="margin: 0.5rem 0;">Верные звери: {book.replace(/_/g, ' ')} ({lang})</h1>
+    <h1 style="margin: 0.5rem 0;">Верные звери: {(book || '').replace(/_/g, ' ')} ({lang})</h1>
     <p>Всего в разделе: <strong>{uniqueItems.length}</strong></p>
 
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.75rem;">
@@ -82,17 +45,6 @@ const uniqueTypes = Array.from(
         placeholder="Поиск по названию..."
         style="flex: 1; min-width: 240px; padding: 0.6rem 0.8rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 4px;"
       />
-      {uniqueTypes.length > 0 && (
-        <select
-          id="ac-type-filter"
-          style="padding: 0.6rem 0.8rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 4px; background: #fff;"
-        >
-          <option value="">Все категории</option>
-          {uniqueTypes.map((t) => (
-            <option value={t.toLowerCase()}>{t}</option>
-          ))}
-        </select>
-      )}
     </div>
   </div>
 
@@ -108,32 +60,25 @@ const uniqueTypes = Array.from(
         </tr>
       </thead>
       <tbody id="ac-tbody">
-        {uniqueItems.map(({ slug, data: d }) => {
-          const ruTitle = d.name_ru || d.name || slug;
-          const engTitle = d.engName || d.name || slug;
-          const catLabel =
-            COMPANION_TYPES[d.companion_category || d.type || ''] || 'Верные звери';
-          const size = d.size_ru || d.size || '—';
-          const speed = d.speed_ru || d.speed || '—';
-          const attack = d.attack_ru || d.attack || '—';
+        {uniqueItems.map((item) => {
+          const size = item.start.size || '—';
+          const speed = item.start.speed || '—';
+          const attack = item.start.attack || '—';
 
           return (
-            <tr
-              data-search={`${ruTitle} ${engTitle} ${size}`.toLowerCase()}
-              data-type={catLabel.toLowerCase()}
-            >
+            <tr data-search={`${item.title} ${item.engName} ${size}`.toLowerCase()}>
               <td>
                 <AppLink
-                  href={`/${lang}/${book}/animal_companion/${slug}`}
+                  href={`/${lang}/${book}/animal_companion/${item.slug}`}
                   style="font-weight: 600; color: var(--accent);"
                 >
-                  {ruTitle}
+                  {item.title}
                 </AppLink>
-                {ruTitle !== engTitle && (
-                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                {item.engName && item.title !== item.engName && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{item.engName}</div>
                 )}
               </td>
-              <td>{catLabel}</td>
+              <td>Верные звери</td>
               <td>{size}</td>
               <td>{speed}</td>
               <td><span set:html={attack} /></td>
@@ -146,22 +91,14 @@ const uniqueTypes = Array.from(
 
   <script>
     const input = document.getElementById('ac-search') as HTMLInputElement;
-    const typeSelect = document.getElementById('ac-type-filter') as HTMLSelectElement;
     const rows = document.querySelectorAll('#ac-tbody tr');
 
-    function filterRows() {
-      const q = (input?.value || '').trim().toLowerCase();
-      const selectedType = (typeSelect?.value || '').toLowerCase();
-
+    input?.addEventListener('input', () => {
+      const q = (input.value || '').trim().toLowerCase();
       rows.forEach((row) => {
         const text = row.getAttribute('data-search') || '';
-        const rowType = row.getAttribute('data-type') || '';
-        const ok = text.includes(q) && (!selectedType || rowType === selectedType);
-        (row as HTMLElement).style.display = ok ? '' : 'none';
+        (row as HTMLElement).style.display = text.includes(q) ? '' : 'none';
       });
-    }
-
-    input?.addEventListener('input', filterRows);
-    typeSelect?.addEventListener('change', filterRows);
+    });
   </script>
 </Layout>

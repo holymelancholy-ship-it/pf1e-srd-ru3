@@ -1,111 +1,43 @@
 ---
-import fs from 'node:fs/promises';
-import path from 'node:path';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import { getDbItems, type DbItemEntry } from '../../../../lib/psrdDb.ts';
 
-function toSafeFsPath(absPath: string): string {
-  if (process.platform === 'win32' && absPath.length > 240 && !absPath.startsWith('\\\\?\\')) {
-    return `\\\\?\\${absPath}`;
-  }
-  return absPath;
-}
-
-async function readJsonFile(absPath: string): Promise<Record<string, any> | null> {
-  try {
-    const raw = await fs.readFile(toSafeFsPath(absPath), 'utf-8');
-    return JSON.parse(raw.replace(/^\uFEFF/, '')) as Record<string, any>;
-  } catch {
-    return null;
-  }
-}
-
-export async function getStaticPaths() {
-  const safePath = (p: string) =>
-    process.platform === 'win32' && p.length > 240 && !p.startsWith('\\\\?\\')
-      ? `\\\\?\\${p}`
-      : p;
-
-  const readJson = async (absPath: string): Promise<Record<string, any> | null> => {
-    try {
-      const raw = await fs.readFile(safePath(absPath), 'utf-8');
-      return JSON.parse(raw.replace(/^\uFEFF/, '')) as Record<string, any>;
-    } catch {
-      return null;
-    }
-  };
-
-  const contentRoot = path.resolve(process.cwd(), 'src', 'content');
+export function getStaticPaths() {
+  const all = getDbItems();
   const seen = new Set<string>();
   const paths: {
     params: { lang: string; book: string; slug: string };
-    props: { data: Record<string, any> };
+    props: { current: DbItemEntry; ruPeer?: DbItemEntry; engPeer?: DbItemEntry };
   }[] = [];
 
-  async function scan(baseDir: string, dir: string, lang: string, book: string) {
-    let entries;
-    try {
-      entries = await fs.readdir(safePath(dir), { withFileTypes: true });
-    } catch {
-      return;
-    }
-    for (const entry of entries) {
-      const full = path.join(dir, entry.name);
-      if (entry.isDirectory()) {
-        await scan(baseDir, full, lang, book);
-      } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.json')) {
-        const slug = path
-          .relative(baseDir, full)
-          .replace(/\\/g, '/')
-          .replace(/\.json$/i, '');
-        if (!slug) continue;
-        const key = `${lang.toLowerCase()}/${book.toLowerCase()}/${slug.toLowerCase()}`;
-        if (seen.has(key)) continue;
-        seen.add(key);
-        const data = (await readJson(full)) || {};
-        paths.push({ params: { lang, book, slug }, props: { data } });
-      }
-    }
-  }
+  for (const item of all) {
+    const key = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
 
-  for (const lang of ['RU', 'ENG']) {
-    const langDir = path.join(contentRoot, lang);
-    let books;
-    try {
-      books = await fs.readdir(safePath(langDir), { withFileTypes: true });
-    } catch {
-      continue;
-    }
-    for (const entry of books) {
-      if (!entry.isDirectory()) continue;
-      const itemDir = path.join(langDir, entry.name, 'item');
-      await scan(itemDir, itemDir, lang, entry.name);
-    }
+    const ruPeer = all.find(
+      (i) => i.lang === 'RU' && i.book === item.book && i.slug === item.slug
+    );
+    const engPeer = all.find(
+      (i) => i.lang === 'ENG' && i.book === item.book && i.slug === item.slug
+    );
+
+    paths.push({
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item, ruPeer, engPeer },
+    });
   }
 
   return paths;
 }
 
-const { lang = 'RU', book = '', slug = '' } = Astro.params;
-const { data } = Astro.props;
+const { lang = 'RU', book = '' } = Astro.params;
+const { current, ruPeer, engPeer } = Astro.props;
 
-const loadPeer = async (targetLang: string) => {
-  const peerPath = path.resolve(
-    process.cwd(),
-    'src',
-    'content',
-    targetLang,
-    book,
-    'item',
-    `${slug}.json`
-  );
-  return readJsonFile(peerPath);
-};
-
-const ruData: Record<string, any> =
-  lang.toUpperCase() === 'RU' ? data : (await loadPeer('RU')) || data;
-const engData: Record<string, any> =
-  lang.toUpperCase() === 'ENG' ? data : (await loadPeer('ENG')) || data;
+const ruData = ruPeer || current;
+const engData = engPeer || current;
+const translator = ruPeer?.translator || current.translator || '';
 
 const esc = (v: unknown) =>
   String(v ?? '')
@@ -124,12 +56,10 @@ function renderMetaLine(pairs: Array<[string, unknown]>): string {
     .join(' · ')}</div>`;
 }
 
-function renderMisc(misc: Record<string, any> | undefined): string {
-  if (!misc || typeof misc !== 'object') return '';
+function renderMisc(misc: Record<string, Record<string, string>>): string {
   const blocks: string[] = [];
-  for (const [groupKey, groupVal] of Object.entries(misc)) {
-    if (!groupVal || typeof groupVal !== 'object') continue;
-    const line = renderMetaLine(Object.entries(groupVal as Record<string, unknown>));
+  for (const [groupKey, groupVal] of Object.entries(misc || {})) {
+    const line = renderMetaLine(Object.entries(groupVal));
     if (!line) continue;
     const heading =
       groupKey && groupKey !== 'null'
@@ -140,7 +70,7 @@ function renderMisc(misc: Record<string, any> | undefined): string {
   return blocks.join('');
 }
 
-function renderItemBody(d: Record<string, any>, isRuCol: boolean): string {
+function renderItemBody(d: DbItemEntry, isRuCol: boolean): string {
   const topMeta = renderMetaLine([
     [isRuCol ? 'Аура' : 'Aura', d.aura],
     [isRuCol ? 'УЗ' : 'CL', d.cl],
@@ -148,45 +78,15 @@ function renderItemBody(d: Record<string, any>, isRuCol: boolean): string {
     [isRuCol ? 'Цена' : 'Price', d.price],
     [isRuCol ? 'Вес' : 'Weight', d.weight],
   ]);
-  const miscHtml = renderMisc(d.misc);
-  const bodyHtml = (isRuCol ? d.body_ru || d.body : d.body) || '';
-
-  const renderSections = (nodes: unknown, depth: number): string => {
-    if (!Array.isArray(nodes) || !nodes.length) return '';
-    const tag = `h${Math.min(6, Math.max(2, depth))}`;
-    return nodes
-      .map((sec: any) => {
-        if (!sec || typeof sec !== 'object') return '';
-        const heading = isRuCol ? sec.name_ru || sec.name : sec.name;
-        const secMeta = renderMetaLine([
-          [isRuCol ? 'КО' : 'CR', sec.cr],
-          [isRuCol ? 'Тип ловушки' : 'Type', sec.trap_type],
-          [isRuCol ? 'Внимание' : 'Perception', sec.perception],
-          [isRuCol ? 'Механика' : 'Disable Device', sec.disable_device],
-          [isRuCol ? 'Активация' : 'Trigger', sec.trigger],
-          [isRuCol ? 'Перезарядка' : 'Reset', sec.reset],
-          [isRuCol ? 'Заражение' : 'Contracted', sec.contracted],
-          [isRuCol ? 'Начало' : 'Onset', sec.onset],
-          [isRuCol ? 'Частота' : 'Frequency', sec.frequency],
-          [isRuCol ? 'Действие' : 'Effect', sec.effect],
-          [isRuCol ? 'Испытание' : 'Save', sec.save],
-          [isRuCol ? 'Излечение' : 'Cure', sec.cure],
-        ]);
-        const sBody = (isRuCol ? sec.body_ru || sec.body : sec.body) || '';
-        const children = renderSections(sec.sections, depth + 1);
-        return `<section class="it-sec">${heading ? `<${tag}>${esc(heading)}</${tag}>` : ''}${secMeta}${sBody}${children}</section>`;
-      })
-      .join('');
-  };
-
-  return `${topMeta}${miscHtml}${bodyHtml}${renderSections(d.sections, 2)}`;
+  return `${topMeta}${renderMisc(d.misc)}${d.body || ''}`;
 }
 
-const ruTitle = ruData.name_ru || ruData.name || slug;
-const engTitle = engData.name || ruData.engName || ruData.eng_name || ruData.name || slug;
+const ruTitle = ruData.title;
+const engTitle = engData.engName || engData.title;
 const initialMode = lang.toUpperCase() === 'ENG' ? 'eng' : 'ru';
 const ruHtml = renderItemBody(ruData, true);
 const engHtml = renderItemBody(engData, false);
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 <Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
@@ -204,6 +104,17 @@ const engHtml = renderItemBody(engData, false);
         {engTitle && engTitle !== ruTitle && (
           <div style="color: var(--muted); font-style: italic;">{engTitle}</div>
         )}
+        <div class="meta-badges">
+          {showLocalEditor && (
+            <AppLink href={`/editor?category=item&slug=${encodeURIComponent(current.slug)}`} class="badge">
+              Редактировать
+            </AppLink>
+          )}
+          <span class="badge">Источник: {book}</span>
+          {translator && (
+            <span class="badge badge-translator">Перевод: {translator}</span>
+          )}
+        </div>
       </div>
       <div class="lang-switcher">
         <button type="button" data-mode="ru" class={initialMode === 'ru' ? 'active' : ''}>RU</button>
@@ -225,6 +136,14 @@ const engHtml = renderItemBody(engData, false);
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
       gap: 1rem; padding-bottom: 1rem; margin-bottom: 1.25rem; border-bottom: 2px solid var(--accent);
     }
+    .meta-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
+    .badge {
+      display: inline-block; font-size: 0.8rem; padding: 0.2rem 0.6rem;
+      border-radius: 4px; background: #efeae1; color: var(--text); border: 1px solid var(--border);
+    }
+    .badge-translator {
+      background: #f3e8e8; border-color: #d8bcbc; color: var(--accent); font-weight: 500;
+    }
     .lang-switcher { display: inline-flex; border: 1px solid var(--accent); border-radius: 4px; overflow: hidden; }
     .lang-switcher button { background: transparent; color: var(--accent); border: none; padding: 0.45rem 0.9rem; font-weight: 600; cursor: pointer; }
     .lang-switcher button.active { background: var(--accent); color: #fff; }
@@ -236,7 +155,6 @@ const engHtml = renderItemBody(engData, false);
       border-radius: 4px; padding: 0.4rem 0.65rem; margin: 0.35rem 0;
     }
     .it-card :global(.it-misc-h) { font-size: 0.84rem; font-weight: 700; margin-top: 0.5rem; }
-    .it-card :global(.it-sec) { margin-top: 1rem; }
   </style>
 
   <script>

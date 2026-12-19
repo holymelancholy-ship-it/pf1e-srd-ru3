@@ -1,66 +1,60 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import PsrdSections from '../../../../components/PsrdSections.astro';
+import {
+  getDbRacialTraits,
+  type DbRacialTraitEntry,
+} from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const items = await getCollection('racial_trait');
+export function getStaticPaths() {
+  const items = getDbRacialTraits();
   const seen = new Set<string>();
-  const paths = [];
+  const paths: {
+    params: { lang: string; book: string; slug: string };
+    props: {
+      current: DbRacialTraitEntry;
+      ruPeer?: DbRacialTraitEntry;
+      engPeer?: DbRacialTraitEntry;
+    };
+  }[] = [];
 
   for (const item of items) {
-    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const idx = parts.findIndex((p) => p.toLowerCase() === 'racial_trait');
-    if (idx < 2) continue;
+    const key = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
 
-    const lang = parts[0];
-    const book = parts[1];
-    const slug = parts.slice(idx + 1).join('/');
-    if (!lang || !book || !slug) continue;
-
-    const routeKey = `${lang.toLowerCase()}/${book.toLowerCase()}/${slug.toLowerCase()}`;
-    if (seen.has(routeKey)) continue;
-    seen.add(routeKey);
+    const ruPeer = items.find(
+      (r) => r.lang === 'RU' && r.book === item.book && r.slug === item.slug
+    );
+    const engPeer = items.find(
+      (r) => r.lang === 'ENG' && r.book === item.book && r.slug === item.slug
+    );
 
     paths.push({
-      params: { lang, book, slug },
-      props: { item },
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item, ruPeer, engPeer },
     });
   }
 
   return paths;
 }
 
-const { lang, book, slug } = Astro.params;
-const { item } = Astro.props;
+const { lang = 'RU', book = '' } = Astro.params;
+const { current, ruPeer, engPeer } = Astro.props;
 
-const allItems = await getCollection('racial_trait');
-const findPeer = (targetLang: string) =>
-  allItems.find((entry) => {
-    const parts = entry.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const idx = parts.findIndex((p) => p.toLowerCase() === 'racial_trait');
-    if (idx < 2) return false;
-    const entrySlug = parts.slice(idx + 1).join('/');
-    return (
-      parts[0]?.toUpperCase() === targetLang &&
-      parts[1]?.toLowerCase() === book?.toLowerCase() &&
-      entrySlug?.toLowerCase() === slug?.toLowerCase()
-    );
-  });
+const ruData = ruPeer || current;
+const engData = engPeer || current;
 
-const ruPeer = lang?.toUpperCase() === 'RU' ? item : findPeer('RU');
-const engPeer = lang?.toUpperCase() === 'ENG' ? item : findPeer('ENG');
-
-const ruData: Record<string, any> = ruPeer?.data || item.data;
-const engData: Record<string, any> = engPeer?.data || item.data;
-
-const ruTitle = ruData.name_ru || ruData.name || slug;
-const engTitle = engData.name || ruData.engName || ruData.name || slug;
-const raceBadge = (ruData.subtype || slug?.split('/')[0] || '').toString().replace(/[_-]/g, ' ');
-const kindBadge = ruData.is_base === true ? 'Базовая' : 'Альтернативная';
-const translator = ruData.translator || ruData.translator_ru;
-const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
+const ruTitle = ruData.title;
+const engTitle = engData.engName || engData.title;
+const raceBadge =
+  ruData.raceFolder && ruData.raceFolder !== '—'
+    ? ruData.raceFolder.replace(/[_-]/g, ' ')
+    : '';
+const kindBadge = ruData.isBase ? 'Базовая' : 'Альтернативная';
+const translator = ruPeer?.translator || current.translator || '';
+const initialMode = lang.toUpperCase() === 'ENG' ? 'eng' : 'ru';
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 
 <Layout title={`${ruTitle} (${engTitle})`}>
@@ -80,6 +74,11 @@ const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
           <div class="eng-subtitle">{engTitle}</div>
         )}
         <div class="meta-badges">
+          {showLocalEditor && (
+            <AppLink href={`/editor?category=racial_trait&slug=${encodeURIComponent(current.slug)}`} class="badge">
+              Редактировать
+            </AppLink>
+          )}
           <span class="badge">Источник: {ruData.source || book}</span>
           <span class="badge">{kindBadge}</span>
           {raceBadge && <span class="badge badge-race">{raceBadge}</span>}
@@ -99,33 +98,18 @@ const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
     <div class="bilingual-grid">
       <div class="col-ru">
         <div class="rt-body">
-          {(ruData.body_ru || ruData.body) && <div set:html={ruData.body_ru || ruData.body} />}
-          {(ruData.description_ru || ruData.description) && !(ruData.body_ru || ruData.body) && (
-            <div set:html={ruData.description_ru || ruData.description} />
-          )}
-          {Array.isArray(ruData.sections) && <PsrdSections sections={ruData.sections} />}
+          {ruData.body && <div set:html={ruData.body} />}
         </div>
       </div>
 
       <div class="col-eng">
         <div class="rt-body">
           {engData.body && <div set:html={engData.body} />}
-          {engData.description && !engData.body && <div set:html={engData.description} />}
-          {Array.isArray(engData.sections) && (
-            <PsrdSections
-              sections={engData.sections.map((s: any) => ({
-                ...s,
-                name_ru: '',
-                text_ru: '',
-                body_ru: '',
-                description_ru: '',
-              }))}
-            />
-          )}
         </div>
       </div>
     </div>
   </article>
+
   <style>
     .breadcrumbs {
       margin-bottom: 1rem;

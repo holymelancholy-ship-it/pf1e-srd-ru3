@@ -1,124 +1,29 @@
 ---
-import fs from 'node:fs/promises';
-import path from 'node:path';
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import { parseEntryPath } from '../../../../lib/entryBuckets.ts';
 import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+import { getDbTraps } from '../../../../lib/psrdDb.ts';
 
-type TrapRow = {
-  slug: string;
-  name: string;
-  engName: string;
-  subtype: string;
-  cr: string;
-  trapType: string;
-  perception: string;
-  disableDevice: string;
-  trigger: string;
-  reset: string;
-};
+export function getStaticPaths() {
+  const all = getDbTraps();
+  const seen = new Set<string>();
+  const paths: { params: { lang: string; book: string } }[] = [];
 
-function toSafeFsPath(absPath: string): string {
-  if (process.platform === 'win32' && !absPath.startsWith('\\\\?\\')) {
-    return `\\\\?\\${absPath}`;
-  }
-  return absPath;
-}
-
-async function readTrapsFromDisk(lang: string, book: string): Promise<TrapRow[]> {
-  const trapRoot = path.resolve(process.cwd(), 'src', 'content', lang, book, 'trap');
-  const out: TrapRow[] = [];
-
-  async function walk(dir: string) {
-    let entries;
-    try {
-      entries = await fs.readdir(toSafeFsPath(dir), { withFileTypes: true });
-    } catch {
-      return;
-    }
-    for (const entry of entries) {
-      const full = path.join(dir, entry.name);
-      if (entry.isDirectory()) {
-        await walk(full);
-      } else if (entry.isFile() && entry.name.endsWith('.json')) {
-        try {
-          const raw = await fs.readFile(toSafeFsPath(full), 'utf-8');
-          const d = JSON.parse(raw);
-          const rel = path
-            .relative(trapRoot, full)
-            .replace(/\\/g, '/')
-            .replace(/\.json$/i, '');
-          const parts = rel.split('/');
-          const folderSubtype = parts.length > 1 ? parts[0] : '';
-          out.push({
-            slug: rel,
-            name: String(d.name || parts[parts.length - 1]),
-            engName: String(d.engName || d.eng_name || ''),
-            subtype: String(d.subtype || folderSubtype || ''),
-            cr: String(d.cr ?? ''),
-            trapType: String(d.trap_type || ''),
-            perception: String(d.perception ?? ''),
-            disableDevice: String(d.disable_device ?? ''),
-            trigger: String(d.trigger || ''),
-            reset: String(d.reset || ''),
-          });
-        } catch {
-          // Пропускаем битый JSON
-        }
-      }
-    }
+  for (const item of all) {
+    if (!item.lang || !item.book) continue;
+    const key = `${item.lang.toLowerCase()}/${item.book.toLowerCase()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({ params: { lang: item.lang, book: item.book } });
   }
 
-  await walk(trapRoot);
-  return out;
-}
-
-export async function getStaticPaths() {
-  const pairs = new Map<string, { lang: string; book: string }>();
-
-  try {
-    const entries = await getCollection('trap' as any);
-    for (const entry of entries) {
-      const { lang, book } = parseEntryPath(entry.id);
-      if (lang && book) {
-        pairs.set(`${lang.toUpperCase()}/${book.toLowerCase()}`, {
-          lang: lang.toUpperCase(),
-          book,
-        });
-      }
-    }
-  } catch {
-    // Fallback на прямой обход папок src/content
-  }
-
-  for (const lang of ['RU', 'ENG']) {
-    const langRoot = path.resolve(process.cwd(), 'src', 'content', lang);
-    let bookDirs = [];
-    try {
-      bookDirs = await fs.readdir(toSafeFsPath(langRoot), { withFileTypes: true });
-    } catch {
-      continue;
-    }
-    for (const b of bookDirs) {
-      if (!b.isDirectory()) continue;
-      try {
-        await fs.access(toSafeFsPath(path.join(langRoot, b.name, 'trap')));
-        pairs.set(`${lang}/${b.name.toLowerCase()}`, { lang, book: b.name });
-      } catch {
-        // В книге нет раздела trap
-      }
-    }
-  }
-
-  return Array.from(pairs.values()).map(({ lang, book }) => ({
-    params: { lang, book },
-  }));
+  return paths;
 }
 
 const { lang = 'RU', book = '' } = Astro.params;
-const isRu = lang.toUpperCase() === 'RU';
+const langUpper = lang.toUpperCase();
+const bookLower = book.toLowerCase();
+const isRu = langUpper === 'RU';
 const bookMeta = getBookMeta(book);
 const bookTitle = isRu ? bookMeta.ruTitle : bookMeta.engTitle;
 
@@ -133,11 +38,22 @@ const parseCrNum = (raw: string): number => {
   return Number.isFinite(n) ? n : 999;
 };
 
-const traps = (await readTrapsFromDisk(lang, book)).sort(
-  (a, b) =>
-    parseCrNum(a.cr) - parseCrNum(b.cr) ||
-    a.name.localeCompare(b.name, isRu ? 'ru' : 'en')
-);
+const seenSlugs = new Set<string>();
+const traps = getDbTraps()
+  .filter((t) => {
+    if (t.lang.toUpperCase() !== langUpper || t.book.toLowerCase() !== bookLower) {
+      return false;
+    }
+    const key = t.slug.toLowerCase();
+    if (seenSlugs.has(key)) return false;
+    seenSlugs.add(key);
+    return true;
+  })
+  .sort(
+    (a, b) =>
+      parseCrNum(a.cr) - parseCrNum(b.cr) ||
+      a.title.localeCompare(b.title, isRu ? 'ru' : 'en')
+  );
 
 const subtypes = Array.from(
   new Set(traps.map((t) => t.subtype).filter(Boolean))
@@ -193,13 +109,13 @@ const subtypes = Array.from(
         {traps.map((t) => (
           <tr
             data-subtype={t.subtype}
-            data-q={`${t.name} ${t.engName} ${t.trapType} ${t.trigger} ${t.reset}`.toLowerCase()}
+            data-q={`${t.title} ${t.engName} ${t.trapType} ${t.trigger} ${t.reset}`.toLowerCase()}
           >
             <td>
               <AppLink href={`/${lang}/${book}/trap/${t.slug}`} class="trap-link">
-                {t.name}
+                {t.title}
               </AppLink>
-              {isRu && t.engName && t.engName !== t.name && (
+              {isRu && t.engName && t.engName !== t.title && (
                 <div class="trap-eng">{t.engName}</div>
               )}
             </td>

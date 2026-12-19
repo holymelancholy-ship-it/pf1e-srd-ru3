@@ -119,11 +119,19 @@ import Layout from '@layouts/Layout.astro';
     const meta = document.getElementById('search-meta');
     const list = document.getElementById('search-results');
 
-    const initialQuery = new URLSearchParams(window.location.search).get('q') || '';
-    if (initialQuery) {
-      qInput.value = initialQuery;
-      if (headerInput) headerInput.value = initialQuery;
-    }
+ const params = new URLSearchParams(window.location.search);
+  const initialQuery = params.get('q') || '';
+  const initialLang = (params.get('lang') || '').toUpperCase();
+  const initialCat = params.get('cat') || '';
+
+  if (initialQuery) {
+    qInput.value = initialQuery;
+    if (headerInput) headerInput.value = initialQuery;
+  }
+  if (initialLang === 'RU' || initialLang === 'ENG') {
+    langSelect.value = initialLang;
+  }
+
 
     let index = [];
 
@@ -222,6 +230,9 @@ import Layout from '@layouts/Layout.astro';
           opt.value = c;
           opt.textContent = CAT_LABELS[c] || c;
           catSelect.appendChild(opt);
+        }
+        if (initialCat && cats.includes(initialCat)) {
+          catSelect.value = initialCat;
         }
 
         render();

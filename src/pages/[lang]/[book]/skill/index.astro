@@ -1,33 +1,27 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import { getDbSkills } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const items = await getCollection('skill');
+export function getStaticPaths() {
+  const items = getDbSkills();
   const seen = new Set<string>();
-  const paths = [];
+  const paths: { params: { lang: string; book: string } }[] = [];
 
   for (const item of items) {
-    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const idx = parts.findIndex((p) => p.toLowerCase() === 'skill');
-    if (idx < 2) continue;
-
-    const lang = parts[0];
-    const book = parts[1];
-    if (!lang || !book) continue;
-
-    const key = `${lang.toLowerCase()}/${book.toLowerCase()}`;
+    if (!item.lang || !item.book) continue;
+    const key = `${item.lang.toLowerCase()}/${item.book.toLowerCase()}`;
     if (seen.has(key)) continue;
     seen.add(key);
-
-    paths.push({ params: { lang, book } });
+    paths.push({ params: { lang: item.lang, book: item.book } });
   }
 
   return paths;
 }
 
-const { lang, book } = Astro.params;
+const { lang = 'RU', book = '' } = Astro.params;
+const langUpper = lang.toUpperCase();
+const bookLower = book.toLowerCase();
 
 const ATTR_LABELS: Record<string, string> = {
   strength: 'Сила',
@@ -44,40 +38,30 @@ const ATTR_LABELS: Record<string, string> = {
   cha: 'Харизма',
 };
 
-const rawItems = await getCollection('skill');
 const seenSlugs = new Set<string>();
-const uniqueItems: { slug: string; data: Record<string, any> }[] = [];
+const uniqueItems = getDbSkills()
+  .filter((item) => {
+    if (
+      item.lang.toUpperCase() !== langUpper ||
+      item.book.toLowerCase() !== bookLower
+    ) {
+      return false;
+    }
+    const key = item.slug.toLowerCase();
+    if (seenSlugs.has(key)) return false;
+    seenSlugs.add(key);
+    return true;
+  })
+  .sort((a, b) => a.title.localeCompare(b.title, langUpper === 'RU' ? 'ru' : 'en'));
 
-for (const item of rawItems) {
-  const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-  const idx = parts.findIndex((p) => p.toLowerCase() === 'skill');
-  if (idx < 2) continue;
-  if (parts[0] !== lang || parts[1] !== book) continue;
-
-  const slug = parts.slice(idx + 1).join('/');
-  if (!slug || seenSlugs.has(slug.toLowerCase())) continue;
-
-  seenSlugs.add(slug.toLowerCase());
-  uniqueItems.push({ slug, data: item.data });
-}
-
-uniqueItems.sort((a, b) => {
-  const nameA = (a.data.name_ru || a.data.name || a.slug).toString();
-  const nameB = (b.data.name_ru || b.data.name || b.slug).toString();
-  return nameA.localeCompare(nameB, 'ru');
-});
-
-const getAttrLabel = (d: Record<string, any>) => {
-  const raw = (d.attribute_ru || d.attribute || '').toString().trim();
+const getAttrLabel = (rawAttr: string) => {
+  const raw = (rawAttr || '').trim();
   if (!raw) return '—';
   return ATTR_LABELS[raw.toLowerCase()] || raw;
 };
 
-const isFlagTrue = (val: any) =>
-  val === true || val === 1 || String(val || '').toLowerCase() === 'true' || String(val || '').toLowerCase() === 'yes';
-
 const uniqueAttrs = Array.from(
-  new Set(uniqueItems.map((i) => getAttrLabel(i.data)).filter((a) => a !== '—'))
+  new Set(uniqueItems.map((i) => getAttrLabel(i.attribute)).filter((a) => a !== '—'))
 ).sort((a, b) => a.localeCompare(b, 'ru'));
 ---
 
@@ -119,33 +103,28 @@ const uniqueAttrs = Array.from(
         </tr>
       </thead>
       <tbody id="skill-tbody">
-        {uniqueItems.map(({ slug, data: d }) => {
-          const ruTitle = d.name_ru || d.name || slug;
-          const engTitle = d.engName || d.name || slug;
-          const attrLabel = getAttrLabel(d);
-          const trained = isFlagTrue(d.trained_only);
-          const acp = isFlagTrue(d.armor_check_penalty);
-          const desc = d.description_ru || d.description || '';
+        {uniqueItems.map((item) => {
+          const attrLabel = getAttrLabel(item.attribute);
 
           return (
             <tr
-              data-search={`${ruTitle} ${engTitle} ${attrLabel} ${desc}`.toLowerCase()}
+              data-search={`${item.title} ${item.engName} ${attrLabel} ${item.description}`.toLowerCase()}
               data-attr={attrLabel.toLowerCase()}
             >
               <td>
                 <AppLink
-                  href={`/${lang}/${book}/skill/${slug}`}
+                  href={`/${lang}/${book}/skill/${item.slug}`}
                   style="font-weight: 600; color: var(--accent);"
                 >
-                  {ruTitle}
+                  {item.title}
                 </AppLink>
-                {ruTitle !== engTitle && (
-                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                {item.engName && item.title !== item.engName && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{item.engName}</div>
                 )}
               </td>
               <td>{attrLabel}</td>
-              <td>{trained ? 'Да' : 'Нет'}</td>
-              <td>{acp ? 'Да' : 'Нет'}</td>
+              <td>{item.trainedOnly ? 'Да' : 'Нет'}</td>
+              <td>{item.armorCheckPenalty ? 'Да' : 'Нет'}</td>
             </tr>
           );
         })}

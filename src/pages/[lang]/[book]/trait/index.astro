@@ -1,33 +1,27 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import { getDbTraits } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const items = await getCollection('trait');
+export function getStaticPaths() {
+  const items = getDbTraits();
   const seen = new Set<string>();
-  const paths = [];
+  const paths: { params: { lang: string; book: string } }[] = [];
 
   for (const item of items) {
-    const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-    const idx = parts.findIndex((p) => p.toLowerCase() === 'trait');
-    if (idx < 2) continue;
-
-    const lang = parts[0];
-    const book = parts[1];
-    if (!lang || !book) continue;
-
-    const key = `${lang.toLowerCase()}/${book.toLowerCase()}`;
+    if (!item.lang || !item.book) continue;
+    const key = `${item.lang.toLowerCase()}/${item.book.toLowerCase()}`;
     if (seen.has(key)) continue;
     seen.add(key);
-
-    paths.push({ params: { lang, book } });
+    paths.push({ params: { lang: item.lang, book: item.book } });
   }
 
   return paths;
 }
 
-const { lang, book } = Astro.params;
+const { lang = 'RU', book = '' } = Astro.params;
+const langUpper = lang.toUpperCase();
+const bookLower = book.toLowerCase();
 
 const TRAIT_TYPE_LABELS: Record<string, string> = {
   basic: 'Базовый',
@@ -46,37 +40,30 @@ const TRAIT_TYPE_LABELS: Record<string, string> = {
   exemplar: 'Образцовый',
 };
 
-const rawItems = await getCollection('trait');
 const seenSlugs = new Set<string>();
-const uniqueItems: { slug: string; data: Record<string, any> }[] = [];
+const uniqueItems = getDbTraits()
+  .filter((item) => {
+    if (
+      item.lang.toUpperCase() !== langUpper ||
+      item.book.toLowerCase() !== bookLower
+    ) {
+      return false;
+    }
+    const key = item.slug.toLowerCase();
+    if (seenSlugs.has(key)) return false;
+    seenSlugs.add(key);
+    return true;
+  })
+  .sort((a, b) => a.title.localeCompare(b.title, langUpper === 'RU' ? 'ru' : 'en'));
 
-for (const item of rawItems) {
-  const parts = item.id.replace(/\\/g, '/').replace(/^\/+/, '').split('/').filter(Boolean);
-  const idx = parts.findIndex((p) => p.toLowerCase() === 'trait');
-  if (idx < 2) continue;
-  if (parts[0] !== lang || parts[1] !== book) continue;
-
-  const slug = parts.slice(idx + 1).join('/');
-  if (!slug || seenSlugs.has(slug.toLowerCase())) continue;
-
-  seenSlugs.add(slug.toLowerCase());
-  uniqueItems.push({ slug, data: item.data });
-}
-
-uniqueItems.sort((a, b) => {
-  const nameA = (a.data.name_ru || a.data.name || a.slug).toString();
-  const nameB = (b.data.name_ru || b.data.name || b.slug).toString();
-  return nameA.localeCompare(nameB, 'ru');
-});
-
-const getTraitTypeLabel = (d: Record<string, any>) => {
-  const raw = (d.subtype || d.trait_type || '').toString().trim();
+const getTraitTypeLabel = (rawSubtype: string) => {
+  const raw = (rawSubtype || '').trim();
   if (!raw) return '—';
   return TRAIT_TYPE_LABELS[raw.toLowerCase()] || raw;
 };
 
 const uniqueTypes = Array.from(
-  new Set(uniqueItems.map((i) => getTraitTypeLabel(i.data)).filter((t) => t !== '—'))
+  new Set(uniqueItems.map((i) => getTraitTypeLabel(i.subtype)).filter((t) => t !== '—'))
 ).sort((a, b) => a.localeCompare(b, 'ru'));
 ---
 
@@ -117,26 +104,24 @@ const uniqueTypes = Array.from(
         </tr>
       </thead>
       <tbody id="trait-tbody">
-        {uniqueItems.map(({ slug, data: d }) => {
-          const ruTitle = d.name_ru || d.name || slug;
-          const engTitle = d.engName || d.name || slug;
-          const typeLabel = getTraitTypeLabel(d);
-          const desc = d.description_ru || d.description || '—';
+        {uniqueItems.map((item) => {
+          const typeLabel = getTraitTypeLabel(item.subtype);
+          const desc = item.description || '—';
 
           return (
             <tr
-              data-search={`${ruTitle} ${engTitle} ${desc}`.toLowerCase()}
+              data-search={`${item.title} ${item.engName} ${desc}`.toLowerCase()}
               data-type={typeLabel.toLowerCase()}
             >
               <td>
                 <AppLink
-                  href={`/${lang}/${book}/trait/${slug}`}
+                  href={`/${lang}/${book}/trait/${item.slug}`}
                   style="font-weight: 600; color: var(--accent);"
                 >
-                  {ruTitle}
+                  {item.title}
                 </AppLink>
-                {ruTitle !== engTitle && (
-                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                {item.engName && item.title !== item.engName && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{item.engName}</div>
                 )}
               </td>
               <td>{typeLabel}</td>

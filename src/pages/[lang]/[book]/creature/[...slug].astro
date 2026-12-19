@@ -1,165 +1,48 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import PsrdSections from '../../../../components/PsrdSections.astro';
-import {
-  getBucketSlug,
-  parseEntryPath,
-} from '../../../../lib/entryBuckets.ts';
+import { getDbCreatures, type DbCreatureEntry } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const items = await getCollection('creature');
+export function getStaticPaths() {
+  const items = getDbCreatures();
   const seen = new Set<string>();
-  const paths = [];
+  const paths: Array<{
+    params: { lang: string; book: string; slug: string };
+    props: { current: DbCreatureEntry; ruPeer?: DbCreatureEntry; engPeer?: DbCreatureEntry };
+  }> = [];
 
   for (const item of items) {
-    const { lang, book } = parseEntryPath(item.id);
-    const slug = getBucketSlug(item, 'creature');
-    if (!lang || !book || !slug) continue;
+    const key = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
 
-    const routeKey = `${lang.toLowerCase()}/${book.toLowerCase()}/${slug.toLowerCase()}`;
-    if (seen.has(routeKey)) continue;
-    seen.add(routeKey);
+    const ruPeer = items.find(
+      (c) => c.lang === 'RU' && c.book === item.book && c.slug === item.slug
+    );
+    const engPeer = items.find(
+      (c) => c.lang === 'ENG' && c.book === item.book && c.slug === item.slug
+    );
 
     paths.push({
-      params: { lang, book, slug },
-      props: { item },
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item, ruPeer, engPeer },
     });
   }
 
   return paths;
 }
 
-const { lang, book, slug } = Astro.params;
-const { item } = Astro.props;
+const { lang, book } = Astro.params;
+const { current, ruPeer, engPeer } = Astro.props;
 
-const allItems = await getCollection('creature');
-const normId = (raw: string) => raw.replace(/\\/g, '/').replace(/^\/+/, '').toLowerCase();
+const ruData: Record<string, any> = (ruPeer || current).data;
+const engData: Record<string, any> = (engPeer || current).data;
 
-const findPeer = (targetLang: 'ru' | 'eng') =>
-  allItems.find((entry) => {
-    const id = normId(entry.id);
-    const parsed = parseEntryPath(entry.id);
-    const sameBook = parsed.book.toLowerCase() === (book || '').toLowerCase();
-    const sameSlug = getBucketSlug(entry, 'creature').toLowerCase() === (slug || '').toLowerCase();
-    const sameLang =
-      parsed.lang.toLowerCase() === targetLang ||
-      id.startsWith(`${targetLang}/`) ||
-      id.includes(`/${targetLang}/`);
-    return sameLang && sameBook && sameSlug;
-  });
-
-const ruPeer = findPeer('ru') || (lang?.toLowerCase() === 'ru' ? item : undefined);
-const engPeer = findPeer('eng') || (lang?.toLowerCase() === 'eng' ? item : undefined);
-
-const ruData: Record<string, any> = ruPeer?.data || item.data;
-const engData: Record<string, any> = engPeer?.data || item.data;
-
-const ruTitle = ruData.name_ru || ruData.name || slug;
-const engTitle = engData.name || ruData.engName || ruData.name || slug;
-const helpersRaw = ruData.helpers || ruData.api_extra?.helpers;
-const helpersText = Array.isArray(helpersRaw)
-  ? [...helpersRaw]
-      .filter((h: any) => h && typeof h === 'object' && String(h.name || '').trim())
-      .sort((a: any, b: any) => (a.isMain ? 0 : 1) - (b.isMain ? 0 : 1))
-      .map((h: any) => String(h.name).trim())
-      .join(', ')
-  : '';
-const translator = ruData.translator || ruData.translator_ru || helpersText;
+const ruTitle = (ruPeer || current).title;
+const engTitle = (engPeer || current).engName || (engPeer || current).title;
+const translator = ruPeer?.translator || current.translator || '';
 const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
 
-const SUB_BLOCK_LABELS_RU: Record<string, string> = {
-  boon: 'Благо',
-  breath_weapon: 'губительное дыхание',
-  natural_armor: 'естественная броня',
-  sex: 'пол',
-  contracted: 'Тип',
-  cure: 'Лечение',
-  effect: 'Действие',
-  frequency: 'Частота',
-  onset: 'Скрытый период',
-  save: 'Испытание',
-  initial_effect: 'Первичное действие',
-  secondary_effect: 'Вторичное действие',
-  Construction: 'Создание',
-  trap_type: 'Тип ловушки',
-  trigger: 'активация',
-  reset: 'перезарядка',
-  disable_device: 'Механика',
-  perception: 'Внимание',
-};
-
-const SUB_BLOCK_LABELS_ENG: Record<string, string> = {
-  boon: 'Boon',
-  breath_weapon: 'Breath Weapon',
-  natural_armor: 'Natural Armor',
-  sex: 'Sex',
-  contracted: 'Type',
-  cure: 'Cure',
-  effect: 'Effect',
-  frequency: 'Frequency',
-  onset: 'Onset',
-  save: 'Save',
-  initial_effect: 'Initial Effect',
-  secondary_effect: 'Secondary Effect',
-  Construction: 'Construction',
-  trap_type: 'Trap Type',
-  trigger: 'Trigger',
-  reset: 'Reset',
-  disable_device: 'Disable Device',
-  perception: 'Perception',
-};
-
-const NESTED_DETAIL_KEYS = [
-  'contracted',
-  'onset',
-  'frequency',
-  'save',
-  'initial_effect',
-  'secondary_effect',
-  'effect',
-  'cure',
-  'trap_type',
-  'trigger',
-  'reset',
-  'perception',
-  'disable_device',
-] as const;
-
-type NestedDetailBlock = { heading: string; rows: [string, string][] };
-
-const collectNestedDetailBlocks = (sections: unknown, isRu: boolean): NestedDetailBlock[] => {
-  const dict = isRu ? SUB_BLOCK_LABELS_RU : SUB_BLOCK_LABELS_ENG;
-  const out: NestedDetailBlock[] = [];
-  const walk = (node: unknown) => {
-    if (Array.isArray(node)) {
-      node.forEach(walk);
-      return;
-    }
-    if (!node || typeof node !== 'object') return;
-    const obj = node as Record<string, any>;
-    const rows: [string, string][] = [];
-    for (const key of NESTED_DETAIL_KEYS) {
-      const val = obj[key];
-      if (val !== undefined && val !== null && String(val).trim() !== '') {
-        rows.push([dict[key] || key, String(val)]);
-      }
-    }
-    if (rows.length > 0) out.push({ heading: String(obj.name || ''), rows });
-    if (obj.misc && typeof obj.misc === 'object' && obj.misc.Construction) {
-      const c = obj.misc.Construction as Record<string, any>;
-      const cRows: [string, string][] = [];
-      if (c.Cost) cRows.push([isRu ? 'Стоимость' : 'Cost', String(c.Cost)]);
-      if (c.Requirements) cRows.push([isRu ? 'Требования' : 'Requirements', String(c.Requirements)]);
-      if (c.Skill) cRows.push([isRu ? 'Навык' : 'Skill', String(c.Skill)]);
-      if (cRows.length > 0) out.push({ heading: dict.Construction, rows: cRows });
-    }
-    if (Array.isArray(obj.sections)) walk(obj.sections);
-  };
-  walk(sections);
-  return out;
-};
 const translateSpellLabel = (rawKey: string): string => {
   const norm = rawKey.replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').replace(/:+$/, '').trim().toLowerCase();
   if (norm.includes('domain') && norm.includes('spell-like')) return 'Псевдозаклинания сферы';
@@ -231,9 +114,8 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
     top: clean(
       isRu
         ? [
-            ['Другие представители', d.other_members], ['Опыт', d.xp], ['Роль', d.role],
-            ['пол', d.sex], ['Народ и классы', d.super_race], ['Иниц.', d.init],
-            ['Восприятие', d.senses], ['Аура', d.aura],
+            ['Опыт', d.xp], ['пол', d.sex], ['Народ и классы', d.super_race],
+            ['Иниц.', d.init], ['Восприятие', d.senses], ['Аура', d.aura],
           ]
         : [
             ['XP', d.xp], ['Sex', d.sex], ['Race / Class', d.super_race],
@@ -289,7 +171,6 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
     ecology: clean(
       isRu
         ? [
-            ['Местность', d.terrain], ['Климат', d.climate],
             ['Среда обитания', d.environment], ['Численность', d.organization],
             ['Сокровища', d.treasure],
           ]
@@ -298,7 +179,6 @@ const buildBlocks = (d: Record<string, any>, isRu: boolean) => {
             ['Treasure', d.treasure],
           ]
     ),
-    nestedDetails: collectNestedDetailBlocks(d.sections, isRu),
   };
 };
 
@@ -308,13 +188,14 @@ const cols = [
   { cls: 'col-ru', data: ruData, block: ruBlock, isRu: true },
   { cls: 'col-eng', data: engData, block: engBlock, isRu: false },
 ];
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 <Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
     <AppLink href="/">Главная</AppLink> /
     <AppLink href={`/${lang}`}>{lang}</AppLink> /
     <AppLink href={`/${lang}/${book}/creature`}>
-      Существа ({book.replace(/_/g, ' ')})
+      Существа ({(book || '').replace(/_/g, ' ')})
     </AppLink>
   </div>
 
@@ -324,11 +205,16 @@ const cols = [
         <h1>{ruTitle}</h1>
         {engTitle && engTitle !== ruTitle && <div class="eng-subtitle">{engTitle}</div>}
         <div class="meta-badges">
+          {showLocalEditor && (
+            <AppLink href={`/editor?category=creature&slug=${encodeURIComponent(current.slug)}`} class="badge">
+              Редактировать
+            </AppLink>
+          )}
           <span class="badge">Источник: {ruData.source || book}</span>
-          {ruData.cr !== undefined && ruData.cr !== '' && (
+          {ruData.cr !== undefined && ruData.cr !== '' && ruData.cr !== null && (
             <span class="badge badge-cr">КО {ruData.cr}</span>
           )}
-          {ruData.mr !== undefined && ruData.mr !== '' && (
+          {ruData.mr !== undefined && ruData.mr !== '' && ruData.mr !== null && (
             <span class="badge badge-cr">mr: {ruData.mr}</span>
           )}
           {translator && <span class="badge badge-translator">Перевод: {translator}</span>}
@@ -421,36 +307,6 @@ const cols = [
                 ))}
               </dl>
             </>
-          )}
-
-          {block.nestedDetails.map((nb) => (
-            <>
-              {nb.heading && <h3 class="sb-band">{nb.heading}</h3>}
-              <dl class="sb-grid">
-                {nb.rows.map(([label, val]) => (
-                  <>
-                    <dt>{label}</dt>
-                    <dd set:html={val} />
-                  </>
-                ))}
-              </dl>
-            </>
-          ))}
-
-          {Array.isArray(data.sections) && (
-            <PsrdSections
-              sections={
-                isRu
-                  ? data.sections
-                  : data.sections.map((s: any) => ({
-                      ...s,
-                      name_ru: '',
-                      text_ru: '',
-                      body_ru: '',
-                      description_ru: '',
-                    }))
-              }
-            />
           )}
 
           {(isRu ? data.body_ru || data.body : data.body) && (

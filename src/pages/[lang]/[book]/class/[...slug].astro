@@ -1,52 +1,54 @@
 ﻿---
-import { getCollection, getEntry } from 'astro:content';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import PsrdSections from '../../../../components/PsrdSections.astro';
-import {
-  detectClassOrCreatureBucket,
-  parseEntryPath,
-} from '../../../../lib/entryBuckets.ts';
+import { getDbClasses, type DbClassEntry } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const classes = await getCollection('class');
+export function getStaticPaths() {
+  const classes = getDbClasses('class');
+  const seen = new Set<string>();
+  const paths: Array<{
+    params: { lang: string; book: string; slug: string };
+    props: { current: DbClassEntry; ruPeer?: DbClassEntry; engPeer?: DbClassEntry };
+  }> = [];
 
-  return classes.flatMap((cls) => {
-    if (detectClassOrCreatureBucket(cls) !== 'class') return [];
-    const { lang, book, tail } = parseEntryPath(cls.id);
-    const slug = tail.join('/');
-    if (!lang || !book || !slug) return [];
+  for (const cls of classes) {
+    const key = `${cls.lang}/${cls.book}/${cls.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
 
-    return [
-      {
-        params: { lang, book, slug },
-        props: { cls },
-      },
-    ];
-  });
+    const ruPeer = classes.find(
+      (c) => c.lang === 'RU' && c.book === cls.book && c.slug === cls.slug
+    );
+    const engPeer = classes.find(
+      (c) => c.lang === 'ENG' && c.book === cls.book && c.slug === cls.slug
+    );
+
+    paths.push({
+      params: { lang: cls.lang, book: cls.book, slug: cls.slug },
+      props: { current: cls, ruPeer, engPeer },
+    });
+  }
+
+  return paths;
 }
 
-const { lang, book, slug } = Astro.params;
-const { cls } = Astro.props;
+const { lang, book } = Astro.params;
+const { current, ruPeer, engPeer } = Astro.props;
 
-const ruPeer = lang === 'RU' ? cls : await getEntry('class', `RU/${book}/class/${slug}`);
-const engPeer = lang === 'ENG' ? cls : await getEntry('class', `ENG/${book}/class/${slug}`);
+const ruData = ruPeer || current;
+const engData = engPeer || current;
 
-const ruData = ruPeer?.data || cls.data;
-const engData = engPeer?.data || cls.data;
-
-const ruTitle = ruData.name_ru || ruData.name;
-const engTitle = engData.name || ruData.engName || ruData.name;
-const translator = ruData.translator || ruData.translator_ru;
-const ruBody = ruData.body_ru || ruData.body;
+const ruTitle = ruData.title;
+const engTitle = engData.engName || engData.title;
 const initialMode = lang === 'ENG' ? 'eng' : 'ru';
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 
 <Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
     <AppLink href="/">Главная</AppLink> /
     <AppLink href={`/${lang}`}>{lang}</AppLink> /
-    <AppLink href={`/${lang}/${book}/class`}>Классы ({book.replace(/_/g, ' ')})</AppLink>
+    <AppLink href={`/${lang}/${book}/class`}>Классы ({(book || '').replace(/_/g, ' ')})</AppLink>
   </div>
 
   <article class="card class-card" data-view={initialMode}>
@@ -57,15 +59,20 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
           <div class="eng-subtitle">{engTitle}</div>
         )}
         <div class="meta-badges">
-          <span class="badge">Источник: {ruData.source || book}</span>
-          {ruData.hit_die && (
-            <span class="badge badge-hd">Кость здоровья: {ruData.hit_die}</span>
+          {showLocalEditor && (
+            <AppLink href={`/editor?category=class&slug=${encodeURIComponent(current.slug)}`} class="badge">
+              Редактировать
+            </AppLink>
           )}
-          {(ruData.alignment_ru || ruData.alignment) && (
-            <span class="badge">Мировоззрение: {ruData.alignment_ru || ruData.alignment}</span>
+          <span class="badge">Источник: {book}</span>
+          {ruData.translator && (
+            <span class="badge badge-translator">Перевод: {ruData.translator}</span>
           )}
-          {translator && (
-            <span class="badge badge-translator">Перевод: {translator}</span>
+          {ruData.hitDie && (
+            <span class="badge badge-hd">Кость здоровья: {ruData.hitDie}</span>
+          )}
+          {ruData.alignment && (
+            <span class="badge">Мировоззрение: {ruData.alignment}</span>
           )}
         </div>
       </div>
@@ -79,12 +86,11 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
 
     <div class="bilingual-grid">
       <div class="col-ru">
-        {(ruData.description_ru || ruData.description) && (
-          <div class="short-summary">{ruData.description_ru || ruData.description}</div>
+        {ruData.description && (
+          <div class="short-summary">{ruData.description}</div>
         )}
         <div class="class-body">
-          {ruBody && <div set:html={ruBody} />}
-          {Array.isArray(ruData.sections) && <PsrdSections sections={ruData.sections} />}
+          {ruData.body && <div set:html={ruData.body} />}
         </div>
       </div>
 
@@ -94,17 +100,6 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
         )}
         <div class="class-body">
           {engData.body && <div set:html={engData.body} />}
-          {Array.isArray(engData.sections) && (
-            <PsrdSections
-              sections={engData.sections.map((s: any) => ({
-                ...s,
-                name_ru: '',
-                text_ru: '',
-                body_ru: '',
-                description_ru: '',
-              }))}
-            />
-          )}
         </div>
       </div>
     </div>
@@ -163,12 +158,6 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
       border-color: #bcd8bc;
       color: #1c5c1c;
       font-weight: 600;
-    }
-    .badge-translator {
-      background: #f3e8e8;
-      border-color: #d8bcbc;
-      color: var(--accent);
-      font-weight: 500;
     }
     .lang-switcher {
       display: inline-flex;
@@ -243,7 +232,17 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
         padding-top: 1.5rem;
       }
     }
-  </style>
+      .badge-translator {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      background: #f3e8e8;
+      border: 1px solid #d8bcbc;
+      color: var(--accent);
+      font-weight: 500;
+    }
+</style>
 
   <script>
     const card = document.querySelector('.class-card');

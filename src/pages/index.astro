@@ -7,6 +7,7 @@ import {
   parseEntryPath,
 } from '../lib/entryBuckets.ts';
 import { CONTENT_CATEGORIES } from '../lib/contentSchema.ts';
+import { getDbHomeRows } from '../lib/psrdDb.ts';
 
 const SECTION_LABELS: Record<string, string> = {
   ...Object.fromEntries(
@@ -17,7 +18,13 @@ const SECTION_LABELS: Record<string, string> = {
   ),
   prestige: 'Престиж-классы',
   npc: 'Персонажи ведущего',
+  race: 'Народы',
+  ability: 'Способности и дары',
+  resource: 'Постройки и комнаты',
+  kingdom_resource: 'Ресурсы королевства',
+  army: 'Армии',
 };
+
 
 const PILL_CLASSES: Record<string, string> = {
   class: 'pill-class',
@@ -71,34 +78,49 @@ const record = (rawLang: string, book: string, section: string) => {
   s.sections[section] = (s.sections[section] || 0) + 1;
 };
 
-const [allClasses, allCreatures] = await Promise.all([
-  safeGetCollection('class'),
-  safeGetCollection('creature'),
-]);
-
-for (const entry of [...allClasses, ...allCreatures]) {
-  const parsed = parseEntryPath(entry.id);
-  const bucket = detectClassOrCreatureBucket(entry);
-  if (parsed.lang && bucket) {
-    record(parsed.lang, parsed.book, bucket);
-  }
+const dbData = getDbHomeRows();
+for (const item of dbData.items) {
+  record(item.lang, item.book, item.section);
 }
 
-const directKeys = Object.keys(CONTENT_CATEGORIES).filter(
-  (k) => k !== 'class' && k !== 'creature'
-);
+const shouldFallback = (rawLang: string) => {
+  const code = rawLang.toUpperCase();
+  if (code === 'RU') return !dbData.hasRu;
+  if (code === 'ENG') return !dbData.hasEng;
+  return false;
+};
 
-for (const key of directKeys) {
-  const entries = await safeGetCollection(key);
-  for (const entry of entries) {
+if (!dbData.hasRu || !dbData.hasEng) {
+  const [allClasses, allCreatures] = await Promise.all([
+    safeGetCollection('class'),
+    safeGetCollection('creature'),
+  ]);
+
+  for (const entry of [...allClasses, ...allCreatures]) {
     const parsed = parseEntryPath(entry.id);
-    if (parsed.lang) {
-      record(parsed.lang, parsed.book, key);
+    const bucket = detectClassOrCreatureBucket(entry);
+    if (parsed.lang && bucket && shouldFallback(parsed.lang)) {
+      record(parsed.lang, parsed.book, bucket);
+    }
+  }
+
+  const directKeys = Object.keys(CONTENT_CATEGORIES).filter(
+    (k) => k !== 'class' && k !== 'creature'
+  );
+
+  for (const key of directKeys) {
+    const entries = await safeGetCollection(key);
+    for (const entry of entries) {
+      const parsed = parseEntryPath(entry.id);
+      if (parsed.lang && shouldFallback(parsed.lang)) {
+        record(parsed.lang, parsed.book, key);
+      }
     }
   }
 }
 
 const rows = [summaries.RU, summaries.ENG];
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 <Layout title="Главная">
   <div class="card home-hero">
@@ -108,7 +130,9 @@ const rows = [summaries.RU, summaries.ENG];
     </p>
     <div class="home-actions">
       <AppLink href="/status" class="home-btn">Статус перевода</AppLink>
-      <AppLink href="/new" class="home-btn home-btn-ghost">+ Создать JSON</AppLink>
+      {showLocalEditor && (
+        <AppLink href="/new" class="home-btn home-btn-ghost">Новая</AppLink>
+      )}
       <AppLink href="/search" class="home-btn home-btn-ghost">Расширенный поиск</AppLink>
     </div>
   </div>

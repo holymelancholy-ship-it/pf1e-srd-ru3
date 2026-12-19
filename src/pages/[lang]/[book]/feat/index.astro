@@ -1,49 +1,52 @@
 ---
-import { getCollection } from 'astro:content';
-import Layout from '@layouts/Layout.astro'
+import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import { getDbEntriesByCategory } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const feats = await getCollection('feat');
-  const pairs = new Set<string>();
+export function getStaticPaths() {
+  const feats = getDbEntriesByCategory('feat');
+  const pairs = new Map<string, { lang: string; book: string }>();
 
   for (const feat of feats) {
-    const [lang, book] = feat.id.split('/');
-    if (lang && book) pairs.add(`${lang}/${book}`);
+    if (feat.lang && feat.book) {
+      pairs.set(`${feat.lang.toLowerCase()}/${feat.book.toLowerCase()}`, {
+        lang: feat.lang,
+        book: feat.book,
+      });
+    }
   }
 
-  return Array.from(pairs).map((pair) => {
-    const [lang, book] = pair.split('/');
-    return { params: { lang, book } };
-  });
+  return Array.from(pairs.values()).map(({ lang, book }) => ({
+    params: { lang, book },
+  }));
 }
 
 const { lang, book } = Astro.params;
+const langUpper = (lang || 'RU').toUpperCase();
+const bookLower = (book || '').toLowerCase();
 
-const feats = await getCollection('feat', ({ id }) =>
-  id.startsWith(`${lang}/${book}/feat/`)
-);
+const stripSnippet = (raw: string) => {
+  const clean = (raw || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!clean) return '—';
+  return clean.length > 160 ? `${clean.slice(0, 160).trim()}…` : clean;
+};
 
-const sortedFeats = feats.sort((a, b) => {
-  const nameA = (a.data.name_ru || a.data.name || '').toString();
-  const nameB = (b.data.name_ru || b.data.name || '').toString();
-  return nameA.localeCompare(nameB, 'ru');
-});
-
-// Собираем уникальные типы черт для выпадающего фильтра
-const allTypes = new Set<string>();
-for (const f of sortedFeats) {
-  if (Array.isArray(f.data.feat_types)) {
-    f.data.feat_types.forEach((t: string) => t && allTypes.add(t));
-  }
-}
-const uniqueTypes = Array.from(allTypes).sort((a, b) => a.localeCompare(b, 'ru'));
+const sortedFeats = getDbEntriesByCategory('feat')
+  .filter(
+    (item) =>
+      item.lang.toUpperCase() === langUpper &&
+      item.book.toLowerCase() === bookLower
+  )
+  .sort((a, b) => a.title.localeCompare(b.title, langUpper === 'RU' ? 'ru' : 'en'));
 ---
 
 <Layout title={`Черты — ${book} (${lang})`}>
   <div class="card">
     <AppLink href={`/${lang}`}>← К списку книг ({lang})</AppLink>
-    <h1 style="margin: 0.5rem 0;">Черты: {book.replace(/_/g, ' ')} ({lang})</h1>
+    <h1 style="margin: 0.5rem 0;">Черты: {(book || '').replace(/_/g, ' ')} ({lang})</h1>
     <p>Всего черт в книге: <strong>{sortedFeats.length}</strong></p>
 
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem;">
@@ -53,17 +56,6 @@ const uniqueTypes = Array.from(allTypes).sort((a, b) => a.localeCompare(b, 'ru')
         placeholder="Поиск по названию или описанию..."
         style="flex: 1; min-width: 240px; padding: 0.6rem 0.8rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 4px;"
       />
-      {uniqueTypes.length > 0 && (
-        <select
-          id="feat-type-filter"
-          style="padding: 0.6rem 0.8rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 4px; background: #fff;"
-        >
-          <option value="">Все типы черт</option>
-          {uniqueTypes.map((t) => (
-            <option value={t.toLowerCase()}>{t}</option>
-          ))}
-        </select>
-      )}
     </div>
   </div>
 
@@ -78,26 +70,22 @@ const uniqueTypes = Array.from(allTypes).sort((a, b) => a.localeCompare(b, 'ru')
       </thead>
       <tbody id="feats-tbody">
         {sortedFeats.map((feat) => {
-          const slug = feat.id.replace(`${lang}/${book}/feat/`, '');
-          const ruTitle = feat.data.name_ru || feat.data.name;
-          const engTitle = feat.data.engName || feat.data.name;
-          const types = Array.isArray(feat.data.feat_types) ? feat.data.feat_types : [];
-          const shortDesc = feat.data.description_ru || feat.data.description || '—';
+          const shortDesc = stripSnippet(feat.body);
 
           return (
             <tr
-              data-search={`${ruTitle} ${engTitle} ${shortDesc}`.toLowerCase()}
-              data-types={types.map((t: string) => t.toLowerCase()).join('|')}
+              data-search={`${feat.title} ${feat.engName} ${shortDesc}`.toLowerCase()}
+              data-types=""
             >
               <td>
-                <AppLink href={`/${lang}/${book}/feat/${slug}`} style="font-weight: 600; color: var(--accent);">
-                  {ruTitle}
+                <AppLink href={`/${lang}/${book}/feat/${feat.slug}`} style="font-weight: 600; color: var(--accent);">
+                  {feat.title}
                 </AppLink>
-                {ruTitle !== engTitle && (
-                  <div style="font-size: 0.85rem; color: var(--muted);">{engTitle}</div>
+                {feat.engName && feat.title !== feat.engName && (
+                  <div style="font-size: 0.85rem; color: var(--muted);">{feat.engName}</div>
                 )}
               </td>
-              <td>{types.length > 0 ? types.join(', ') : 'Общая'}</td>
+              <td>Общая</td>
               <td>{shortDesc}</td>
             </tr>
           );
@@ -108,23 +96,16 @@ const uniqueTypes = Array.from(allTypes).sort((a, b) => a.localeCompare(b, 'ru')
 
   <script>
     const input = document.getElementById('feat-search') as HTMLInputElement;
-    const typeSelect = document.getElementById('feat-type-filter') as HTMLSelectElement;
     const rows = document.querySelectorAll('#feats-tbody tr');
 
     function filterRows() {
       const q = (input?.value || '').trim().toLowerCase();
-      const selectedType = (typeSelect?.value || '').toLowerCase();
-
       rows.forEach((row) => {
         const text = row.getAttribute('data-search') || '';
-        const types = (row.getAttribute('data-types') || '').split('|');
-        const matchesText = text.includes(q);
-        const matchesType = !selectedType || types.includes(selectedType);
-        (row as HTMLElement).style.display = matchesText && matchesType ? '' : 'none';
+        (row as HTMLElement).style.display = text.includes(q) ? '' : 'none';
       });
     }
 
     input?.addEventListener('input', filterRows);
-    typeSelect?.addEventListener('change', filterRows);
   </script>
 </Layout>

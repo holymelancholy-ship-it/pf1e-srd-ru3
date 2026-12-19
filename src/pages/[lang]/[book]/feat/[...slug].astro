@@ -1,54 +1,62 @@
 ---
-import { getCollection, getEntry } from 'astro:content';
-import Layout from '@layouts/Layout.astro'
-import PsrdSections from '../../../../components/PsrdSections.astro';
+import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
+import { getDbEntriesByCategory, type DbPageEntry } from '../../../../lib/psrdDb.ts';
 
-export async function getStaticPaths() {
-  const feats = await getCollection('feat');
+export function getStaticPaths() {
+  const feats = getDbEntriesByCategory('feat');
+  const seen = new Set<string>();
+  const paths: Array<{
+    params: { lang: string; book: string; slug: string };
+    props: { current: DbPageEntry; ruPeer?: DbPageEntry; engPeer?: DbPageEntry };
+  }> = [];
 
-  return feats.map((feat) => {
-    const parts = feat.id.split('/');
-    const [lang, book, , ...slugParts] = parts;
-    return {
+  for (const item of feats) {
+    const routeKey = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(routeKey)) continue;
+    seen.add(routeKey);
+
+    const ruPeer = feats.find(
+      (f) => f.lang === 'RU' && f.book === item.book && f.slug === item.slug
+    );
+    const engPeer = feats.find(
+      (f) => f.lang === 'ENG' && f.book === item.book && f.slug === item.slug
+    );
+
+    paths.push({
       params: {
-        lang,
-        book,
-        slug: slugParts.join('/'),
+        lang: item.lang,
+        book: item.book,
+        slug: item.slug,
       },
-      props: { feat },
-    };
-  });
+      props: {
+        current: item,
+        ruPeer,
+        engPeer,
+      },
+    });
+  }
+
+  return paths;
 }
 
-const { lang, book, slug } = Astro.params;
-const { feat } = Astro.props;
+const { lang, book } = Astro.params;
+const { current, ruPeer, engPeer } = Astro.props;
 
-const ruPeer = lang === 'RU' ? feat : await getEntry('feat', `RU/${book}/feat/${slug}`);
-const engPeer = lang === 'ENG' ? feat : await getEntry('feat', `ENG/${book}/feat/${slug}`);
-
-const ruData = ruPeer?.data || feat.data;
-const engData = engPeer?.data || feat.data;
-
-const ruTitle = ruData.name_ru || ruData.name;
-const engTitle = engData.name || ruData.engName || ruData.name;
-const translator = ruData.translator || ruData.translator_ru;
-const normalizeTypes = (val: any): string[] => {
-  if (Array.isArray(val)) return val;
-  if (val && typeof val === 'object' && val.feat_type) return [val.feat_type];
-  return [];
-};
-
-const ruTypes = normalizeTypes(ruData.feat_types);
-const engTypes = normalizeTypes(engData.feat_types);
+const ruTitle = ruPeer?.title || current.title;
+const engTitle = engPeer?.engName || engPeer?.title || current.engName || current.title;
+const ruBody = ruPeer?.body || current.body;
+const engBody = engPeer?.body || current.body;
+const translator = ruPeer?.translator || current.translator || '';
 const initialMode = lang === 'ENG' ? 'eng' : 'ru';
+const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 
 <Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
     <AppLink href="/">Главная</AppLink> /
     <AppLink href={`/${lang}`}>{lang}</AppLink> /
-    <AppLink href={`/${lang}/${book}/feat`}>Черты ({book.replace(/_/g, ' ')})</AppLink>
+    <AppLink href={`/${lang}/${book}/feat`}>Черты ({(book || '').replace(/_/g, ' ')})</AppLink>
   </div>
 
   <article class="card feat-card" data-view={initialMode}>
@@ -59,13 +67,12 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
           <div class="eng-subtitle">{engTitle}</div>
         )}
         <div class="meta-badges">
-          <span class="badge">Источник: {ruData.source || book}</span>
-          {ruTypes.map((t: string) => (
-            <span class="badge badge-type">{t}</span>
-          ))}
-          {translator && (
-            <span class="badge badge-translator">Перевод: {translator}</span>
+          {showLocalEditor && (
+            <AppLink href={`/editor?category=feat&slug=${encodeURIComponent(current.slug)}`} class="badge">
+              Редактировать
+            </AppLink>
           )}
+          <span class="badge">Источник: {book}</span>
         </div>
       </div>
 
@@ -78,39 +85,19 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
 
     <div class="bilingual-grid">
       <div class="col-ru">
-        {(ruData.description_ru || ruData.description) && (
-          <div class="short-summary">{ruData.description_ru || ruData.description}</div>
-        )}
         <div class="feat-body">
-          {(ruData.body_ru || ruData.body) && <div set:html={ruData.body_ru || ruData.body} />}
-          {Array.isArray(ruData.sections) && <PsrdSections sections={ruData.sections} />}
+          {ruBody && <div set:html={ruBody} />}
         </div>
       </div>
 
       <div class="col-eng">
-        {engTypes.length > 0 && (
-          <p style="margin-top: 0;"><strong>Type:</strong> {engTypes.join(', ')}</p>
-        )}
-        {engData.description && (
-          <div class="short-summary">{engData.description}</div>
-        )}
         <div class="feat-body">
-          {engData.body && <div set:html={engData.body} />}
-          {Array.isArray(engData.sections) && (
-            <PsrdSections
-              sections={engData.sections.map((s: any) => ({
-                ...s,
-                name_ru: '',
-                text_ru: '',
-                body_ru: '',
-                description_ru: '', // <-- Добавить вот эту строку
-              }))}
-            />
-          )}
+          {engBody && <div set:html={engBody} />}
         </div>
       </div>
     </div>
   </article>
+
   <style>
     .breadcrumbs {
       margin-bottom: 1rem;
@@ -159,18 +146,6 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
       color: var(--text);
       border: 1px solid var(--border);
     }
-    .badge-type {
-      background: #e8eef3;
-      border-color: #bccad8;
-      color: #1c497a;
-      font-weight: 600;
-    }
-    .badge-translator {
-      background: #f3e8e8;
-      border-color: #d8bcbc;
-      color: var(--accent);
-      font-weight: 500;
-    }
     .lang-switcher {
       display: inline-flex;
       border: 1px solid var(--accent);
@@ -188,15 +163,6 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
     .lang-switcher button.active {
       background: var(--accent);
       color: #fff;
-    }
-    .short-summary {
-      background: #f6f2ea;
-      border-left: 3px solid var(--accent);
-      padding: 0.6rem 0.9rem;
-      margin-bottom: 1rem;
-      font-style: italic;
-      color: var(--muted);
-      border-radius: 0 4px 4px 0;
     }
     .feat-body {
       line-height: 1.65;
@@ -227,7 +193,17 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
         padding-top: 1.5rem;
       }
     }
-  </style>
+      .badge-translator {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      background: #f3e8e8;
+      border: 1px solid #d8bcbc;
+      color: var(--accent);
+      font-weight: 500;
+    }
+</style>
 
   <script>
     const card = document.querySelector('.feat-card');
@@ -243,3 +219,4 @@ const initialMode = lang === 'ENG' ? 'eng' : 'ru';
     });
   </script>
 </Layout>
+
