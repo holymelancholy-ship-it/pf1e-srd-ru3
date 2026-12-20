@@ -574,27 +574,67 @@ export function getDbAfflictions(): DbAfflictionEntry[] {
     }
   }
 
-  for (const ru of getDbEntriesByCategory("affliction")) {
-    if (ru.lang !== "RU") continue;
-    const engPeer = out.find(
-      (e) => e.lang === "ENG" && e.book === ru.book && e.slug === ru.slug
-    );
-    out.push({
-      lang: "RU",
-      book: ru.book,
-      slug: ru.slug,
-      title: ru.title,
-      engName: ru.engName || engPeer?.engName || "",
-      subtype: engPeer?.subtype || "",
-      contracted: engPeer?.contracted || "",
-      save: engPeer?.save || "",
-      onset: engPeer?.onset || "",
-      frequency: engPeer?.frequency || "",
-      effect: engPeer?.effect || "",
-      cure: engPeer?.cure || "",
-      body: ru.body,
-      translator: ru.translator || "",
-    });
+  const tPath = path.join(DATA_DIR, "translations.db");
+  if (fs.existsSync(tPath)) {
+    const tdb = new Database(tPath, { readonly: true });
+    try {
+      const hasTables = tdb
+        .prepare(
+          `SELECT COUNT(*) AS cnt FROM sqlite_master
+           WHERE type = 'table' AND name IN ('ru_sections', 'ru_affliction_details')`
+        )
+        .get() as { cnt: number };
+
+      if (hasTables.cnt === 2) {
+        const rows = tdb
+          .prepare(
+            `SELECT
+               s.subtype, s.name, s.source, s.body, s.url, s.source_key, s.translator,
+               d.contracted, d.save, d.onset, d.frequency,
+               d.effect, d.initial_effect, d.secondary_effect, d.cure
+             FROM ru_sections s
+             LEFT JOIN ru_affliction_details d ON d.section_id = s.section_id
+             WHERE LOWER(TRIM(s.type)) = 'affliction'
+               AND s.parent_id IS NULL
+               AND COALESCE(TRIM(s.name), '') <> ''`
+          )
+          .all() as Array<Record<string, any>>;
+
+        for (const r of rows) {
+          const book = normalizeBookSlug(String(r.source || "other"));
+          const slug = toSlug(String(r.url || r.name || r.source_key || "affliction"));
+          const engPeer =
+            out.find((e) => e.lang === "ENG" && e.book === book && e.slug === slug) ??
+            out.find((e) => e.lang === "ENG" && e.slug === slug);
+          const effectParts = [
+            r.effect,
+            r.initial_effect ? `\u041d\u0430\u0447\u0430\u043b\u044c\u043d\u044b\u0439: ${r.initial_effect}` : "",
+            r.secondary_effect ? `\u0412\u0442\u043e\u0440\u0438\u0447\u043d\u044b\u0439: ${r.secondary_effect}` : "",
+          ]
+            .map((v) => String(v || "").trim())
+            .filter(Boolean);
+
+          out.push({
+            lang: "RU",
+            book,
+            slug,
+            title: String(r.name || slug).trim(),
+            engName: engPeer?.engName || "",
+            subtype: String(r.subtype || engPeer?.subtype || "").trim(),
+            contracted: String(r.contracted || "").trim(),
+            save: String(r.save || "").trim(),
+            onset: String(r.onset || "").trim(),
+            frequency: String(r.frequency || "").trim(),
+            effect: effectParts.join("; "),
+            cure: String(r.cure || "").trim(),
+            body: String(r.body || "").trim(),
+            translator: String(r.translator || "").trim(),
+          });
+        }
+      }
+    } finally {
+      tdb.close();
+    }
   }
 
   cachedAfflictions = out;
@@ -1904,25 +1944,63 @@ export function getDbSkills(): DbSkillEntry[] {
     }
   }
 
-  for (const ru of getDbEntriesByCategory("skill")) {
-    if (ru.lang !== "RU") continue;
-    const engPeer = out.find(
-      (e) => e.lang === "ENG" && e.book === ru.book && e.slug === ru.slug
-    );
-    out.push({
-      lang: "RU",
-      book: ru.book,
-      slug: ru.slug,
-      title: ru.title,
-      engName: ru.engName || engPeer?.engName || "",
-      translator: ru.translator || "",
-      attribute: engPeer?.attribute || "",
-      trainedOnly: engPeer?.trainedOnly ?? false,
-      armorCheckPenalty: engPeer?.armorCheckPenalty ?? false,
-      source: engPeer?.source || ru.book,
-      description: "",
-      body: ru.body,
-    });
+  const tPath = path.join(DATA_DIR, "translations.db");
+  if (fs.existsSync(tPath)) {
+    const tdb = new Database(tPath, { readonly: true });
+    try {
+      const hasTables = tdb
+        .prepare(
+          `SELECT COUNT(*) AS cnt FROM sqlite_master
+           WHERE type = 'table' AND name IN ('ru_sections', 'ru_skill_attributes')`
+        )
+        .get() as { cnt: number };
+
+      if (hasTables.cnt === 2) {
+        const childMap = loadRuChildMap(tdb);
+        const rows = tdb
+          .prepare(
+            `SELECT
+               s.section_id, s.name, s.source, s.description, s.body,
+               s.url, s.source_key, s.translator,
+               a.attribute, a.trained_only, a.armor_check_penalty
+             FROM ru_sections s
+             LEFT JOIN ru_skill_attributes a ON a.section_id = s.section_id
+             WHERE LOWER(TRIM(s.type)) = 'skill'
+               AND s.parent_id IS NULL
+               AND COALESCE(TRIM(s.name), '') <> ''`
+          )
+          .all() as Array<Record<string, any>>;
+
+        for (const r of rows) {
+          const book = normalizeBookSlug(String(r.source || "core_rulebook"));
+          const slug = toSlug(String(r.url || r.name || r.source_key || "skill"));
+          const engPeer =
+            out.find((e) => e.lang === "ENG" && e.book === book && e.slug === slug) ??
+            out.find((e) => e.lang === "ENG" && e.slug === slug);
+          const unlockHtml = childMap.get(Number(r.section_id)) || "";
+          const fullBody = [String(r.body || "").trim(), unlockHtml]
+            .filter(Boolean)
+            .join("\n");
+
+          out.push({
+            ...(engPeer || {}),
+            lang: "RU",
+            book,
+            slug,
+            title: String(r.name || slug).trim(),
+            engName: engPeer?.engName || "",
+            translator: String(r.translator || "").trim(),
+            attribute: String(r.attribute || engPeer?.attribute || "").trim(),
+            trainedOnly: Boolean(r.trained_only),
+            armorCheckPenalty: Boolean(r.armor_check_penalty),
+            description: String(r.description || "").trim(),
+            body: fullBody,
+          } as any);
+        }
+      }
+    } finally {
+      tdb.close();
+    }
   }
 
   cachedSkills = out;

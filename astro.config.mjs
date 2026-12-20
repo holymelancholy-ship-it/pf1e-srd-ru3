@@ -3,6 +3,19 @@ import Database from 'better-sqlite3';
 import path from 'node:path';
 
 const DETAIL_TABLES = {
+  affliction: {
+    table: 'ru_affliction_details',
+    cols: [
+      'contracted',
+      'save',
+      'onset',
+      'frequency',
+      'effect',
+      'initial_effect',
+      'secondary_effect',
+      'cure',
+    ],
+  },
   class: {
     table: 'ru_class_details',
     cols: ['alignment', 'hit_die'],

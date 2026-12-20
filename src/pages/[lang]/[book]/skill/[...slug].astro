@@ -79,11 +79,6 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
           <div class="eng-subtitle">{engTitle}</div>
         )}
         <div class="meta-badges">
-          {showLocalEditor && (
-            <AppLink href={`/editor?category=skill&slug=${encodeURIComponent(current.slug)}`} class="badge">
-              Редактировать
-            </AppLink>
-          )}
           <span class="badge">Источник: {ruData.source || book}</span>
           {attrBadge && <span class="badge badge-attr">{attrBadge}</span>}
           {ruData.trainedOnly && (
@@ -248,6 +243,42 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
         padding-left: 0;
         padding-top: 1.5rem;
       }
+    }
+
+    .col-ru :global(.textHeader),
+    .col-eng :global(.textHeader) {
+      font-weight: 700;
+    }
+    .col-ru :global(.commonTable),
+    .col-eng :global(.commonTable) {
+      border-collapse: collapse;
+      margin: 0.75rem 0;
+      font-size: 0.92rem;
+    }
+    .col-ru :global(.commonTable thead td),
+    .col-eng :global(.commonTable thead td) {
+      font-weight: 700;
+      border-bottom: 2px solid var(--border);
+      padding: 0.35rem 0.65rem;
+    }
+    .col-ru :global(.commonTable tbody td),
+    .col-eng :global(.commonTable tbody td) {
+      border-bottom: 1px solid var(--border);
+      padding: 0.3rem 0.65rem;
+    }
+
+    .col-ru :global(p),
+    .col-eng :global(p) {
+      text-indent: 1.5rem;
+      text-align: justify;
+      hyphens: auto;
+      margin: 0 0 0.65rem 0;
+    }
+    .col-ru :global(li p),
+    .col-eng :global(li p),
+    .col-ru :global(.commonTable p),
+    .col-eng :global(.commonTable p) {
+      text-indent: 0;
     }
   </style>
 

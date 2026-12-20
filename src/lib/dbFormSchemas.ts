@@ -91,7 +91,10 @@ export const DB_ENTITY_SCHEMAS: Record<
       { key: 'onset', label: 'Инкубационный период' },
       { key: 'frequency', label: 'Частота' },
       { key: 'effect', label: 'Эффект' },
+      { key: 'initial_effect', label: 'Начальный эффект' },
+      { key: 'secondary_effect', label: 'Вторичный эффект' },
       { key: 'cure', label: 'Лечение' },
+      { key: 'cost', label: 'Стоимость' },
     ],
   },
   trap: {

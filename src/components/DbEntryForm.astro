@@ -342,6 +342,15 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
           mergedDetails.special = takeTag('Примечание|Особое');
           bodyEl.value = rest;
         }
+        if (row.entity_type === 'affliction') {
+          const rawBody = bodyEl.value || '';
+          const costRe = new RegExp('<p><b>Стоимость:<\\/b>\\s*([\\s\\S]*?)<\\/p>', 'i');
+          const cm = rawBody.match(costRe);
+          if (cm) {
+            mergedDetails.cost = cm[1].trim();
+            bodyEl.value = rawBody.replace(cm[0], '').trim();
+          }
+        }
         renderExtraFields(mergedDetails);
         childrenEl.innerHTML = '';
         for (const ch of row.children || []) {
@@ -408,7 +417,14 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
                 ]
                   .filter(Boolean)
                   .join('\n')
-              : bodyEl.value,
+              : typeEl.value === 'affliction'
+                ? [
+                    details.cost ? `<p><b>Стоимость:</b> ${details.cost}</p>` : '',
+                    bodyEl.value.trim(),
+                  ]
+                    .filter(Boolean)
+                    .join('\n')
+                : bodyEl.value,
         details,
         children,
       }),
