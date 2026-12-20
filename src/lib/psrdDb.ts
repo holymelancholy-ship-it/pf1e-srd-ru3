@@ -2432,30 +2432,63 @@ export function getDbTraps(): DbTrapEntry[] {
     }
   }
 
-  for (const ru of getDbEntriesByCategory("trap")) {
-    if (ru.lang !== "RU") continue;
-    const engPeer = out.find(
-      (e) => e.lang === "ENG" && e.book === ru.book && e.slug === ru.slug
-    );
-    out.push({
-      lang: "RU",
-      book: ru.book,
-      slug: ru.slug,
-      title: ru.title,
-      engName: ru.engName || engPeer?.engName || "",
-      translator: ru.translator || "",
-      subtype: engPeer?.subtype || "",
-      source: engPeer?.source || ru.book,
-      cr: engPeer?.cr || "",
-      trapType: engPeer?.trapType || "",
-      perception: engPeer?.perception || "",
-      disableDevice: engPeer?.disableDevice || "",
-      duration: engPeer?.duration || "",
-      effect: engPeer?.effect || "",
-      trigger: engPeer?.trigger || "",
-      reset: engPeer?.reset || "",
-      body: ru.body,
-    });
+  const tPath = path.join(DATA_DIR, "translations.db");
+  if (fs.existsSync(tPath)) {
+    const tdb = new Database(tPath, { readonly: true });
+    try {
+      const hasTables = tdb
+        .prepare(
+          `SELECT COUNT(*) AS cnt FROM sqlite_master
+           WHERE type = 'table' AND name IN ('ru_sections', 'ru_trap_details')`
+        )
+        .get() as { cnt: number };
+
+      if (hasTables.cnt === 2) {
+        const rows = tdb
+          .prepare(
+            `SELECT
+               s.subtype, s.name, s.source, s.description, s.body, s.url, s.source_key, s.translator,
+               d.cr, d.trap_type, d.perception, d.disable_device,
+               d.duration, d.effect, d.trigger, d.reset
+             FROM ru_sections s
+             LEFT JOIN ru_trap_details d ON d.section_id = s.section_id
+             WHERE LOWER(TRIM(s.type)) = 'trap'
+               AND s.parent_id IS NULL
+               AND COALESCE(TRIM(s.name), '') <> ''`
+          )
+          .all() as Array<Record<string, any>>;
+
+        for (const r of rows) {
+          const book = normalizeBookSlug(String(r.source || "core_rulebook"));
+          const slug = toSlug(String(r.url || r.name || r.source_key || "trap"));
+          const engPeer =
+            out.find((e) => e.lang === "ENG" && e.book === book && e.slug === slug) ??
+            out.find((e) => e.lang === "ENG" && (e.slug === slug || e.slug === `${slug}_trap`));
+
+          out.push({
+            lang: "RU",
+            book,
+            slug,
+            title: String(r.name || slug).trim(),
+            engName: engPeer?.engName || "",
+            translator: String(r.translator || "").trim(),
+            subtype: String(r.trap_type || r.subtype || engPeer?.subtype || "").trim(),
+            source: String(r.source || book).trim(),
+            cr: String(r.cr ?? "").trim(),
+            trapType: String(r.trap_type || r.subtype || "").trim(),
+            perception: String(r.perception ?? "").trim(),
+            disableDevice: String(r.disable_device ?? "").trim(),
+            duration: String(r.duration ?? "").trim(),
+            effect: String(r.effect ?? "").trim(),
+            trigger: String(r.trigger ?? "").trim(),
+            reset: String(r.reset ?? "").trim(),
+            body: formatEngHtml(String(r.description ?? ""), String(r.body ?? "")),
+          });
+        }
+      }
+    } finally {
+      tdb.close();
+    }
   }
 
   cachedTraps = out;

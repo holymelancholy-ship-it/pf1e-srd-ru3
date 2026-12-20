@@ -101,11 +101,13 @@ export const DB_ENTITY_SCHEMAS: Record<
     label: 'Ловушка',
     fields: [
       { key: 'cr', label: 'КО' },
-      { key: 'trap_type', label: 'Тип ловушки' },
-      { key: 'perception', label: 'Внимание' },
-      { key: 'disable_device', label: 'Механика' },
-      { key: 'trigger', label: 'Активация' },
+      { key: 'trap_type', label: 'Тип' },
+      { key: 'perception', label: 'Внимание (СЛ)' },
+      { key: 'disable_device', label: 'Механика (СЛ)' },
+      { key: 'trigger', label: 'Условие' },
       { key: 'reset', label: 'Перезарядка' },
+      { key: 'duration', label: 'Длительность' },
+      { key: 'effect', label: 'Действие' },
     ],
   },
   creature: {

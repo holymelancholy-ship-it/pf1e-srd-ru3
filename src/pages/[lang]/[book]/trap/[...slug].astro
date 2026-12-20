@@ -1,297 +1,231 @@
 ---
-import fs from 'node:fs/promises';
-import path from 'node:path';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+import { getDbTraps, type DbTrapEntry } from '../../../../lib/psrdDb.ts';
 
-function toSafeFsPath(absPath: string): string {
-  if (process.platform === 'win32' && !absPath.startsWith('\\\\?\\')) {
-    return `\\\\?\\${absPath}`;
-  }
-  return absPath;
-}
-
-export async function getStaticPaths() {
-  const safeFs = (absPath: string) =>
-    process.platform === 'win32' && !absPath.startsWith('\\\\?\\')
-      ? `\\\\?\\${absPath}`
-      : absPath;
-
-  const contentRoot = path.resolve(process.cwd(), 'src', 'content');
-
+export function getStaticPaths() {
+  const items = getDbTraps();
+  const seen = new Set<string>();
   const paths: {
     params: { lang: string; book: string; slug: string };
-    props: { filePath: string };
+    props: { current: DbTrapEntry; ruPeer?: DbTrapEntry; engPeer?: DbTrapEntry };
   }[] = [];
 
-  for (const lang of ['RU', 'ENG']) {
-    const langRoot = path.join(contentRoot, lang);
-    const bookDirs = await fs
-      .readdir(safeFs(langRoot), { withFileTypes: true })
-      .catch((err) => {
-        console.error('[trap readdir err]', langRoot, err);
-        return [];
-      });
+  for (const item of items) {
+    const key = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
 
-    for (const b of bookDirs) {
-      if (!b.isDirectory()) continue;
-      const trapRoot = path.join(langRoot, b.name, 'trap');
+    const ruPeer =
+      item.lang === 'RU'
+        ? item
+        : items.find(
+            (t) => t.lang === 'RU' && t.book === item.book && t.slug === item.slug
+          );
+    const engPeer =
+      item.lang === 'ENG'
+        ? item
+        : items.find(
+            (t) => t.lang === 'ENG' && t.book === item.book && t.slug === item.slug
+          );
 
-      const walk = async (dir: string) => {
-        const entries = await fs
-          .readdir(safeFs(dir), { withFileTypes: true })
-          .catch(() => []);
-        for (const entry of entries) {
-          const full = path.join(dir, entry.name);
-          if (entry.isDirectory()) {
-            await walk(full);
-          } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.json')) {
-            const slug = path
-              .relative(trapRoot, full)
-              .replace(/\\/g, '/')
-              .replace(/\.json$/i, '');
-            paths.push({
-              params: { lang, book: b.name, slug },
-              props: { filePath: full },
-            });
-          }
-        }
-      };
-
-      await walk(trapRoot);
-    }
+    paths.push({
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item, ruPeer, engPeer },
+    });
   }
 
   return paths;
 }
 
-const { lang = 'RU', book = '', slug = '' } = Astro.params;
-const { filePath } = Astro.props as { filePath: string };
+const { lang = 'RU', book = '' } = Astro.params;
+const { current, ruPeer, engPeer } = Astro.props;
 const isRu = lang.toUpperCase() === 'RU';
 
-const FIELD_LABELS_RU: Record<string, string> = {
-    CR: 'КО',
-  contracted: 'Тип',
-  cure: 'Лечение',
-  effect: 'Действие',
-  frequency: 'Частота',
-  onset: 'Скрытый период',
-  save: 'Испытание',
-  initial_effect: 'Первичное действие',
-  secondary_effect: 'Вторичное действие',
-  Construction: 'Создание',
-  trap_type: 'Тип ловушки',
-  trigger: 'Активация',
-  reset: 'Перезарядка',
-  disable_device: 'Механика',
-  perception: 'Внимание',
-  duration: 'Длительность',
-};
-
-const RU_TRAP_TERMS: Record<string, string> = {
-  trap: 'ловушка',
-  mechanical: 'механическая',
-  magic: 'магическая',
-  magical: 'магическая',
-  'mechanical or magical': 'механическая или магическая',
-  location: 'местоположение',
-  proximity: 'приближение',
-  sound: 'звук',
-  visual: 'зрительное',
-  touch: 'касание',
-  timed: 'по таймеру',
-  spell: 'заклинание',
-  none: 'нет',
-  repair: 'ремонт',
-  manual: 'ручная',
-  automatic: 'автоматическая',
-  ranger_trap: 'ловушка следопыта',
-};
-
-const formatTrapTerm = (val: unknown): string => {
-  const s = String(val ?? '').trim();
-  if (!isRu || !s) return s;
-  return RU_TRAP_TERMS[s.toLowerCase()] || s;
-};
-
-const raw = await fs.readFile(toSafeFsPath(filePath), 'utf-8');
-const doc: Record<string, any> = JSON.parse(raw);
+const ruData = (ruPeer || current) as Record<string, any>;
+const engData = (engPeer || current) as Record<string, any>;
+const ruTitle = String(ruData.title || '');
+const engTitle = String(engData.engName || engData.title || '');
+const trapType = String(ruData.trapType || ruData.subtype || engData.trapType || '');
+const translator = String(ruPeer?.translator || current.translator || '');
+const initialMode = isRu ? 'ru' : 'eng';
 
 const bookMeta = getBookMeta(book);
 const bookTitle = isRu ? bookMeta.ruTitle : bookMeta.engTitle;
-
-const title = String(doc.name || slug.split('/').pop() || 'Ловушка');
-const cr =
-  doc.cr !== undefined && doc.cr !== null && String(doc.cr).trim() !== ''
-    ? String(doc.cr).trim()
-    : '';
-const source = String(doc.source || bookMeta.engTitle || '');
-const categoryType = doc.type ? formatTrapTerm(doc.type) : '';
-const subtype = String(
-  doc.subtype || (slug.includes('/') ? slug.split('/')[0] : '')
-);
-const subtypeLabel = subtype
-  ? (isRu && RU_TRAP_TERMS[subtype.toLowerCase()]) || subtype.replace(/_/g, ' ')
-  : '';
-const translator = String(doc.translator || doc.translator_ru || '').trim();
-
-const statRows = [
-  { label: isRu ? FIELD_LABELS_RU.trap_type : 'Type', value: formatTrapTerm(doc.trap_type) },
-  { label: isRu ? FIELD_LABELS_RU.perception : 'Perception', value: doc.perception },
-  { label: isRu ? FIELD_LABELS_RU.disable_device : 'Disable Device', value: doc.disable_device },
-  { label: isRu ? FIELD_LABELS_RU.trigger : 'Trigger', value: formatTrapTerm(doc.trigger) },
-  { label: isRu ? FIELD_LABELS_RU.duration : 'Duration', value: doc.duration },
-  { label: isRu ? FIELD_LABELS_RU.reset : 'Reset', value: formatTrapTerm(doc.reset) },
-].filter(
-  (row) => row.value !== undefined && row.value !== null && String(row.value).trim() !== ''
-);
-
-const effectText =
-  typeof doc.effect === 'string' && doc.effect.trim() ? doc.effect.trim() : '';
-
-const otherLang = isRu ? 'ENG' : 'RU';
-const otherLangHref = `/${otherLang}/${book}/trap/${slug}`;
-const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
-<Layout title={`${title} — Ловушки (${bookTitle})`}>
+
+<Layout title={`${ruTitle} — Ловушки (${bookTitle})`}>
   <div class="breadcrumbs">
     <AppLink href="/">Главная</AppLink> /
     <AppLink href={`/${lang}`}>{lang}</AppLink> /
     <AppLink href={`/${lang}/${book}`}>{bookTitle}</AppLink> /
     <AppLink href={`/${lang}/${book}/trap`}>Ловушки</AppLink> /
-    <span>{title}</span>
+    <span>{ruTitle}</span>
   </div>
 
-  <article class="card trap-card">
-    <header class="trap-banner">
-      <h1 class="trap-title">{title}</h1>
-      {cr && <div class="trap-cr">{isRu ? 'КО' : 'CR'} {cr}</div>}
+  <article class="card trap-card" data-view={initialMode}>
+    <header class="trap-header">
+      <div class="title-block">
+        <h1>{ruTitle}</h1>
+        {engTitle && engTitle !== ruTitle && (
+          <div class="eng-subtitle">{engTitle}</div>
+        )}
+        <div class="meta-badges">
+          <span class="badge">Источник: {bookTitle}</span>
+          {trapType && <span class="badge badge-type">{trapType}</span>}
+          {translator && (
+            <span class="badge badge-translator">Перевод: {translator}</span>
+          )}
+        </div>
+      </div>
 
+      <div class="lang-switcher" role="group" aria-label="Переключатель языка">
+        <button type="button" data-mode="ru" class={initialMode === 'ru' ? 'active' : ''}>RU</button>
+        <button type="button" data-mode="eng" class={initialMode === 'eng' ? 'active' : ''}>ENG</button>
+        <button type="button" data-mode="both">RU + ENG</button>
+      </div>
     </header>
 
-    <div class="trap-meta">
-          {showLocalEditor && (
-            <AppLink href={`/editor?category=trap&slug=${encodeURIComponent(doc.slug)}`} class="badge">
-              Редактировать
-            </AppLink>
-          )}
-      {source && <span><strong>Источник:</strong> {source}</span>}
-      {categoryType && <span><strong>Раздел:</strong> {categoryType}</span>}
-      {subtypeLabel && <span><strong>Подтип:</strong> {subtypeLabel}</span>}
-      <AppLink href={otherLangHref} class="trap-lang-switch">
-        Версия {otherLang} →
-      </AppLink>
+    <div class="bilingual-grid">
+      <div class="col-ru">
+        <dl class="trap-stats">
+          {ruData.cr && (<><dt>КО</dt><dd>{ruData.cr}</dd></>)}
+          {ruData.trapType && (<><dt>Тип</dt><dd>{ruData.trapType}</dd></>)}
+          {ruData.perception && (<><dt>Внимание</dt><dd>СЛ {ruData.perception}</dd></>)}
+          {ruData.disableDevice && (<><dt>Механика</dt><dd>СЛ {ruData.disableDevice}</dd></>)}
+          {ruData.trigger && (<><dt>Условие</dt><dd set:html={ruData.trigger} /></>)}
+          {ruData.duration && (<><dt>Длительность</dt><dd set:html={ruData.duration} /></>)}
+          {ruData.reset && (<><dt>Перезарядка</dt><dd set:html={ruData.reset} /></>)}
+          {ruData.effect && (<><dt>Действие</dt><dd set:html={ruData.effect} /></>)}
+        </dl>
+        {ruData.description && <p class="trap-desc">{ruData.description}</p>}
+        {ruData.body && <div class="trap-body" set:html={ruData.body} />}
+      </div>
+
+      <div class="col-eng">
+        <dl class="trap-stats">
+          {engData.cr && (<><dt>CR</dt><dd>{engData.cr}</dd></>)}
+          {engData.trapType && (<><dt>Type</dt><dd>{engData.trapType}</dd></>)}
+          {engData.perception && (<><dt>Perception</dt><dd>{engData.perception}</dd></>)}
+          {engData.disableDevice && (<><dt>Disable Device</dt><dd>{engData.disableDevice}</dd></>)}
+          {engData.trigger && (<><dt>Trigger</dt><dd>{engData.trigger}</dd></>)}
+          {engData.duration && (<><dt>Duration</dt><dd>{engData.duration}</dd></>)}
+          {engData.reset && (<><dt>Reset</dt><dd>{engData.reset}</dd></>)}
+          {engData.effect && (<><dt>Effect</dt><dd set:html={engData.effect} /></>)}
+        </dl>
+        {engData.description && <p class="trap-desc">{engData.description}</p>}
+        {engData.body && <div class="trap-body" set:html={engData.body} />}
+      </div>
     </div>
-
-    {statRows.length > 0 && (
-      <dl class="trap-stats">
-        {statRows.map((row) => (
-          <div class="trap-stat-row">
-            <dt>{row.label}</dt>
-            <dd set:html={String(row.value)} />
-          </div>
-        ))}
-      </dl>
-    )}
-
-    {effectText && (
-      <section class="trap-effect-box">
-        <h2>{isRu ? FIELD_LABELS_RU.effect : 'Effect'}</h2>
-        <div set:html={effectText} />
-      </section>
-    )}
-
-    {translator && (
-      <footer class="trap-footer">
-        {isRu ? 'Перевод' : 'Translator'}: <strong>{translator}</strong>
-      </footer>
-    )}
   </article>
-
   <style>
     .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
     .breadcrumbs a { color: var(--accent); text-decoration: none; }
-    .trap-card { padding: 1.35rem 1.5rem; }
-    .trap-banner {
+    .trap-header {
+      padding: 0 0 1rem 0;
+      margin-bottom: 1.25rem;
+      border-bottom: 2px solid var(--accent);
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-start;
       gap: 1rem;
-      border-bottom: 2px solid var(--accent);
-      padding-bottom: 0.6rem;
     }
-    .trap-title {
-      margin: 0;
-      font-size: 1.55rem;
-      line-height: 1.25;
-      color: var(--accent);
+    .title-block h1 { margin: 0; font-size: 1.75rem; color: var(--accent); }
+    .eng-subtitle {
+      font-size: 1.05rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 0.15rem;
     }
-    .trap-cr {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: #fff;
-      background: var(--accent);
-      padding: 0.25rem 0.7rem;
+    .meta-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.6rem;
       border-radius: 4px;
-      white-space: nowrap;
-    }
-    .trap-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.5rem 1.15rem;
-      margin: 0.65rem 0 1rem;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-    .trap-meta :global(.trap-lang-switch) {
-      margin-left: auto;
-      color: var(--accent);
-      font-weight: 600;
-      text-decoration: none;
-    }
-    .trap-meta :global(.trap-lang-switch:hover) { text-decoration: underline; }
-    .trap-stats {
-      margin: 0 0 1rem;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 0.45rem 1rem;
-      padding: 0.8rem 1rem;
-      background: #faf6ef;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-    }
-    .trap-stat-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem;
-      font-size: 0.92rem;
-    }
-    .trap-stat-row dt {
-      font-weight: 700;
+      background: #efeae1;
       color: var(--text);
+      border: 1px solid var(--border);
     }
-    .trap-stat-row dt::after { content: ':'; }
-    .trap-stat-row dd { margin: 0; }
-    .trap-effect-box {
-      margin: 0.9rem 0 0;
-      padding: 0.8rem 1rem;
-      border-left: 4px solid var(--accent);
-      background: #fcf9f4;
-      border-radius: 0 6px 6px 0;
+    .badge-type {
+      background: #efe8f3;
+      border-color: #d2c0de;
+      color: #4f266e;
+      font-weight: 600;
     }
-    .trap-effect-box h2 {
-      margin: 0 0 0.35rem;
-      font-size: 1rem;
+    .badge-translator {
+      background: #f3e8e8;
+      border-color: #d8bcbc;
       color: var(--accent);
+      font-weight: 500;
     }
-    .trap-footer {
-      margin-top: 1.1rem;
-      padding-top: 0.6rem;
-      border-top: 1px solid var(--border);
-      font-size: 0.84rem;
-      color: var(--muted);
+    .lang-switcher {
+      display: inline-flex;
+      border: 1px solid var(--accent);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .lang-switcher button {
+      background: transparent;
+      color: var(--accent);
+      border: none;
+      padding: 0.45rem 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switcher button.active { background: var(--accent); color: #fff; }
+    .trap-stats {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 0.35rem 1rem;
+      margin: 0 0 1rem 0;
+      font-size: 0.95rem;
+    }
+    .trap-stats dt { font-weight: 700; color: var(--text); }
+    .trap-stats dd { margin: 0; }
+    .trap-desc,
+    .trap-body :global(p) {
+      text-indent: 1.5rem;
+      text-align: justify;
+      hyphens: auto;
+      line-height: 1.65;
+      margin: 0 0 0.65rem 0;
+    }
+    .trap-card[data-view="ru"] .col-eng,
+    .trap-card[data-view="eng"] .col-ru { display: none; }
+    .trap-card[data-view="both"] .bilingual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+    .trap-card[data-view="both"] .col-eng {
+      border-left: 1px dashed var(--border);
+      padding-left: 1.5rem;
+    }
+    @media (max-width: 768px) {
+      .trap-card[data-view="both"] .bilingual-grid { grid-template-columns: 1fr; }
+      .trap-card[data-view="both"] .col-eng {
+        border-left: none;
+        border-top: 1px dashed var(--border);
+        padding-left: 0;
+        padding-top: 1.5rem;
+      }
     }
   </style>
+
+  <script>
+    const card = document.querySelector('.trap-card');
+    const buttons = document.querySelectorAll('.lang-switcher button');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-mode') || 'ru';
+        card?.setAttribute('data-view', mode);
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
 </Layout>
