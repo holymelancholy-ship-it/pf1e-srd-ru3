@@ -2,7 +2,7 @@
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import { getBookMeta } from '../../../../lib/booksCatalog.ts';
-import { getDbClassArchetypes } from '../../../../lib/psrdDb.ts';
+import { getDbClassArchetypes, getDbClasses } from '../../../../lib/psrdDb.ts';
 
 export function getStaticPaths() {
   const all = getDbClassArchetypes();
@@ -41,6 +41,26 @@ const rows = getDbClassArchetypes()
 const classes = Array.from(
   new Set(rows.map((r) => r.parentClass).filter(Boolean))
 ).sort((a, b) => a.localeCompare(b, isRu ? 'ru' : 'en'));
+const ruClassNameBySlug = new Map<string, string>();
+for (const bucket of ['class', 'prestige', 'npc'] as const) {
+  for (const cls of getDbClasses(bucket)) {
+    if (cls.lang === 'RU' && cls.slug && cls.title) {
+      ruClassNameBySlug.set(cls.slug.toLowerCase(), cls.title);
+    }
+  }
+}
+
+const formatClassLabel = (raw: string) => {
+  const sl = (raw || '').trim().toLowerCase();
+  if (!sl) return '?';
+  if (isRu && ruClassNameBySlug.has(sl)) {
+    return ruClassNameBySlug.get(sl)!;
+  }
+  return sl
+    .replace(/_/g, ' ')
+    .replace(/\b\w/g, (ch) => ch.toUpperCase());
+};
+
 ---
 
 <Layout title={`Архетипы классов — ${bookTitle} (${lang})`}>
@@ -65,7 +85,7 @@ const classes = Array.from(
           <select id="arch-class">
             <option value="">{isRu ? 'Все классы' : 'All classes'}</option>
             {classes.map((cls) => (
-              <option value={cls}>{cls.replace(/_/g, ' ')}</option>
+              <option value={cls}>{formatClassLabel(cls)}</option>
             ))}
           </select>
         )}
@@ -98,7 +118,7 @@ const classes = Array.from(
                 <div class="arch-eng">{r.engName}</div>
               )}
             </td>
-            <td class="cap">{r.parentClass.replace(/_/g, ' ') || '—'}</td>
+            <td class="cap">{formatClassLabel(r.parentClass)}</td>
           </tr>
         ))}
       </tbody>
@@ -131,7 +151,7 @@ const classes = Array.from(
     .arch-link { color: var(--accent); font-weight: 600; text-decoration: none; }
     .arch-link:hover { text-decoration: underline; }
     .arch-eng { font-size: 0.78rem; color: var(--muted); }
-    .cap { text-transform: capitalize; }
+    .cap {  }
   </style>
 
   <script is:inline>

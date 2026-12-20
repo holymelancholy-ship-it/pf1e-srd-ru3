@@ -2,6 +2,67 @@ import { defineConfig } from 'astro/config';
 import Database from 'better-sqlite3';
 import path from 'node:path';
 
+const DETAIL_TABLES = {
+  class: {
+    table: 'ru_class_details',
+    cols: ['alignment', 'hit_die'],
+  },
+  prestige: {
+    table: 'ru_class_details',
+    cols: ['alignment', 'hit_die'],
+  },
+  npc: {
+    table: 'ru_class_details',
+    cols: ['alignment', 'hit_die'],
+  },
+  animal_companion: {
+    table: 'ru_animal_companion_details',
+    cols: [
+      'level',
+      'size',
+      'speed',
+      'ac',
+      'attack',
+      'ability_scores',
+      'special_attacks',
+      'special_qualities',
+      'special_abilities',
+      'cmd',
+      'bonus_feat',
+    ],
+  },
+  spell: {
+    table: 'ru_spell_details',
+    cols: [
+      'school',
+      'subschool_text',
+      'descriptor_text',
+      'level_text',
+      'component_text',
+      'casting_time',
+      'range',
+      'duration',
+      'saving_throw',
+      'spell_resistance',
+    ],
+  },
+};
+
+function tableExists(db, name) {
+  return Boolean(
+    db
+      .prepare("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?")
+      .get(name)
+  );
+}
+
+function detectCategory(row) {
+  const t = String(row.type || '').trim().toLowerCase();
+  const s = String(row.subtype || '').trim().toLowerCase();
+  if (t === 'class' && (s === 'prestige' || s === 'npc')) return s;
+  return t;
+}
+
 function localDbEditorPlugin() {
   const dbPath = path.resolve(process.cwd(), 'data', 'translations.db');
   const toSlug = (raw, fb = 'entry') =>
@@ -35,69 +96,241 @@ function localDbEditorPlugin() {
             const db = new Database(dbPath, { readonly: true });
             try {
               let row = key
-                ? db.prepare('SELECT * FROM translations WHERE source_key = ?').get(key)
+                ? db
+                    .prepare('SELECT * FROM ru_sections WHERE source_key = ?')
+                    .get(key)
                 : null;
               if (!row && cat && slug) {
                 const candidates = db
-                  .prepare('SELECT * FROM translations WHERE LOWER(entity_type) = ?')
-                  .all(cat);
+                  .prepare(
+                    "SELECT * FROM ru_sections WHERE parent_id IS NULL AND COALESCE(TRIM(name), '') <> ''"
+                  )
+                  .all();
                 row =
                   candidates.find(
                     (r) =>
-                      toSlug(r.alias) === slug ||
-                      toSlug(r.name_en) === slug ||
-                      toSlug(r.source_key) === slug
+                      detectCategory(r) === cat &&
+                      (toSlug(r.url) === slug ||
+                        toSlug(r.name) === slug ||
+                        toSlug(r.source_key) === slug)
                   ) || null;
               }
-              return send(res, 200, { row });
+              if (!row) return send(res, 200, { row: null });
+
+              const entityType = detectCategory(row);
+              const details = {};
+              const spec = DETAIL_TABLES[entityType];
+              if (spec && tableExists(db, spec.table)) {
+                const dRow = db
+                  .prepare(`SELECT * FROM ${spec.table} WHERE section_id = ?`)
+                  .get(row.section_id);
+                if (dRow) {
+                  for (const col of spec.cols) {
+                    details[col] = dRow[col] ?? '';
+                  }
+                }
+              }
+
+              const children = db
+                .prepare(
+                  `SELECT section_id, subtype, name, body
+                   FROM ru_sections
+                   WHERE parent_id = ?
+                   ORDER BY lft ASC, section_id ASC`
+                )
+                .all(row.section_id)
+                .map((ch) => {
+                  const chDetails = {};
+                  if (spec && tableExists(db, spec.table)) {
+                    const cd = db
+                      .prepare(`SELECT * FROM ${spec.table} WHERE section_id = ?`)
+                      .get(ch.section_id);
+                    if (cd) {
+                      for (const col of spec.cols) {
+                        chDetails[col] = cd[col] ?? '';
+                      }
+                    }
+                  }
+                  return {
+                    subtype: ch.subtype || 'feature',
+                    name: ch.name || '',
+                    body: ch.body || '',
+                    details: chDetails,
+                  };
+                });
+
+              return send(res, 200, {
+                row: {
+                  source_key: row.source_key,
+                  entity_type: entityType,
+                  subtype: row.subtype || '',
+                  source_book: row.source || 'other',
+                  alias: row.url || slug,
+                  name_ru: row.name || '',
+                  description: row.description || '',
+                  body: row.body || '',
+                  translator: row.translator || '',
+                  details,
+                  children,
+                },
+              });
             } finally {
               db.close();
             }
           }
-
           if (req.method === 'POST' || req.method === 'PUT') {
             const chunks = [];
             for await (const ch of req) chunks.push(ch);
-            const payload = JSON.parse(Buffer.concat(chunks).toString('utf-8') || '{}');
+            const payload = JSON.parse(
+              Buffer.concat(chunks).toString('utf-8') || '{}'
+            );
 
             const category = toSlug(payload.entity_type || 'feat', 'feat');
+            const dbType =
+              category === 'prestige' || category === 'npc' ? 'class' : category;
+            const dbSubtype =
+              category === 'prestige' || category === 'npc'
+                ? category
+                : String(
+                    payload.subtype || (dbType === 'class' ? 'base' : '')
+                  ).trim();
             const book = toSlug(payload.source_book || 'other', 'other');
-            const alias = toSlug(payload.alias || payload.name_en || payload.name_ru || 'entry');
+            const alias = toSlug(payload.alias || payload.name_ru || 'entry');
             const sourceKey =
-              String(payload.source_key || '').trim() || `custom://${category}/${alias}`;
-            const now = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
+              String(payload.source_key || '').trim() ||
+              `custom://${category}/${alias}`;
+            const kids = Array.isArray(payload.children)
+              ? payload.children.filter(
+                  (k) =>
+                    String(k?.name || '').trim() ||
+                    String(k?.body || '').trim() ||
+                    (k?.details &&
+                      Object.values(k.details).some((v) => String(v || '').trim()))
+                )
+              : [];
+            const rgt = 2 + kids.length * 2;
+            const translator = String(payload.translator || '').trim();
 
             const db = new Database(dbPath);
             try {
-              db.prepare(
-                `INSERT INTO translations
-                   (source_key, source_book, entity_type, alias, name_en, name_ru, body_ru, translator, status, updated_at)
-                 VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'verified', ?)
-                 ON CONFLICT(source_key) DO UPDATE SET
-                   source_book = excluded.source_book,
-                   entity_type = excluded.entity_type,
-                   alias = excluded.alias,
-                   name_en = excluded.name_en,
-                   name_ru = excluded.name_ru,
-                   body_ru = excluded.body_ru,
-                   translator = excluded.translator,
-                   status = 'verified',
-                   updated_at = excluded.updated_at`
-              ).run(
-                sourceKey,
-                book,
-                category,
-                alias,
-                String(payload.name_en || '').trim(),
-                String(payload.name_ru || '').trim(),
-                String(payload.body_ru || '').trim(),
-                String(payload.translator || '').trim(),
-                now
-              );
+              const saveTx = db.transaction(() => {
+                db.prepare(
+                  `INSERT INTO ru_sections
+                     (type, subtype, lft, rgt, parent_id, name, source, description, body, url, source_key, translator, status)
+                   VALUES (?, ?, 1, ?, NULL, ?, ?, ?, ?, ?, ?, ?, 'verified')
+                   ON CONFLICT(source_key) DO UPDATE SET
+                     type = excluded.type,
+                     subtype = excluded.subtype,
+                     lft = 1,
+                     rgt = excluded.rgt,
+                     parent_id = NULL,
+                     name = excluded.name,
+                     source = excluded.source,
+                     description = excluded.description,
+                     body = excluded.body,
+                     url = excluded.url,
+                     translator = excluded.translator,
+                     status = 'verified'`
+                ).run(
+                  dbType,
+                  dbSubtype,
+                  rgt,
+                  String(payload.name_ru || '').trim(),
+                  book,
+                  String(payload.description || '').trim(),
+                  String(payload.body || '').trim(),
+                  alias,
+                  sourceKey,
+                  translator
+                );
+
+                const parentId = db
+                  .prepare(
+                    'SELECT section_id FROM ru_sections WHERE source_key = ?'
+                  )
+                  .get(sourceKey).section_id;
+
+                const spec = DETAIL_TABLES[category];
+                const detailsObj =
+                  payload.details && typeof payload.details === 'object'
+                    ? payload.details
+                    : {};
+                if (spec && tableExists(db, spec.table)) {
+                  const placeholders = spec.cols.map(() => '?').join(', ');
+                  const updates = spec.cols
+                    .map((c) => `${c} = excluded.${c}`)
+                    .join(', ');
+                  const vals = spec.cols.map((c) =>
+                    String(detailsObj[c] ?? '').trim()
+                  );
+                  db.prepare(
+                    `INSERT INTO ${spec.table} (section_id, ${spec.cols.join(', ')})
+                     VALUES (?, ${placeholders})
+                     ON CONFLICT(section_id) DO UPDATE SET ${updates}`
+                  ).run(parentId, ...vals);
+                }
+
+                db.prepare('DELETE FROM ru_sections WHERE parent_id = ?').run(
+                  parentId
+                );
+                kids.forEach((ch, idx) => {
+                  const n = idx + 1;
+                  const chLft = n * 2;
+                  const chRgt = chLft + 1;
+                  const chSub = String(ch.subtype || 'feature').trim();
+                  const chKey = `${sourceKey}#sec_${n}`;
+                  db.prepare(
+                    `INSERT INTO ru_sections
+                       (type, subtype, lft, rgt, parent_id, name, source, description, body, url, source_key, translator, status)
+                     VALUES ('section', ?, ?, ?, ?, ?, ?, '', ?, ?, ?, ?, 'verified')`
+                  ).run(
+                    chSub,
+                    chLft,
+                    chRgt,
+                    parentId,
+                    String(ch.name || '').trim(),
+                    book,
+                    String(ch.body || '').trim(),
+                    `${alias}_s${n}`,
+                    chKey,
+                    translator
+                  );
+
+                  const chId = db
+                    .prepare(
+                      'SELECT section_id FROM ru_sections WHERE source_key = ?'
+                    )
+                    .get(chKey).section_id;
+
+                  if (
+                    spec &&
+                    tableExists(db, spec.table) &&
+                    ch.details &&
+                    typeof ch.details === 'object'
+                  ) {
+                    const ph = spec.cols.map(() => '?').join(', ');
+                    const upd = spec.cols
+                      .map((c) => `${c} = excluded.${c}`)
+                      .join(', ');
+                    const chVals = spec.cols.map((c) =>
+                      String(ch.details[c] ?? '').trim()
+                    );
+                    db.prepare(
+                      `INSERT INTO ${spec.table} (section_id, ${spec.cols.join(', ')})
+                       VALUES (?, ${ph})
+                       ON CONFLICT(section_id) DO UPDATE SET ${upd}`
+                    ).run(chId, ...chVals);
+                  }
+                });
+              });
+              saveTx();
             } finally {
               db.close();
             }
 
+            setTimeout(() => {
+              server.restart().catch(() => {});
+            }, 50);
             return send(res, 200, {
               ok: true,
               source_key: sourceKey,

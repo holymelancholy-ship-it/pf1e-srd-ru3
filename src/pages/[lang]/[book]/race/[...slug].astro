@@ -61,11 +61,6 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
           <div style="color: var(--muted); font-style: italic;">{engTitle}</div>
         )}
         <div class="meta-badges">
-          {showLocalEditor && (
-            <AppLink href={`/editor?category=race&slug=${encodeURIComponent(current.slug)}`} class="badge">
-              Редактировать
-            </AppLink>
-          )}
           <span class="badge">Источник: {book}</span>
           {translator && (
             <span class="badge badge-translator">Перевод: {translator}</span>
@@ -113,6 +108,20 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
     .rc-card :global(h3) {
       margin: 1.1rem 0 0.35rem; font-size: 1.08rem; color: var(--accent);
       border-bottom: 1px solid var(--border); padding-bottom: 0.2rem;
+    }
+
+    .race-body :global(p),
+    .col-ru :global(p),
+    .col-eng :global(p) {
+      text-indent: 1.5rem;
+      text-align: justify;
+      hyphens: auto;
+      margin: 0 0 0.65rem 0;
+    }
+    .race-body :global(li p),
+    .col-ru :global(li p),
+    .col-eng :global(li p) {
+      text-indent: 0;
     }
   </style>
 

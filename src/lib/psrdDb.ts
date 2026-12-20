@@ -255,6 +255,38 @@ function resolveRuSection(
   return lookup.get(`${book}::${slug}`) ?? lookup.get(`slug::${slug}`) ?? base;
 }
 
+function loadRuChildMap(db: Database.Database): Map<number, string> {
+  const map = new Map<number, string>();
+  const children = db
+    .prepare(
+      `SELECT parent_id, name, body
+       FROM ru_sections
+       WHERE parent_id IS NOT NULL
+         AND COALESCE(subtype, '') <> 'advancement'
+       ORDER BY parent_id ASC, lft ASC, section_id ASC`
+    )
+    .all() as Array<{
+    parent_id: number;
+    name: string | null;
+    body: string | null;
+  }>;
+
+  const grouped = new Map<number, string[]>();
+  for (const ch of children) {
+    const parts = grouped.get(ch.parent_id) ?? [];
+    const title = (ch.name || "").trim();
+    const body = (ch.body || "").trim();
+    if (title) parts.push(`\x3ch3\x3e${title}\x3c/h3\x3e`);
+    if (body) parts.push(body);
+    grouped.set(ch.parent_id, parts);
+  }
+
+  for (const [parentId, parts] of grouped.entries()) {
+    map.set(parentId, parts.join("\n"));
+  }
+  return map;
+}
+
 export function getDbHomeRows(): {
   hasRu: boolean;
   hasEng: boolean;
@@ -268,28 +300,36 @@ export function getDbHomeRows(): {
   if (fs.existsSync(translationsPath)) {
     const db = new Database(translationsPath, { readonly: true });
     try {
-      const rows = db
+      const hasRuSections = db
         .prepare(
-          `SELECT source_key, source_book, entity_type, alias, name_en
-           FROM translations
-           WHERE COALESCE(TRIM(name_ru), '') <> ''
-              OR COALESCE(TRIM(body_ru), '') <> ''`
+          `SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'ru_sections'`
         )
-        .all() as Array;
+        .get();
 
-      hasRu = true;
-      for (const row of rows) {
-        const section = resolveRuSection(
-          row.entity_type,
-          row.source_book,
-          row.alias || row.name_en || row.source_key
-        );
-        if (section) {
-          items.push({
-            lang: "RU",
-            book: normalizeBookSlug(row.source_book),
-            section,
-          });
+      if (hasRuSections) {
+        const secRows = db
+          .prepare(
+            `SELECT type, subtype, source
+             FROM ru_sections
+             WHERE parent_id IS NULL
+               AND COALESCE(TRIM(name), '') <> ''`
+          )
+          .all() as Array<{
+          type: string | null;
+          subtype: string | null;
+          source: string | null;
+        }>;
+
+        hasRu = secRows.length > 0;
+        for (const row of secRows) {
+          const section = normalizeSection(row.type, row.subtype);
+          if (section) {
+            items.push({
+              lang: "RU",
+              book: normalizeBookSlug(row.source),
+              section,
+            });
+          }
         }
       }
     } finally {
@@ -307,6 +347,7 @@ export function getDbHomeRows(): {
 
   return { hasRu, hasEng, items };
 }
+
 export function getDbSearchIndex(): SearchIndexDoc[] {
   const docs: SearchIndexDoc[] = [];
 
@@ -314,35 +355,42 @@ export function getDbSearchIndex(): SearchIndexDoc[] {
   if (fs.existsSync(translationsPath)) {
     const db = new Database(translationsPath, { readonly: true });
     try {
-      const rows = db
+      const hasRuSections = db
         .prepare(
-          `SELECT source_key, source_book, entity_type, alias, name_en, name_ru, body_ru
-           FROM translations
-           WHERE COALESCE(TRIM(name_ru), '') <> ''
-              OR COALESCE(TRIM(body_ru), '') <> ''`
+          `SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'ru_sections'`
         )
-        .all() as Array;
+        .get();
 
-      for (const row of rows) {
-        const c = resolveRuSection(
-          row.entity_type,
-          row.source_book,
-          row.alias || row.name_en || row.source_key
-        );
-        if (!c) continue;
-        const b = normalizeBookSlug(row.source_book);
-        const slug = toSlug(row.alias || row.name_en || row.source_key);
-        const t = (row.name_ru || row.name_en || slug).trim();
-        const e = (row.name_en || "").trim();
-        docs.push({
-          l: "RU",
-          c,
-          b,
-          t,
-          e: e && e !== t ? e : "",
-          s: stripTags(row.body_ru),
-          u: `/RU/${b}/${c}/${slug}`,
-        });
+      if (hasRuSections) {
+        const childMap = loadRuChildMap(db);
+        const secRows = db
+          .prepare(
+            `SELECT section_id, type, subtype, name, source, description, body, url, source_key
+             FROM ru_sections
+             WHERE parent_id IS NULL
+               AND COALESCE(TRIM(name), '') <> ''`
+          )
+          .all() as Array<Record<string, any>>;
+
+        for (const row of secRows) {
+          const c = normalizeSection(row.type, row.subtype);
+          if (!c) continue;
+          const b = normalizeBookSlug(row.source);
+          const slug = toSlug(row.url || row.name || row.source_key || "entry");
+          const t = String(row.name || slug).trim();
+          const fullBody = [row.description, row.body, childMap.get(Number(row.section_id))]
+            .filter(Boolean)
+            .join(" ");
+          docs.push({
+            l: "RU",
+            c,
+            b,
+            t,
+            e: "",
+            s: stripTags(fullBody),
+            u: `/RU/${b}/${c}/${slug}`,
+          });
+        }
       }
     } finally {
       db.close();
@@ -373,36 +421,43 @@ export function getDbEntriesByCategory(category: string): DbPageEntry[] {
   if (fs.existsSync(translationsPath)) {
     const db = new Database(translationsPath, { readonly: true });
     try {
-      const rows = db
+      const hasRuSections = db
         .prepare(
-          `SELECT source_key, source_book, entity_type, alias, name_en, name_ru, body_ru, translator
-           FROM translations`
+          `SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'ru_sections'`
         )
-        .all() as Array;
+        .get();
 
-      for (const row of rows) {
-        const cat = resolveRuSection(
-          row.entity_type,
-          row.source_book,
-          row.alias || row.name_en || row.source_key
-        );
-        if (cat !== target) continue;
-        const book = normalizeBookSlug(row.source_book);
-        const slug = toSlug(row.alias || row.name_en || row.source_key);
-        const nameRu = (row.name_ru || "").trim();
-        const nameEn = (row.name_en || "").trim();
-        const bodyRu = (row.body_ru || "").trim();
+      if (hasRuSections) {
+        const childMap = loadRuChildMap(db);
+        const rows = db
+          .prepare(
+            `SELECT section_id, type, subtype, name, source, description, body, url, source_key, translator
+             FROM ru_sections
+             WHERE parent_id IS NULL
+               AND COALESCE(TRIM(name), '') <> ''`
+          )
+          .all() as Array<Record<string, any>>;
 
-        if (nameRu || bodyRu) {
+        for (const row of rows) {
+          const cat = normalizeSection(row.type, row.subtype);
+          if (cat !== target) continue;
+          const book = normalizeBookSlug(row.source);
+          const slug = toSlug(row.url || row.name || row.source_key || "entry");
+          const title = String(row.name || slug).trim();
+          const childHtml = childMap.get(Number(row.section_id)) || "";
+          const body = [formatEngHtml(String(row.description ?? ""), String(row.body ?? "")), childHtml]
+            .filter(Boolean)
+            .join("\n");
+
           result.push({
             lang: "RU",
             book,
             category: target,
             slug,
-            title: nameRu || nameEn || slug,
-            engName: nameEn,
-            body: bodyRu,
-            translator: (row.translator || "").trim(),
+            title,
+            engName: "",
+            body,
+            translator: String(row.translator || "").trim(),
           });
         }
       }
@@ -427,7 +482,6 @@ export function getDbEntriesByCategory(category: string): DbPageEntry[] {
 
   return result;
 }
-
 
 export interface DbAfflictionEntry {
   lang: "RU" | "ENG";
@@ -563,35 +617,36 @@ export interface DbAnimalCompanionEntry {
   lang: "RU" | "ENG";
   book: string;
   slug: string;
+  sourceKey: string;
   title: string;
   engName: string;
+  translator: string;
   start: AnimalCompanionStats;
   advancement: AnimalCompanionStats | null;
   body: string;
-  translator: string;
-
 }
-
 let cachedAnimalCompanions: DbAnimalCompanionEntry[] | null = null;
 
-function mapAcRow(r: Record<string, string | null>): AnimalCompanionStats {
+function mapAcRow(r: Record<string, any>): AnimalCompanionStats {
   const qualities = [r.special_qualities, r.special_abilities]
-    .map((v) => (v || "").trim())
+    .map((v) => String(v ?? "").trim())
     .filter(Boolean)
     .join("; ");
+
   return {
-    level: (r.level || "").trim(),
-    size: (r.size || "").trim(),
-    speed: (r.speed || "").trim(),
-    ac: (r.ac || "").trim(),
-    attack: (r.attack || "").trim(),
-    ability_scores: (r.ability_scores || "").trim(),
-    special_attacks: (r.special_attacks || "").trim(),
+    level: String(r.level ?? "").trim(),
+    size: String(r.size ?? "").trim(),
+    speed: String(r.speed ?? "").trim(),
+    ac: String(r.ac ?? "").trim(),
+    attack: String(r.attack ?? "").trim(),
+    ability_scores: String(r.ability_scores ?? "").trim(),
+    special_attacks: String(r.special_attacks ?? "").trim(),
     special_qualities: qualities,
-    cmd: (r.cmd || "").trim(),
-    bonus_feat: (r.bonus_feat || "").trim(),
+    cmd: String(r.cmd ?? "").trim(),
+    bonus_feat: String(r.bonus_feat ?? "").trim(),
   };
 }
+
 
 export function getDbAnimalCompanions(): DbAnimalCompanionEntry[] {
   if (cachedAnimalCompanions) return cachedAnimalCompanions;
@@ -619,7 +674,7 @@ export function getDbAnimalCompanions(): DbAnimalCompanionEntry[] {
         const rows = db
           .prepare(
             `SELECT
-               s.section_id, s.parent_id, s.subtype, s.name, s.source, s.description, s.body,
+               s.section_id, s.parent_id, s.subtype, s.name, s.source, s.url, s.description, s.body,
                d.level, d.size, d.speed, d.ac, d.attack, d.ability_scores,
                d.special_attacks, d.special_qualities, d.special_abilities, d.cmd, d.bonus_feat
              FROM sections s
@@ -631,7 +686,10 @@ export function getDbAnimalCompanions(): DbAnimalCompanionEntry[] {
 
         const advByParent = new Map<number, AnimalCompanionStats>();
         for (const r of rows) {
-          if (String(r.subtype || "").toLowerCase() === "advancement" && r.parent_id != null) {
+          if (
+            String(r.subtype || "").toLowerCase() === "advancement" &&
+            r.parent_id != null
+          ) {
             advByParent.set(Number(r.parent_id), mapAcRow(r));
           }
         }
@@ -648,12 +706,13 @@ export function getDbAnimalCompanions(): DbAnimalCompanionEntry[] {
             lang: "ENG",
             book,
             slug: toSlug(name),
+            sourceKey: String(r.url || "").trim(),
             title: name,
             engName: name,
+            translator: "",
             start: mapAcRow(r),
             advancement: advByParent.get(Number(r.section_id)) ?? null,
             body: formatEngHtml(String(r.description ?? ""), String(r.body ?? "")),
-            translator: "",
           });
         }
       } finally {
@@ -662,27 +721,78 @@ export function getDbAnimalCompanions(): DbAnimalCompanionEntry[] {
     }
   }
 
-  for (const ru of getDbEntriesByCategory("animal_companion")) {
-    if (ru.lang !== "RU") continue;
-    const engPeer = out.find(
-      (e) => e.lang === "ENG" && e.book === ru.book && e.slug === ru.slug
-    );
-    out.push({
-      lang: "RU",
-      book: ru.book,
-      slug: ru.slug,
-      title: ru.title,
-      engName: ru.engName || engPeer?.engName || "",
-      start: engPeer?.start ?? mapAcRow({}),
-      advancement: engPeer?.advancement ?? null,
-      body: ru.body,
-      translator: ru.translator || "",
-    });
+  const translationsPath = path.join(DATA_DIR, "translations.db");
+  if (fs.existsSync(translationsPath)) {
+    const db = new Database(translationsPath, { readonly: true });
+    try {
+      const hasRuAc = db
+        .prepare(
+          `SELECT COUNT(*) AS cnt FROM sqlite_master
+           WHERE type = 'table' AND name IN ('ru_sections', 'ru_animal_companion_details')`
+        )
+        .get() as { cnt: number };
+
+      if (hasRuAc.cnt === 2) {
+        const rows = db
+          .prepare(
+            `SELECT
+               s.section_id, s.parent_id, s.subtype, s.name, s.source,
+               s.description, s.body, s.url, s.source_key, s.translator,
+               d.level, d.size, d.speed, d.ac, d.attack, d.ability_scores,
+               d.special_attacks, d.special_qualities, d.special_abilities, d.cmd, d.bonus_feat
+             FROM ru_sections s
+             LEFT JOIN ru_animal_companion_details d ON d.section_id = s.section_id
+             WHERE LOWER(TRIM(s.type)) = 'animal_companion'
+               AND COALESCE(TRIM(s.name), '') <> ''`
+          )
+          .all() as Array<Record<string, any>>;
+
+        const ruAdvByParent = new Map<number, AnimalCompanionStats>();
+        for (const r of rows) {
+          if (
+            String(r.subtype || "").toLowerCase() === "advancement" &&
+            r.parent_id != null
+          ) {
+            ruAdvByParent.set(Number(r.parent_id), mapAcRow(r));
+          }
+        }
+
+        for (const r of rows) {
+          if (String(r.subtype || "").toLowerCase() === "advancement") continue;
+          const book = normalizeBookSlug(String(r.source || "other"));
+          const slug = toSlug(String(r.url || r.name || r.source_key));
+          const baseKey = String(r.source_key || "").split("#")[0].trim();
+          const engPeer =
+            out.find(
+              (e) =>
+                e.lang === "ENG" &&
+                (e.slug === slug || (Boolean(baseKey) && e.sourceKey === baseKey))
+            ) ?? null;
+
+          out.push({
+            lang: "RU",
+            book,
+            slug,
+            sourceKey: baseKey,
+            title: String(r.name || "").trim(),
+            engName: engPeer?.engName || "",
+            translator: String(r.translator || "").trim(),
+            start: mapAcRow(r),
+            advancement: ruAdvByParent.get(Number(r.section_id)) ?? null,
+            body: formatEngHtml(String(r.description ?? ""), String(r.body ?? "")),
+          });
+        }
+      }
+    } finally {
+      db.close();
+    }
   }
 
   cachedAnimalCompanions = out;
   return out;
 }
+
+
 export interface DbClassEntry {
   lang: "RU" | "ENG";
   bucket: "class" | "prestige" | "npc";
@@ -1063,6 +1173,29 @@ export function getDbClassArchetypes(): DbClassArchetypeEntry[] {
     }
   }
 
+  const ruSubtypeBySlug = new Map<string, string>();
+  const tPath = path.join(DATA_DIR, "translations.db");
+  if (fs.existsSync(tPath)) {
+    const tdb = new Database(tPath, { readonly: true });
+    try {
+      const rows = tdb
+        .prepare(
+          `SELECT url, name, subtype
+           FROM ru_sections
+           WHERE type = 'class_archetype'
+             AND parent_id IS NULL
+             AND COALESCE(TRIM(subtype), '') <> ''`
+        )
+        .all() as Array<{ url: string | null; name: string | null; subtype: string }>;
+      for (const r of rows) {
+        const sl = toSlug(r.url || r.name || "");
+        if (sl) ruSubtypeBySlug.set(sl, r.subtype.trim());
+      }
+    } finally {
+      tdb.close();
+    }
+  }
+
   for (const ru of getDbEntriesByCategory("class_archetype")) {
     if (ru.lang !== "RU") continue;
     const engPeer = out.find(
@@ -1074,7 +1207,7 @@ export function getDbClassArchetypes(): DbClassArchetypeEntry[] {
       slug: ru.slug,
       title: ru.title,
       engName: ru.engName || engPeer?.engName || "",
-      parentClass: engPeer?.parentClass || "",
+      parentClass: ruSubtypeBySlug.get(ru.slug) || engPeer?.parentClass || "",
       source: engPeer?.source || ru.book,
       body: ru.body,
       translator: ru.translator || "",
@@ -2079,23 +2212,51 @@ export function getDbTraits(): DbTraitEntry[] {
     }
   }
 
-  for (const ru of getDbEntriesByCategory("trait")) {
-    if (ru.lang !== "RU") continue;
-    const engPeer = out.find(
-      (e) => e.lang === "ENG" && e.book === ru.book && e.slug === ru.slug
-    );
-    out.push({
-      lang: "RU",
-      book: ru.book,
-      slug: ru.slug,
-      title: ru.title,
-      engName: ru.engName || engPeer?.engName || "",
-      translator: ru.translator || "",
-      subtype: engPeer?.subtype || "",
-      source: engPeer?.source || ru.book,
-      description: "",
-      body: ru.body,
-    });
+  const tPath = path.join(DATA_DIR, "translations.db");
+  if (fs.existsSync(tPath)) {
+    const tdb = new Database(tPath, { readonly: true });
+    try {
+      const hasRuSec = tdb
+        .prepare(
+          "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'ru_sections'"
+        )
+        .get();
+      if (hasRuSec) {
+        const ruRows = tdb
+          .prepare(
+            `SELECT subtype, name, source, description, body, url, source_key, translator
+             FROM ru_sections
+             WHERE LOWER(TRIM(type)) = 'trait'
+               AND parent_id IS NULL
+               AND COALESCE(TRIM(name), '') <> ''`
+          )
+          .all() as Array<Record<string, any>>;
+
+        for (const r of ruRows) {
+          const rawSrc = String(r.source || "other").trim();
+          const book = toSlug(rawSrc, "other");
+          const slug = toSlug(String(r.url || r.name || r.source_key || "trait"));
+          const engPeer =
+            out.find((e) => e.lang === "ENG" && e.book === book && e.slug === slug) ??
+            out.find((e) => e.lang === "ENG" && e.slug === slug);
+
+          out.push({
+            lang: "RU",
+            book,
+            slug,
+            title: String(r.name || slug).trim(),
+            engName: engPeer?.engName || "",
+            translator: String(r.translator || "").trim(),
+            subtype: String(r.subtype || engPeer?.subtype || "").trim(),
+            source: rawSrc,
+            description: String(r.description || "").trim(),
+            body: String(r.body || "").trim(),
+          });
+        }
+      }
+    } finally {
+      tdb.close();
+    }
   }
 
   cachedTraits = out;

@@ -56,10 +56,40 @@ const uniqueItems = getDbTraits()
   })
   .sort((a, b) => a.title.localeCompare(b.title, langUpper === 'RU' ? 'ru' : 'en'));
 
+const EXTRA_TYPE_LABELS: Record<string, string> = {
+  "combat": "\u0411\u043e\u0435\u0432\u043e\u0439",
+  "basic": "\u0411\u0430\u0437\u043e\u0432\u044b\u0439",
+  "faith": "\u0428\u0442\u0440\u0438\u0445 \u0432\u0435\u0440\u044b",
+  "magic": "\u041c\u0430\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0439",
+  "social": "\u0421\u043e\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0439",
+  "concordance": "\u0413\u0430\u0440\u043c\u043e\u043d\u0438\u044f",
+  "faction": "\u0428\u0442\u0440\u0438\u0445 \u0444\u0440\u0430\u043a\u0446\u0438\u0438",
+  "darkarchive": "\u0422\u0435\u043c\u043d\u044b\u0439 \u0430\u0440\u0445\u0438\u0432",
+  "theexchange": "\u0422\u043e\u0440\u0433\u043e\u0432\u044b\u0439 \u0441\u043e\u044e\u0437",
+  "grandlodge": "\u0412\u0435\u043b\u0438\u043a\u0430\u044f \u043b\u043e\u0436\u0430",
+  "libertyedge": "\u041a\u043b\u0438\u043d\u043e\u043a \u0441\u0432\u043e\u0431\u043e\u0434\u044b",
+  "silvercrusade": "\u0421\u0435\u0440\u0435\u0431\u0440\u044f\u043d\u044b\u0439 \u043f\u043e\u0445\u043e\u0434",
+  "sovereigncourt": "\u0421\u0443\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u0439 \u0434\u0432\u043e\u0440",
+  "scarabsages": "\u041c\u0443\u0434\u0440\u0435\u0446\u044b \u0441\u043a\u0430\u0440\u0430\u0431\u0435\u044f",
+  "shatteredstar": "\u0420\u0430\u0441\u043a\u043e\u043b\u043e\u0442\u0430\u044f \u0437\u0432\u0435\u0437\u0434\u0430",
+  "campaign": "\u0428\u0442\u0440\u0438\u0445 \u043a\u0430\u043c\u043f\u0430\u043d\u0438\u0438",
+  "curseofthecrimsonthrone": "\u041f\u0440\u043e\u043a\u043b\u044f\u0442\u0438\u0435 \u0411\u0430\u0433\u0440\u043e\u0432\u043e\u0433\u043e \u0442\u0440\u043e\u043d\u0430",
+  "race": "\u041d\u0430\u0440\u043e\u0434\u043d\u044b\u0439",
+  "regional": "\u0420\u0435\u0433\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u044b\u0439"
+};
+
 const getTraitTypeLabel = (rawSubtype: string) => {
   const raw = (rawSubtype || '').trim();
-  if (!raw) return '—';
-  return TRAIT_TYPE_LABELS[raw.toLowerCase()] || raw;
+  if (!raw) return '\u2014';
+  return raw
+    .split(':')
+    .map((part) => part.trim())
+    .filter(Boolean)
+    .map((part) => {
+      const k = part.toLowerCase();
+      return EXTRA_TYPE_LABELS[k] || TRAIT_TYPE_LABELS[k] || part;
+    })
+    .join('. ');
 };
 
 const uniqueTypes = Array.from(
@@ -100,13 +130,14 @@ const uniqueTypes = Array.from(
         <tr>
           <th>Название</th>
           <th>Тип</th>
-          <th>Краткое описание</th>
+          <th>Требования</th>
         </tr>
       </thead>
       <tbody id="trait-tbody">
         {uniqueItems.map((item) => {
           const typeLabel = getTraitTypeLabel(item.subtype);
-          const desc = item.description || '—';
+          const reqMatch = (item.body || '').match(/<p><b>Требования:<\/b>\s*([\s\S]*?)<\/p>/i);
+          const desc = reqMatch ? reqMatch[1].trim() : '\u2014';
 
           return (
             <tr

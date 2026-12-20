@@ -67,12 +67,10 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
           <div class="eng-subtitle">{engTitle}</div>
         )}
         <div class="meta-badges">
-          {showLocalEditor && (
-            <AppLink href={`/editor?category=feat&slug=${encodeURIComponent(current.slug)}`} class="badge">
-              Редактировать
-            </AppLink>
-          )}
           <span class="badge">Источник: {book}</span>
+          {translator && (
+            <span class="badge badge-translator">Перевод: {translator}</span>
+          )}
         </div>
       </div>
 

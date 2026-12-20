@@ -24,12 +24,27 @@ export function getStaticPaths() {
     if (seen.has(key)) continue;
     seen.add(key);
 
-    const ruPeer = items.find(
-      (i) => i.lang === 'RU' && i.book === item.book && i.slug === item.slug
-    );
-    const engPeer = items.find(
-      (i) => i.lang === 'ENG' && i.book === item.book && i.slug === item.slug
-    );
+    const ruPeer =
+      item.lang === 'RU'
+        ? item
+        : items.find((i) => i.lang === 'RU' && i.slug === item.slug) ??
+          items.find(
+            (i) =>
+              i.lang === 'RU' &&
+              Boolean(item.sourceKey) &&
+              i.sourceKey === item.sourceKey
+          );
+
+    const engPeer =
+      item.lang === 'ENG'
+        ? item
+        : items.find((i) => i.lang === 'ENG' && i.slug === item.slug) ??
+          items.find(
+            (i) =>
+              i.lang === 'ENG' &&
+              Boolean(item.sourceKey) &&
+              i.sourceKey === item.sourceKey
+          );
 
     paths.push({
       params: { lang: item.lang, book: item.book, slug: item.slug },
@@ -39,6 +54,7 @@ export function getStaticPaths() {
 
   return paths;
 }
+
 
 const { lang, book } = Astro.params;
 const { current, ruPeer, engPeer } = Astro.props;

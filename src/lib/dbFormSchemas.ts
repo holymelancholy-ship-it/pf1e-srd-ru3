@@ -30,8 +30,11 @@ export const DB_ENTITY_SCHEMAS: Record<
   feat: {
     label: 'Черта',
     fields: [
-      { key: 'feat_type', label: 'Тип черты', placeholder: 'Боевая, Общая...' },
+      { key: 'feat_type', label: 'Тип черты' },
       { key: 'prerequisites', label: 'Требования' },
+      { key: 'benefit', label: 'Преимущество' },
+      { key: 'normal', label: 'Обычно' },
+      { key: 'special', label: 'Примечание' },
     ],
   },
   spell: {
@@ -75,7 +78,10 @@ export const DB_ENTITY_SCHEMAS: Record<
   },
   trait: {
     label: 'Штрих',
-    fields: [{ key: 'trait_type', label: 'Тип штриха', placeholder: 'Боевой, Магический...' }],
+    fields: [
+      { key: 'trait_type', label: 'Тип штриха', placeholder: 'basic:combat, regional, race:kobold...' },
+      { key: 'prerequisites', label: 'Требования' },
+    ],
   },
   affliction: {
     label: 'Недуг',
@@ -110,4 +116,21 @@ export const DB_ENTITY_SCHEMAS: Record<
     label: 'Персонаж ведущего',
     fields: [{ key: 'cr', label: 'КО / КЗ' }],
   },
+    animal_companion: {
+    label: 'Верный зверь',
+    fields: [
+      { key: 'size', label: 'Размер', placeholder: 'Небольшой, Средний, Крупный' },
+      { key: 'speed', label: 'Скорость', placeholder: '20 футов' },
+      { key: 'ac', label: 'Класс брони', placeholder: '+1 естественная броня' },
+      { key: 'attack', label: 'Атака', placeholder: 'укус (1d6)' },
+      { key: 'ability_scores', label: 'Характеристики', placeholder: 'Сил 15, Лвк 13...' },
+      { key: 'special_attacks', label: 'Особые атаки' },
+      { key: 'special_qualities', label: 'Особые качества' },
+      { key: 'special_abilities', label: 'Особые способности (навыки, языки)' },
+      { key: 'cmd', label: 'ЗБМ' },
+      { key: 'bonus_feat', label: 'Дополнительная черта' },
+      { key: 'level', label: 'Уровень', placeholder: '' },
+    ],
+  },
+
 };

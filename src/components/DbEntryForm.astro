@@ -25,27 +25,27 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
       </label>
 
       <label class="dbf-field">
+        <span>Подтип (subtype)</span>
+        <input id="dbf-subtype" placeholder="base, core_race, arcanist..." />
+      </label>
+
+      <label class="dbf-field">
         <span>Книга (слаг)</span>
         <input id="dbf-book" placeholder="core_rulebook" required />
       </label>
 
       <label class="dbf-field">
-        <span>Русское название</span>
+        <span>Название (name)</span>
         <input id="dbf-name-ru" required />
       </label>
 
       <label class="dbf-field">
-        <span>Английское название</span>
-        <input id="dbf-name-en" />
-      </label>
-
-      <label class="dbf-field">
-        <span>Алиас / slug</span>
+        <span>Алиас / slug (url)</span>
         <input id="dbf-alias" placeholder="auto из названия" />
       </label>
 
       <label class="dbf-field">
-        <span>Переводчик</span>
+        <span>Переводчик (translator)</span>
         <input id="dbf-translator" placeholder="Имя или ник" />
       </label>
     </div>
@@ -53,9 +53,24 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
     <div id="dbf-extra" class="dbf-grid"></div>
 
     <label class="dbf-field">
-      <span>Основной текст (HTML)</span>
-      <textarea id="dbf-body" rows="10"></textarea>
+      <span>Краткое описание (description)</span>
+      <textarea id="dbf-desc" rows="2"></textarea>
     </label>
+
+    <label class="dbf-field">
+      <span>Вводный / основной текст (body)</span>
+      <textarea id="dbf-body" rows="6"></textarea>
+    </label>
+
+    <section class="dbf-children-block">
+      <div class="dbf-children-head">
+        <h2>Дочерние подразделы (ru_sections)</h2>
+        <button type="button" id="dbf-add-child" class="dbf-btn-sec">
+          + Добавить подраздел
+        </button>
+      </div>
+      <div id="dbf-children" class="dbf-children-list"></div>
+    </section>
 
     <div id="dbf-status" class="dbf-status" aria-live="polite"></div>
 
@@ -74,10 +89,10 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
   .dbf-form { display: grid; gap: 0.9rem; }
   .dbf-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 0.75rem;
   }
-  .dbf-field { display: grid; gap: 0.25rem; font-size: 0.9rem; font-weight: 600; }
+  .dbf-wrap :global(.dbf-field) { display: grid; gap: 0.25rem; font-size: 0.9rem; font-weight: 600; }
   .dbf-field input,
   .dbf-field select,
   .dbf-field textarea {
@@ -88,6 +103,45 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
     font-weight: 400;
     background: #fff;
     color: var(--text);
+  }
+  .dbf-children-block {
+    border-top: 1px solid var(--border);
+    padding-top: 0.75rem;
+    display: grid;
+    gap: 0.65rem;
+  }
+  .dbf-children-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .dbf-children-head h2 { margin: 0; font-size: 1.05rem; color: var(--accent); }
+  .dbf-children-list { display: grid; gap: 0.65rem; }
+  .dbf-wrap :global(.dbf-child-card) {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.7rem;
+    background: #faf6ef;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .dbf-wrap :global(.dbf-child-top) {
+    display: grid;
+    grid-template-columns: 1fr 160px auto;
+    gap: 0.5rem;
+    align-items: center;
+  }
+  .dbf-btn-sec {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    padding: 0.35rem 0.75rem;
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
   }
   .dbf-status { font-size: 0.9rem; font-weight: 600; color: var(--accent); min-height: 1.2rem; }
   .dbf-actions { display: flex; align-items: center; gap: 1rem; }
@@ -103,7 +157,6 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
   }
   .dbf-link { color: var(--accent); font-weight: 600; text-decoration: none; }
 </style>
-
 <script is:inline>
   const schemas = JSON.parse(document.getElementById('dbf-schemas').textContent || '{}');
   const sitePrefix = window.location.pathname.startsWith('/pf1e-srd-ru3')
@@ -114,13 +167,16 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
   const form = document.getElementById('dbf-form');
   const keyEl = document.getElementById('dbf-source-key');
   const typeEl = document.getElementById('dbf-type');
+  const subtypeEl = document.getElementById('dbf-subtype');
   const bookEl = document.getElementById('dbf-book');
   const nameRuEl = document.getElementById('dbf-name-ru');
-  const nameEnEl = document.getElementById('dbf-name-en');
   const aliasEl = document.getElementById('dbf-alias');
   const translatorEl = document.getElementById('dbf-translator');
   const extraEl = document.getElementById('dbf-extra');
+  const descEl = document.getElementById('dbf-desc');
   const bodyEl = document.getElementById('dbf-body');
+  const childrenEl = document.getElementById('dbf-children');
+  const addChildBtn = document.getElementById('dbf-add-child');
   const statusEl = document.getElementById('dbf-status');
   const openLink = document.getElementById('dbf-open-card');
 
@@ -133,7 +189,7 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
       const span = document.createElement('span');
       span.textContent = f.label;
       const inp = document.createElement('input');
-      inp.setAttribute('data-extra-key', f.key);
+      inp.setAttribute('data-detail-key', f.key);
       inp.value = values[f.key] || '';
       if (f.placeholder) inp.placeholder = f.placeholder;
       lbl.append(span, inp);
@@ -141,35 +197,65 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
     }
   }
 
-  function extractMetaFromBody(html) {
-    const values = {};
-    const m = html.match(/<dl class="stats-grid" data-db-meta="1">([\s\S]*?)<\/dl>/i);
-    if (!m) return { values, rest: html };
-    const pairRe = /<dt data-k="([^"]+)">[^<]*<\/dt>\s*<dd>([\s\S]*?)<\/dd>/gi;
-    let pm;
-    while ((pm = pairRe.exec(m[1])) !== null) {
-      values[pm[1]] = pm[2].trim();
-    }
-    return { values, rest: html.replace(m[0], '').trim() };
-  }
+  function addChildCard(
+    ch = { name: '', subtype: 'feature', body: '', details: {} }
+  ) {
+    const card = document.createElement('div');
+    card.className = 'dbf-child-card';
 
-  function buildBodyWithMeta() {
+    const top = document.createElement('div');
+    top.className = 'dbf-child-top';
+
+    const nameInp = document.createElement('input');
+    nameInp.placeholder = 'Заголовок подраздела';
+    nameInp.value = ch.name || '';
+    nameInp.setAttribute('data-child-name', '1');
+
+    const subInp = document.createElement('input');
+    subInp.placeholder = 'subtype';
+    subInp.value = ch.subtype || 'feature';
+    subInp.setAttribute('data-child-subtype', '1');
+
+    const delBtn = document.createElement('button');
+    delBtn.type = 'button';
+    delBtn.className = 'dbf-btn-sec';
+    delBtn.textContent = 'Удалить';
+    delBtn.addEventListener('click', () => card.remove());
+
+    top.append(nameInp, subInp, delBtn);
+    card.appendChild(top);
+
     const def = schemas[typeEl.value] || { fields: [] };
-    const rows = [];
-    extraEl.querySelectorAll('input[data-extra-key]').forEach((inp) => {
-      const k = inp.getAttribute('data-extra-key');
-      const v = inp.value.trim();
-      if (!v) return;
-      const meta = def.fields.find((f) => f.key === k);
-      rows.push(`<dt data-k="${k}">${meta ? meta.label : k}</dt><dd>${v}</dd>`);
-    });
-    const metaBlock = rows.length
-      ? `<dl class="stats-grid" data-db-meta="1">${rows.join('')}</dl>\n`
-      : '';
-    return `${metaBlock}${bodyEl.value.trim()}`.trim();
+    if (ch.subtype === 'advancement' && def.fields.length > 0) {
+      const chGrid = document.createElement('div');
+      chGrid.className = 'dbf-grid';
+      const vals = ch.details || {};
+      for (const f of def.fields) {
+        const lbl = document.createElement('label');
+        lbl.className = 'dbf-field';
+        const span = document.createElement('span');
+        span.textContent = f.label;
+        const inp = document.createElement('input');
+        inp.setAttribute('data-child-detail-key', f.key);
+        inp.value = vals[f.key] || '';
+        lbl.append(span, inp);
+        chGrid.appendChild(lbl);
+      }
+      card.appendChild(chGrid);
+    }
+
+    const bodyInp = document.createElement('textarea');
+    bodyInp.rows = ch.subtype === 'advancement' ? 2 : 4;
+    bodyInp.placeholder = 'Текст подраздела (HTML)';
+    bodyInp.value = ch.body || '';
+    bodyInp.setAttribute('data-child-body', '1');
+
+    card.appendChild(bodyInp);
+    childrenEl.appendChild(card);
   }
 
   typeEl.addEventListener('change', () => renderExtraFields());
+  addChildBtn.addEventListener('click', () => addChildCard());
   renderExtraFields();
 
   const params = new URLSearchParams(window.location.search);
@@ -208,32 +294,123 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
         }
         keyEl.value = row.source_key || '';
         if (schemas[row.entity_type]) typeEl.value = row.entity_type;
+        subtypeEl.value = row.subtype || '';
         bookEl.value = row.source_book || '';
         nameRuEl.value = row.name_ru || '';
-        nameEnEl.value = row.name_en || '';
         aliasEl.value = row.alias || '';
         translatorEl.value = row.translator || '';
-        const parsed = extractMetaFromBody(row.body_ru || '');
-        renderExtraFields(parsed.values);
-        bodyEl.value = parsed.rest;
+        descEl.value = row.description || '';
+        bodyEl.value = row.body || '';
+        const mergedDetails = { ...(row.details || {}) };
+        if (row.entity_type === 'class_archetype' && !mergedDetails.parent_class) {
+          mergedDetails.parent_class = row.subtype || '';
+        }
+        if (row.entity_type === 'trait') {
+          if (!mergedDetails.trait_type) {
+            mergedDetails.trait_type = row.subtype || '';
+          }
+          const rawBody = bodyEl.value || '';
+          const reqRe = new RegExp('<p><b>Требования:<\\/b>\\s*([\\s\\S]*?)<\\/p>', 'i');
+          const benRe = new RegExp('<p><b>Преимущества:<\\/b>\\s*([\\s\\S]*?)<\\/p>', 'i');
+          const rm = rawBody.match(reqRe);
+          if (rm) {
+            mergedDetails.prerequisites = rm[1].trim();
+          }
+          const bm = rawBody.match(benRe);
+          if (bm) {
+            bodyEl.value = bm[1].trim();
+          } else if (rm) {
+            bodyEl.value = rawBody.replace(rm[0], '').trim();
+          }
+        }
+        if (row.entity_type === 'feat') {
+          let rest = bodyEl.value || '';
+          const takeTag = (labelPattern) => {
+            const rx = new RegExp(
+              '<p><b>(?:' + labelPattern + '):<\\/b>\\s*([\\s\\S]*?)<\\/p>',
+              'i'
+            );
+            const m = rest.match(rx);
+            if (!m) return '';
+            rest = rest.replace(m[0], '').trim();
+            return m[1].trim();
+          };
+          mergedDetails.feat_type = takeTag('Тип') || row.subtype || '';
+          mergedDetails.prerequisites = takeTag('Требования');
+          mergedDetails.benefit = takeTag('Преимущество');
+          mergedDetails.normal = takeTag('Обычно|Обычное');
+          mergedDetails.special = takeTag('Примечание|Особое');
+          bodyEl.value = rest;
+        }
+        renderExtraFields(mergedDetails);
+        childrenEl.innerHTML = '';
+        for (const ch of row.children || []) {
+          addChildCard(ch);
+        }
       });
   }
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     statusEl.textContent = 'Сохранение...';
+
+    const details = {};
+    extraEl.querySelectorAll('input[data-detail-key]').forEach((inp) => {
+      details[inp.getAttribute('data-detail-key')] = inp.value.trim();
+    });
+
+    const children = [];
+    childrenEl.querySelectorAll('.dbf-child-card').forEach((card) => {
+      const chDetails = {};
+      card.querySelectorAll('input[data-child-detail-key]').forEach((inp) => {
+        chDetails[inp.getAttribute('data-child-detail-key')] = inp.value.trim();
+      });
+      children.push({
+        name: card.querySelector('[data-child-name]').value.trim(),
+        subtype: card.querySelector('[data-child-subtype]').value.trim() || 'feature',
+        body: card.querySelector('[data-child-body]').value.trim(),
+        details: chDetails,
+      });
+    });
+
     const resp = await fetch(apiUrl, {
       method: keyEl.value ? 'PUT' : 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         source_key: keyEl.value,
         entity_type: typeEl.value,
+        subtype: details.parent_class || details.trait_type || subtypeEl.value,
         source_book: bookEl.value,
         name_ru: nameRuEl.value,
-        name_en: nameEnEl.value,
         alias: aliasEl.value,
         translator: translatorEl.value,
-        body_ru: buildBodyWithMeta(),
+        description: descEl.value,
+        body:
+          typeEl.value === 'trait'
+            ? [
+                details.prerequisites
+                  ? `<p><b>Требования:</b> ${details.prerequisites}</p>`
+                  : '',
+                bodyEl.value.trim()
+                  ? `<p><b>Преимущества:</b> ${bodyEl.value.trim()}</p>`
+                  : '',
+              ]
+                .filter(Boolean)
+                .join('\n')
+            : typeEl.value === 'feat'
+              ? [
+                  details.feat_type ? `<p><b>Тип:</b> ${details.feat_type}</p>` : '',
+                  bodyEl.value.trim(),
+                  details.prerequisites ? `<p><b>Требования:</b> ${details.prerequisites}</p>` : '',
+                  details.benefit ? `<p><b>Преимущество:</b> ${details.benefit}</p>` : '',
+                  details.normal ? `<p><b>Обычно:</b> ${details.normal}</p>` : '',
+                  details.special ? `<p><b>Примечание:</b> ${details.special}</p>` : '',
+                ]
+                  .filter(Boolean)
+                  .join('\n')
+              : bodyEl.value,
+        details,
+        children,
       }),
     });
     const res = await resp.json();
@@ -242,7 +419,7 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
       return;
     }
     keyEl.value = res.source_key;
-    statusEl.textContent = 'Сохранено в data/translations.db';
+    statusEl.textContent = 'Сохранено в ru_sections';
     openLink.href = `${sitePrefix}${res.url}`;
     openLink.hidden = false;
   });

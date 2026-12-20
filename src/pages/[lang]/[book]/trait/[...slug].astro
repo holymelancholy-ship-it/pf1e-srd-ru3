@@ -1,30 +1,37 @@
 ---
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
-import { getBookMeta } from '../../../../lib/booksCatalog.ts';
-import { getDbTraps, type DbTrapEntry } from '../../../../lib/psrdDb.ts';
+import { getDbTraits, type DbTraitEntry } from '../../../../lib/psrdDb.ts';
 
 export function getStaticPaths() {
-  const all = getDbTraps();
+  const items = getDbTraits();
   const seen = new Set<string>();
   const paths: {
     params: { lang: string; book: string; slug: string };
-    props: { doc: DbTrapEntry; hasOtherLang: boolean };
+    props: { current: DbTraitEntry; ruPeer?: DbTraitEntry; engPeer?: DbTraitEntry };
   }[] = [];
 
-  for (const doc of all) {
-    const key = `${doc.lang}/${doc.book}/${doc.slug}`;
+  for (const item of items) {
+    const key = `${item.lang}/${item.book}/${item.slug}`;
     if (seen.has(key)) continue;
     seen.add(key);
 
-    const otherLang = doc.lang === 'RU' ? 'ENG' : 'RU';
-    const hasOtherLang = all.some(
-      (t) => t.lang === otherLang && t.book === doc.book && t.slug === doc.slug
-    );
+    const ruPeer =
+      item.lang === 'RU'
+        ? item
+        : items.find(
+            (t) => t.lang === 'RU' && t.book === item.book && t.slug === item.slug
+          );
+    const engPeer =
+      item.lang === 'ENG'
+        ? item
+        : items.find(
+            (t) => t.lang === 'ENG' && t.book === item.book && t.slug === item.slug
+          );
 
     paths.push({
-      params: { lang: doc.lang, book: doc.book, slug: doc.slug },
-      props: { doc, hasOtherLang },
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item, ruPeer, engPeer },
     });
   }
 
@@ -32,217 +39,220 @@ export function getStaticPaths() {
 }
 
 const { lang = 'RU', book = '' } = Astro.params;
-const { doc, hasOtherLang } = Astro.props;
-const isRu = lang.toUpperCase() === 'RU';
+const { current, ruPeer, engPeer } = Astro.props;
 
-const FIELD_LABELS_RU: Record<string, string> = {
-  effect: 'Действие',
-  trap_type: 'Тип ловушки',
-  trigger: 'Активация',
-  reset: 'Перезарядка',
-  disable_device: 'Механика',
-  perception: 'Внимание',
-  duration: 'Длительность',
+const ruData = ruPeer || current;
+const engData = engPeer || current;
+
+const TRAIT_TYPE_LABELS: Record<string, string> = {
+  basic: 'Базовый',
+  combat: 'Боевой',
+  faith: 'Веры',
+  magic: 'Магический',
+  social: 'Социальный',
+  race: 'Народа',
+  racial: 'Народа',
+  regional: 'Региональный',
+  religion: 'Религиозный',
+  campaign: 'Кампании',
+  equipment: 'Снаряжения',
+  faction: 'Фракции',
+  family: 'Семейный',
+  exemplar: 'Образцовый',
 };
 
-const RU_TRAP_TERMS: Record<string, string> = {
-  trap: 'ловушка',
-  mechanical: 'механическая',
-  magic: 'магическая',
-  magical: 'магическая',
-  'mechanical or magical': 'механическая или магическая',
-  location: 'местоположение',
-  proximity: 'приближение',
-  sound: 'звук',
-  visual: 'зрительное',
-  touch: 'касание',
-  timed: 'по таймеру',
-  spell: 'заклинание',
-  none: 'нет',
-  repair: 'ремонт',
-  manual: 'ручная',
-  automatic: 'автоматическая',
-  ranger_trap: 'ловушка следопыта',
+const ruTitle = ruData.title;
+const engTitle = engData.engName || engData.title;
+const rawSub = ruData.subtype.trim();
+const EXTRA_TYPE_LABELS: Record<string, string> = {
+  "combat": "\u0411\u043e\u0435\u0432\u043e\u0439",
+  "basic": "\u0411\u0430\u0437\u043e\u0432\u044b\u0439",
+  "faith": "\u0428\u0442\u0440\u0438\u0445 \u0432\u0435\u0440\u044b",
+  "magic": "\u041c\u0430\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0439",
+  "social": "\u0421\u043e\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0439",
+  "concordance": "\u0413\u0430\u0440\u043c\u043e\u043d\u0438\u044f",
+  "faction": "\u0428\u0442\u0440\u0438\u0445 \u0444\u0440\u0430\u043a\u0446\u0438\u0438",
+  "darkarchive": "\u0422\u0435\u043c\u043d\u044b\u0439 \u0430\u0440\u0445\u0438\u0432",
+  "theexchange": "\u0422\u043e\u0440\u0433\u043e\u0432\u044b\u0439 \u0441\u043e\u044e\u0437",
+  "grandlodge": "\u0412\u0435\u043b\u0438\u043a\u0430\u044f \u043b\u043e\u0436\u0430",
+  "libertyedge": "\u041a\u043b\u0438\u043d\u043e\u043a \u0441\u0432\u043e\u0431\u043e\u0434\u044b",
+  "silvercrusade": "\u0421\u0435\u0440\u0435\u0431\u0440\u044f\u043d\u044b\u0439 \u043f\u043e\u0445\u043e\u0434",
+  "sovereigncourt": "\u0421\u0443\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u0439 \u0434\u0432\u043e\u0440",
+  "scarabsages": "\u041c\u0443\u0434\u0440\u0435\u0446\u044b \u0441\u043a\u0430\u0440\u0430\u0431\u0435\u044f",
+  "shatteredstar": "\u0420\u0430\u0441\u043a\u043e\u043b\u043e\u0442\u0430\u044f \u0437\u0432\u0435\u0437\u0434\u0430",
+  "campaign": "\u0428\u0442\u0440\u0438\u0445 \u043a\u0430\u043c\u043f\u0430\u043d\u0438\u0438",
+  "curseofthecrimsonthrone": "\u041f\u0440\u043e\u043a\u043b\u044f\u0442\u0438\u0435 \u0411\u0430\u0433\u0440\u043e\u0432\u043e\u0433\u043e \u0442\u0440\u043e\u043d\u0430",
+  "race": "\u041d\u0430\u0440\u043e\u0434\u043d\u044b\u0439",
+  "regional": "\u0420\u0435\u0433\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u044b\u0439"
 };
 
-const formatTrapTerm = (val: unknown): string => {
-  const s = String(val ?? '').trim();
-  if (!isRu || !s) return s;
-  return RU_TRAP_TERMS[s.toLowerCase()] || s;
-};
-
-const bookMeta = getBookMeta(book);
-const bookTitle = isRu ? bookMeta.ruTitle : bookMeta.engTitle;
-
-const title = doc.title;
-const cr = doc.cr;
-const source = doc.source || bookMeta.engTitle || '';
-const categoryType = formatTrapTerm('trap');
-const subtypeLabel = doc.subtype
-  ? (isRu && RU_TRAP_TERMS[doc.subtype.toLowerCase()]) || doc.subtype.replace(/_/g, ' ')
-  : '';
-const translator = doc.translator;
-
-const statRows = [
-  { label: isRu ? FIELD_LABELS_RU.trap_type : 'Type', value: formatTrapTerm(doc.trapType) },
-  { label: isRu ? FIELD_LABELS_RU.perception : 'Perception', value: doc.perception },
-  { label: isRu ? FIELD_LABELS_RU.disable_device : 'Disable Device', value: doc.disableDevice },
-  { label: isRu ? FIELD_LABELS_RU.trigger : 'Trigger', value: formatTrapTerm(doc.trigger) },
-  { label: isRu ? FIELD_LABELS_RU.duration : 'Duration', value: doc.duration },
-  { label: isRu ? FIELD_LABELS_RU.reset : 'Reset', value: formatTrapTerm(doc.reset) },
-].filter((row) => String(row.value).trim() !== '');
-
-const otherLang = isRu ? 'ENG' : 'RU';
-const otherLangHref = `/${otherLang}/${book}/trap/${doc.slug}`;
-const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
+const typeBadge = rawSub
+  .split(':')
+  .map((part) => part.trim())
+  .filter(Boolean)
+  .map((part) => {
+    const k = part.toLowerCase();
+    return EXTRA_TYPE_LABELS[k] || TRAIT_TYPE_LABELS[k] || part;
+  })
+  .join('. ');
+const translator = ruPeer?.translator || current.translator || '';
+const initialMode = lang.toUpperCase() === 'ENG' ? 'eng' : 'ru';
 ---
-<Layout title={`${title} — Ловушки (${bookTitle})`}>
+
+<Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
     <AppLink href="/">Главная</AppLink> /
     <AppLink href={`/${lang}`}>{lang}</AppLink> /
-    <AppLink href={`/${lang}/${book}`}>{bookTitle}</AppLink> /
-    <AppLink href={`/${lang}/${book}/trap`}>Ловушки</AppLink> /
-    <span>{title}</span>
+    <AppLink href={`/${lang}/${book}/trait`}>
+      Штрихи ({book.replace(/_/g, ' ')})
+    </AppLink>
   </div>
 
-  <article class="card trap-card">
-    <header class="trap-banner">
-      <h1 class="trap-title">{title}</h1>
-      {cr && <div class="trap-cr">{isRu ? 'КО' : 'CR'} {cr}</div>}
+  <article class="card trait-card" data-view={initialMode}>
+    <header class="trait-header">
+      <div class="title-block">
+        <h1>{ruTitle}</h1>
+        {engTitle && engTitle !== ruTitle && (
+          <div class="eng-subtitle">{engTitle}</div>
+        )}
+        <div class="meta-badges">
+          <span class="badge">Источник: {ruData.source || book}</span>
+          {typeBadge && <span class="badge badge-type">Тип: {typeBadge}</span>}
+          {translator && (
+            <span class="badge badge-translator">Перевод: {translator}</span>
+          )}
+        </div>
+      </div>
+
+      <div class="lang-switcher" role="group" aria-label="Переключатель языка">
+        <button type="button" data-mode="ru" class={initialMode === 'ru' ? 'active' : ''}>RU</button>
+        <button type="button" data-mode="eng" class={initialMode === 'eng' ? 'active' : ''}>ENG</button>
+        <button type="button" data-mode="both">RU + ENG</button>
+      </div>
     </header>
 
-    <div class="trap-meta">
-          {showLocalEditor && (
-            <AppLink href={`/editor?category=trait&slug=${encodeURIComponent(current.slug)}`} class="badge">
-              Редактировать
-            </AppLink>
-          )}
-      {source && <span><strong>Источник:</strong> {source}</span>}
-      {categoryType && <span><strong>Раздел:</strong> {categoryType}</span>}
-      {subtypeLabel && <span><strong>Подтип:</strong> {subtypeLabel}</span>}
-      {translator && (
-        <span class="badge-translator">
-          {isRu ? 'Перевод' : 'Translator'}: {translator}
-        </span>
-      )}
-      {hasOtherLang && (
-        <AppLink href={otherLangHref} class="trap-lang-switch">
-          Версия {otherLang} →
-        </AppLink>
-      )}
+    <div class="bilingual-grid">
+      <div class="col-ru">
+        {ruData.description && (
+          <div class="short-summary" set:html={ruData.description} />
+        )}
+        <div class="trait-body">
+          {ruData.body && <div set:html={ruData.body} />}
+        </div>
+      </div>
+
+      <div class="col-eng">
+        {engData.description && (
+          <div class="short-summary" set:html={engData.description} />
+        )}
+        <div class="trait-body">
+          {engData.body && <div set:html={engData.body} />}
+        </div>
+      </div>
     </div>
-
-    {statRows.length > 0 && (
-      <dl class="trap-stats">
-        {statRows.map((row) => (
-          <div class="trap-stat-row">
-            <dt>{row.label}</dt>
-            <dd set:html={String(row.value)} />
-          </div>
-        ))}
-      </dl>
-    )}
-
-    {doc.effect && (
-      <section class="trap-effect-box">
-        <h2>{isRu ? FIELD_LABELS_RU.effect : 'Effect'}</h2>
-        <div set:html={doc.effect} />
-      </section>
-    )}
-
-    {doc.body && <div class="trap-body" set:html={doc.body} />}
   </article>
-
   <style>
     .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
     .breadcrumbs a { color: var(--accent); text-decoration: none; }
-    .trap-card { padding: 1.35rem 1.5rem; }
-    .trap-banner {
+    .trait-header {
+      background: transparent;
+      color: var(--text);
+      padding: 0 0 1rem 0;
+      margin-bottom: 1.25rem;
+      border-bottom: 2px solid var(--accent);
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-start;
       gap: 1rem;
-      border-bottom: 2px solid var(--accent);
-      padding-bottom: 0.6rem;
     }
-    .trap-title {
-      margin: 0;
-      font-size: 1.55rem;
-      line-height: 1.25;
-      color: var(--accent);
-    }
-    .trap-cr {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: #fff;
-      background: var(--accent);
-      padding: 0.25rem 0.7rem;
-      border-radius: 4px;
-      white-space: nowrap;
-    }
-    .trap-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.5rem 1.15rem;
-      margin: 0.65rem 0 1rem;
-      font-size: 0.85rem;
+    .title-block h1 { margin: 0; font-size: 1.75rem; color: var(--accent); }
+    .eng-subtitle {
+      font-size: 1.1rem;
       color: var(--muted);
+      font-style: italic;
+      margin-top: 0.15rem;
     }
-    .badge-translator {
+    .meta-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
+    .badge {
       display: inline-block;
       font-size: 0.8rem;
       padding: 0.2rem 0.6rem;
       border-radius: 4px;
+      background: #efeae1;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .badge-type {
+      background: #efe8f3;
+      border-color: #d2c0de;
+      color: #4f266e;
+      font-weight: 600;
+    }
+    .badge-translator {
       background: #f3e8e8;
-      border: 1px solid #d8bcbc;
+      border-color: #d8bcbc;
       color: var(--accent);
       font-weight: 500;
     }
-    .trap-meta :global(.trap-lang-switch) {
-      margin-left: auto;
+    .lang-switcher {
+      display: inline-flex;
+      border: 1px solid var(--accent);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .lang-switcher button {
+      background: transparent;
       color: var(--accent);
+      border: none;
+      padding: 0.45rem 0.9rem;
       font-weight: 600;
-      text-decoration: none;
+      cursor: pointer;
     }
-    .trap-meta :global(.trap-lang-switch:hover) { text-decoration: underline; }
-    .trap-stats {
-      margin: 0 0 1rem;
+    .lang-switcher button.active { background: var(--accent); color: #fff; }
+    .short-summary {
+      background: #f6f2ea;
+      border-left: 3px solid var(--accent);
+      padding: 0.6rem 0.9rem;
+      margin-bottom: 1rem;
+      font-style: italic;
+      color: var(--muted);
+      border-radius: 0 4px 4px 0;
+    }
+    .trait-body { line-height: 1.65; }
+    .trait-card[data-view="ru"] .col-eng,
+    .trait-card[data-view="eng"] .col-ru { display: none; }
+    .trait-card[data-view="both"] .bilingual-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 0.45rem 1rem;
-      padding: 0.8rem 1rem;
-      background: #faf6ef;
-      border: 1px solid var(--border);
-      border-radius: 6px;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
     }
-    .trap-stat-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem;
-      font-size: 0.92rem;
+    .trait-card[data-view="both"] .col-eng {
+      border-left: 1px dashed var(--border);
+      padding-left: 1.5rem;
     }
-    .trap-stat-row dt {
-      font-weight: 700;
-      color: var(--text);
-    }
-    .trap-stat-row dt::after { content: ':'; }
-    .trap-stat-row dd { margin: 0; }
-    .trap-effect-box {
-      margin: 0.9rem 0 0;
-      padding: 0.8rem 1rem;
-      border-left: 4px solid var(--accent);
-      background: #fcf9f4;
-      border-radius: 0 6px 6px 0;
-    }
-    .trap-effect-box h2 {
-      margin: 0 0 0.35rem;
-      font-size: 1rem;
-      color: var(--accent);
-    }
-    .trap-body {
-      margin-top: 0.9rem;
-      line-height: 1.65;
+    @media (max-width: 768px) {
+      .trait-card[data-view="both"] .bilingual-grid { grid-template-columns: 1fr; }
+      .trait-card[data-view="both"] .col-eng {
+        border-left: none;
+        border-top: 1px dashed var(--border);
+        padding-left: 0;
+        padding-top: 1.5rem;
+      }
     }
   </style>
+
+  <script>
+    const card = document.querySelector('.trait-card');
+    const buttons = document.querySelectorAll('.lang-switcher button');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-mode') || 'ru';
+        card?.setAttribute('data-view', mode);
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
 </Layout>

@@ -4,6 +4,7 @@ import AppLink from '@components/AppLink.astro';
 import { getBookMeta } from '../../../../lib/booksCatalog.ts';
 import {
   getDbClassArchetypes,
+  getDbClasses,
   type DbClassArchetypeEntry,
 } from '../../../../lib/psrdDb.ts';
 
@@ -12,7 +13,11 @@ export function getStaticPaths() {
   const seen = new Set<string>();
   const paths: {
     params: { lang: string; book: string; slug: string };
-    props: { entry: DbClassArchetypeEntry; hasOtherLang: boolean };
+    props: {
+      current: DbClassArchetypeEntry;
+      ruPeer?: DbClassArchetypeEntry;
+      engPeer?: DbClassArchetypeEntry;
+    };
   }[] = [];
 
   for (const entry of all) {
@@ -20,17 +25,24 @@ export function getStaticPaths() {
     if (seen.has(key)) continue;
     seen.add(key);
 
-    const otherLang = entry.lang === 'RU' ? 'ENG' : 'RU';
-    const hasOtherLang = all.some(
-      (e) =>
-        e.lang === otherLang &&
-        e.book === entry.book &&
-        e.slug === entry.slug
-    );
+    const ruPeer =
+      entry.lang === 'RU'
+        ? entry
+        : all.find(
+            (e) =>
+              e.lang === 'RU' && e.book === entry.book && e.slug === entry.slug
+          );
+    const engPeer =
+      entry.lang === 'ENG'
+        ? entry
+        : all.find(
+            (e) =>
+              e.lang === 'ENG' && e.book === entry.book && e.slug === entry.slug
+          );
 
     paths.push({
       params: { lang: entry.lang, book: entry.book, slug: entry.slug },
-      props: { entry, hasOtherLang },
+      props: { current: entry, ruPeer, engPeer },
     });
   }
 
@@ -38,72 +50,101 @@ export function getStaticPaths() {
 }
 
 const { lang = 'RU', book = '' } = Astro.params;
-const { entry, hasOtherLang } = Astro.props;
+const { current, ruPeer, engPeer } = Astro.props;
 const isRu = lang.toUpperCase() === 'RU';
+
+const ruData = ruPeer || current;
+const engData = engPeer || current;
+const ruTitle = ruData.title;
+const engTitle = engData.engName || engData.title;
+const rawParentSlug = (ruData.parentClass || engData.parentClass || '')
+  .trim()
+  .toLowerCase();
+
+const ruClassNameBySlug = new Map<string, string>();
+for (const bucket of ['class', 'prestige', 'npc'] as const) {
+  for (const cls of getDbClasses(bucket)) {
+    if (cls.lang === 'RU' && cls.slug && cls.title) {
+      ruClassNameBySlug.set(cls.slug.toLowerCase(), cls.title);
+    }
+  }
+}
+
+const parentClassLabel = rawParentSlug
+  ? isRu
+    ? ruClassNameBySlug.get(rawParentSlug) || rawParentSlug.replace(/_/g, ' ')
+    : rawParentSlug.replace(/_/g, ' ')
+  : '';
+const sourceLabel = ruData.source || engData.source || book;
+const translator = ruPeer?.translator || current.translator || '';
+const initialMode = isRu ? 'ru' : 'eng';
 
 const bookMeta = getBookMeta(book);
 const bookTitle = isRu ? bookMeta.ruTitle : bookMeta.engTitle;
-
-const otherLang = isRu ? 'ENG' : 'RU';
-const otherLangHref = `/${otherLang}/${book}/class_archetype/${entry.slug}`;
-const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
 ---
 
-<Layout title={`${entry.title} — Архетипы классов (${bookTitle})`}>
+<Layout title={`${ruTitle} — Архетипы классов (${bookTitle})`}>
   <div class="breadcrumbs">
     <AppLink href="/">Главная</AppLink> /
     <AppLink href={`/${lang}`}>{lang}</AppLink> /
     <AppLink href={`/${lang}/${book}`}>{bookTitle}</AppLink> /
     <AppLink href={`/${lang}/${book}/class_archetype`}>Архетипы классов</AppLink> /
-    <span>{entry.title}</span>
+    <span>{ruTitle}</span>
   </div>
 
-  <article class="card arch-card">
+  <article class="card arch-card" data-view={initialMode}>
     <header class="arch-banner">
       <div>
-        <h1 class="arch-title">{entry.title}</h1>
-        {isRu && entry.engName && entry.engName !== entry.title && (
-          <div class="arch-eng">{entry.engName}</div>
+        <h1 class="arch-title">{ruTitle}</h1>
+        {engTitle && engTitle !== ruTitle && (
+          <div class="arch-eng">{engTitle}</div>
         )}
+        <div class="arch-meta">
+          {sourceLabel && (
+            <span><strong>Источник:</strong> {sourceLabel}</span>
+          )}
+          {parentClassLabel && (
+            <span class="arch-parent-field">
+              <strong>Родительский класс:</strong> {parentClassLabel}
+            </span>
+          )}
+          {translator && (
+            <span class="badge-translator">
+              {isRu ? 'Перевод' : 'Translator'}: {translator}
+            </span>
+          )}
+        </div>
       </div>
-      {entry.parentClass && (
-        <span class="arch-class-badge">{entry.parentClass.replace(/_/g, ' ')}</span>
-      )}
+
+      <div class="lang-switcher" role="group" aria-label="Переключатель языка">
+        <button type="button" data-mode="ru" class={initialMode === 'ru' ? 'active' : ''}>RU</button>
+        <button type="button" data-mode="eng" class={initialMode === 'eng' ? 'active' : ''}>ENG</button>
+        <button type="button" data-mode="both">RU + ENG</button>
+      </div>
     </header>
 
-    <div class="arch-meta">
-          {showLocalEditor && (
-            <AppLink href={`/editor?category=class_archetype&slug=${encodeURIComponent(entry.slug)}`} class="badge">
-              Редактировать
-            </AppLink>
-          )}
-      {entry.source && <span><strong>Источник:</strong> {entry.source}</span>}
-      {entry.translator && (
-        <span class="badge-translator">
-          {isRu ? 'Перевод' : 'Translator'}: {entry.translator}
-        </span>
-      )}
-      {hasOtherLang && (
-        <AppLink href={otherLangHref} class="arch-lang-switch">
-          Версия {otherLang} →
-        </AppLink>
-      )}
+    <div class="bilingual-grid">
+      <div class="col-ru">
+        {ruData.body && <div class="arch-body" set:html={ruData.body} />}
+      </div>
+      <div class="col-eng">
+        {engData.body && <div class="arch-body" set:html={engData.body} />}
+      </div>
     </div>
-
-    {entry.body && <div class="arch-body" set:html={entry.body} />}
   </article>
-
   <style>
     .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
     .breadcrumbs a { color: var(--accent); text-decoration: none; }
     .arch-card { padding: 1.35rem 1.5rem; }
     .arch-banner {
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-start;
       gap: 1rem;
       border-bottom: 2px solid var(--accent);
-      padding-bottom: 0.6rem;
+      padding-bottom: 0.85rem;
+      margin-bottom: 1rem;
     }
     .arch-title {
       margin: 0;
@@ -115,25 +156,19 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
       margin-top: 0.15rem;
       font-size: 0.92rem;
       color: var(--muted);
-    }
-    .arch-class-badge {
-      font-size: 0.85rem;
-      font-weight: 700;
-      text-transform: capitalize;
-      color: #fff;
-      background: var(--accent);
-      padding: 0.25rem 0.65rem;
-      border-radius: 4px;
-      white-space: nowrap;
+      font-style: italic;
     }
     .arch-meta {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 0.5rem 1.15rem;
-      margin: 0.65rem 0 1rem;
-      font-size: 0.85rem;
+      gap: 0.45rem 1.1rem;
+      margin-top: 0.55rem;
+      font-size: 0.88rem;
       color: var(--muted);
+    }
+    .arch-parent-field {
+      color: var(--text);
     }
     .badge-translator {
       display: inline-block;
@@ -145,15 +180,26 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
       color: var(--accent);
       font-weight: 500;
     }
-    .arch-meta :global(.arch-lang-switch) {
-      margin-left: auto;
-      color: var(--accent);
-      font-weight: 600;
-      text-decoration: none;
+    .lang-switcher {
+      display: inline-flex;
+      border: 1px solid var(--accent);
+      border-radius: 4px;
+      overflow: hidden;
     }
-    .arch-meta :global(.arch-lang-switch:hover) { text-decoration: underline; }
+    .lang-switcher button {
+      background: transparent;
+      color: var(--accent);
+      border: none;
+      padding: 0.45rem 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switcher button.active {
+      background: var(--accent);
+      color: #fff;
+    }
     .arch-body {
-      margin-top: 0.75rem;
+      margin-top: 0.5rem;
       font-size: 0.95rem;
       line-height: 1.65;
     }
@@ -164,5 +210,43 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
       border-bottom: 1px solid var(--border);
       padding-bottom: 0.2rem;
     }
+    .arch-card[data-view="ru"] .col-eng,
+    .arch-card[data-view="eng"] .col-ru {
+      display: none;
+    }
+    .arch-card[data-view="both"] .bilingual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+    .arch-card[data-view="both"] .col-eng {
+      border-left: 1px dashed var(--border);
+      padding-left: 1.5rem;
+    }
+    @media (max-width: 768px) {
+      .arch-card[data-view="both"] .bilingual-grid {
+        grid-template-columns: 1fr;
+      }
+      .arch-card[data-view="both"] .col-eng {
+        border-left: none;
+        border-top: 1px dashed var(--border);
+        padding-left: 0;
+        padding-top: 1.5rem;
+      }
+    }
   </style>
+
+  <script>
+    const card = document.querySelector('.arch-card');
+    const buttons = document.querySelectorAll('.lang-switcher button');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-mode') || 'ru';
+        card?.setAttribute('data-view', mode);
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
 </Layout>
