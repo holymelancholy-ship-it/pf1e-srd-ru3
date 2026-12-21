@@ -61,6 +61,7 @@ const sortedSpells = getDbSpells()
           <th>Название</th>
           <th>Школа</th>
           <th>Круг / Классы</th>
+          <th>Краткое описание</th>
         </tr>
       </thead>
       <tbody id="spells-tbody">
@@ -83,6 +84,7 @@ const sortedSpells = getDbSpells()
               </td>
               <td>{school}</td>
               <td>{levelText}</td>
+          <td>{spell.description || '—'}</td>
             </tr>
           );
         })}

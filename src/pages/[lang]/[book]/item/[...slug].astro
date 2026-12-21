@@ -70,15 +70,56 @@ function renderMisc(misc: Record<string, Record<string, string>>): string {
   return blocks.join('');
 }
 
+const ITEM_SUBTYPE_LABELS: Record<string, string> = {
+  weapon: '\u041e\u0440\u0443\u0436\u0438\u0435',
+  armor: '\u0411\u0440\u043e\u043d\u044f \u0438 \u0449\u0438\u0442\u044b',
+  mundane: '\u041e\u0431\u044b\u0447\u043d\u044b\u0435 \u043f\u0440\u0435\u0434\u043c\u0435\u0442\u044b',
+  goods_services: '\u0422\u043e\u0432\u0430\u0440\u044b \u0438 \u0443\u0441\u043b\u0443\u0433\u0438',
+  magic: '\u0412\u043e\u043b\u0448\u0435\u0431\u043d\u044b\u0435 \u043f\u0440\u0435\u0434\u043c\u0435\u0442\u044b',
+  artifact: '\u0410\u0440\u0442\u0435\u0444\u0430\u043a\u0442\u044b',
+};
+
 function renderItemBody(d: DbItemEntry, isRuCol: boolean): string {
-  const topMeta = renderMetaLine([
-    [isRuCol ? 'Аура' : 'Aura', d.aura],
-    [isRuCol ? 'УЗ' : 'CL', d.cl],
-    [isRuCol ? 'Ячейка' : 'Slot', d.slot],
-    [isRuCol ? 'Цена' : 'Price', d.price],
-    [isRuCol ? 'Вес' : 'Weight', d.weight],
-  ]);
-  return `${topMeta}${renderMisc(d.misc)}${d.body || ''}`;
+  const anyD = d as Record<string, any>;
+  const body = String(d.body || '');
+  const rawSub = String(d.subtype || '').trim();
+  const subLabel = isRuCol
+    ? ITEM_SUBTYPE_LABELS[rawSub.toLowerCase()] || rawSub
+    : rawSub;
+
+  const candidates: Array<[string, string]> = [
+    [isRuCol ? '\u0410\u0443\u0440\u0430' : 'Aura', String(d.aura || '')],
+    [isRuCol ? '\u0423\u0417' : 'CL', String(d.cl || '')],
+    [isRuCol ? '\u042f\u0447\u0435\u0439\u043a\u0430' : 'Slot', String(d.slot || '')],
+    [isRuCol ? '\u0426\u0435\u043d\u0430' : 'Price', String(d.price || '')],
+    [isRuCol ? '\u0412\u0435\u0441' : 'Weight', String(d.weight || '')],
+    [
+      isRuCol
+        ? '\u0422\u0440\u0435\u0431\u043e\u0432\u0430\u043d\u0438\u044f \u0441\u043e\u0437\u0434\u0430\u043d\u0438\u044f'
+        : 'Requirements',
+      String(anyD.requirements || ''),
+    ],
+    [isRuCol ? '\u041d\u0430\u0432\u044b\u043a' : 'Skill', String(anyD.skill || '')],
+    [
+      isRuCol ? '\u0420\u043e\u0441\u0442 \u041a\u041e' : 'CR Increase',
+      String(anyD.crIncrease || anyD.cr_increase || ''),
+    ],
+    [
+      isRuCol
+        ? '\u0421\u0442\u043e\u0438\u043c\u043e\u0441\u0442\u044c \u0441\u043e\u0437\u0434\u0430\u043d\u0438\u044f'
+        : 'Cost',
+      String(anyD.cost || ''),
+    ],
+  ];
+
+  const filtered = candidates.filter(([label, val]) => {
+    const clean = val.trim();
+    if (!clean) return false;
+    return !body.includes(`<b>${label}:</b>`);
+  });
+
+  const topMeta = isRuCol && ['mundane', 'weapon', 'armor', 'goods_services', 'magic', 'artifact'].includes(d.subtype) ? '' : renderMetaLine(filtered);
+  return `${topMeta}${isRuCol ? '' : renderMisc(d.misc)}${body}`;
 }
 
 const ruTitle = ruData.title;
@@ -105,10 +146,8 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
           <div style="color: var(--muted); font-style: italic;">{engTitle}</div>
         )}
         <div class="meta-badges">
-          {showLocalEditor && (
-            <AppLink href={`/editor?category=item&slug=${encodeURIComponent(current.slug)}`} class="badge">
-              Редактировать
-            </AppLink>
+          {ruData.subtype && (
+            <span class="badge badge-subtype">{ITEM_SUBTYPE_LABELS[ruData.subtype.toLowerCase()] || ruData.subtype}</span>
           )}
           <span class="badge">Источник: {book}</span>
           {translator && (
@@ -155,6 +194,44 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
       border-radius: 4px; padding: 0.4rem 0.65rem; margin: 0.35rem 0;
     }
     .it-card :global(.it-misc-h) { font-size: 0.84rem; font-weight: 700; margin-top: 0.5rem; }
+
+
+    .col-ru :global(p),
+    .col-eng :global(p) {
+      text-indent: 1.5rem;
+      text-align: justify;
+      hyphens: auto;
+      line-height: 1.65;
+      margin: 0 0 0.65rem 0;
+    }
+    .col-ru :global(p.item-stat-line),
+    .col-eng :global(p.item-stat-line),
+    .col-ru :global(li p),
+    .col-eng :global(li p) {
+      text-indent: 0;
+      text-align: left;
+      margin: 0 0 0.25rem 0;
+    }
+    .col-ru :global(.item-section-hdr),
+    .col-eng :global(.item-section-hdr) {
+      margin: 0.9rem 0 0.45rem 0;
+      padding-bottom: 0.15rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .col-ru :global(.item-section-hdr + p),
+    .col-eng :global(.item-section-hdr + p) {
+      margin-top: 0;
+    }
+    .col-ru :global(p + p),
+    .col-eng :global(p + p) {
+      margin-top: -0.25rem;
+    }
   </style>
 
   <script>

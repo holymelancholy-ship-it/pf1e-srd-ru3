@@ -1,0 +1,86 @@
+---
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+import { getDbEntriesByCategory, type DbPageEntry } from '../../../../lib/psrdDb.ts';
+
+const ENG_TITLES: Record<string, string> = {"cannibalfury": "Cannibal fury", "thehungrydead": "The hungry dead", "cannibalurgings": "Cannibal urgings", "partiallyeatendwarf": "Partially eaten dwarf", "goldeatingdwarf": "Gold-eating dwarf", "flayedgiant": "Flayed giant", "vorellegacy": "Vorel's legacy", "ghoulishuprising": "Ghoulish uprising", "originsoflichdom": "Origins of lichdom", "unfulfilledglories": "Unfulfilled glories", "plummetinginferno": "Plummeting inferno", "suicidecompulsion": "Suicide compulsion", "thestrickenfamily": "The stricken family", "misogynisticrage": "Misogynistic rage", "phantomphage": "Phantom phage", "frightenedchild": "Frightened child", "ieshavengeance": "Iesha's vengeance", "danceofruin": "Dance of ruin", "worriedwife": "Worried wife", "burningmanticore": "Burning manticore", "desperateprisoner": "Desperate prisoner", "curseoftheworm": "Curse of the Worm", "obsessionofbattle": "Obsession of Battle", "crematoryblast": "Crematory Blast", "warningbells": "Warning Bells", "obsessionofservitude": "Obsession of Servitude", "vortexofmadness": "Vortex of Madness"};
+
+export function getStaticPaths() {
+  const all = getDbEntriesByCategory('haunt');
+  const seen = new Set<string>();
+  const paths: Array<{
+    params: { lang: string; book: string; slug: string };
+    props: { current: DbPageEntry };
+  }> = [];
+  for (const item of all) {
+    const key = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item },
+    });
+  }
+  return paths;
+}
+
+const { lang = 'RU', book = '' } = Astro.params;
+const { current } = Astro.props;
+const meta = getBookMeta(book);
+const bookTitle = lang === 'RU' ? meta.ruTitle : meta.engTitle;
+const normSlug = current.slug.toLowerCase().replace(/_/g, '');
+const engTitle = current.engName || ENG_TITLES[normSlug] || '';
+---
+<Layout title={`${current.title} ? ${bookTitle}`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/haunt`}>Видения</AppLink>
+  </div>
+  <article class="card haunt-card">
+    <header class="haunt-header">
+      <h1>{current.title}</h1>
+      {engTitle && engTitle !== current.title && (
+        <div class="eng-subtitle">{engTitle}</div>
+      )}
+      <div class="meta-badges">
+        <span class="badge">Источник: {bookTitle}</span>
+      </div>
+    </header>
+    <div class="haunt-body" set:html={current.body} />
+  </article>
+  <style>
+    .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
+    .breadcrumbs a { color: var(--accent); text-decoration: none; }
+    .haunt-header {
+      padding-bottom: 0.9rem;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid var(--accent);
+    }
+    .haunt-header h1 { margin: 0; color: var(--accent); }
+    .eng-subtitle {
+      font-size: 1.05rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 0.15rem;
+    }
+    .meta-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.55rem; }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      background: #efeae1;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .haunt-body :global(p.haunt-stat) {
+      margin: 0 0 0.3rem 0;
+      text-indent: 0;
+      text-align: justify;
+      hyphens: auto;
+      line-height: 1.6;
+    }
+  </style>
+</Layout>

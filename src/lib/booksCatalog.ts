@@ -38,6 +38,54 @@ export const BOOK_GROUP_LABELS: Record<BookGroup, string> = {
 
 
 export const BOOKS_CATALOG: Record<string, BookMeta> = {
+  artifacts_and_legends: {
+    abbr: "AAL",
+    engTitle: "Artifacts and Legends",
+    ruTitle: "Артефакты и легенды",
+    group: "campaign_setting",
+    year: 2012,
+    description: "Pathfinder Campaign Setting: Artifacts and Legends.",
+  },
+  knights_of_the_inner_sea: {
+    abbr: "KIS",
+    engTitle: "Knights of the Inner Sea",
+    ruTitle: "Рыцари Внутреннего моря",
+    group: "player_companion",
+    year: 2012,
+    description: "Pathfinder Player Companion: Knights of the Inner Sea.",
+  },
+  niobe: {
+    abbr: "N",
+    engTitle: "Niobe",
+    ruTitle: "Ниобэ",
+    group: "other",
+    year: 2019,
+    description: "Niobe crossover sourcebook.",
+  },
+  pathfinder_society_scenario_4_26_the_waking_rune: {
+    abbr: "PSS4_26",
+    engTitle: "Pathfinder Society Scenario #4-26: The Waking Rune",
+    ruTitle: "Pathfinder Society #4-26: Пробуждающаяся руна",
+    group: "society",
+    year: 2013,
+    description: "Pathfinder Society Scenario #4-26: The Waking Rune.",
+  },
+  pirates_of_the_inner_sea: {
+    abbr: "PIS",
+    engTitle: "Pirates of the Inner Sea",
+    ruTitle: "Пираты Внутреннего моря",
+    group: "player_companion",
+    year: 2012,
+    description: "Pathfinder Player Companion: Pirates of the Inner Sea.",
+  },
+  seekers_of_secrets: {
+    abbr: "SOS",
+    engTitle: "Seekers of Secrets",
+    ruTitle: "Искатели тайн",
+    group: "campaign_setting",
+    year: 2009,
+    description: "Pathfinder Chronicles: Seekers of Secrets.",
+  },
   advanced_class_guide: {
     abbr: "ACG",
     engTitle: "Advanced Class Guide",

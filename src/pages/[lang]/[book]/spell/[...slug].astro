@@ -60,11 +60,6 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
           <div class="eng-subtitle">{engTitle}</div>
         )}
         <div class="meta-badges">
-          {showLocalEditor && (
-            <AppLink href={`/editor?category=spell&slug=${encodeURIComponent(current.slug)}`} class="badge">
-              Редактировать
-            </AppLink>
-          )}
           <span class="badge">Источник: {ruData.source || book}</span>
           {translator && (
             <span class="badge badge-translator">Перевод: {translator}</span>
@@ -124,6 +119,10 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
               <dd>{ruData.range}</dd>
             </>
           )}
+
+          {ruData.target && (<><dt>Цель</dt><dd>{ruData.target}</dd></>)}
+          {ruData.area && (<><dt>Область</dt><dd>{ruData.area}</dd></>)}
+          {ruData.effect && (<><dt>Эффект</dt><dd>{ruData.effect}</dd></>)}
 
           {ruData.effects.map((eff) => (
             <>
@@ -203,6 +202,10 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
               <dd>{engData.range}</dd>
             </>
           )}
+
+          {engData.target && (<><dt>Target</dt><dd>{engData.target}</dd></>)}
+          {engData.area && (<><dt>Area</dt><dd>{engData.area}</dd></>)}
+          {engData.effect && (<><dt>Effect</dt><dd>{engData.effect}</dd></>)}
 
           {engData.effects.map((eff) => (
             <>
@@ -364,6 +367,14 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
         padding-left: 0;
         padding-top: 1.5rem;
       }
+    }
+
+    .col-ru :global(p),
+    .col-eng :global(p) {
+      text-indent: 1.5rem;
+      text-align: justify;
+      hyphens: auto;
+      margin: 0 0 0.65rem 0;
     }
   </style>
 

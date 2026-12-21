@@ -55,6 +55,36 @@ export const CONTENT_CATEGORIES: Record<string, CategoryMeta> = {
     group: 'Предметы',
     subDirHint: 'ring, neck, head, headband, shoulders, body, chest, belt, hands, arms, wrist, feet, eyes, armor, shield, weapon, material',
   },
+  mundane_item: {
+    label: 'Обычные предметы',
+    group: 'Предметы',
+    subDirHint: 'ring, neck, head, headband, shoulders, body, chest, belt, hands, arms, wrist, feet, eyes, armor, shield, weapon, material',
+  },
+  weapon: {
+    label: 'Оружие',
+    group: 'Предметы',
+    subDirHint: 'ring, neck, head, headband, shoulders, body, chest, belt, hands, arms, wrist, feet, eyes, armor, shield, weapon, material',
+  },
+  armor: {
+    label: 'Броня и щиты',
+    group: 'Предметы',
+    subDirHint: 'ring, neck, head, headband, shoulders, body, chest, belt, hands, arms, wrist, feet, eyes, armor, shield, weapon, material',
+  },
+  goods_services: {
+    label: 'Товары и услуги',
+    group: 'Предметы',
+    subDirHint: 'ring, neck, head, headband, shoulders, body, chest, belt, hands, arms, wrist, feet, eyes, armor, shield, weapon, material',
+  },
+  magic_item: {
+    label: 'Волшебные предметы',
+    group: 'Предметы',
+    subDirHint: 'ring, neck, head, headband, shoulders, body, chest, belt, hands, arms, wrist, feet, eyes, armor, shield, weapon, material',
+  },
+  artifact: {
+    label: 'Артефакты',
+    group: 'Предметы',
+    subDirHint: 'ring, neck, head, headband, shoulders, body, chest, belt, hands, arms, wrist, feet, eyes, armor, shield, weapon, material',
+  },
   kingdom_resource: {
     label: 'Ресурсы королевства (kingdom_resource)',
     group: 'Королевство и армии',

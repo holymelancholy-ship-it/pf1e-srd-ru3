@@ -72,13 +72,41 @@ interface EngBookRow {
 
 function normalizeSection(
   rawType: string | null | undefined,
-  rawSubtype?: string | null
+  rawSubtype?: string | null,
+  rawHint?: string | null
 ): string | null {
   if (!rawType) return null;
   const sub = (rawSubtype || "").trim().toLowerCase();
+  const hint = (rawHint || "").trim().toLowerCase();
   if (sub === "prestige" || sub === "prestige_class") return "prestige";
   if (sub === "npc") return "npc";
   const key = rawType.trim().toLowerCase();
+  if (key === "item") {
+    const combined = `${sub} ${hint}`;
+    if (combined.includes("artifact")) return "artifact";
+    if (
+      sub.includes("magic") ||
+      hint.includes("__magic__") ||
+      /\b(wondrous|ring|rod|staff|wand|scroll|potion|cursed)\b/.test(combined)
+    ) {
+      return "magic_item";
+    }
+    if (sub.includes("goods") || /\b(goods|service)\b/.test(hint)) {
+      return "goods_services";
+    }
+    if (sub === "weapon" || sub === "alchemical" || combined.includes("weapon")) {
+      return "weapon";
+    }
+    if (
+      sub === "armor" ||
+      sub === "shield" ||
+      combined.includes("armor") ||
+      combined.includes("shield")
+    ) {
+      return "armor";
+    }
+    return hint ? "goods_services" : "mundane_item";
+  }
   return ENTITY_TO_SECTION[key] ?? key;
 }
 
@@ -177,9 +205,23 @@ function readEngBookRows(): EngBookRow[] {
 
       const rows = db
         .prepare(
-          `SELECT type, subtype, name, source, description, body
-           FROM sections
-           WHERE COALESCE(TRIM(name), '') <> ''`
+          `SELECT s.type, s.subtype, s.name, s.source, s.description, s.body,
+                  CASE
+                    WHEN LOWER(TRIM(s.type)) = 'item' AND EXISTS (
+                      SELECT 1 FROM sqlite_master m
+                      WHERE m.type = 'table' AND m.name = 'item_details'
+                    )
+                    THEN COALESCE(s.url, '') || ' ' || CASE
+                      WHEN EXISTS (
+                        SELECT 1 FROM item_details d
+                        WHERE d.section_id = s.section_id
+                          AND (COALESCE(TRIM(d.aura), '') <> '' OR COALESCE(TRIM(d.cl), '') <> '')
+                      ) THEN '__magic__' ELSE ''
+                    END
+                    ELSE s.url
+                  END AS url
+           FROM sections s
+           WHERE COALESCE(TRIM(s.name), '') <> ''`
         )
         .all() as Array<{
         type: string | null;
@@ -188,6 +230,7 @@ function readEngBookRows(): EngBookRow[] {
         source: string | null;
         description: string | null;
         body: string | null;
+          url?: string | null;
       }>;
 
       for (const row of rows) {
@@ -196,7 +239,7 @@ function readEngBookRows(): EngBookRow[] {
         if (!ALLOWED_PSRD_TYPES.has(rawType) && !ALLOWED_PSRD_TYPES.has(rawSub)) {
           continue;
         }
-        const section = normalizeSection(row.type, row.subtype);
+        const section = normalizeSection(row.type, row.subtype, row.url);
         if (!section) continue;
         const book =
           row.source && row.source.trim()
@@ -1560,27 +1603,65 @@ export function getDbItems(): DbItemEntry[] {
     }
   }
 
-  for (const ru of getDbEntriesByCategory("item")) {
-    if (ru.lang !== "RU") continue;
-    const engPeer = out.find(
-      (e) => e.lang === "ENG" && e.book === ru.book && e.slug === ru.slug
-    );
-    out.push({
-      lang: "RU",
-      book: ru.book,
-      slug: ru.slug,
-      title: ru.title,
-      engName: ru.engName || engPeer?.engName || "",
-      translator: ru.translator || "",
-      subtype: engPeer?.subtype || "",
-      aura: engPeer?.aura || "",
-      slot: engPeer?.slot || "",
-      cl: engPeer?.cl || "",
-      price: engPeer?.price || "",
-      weight: engPeer?.weight || "",
-      misc: engPeer?.misc ?? {},
-      body: ru.body,
-    });
+  const tPath = path.join(DATA_DIR, "translations.db");
+  if (fs.existsSync(tPath)) {
+    const tdb = new Database(tPath, { readonly: true });
+    try {
+      const hasTables = tdb
+        .prepare(
+          `SELECT COUNT(*) AS cnt FROM sqlite_master
+           WHERE type = 'table' AND name IN ('ru_sections', 'ru_item_details')`
+        )
+        .get() as { cnt: number };
+
+      if (hasTables.cnt === 2) {
+        const rows = tdb
+          .prepare(
+            `SELECT
+               s.subtype, s.name, s.source, s.description, s.body, s.url, s.source_key, s.translator,
+               d.aura, d.slot, d.cl, d.price, d.weight, d.requirements, d.skill, d.cr_increase, d.cost
+             FROM ru_sections s
+             LEFT JOIN ru_item_details d ON d.section_id = s.section_id
+             WHERE LOWER(TRIM(s.type)) = 'item'
+               AND s.parent_id IS NULL
+               AND COALESCE(TRIM(s.name), '') <> ''`
+          )
+          .all() as Array<Record<string, any>>;
+
+        for (const r of rows) {
+          const book = normalizeBookSlug(String(r.source || "core_rulebook"));
+          const slug = toSlug(String(r.url || r.name || r.source_key || "item"));
+          const engPeer =
+            out.find((e) => e.lang === "ENG" && e.book === book && e.slug === slug) ??
+            out.find((e) => e.lang === "ENG" && e.slug === slug);
+
+          out.push({
+            ...(engPeer || {}),
+            lang: "RU",
+            book,
+            slug,
+            title: String(r.name || slug).trim(),
+            engName: engPeer?.engName || "",
+            translator: String(r.translator || "").trim(),
+            subtype: String(r.subtype || engPeer?.subtype || "mundane").trim(),
+            source: String(r.source || book).trim(),
+            aura: String(r.aura || "").trim(),
+            slot: String(r.slot || "").trim(),
+            cl: String(r.cl || "").trim(),
+            price: String(r.price || "").trim(),
+            weight: String(r.weight || "").trim(),
+            requirements: String(r.requirements || "").trim(),
+            skill: String(r.skill || "").trim(),
+            crIncrease: String(r.cr_increase || "").trim(),
+            cost: String(r.cost || "").trim(),
+            description: String(r.description || "").trim(),
+            body: String(r.body || "").trim(),
+          } as any);
+        }
+      }
+    } finally {
+      tdb.close();
+    }
   }
 
   cachedItems = out;
@@ -2161,33 +2242,92 @@ export function getDbSpells(): DbSpellEntry[] {
     }
   }
 
-  for (const ru of getDbEntriesByCategory("spell")) {
-    if (ru.lang !== "RU") continue;
-    const engPeer = out.find(
-      (e) => e.lang === "ENG" && e.book === ru.book && e.slug === ru.slug
-    );
-    out.push({
-      lang: "RU",
-      book: ru.book,
-      slug: ru.slug,
-      title: ru.title,
-      engName: ru.engName || engPeer?.engName || "",
-      translator: ru.translator || "",
-      source: engPeer?.source || ru.book,
-      description: "",
-      school: engPeer?.school || "",
-      subschoolText: engPeer?.subschoolText || "",
-      descriptorText: engPeer?.descriptorText || "",
-      levelText: engPeer?.levelText || "",
-      castingTime: engPeer?.castingTime || "",
-      componentText: engPeer?.componentText || "",
-      range: engPeer?.range || "",
-      effects: engPeer?.effects ?? [],
-      duration: engPeer?.duration || "",
-      savingThrow: engPeer?.savingThrow || "",
-      spellResistance: engPeer?.spellResistance || "",
-      body: ru.body,
-    });
+  const tPath = path.join(DATA_DIR, "translations.db");
+  if (fs.existsSync(tPath)) {
+    const tdb = new Database(tPath, { readonly: true });
+    try {
+      const hasTables = tdb
+        .prepare(
+          `SELECT COUNT(*) AS cnt FROM sqlite_master
+           WHERE type = 'table' AND name IN ('ru_sections', 'ru_spell_details')`
+        )
+        .get() as { cnt: number };
+
+      if (hasTables.cnt === 2) {
+        const rows = tdb
+          .prepare(
+            `SELECT
+               s.subtype, s.name, s.source, s.description, s.body, s.url, s.source_key, s.translator,
+               d.school, d.subschool_text, d.descriptor_text, d.level_text,
+               d.component_text, d.casting_time, d.range, d.duration,
+               d.saving_throw, d.spell_resistance
+             FROM ru_sections s
+             LEFT JOIN ru_spell_details d ON d.section_id = s.section_id
+             WHERE LOWER(TRIM(s.type)) = 'spell'
+               AND s.parent_id IS NULL
+               AND COALESCE(TRIM(s.name), '') <> ''`
+          )
+          .all() as Array<Record<string, any>>;
+
+        for (const r of rows) {
+          const book = normalizeBookSlug(String(r.source || "core_rulebook"));
+          const slug = toSlug(String(r.url || r.name || r.source_key || "spell"));
+          const engPeer =
+            out.find((e) => e.lang === "ENG" && e.book === book && e.slug === slug) ??
+            out.find((e) => e.lang === "ENG" && e.slug === slug);
+
+          const school = String(r.school || r.subtype || "").trim();
+          const subschool = String(r.subschool_text || "").trim();
+          const descriptors = String(r.descriptor_text || "").trim();
+
+          let cleanBody = String(r.body || "").trim();
+          const takeLine = (lbl: string) => {
+            const rx = new RegExp(`\\x3cp\\x3e\\x3cb\\x3e${lbl}:\\x3c\\/b\\x3e\\s*([\\s\\S]*?)\\x3c\\/p\\x3e`, "i");
+            const m = cleanBody.match(rx);
+            if (!m) return "";
+            cleanBody = cleanBody.replace(m[0], "").trim();
+            return m[1].trim();
+          };
+          const target = takeLine("\u0426\u0435\u043b\u044c");
+          const area = takeLine("\u041e\u0431\u043b\u0430\u0441\u0442\u044c");
+          const effect = takeLine("\u042d\u0444\u0444\u0435\u043a\u0442");
+
+          out.push({
+            ...(engPeer || {}),
+            lang: "RU",
+            book,
+            slug,
+            title: String(r.name || slug).trim(),
+            engName: engPeer?.engName || "",
+            translator: String(r.translator || "").trim(),
+            source: String(r.source || book).trim(),
+            school,
+            subschool,
+            subschoolText: subschool,
+            descriptors,
+            descriptorText: descriptors,
+            levelText: String(r.level_text || "").trim(),
+            level: String(r.level_text || "").trim(),
+            castingTime: String(r.casting_time || "").trim(),
+            components: String(r.component_text || "").trim(),
+            componentText: String(r.component_text || "").trim(),
+            range: String(r.range || "").trim(),
+            target,
+            area,
+            effect,
+            effects: [],
+            spellEffects: [],
+            duration: String(r.duration || "").trim(),
+            savingThrow: String(r.saving_throw || "").trim(),
+            spellResistance: String(r.spell_resistance || "").trim(),
+            description: String(r.description || "").trim(),
+            body: cleanBody,
+          } as any);
+        }
+      }
+    } finally {
+      tdb.close();
+    }
   }
 
   cachedSpells = out;

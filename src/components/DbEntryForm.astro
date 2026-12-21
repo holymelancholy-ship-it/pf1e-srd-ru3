@@ -351,6 +351,11 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
             bodyEl.value = rawBody.replace(cm[0], '').trim();
           }
         }
+        if (row.entity_type === 'item') {
+          const prof = resolveItemProfile(row.subtype);
+          typeEl.value = prof;
+          bodyEl.value = parseItemBodyToFields(prof, bodyEl.value, mergedDetails);
+        }
         renderExtraFields(mergedDetails);
         childrenEl.innerHTML = '';
         for (const ch of row.children || []) {
@@ -387,8 +392,8 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         source_key: keyEl.value,
-        entity_type: typeEl.value,
-        subtype: details.parent_class || details.trait_type || subtypeEl.value,
+        entity_type: ITEM_PROFILES.has(typeEl.value) ? 'item' : typeEl.value,
+        subtype: ITEM_PROFILES.has(typeEl.value) ? profileToItemSubtype(typeEl.value) : (details.parent_class || details.trait_type || subtypeEl.value),
         source_book: bookEl.value,
         name_ru: nameRuEl.value,
         alias: aliasEl.value,
@@ -424,6 +429,8 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
                   ]
                     .filter(Boolean)
                     .join('\n')
+                : ITEM_PROFILES.has(typeEl.value)
+                ? buildItemBodyFromFields(typeEl.value, details, bodyEl.value)
                 : bodyEl.value,
         details,
         children,

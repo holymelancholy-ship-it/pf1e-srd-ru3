@@ -3,6 +3,20 @@ import Database from 'better-sqlite3';
 import path from 'node:path';
 
 const DETAIL_TABLES = {
+  item: {
+    table: 'ru_item_details',
+    cols: [
+      'aura',
+      'slot',
+      'cl',
+      'price',
+      'weight',
+      'requirements',
+      'skill',
+      'cr_increase',
+      'cost',
+    ],
+  },
   affliction: {
     table: 'ru_affliction_details',
     cols: [
