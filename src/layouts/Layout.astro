@@ -1,4 +1,6 @@
 ---
+import '../styles/pathfinder-theme.css';
+import SidebarMenu from '../components/SidebarMenu.astro';
 import AppLink from '@components/AppLink.astro';
 import { CONTENT_CATEGORIES } from '../lib/contentSchema.ts';
 
@@ -218,7 +220,19 @@ const catLabels: Record<string, string> = Object.fromEntries(
       th {
         background: #efeae1;
       }
-    </style>
+    
+  .site-shell { display: flex; align-items: flex-start; width: 100%; max-width: none; margin: 0; padding: 0; box-sizing: border-box; }
+  .site-shell > main { flex: 1; min-width: 0; max-width: 1180px; margin: 0 auto; padding: 1.25rem 1.5rem; box-sizing: border-box; }
+  .site-main {
+    flex: 1;
+    min-width: 0;
+  }
+  @media (max-width: 900px) {
+    .site-shell {
+      flex-direction: column;
+    }
+  }
+</style>
   </head>
   <body>
     <header class="site-header">
@@ -244,9 +258,9 @@ const catLabels: Record<string, string> = Object.fromEntries(
         )}
       </nav>
     </header>
-    <main>
+    <div class="site-shell"><SidebarMenu /><main>
       <slot />
-    </main>
+    </main></div>
 
     <script is:inline define:vars={{ baseUrl: import.meta.env.BASE_URL, defaultLang, catLabels }}>
       const prefix = baseUrl.replace(/\/+$/, '');

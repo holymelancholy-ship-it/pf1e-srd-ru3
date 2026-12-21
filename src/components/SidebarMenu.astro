@@ -1,0 +1,144 @@
+---
+import AppLink from './AppLink.astro';
+import { getBookMeta } from '../lib/booksCatalog.ts';
+import { CONTENT_CATEGORIES } from '../lib/contentSchema.ts';
+import { getDbHomeRows } from '../lib/psrdDb.ts';
+
+const HIDDEN_SECTIONS = new Set([
+  'mythic_spell', 'resource', 'kingdom_resource',
+  'army', 'vehicle', 'drawback', 'settlement',
+]);
+
+const SECTION_LABELS: Record<string, string> = {
+  ...Object.fromEntries(
+    Object.entries(CONTENT_CATEGORIES).map(([k, meta]) => [k, meta.label])
+  ),
+  class: '\u041a\u043b\u0430\u0441\u0441\u044b',
+  prestige: '\u041f\u0440\u0435\u0441\u0442\u0438\u0436-\u043a\u043b\u0430\u0441\u0441\u044b',
+  npc: '\u041f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0438 \u0432\u0435\u0434\u0443\u0449\u0435\u0433\u043e',
+  class_archetype: '\u0410\u0440\u0445\u0435\u0442\u0438\u043f\u044b',
+  race: '\u041d\u0430\u0440\u043e\u0434\u044b',
+  racial_trait: '\u041e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u0438 \u043d\u0430\u0440\u043e\u0434\u043e\u0432',
+  ability: '\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u0441\u043f\u043e\u0441\u043e\u0431\u043d\u043e\u0441\u0442\u0438',
+  skill: '\u041d\u0430\u0432\u044b\u043a\u0438',
+  feat: '\u0427\u0435\u0440\u0442\u044b',
+  trait: '\u0428\u0442\u0440\u0438\u0445\u0438',
+  spell: '\u0417\u0430\u043a\u043b\u0438\u043d\u0430\u043d\u0438\u044f',
+  weapon: '\u041e\u0440\u0443\u0436\u0438\u0435',
+  armor: '\u0411\u0440\u043e\u043d\u044f \u0438 \u0449\u0438\u0442\u044b',
+  goods_services: '\u0422\u043e\u0432\u0430\u0440\u044b \u0438 \u0443\u0441\u043b\u0443\u0433\u0438',
+  magic_item: '\u0412\u043e\u043b\u0448\u0435\u0431\u043d\u044b\u0435 \u043f\u0440\u0435\u0434\u043c\u0435\u0442\u044b',
+  artifact: '\u0410\u0440\u0442\u0435\u0444\u0430\u043a\u0442\u044b',
+  affliction: '\u041d\u0435\u0434\u0443\u0433\u0438',
+  animal_companion: '\u0412\u0435\u0440\u043d\u044b\u0435 \u0437\u0432\u0435\u0440\u0438',
+  trap: '\u041b\u043e\u0432\u0443\u0448\u043a\u0438',
+  haunt: '\u0412\u0438\u0434\u0435\u043d\u0438\u044f',
+  rules: '\u041f\u0440\u0430\u0432\u0438\u043b\u0430',
+  god: '\u0411\u043e\u0433\u0438',
+  domain: '\u0421\u0444\u0435\u0440\u044b',
+  order: '\u041e\u0440\u0434\u0435\u043d\u044b',
+  creature: '\u0421\u0443\u0449\u0435\u0441\u0442\u0432\u0430',
+};
+
+const TXT_HOME = '\u0413\u043b\u0430\u0432\u043d\u0430\u044f';
+const TXT_SEARCH = '\u0420\u0430\u0441\u0448\u0438\u0440\u0435\u043d\u043d\u044b\u0439 \u043f\u043e\u0438\u0441\u043a';
+const TXT_STATUS = '\u0421\u0442\u0430\u0442\u0443\u0441 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0430';
+const TXT_RU_ROOT = '\u0420\u0443\u0441\u0441\u043a\u0438\u0439 \u0441\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u0438\u043a (RU)';
+const { items } = getDbHomeRows();
+const treeMap: Record<'RU' | 'ENG', Map<string, Map<string, number>>> = {
+  RU: new Map(),
+  ENG: new Map(),
+};
+for (const it of items) {
+  const lang = it.lang.toUpperCase() === 'ENG' ? 'ENG' : 'RU';
+  const sec = String(it.section || '').toLowerCase();
+  if (!sec || HIDDEN_SECTIONS.has(sec)) continue;
+  const book = String(it.book || 'core_rulebook');
+  const secMap = treeMap[lang].get(sec) || new Map<string, number>();
+  secMap.set(book, (secMap.get(book) || 0) + 1);
+  treeMap[lang].set(sec, secMap);
+}
+const langNodes = (['RU', 'ENG'] as const).map((lang) => {
+  const sections = Array.from(treeMap[lang].entries())
+    .map(([key, booksMap]) => {
+      const books = Array.from(booksMap.entries())
+        .map(([slug, count]) => {
+          const meta = getBookMeta(slug);
+          const title = lang === 'RU' ? meta.ruTitle || meta.engTitle : meta.engTitle || meta.ruTitle;
+          return { slug, title: title || slug, count };
+        })
+        .sort((a, b) => a.title.localeCompare(b.title, lang === 'RU' ? 'ru' : 'en'));
+      return { key, label: SECTION_LABELS[key] || key, count: books.reduce((a, b) => a + b.count, 0), books };
+    })
+    .sort((a, b) => a.label.localeCompare(b.label, 'ru'));
+  return { lang, title: lang === 'RU' ? TXT_RU_ROOT : 'English SRD (ENG)', total: sections.reduce((a, s) => a + s.count, 0), sections };
+});
+const currentPath = Astro.url.pathname.toLowerCase();
+---
+<aside class="site-sidebar" aria-label="Sidebar">
+  <div class="sb-scroll">
+    <div class="sb-top-links">
+      <AppLink href="/" class="sb-link">{TXT_HOME}</AppLink>
+      <AppLink href="/search" class="sb-link">{TXT_SEARCH}</AppLink>
+      <AppLink href="/status" class="sb-link">{TXT_STATUS}</AppLink>
+    </div>
+    <div class="sb-tree">
+      {langNodes.map((ln) => {
+        const langOpen = currentPath.includes(`/${ln.lang.toLowerCase()}/`) || (ln.lang === 'RU' && !currentPath.includes('/eng/'));
+        return (
+          <details class="sb-lvl-1" open={langOpen}>
+            <summary><span>{ln.title}</span><span class="sb-cnt">{ln.total}</span></summary>
+            <div class="sb-children">
+              {ln.sections.map((sec) => (
+                <details class="sb-lvl-2" open={langOpen && currentPath.includes(`/${sec.key.toLowerCase()}`)}>
+                  <summary><span>{sec.label}</span><span class="sb-cnt">{sec.count}</span></summary>
+                  <ul class="sb-books">
+                    {sec.books.map((bk) => {
+                      const href = `/${ln.lang}/${bk.slug}/${sec.key}`;
+                      return (
+                        <li>
+                          <AppLink href={href} class={currentPath.includes(href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}>
+                            <span class="sb-book-title">{bk.title}</span>
+                            <span class="sb-cnt">{bk.count}</span>
+                          </AppLink>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </details>
+              ))}
+            </div>
+          </details>
+        );
+      })}
+    </div>
+  </div>
+  <div class="sb-footer">
+    <AppLink href="/ogl" class={currentPath.endsWith('/ogl') || currentPath.endsWith('/ogl/') ? 'sb-ogl active' : 'sb-ogl'}>OGL</AppLink>
+  </div>
+</aside>
+<style>
+  .site-sidebar { width: 265px; flex-shrink: 0; background: #faf6ef; border-right: 1px solid var(--border, #d8cfc2); display: flex; flex-direction: column; justify-content: space-between; position: sticky; top: 0; height: calc(100vh - 56px); overflow: hidden; font-size: 0.87rem; box-sizing: border-box; }
+  .sb-scroll { overflow-y: auto; padding: 0.65rem; }
+  .sb-top-links { display: flex; flex-direction: column; gap: 0.2rem; padding-bottom: 0.55rem; margin-bottom: 0.55rem; border-bottom: 1px solid var(--border, #d8cfc2); }
+  .sb-link { display: block; padding: 0.3rem 0.45rem; border-radius: 4px; color: var(--accent, #6d1f1f); text-decoration: none; font-weight: 600; }
+  .sb-link:hover { background: #efe7da; }
+  .sb-lvl-1, .sb-lvl-2 { margin-bottom: 0.25rem; }
+  .sb-lvl-1 > summary, .sb-lvl-2 > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 0.35rem; padding: 0.32rem 0.45rem; border-radius: 4px; user-select: none; }
+  .sb-lvl-1 > summary::-webkit-details-marker, .sb-lvl-2 > summary::-webkit-details-marker { display: none; }
+  .sb-lvl-1 > summary::before, .sb-lvl-2 > summary::before { content: '\25b8'; font-size: 0.72rem; color: var(--muted, #6f6559); margin-right: 0.2rem; }
+  .sb-lvl-1[open] > summary::before, .sb-lvl-2[open] > summary::before { content: '\25be'; }
+  .sb-lvl-1 > summary { font-weight: 700; color: var(--text, #2b241d); background: #f1e9dc; }
+  .sb-lvl-2 > summary { font-weight: 600; color: var(--text, #2b241d); }
+  .sb-lvl-2 > summary:hover { background: #efe7da; }
+  .sb-children { padding-left: 0.5rem; margin-top: 0.2rem; border-left: 1px solid var(--border, #d8cfc2); }
+  .sb-books { list-style: none; margin: 0.15rem 0 0.35rem 0.4rem; padding: 0 0 0 0.4rem; border-left: 1px dashed var(--border, #d8cfc2); }
+  .sb-book-link { display: flex; justify-content: space-between; align-items: baseline; gap: 0.35rem; padding: 0.22rem 0.35rem; border-radius: 4px; text-decoration: none; color: var(--text, #2b241d); font-size: 0.81rem; }
+  .sb-book-link:hover, .sb-book-link.active { background: #e9dfd0; color: var(--accent, #6d1f1f); font-weight: 600; }
+  .sb-book-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sb-cnt { font-size: 0.73rem; color: var(--muted, #6f6559); margin-left: auto; flex-shrink: 0; }
+  .sb-footer { border-top: 1px solid var(--border, #d8cfc2); padding: 0.5rem 0.65rem; background: #f3ece0; }
+  .sb-ogl { display: block; text-align: center; padding: 0.35rem 0.5rem; border-radius: 4px; font-weight: 700; letter-spacing: 0.04em; color: var(--accent, #6d1f1f); text-decoration: none; border: 1px solid var(--border, #d8cfc2); background: #fff; }
+  .sb-ogl:hover, .sb-ogl.active { background: var(--accent, #6d1f1f); color: #fff; }
+  @media (max-width: 900px) { .site-sidebar { width: 100%; position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border, #d8cfc2); } }
+</style>

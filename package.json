@@ -9,7 +9,9 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "sync:ogl": "python scripts/sync_ogl_copyrights.py",
+    "predev": "python scripts/sync_ogl_copyrights.py"
   },
   "dependencies": {
     "astro": "^7.5.1",

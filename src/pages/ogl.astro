@@ -1,0 +1,138 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../lib/booksCatalog.ts';
+import { getDbHomeRows } from '../lib/psrdDb.ts';
+
+type BookRecord = { slug: string; engTitle: string; ruTitle: string; year: string; publisher: string; authors: string[] };
+const bookMap = new Map<string, BookRecord>();
+const booksJsonPath = path.join(process.cwd(), 'data', 'books.json');
+if (fs.existsSync(booksJsonPath)) {
+  try {
+    const parsed = JSON.parse(fs.readFileSync(booksJsonPath, 'utf-8'));
+    for (const [slug, meta] of Object.entries<any>(parsed?.books || {})) {
+      bookMap.set(slug, {
+        slug,
+        engTitle: String(meta?.engTitle || meta?.title || slug).trim(),
+        ruTitle: String(meta?.ruTitle || '').trim(),
+        year: String(meta?.year || meta?.releaseYear || '').trim(),
+        publisher: String(meta?.publisher || 'Paizo Inc.').trim(),
+      });
+    }
+  } catch {}
+}
+for (const it of getDbHomeRows().items) {
+  const slug = String(it.book || '').trim();
+  if (!slug || bookMap.has(slug)) continue;
+  const meta = getBookMeta(slug);
+  bookMap.set(slug, {
+    slug,
+    engTitle: meta.engTitle || slug.replace(/_/g, ' '),
+    ruTitle: meta.ruTitle || '',
+    year: '',
+    publisher: 'Paizo Inc.',
+  });
+}
+const oglCachePath = path.join(process.cwd(), 'data', 'ogl_copyrights.json');
+let oglCache: Record<string, any> = {};
+if (fs.existsSync(oglCachePath)) {
+  try {
+    oglCache = JSON.parse(fs.readFileSync(oglCachePath, 'utf-8'));
+  } catch {}
+}
+const SKIP_BOOK_SLUGS = new Set(['pfsrd', 'other', 'unknown']);
+const normGroupKey = (title: string): string => {
+  const clean = title.trim().toLowerCase();
+  const pfs = clean.match(/^(pathfinder society scenario\s*#\d+-\d+)\b/);
+  return pfs ? pfs[1] : clean;
+};
+
+const dedupByTitle = new Map<string, BookRecord>();
+for (const bk of bookMap.values()) {
+  const slugLow = bk.slug.trim().toLowerCase();
+  const tk = bk.engTitle.trim().toLowerCase();
+  if (SKIP_BOOK_SLUGS.has(slugLow) || SKIP_BOOK_SLUGS.has(tk)) continue;
+  const hit = oglCache[tk] || {};
+  const candidate: BookRecord = {
+    ...bk,
+    year: bk.year || String(hit.year || '').trim(),
+    publisher: bk.publisher || String(hit.publisher || 'Paizo Inc.').trim(),
+    authors: Array.isArray(hit.authors) ? hit.authors : [],
+  };
+  const gk = normGroupKey(bk.engTitle);
+  const prev = dedupByTitle.get(gk);
+  if (!prev) {
+    dedupByTitle.set(gk, candidate);
+    continue;
+  }
+  const preferNew = candidate.engTitle.length > prev.engTitle.length;
+  const primary = preferNew ? candidate : prev;
+  const secondary = preferNew ? prev : candidate;
+  dedupByTitle.set(gk, {
+    ...primary,
+    year: primary.year || secondary.year,
+    publisher: primary.publisher || secondary.publisher,
+    authors: primary.authors.length ? primary.authors : secondary.authors,
+  });
+}
+const allBooks = Array.from(dedupByTitle.values()).sort((a, b) =>
+  a.engTitle.localeCompare(b.engTitle, 'en')
+);
+const TXT_HOME = '\u0413\u043b\u0430\u0432\u043d\u0430\u044f';
+const TXT_INTRO_1 = '\u0414\u0430\u043d\u043d\u044b\u0439 \u0441\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u0438\u043a \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u0435\u0442 Open Game Content \u043d\u0430 \u0443\u0441\u043b\u043e\u0432\u0438\u044f\u0445 \u043b\u0438\u0446\u0435\u043d\u0437\u0438\u0438';
+const TXT_INTRO_2 = '\u041d\u0438\u0436\u0435 \u043f\u0435\u0440\u0435\u0447\u0438\u0441\u043b\u0435\u043d\u044b \u0432\u0441\u0435 \u043a\u043d\u0438\u0433\u0438-\u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0438 \u0438\u0437 \u043b\u043e\u043a\u0430\u043b\u044c\u043d\u043e\u0439 \u0431\u0430\u0437\u044b \u0441\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u0438\u043a\u0430';
+---
+<Layout title="Open Game License (OGL v1.0a)">
+  <div class="breadcrumbs" style="margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted);">
+    <AppLink href="/">{TXT_HOME}</AppLink> / <span>OGL</span>
+  </div>
+  <article class="card ogl-doc">
+    <h1>Open Game License Version 1.0a</h1>
+    <p class="ogl-note">{TXT_INTRO_1} <strong>Open Game License Version 1.0a</strong> (Wizards of the Coast, Inc.). {TXT_INTRO_2} ({allBooks.length}).</p>
+    <h2>Designation of Product Identity &amp; Open Game Content</h2>
+    <p><strong>Product Identity:</strong> All trademarks, registered trademarks, proper nouns (characters, deities, locations, etc., and terms derived from them), artworks, characters, dialogue, locations, organizations, plots, storylines, and trade dress are Product Identity under Section 1(e) of the Open Game License v1.0a and are not Open Game Content.</p>
+    <p><strong>Open Game Content:</strong> Except for Product Identity, the game mechanics of the Pathfinder Roleplaying Game reference entries included in this site are Open Game Content under Section 1(d) of the Open Game License v1.0a.</p>
+    <h2>OPEN GAME LICENSE Version 1.0a</h2>
+    <p>The following text is the property of Wizards of the Coast, Inc. and is Copyright 2000 Wizards of the Coast, Inc (&ldquo;Wizards&rdquo;). All Rights Reserved.</p>
+    <ol class="ogl-clauses">
+      <li><strong>Definitions:</strong> (a) &ldquo;Contributors&rdquo; means the copyright and/or trademark owners who have contributed Open Game Content; (b) &ldquo;Derivative Material&rdquo; means copyrighted material including derivative works and translations (including into other computer languages), potation, modification, correction, addition, extension, upgrade, improvement, compilation, abridgment or other form in which an existing work may be recast, transformed or adapted; (c) &ldquo;Distribute&rdquo; means to reproduce, license, rent, lease, sell, broadcast, publicly display, transmit or otherwise distribute; (d) &ldquo;Open Game Content&rdquo; means the game mechanic and includes the methods, procedures, processes and routines to the extent such content does not embody the Product Identity and is an enhancement over the prior art and any additional content clearly identified as Open Game Content by the Contributor, and means any work covered by this License, including translations and derivative works under copyright law, but specifically excludes Product Identity. (e) &ldquo;Product Identity&rdquo; means product and product line names, logos and identifying marks including trade dress; artifacts, creatures, characters, stories, storylines, plots, thematic elements, dialogue, incidents, language, artwork, symbols, designs, depictions, likenesses, formats, poses, concepts, themes and graphic, photographic and other visual or audio representations; names and descriptions of characters, spells, enchantments, personalities, teams, personas, likenesses and special abilities; places, locations, environments, creatures, equipment, magical or supernatural abilities or effects, logos, symbols, or graphic designs; and any other trademark or registered trademark clearly identified as Product identity by the owner of the Product Identity, and which specifically excludes the Open Game Content; (f) &ldquo;Trademark&rdquo; means the logos, names, mark, sign, motto, designs that are used by a Contributor to identify itself or its products or the associated products contributed to the Open Game License by the Contributor; (g) &ldquo;Use&rdquo;, &ldquo;Used&rdquo; or &ldquo;Using&rdquo; means to use, Distribute, copy, edit, format, modify, translate and otherwise create Derivative Material of Open Game Content; (h) &ldquo;You&rdquo; or &ldquo;Your&rdquo; means the licensee in terms of this agreement.</li>
+      <li><strong>The License:</strong> This License applies to any Open Game Content that contains a notice indicating that the Open Game Content may only be Used under and in terms of this License. You must affix such a notice to any Open Game Content that you Use. No terms may be added to or subtracted from this License except as described by the License itself. No other terms or conditions may be applied to any Open Game Content distributed using this License.</li>
+      <li><strong>Offer and Acceptance:</strong> By Using the Open Game Content You indicate Your acceptance of the terms of this License.</li>
+      <li><strong>Grant and Consideration:</strong> In consideration for agreeing to use this License, the Contributors grant You a perpetual, worldwide, royalty-free, non-exclusive license with the exact terms of this License to Use, the Open Game Content.</li>
+      <li><strong>Representation of Authority to Contribute:</strong> If You are contributing original material as Open Game Content, You represent that Your Contributions are Your original creation and/or You have sufficient rights to grant the rights conveyed by this License.</li>
+      <li><strong>Notice of License Copyright:</strong> You must update the COPYRIGHT NOTICE portion of this License to include the exact text of the COPYRIGHT NOTICE of any Open Game Content You are copying, modifying or distributing, and You must add the title, the copyright date, and the copyright holder&rsquo;s name to the COPYRIGHT NOTICE of any original Open Game Content you Distribute.</li>
+      <li><strong>Use of Product Identity:</strong> You agree not to Use any Product Identity, including as an indication as to compatibility, except as expressly licensed in another, independent Agreement with the owner of each element of that Product Identity. You agree not to indicate compatibility or co-adaptability with any Trademark or Registered Trademark in conjunction with a work containing Open Game Content except as expressly licensed in another, independent Agreement with the owner of such Trademark or Registered Trademark. The use of any Product Identity in Open Game Content does not constitute a challenge to the ownership of that Product Identity. The owner of any Product Identity used in Open Game Content shall retain all rights, title and interest in and to that Product Identity.</li>
+      <li><strong>Identification:</strong> If you distribute Open Game Content You must clearly indicate which portions of the work that you are distributing are Open Game Content.</li>
+      <li><strong>Updating the License:</strong> Wizards or its designated Agents may publish updated versions of this License. You may use any authorized version of this License to copy, modify and distribute any Open Game Content originally distributed under any version of this License.</li>
+      <li><strong>Copy of this License:</strong> You MUST include a copy of this License with every copy of the Open Game Content You distribute.</li>
+      <li><strong>Use of Contributor Credits:</strong> You may not market or advertise the Open Game Content using the name of any Contributor unless You have written permission from the Contributor to do so.</li>
+      <li><strong>Inability to Comply:</strong> If it is impossible for You to comply with any of the terms of this License with respect to some or all of the Open Game Content due to statute, judicial order, or governmental regulation then You may not Use any Open Game Material so affected.</li>
+      <li><strong>Termination:</strong> This License will terminate automatically if You fail to comply with all terms herein and fail to cure such breach within 30 days of becoming aware of the breach. All sublicenses shall survive the termination of this License.</li>
+      <li><strong>Reformation:</strong> If any provision of this License is held to be unenforceable, such provision shall be reformed only to the extent necessary to make it enforceable.</li>
+      <li>
+        <strong>COPYRIGHT NOTICE:</strong>
+        <ul class="ogl-copyrights">
+          <li>Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.</li>
+          <li>System Reference Document Copyright 2000, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, based on material by E. Gary Gygax and Dave Arneson.</li>
+          {allBooks.map((bk) => (
+            <li>
+              <strong>{bk.engTitle}</strong>
+              {bk.ruTitle && bk.ruTitle !== bk.engTitle ? ` (${bk.ruTitle})` : ''}
+              {' '}&copy; {bk.year ? `${bk.year}, ` : ''}{bk.publisher.replace(/\.+$/, '')}{bk.authors.length > 0 ? `; ${bk.authors.length === 1 ? 'Author' : 'Authors'}: ${bk.authors.join(', ')}` : ''}.
+            </li>
+          ))}
+        </ul>
+      </li>
+    </ol>
+  </article>
+  <style>
+    .ogl-doc h1 { margin: 0 0 0.75rem 0; color: var(--accent); }
+    .ogl-doc h2 { margin: 1.25rem 0 0.5rem 0; font-size: 1.05rem; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 0.25rem; }
+    .ogl-doc p, .ogl-clauses li { line-height: 1.6; font-size: 0.92rem; text-align: justify; hyphens: auto; }
+    .ogl-clauses { padding-left: 1.35rem; display: flex; flex-direction: column; gap: 0.55rem; }
+    .ogl-copyrights { margin: 0.5rem 0 0 0; padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.28rem; text-align: left; }
+    .ogl-note { background: #faf6ef; border-left: 3px solid var(--accent); padding: 0.65rem 0.9rem; border-radius: 4px; }
+  </style>
+</Layout>
