@@ -3053,12 +3053,28 @@ export function getDbAbilities(): DbAbilityEntry[] {
                a.description, a.body,
                p.type AS p_type, p.name AS p_name,
                gp.type AS gp_type, gp.name AS gp_name,
-               ggp.type AS ggp_type, ggp.name AS ggp_name
+               ggp.type AS ggp_type, ggp.name AS ggp_name,
+               gggp.type AS gggp_type, gggp.name AS gggp_name
              FROM sections a
              LEFT JOIN sections p ON p.section_id = a.parent_id
              LEFT JOIN sections gp ON gp.section_id = p.parent_id
              LEFT JOIN sections ggp ON ggp.section_id = gp.parent_id
-             WHERE LOWER(TRIM(a.type)) = 'ability'
+             LEFT JOIN sections gggp ON gggp.section_id = ggp.parent_id
+             WHERE (
+               LOWER(TRIM(a.type)) = 'ability'
+               OR (
+                 LOWER(TRIM(a.type)) = 'section'
+                 AND LOWER(TRIM(COALESCE(a.subtype, ''))) IN (
+                   'alchemist_discovery', 'ninja_trick', 'rogue_talent',
+                   'rogue_advanced_talent', 'barbarian_rage_power',
+                   'arcanist_exploit', 'arcanist_greater_exploit',
+                   'magus_arcana', 'witch_hex', 'witch_major_hex',
+                   'witch_grand_hex', 'shaman_hex', 'gunslinger_deed',
+                   'swashbuckler_deed', 'investigator_talent',
+                   'slayer_talent', 'slayer_advanced_talent'
+                 )
+               )
+             )
                AND COALESCE(TRIM(a.name), '') <> ''
              ORDER BY a.lft ASC`
           )
@@ -3107,11 +3123,25 @@ export function getDbAbilities(): DbAbilityEntry[] {
                 [r.p_type, r.p_name],
                 [r.gp_type, r.gp_name],
                 [r.ggp_type, r.ggp_name],
+                [r.gggp_type, r.gggp_name],
               ]
                 .map(([t, n]) => [String(t || "").trim().toLowerCase(), String(n || "").trim()])
                 .filter(([, n]) => Boolean(n));
-              const owner = chain.find(([t]) =>
-                ["class", "class_archetype", "race", "creature"].includes(t)
+              const anc = db
+                .prepare(
+                  `SELECT name FROM sections
+                   WHERE lft < ? AND rgt > ?
+                     AND LOWER(TRIM(type)) IN (
+                       'class', 'prestige', 'npc', 'class_archetype',
+                       'race', 'creature', 'animal_companion'
+                     )
+                     AND COALESCE(TRIM(name), '') <> ''
+                   ORDER BY lft DESC
+                   LIMIT 1`
+                )
+                .get(r.lft, r.rgt) as { name: string } | undefined;
+              const owner = anc?.name?.trim() || chain.find(([t]) =>
+                ["class", "prestige", "npc", "class_archetype", "race", "creature", "animal_companion"].includes(t)
               )?.[1];
               const section = chain[0]?.[1];
               return Array.from(new Set([owner, section].filter(Boolean))).join(" — ");
