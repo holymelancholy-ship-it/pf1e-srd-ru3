@@ -61,7 +61,7 @@ type BookRow = {
 };
 type IssueTuple = [string, string, string, string, string, 'partial' | 'none'];
 
-const HIDDEN_SECTIONS = new Set(['mythic_spell', 'resource', 'kingdom_resource', 'army', 'vehicle', 'drawback', 'settlement']);
+const HIDDEN_SECTIONS = new Set(['ability', 'mythic_spell', 'resource', 'kingdom_resource', 'army', 'vehicle', 'drawback', 'settlement']);
 const baseDocs = getDbSearchIndex().filter(
   (d) => !HIDDEN_SECTIONS.has(String(d.c || '').toLowerCase())
 );

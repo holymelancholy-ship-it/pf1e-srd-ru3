@@ -23,7 +23,7 @@ export const GET: APIRoute = () => {
   const seenContent = new Set<string>();
   const docs: SearchDoc[] = [];
 
-  const hiddenSections = new Set(['mythic_spell', 'resource', 'kingdom_resource', 'army', 'vehicle', 'drawback', 'settlement']);
+  const hiddenSections = new Set(['ability', 'mythic_spell', 'resource', 'kingdom_resource', 'army', 'vehicle', 'drawback', 'settlement']);
   for (const raw of getDbSearchIndex()) {
     if (hiddenSections.has(String(raw.c || '').toLowerCase())) continue;
     const t = stripHtml(raw.t);

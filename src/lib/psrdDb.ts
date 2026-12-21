@@ -437,7 +437,7 @@ export function getDbHomeRows(): {
 
   const seenAb = new Set<string>();
   for (const ab of getDbAbilities()) {
-    if (ab.lang !== "ENG") continue;
+    continue;
     const ak = `${ab.book}/${ab.slug}`;
     if (seenAb.has(ak)) continue;
     seenAb.add(ak);
