@@ -1,0 +1,114 @@
+---
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+import { getDbAbilities, type DbAbilityEntry } from '../../../../lib/psrdDb.ts';
+
+const ABILITY_TYPE_LABELS: Record<string, string> = {
+  Su: '\u0421\u0432 (Su)',
+  Sp: '\u041f\u0441 (Sp)',
+  Ex: '\u042d\u043a\u0441 (Ex)',
+};
+
+export function getStaticPaths() {
+  const seen = new Set<string>();
+  const paths: Array<{
+    params: { lang: string; book: string; slug: string };
+    props: { current: DbAbilityEntry };
+  }> = [];
+  for (const item of getDbAbilities()) {
+    const key = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item },
+    });
+  }
+  return paths;
+}
+
+const { lang = 'ENG', book = '' } = Astro.params;
+const { current } = Astro.props;
+const meta = getBookMeta(book);
+const bookTitle = lang === 'RU' ? meta.ruTitle : meta.engTitle;
+
+const allAbilities = getDbAbilities();
+const isEngPage = lang.toUpperCase() === 'ENG';
+const peerLang = isEngPage ? 'RU' : 'ENG';
+const peer = allAbilities.find(
+  (a) => a.lang === peerLang && a.book === current.book && a.slug === current.slug
+);
+
+const ruEntry = isEngPage ? peer : current;
+const engEntry = isEngPage ? current : peer;
+const ruHtml = ruEntry?.body || '';
+const engHtml = engEntry?.body || '';
+const hasBothLangs = Boolean(ruHtml.trim() && engHtml.trim());
+const initialMode = isEngPage ? 'eng' : 'ru';
+const abTypeLabel = current.abilityType
+  ? ABILITY_TYPE_LABELS[current.abilityType] || current.abilityType
+  : '';
+const subtitle = [current.subtype, current.parentName].filter(Boolean).join(' \u2014 ');
+---
+<Layout title={`${current.title} ? ${bookTitle}`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/ability`}>Классовые способности</AppLink>
+  </div>
+  <article class="card ab-card" data-view={initialMode}>
+    <header class="ab-header">
+      <div>
+        <h1>{current.title}{abTypeLabel ? ` (${abTypeLabel})` : ''}</h1>
+        {engEntry && engEntry.title !== current.title && (
+          <div class="eng-subtitle">{engEntry.title}</div>
+        )}
+        {subtitle && <div class="ab-meta">{subtitle}</div>}
+      </div>
+      {hasBothLangs && (
+        <div class="lang-switcher">
+          <button type="button" data-mode="ru" class={initialMode === 'ru' ? 'active' : ''}>RU</button>
+          <button type="button" data-mode="eng" class={initialMode === 'eng' ? 'active' : ''}>ENG</button>
+          <button type="button" data-mode="both">RU + ENG</button>
+        </div>
+      )}
+    </header>
+    <div class="ab-grid">
+      {ruHtml && <div class="ab-body col-ru" set:html={ruHtml} />}
+      {engHtml && <div class="ab-body col-eng" set:html={engHtml} />}
+    </div>
+  </article>
+  <script is:inline>
+    const card = document.querySelector('.ab-card');
+    const btns = card ? card.querySelectorAll('.lang-switcher button') : [];
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-mode') || 'ru';
+        card.setAttribute('data-view', mode);
+        btns.forEach((b) => b.classList.toggle('active', b === btn));
+      });
+    });
+  </script>
+  <style>
+    .ab-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      padding-bottom: 0.75rem;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid var(--accent);
+    }
+    .ab-header h1 { margin: 0; color: var(--accent); }
+    .eng-subtitle { color: var(--muted); font-style: italic; margin-top: 0.15rem; }
+    .ab-meta { margin-top: 0.25rem; color: var(--muted); font-size: 0.9rem; }
+    .lang-switcher { display: flex; gap: 0.25rem; border: 1px solid var(--border); border-radius: 4px; padding: 0.15rem; }
+    .lang-switcher button { border: none; background: transparent; color: var(--accent); padding: 0.25rem 0.6rem; cursor: pointer; border-radius: 3px; }
+    .lang-switcher button.active { background: var(--accent); color: #fff; }
+    .ab-card[data-view="ru"] .col-eng,
+    .ab-card[data-view="eng"] .col-ru { display: none; }
+    .ab-card[data-view="both"] .ab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .ab-body :global(p) { text-align: justify; hyphens: auto; line-height: 1.65; margin: 0 0 0.5rem 0; }
+  </style>
+</Layout>

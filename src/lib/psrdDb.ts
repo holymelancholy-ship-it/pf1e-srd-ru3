@@ -75,6 +75,9 @@ function normalizeSection(
   rawSubtype?: string | null,
   rawHint?: string | null
 ): string | null {
+  const rawKey = String(rawType || "").trim().toLowerCase();
+  if (rawKey === "god" || rawKey === "domain" || rawKey === "order") return rawKey;
+
   if (!rawType) return null;
   const sub = (rawSubtype || "").trim().toLowerCase();
   const hint = (rawHint || "").trim().toLowerCase();
@@ -388,7 +391,85 @@ export function getDbHomeRows(): {
     }
   }
 
-  return { hasRu, hasEng, items };
+    const existingAbilities = new Set(
+    items
+      .filter((it) => it.section === "ability")
+      .map((it) => `${it.lang}/${it.book}/${it.slug}`)
+  );
+  for (const ab of getDbAbilities()) {
+    const ak = `${ab.lang}/${ab.book}/${ab.slug}`;
+    if (existingAbilities.has(ak)) continue;
+    existingAbilities.add(ak);
+    items.push({
+      lang: ab.lang,
+      book: ab.book,
+      section: "ability",
+      slug: ab.slug,
+      title: ab.title,
+    });
+  }
+
+  const existingRules = new Set(
+    items
+      .filter((it) => it.section === "rules")
+      .map((it) => `${it.lang}/${it.book}/${it.slug}`)
+  );
+  for (const rule of getDbRules()) {
+    if (rule.lang !== "ENG") continue;
+    const rk = `${rule.lang}/${rule.book}/${rule.slug}`;
+    if (existingRules.has(rk)) continue;
+    existingRules.add(rk);
+    items.push({
+      lang: rule.lang,
+      book: rule.book,
+      section: "rules",
+      slug: rule.slug,
+      title: rule.title,
+    });
+  }
+
+
+  const filteredItems = items.filter(
+    (it) => !(it.lang === "ENG" && it.section === "ability")
+  );
+  items.length = 0;
+  items.push(...filteredItems);
+
+  const seenAb = new Set<string>();
+  for (const ab of getDbAbilities()) {
+    if (ab.lang !== "ENG") continue;
+    const ak = `${ab.book}/${ab.slug}`;
+    if (seenAb.has(ak)) continue;
+    seenAb.add(ak);
+    items.push({
+      lang: "ENG",
+      book: ab.book,
+      section: "ability",
+      slug: ab.slug,
+      title: ab.title,
+    });
+  }
+
+  for (const cat of ["domain", "order"] as const) {
+    const seenCat = new Set<string>();
+    for (const ru of getDbEntriesByCategory(cat)) {
+      if (ru.lang !== "RU") continue;
+      const peer = getEngDomainOrOrderPeer(cat, ru.slug);
+      if (!peer) continue;
+      const ck = `${ru.book}/${ru.slug}`;
+      if (seenCat.has(ck)) continue;
+      seenCat.add(ck);
+      items.push({
+        lang: "ENG",
+        book: ru.book,
+        section: cat,
+        slug: ru.slug,
+        title: peer.title,
+      });
+    }
+  }
+
+return { hasRu, hasEng, items };
 }
 
 export function getDbSearchIndex(): SearchIndexDoc[] {
@@ -1434,28 +1515,69 @@ export function getDbCreatures(): DbCreatureEntry[] {
     }
   }
 
-  for (const ru of getDbEntriesByCategory("creature")) {
-    if (ru.lang !== "RU") continue;
-    const engPeer = out.find(
-      (e) => e.lang === "ENG" && e.book === ru.book && e.slug === ru.slug
-    );
-    out.push({
-      lang: "RU",
-      book: ru.book,
-      slug: ru.slug,
-      title: ru.title,
-      engName: ru.engName || engPeer?.engName || "",
-      translator: ru.translator || "",
-      subtype: engPeer?.subtype || "",
-      data: {
-        ...(engPeer?.data ?? {}),
-        name: ru.title,
-        name_ru: ru.title,
-        engName: ru.engName || engPeer?.engName || "",
-        body_ru: ru.body,
-        translator: ru.translator || "",
-      },
-    });
+  const tPath = path.join(DATA_DIR, "translations.db");
+  if (fs.existsSync(tPath)) {
+    const tdb = new Database(tPath, { readonly: true });
+    try {
+      const hasTables = tdb
+        .prepare(
+          `SELECT COUNT(*) AS cnt FROM sqlite_master
+           WHERE type = 'table' AND name IN ('ru_sections', 'ru_creature_details')`
+        )
+        .get() as { cnt: number };
+
+      if (hasTables.cnt === 2) {
+        const rows = tdb
+          .prepare(
+            `SELECT
+               s.subtype, s.name, s.source, s.description, s.body, s.url, s.source_key, s.translator,
+               d.*
+             FROM ru_sections s
+             LEFT JOIN ru_creature_details d ON d.section_id = s.section_id
+             WHERE LOWER(TRIM(s.type)) = 'creature'
+               AND s.parent_id IS NULL
+               AND COALESCE(TRIM(s.name), '') <> ''`
+          )
+          .all() as Array<Record<string, any>>;
+
+        for (const r of rows) {
+          const book = normalizeBookSlug(String(r.source || "bestiary_1"));
+          const slug = toSlug(String(r.url || r.name || r.source_key || "creature"));
+          const engPeer =
+            out.find((e) => e.lang === "ENG" && e.book === book && e.slug === slug) ??
+            out.find((e) => e.lang === "ENG" && e.slug === slug);
+
+          const ruDetails: Record<string, any> = {};
+          for (const [k, v] of Object.entries(r)) {
+            if (k === "creature_details_id" || k === "section_id") continue;
+            if (v !== null && v !== undefined && String(v).trim() !== "") {
+              ruDetails[k] = String(v).trim();
+            }
+          }
+
+          out.push({
+            lang: "RU",
+            book,
+            slug,
+            title: String(r.name || slug).trim(),
+            engName: engPeer?.engName || "",
+            translator: String(r.translator || "").trim(),
+            subtype: String(r.subtype || r.creature_type || engPeer?.subtype || "").trim(),
+            data: {
+              ...ruDetails,
+              name: String(r.name || slug).trim(),
+              name_ru: String(r.name || slug).trim(),
+              engName: engPeer?.engName || "",
+              description: String(r.description || "").trim(),
+              body_ru: String(r.body || "").trim(),
+              translator: String(r.translator || "").trim(),
+            },
+          });
+        }
+      }
+    } finally {
+      tdb.close();
+    }
   }
 
   cachedCreatures = out;
@@ -2633,4 +2755,509 @@ export function getDbTraps(): DbTrapEntry[] {
 
   cachedTraps = out;
   return out;
+}
+
+export interface DbRuleEntry {
+  lang: string;
+  book: string;
+  slug: string;
+  title: string;
+  engName: string;
+  translator: string;
+  body: string;
+  engBody?: string;
+  ruBody?: string;
+}
+
+const RULE_SLUG_ALIASES: Record<string, string> = {
+  rules_archetype: "archetype",
+  bestiary_description: "introduction",
+  ability: "ability_scores",
+  bestiary_animal_companion_description: "animal_companion",
+  common_dictionary: "common_terms",
+  game_example: "example",
+  magic_items_armor: "armor",
+  magic_items_artifacts: "artifacts",
+  magic_items_magic_item_creation: "magic_item_creation",
+  magic_items_magic_item_descriptions: "magic_item_descriptions",
+  magic_items_magic_items_on_the_body: "magic_items_on_the_body",
+  magic_items_potions: "potions",
+  magic_items_rings: "rings",
+  magic_items_rods: "rods",
+  magic_items_saving_throws_against_magic_item_powers: "saving_throws_against_magic_item_powers",
+  magic_items_scrolls: "scrolls",
+  magic_items_staves: "staves",
+  magic_items_wands: "wands",
+  magic_items_weapons: "weapons",
+  rules_class: "classes",
+  rules_feat: "feats",
+  rules_npc: "creating_npcs",
+  rules_skill: "using_skills",
+  rules_trait: "traits",
+  how_combat_works: "combat",
+  actions_in_combat: "actions_in_combat",
+  combat_modifiers: "combat_modifiers",
+  combat_statistics: "combat_statistics",
+  injury_and_death: "injury_and_death",
+  movement_and_distance: "movement_position_and_distance",
+  movement: "movement",
+  special_initiative_actions: "special_initiative_actions",
+  special_attacks: "special_attacks",
+  special_abilities: "special_abilities",
+  big_and_little_creatures: "big_and_little_creatures_in_combat",
+  character_create: "generating_a_character",
+  rules_character_advancement: "character_advancement",
+  vital_statistics: "vital_statistics",
+  wealth_and_money: "wealth_and_money",
+  special_materials: "special_materials",
+  environmental_rules: "environment",
+  environment_hazards: "hazards",
+  the_planes: "the_planes",
+  building_adventure: "designing_encounters",
+  starting_campaign: "gamemastering",
+  ending_campaign: "gamemastering",
+  preparing_game: "gamemastering",
+  during_game: "gamemastering",
+  campaign_tips: "gamemastering",
+  rules_spell_arcane_spells: "arcane_spells",
+  rules_spell_divine_spells: "divine_spells",
+  rules_spell_casting_spells: "casting_spells",
+  rules_spell_spell_descriptions: "spell_descriptions",
+  rules_spell_schools: "school",
+  rules_spell_special_abilities: "special_abilities",
+  rules_spell_description: "magic",
+  rules_mythic_spells: "mythic_spells",
+  rules_mythic_description: "mythic_game",
+  rules_duels: "duels",
+  variant_rules_called_shots: "called_shots",
+  variant_rules_armor_as_damage_reduction: "armor_as_damage_reduction",
+  bestiary_appendix_universal_monster_rules: "universal_monster_rules",
+  bestiary_appendix_monster_creation: "monster_creation",
+  bestiary_appendix_monster_roles: "monster_roles",
+  bestiary_appendix_creature_types: "creature_types",
+  bestiary_appendix_encounter_tables: "encounter_tables",
+  bestiary_appendix_monsters_as_pcs: "monster_as_pcs",
+  bestiary_appendix_simple_template: "simple_templates",
+  bestiary_appendix_acquired_template: "acquired_templates",
+  bestiary_appendix_inherited_template: "inherited_templates",
+  bestiary_appendix_adding_racial_hit_dice: "adding_racial_hit_dice",
+  haunts_description: "haunts",
+  traps_description: "traps",
+  armors_description: "armor",
+  weapons_description: "weapons",
+};
+
+let cachedRules: DbRuleEntry[] | null = null;
+
+export function getDbRules(): DbRuleEntry[] {
+  if (cachedRules) return cachedRules;
+  const out: DbRuleEntry[] = [];
+  const subIndex = new Map<string, { title: string; body: string }>();
+  const psrdDir = path.join(DATA_DIR, "psrd");
+
+  if (fs.existsSync(psrdDir)) {
+    const files = fs
+      .readdirSync(psrdDir)
+      .filter((f) => /^book-.*\.db$/i.test(f))
+      .sort();
+
+    for (const file of files) {
+      const fallbackBook = normalizeBookSlug(file);
+      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      try {
+        const hasSec = db
+          .prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='sections'")
+          .get();
+        if (!hasSec) continue;
+
+        const rootList = db
+          .prepare(
+            `SELECT section_id, lft, rgt FROM sections
+             WHERE LOWER(TRIM(type)) = 'list' AND LOWER(TRIM(name)) = 'rules'
+             ORDER BY lft ASC LIMIT 1`
+          )
+          .get() as { section_id: number; lft: number; rgt: number } | undefined;
+        if (!rootList) continue;
+
+        const subStmt = db.prepare(
+          `SELECT name, body FROM sections
+           WHERE lft > ? AND rgt < ? AND COALESCE(TRIM(name), '') <> ''
+           ORDER BY lft ASC`
+        );
+
+        const allNodes = db
+          .prepare(
+            `SELECT section_id, parent_id, lft, rgt, type, name, source, body
+             FROM sections
+             WHERE lft > ? AND rgt < ? AND COALESCE(TRIM(name), '') <> ''
+             ORDER BY lft ASC`
+          )
+          .all(rootList.lft, rootList.rgt) as Array<{
+            section_id: number;
+            parent_id: number | null;
+            lft: number;
+            rgt: number;
+            type: string;
+            name: string;
+            source: string | null;
+            body: string | null;
+          }>;
+
+        for (const node of allNodes) {
+          const book = normalizeBookSlug(node.source || fallbackBook);
+          const slug = toSlug(node.name);
+          const parts: string[] = [];
+          if (node.body && node.body.trim()) parts.push(node.body.trim());
+          const subs = subStmt.all(node.lft, node.rgt) as Array<{
+            name: string;
+            body: string | null;
+          }>;
+          for (const sb of subs) {
+            if (sb.body && sb.body.trim()) {
+              parts.push(`<h3>${sb.name}</h3>\n${sb.body.trim()}`);
+            }
+          }
+          const combinedBody = parts.join("\n");
+          const bookKey = `${book}/${slug}`;
+          if (!subIndex.has(bookKey) && combinedBody) {
+            subIndex.set(bookKey, { title: node.name, body: combinedBody });
+          }
+          if (!subIndex.has(`*/${slug}`) && combinedBody) {
+            subIndex.set(`*/${slug}`, { title: node.name, body: combinedBody });
+          }
+
+          if (node.parent_id === rootList.section_id) {
+            out.push({
+              lang: "ENG",
+              book,
+              slug,
+              title: node.name,
+              engName: node.name,
+              translator: "",
+              body: combinedBody,
+              engBody: combinedBody,
+            });
+          }
+
+
+        }
+      } finally {
+        db.close();
+      }
+    }
+  }
+
+  for (const ru of getDbEntriesByCategory("rules")) {
+    if (ru.lang !== "RU") continue;
+    const aliasSlug = RULE_SLUG_ALIASES[ru.slug] || ru.slug;
+    const parts = ru.slug.split("_");
+    const tailSlug = parts.length > 2 ? parts.slice(-2).join("_") : ru.slug;
+    const peer =
+      subIndex.get(`${ru.book}/${aliasSlug}`) ||
+      subIndex.get(`${ru.book}/${ru.slug}`) ||
+      subIndex.get(`${ru.book}/${tailSlug}`) ||
+      subIndex.get(`*/${aliasSlug}`) ||
+      subIndex.get(`*/${ru.slug}`);
+
+    out.push({
+      lang: "RU",
+      book: ru.book,
+      slug: ru.slug,
+      title: ru.title,
+      engName: ru.engName || peer?.title || "",
+      translator: ru.translator || "",
+      body: ru.body || "",
+      engBody: peer?.body || "",
+    });
+    if (peer) {
+      out.push({
+        lang: "ENG",
+        book: ru.book,
+        slug: ru.slug,
+        title: peer.title,
+        engName: peer.title,
+        translator: ru.translator || "",
+        body: peer.body,
+        engBody: peer.body,
+        ruBody: ru.body || "",
+      });
+    }
+  }
+
+  const ruByKey = new Map<string, DbRuleEntry>();
+  for (const r of out) {
+    if (r.lang !== "RU" || !r.body.trim()) continue;
+    ruByKey.set(`${r.book}/${r.slug}`, r);
+    const alias = RULE_SLUG_ALIASES[r.slug];
+    if (alias) {
+      ruByKey.set(`${r.book}/${alias}`, r);
+      ruByKey.set(`*/${alias}`, r);
+    }
+    ruByKey.set(`*/${r.slug}`, r);
+  }
+  for (const e of out) {
+    if (e.lang === "ENG" && (!e.ruBody || !e.ruBody.trim())) {
+      const hit =
+        ruByKey.get(`${e.book}/${e.slug}`) ||
+        ruByKey.get(`*/${e.slug}`);
+      if (hit) {
+        e.ruBody = hit.body;
+        if (!e.translator && hit.translator) e.translator = hit.translator;
+      }
+    }
+  }
+
+  cachedRules = out;
+  return out;
+}
+
+export interface DbAbilityEntry {
+  lang: string;
+  book: string;
+  slug: string;
+  title: string;
+  engName: string;
+  subtype: string;
+  abilityType: string;
+  parentName: string;
+  translator: string;
+  body: string;
+}
+
+let cachedAbilities: DbAbilityEntry[] | null = null;
+
+export function getDbAbilities(): DbAbilityEntry[] {
+  if (cachedAbilities) return cachedAbilities;
+  const out: DbAbilityEntry[] = [];
+  const psrdDir = path.join(DATA_DIR, "psrd");
+
+  if (fs.existsSync(psrdDir)) {
+    const files = fs
+      .readdirSync(psrdDir)
+      .filter((f) => /^book-.*\.db$/i.test(f))
+      .sort();
+
+    for (const file of files) {
+      const fallbackBook = normalizeBookSlug(file);
+      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      try {
+        const hasSec = db
+          .prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='sections'")
+          .get();
+        if (!hasSec) continue;
+
+        const rows = db
+          .prepare(
+            `SELECT
+               a.section_id, a.lft, a.rgt, a.subtype, a.name, a.source,
+               a.description, a.body,
+               p.type AS p_type, p.name AS p_name,
+               gp.type AS gp_type, gp.name AS gp_name,
+               ggp.type AS ggp_type, ggp.name AS ggp_name
+             FROM sections a
+             LEFT JOIN sections p ON p.section_id = a.parent_id
+             LEFT JOIN sections gp ON gp.section_id = p.parent_id
+             LEFT JOIN sections ggp ON ggp.section_id = gp.parent_id
+             WHERE LOWER(TRIM(a.type)) = 'ability'
+               AND COALESCE(TRIM(a.name), '') <> ''
+             ORDER BY a.lft ASC`
+          )
+          .all() as Array<Record<string, any>>;
+
+        const childStmt = db.prepare(
+          `SELECT name, body FROM sections
+           WHERE lft > ? AND rgt < ? AND COALESCE(TRIM(name), '') <> ''
+           ORDER BY lft ASC`
+        );
+
+        for (const r of rows) {
+          const book = normalizeBookSlug(String(r.source || fallbackBook));
+          const sub = String(r.subtype || "").trim();
+          const baseSlug = toSlug(String(r.name));
+          const slug =
+            sub && out.some((e) => e.lang === "ENG" && e.book === book && e.slug === baseSlug)
+              ? toSlug(`${sub}_${r.name}`)
+              : baseSlug;
+          const parts: string[] = [];
+          if (r.description && String(r.description).trim()) {
+            parts.push(`<p>${String(r.description).trim()}</p>`);
+          }
+          if (r.body && String(r.body).trim()) {
+            parts.push(String(r.body).trim());
+          }
+          const kids = childStmt.all(r.lft, r.rgt) as Array<{
+            name: string;
+            body: string | null;
+          }>;
+          for (const k of kids) {
+            if (k.body && k.body.trim()) {
+              parts.push(`<h4>${k.name}</h4>\n${k.body.trim()}`);
+            }
+          }
+          out.push({
+            lang: "ENG",
+            book,
+            slug,
+            title: String(r.name).trim(),
+            engName: String(r.name).trim(),
+            subtype: sub,
+            abilityType: String((r as any).ability_type || '').trim(),
+            parentName: (() => {
+              const chain = [
+                [r.p_type, r.p_name],
+                [r.gp_type, r.gp_name],
+                [r.ggp_type, r.ggp_name],
+              ]
+                .map(([t, n]) => [String(t || "").trim().toLowerCase(), String(n || "").trim()])
+                .filter(([, n]) => Boolean(n));
+              const owner = chain.find(([t]) =>
+                ["class", "class_archetype", "race", "creature"].includes(t)
+              )?.[1];
+              const section = chain[0]?.[1];
+              return Array.from(new Set([owner, section].filter(Boolean))).join(" — ");
+            })(),
+            translator: "",
+            body: parts.join("\n"),
+          });
+        }
+      } finally {
+        db.close();
+      }
+    }
+  }
+
+  for (const ru of getDbEntriesByCategory("ability")) {
+    if (ru.lang !== "RU") continue;
+    const engPeer = out.find(
+      (e) => e.lang === "ENG" && e.book === ru.book && e.slug === ru.slug
+    );
+    out.push({
+      lang: "RU",
+      book: ru.book,
+      slug: ru.slug,
+      title: ru.title,
+      engName: ru.engName || engPeer?.engName || "",
+      subtype: String((ru as any).subtype || engPeer?.subtype || ""),
+      abilityType: String((ru as any).ability_type || engPeer?.abilityType || ""),
+      parentName: engPeer?.parentName || "",
+      translator: ru.translator || "",
+      body: ru.body || "",
+    });
+  }
+
+  cachedAbilities = out;
+  return out;
+}
+
+let cachedSectionPeers: {
+  domain: Map<string, { title: string; body: string }>;
+  order: Map<string, { title: string; body: string }>;
+} | null = null;
+
+export function getEngDomainOrOrderPeer(
+  category: "domain" | "order",
+  slug: string
+): { title: string; body: string } | null {
+  if (!cachedSectionPeers) {
+    const domain = new Map<string, { title: string; body: string }>();
+    const order = new Map<string, { title: string; body: string }>();
+    const psrdDir = path.join(DATA_DIR, "psrd");
+
+    if (fs.existsSync(psrdDir)) {
+      const files = fs
+        .readdirSync(psrdDir)
+        .filter((f) => /^book-.*\.db$/i.test(f))
+        .sort();
+
+      for (const file of files) {
+        const db = new Database(path.join(psrdDir, file), { readonly: true });
+        try {
+          const hasSec = db
+            .prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='sections'")
+            .get();
+          if (!hasSec) continue;
+
+          const subStmt = db.prepare(
+            `SELECT name, body FROM sections
+             WHERE lft > ? AND rgt < ? AND COALESCE(TRIM(name), '') <> ''
+             ORDER BY lft ASC`
+          );
+
+          const domRows = db
+            .prepare(
+              `SELECT lft, rgt, name, description, body, COALESCE(url, '') AS url FROM sections
+               WHERE LOWER(TRIM(type)) = 'section'
+                 AND (
+                   LOWER(name) LIKE '%domain%'
+                   OR LOWER(name) LIKE '%inquisition%'
+                   OR LOWER(COALESCE(url, '')) LIKE '%/domains/%'
+                   OR LOWER(COALESCE(url, '')) LIKE '%/subdomains/%'
+                   OR LOWER(COALESCE(url, '')) LIKE '%/inquisitions/%'
+                 )
+               ORDER BY lft ASC`
+            )
+            .all() as Array<Record<string, any>>;
+
+          for (const r of domRows) {
+            const rawName = String(r.name || "").trim();
+            const key = toSlug(rawName.replace(/\s+(sub?domain|domain)$/i, ""));
+            if (!key || domain.has(key)) continue;
+            const parts: string[] = [];
+            if (r.description && String(r.description).trim()) {
+              parts.push(`<p>${String(r.description).trim()}</p>`);
+            }
+            if (r.body && String(r.body).trim()) parts.push(String(r.body).trim());
+            for (const sb of subStmt.all(r.lft, r.rgt) as Array<Record<string, any>>) {
+              if (sb.body && String(sb.body).trim()) {
+                parts.push(`<h4>${String(sb.name).trim()}</h4>\n${String(sb.body).trim()}`);
+              }
+            }
+            if (parts.length) domain.set(key, { title: rawName, body: parts.join("\n") });
+          }
+
+          const ordRows = db
+            .prepare(
+              `SELECT lft, rgt, name, description, body FROM sections
+               WHERE LOWER(TRIM(type)) = 'section'
+                 AND (LOWER(name) LIKE 'order of %' OR LOWER(name) LIKE 'ronin%')
+               ORDER BY lft ASC`
+            )
+            .all() as Array<Record<string, any>>;
+
+          for (const r of ordRows) {
+            const rawName = String(r.name || "").trim();
+            const key = toSlug(rawName.replace(/^order\s+of\s+(the\s+)?/i, ""));
+            if (!key || order.has(key)) continue;
+            const parts: string[] = [];
+            if (r.description && String(r.description).trim()) {
+              parts.push(`<p>${String(r.description).trim()}</p>`);
+            }
+            if (r.body && String(r.body).trim()) parts.push(String(r.body).trim());
+            for (const sb of subStmt.all(r.lft, r.rgt) as Array<Record<string, any>>) {
+              if (sb.body && String(sb.body).trim()) {
+                parts.push(`<h4>${String(sb.name).trim()}</h4>\n${String(sb.body).trim()}`);
+              }
+            }
+            if (parts.length) order.set(key, { title: rawName, body: parts.join("\n") });
+          }
+        } finally {
+          db.close();
+        }
+      }
+    }
+    cachedSectionPeers = { domain, order };
+  }
+
+  const clean = toSlug(slug);
+  const shortKey =
+    category === "order"
+      ? clean.replace(/^order_of_(the_)?/, "")
+      : clean.replace(/_(sub?domain|domain)$/, "");
+  const map = cachedSectionPeers[category];
+  return (
+    map.get(clean) ||
+    map.get(shortKey) ||
+    (clean === "ronin" ? map.get("ronin_knight_errant") : undefined) ||
+    null
+  );
 }

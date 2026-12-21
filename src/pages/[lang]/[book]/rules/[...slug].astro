@@ -1,0 +1,98 @@
+---
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+import { getDbRules, type DbRuleEntry } from '../../../../lib/psrdDb.ts';
+
+export function getStaticPaths() {
+  const seen = new Set<string>();
+  const paths: Array<{
+    params: { lang: string; book: string; slug: string };
+    props: { current: DbRuleEntry };
+  }> = [];
+  for (const item of getDbRules()) {
+    const key = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item },
+    });
+  }
+  return paths;
+}
+
+const { lang = 'RU', book = '' } = Astro.params;
+const { current } = Astro.props;
+const meta = getBookMeta(book);
+const bookTitle = lang === 'RU' ? meta.ruTitle : meta.engTitle;
+const isEngPage = lang.toUpperCase() === 'ENG';
+const ruHtml = isEngPage ? current.ruBody || '' : current.body || '';
+const engHtml = isEngPage ? current.body || current.engBody || '' : current.engBody || '';
+const hasBothLangs = Boolean(ruHtml.trim() && engHtml.trim());
+const initialMode = isEngPage ? 'eng' : 'ru';
+---
+<Layout title={`${current.title} ? ${bookTitle}`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/rules`}>Правила</AppLink>
+  </div>
+  <article class="card rules-card" data-view={initialMode}>
+    <header class="rules-header">
+      <div>
+        <h1>{current.title}</h1>
+        {current.engName && current.engName !== current.title && (
+          <div class="eng-subtitle">{current.engName}</div>
+        )}
+        {current.translator && (
+          <div class="translator-badge">Перевод: {current.translator}</div>
+        )}
+      </div>
+      {hasBothLangs && (
+        <div class="lang-switcher">
+          <button type="button" data-mode="ru" class={initialMode === 'ru' ? 'active' : ''}>RU</button>
+          <button type="button" data-mode="eng" class={initialMode === 'eng' ? 'active' : ''}>ENG</button>
+          <button type="button" data-mode="both">RU + ENG</button>
+        </div>
+      )}
+    </header>
+    <div class="rules-grid">
+      {ruHtml && <div class="rules-col col-ru" set:html={ruHtml} />}
+      {engHtml && <div class="rules-col col-eng" set:html={engHtml} />}
+    </div>
+  </article>
+  <script is:inline>
+    const card = document.querySelector('.rules-card');
+    const btns = card ? card.querySelectorAll('.lang-switcher button') : [];
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-mode') || 'ru';
+        card.setAttribute('data-view', mode);
+        btns.forEach((b) => b.classList.toggle('active', b === btn));
+      });
+    });
+  </script>
+  <style>
+    .rules-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      padding-bottom: 0.75rem;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid var(--accent);
+    }
+    .rules-header h1 { margin: 0; color: var(--accent); }
+    .eng-subtitle { color: var(--muted); font-style: italic; margin-top: 0.15rem; }
+    .translator-badge { font-size: 0.85rem; color: var(--muted); margin-top: 0.25rem; }
+    .lang-switcher { display: flex; gap: 0.25rem; border: 1px solid var(--border); border-radius: 4px; padding: 0.15rem; }
+    .lang-switcher button { border: none; background: transparent; color: var(--accent); padding: 0.25rem 0.6rem; cursor: pointer; border-radius: 3px; }
+    .lang-switcher button.active { background: var(--accent); color: #fff; }
+    .rules-card[data-view="ru"] .col-eng,
+    .rules-card[data-view="eng"] .col-ru { display: none; }
+    .rules-card[data-view="both"] .rules-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .rules-col :global(p) { text-align: justify; hyphens: auto; line-height: 1.65; }
+    .rules-col :global(h3) { margin: 1.1rem 0 0.45rem 0; color: var(--accent); }
+  </style>
+</Layout>

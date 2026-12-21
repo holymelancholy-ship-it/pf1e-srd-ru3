@@ -3,6 +3,19 @@ import Database from 'better-sqlite3';
 import path from 'node:path';
 
 const DETAIL_TABLES = {
+  creature: {
+    table: 'ru_creature_details',
+    cols: [
+      'cr', 'xp', 'alignment', 'size', 'creature_type', 'creature_subtype',
+      'init', 'senses', 'aura', 'ac', 'hp', 'fortitude', 'reflex', 'will',
+      'defensive_abilities', 'dr', 'resist', 'immune', 'sr', 'weaknesses',
+      'speed', 'melee', 'ranged', 'space', 'reach', 'special_attacks',
+      'strength', 'dexterity', 'constitution', 'intelligence', 'wisdom',
+      'charisma', 'base_attack', 'cmb', 'cmd', 'feats', 'skills',
+      'racial_modifiers', 'languages', 'special_qualities', 'gear',
+      'combat_gear', 'other_gear', 'environment', 'organization', 'treasure',
+    ],
+  },
   item: {
     table: 'ru_item_details',
     cols: [

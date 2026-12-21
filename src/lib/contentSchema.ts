@@ -135,6 +135,26 @@ export const CONTENT_CATEGORIES: Record<string, CategoryMeta> = {
     group: 'Опасности',
     subDirHint: 'пусто или ranger_trap',
   },
+  order: {
+    label: 'Ордены',
+    group: 'Опасности',
+    subDirHint: 'пусто или ranger_trap',
+  },
+  domain: {
+    label: 'Сферы',
+    group: 'Опасности',
+    subDirHint: 'пусто или ranger_trap',
+  },
+  god: {
+    label: 'Боги',
+    group: 'Опасности',
+    subDirHint: 'пусто или ranger_trap',
+  },
+  ability: {
+    label: 'Классовые способности',
+    group: 'Опасности',
+    subDirHint: 'пусто или ranger_trap',
+  },
   vehicle: {
     label: 'Транспорт (vehicle)',
     group: 'Техника и транспорт',

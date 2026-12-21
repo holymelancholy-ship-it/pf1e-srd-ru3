@@ -1,0 +1,58 @@
+---
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+import { getDbAbilities } from '../../../../lib/psrdDb.ts';
+
+export function getStaticPaths() {
+  const seen = new Set<string>();
+  const paths: Array<{ params: { lang: string; book: string } }> = [];
+  for (const item of getDbAbilities()) {
+    const key = `${item.lang}/${item.book}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({ params: { lang: item.lang, book: item.book } });
+  }
+  return paths;
+}
+
+const { lang = 'ENG', book = '' } = Astro.params;
+const items = getDbAbilities()
+  .filter((i) => i.lang === lang && i.book === book)
+  .sort((a, b) => a.title.localeCompare(b.title));
+const subtypes = Array.from(new Set(items.map((i) => i.subtype).filter(Boolean))).sort();
+const meta = getBookMeta(book);
+const bookTitle = lang === 'RU' ? meta.ruTitle : meta.engTitle;
+---
+<Layout title={`Классовые способности ? ${bookTitle}`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <span>{bookTitle}</span>
+  </div>
+  <div class="card">
+    <h1>Классовые способности ({items.length})</h1>
+    <select id="ab-sub" style="margin-bottom: 0.75rem; padding: 0.45rem 0.65rem;">
+      <option value="">Все подтипы</option>
+      {subtypes.map((s) => <option value={s}>{s}</option>)}
+    </select>
+    <ul id="ab-list">
+      {items.map((item) => (
+        <li data-sub={item.subtype}>
+          <AppLink href={`/${lang}/${book}/ability/${item.slug}`}>{item.title}</AppLink>
+          <span style="color: var(--muted); font-size: 0.85rem;"> ({item.subtype})</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+  <script is:inline>
+    const sel = document.getElementById('ab-sub');
+    const rows = document.querySelectorAll('#ab-list li');
+    sel?.addEventListener('change', () => {
+      const v = sel.value;
+      rows.forEach((li) => {
+        li.style.display = !v || li.getAttribute('data-sub') === v ? '' : 'none';
+      });
+    });
+  </script>
+</Layout>

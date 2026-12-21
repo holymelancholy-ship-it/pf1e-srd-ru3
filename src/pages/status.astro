@@ -1,9 +1,19 @@
 ﻿---
 import Layout from '@layouts/Layout.astro';
 import { CONTENT_CATEGORIES } from '../lib/contentSchema.ts';
-import { getDbSearchIndex } from '../lib/psrdDb.ts';
+import { getDbRules, getDbSearchIndex } from '../lib/psrdDb.ts';
 
 const CAT_LABELS: Record<string, string> = {
+  order: 'Ордены',
+  domain: 'Сферы',
+  god: 'Боги',
+  weapon: '\u041e\u0440\u0443\u0436\u0438\u0435',
+  armor: '\u0411\u0440\u043e\u043d\u044f \u0438 \u0449\u0438\u0442\u044b',
+  goods_services: '\u0422\u043e\u0432\u0430\u0440\u044b \u0438 \u0443\u0441\u043b\u0443\u0433\u0438',
+  magic_item: '\u0412\u043e\u043b\u0448\u0435\u0431\u043d\u044b\u0435 \u043f\u0440\u0435\u0434\u043c\u0435\u0442\u044b',
+  artifact: '\u0410\u0440\u0442\u0435\u0444\u0430\u043a\u0442\u044b',
+  haunt: '\u0412\u0438\u0434\u0435\u043d\u0438\u044f',
+  rules: '\u041f\u0440\u0430\u0432\u0438\u043b\u0430',
   ...Object.fromEntries(
     Object.entries(CONTENT_CATEGORIES).map(([key, meta]) => [
       key,
@@ -14,7 +24,7 @@ const CAT_LABELS: Record<string, string> = {
   npc: 'Персонажи ведущего',
   race: 'Народы',
   class_archetype: 'Архетипы классов',
-  ability: 'Способности и дары',
+  ability: 'Классовые способности',
   resource: 'Постройки и комнаты',
   kingdom_resource: 'Ресурсы королевства',
   army: 'Армии',
@@ -51,7 +61,33 @@ type BookRow = {
 };
 type IssueTuple = [string, string, string, string, string, 'partial' | 'none'];
 
-const docs = getDbSearchIndex();
+const HIDDEN_SECTIONS = new Set(['mythic_spell', 'resource', 'kingdom_resource', 'army', 'vehicle', 'drawback', 'settlement']);
+const baseDocs = getDbSearchIndex().filter(
+  (d) => !HIDDEN_SECTIONS.has(String(d.c || '').toLowerCase())
+);
+const seenRuleDocs = new Set(
+  baseDocs
+    .filter((d) => String(d.c || '').toLowerCase() === 'rules')
+    .map((d) => `${String(d.l || '').toLowerCase()}::${String(d.b || '').toLowerCase()}::${String(d.u || '').toLowerCase()}`)
+);
+const ruleDocs = getDbRules()
+  .filter((r) => {
+    const u = `/${r.lang}/${r.book}/rules/${r.slug}`;
+    const k = `${r.lang.toLowerCase()}::${r.book.toLowerCase()}::${u.toLowerCase()}`;
+    if (seenRuleDocs.has(k)) return false;
+    seenRuleDocs.add(k);
+    return true;
+  })
+  .map((r) => ({
+    t: r.title,
+    e: r.engName || '',
+    l: r.lang,
+    b: r.book,
+    c: 'rules',
+    u: `/${r.lang}/${r.book}/rules/${r.slug}`,
+    s: String(r.body || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 160),
+  }));
+const docs = [...baseDocs, ...ruleDocs];
 const ruByKey = new Map<string, typeof docs[number]>();
 const engByKey = new Map<string, typeof docs[number]>();
 

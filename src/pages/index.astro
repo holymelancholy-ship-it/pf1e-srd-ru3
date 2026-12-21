@@ -19,7 +19,7 @@ const SECTION_LABELS: Record<string, string> = {
   prestige: 'Престиж-классы',
   npc: 'Персонажи ведущего',
   race: 'Народы',
-  ability: 'Способности и дары',
+  ability: 'Классовые способности',
   resource: 'Постройки и комнаты',
   kingdom_resource: 'Ресурсы королевства',
   army: 'Армии',
@@ -40,10 +40,11 @@ const PILL_CLASSES: Record<string, string> = {
   npc: 'pill-npc',
 };
 
+const HIDDEN_SECTIONS = new Set(['mythic_spell', 'resource', 'kingdom_resource', 'army', 'vehicle', 'drawback', 'settlement']);
 const SECTION_ORDER = [
   'class',
   'prestige',
-  ...Object.keys(CONTENT_CATEGORIES).filter((k) => k !== 'class' && k !== 'creature'),
+  ...Object.keys(CONTENT_CATEGORIES).filter((k) => k !== 'class' && k !== 'creature' && !HIDDEN_SECTIONS.has(k)),
   'creature',
   'npc',
 ];

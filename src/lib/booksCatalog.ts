@@ -38,6 +38,14 @@ export const BOOK_GROUP_LABELS: Record<BookGroup, string> = {
 
 
 export const BOOKS_CATALOG: Record<string, BookMeta> = {
+  pathfinder_society_scenario_8_07_from_the_tome_of_righteous_repose: {
+    abbr: "PSS8_7",
+    engTitle: "Pathfinder Society Scenario #8-07: From the Tome of Righteous Repose",
+    ruTitle: "Pathfinder Society #8-07: From the Tome of Righteous Repose",
+    group: "society",
+    year: 2016,
+    description: "Pathfinder Society Scenario #8-07: From the Tome of Righteous Repose.",
+  },
   artifacts_and_legends: {
     abbr: "AAL",
     engTitle: "Artifacts and Legends",
@@ -378,7 +386,7 @@ export const BOOKS_CATALOG: Record<string, BookMeta> = {
   crypt_of_the_everflame: {
     abbr: "CotE",
     engTitle: "Crypt of the Everflame",
-    ruTitle: "Склеп Вечного Пламени",
+    ruTitle: "Гробница Вечного Пламени",
     group: "module",
     year: 2009,
     description: "Crypt of the Everflame, an adventure by Jason Bulmahn, was released in August 2009. It is the first module in the product line to use the Pathfinder Roleplaying Game rules.",

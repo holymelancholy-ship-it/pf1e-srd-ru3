@@ -1,0 +1,42 @@
+---
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+import { getDbEntriesByCategory } from '../../../../lib/psrdDb.ts';
+
+export function getStaticPaths() {
+  const seen = new Set<string>();
+  const paths: Array<{ params: { lang: string; book: string } }> = [];
+  for (const item of getDbEntriesByCategory('domain')) {
+    const key = `${item.lang}/${item.book}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({ params: { lang: item.lang, book: item.book } });
+  }
+  return paths;
+}
+
+const { lang = 'RU', book = '' } = Astro.params;
+const items = getDbEntriesByCategory('domain')
+  .filter((i) => i.lang === lang && i.book === book)
+  .sort((a, b) => a.title.localeCompare(b.title, 'ru'));
+const meta = getBookMeta(book);
+const bookTitle = lang === 'RU' ? meta.ruTitle : meta.engTitle;
+---
+<Layout title={`Сферы ? ${bookTitle}`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">Главная</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <span>{bookTitle}</span>
+  </div>
+  <div class="card">
+    <h1>Сферы ({items.length})</h1>
+    <ul>
+      {items.map((item) => (
+        <li>
+          <AppLink href={`/${lang}/${book}/domain/${item.slug}`}>{item.title}</AppLink>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Layout>

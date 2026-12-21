@@ -156,8 +156,169 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
     cursor: pointer;
   }
   .dbf-link { color: var(--accent); font-weight: 600; text-decoration: none; }
-</style>
+
+    :global(.db-form-section-hdr) {
+      grid-column: 1 / -1;
+      margin: 0.75rem 0 0.15rem 0;
+      padding-bottom: 0.15rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--accent);
+    }
+  
+    :global(.dbf-field-wide) {
+      grid-column: 1 / -1;
+    }
+    :global(.dbf-field-wide textarea) {
+      width: 100%;
+      min-height: 5.5rem;
+      resize: vertical;
+      font-family: inherit;
+      font-size: 0.92rem;
+      padding: 0.45rem 0.6rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+  </style>
 <script is:inline>
+function parseGodDomainOrderToFields(entityType, subtype, rawBody, details) {
+  let html = String(rawBody || '').trim();
+  const takeTag = (label) => {
+    const rx = new RegExp('<p>\\s*<b>' + label + ':\\s*</b>\\s*([\\s\\S]*?)</p>\\s*', 'i');
+    const m = html.match(rx);
+    if (!m) return '';
+    html = html.replace(m[0], '').trim();
+    return m[1].trim();
+  };
+  if (entityType === 'god') {
+    const em = html.match(/<p>\s*<i>([\s\S]*?)<\/i>\s*<\/p>\s*/i);
+    if (em) {
+      details.god_eng = em[1].trim();
+      html = html.replace(em[0], '').trim();
+    }
+    details.god_alignment = takeTag('\u041c\u0438\u0440\u043e\u0432\u043e\u0437\u0437\u0440\u0435\u043d\u0438\u0435');
+    details.god_title = takeTag('\u0422\u0438\u0442\u0443\u043b');
+    details.god_portfolios = takeTag('\u041f\u043e\u043a\u0440\u043e\u0432\u0438\u0442\u0435\u043b\u044c\u0441\u0442\u0432\u043e');
+    details.god_domains = takeTag('\u0421\u0444\u0435\u0440\u044b');
+    details.god_favored_weapon = takeTag('\u041b\u044e\u0431\u0438\u043c\u043e\u0435 \u043e\u0440\u0443\u0436\u0438\u0435');
+    details.god_symbol = takeTag('\u0421\u0438\u043c\u0432\u043e\u043b');
+    details.god_sacred_animal = takeTag('\u0421\u0432\u044f\u0449\u0435\u043d\u043d\u043e\u0435 \u0436\u0438\u0432\u043e\u0442\u043d\u043e\u0435');
+    details.god_sacred_colors = takeTag('\u0421\u0432\u044f\u0449\u0435\u043d\u043d\u044b\u0435 \u0446\u0432\u0435\u0442\u0430');
+  } else if (entityType === 'domain') {
+    details.domain_kind = String(subtype || 'domain').trim();
+  } else if (entityType === 'order') {
+    details.order_class = takeTag('\u041a\u043b\u0430\u0441\u0441');
+  }
+  return html;
+}
+
+function buildGodDomainOrderBody(entityType, details, restHtml) {
+  const parts = [];
+  if (entityType === 'god') {
+    if (details.god_eng) parts.push('<p><i>' + details.god_eng.trim() + '</i></p>');
+    const pairs = [
+      ['god_alignment', '\u041c\u0438\u0440\u043e\u0432\u043e\u0437\u0437\u0440\u0435\u043d\u0438\u0435'],
+      ['god_title', '\u0422\u0438\u0442\u0443\u043b'],
+      ['god_portfolios', '\u041f\u043e\u043a\u0440\u043e\u0432\u0438\u0442\u0435\u043b\u044c\u0441\u0442\u0432\u043e'],
+      ['god_domains', '\u0421\u0444\u0435\u0440\u044b'],
+      ['god_favored_weapon', '\u041b\u044e\u0431\u0438\u043c\u043e\u0435 \u043e\u0440\u0443\u0436\u0438\u0435'],
+      ['god_symbol', '\u0421\u0438\u043c\u0432\u043e\u043b'],
+      ['god_sacred_animal', '\u0421\u0432\u044f\u0449\u0435\u043d\u043d\u043e\u0435 \u0436\u0438\u0432\u043e\u0442\u043d\u043e\u0435'],
+      ['god_sacred_colors', '\u0421\u0432\u044f\u0449\u0435\u043d\u043d\u044b\u0435 \u0446\u0432\u0435\u0442\u0430'],
+    ];
+    for (const [k, lbl] of pairs) {
+      if (details[k] && String(details[k]).trim()) {
+        parts.push('<p><b>' + lbl + ':</b> ' + String(details[k]).trim() + '</p>');
+      }
+    }
+  } else if (entityType === 'order' && details.order_class && String(details.order_class).trim()) {
+    parts.push('<p><b>\u041a\u043b\u0430\u0441\u0441:</b> ' + String(details.order_class).trim() + '</p>');
+  }
+  if (String(restHtml || '').trim()) parts.push(String(restHtml).trim());
+  return parts.join('\n');
+}
+
+function parseCreatureBodyToFields(rawBody, details) {
+  let html = String(rawBody || '').trim();
+  const pullMeta = (label) => {
+    const rx = new RegExp('<p class="cr-meta-line">\\s*<b>' + label + ':\\s*</b>\\s*([\\s\\S]*?)</p>\\s*', 'i');
+    const m = html.match(rx);
+    if (!m) return '';
+    html = html.replace(m[0], '').trim();
+    return m[1].trim();
+  };
+  const pullHdr = (title) => {
+    const rx = new RegExp('<h4 class="cr-section-hdr">\\s*' + title + '\\s*</h4>\\s*([\\s\\S]*?)(?=<h4\\b|<div class="cr-lore">|$)', 'i');
+    const m = html.match(rx);
+    if (!m) return '';
+    html = html.replace(m[0], '').trim();
+    return m[1].trim();
+  };
+
+  details.cr_role = pullMeta('\u0420\u043e\u043b\u044c');
+  const typeM = html.match(/<p class="cr-meta-line">(?!<b>)([\s\S]*?)<\/p>\s*/i);
+  if (typeM) {
+    details.cr_full_type = typeM[1].trim();
+    html = html.replace(typeM[0], '').trim();
+  }
+  const magicBlocks = [];
+  html = html.replace(/<div class="cr-magic-block">([\s\S]*?)<\/div>\s*/gi, (_, inner) => {
+    magicBlocks.push(inner.trim());
+    return '';
+  });
+  details.cr_magic = magicBlocks.join('\n');
+  details.cr_domains = pullMeta('\u0421\u0444\u0435\u0440\u044b');
+  details.cr_before_combat = pullMeta('\u0414\u043e \u0431\u043e\u044f');
+  details.cr_during_combat = pullMeta('\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043e\u044f');
+  details.cr_morale = pullMeta('\u0411\u043e\u0435\u0432\u043e\u0439 \u0434\u0443\u0445');
+
+  const ecoM = html.match(/<p class="cr-meta-line">(?=<b>(?:\u041c\u0435\u0441\u0442\u043d\u043e\u0441\u0442\u044c|\u041a\u043b\u0438\u043c\u0430\u0442):)([\s\S]*?)<\/p>\s*/i);
+  if (ecoM) {
+    const tM = ecoM[1].match(/<b>\u041c\u0435\u0441\u0442\u043d\u043e\u0441\u0442\u044c:<\/b>\s*([^;<]+)/i);
+    const cM = ecoM[1].match(/<b>\u041a\u043b\u0438\u043c\u0430\u0442:<\/b>\s*([^;<]+)/i);
+    if (tM) details.cr_terrain = tM[1].trim();
+    if (cM) details.cr_climate = cM[1].trim();
+    html = html.replace(ecoM[0], '').trim();
+  }
+  details.cr_special_abilities = pullHdr('\u041e\u0421\u041e\u0411\u042b\u0415 \u0421\u041f\u041e\u0421\u041e\u0411\u041d\u041e\u0421\u0422\u0418');
+  details.cr_construction = pullHdr('\u0421\u041e\u0417\u0414\u0410\u041d\u0418\u0415');
+  const loreM = html.match(/<div class="cr-lore">([\s\S]*?)<\/div>\s*/i);
+  return loreM ? loreM[1].trim() : html.trim();
+}
+
+function buildCreatureBodyFromFields(details, loreHtml) {
+  const parts = [];
+  if (details.cr_role) parts.push('<p class="cr-meta-line"><b>\u0420\u043e\u043b\u044c:</b> ' + details.cr_role.trim() + '</p>');
+  if (details.cr_full_type) parts.push('<p class="cr-meta-line">' + details.cr_full_type.trim() + '</p>');
+  if (details.cr_magic) {
+    for (const blk of String(details.cr_magic).split(/\n+/).filter(Boolean)) {
+      parts.push('<div class="cr-magic-block">' + blk.trim() + '</div>');
+    }
+  }
+  if (details.cr_domains) parts.push('<p class="cr-meta-line"><b>\u0421\u0444\u0435\u0440\u044b:</b> ' + details.cr_domains.trim() + '</p>');
+  if (details.cr_before_combat) parts.push('<p class="cr-meta-line"><b>\u0414\u043e \u0431\u043e\u044f:</b> ' + details.cr_before_combat.trim() + '</p>');
+  if (details.cr_during_combat) parts.push('<p class="cr-meta-line"><b>\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043e\u044f:</b> ' + details.cr_during_combat.trim() + '</p>');
+  if (details.cr_morale) parts.push('<p class="cr-meta-line"><b>\u0411\u043e\u0435\u0432\u043e\u0439 \u0434\u0443\u0445:</b> ' + details.cr_morale.trim() + '</p>');
+  const eco = [];
+  if (details.cr_terrain) eco.push('<b>\u041c\u0435\u0441\u0442\u043d\u043e\u0441\u0442\u044c:</b> ' + details.cr_terrain.trim());
+  if (details.cr_climate) eco.push('<b>\u041a\u043b\u0438\u043c\u0430\u0442:</b> ' + details.cr_climate.trim());
+  if (eco.length) parts.push('<p class="cr-meta-line">' + eco.join('; ') + '</p>');
+  if (details.cr_special_abilities) {
+    parts.push('<h4 class="cr-section-hdr">\u041e\u0421\u041e\u0411\u042b\u0415 \u0421\u041f\u041e\u0421\u041e\u0411\u041d\u041e\u0421\u0422\u0418</h4>\n' + details.cr_special_abilities.trim());
+  }
+  if (String(loreHtml || '').trim()) {
+    parts.push('<div class="cr-lore">' + String(loreHtml).trim() + '</div>');
+  }
+  if (details.cr_construction) {
+    parts.push('<h4 class="cr-section-hdr">\u0421\u041e\u0417\u0414\u0410\u041d\u0418\u0415</h4>\n' + details.cr_construction.trim());
+  }
+  return parts.join('\n');
+}
+
   const schemas = JSON.parse(document.getElementById('dbf-schemas').textContent || '{}');
   const sitePrefix = window.location.pathname.startsWith('/pf1e-srd-ru3')
     ? '/pf1e-srd-ru3'
@@ -183,12 +344,33 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
   function renderExtraFields(values = {}) {
     const def = schemas[typeEl.value] || { fields: [] };
     extraEl.innerHTML = '';
+    let prevSection = '';
     for (const f of def.fields) {
+      if (f.section && f.section !== prevSection) {
+        prevSection = f.section;
+        const hdr = document.createElement('h4');
+        hdr.className = 'db-form-section-hdr';
+        hdr.textContent = f.section;
+        extraEl.appendChild(hdr);
+      }
+      const WIDE_KEYS = new Set([
+        'cr_full_type',
+        'cr_magic',
+        'cr_before_combat',
+        'cr_during_combat',
+        'cr_morale',
+        'cr_special_abilities',
+        'cr_construction',
+        'statistics',
+        'destruction',
+      ]);
+      const isWide = WIDE_KEYS.has(f.key);
       const lbl = document.createElement('label');
-      lbl.className = 'dbf-field';
+      lbl.className = isWide ? 'dbf-field dbf-field-wide' : 'dbf-field';
       const span = document.createElement('span');
       span.textContent = f.label;
-      const inp = document.createElement('input');
+      const inp = document.createElement(isWide ? 'textarea' : 'input');
+      if (isWide) inp.rows = 4;
       inp.setAttribute('data-detail-key', f.key);
       inp.value = values[f.key] || '';
       if (f.placeholder) inp.placeholder = f.placeholder;
@@ -356,6 +538,15 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
           typeEl.value = prof;
           bodyEl.value = parseItemBodyToFields(prof, bodyEl.value, mergedDetails);
         }
+        if (row.entity_type === 'racial_trait') {
+          bodyEl.value = parseRacialTraitBodyToFields(row.subtype, bodyEl.value, mergedDetails);
+        }
+        if (row.entity_type === 'creature') {
+          bodyEl.value = parseCreatureBodyToFields(bodyEl.value, mergedDetails);
+        }
+        if (row.entity_type === 'god' || row.entity_type === 'domain' || row.entity_type === 'order') {
+          bodyEl.value = parseGodDomainOrderToFields(row.entity_type, row.subtype, bodyEl.value, mergedDetails);
+        }
         renderExtraFields(mergedDetails);
         childrenEl.innerHTML = '';
         for (const ch of row.children || []) {
@@ -393,7 +584,7 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
       body: JSON.stringify({
         source_key: keyEl.value,
         entity_type: ITEM_PROFILES.has(typeEl.value) ? 'item' : typeEl.value,
-        subtype: ITEM_PROFILES.has(typeEl.value) ? profileToItemSubtype(typeEl.value) : (details.parent_class || details.trait_type || subtypeEl.value),
+        subtype: ITEM_PROFILES.has(typeEl.value) ? profileToItemSubtype(typeEl.value) : typeEl.value === 'racial_trait' ? buildRacialTraitBodyFromFields(details, bodyEl.value).kindKey : (details.parent_class || details.trait_type || subtypeEl.value),
         source_book: bookEl.value,
         name_ru: nameRuEl.value,
         alias: aliasEl.value,
@@ -431,7 +622,13 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
                     .join('\n')
                 : ITEM_PROFILES.has(typeEl.value)
                 ? buildItemBodyFromFields(typeEl.value, details, bodyEl.value)
-                : bodyEl.value,
+                : typeEl.value === 'racial_trait'
+                  ? buildRacialTraitBodyFromFields(details, bodyEl.value).html
+                  : typeEl.value === 'creature'
+                    ? buildCreatureBodyFromFields(details, bodyEl.value)
+                    : (typeEl.value === 'god' || typeEl.value === 'domain' || typeEl.value === 'order')
+                      ? buildGodDomainOrderBody(typeEl.value, details, bodyEl.value)
+                      : bodyEl.value,
         details,
         children,
       }),

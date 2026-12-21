@@ -3,6 +3,35 @@ import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import { getDbRacialTraits } from '../../../../lib/psrdDb.ts';
 
+function parseRacialTraitRow(item: Record<string, any>) {
+  let bodyHtml = String(item.body || '').trim();
+  let raceName =
+    item.raceFolder && item.raceFolder !== '—' ? String(item.raceFolder).trim() : '';
+  let kindKey: 'base' | 'alt' = item.isBase ? 'base' : 'alt';
+
+  const headMatch = bodyHtml.match(/^\s*<p>([\s\S]*?)<\/p>\s*/i);
+  if (headMatch) {
+    const plainHead = headMatch[1]
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const metaMatch = plainHead.match(/^Народ:\s*([^;]+);\s*Тип:\s*(.+)$/i);
+    if (metaMatch) {
+      if (!raceName) raceName = metaMatch[1].trim();
+      kindKey = metaMatch[2].toLowerCase().includes('баз') ? 'base' : 'alt';
+      bodyHtml = bodyHtml.slice(headMatch[0].length).trim();
+    }
+  }
+
+  return {
+    item,
+    kindKey,
+    kindLabel: kindKey === 'base' ? 'Базовая' : 'Альтернативная',
+    raceName: raceName || '—',
+    bodyHtml: bodyHtml || '—',
+  };
+}
+
 export function getStaticPaths() {
   const items = getDbRacialTraits();
   const seen = new Set<string>();
@@ -24,27 +53,29 @@ const langUpper = lang.toUpperCase();
 const bookLower = book.toLowerCase();
 
 const seenSlugs = new Set<string>();
-const uniqueItems = getDbRacialTraits().filter((item) => {
-  if (
-    item.lang.toUpperCase() !== langUpper ||
-    item.book.toLowerCase() !== bookLower
-  ) {
-    return false;
-  }
-  const key = item.slug.toLowerCase();
-  if (seenSlugs.has(key)) return false;
-  seenSlugs.add(key);
-  return true;
-});
+const parsedRows = getDbRacialTraits()
+  .filter((item) => {
+    if (
+      item.lang.toUpperCase() !== langUpper ||
+      item.book.toLowerCase() !== bookLower
+    ) {
+      return false;
+    }
+    const key = item.slug.toLowerCase();
+    if (seenSlugs.has(key)) return false;
+    seenSlugs.add(key);
+    return true;
+  })
+  .map((item) => parseRacialTraitRow(item));
 
-uniqueItems.sort((a, b) => {
-  const raceCmp = a.raceFolder.localeCompare(b.raceFolder, 'ru');
+parsedRows.sort((a, b) => {
+  const raceCmp = a.raceName.localeCompare(b.raceName, 'ru');
   if (raceCmp !== 0) return raceCmp;
-  return a.title.localeCompare(b.title, 'ru');
+  return a.item.title.localeCompare(b.item.title, 'ru');
 });
 
 const uniqueRaces = Array.from(
-  new Set(uniqueItems.map((i) => i.raceFolder).filter((r) => r && r !== '—'))
+  new Set(parsedRows.map((r) => r.raceName).filter((r) => r && r !== '—'))
 ).sort((a, b) => a.localeCompare(b, 'ru'));
 ---
 
@@ -52,7 +83,7 @@ const uniqueRaces = Array.from(
   <div class="card">
     <AppLink href={`/${lang}/${book}`}>← К книге {book.replace(/_/g, ' ')} ({lang})</AppLink>
     <h1 style="margin: 0.5rem 0;">Особенности народов: {book.replace(/_/g, ' ')} ({lang})</h1>
-    <p>Всего в разделе: <strong>{uniqueItems.length}</strong></p>
+    <p>Всего в разделе: <strong>{parsedRows.length}</strong></p>
 
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.75rem;">
       <input
@@ -94,14 +125,14 @@ const uniqueRaces = Array.from(
         </tr>
       </thead>
       <tbody id="rt-tbody">
-        {uniqueItems.map((item) => {
-          const bodyHtml = item.body || '—';
+        {parsedRows.map(({ item, kindKey, kindLabel, raceName, bodyHtml }) => {
+          const searchPlain = bodyHtml.replace(/<[^>]+>/g, ' ');
 
           return (
             <tr
-              data-search={`${item.title} ${item.engName} ${item.raceFolder} ${bodyHtml}`.toLowerCase()}
-              data-race={item.raceFolder.toLowerCase()}
-              data-kind={item.isBase ? 'base' : 'alt'}
+              data-search={`${item.title} ${item.engName || ''} ${raceName} ${kindLabel} ${searchPlain}`.toLowerCase()}
+              data-race={raceName.toLowerCase()}
+              data-kind={kindKey}
             >
               <td>
                 <AppLink
@@ -114,8 +145,8 @@ const uniqueRaces = Array.from(
                   <div style="font-size: 0.85rem; color: var(--muted);">{item.engName}</div>
                 )}
               </td>
-              <td>{item.isBase ? 'Базовая' : 'Альтернативная'}</td>
-              <td style="text-transform: capitalize;">{item.raceFolder.replace(/[_-]/g, ' ')}</td>
+              <td>{kindLabel}</td>
+              <td>{raceName.replace(/[_-]/g, ' ')}</td>
               <td><span set:html={bodyHtml} /></td>
             </tr>
           );

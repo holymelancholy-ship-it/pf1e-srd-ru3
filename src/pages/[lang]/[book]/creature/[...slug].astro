@@ -189,6 +189,54 @@ const cols = [
   { cls: 'col-eng', data: engData, block: engBlock, isRu: false },
 ];
 const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
+
+function extractRuCreatureParts(rawBody: string) {
+  let html = String(rawBody || '');
+  const takeLine = (rx: RegExp) => {
+    const m = html.match(rx);
+    if (!m) return '';
+    html = html.replace(m[0], '');
+    return m[0].trim();
+  };
+  const takeAll = (rx: RegExp) => {
+    const found: string[] = [];
+    html = html.replace(rx, (m) => {
+      found.push(m.trim());
+      return '';
+    });
+    return found.join('\n');
+  };
+
+  const roleLine = takeLine(/<p class="cr-meta-line"><b>\u0420\u043e\u043b\u044c:<\/b>[\s\S]*?<\/p>/i);
+  const typeLine = takeLine(/<p class="cr-meta-line">(?!<b>)[\s\S]*?<\/p>/i);
+  const magicBlocks = takeAll(/<div class="cr-magic-block">[\s\S]*?<\/div>/gi);
+  const domainsLine = takeLine(/<p class="cr-meta-line"><b>\u0421\u0444\u0435\u0440\u044b:<\/b>[\s\S]*?<\/p>/i);
+  const tacticsLines = [
+    takeLine(/<p class="cr-meta-line"><b>\u0414\u043e \u0431\u043e\u044f:<\/b>[\s\S]*?<\/p>/i),
+    takeLine(/<p class="cr-meta-line"><b>\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043e\u044f:<\/b>[\s\S]*?<\/p>/i),
+    takeLine(/<p class="cr-meta-line"><b>\u0411\u043e\u0435\u0432\u043e\u0439 \u0434\u0443\u0445:<\/b>[\s\S]*?<\/p>/i),
+  ]
+    .filter(Boolean)
+    .join('\n');
+  const ecoLine = takeLine(/<p class="cr-meta-line"><b>(?:\u041c\u0435\u0441\u0442\u043d\u043e\u0441\u0442\u044c|\u041a\u043b\u0438\u043c\u0430\u0442):<\/b>[\s\S]*?<\/p>/i);
+
+  html = html.replace(
+    /<div class="cr-lore">/gi,
+    '<h4 class="cr-section-hdr">\u041e\u041f\u0418\u0421\u0410\u041d\u0418\u0415</h4>\n<div class="cr-lore">'
+  );
+
+  return {
+    roleLine,
+    typeLine,
+    magicHtml: [magicBlocks, domainsLine].filter(Boolean).join('\n'),
+    tacticsLines,
+    ecoLine,
+    tailHtml: html.trim(),
+  };
+}
+
+const ruParts = extractRuCreatureParts(String((ruData as any)?.body_ru || ''));
+const rd = (ruData || {}) as Record<string, any>;
 ---
 <Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
@@ -205,11 +253,6 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
         <h1>{ruTitle}</h1>
         {engTitle && engTitle !== ruTitle && <div class="eng-subtitle">{engTitle}</div>}
         <div class="meta-badges">
-          {showLocalEditor && (
-            <AppLink href={`/editor?category=creature&slug=${encodeURIComponent(current.slug)}`} class="badge">
-              Редактировать
-            </AppLink>
-          )}
           <span class="badge">Источник: {ruData.source || book}</span>
           {ruData.cr !== undefined && ruData.cr !== '' && ruData.cr !== null && (
             <span class="badge badge-cr">КО {ruData.cr}</span>
@@ -234,7 +277,7 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
           {(isRu ? data.description_ru || data.description : data.description) && (
             <div class="flavor" set:html={isRu ? data.description_ru || data.description : data.description} />
           )}
-          {block.headerLine && <p class="align-line">{block.headerLine}</p>}
+          {isRu ? (<>{ruParts.roleLine && <Fragment set:html={ruParts.roleLine} />}{ruParts.typeLine && <Fragment set:html={ruParts.typeLine} />}</>) : (block.headerLine && <p class="align-line">{block.headerLine}</p>)}
 
           {block.top.length > 0 && (
             <dl class="sb-grid">
@@ -278,6 +321,14 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
                   </>
                 ))}
               </dl>
+              {isRu && ruParts.magicHtml && <Fragment set:html={ruParts.magicHtml} />}
+            </>
+          )}
+
+          {isRu && ruParts.tacticsLines && (
+            <>
+              <h2 class="sb-band">Тактика</h2>
+              <Fragment set:html={ruParts.tacticsLines} />
             </>
           )}
 
@@ -298,6 +349,7 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
           {block.ecology.length > 0 && (
             <>
               <h2 class="sb-band">{isRu ? 'Экология' : 'Ecology'}</h2>
+              {isRu && ruParts.ecoLine && <Fragment set:html={ruParts.ecoLine} />}
               <dl class="sb-grid">
                 {block.ecology.map(([label, val]) => (
                   <>
@@ -309,11 +361,15 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
             </>
           )}
 
-          {(isRu ? data.body_ru || data.body : data.body) && (
-            <section class="lore-body">
-              <h2 class="lore-title">{isRu ? 'Описание' : 'Lore'}</h2>
-              <div class="lore-text" set:html={isRu ? data.body_ru || data.body : data.body} />
-            </section>
+          {isRu ? (
+            ruParts.tailHtml && <div class="lore-body" set:html={ruParts.tailHtml} />
+          ) : (
+            data.body && (
+              <section class="lore-body">
+                <h2 class="lore-title">Lore</h2>
+                <div class="lore-text" set:html={data.body} />
+              </section>
+            )
           )}
         </div>
       ))}
@@ -357,8 +413,8 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
     .lore-body {
       margin-top: 1.25rem;
       padding: 0.9rem 1.1rem;
-      background: #f6f2ea;
-      border-left: 4px solid var(--accent);
+      background: transparent;
+      border-left: none; padding: 0;
       border-radius: 4px;
       line-height: 1.7;
     }
@@ -385,6 +441,39 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
         border-left: none; border-top: 1px dashed var(--border);
         padding-left: 0; padding-top: 1.5rem;
       }
+    }
+
+    .col-ru,
+    .col-eng {
+      text-align: justify;
+      hyphens: auto;
+    }
+    .col-ru :global(p),
+    .col-eng :global(p) {
+      text-align: justify;
+      hyphens: auto;
+      line-height: 1.6;
+      margin: 0 0 0.45rem 0;
+    }
+    .col-ru :global(p.cr-meta-line),
+    .col-eng :global(p.cr-meta-line) {
+      text-indent: 0;
+      margin: 0 0 0.25rem 0;
+    }
+    .col-ru :global(.cr-lore p),
+    .col-eng :global(.cr-lore p) {
+      text-indent: 1.5rem;
+    }
+    .col-ru :global(.cr-section-hdr),
+    .col-eng :global(.cr-section-hdr) {
+      margin: 0.9rem 0 0.45rem 0;
+      padding-bottom: 0.15rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--accent);
     }
   </style>
 
