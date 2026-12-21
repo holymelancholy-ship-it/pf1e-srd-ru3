@@ -1,4 +1,10 @@
----
+@'
+from pathlib import Path
+
+d = Path("src") / "pages" / "[lang]" / "[book]" / "haunt"
+d.mkdir(parents=True, exist_ok=True)
+
+idx_code = """---
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import { getBookMeta } from '../../../../lib/booksCatalog.ts';
@@ -23,14 +29,14 @@ const items = getDbEntriesByCategory('haunt')
 const meta = getBookMeta(book);
 const bookTitle = lang === 'RU' ? meta.ruTitle : meta.engTitle;
 ---
-<Layout title={`Видения ? ${bookTitle}`}>
+<Layout title={`\\u0412\\u0438\\u0434\\u0435\\u043d\\u0438\\u044f — ${bookTitle}`}>
   <div class="breadcrumbs">
-    <AppLink href="/">Главная</AppLink> /
+    <AppLink href="/">\\u0413\\u043b\\u0430\\u0432\\u043d\\u0430\\u044f</AppLink> /
     <AppLink href={`/${lang}`}>{lang}</AppLink> /
     <span>{bookTitle}</span>
   </div>
   <div class="card">
-    <h1>Видения ({items.length})</h1>
+    <h1>\\u0412\\u0438\\u0434\\u0435\\u043d\\u0438\\u044f ({items.length})</h1>
     <ul>
       {items.map((item) => (
         <li>
@@ -40,3 +46,61 @@ const bookTitle = lang === 'RU' ? meta.ruTitle : meta.engTitle;
     </ul>
   </div>
 </Layout>
+"""
+
+slug_code = """---
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+import { getDbEntriesByCategory, type DbPageEntry } from '../../../../lib/psrdDb.ts';
+
+export function getStaticPaths() {
+  const all = getDbEntriesByCategory('haunt');
+  const seen = new Set<string>();
+  const paths: Array<{
+    params: { lang: string; book: string; slug: string };
+    props: { current: DbPageEntry };
+  }> = [];
+  for (const item of all) {
+    const key = `${item.lang}/${item.book}/${item.slug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({
+      params: { lang: item.lang, book: item.book, slug: item.slug },
+      props: { current: item },
+    });
+  }
+  return paths;
+}
+
+const { lang = 'RU', book = '' } = Astro.params;
+const { current } = Astro.props;
+const meta = getBookMeta(book);
+const bookTitle = lang === 'RU' ? meta.ruTitle : meta.engTitle;
+---
+<Layout title={`${current.title} — ${bookTitle}`}>
+  <div class="breadcrumbs">
+    <AppLink href="/">\\u0413\\u043b\\u0430\\u0432\\u043d\\u0430\\u044f</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/haunt`}>\\u0412\\u0438\\u0434\\u0435\\u043d\\u0438\\u044f</AppLink>
+  </div>
+  <article class="card haunt-card">
+    <h1>{current.title}</h1>
+    <div class="haunt-body" set:html={current.body} />
+  </article>
+  <style>
+    .haunt-card h1 { margin: 0 0 0.75rem 0; color: var(--accent); }
+    .haunt-body :global(p.haunt-stat) { margin: 0 0 0.25rem 0; text-indent: 0; }
+    .haunt-body :global(p) { text-indent: 1.5rem; text-align: justify; hyphens: auto; line-height: 1.65; }
+  </style>
+</Layout>
+"""
+
+(d / "index.astro").write_text(idx_code, encoding="utf-8")
+(d / "[...slug].astro").write_text(slug_code, encoding="utf-8")
+print("OK: created haunt routes in", d)
+'@ | python -
+
+Get-NetTCPConnection -LocalPort 4321 -State Listen -ErrorAction SilentlyContinue |
+  ForEach-Object { Stop-Process -Id $_.OwningProcess -Force }
+npm run dev
