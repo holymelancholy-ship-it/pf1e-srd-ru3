@@ -1,4 +1,6 @@
 ---
+import fs from 'node:fs';
+import path from 'node:path';
 import AppLink from './AppLink.astro';
 import { getBookMeta } from '../lib/booksCatalog.ts';
 import { getDbHomeRows, getDbRules, getDbSearchIndex } from '../lib/psrdDb.ts';
@@ -31,6 +33,17 @@ const CR_CHAPTERS: Array<{ ru: string; eng: string; slugs: string[]; extra?: 'ra
   { ru: '\u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 2: \u0421\u043e\u0441\u0442\u043e\u044f\u043d\u0438\u044f', eng: 'Appendix 2: Conditions', slugs: ['conditions'] },
 ];
 
+const BESTIARY_CHAPTERS: Array<{ ru: string; eng: string; slugs: string[]; feats?: boolean }> = [
+  { ru: '\u0427\u0443\u0434\u043e\u0432\u0438\u0449\u0430 \u043e\u0442 \u0410 \u0434\u043e \u042f', eng: 'Monsters A to Z', slugs: ['bestiary_description'] },
+  { ru: '1. \u0421\u043e\u0437\u0434\u0430\u043d\u0438\u0435 \u0447\u0443\u0434\u043e\u0432\u0438\u0449\u0430', eng: '1. Monster Creation', slugs: ['bestiary_appendix_monster_creation'] },
+  { ru: '2. \u0423\u0441\u0438\u043b\u0435\u043d\u0438\u0435 \u0447\u0443\u0434\u043e\u0432\u0438\u0449', eng: '2. Monster Advancement', slugs: ['bestiary_appendix_simple_template', 'bestiary_appendix_adding_racial_hit_dice', 'bestiary_appendix_acquired_template', 'bestiary_appendix_inherited_template'] },
+  { ru: '3. \u0413\u043b\u043e\u0441\u0441\u0430\u0440\u0438\u0439', eng: '3. Glossary', slugs: ['bestiary_appendix_universal_monster_rules', 'bestiary_appendix_creature_types'] },
+  { ru: '4. \u0427\u0443\u0434\u043e\u0432\u0438\u0449\u0430 \u043a\u0430\u043a \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0438 \u0438\u0433\u0440\u043e\u043a\u043e\u0432', eng: '4. Monsters as PCs', slugs: ['bestiary_appendix_monsters_as_pcs'] },
+  { ru: '5. \u0427\u0435\u0440\u0442\u044b', eng: '5. Feats', slugs: [], feats: true },
+  { ru: '13. \u0420\u043e\u043b\u0438 \u0447\u0443\u0434\u043e\u0432\u0438\u0449', eng: '13. Monster Roles', slugs: ['bestiary_appendix_monster_roles'] },
+  { ru: '14. \u0422\u0430\u0431\u043b\u0438\u0446\u044b \u0441\u043b\u0443\u0447\u0430\u0439\u043d\u044b\u0445 \u0441\u0446\u0435\u043d', eng: '14. Encounter Tables', slugs: ['bestiary_appendix_encounter_tables'] },
+];
+
 const CORE_RACES: Array<[string, string]> = [
   ['dwarf', 'dwarves'], ['elf', 'elves'], ['gnome', 'gnomes'],
   ['half_elf', 'half_elves'], ['half_orc', 'half_orcs'],
@@ -51,6 +64,19 @@ const allRules = getDbRules();
 const homeItems = getDbHomeRows().items;
 const searchItems = getDbSearchIndex();
 const slugOf = (u: string) => String(u || '').split('/').filter(Boolean).pop() || '';
+const allowedRuClasses = new Set<string>();
+try {
+  const cPath = path.join(process.cwd(), 'data', 'section_intros', 'class.json');
+  if (fs.existsSync(cPath)) {
+    const cDescs = JSON.parse(fs.readFileSync(cPath, 'utf-8'))?.RU?.descriptions || {};
+    for (const k of Object.keys(cDescs)) allowedRuClasses.add(k.trim().toLowerCase());
+  }
+} catch {}
+const nonBaseClassSlugs = new Set(
+  searchItems
+    .filter((it) => (it.c === 'prestige' || it.c === 'npc') && it.u)
+    .map((it) => `${String(it.b || '').toLowerCase()}::${slugOf(it.u).toLowerCase()}`)
+);
 type LeafLink = { label: string; href: string };
 
 const buildLangTree = (lang: 'RU' | 'ENG') => {
@@ -100,9 +126,36 @@ const buildLangTree = (lang: 'RU' | 'ENG') => {
               }
               return { label: lang === 'RU' ? ch.ru : ch.eng, items };
             }).filter((c) => c.items.length > 0)
-          : [];
+          : bookSlug === 'bestiary'
+            ? BESTIARY_CHAPTERS.map((ch) => {
+                const items: LeafLink[] = [];
+                for (const sl of ch.slugs) {
+                  const hit = bySlug.get(sl);
+                  if (hit) items.push({ label: hit.title, href: `/${lang}/${bookSlug}/rules/${hit.slug}` });
+                }
+                if (ch.feats) {
+                  const seenF = new Set<string>();
+                  const featRows = searchItems
+                    .filter((it) => {
+                      const bLow = String(it.b || '').trim().toLowerCase();
+                      const isB = bLow === 'bestiary' || /^bestiary[_\s-]?\d+$/.test(bLow);
+                      return String(it.l).toUpperCase() === lang && it.c === 'feat' && isB && it.t && it.u;
+                    })
+                    .sort((a, b) => String(a.t).localeCompare(String(b.t), lang === 'RU' ? 'ru' : 'en'));
+                  for (const fr of featRows) {
+                    const key = `${String(fr.b).toLowerCase()}::${slugOf(fr.u).toLowerCase()}`;
+                    if (seenF.has(key)) continue;
+                    seenF.add(key);
+                    const metaB = getBookMeta(String(fr.b)) as Record<string, any>;
+                    const abbr = String(metaB?.abbr || metaB?.abbreviation || metaB?.shortTitle || metaB?.short || metaB?.code || fr.b).trim();
+                    items.push({ label: `${String(fr.t).trim()} (${abbr})`, href: fr.u });
+                  }
+                }
+                return { label: lang === 'RU' ? ch.ru : ch.eng, items };
+              }).filter((c) => c.items.length > 0)
+            : [];
       const flatItems: LeafLink[] =
-        bookSlug === 'core_rulebook'
+        (bookSlug === 'core_rulebook' || bookSlug === 'bestiary')
           ? []
           : rows
               .slice()
@@ -115,10 +168,10 @@ const buildLangTree = (lang: 'RU' | 'ENG') => {
     );
 
   const charGroups = CHAR_SECTIONS.map((sec) => {
-    if (sec.key === 'race') {
+    if (sec.key === 'race' || sec.key === 'class') {
       const seenRace = new Set<string>();
       const raceLinks = searchItems
-        .filter((it) => String(it.l).toUpperCase() === lang && it.c === 'race' && it.t && it.u)
+        .filter((it) => String(it.l).toUpperCase() === lang && it.c === sec.key && it.t && it.u && !(sec.key === 'class' && (nonBaseClassSlugs.has(`${String(it.b || '').toLowerCase()}::${slugOf(it.u).toLowerCase()}`) || (lang === 'RU' && allowedRuClasses.size > 0 && !allowedRuClasses.has(String(it.t).trim().toLowerCase())))))
         .filter((it) => {
           const k = String(it.t).trim().toLowerCase();
           if (seenRace.has(k)) return false;
@@ -127,7 +180,7 @@ const buildLangTree = (lang: 'RU' | 'ENG') => {
         })
         .map((it) => ({ slug: it.u, title: String(it.t), href: it.u }))
         .sort((a, b) => a.title.localeCompare(b.title, lang === 'RU' ? 'ru' : 'en'));
-      return { key: sec.key, label: lang === 'RU' ? sec.ru : sec.eng, href: `/${lang}/race`, books: raceLinks };
+      return { key: sec.key, label: lang === 'RU' ? sec.ru : sec.eng, href: `/${lang}/${sec.key}`, books: raceLinks };
     }
     const bookSet = new Set<string>();
     for (const it of homeItems) {

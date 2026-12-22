@@ -271,3 +271,70 @@ article.card p,
   padding-bottom: 0.12rem !important;
   line-height: 1.2 !important;
 }
+
+/* class-card-tidy */
+.card p:has(> b:first-child),
+.card p:has(> strong:first-child) {
+  text-indent: 0 !important;
+  margin: 0.14rem 0 !important;
+}
+
+.card table th,
+.card table td {
+  padding: 0.22rem 0.42rem !important;
+  line-height: 1.22 !important;
+  vertical-align: middle !important;
+  font-size: 0.84rem !important;
+}
+
+.card table thead th {
+  vertical-align: bottom !important;
+  background: rgba(63, 79, 42, 0.1) !important;
+}
+
+.card caption {
+  display: none !important;
+}
+
+/* hide-card-edit-and-strong-thead */
+.card a[href*="/editor"],
+article a[href*="/editor"],
+.card button[data-edit] {
+  display: none !important;
+}
+
+.card table thead tr:first-child th,
+.card table thead tr:first-child td,
+.card table > tr:first-child th,
+.card table > tr:first-child td,
+.card table > tbody > tr:first-child th {
+  background: #3f4f2a !important;
+  color: #f8efd9 !important;
+  border-color: #2b361c !important;
+  font-weight: 700 !important;
+}
+
+/* unify-class-headings-with-race */
+.card h2,
+.card h3,
+.card h4,
+.entry-body h2,
+.entry-body h3,
+.entry-body h4 {
+  font-family: var(--font-serif) !important;
+  color: var(--accent-red, #6e1d1b) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  font-weight: 700 !important;
+  border-bottom: 1px solid var(--gold-soft, #d5bc82) !important;
+  margin: 0.7rem 0 0.3rem 0 !important;
+  padding: 0 0 0.14rem 0 !important;
+  line-height: 1.2 !important;
+}
+
+.card,
+.entry-body {
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  overflow-wrap: break-word !important;
+}

@@ -1,0 +1,144 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Database from 'better-sqlite3';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../../lib/booksCatalog.ts';
+import { getDbSearchIndex } from '../../lib/psrdDb.ts';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'RU' } }, { params: { lang: 'ENG' } }];
+}
+
+const getAbbr = (bookSlug: string) => {
+  const meta = getBookMeta(bookSlug) as Record<string, any>;
+  return String(
+    meta?.abbr || meta?.abbreviation || meta?.shortTitle || meta?.short || meta?.code || bookSlug
+  ).trim();
+};
+
+const { lang = 'RU' } = Astro.params;
+const langKey = lang.toUpperCase() === 'ENG' ? 'ENG' : 'RU';
+const isEng = langKey === 'ENG';
+
+const introPath = path.join(process.cwd(), 'data', 'section_intros', 'class.json');
+let introBlock: {
+  title?: string;
+  before?: string[];
+  after?: string[];
+  descriptions?: Record<string, string>;
+} = {};
+if (fs.existsSync(introPath)) {
+  const parsed = JSON.parse(fs.readFileSync(introPath, 'utf-8'));
+  introBlock = parsed?.[langKey] || {};
+}
+
+const pageTitle = String(introBlock.title || (isEng ? 'Classes' : '\u041a\u043b\u0430\u0441\u0441\u044b'));
+const beforeParas = Array.isArray(introBlock.before) ? introBlock.before : [];
+const afterParas = Array.isArray(introBlock.after) ? introBlock.after : [];
+const descDict =
+  introBlock.descriptions && typeof introBlock.descriptions === 'object'
+    ? introBlock.descriptions
+    : {};
+const descByLower = new Map<string, string>(
+  Object.entries(descDict).map(([k, v]) => [k.trim().toLowerCase(), String(v || '').trim()])
+);
+
+const slugOf = (u: string) => String(u || '').split('/').filter(Boolean).pop() || '';
+const excluded = new Set<string>();
+const dbPath = path.join(process.cwd(), 'data', 'translations.db');
+if (fs.existsSync(dbPath)) {
+  const db = new Database(dbPath, { readonly: true });
+  try {
+    const bad = db
+      .prepare(
+        `SELECT LOWER(TRIM(COALESCE(source, ''))) AS source,
+                LOWER(TRIM(COALESCE(url, ''))) AS url,
+                LOWER(TRIM(COALESCE(name, ''))) AS name
+         FROM ru_sections
+         WHERE LOWER(TRIM(COALESCE(type, ''))) IN ('prestige', 'npc')
+            OR (LOWER(TRIM(COALESCE(type, ''))) = 'class'
+                AND LOWER(TRIM(COALESCE(subtype, ''))) IN ('prestige', 'npc'))`
+      )
+      .all() as Array<{ source: string; url: string; name: string }>;
+    for (const r of bad) {
+      if (r.url) excluded.add(`${r.source}::${r.url}`);
+      if (r.name) excluded.add(`name::${r.name}`);
+    }
+  } finally {
+    db.close();
+  }
+}
+
+const byTitle = new Map<string, { title: string; href: string; abbr: string; summary: string }>();
+for (const it of getDbSearchIndex()) {
+  if (String(it.l).toUpperCase() !== langKey || it.c !== 'class' || !it.t || !it.u) continue;
+  const title = String(it.t).trim();
+  const key = title.toLowerCase();
+  const sl = slugOf(it.u).toLowerCase();
+  const bLow = String(it.b || '').toLowerCase();
+  if (excluded.has(`${bLow}::${sl}`) || excluded.has(`name::${key}`)) continue;
+  if (!isEng && descByLower.size > 0 && !descByLower.has(key)) continue;
+  if (byTitle.has(key)) continue;
+  const summary = String(descDict[title] ?? descByLower.get(key) ?? '').trim();
+  byTitle.set(key, {
+    title,
+    href: it.u,
+    abbr: getAbbr(it.b),
+    summary,
+  });
+}
+
+const classes = Array.from(byTitle.values()).sort((a, b) =>
+  a.title.localeCompare(b.title, isEng ? 'en' : 'ru')
+);
+
+const TXT_HOME = '\u0413\u043b\u0430\u0432\u043d\u0430\u044f';
+---
+<Layout title={pageTitle}>
+  <div class="breadcrumbs" style="margin: 0 0 0.35rem 0; font-size: 0.85rem; color: var(--muted);">
+    <AppLink href="/">{TXT_HOME}</AppLink> /
+    <AppLink href={`/${langKey}`}>{langKey}</AppLink> /
+    <span>{pageTitle}</span>
+  </div>
+  <article class="card">
+    <h1>{pageTitle}</h1>
+    {beforeParas.map((p) => <p set:html={p} />)}
+    <div class="class-list">
+      {classes.map((cls) => (
+        <div class="class-row">
+          <AppLink href={cls.href} class="class-badge">
+            {cls.title}<sup>{cls.abbr}</sup>
+          </AppLink>
+          {cls.summary && <span class="class-desc">: <Fragment set:html={cls.summary} /></span>}
+        </div>
+      ))}
+    </div>
+    {afterParas.length > 0 && (
+      <div class="class-after">
+        {afterParas.map((p) => <p set:html={p} />)}
+      </div>
+    )}
+  </article>
+  <style>
+    article.card { padding: 0.75rem 1.35rem 1rem 2rem !important; }
+    article.card > h1 { margin: 0 0 0.5rem 0; line-height: 1.15; }
+    .class-list { display: flex; flex-direction: column; gap: 0.42rem; margin: 0.75rem 0; }
+    .class-row { line-height: 1.38; text-align: justify; }
+    .class-badge {
+      display: inline-flex; align-items: baseline; padding: 0.14rem 0.45rem;
+      border-radius: 4px; background: var(--surface-alt, #e0d3b6);
+      border: 1px solid var(--gold-soft, #d5bc82); color: var(--text, #241c15);
+      text-decoration: none; font-family: var(--font-serif); font-size: 0.86rem;
+      font-weight: 600; line-height: 1.25; transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .class-badge:hover { background: var(--accent, #3f4f2a); border-color: var(--accent, #3f4f2a); color: #f8efd9; }
+    .class-badge sup {
+      margin-left: 0.25rem; font-family: var(--font-ui); font-size: 0.64rem;
+      font-weight: 700; letter-spacing: 0.03em; color: var(--accent, #3f4f2a); line-height: 1;
+    }
+    .class-badge:hover sup { color: var(--gold-soft, #d5bc82); }
+    .class-desc { font-size: 0.92rem; }
+  </style>
+</Layout>

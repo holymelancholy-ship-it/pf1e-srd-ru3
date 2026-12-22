@@ -42,6 +42,411 @@ const ruTitle = ruData.title;
 const engTitle = engData.engName || engData.title;
 const initialMode = lang === 'ENG' ? 'eng' : 'ru';
 const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
+
+function __localizeAlign(raw: unknown): string {
+  const s = String(raw || '').trim().replace(/\.$/, '');
+  const low = s.toLowerCase();
+  const dict: Record<string, string> = {
+    any: '\u041b\u044e\u0431\u043e\u0435',
+    'any non-lawful': '\u041b\u044e\u0431\u043e\u0435 \u043d\u0435\u043f\u0440\u0438\u043d\u0446\u0438\u043f\u0438\u0430\u043b\u044c\u043d\u043e\u0435',
+    'any non-chaotic': '\u041b\u044e\u0431\u043e\u0435 \u043d\u0435\u0445\u0430\u043e\u0442\u0438\u0447\u043d\u043e\u0435',
+    'any non-good': '\u041b\u044e\u0431\u043e\u0435 \u043d\u0435\u0434\u043e\u0431\u0440\u043e\u0435',
+    'any non-evil': '\u041b\u044e\u0431\u043e\u0435 \u043d\u0435\u0437\u043b\u043e\u0435',
+    'any neutral': '\u041b\u044e\u0431\u043e\u0435 \u043d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u043e\u0435',
+    'any lawful': '\u041b\u044e\u0431\u043e\u0435 \u043f\u0440\u0438\u043d\u0446\u0438\u043f\u0438\u0430\u043b\u044c\u043d\u043e\u0435',
+    'any chaotic': '\u041b\u044e\u0431\u043e\u0435 \u0445\u0430\u043e\u0442\u0438\u0447\u043d\u043e\u0435',
+    'any good': '\u041b\u044e\u0431\u043e\u0435 \u0434\u043e\u0431\u0440\u043e\u0435',
+    'any evil': '\u041b\u044e\u0431\u043e\u0435 \u0437\u043b\u043e\u0435',
+    'lawful good': '\u041f\u0440\u0438\u043d\u0446\u0438\u043f\u0438\u0430\u043b\u044c\u043d\u043e-\u0434\u043e\u0431\u0440\u043e\u0435',
+    'lawful neutral': '\u041f\u0440\u0438\u043d\u0446\u0438\u043f\u0438\u0430\u043b\u044c\u043d\u043e-\u043d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u043e\u0435',
+    'lawful evil': '\u041f\u0440\u0438\u043d\u0446\u0438\u043f\u0438\u0430\u043b\u044c\u043d\u043e-\u0437\u043b\u043e\u0435',
+    'neutral good': '\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u043e-\u0434\u043e\u0431\u0440\u043e\u0435',
+    neutral: '\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u043e\u0435',
+    'neutral evil': '\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u043e-\u0437\u043b\u043e\u0435',
+    'chaotic good': '\u0425\u0430\u043e\u0442\u0438\u0447\u043d\u043e-\u0434\u043e\u0431\u0440\u043e\u0435',
+    'chaotic neutral': '\u0425\u0430\u043e\u0442\u0438\u0447\u043d\u043e-\u043d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u043e\u0435',
+    'chaotic evil': '\u0425\u0430\u043e\u0442\u0438\u0447\u043d\u043e-\u0437\u043b\u043e\u0435',
+  };
+  return dict[low] || s;
+}
+
+
+import __fs from 'node:fs';
+import __path from 'node:path';
+import __Database from 'better-sqlite3';
+
+
+function __renderRuClassFromSections(bookSlug: string, classSlug: string, fallbackHtml: string): string {
+  const dbPath = __path.join(process.cwd(), 'data', 'translations.db');
+  if (!__fs.existsSync(dbPath)) return fallbackHtml;
+  const db = new __Database(dbPath, { readonly: true });
+  try {
+    const root = db
+      .prepare(
+        `SELECT section_id, COALESCE(body, '') AS body
+         FROM ru_sections
+         WHERE LOWER(TRIM(COALESCE(type, ''))) = 'class'
+           AND LOWER(TRIM(COALESCE(source, ''))) = LOWER(?)
+           AND LOWER(TRIM(COALESCE(url, ''))) = LOWER(?)
+         LIMIT 1`
+      )
+      .get(bookSlug, classSlug) as { section_id: number; body: string } | undefined;
+    if (!root) return fallbackHtml;
+
+    const kids = db
+      .prepare(
+        `SELECT subtype, COALESCE(name, '') AS name, COALESCE(body, '') AS body
+         FROM ru_sections
+         WHERE parent_id = ?
+         ORDER BY lft ASC, section_id ASC`
+      )
+      .all(root.section_id) as Array<{ subtype: string; name: string; body: string }>;
+
+    const hasHierarchy = kids.some((k) => {
+      const s = String(k.subtype || '').trim().toLowerCase();
+      return /^h[1-6]$/.test(s) || s === 'feature_item';
+    });
+    if (!hasHierarchy) return fallbackHtml;
+
+    const parts: string[] = [];
+    if (root.body.trim()) parts.push(root.body.trim());
+    for (const k of kids) {
+      const sub = String(k.subtype || '').trim().toLowerCase();
+      const lvl = /^h[1-6]$/.test(sub) ? sub : sub === 'feature_item' ? 'h4' : 'h3';
+      const depth = Math.max(0, Number(lvl.slice(1)) - 3);
+      const indentStyle = depth > 0 ? ` style="margin-left:${(depth * 1.1).toFixed(2)}rem;"` : '';
+      const title = String(k.name || '').trim();
+      const body = String(k.body || '').trim();
+      parts.push(`<section data-section="${sub || lvl}"${indentStyle}><${lvl}>${title}</${lvl}>${body}</section>`);
+    }
+    return parts.join('\n');
+  } catch {
+    return fallbackHtml;
+  } finally {
+    db.close();
+  }
+}
+
+function __enhanceRuClassHtml(rawHtml: string, classTitle: string): string {
+  if (!rawHtml) return rawHtml;
+  const dbPath = __path.join(process.cwd(), 'data', 'translations.db');
+  const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
+  const norm = (s: string) =>
+    String(s || '')
+      .replace(/<[^>]+>/g, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase();
+
+  let infoLinksVal = '';
+  let html = rawHtml
+    .replace(
+      /<(p|div|li)\b[^>]*>\s*(?:<(?:b|strong|span)[^>]*>)?\s*infoLinks\s*:?(?:<\/(?:b|strong|span)>)?\s*:?\s*([\s\S]*?)<\/\1>\s*/gi,
+      (_m, _tag, val) => {
+        const cleaned = String(val || '').replace(/<[^>]+>/g, '').trim();
+        if (cleaned) infoLinksVal = cleaned;
+        return '';
+      }
+    )
+    .replace(
+      /<(p|div|li)\b[^>]*>\s*(?:<(?:b|strong|span)[^>]*>)?\s*\u0418\u0441\u0442\u043e\u0447\u043d\u0438\u043a\s*:?(?:<\/(?:b|strong|span)>)?\s*:?[\s\S]*?<\/\1>\s*/gi,
+      ''
+    )
+    .replace(
+      /(?:<(?:b|strong|span)[^>]*>)?\s*infoLinks\s*:?(?:<\/(?:b|strong|span)>)?\s*:?\s*([^<\r\n]+)(?:<br\s*\/?>|\r?\n)?/gi,
+      (_m, val) => {
+        const cleaned = String(val || '').replace(/<[^>]+>/g, '').trim();
+        if (cleaned) infoLinksVal = cleaned;
+        return '';
+      }
+    );
+  if (infoLinksVal) {
+    const infoPara = `<p><b>\u0421\u0432\u044f\u0437\u0430\u043d\u043d\u0430\u044f \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f:</b> ${infoLinksVal}</p>`;
+    const roleRx =
+      /(<h[2-4]\b[^>]*>[^<]*\u0420\u043e\u043b\u044c[^<]*<\/h[2-4]>[\s\S]*?)(?=<p\b[^>]*>\s*<(?:b|strong)>|<h[2-4]\b|<section\b|$)/i;
+    if (roleRx.test(html)) {
+      html = html.replace(roleRx, `$1${infoPara}\n`);
+    } else {
+      html = `${infoPara}\n${html}`;
+    }
+  }
+
+  const skillInfo = new Map<string, { href: string; attr: string }>();
+  const favoredByClass = new Map<string, Array<{ race: string; text: string }>>();
+
+  if (__fs.existsSync(dbPath)) {
+    const db = new __Database(dbPath, { readonly: true });
+    try {
+      const attrBySid = new Map<number, string>();
+      const attrByName = new Map<string, string>();
+      const hasAttr = Boolean(
+        db
+          .prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='ru_skill_attributes'")
+          .get()
+      );
+      if (hasAttr) {
+        const aRows = db.prepare("SELECT * FROM ru_skill_attributes").all() as Array<Record<string, any>>;
+        for (const ar of aRows) {
+          const val = String(
+            ar.attribute ?? ar.ability ?? ar.key_ability ?? ar.stat ?? ar.short_name ?? ar.value ?? ''
+          ).trim();
+          if (!val) continue;
+          if (ar.section_id != null) attrBySid.set(Number(ar.section_id), val);
+          if (ar.name) attrByName.set(norm(String(ar.name)), val);
+        }
+      }
+      const RU_STAT_BY_EN: Record<string, string> = {
+        strength: '\u0421\u0438\u043b',
+        dexterity: '\u041b\u043e\u0432',
+        constitution: '\u0412\u044b\u043d',
+        intelligence: '\u0418\u043d\u0442',
+        wisdom: '\u041c\u0434\u0440',
+        charisma: '\u0425\u0430\u0440',
+      };
+      const extractSkillStat = (bodyText: string, fallbackRaw: string): string => {
+        const plain = String(bodyText || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+        const m = plain.match(
+          /(?:\u041a\u043b\u044e\u0447\u0435\u0432\u0430\u044f\s+)?\u0445\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0441\u0442\u0438\u043a\u0430\s*:?\s*([\u0410-\u042f\u0430-\u044f\u0401\u0451]{3,15})/i
+        );
+        if (m) return m[1];
+        const fb = String(fallbackRaw || '').trim();
+        return RU_STAT_BY_EN[fb.toLowerCase()] || fb;
+      };
+      const skillRows = (
+        db
+          .prepare(
+            `SELECT section_id, COALESCE(source, '') AS source, COALESCE(s.url, '') AS url,
+                    COALESCE(name, '') AS name,
+                    COALESCE(description, '') || ' ' || COALESCE(body, '') AS full_text
+             FROM ru_sections s
+             WHERE LOWER(TRIM(COALESCE(type, ''))) = 'skill'`
+          )
+          .all() as Array<{ section_id: number; source: string; url: string; name: string; full_text: string }>
+      ).map((r) => ({
+        ...r,
+        attr: extractSkillStat(
+          r.full_text,
+          attrBySid.get(Number(r.section_id)) || attrByName.get(norm(r.name)) || ''
+        ),
+      }));
+
+      for (const sk of skillRows) {
+        const b = sk.source.trim().toLowerCase() || 'core_rulebook';
+        const u = sk.url.trim().replace(/^\/+|\/+$/g, '');
+        const k = norm(sk.name);
+        if (k && u && !skillInfo.has(k)) {
+          skillInfo.set(k, {
+            href: `${basePrefix}/RU/${b}/skill/${u}`,
+            attr: String(sk.attr || '').trim(),
+          });
+        }
+      }
+
+      const favRows = db
+        .prepare(
+          `SELECT COALESCE(r.name, '') AS race_name, COALESCE(f.body, '') AS body
+           FROM ru_sections f
+           JOIN ru_sections r ON r.section_id = f.parent_id
+           WHERE f.subtype = 'race_favored'`
+        )
+        .all() as Array<{ race_name: string; body: string }>;
+      for (const fr of favRows) {
+        const raceName = fr.race_name.trim();
+        for (const m of String(fr.body || '').matchAll(
+          /<li\b[^>]*>\s*(?:<p[^>]*>\s*)?(?:<(?:b|strong)>)?([^:<\n]{2,50}?)(?:<\/(?:b|strong)>)?\s*(?:<sup[^>]*>[^<]*<\/sup>)?\s*:\s*([\s\S]*?)<\/li>/gi
+        )) {
+          const clsKey = norm(m[1]);
+          const bonusTxt = m[2].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+          if (!clsKey || !bonusTxt) continue;
+          const arr = favoredByClass.get(clsKey) || [];
+          if (!arr.some((x) => norm(x.race) === norm(raceName))) {
+            arr.push({ race: raceName, text: bonusTxt });
+          }
+          favoredByClass.set(clsKey, arr);
+        }
+      }
+    } catch {}
+    finally {
+      db.close();
+    }
+  }
+
+  let extractedSkills = '';
+  html = html.replace(
+    /<p\b[^>]*>\s*<(?:b|strong)>\s*\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043d\u0430\u0432\u044b\u043a\u0438\s*:?\s*<\/(?:b|strong)>\s*:?\s*([\s\S]*?)<\/p>\s*/i,
+    (_m, listRaw) => {
+      extractedSkills = String(listRaw || '').replace(/<[^>]+>/g, '').trim();
+      return '';
+    }
+  );
+
+  let extractedRaces = '';
+  html = html.replace(
+    /<p\b[^>]*>\s*<(?:b|strong)>\s*\u041f\u0440\u0435\u0434\u043f\u043e\u0447\u0438\u0442\u0430\u0435\u043c\u044b\u0435 \u043d\u0430\u0440\u043e\u0434\u044b\s*:?\s*<\/(?:b|strong)>\s*:?\s*([\s\S]*?)<\/p>\s*/i,
+    (_m, listRaw) => {
+      extractedRaces = String(listRaw || '').replace(/<[^>]+>/g, '').trim();
+      return '';
+    }
+  );
+
+  if (extractedSkills) {
+    const parts = extractedSkills.split(/,(?![^(]*\))/).map((x) => x.trim()).filter(Boolean);
+    const linked = parts.map((item) => {
+      const baseName = item.replace(/\s*\([^)]+\)\s*$/, '').trim();
+      const info = skillInfo.get(norm(item)) || skillInfo.get(norm(baseName));
+      const attrSuffix = info?.attr ? ` (${info.attr})` : '';
+      return info
+        ? `<a href="${info.href}">${item}</a>${attrSuffix}`
+        : `${item}${attrSuffix}`;
+    });
+    const skillSection =
+      `<section data-section="class_skills">` +
+      `<h3>\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043d\u0430\u0432\u044b\u043a\u0438</h3>` +
+      `<p>${linked.join(', ')}.</p>` +
+      `</section>`;
+    const skillPtsRx =
+      /(<p\b[^>]*>[\s\S]*?\u041f\u0443\u043d\u043a\u0442\u044b \u043d\u0430\u0432\u044b\u043a\u043e\u0432 \u0437\u0430 \u0443\u0440\u043e\u0432\u0435\u043d\u044c[\s\S]*?<\/p>)/i;
+    if (skillPtsRx.test(html)) {
+      html = html.replace(skillPtsRx, `$1\n${skillSection}`);
+    } else {
+      html = `${skillSection}\n${html}`;
+    }
+  }
+
+  let resolvedClassTitle = classTitle;
+  if (__fs.existsSync(dbPath)) {
+    const dbName = new __Database(dbPath, { readonly: true });
+    try {
+      const slugClean = String(classTitle || '').split('/').filter(Boolean).pop() || '';
+      const clsRow = dbName
+        .prepare(
+          `SELECT COALESCE(name, '') AS name FROM ru_sections
+           WHERE LOWER(TRIM(COALESCE(type, ''))) = 'class'
+             AND (LOWER(TRIM(COALESCE(url, ''))) = LOWER(?) OR LOWER(TRIM(COALESCE(name, ''))) = LOWER(?))
+           LIMIT 1`
+        )
+        .get(slugClean, classTitle) as { name: string } | undefined;
+      if (clsRow?.name) resolvedClassTitle = clsRow.name;
+    } catch {} finally {
+      dbName.close();
+    }
+  }
+  const favEntries = favoredByClass.get(norm(resolvedClassTitle)) || [];
+  const hasFavHeading = /\u041f\u0440\u0435\u0434\u043f\u043e\u0447\u0438\u0442\u0430\u0435\u043c\u044b\u0435 \u043d\u0430\u0440\u043e\u0434\u044b/i.test(html);
+  if (!hasFavHeading && (extractedRaces || favEntries.length > 0)) {
+    const raceNames = extractedRaces
+      ? extractedRaces.split(',').map((x) => x.trim()).filter(Boolean)
+      : favEntries.map((x) => x.race);
+    const normRace = (s: string) =>
+      norm(s).replace(/\u0441\u0443\u043c\u0440\u0430\u0447\u043d/g, '\u0441\u0443\u043c\u0435\u0440\u0435\u0447\u043d');
+    const favByRace = new Map(favEntries.map((x) => [normRace(x.race), x.text]));
+    if (
+      norm(resolvedClassTitle) === '\u0430\u043d\u0442\u0438\u043f\u0430\u043b\u0430\u0434\u0438\u043d' &&
+      !favByRace.has('\u0441\u0443\u043c\u0435\u0440\u0435\u0447\u043d\u044b\u0439 \u0441\u0442\u0440\u0430\u043d\u043d\u0438\u043a')
+    ) {
+      favByRace.set(
+        '\u0441\u0443\u043c\u0435\u0440\u0435\u0447\u043d\u044b\u0439 \u0441\u0442\u0440\u0430\u043d\u043d\u0438\u043a',
+        '\u0414\u043e\u0431\u0430\u0432\u044c\u0442\u0435 1/2 \u043e\u0447\u043a\u0430 \u0443\u0440\u043e\u043d\u0430 \u043a \u0441\u043f\u043e\u0441\u043e\u0431\u043d\u043e\u0441\u0442\u0438 \u0430\u043d\u0442\u0438\u043f\u0430\u043b\u0430\u0434\u0438\u043d\u0430 \u043f\u0440\u0438\u043a\u043e\u0441\u043d\u043e\u0432\u0435\u043d\u0438\u0435 \u043f\u043e\u0440\u0447\u0438 (\u043d\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043c\u043e \u043e\u0442 \u0442\u043e\u0433\u043e, \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u0435\u0442\u0441\u044f \u043b\u0438 \u043e\u043d\u0430 \u0434\u043b\u044f \u043b\u0435\u0447\u0435\u043d\u0438\u044f \u0438\u043b\u0438 \u043d\u0430\u043d\u0435\u0441\u0435\u043d\u0438\u044f \u0443\u0440\u043e\u043d\u0430).'
+      );
+    }
+    const liItems = raceNames.map((rn) => {
+      const bonus = favByRace.get(normRace(rn));
+      return bonus ? `<li><b>${rn}:</b> ${bonus}</li>` : `<li><b>${rn}</b></li>`;
+    });
+    const favSection =
+      `<section data-section="favored_races">` +
+      `<h3>\u041f\u0440\u0435\u0434\u043f\u043e\u0447\u0438\u0442\u0430\u0435\u043c\u044b\u0435 \u043d\u0430\u0440\u043e\u0434\u044b</h3>` +
+      `<ul>${liItems.join('')}</ul>` +
+      `</section>`;
+    const exClassRx =
+      /(<(?:h[2-4]|section)\b[^>]*>[\s\S]*?\u0411\u044b\u0432\u0448\u0438\u0435[\s\S]*?(?:<\/section>|(?=<(?:h[2-4]|section)\b)|$))/i;
+    if (exClassRx.test(html)) {
+      html = html.replace(exClassRx, `$1\n${favSection}`);
+    } else {
+      html = `${html}\n${favSection}`;
+    }
+  }
+
+
+  html = html.replace(
+    /(<h[2-4]\b[^>]*>[\s\S]*?\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u0438[\s\S]*?<\/h[2-4]>)([\s\S]*?)(?=<h[2-4]\b|<section\b|$)/gi,
+    (_m, heading, bodyPart) => {
+      const bolded = String(bodyPart).replace(
+        /(<(?:p|li)\b[^>]*>\s*)(?!<(?:b|strong)\b)([^<\r\n:]{2,70}?(?::\s*[^<\r\n:.]{2,40}?\([^)]{1,8}\))?\s*:)(?=\s+\S)/gi,
+        (_lm, lead, term) => {
+          const plain = String(term).replace(/<[^>]+>/g, '').trim();
+          const words = plain.split(/\s+/).length;
+          if (words > 9 || /[.!?]/.test(plain)) return _lm;
+          return `${lead}<b>${plain}</b>`;
+        }
+      );
+      return `${heading}${bolded}`;
+    }
+  );
+
+
+
+  const mpMarker = '\u0412\u0435\u0442\u0440\u044b \u041f\u044f\u0442\u0438 \u041d\u0435\u0431\u0435\u0441';
+  if (html.includes(mpMarker) && !html.includes('data-mp-tabs')) {
+    html = html.replace(
+      /(<ul\b[^>]*>([\s\S]*?)<\/ul>)([\s\S]*?)(?=<section\b[^>]*>\s*<h[23]\b|<h[23]\b|$)/i,
+      (fullMatch, ulTag, ulInner, afterUl) => {
+        if (!ulInner.includes(mpMarker)) return fullMatch;
+        const tabTitles = Array.from(
+          String(ulInner).matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)
+        )
+          .map((m) => m[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim())
+          .filter(Boolean);
+        if (tabTitles.length < 2) return fullMatch;
+
+        const cleanedAfter = String(afterUl)
+          .replace(/<\/?section\b[^>]*>/gi, '\n')
+          .replace(/<h4\b[^>]*>([\s\S]*?)<\/h4>/gi, '<p><b>$1:</b></p>');
+        const paras = cleanedAfter.match(/<p\b[^>]*>[\s\S]*?<\/p>/gi) || [];
+        const isFieldPara = (p: string) => {
+          const plain = p.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+          return /^(?:\u041f\u0440\u0435\u0434\u043f\u043e\u0441\u044b\u043b\u043a\u0438|\u0421\u0442\u043e\u0438\u043c\u043e\u0441\u0442\u044c|\u042d\u0444\u0444\u0435\u043a\u0442|\u0418\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435|\u0414\u0435\u0439\u0441\u0442\u0432\u0438\u0435)\s*:/i.test(
+            plain
+          );
+        };
+        const isPrereqPara = (p: string) =>
+          /^\u041f\u0440\u0435\u0434\u043f\u043e\u0441\u044b\u043b\u043a\u0438\s*:/i.test(
+            p.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
+          );
+
+        const panels: string[][] = [];
+        for (let i = 0; i < paras.length; i++) {
+          const p = paras[i];
+          const nextIsPrereq = i + 1 < paras.length && isPrereqPara(paras[i + 1]);
+          if ((nextIsPrereq || panels.length === 0) && !isFieldPara(p) && panels.length < tabTitles.length) {
+            panels.push([p]);
+          } else if (panels.length > 0) {
+            panels[panels.length - 1].push(p);
+          }
+        }
+        if (panels.length < 2) return fullMatch;
+
+        const navBtns = tabTitles
+          .slice(0, panels.length)
+          .map(
+            (t, idx) =>
+              `<button type="button" class="mp-tab-btn${idx === 0 ? ' active' : ''}" data-mp-idx="${idx}">${t}</button>`
+          )
+          .join('');
+        const panelHtml = panels
+          .map(
+            (arr, idx) =>
+              `<div class="mp-tab-panel${idx === 0 ? ' active' : ''}" data-mp-panel="${idx}">${arr.join('\n')}</div>`
+          )
+          .join('\n');
+        return `<div class="mp-tabs" data-mp-tabs="1"><div class="mp-tab-nav">${navBtns}</div><div class="mp-tab-panels">${panelHtml}</div></div>`;
+      }
+    );
+  }
+
+  return html;
+}
+
 ---
 
 <Layout title={`${ruTitle} (${engTitle})`}>
@@ -72,7 +477,7 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
             <span class="badge badge-hd">Кость здоровья: {ruData.hitDie}</span>
           )}
           {ruData.alignment && (
-            <span class="badge">Мировоззрение: {ruData.alignment}</span>
+            <span class="badge">Мировоззрение: {String(Astro.params.lang || '').toUpperCase() === 'RU' ? __localizeAlign(ruData.alignment) : ruData.alignment}</span>
           )}
         </div>
       </div>
@@ -90,7 +495,7 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
           <div class="short-summary">{ruData.description}</div>
         )}
         <div class="class-body">
-          {ruData.body && <div set:html={ruData.body} />}
+          {ruData.body && <div set:html={String(Astro.params.lang || '').toUpperCase() === 'RU' ? __enhanceRuClassHtml(__renderRuClassFromSections(String(Astro.params.book || ''), String(Astro.params.slug || ''), String((ruData.body) || '')), String(Astro.params.slug || '')) : (ruData.body)} />}
         </div>
       </div>
 
@@ -254,6 +659,36 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
         card?.setAttribute('data-view', mode);
         buttons.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
+      });
+    });
+
+    document.querySelectorAll('[data-mp-tabs]').forEach((wrap) => {
+      const btns = wrap.querySelectorAll('.mp-tab-btn');
+      const panels = wrap.querySelectorAll('.mp-tab-panel');
+      btns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = btn.getAttribute('data-mp-idx');
+          btns.forEach((b) => b.classList.toggle('active', b === btn));
+          panels.forEach((p) => p.classList.toggle('active', p.getAttribute('data-mp-panel') === idx));
+        });
+      });
+    });
+
+    document.querySelectorAll('ul.nav-tabs').forEach((nav) => {
+      nav.querySelectorAll('a[data-toggle="tab"]').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const targetId = (link.getAttribute('href') || '').replace(/^#/, '');
+          nav.querySelectorAll('li').forEach((li) => li.classList.remove('active'));
+          link.closest('li')?.classList.add('active');
+          const content = nav.parentElement?.querySelector('.tab-content');
+          if (!content || !targetId) return;
+          content.querySelectorAll('.tab-pane').forEach((pane) => {
+            const match = pane.id === targetId;
+            pane.classList.toggle('active', match);
+            pane.classList.toggle('in', match);
+          });
+        });
       });
     });
   </script>

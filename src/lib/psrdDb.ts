@@ -472,6 +472,62 @@ export function getDbHomeRows(): {
 return { hasRu, hasEng, items };
 }
 
+
+function __appendUmrSearchItems(list: any[]): any[] {
+  try {
+    const ctPath = path.join(process.cwd(), 'data', 'cache', 'pf_api', 'creatureTypes.json');
+    if (fs.existsSync(ctPath)) {
+      const ctRaw = JSON.parse(fs.readFileSync(ctPath, 'utf-8'));
+      if (Array.isArray(ctRaw)) {
+        for (const it of ctRaw) {
+          const ruName = String(it?.name || '').trim();
+          const engName = String(it?.engName || '').trim();
+          const al = String(it?.alias || '').trim().replace(/[^a-zA-Z0-9_-]+/g, '_');
+          if (!ruName || !al) continue;
+          list.push({
+            t: engName ? `${ruName} (${engName})` : ruName,
+            e: engName,
+            l: 'RU',
+            b: 'bestiary',
+            c: 'rules',
+            u: `/RU/bestiary/rules/bestiary_appendix_creature_types#ct-${al}`,
+          });
+        }
+      }
+    }
+    const umrPath = path.join(process.cwd(), 'data', 'cache', 'pf_api', 'monsterAbilities.json');
+    if (!fs.existsSync(umrPath)) return list;
+    const raw = JSON.parse(fs.readFileSync(umrPath, 'utf-8'));
+    if (!Array.isArray(raw)) return list;
+    const bookMap: Record<string, string> = {
+      bestiary1: 'bestiary',
+      bestiary2: 'bestiary_2',
+      bestiary3: 'bestiary_3',
+      bestiary4: 'bestiary_4',
+      bestiary5: 'bestiary_5',
+      bestiary6: 'bestiary_6',
+    };
+    for (const it of raw) {
+      const ruName = String(it?.name || '').trim();
+      const engName = String(it?.engName || '').trim();
+      const al = String(it?.alias || '').trim().replace(/[^a-zA-Z0-9_-]+/g, '_');
+      if (!ruName || !al) continue;
+      const bAlias = String(it?.book?.alias || 'bestiary1').toLowerCase();
+      const bSlug = bookMap[bAlias] || 'bestiary';
+      const url = `/RU/bestiary/rules/bestiary_appendix_universal_monster_rules#umr-${al}`;
+      list.push({
+        t: engName ? `${ruName} (${engName})` : ruName,
+        e: engName,
+        l: 'RU',
+        b: bSlug,
+        c: 'rules',
+        u: url,
+      });
+    }
+  } catch {}
+  return list;
+}
+
 export function getDbSearchIndex(): SearchIndexDoc[] {
   const docs: SearchIndexDoc[] = [];
 
@@ -533,7 +589,7 @@ export function getDbSearchIndex(): SearchIndexDoc[] {
     });
   }
 
-  return docs;
+  return __appendUmrSearchItems(docs);
 }
 
 export function getDbEntriesByCategory(category: string): DbPageEntry[] {
