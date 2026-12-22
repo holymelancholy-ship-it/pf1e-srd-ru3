@@ -2,39 +2,318 @@
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import { getBookMeta } from '../../../../lib/booksCatalog.ts';
-import { getDbRules } from '../../../../lib/psrdDb.ts';
+import { getDbRules, getDbSearchIndex } from '../../../../lib/psrdDb.ts';
 
 export function getStaticPaths() {
   const seen = new Set<string>();
   const paths: Array<{ params: { lang: string; book: string } }> = [];
-  for (const item of getDbRules()) {
-    const key = `${item.lang}/${item.book}`;
+  for (const r of getDbRules()) {
+    const key = `${r.lang}/${r.book}`;
     if (seen.has(key)) continue;
     seen.add(key);
-    paths.push({ params: { lang: item.lang, book: item.book } });
+    paths.push({ params: { lang: r.lang, book: r.book } });
   }
   return paths;
 }
 
-const { lang = 'ENG', book = '' } = Astro.params;
-const items = getDbRules().filter((i) => i.lang === lang && i.book === book);
+const { lang = 'RU', book = '' } = Astro.params;
+const allInBook = getDbRules().filter((r) => r.book === book);
+const engBySlug = new Map<string, (typeof allInBook)[number]>();
+const engByTitle = new Map<string, (typeof allInBook)[number]>();
+for (const r of allInBook) {
+  if (r.lang !== 'ENG') continue;
+  if (!engBySlug.has(r.slug)) engBySlug.set(r.slug, r);
+  const tk = r.title.trim().toLowerCase();
+  const prev = engByTitle.get(tk);
+  if (!prev || r.slug.length < prev.slug.length) engByTitle.set(tk, r);
+}
+
+const pairs: Array<{ ru: (typeof allInBook)[number]; eng: (typeof allInBook)[number] }> = [];
+const seenRu = new Set<string>();
+const seenEng = new Set<string>();
+for (const r of allInBook) {
+  if (r.lang !== 'RU' || seenRu.has(r.slug)) continue;
+  const eng =
+    engBySlug.get(r.slug) ||
+    (r.engName ? engByTitle.get(r.engName.trim().toLowerCase()) : undefined);
+  if (!eng || seenEng.has(eng.slug)) continue;
+  seenRu.add(r.slug);
+  seenEng.add(eng.slug);
+  pairs.push({ ru: r, eng });
+}
+
+const CHAPTER_META: Record<string, { order: number; ru: string }> = {
+  'Getting Started': { order: 1, ru: '1. \u0412\u0432\u0435\u0434\u0435\u043d\u0438\u0435' },
+  Races: { order: 2, ru: '2. \u041d\u0430\u0440\u043e\u0434\u044b' },
+  Classes: { order: 3, ru: '3. \u041a\u043b\u0430\u0441\u0441\u044b' },
+  'Using Skills': { order: 4, ru: '4. \u041d\u0430\u0432\u044b\u043a\u0438' },
+  Feats: { order: 5, ru: '5. \u0427\u0435\u0440\u0442\u044b' },
+  Equipment: { order: 6, ru: '6. \u0421\u043d\u0430\u0440\u044f\u0436\u0435\u043d\u0438\u0435' },
+  'Additional Rules': { order: 7, ru: '7. \u0414\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0435 \u043f\u0440\u0430\u0432\u0438\u043b\u0430' },
+  Combat: { order: 8, ru: '8. \u0411\u043e\u0439' },
+  Magic: { order: 9, ru: '9. \u041c\u0430\u0433\u0438\u044f' },
+  Spells: { order: 10, ru: '10. \u0417\u0430\u043a\u043b\u0438\u043d\u0430\u043d\u0438\u044f' },
+  'Prestige Classes': { order: 11, ru: '11. \u041f\u0440\u0435\u0441\u0442\u0438\u0436-\u043a\u043b\u0430\u0441\u0441\u044b' },
+  Gamemastering: { order: 12, ru: '12. \u0412\u0435\u0434\u0435\u043d\u0438\u0435 \u0438\u0433\u0440\u044b' },
+  Environment: { order: 13, ru: '13. \u041e\u043a\u0440\u0443\u0436\u0430\u044e\u0449\u0438\u0439 \u043c\u0438\u0440' },
+  'Creating NPCs': { order: 14, ru: '14. \u0421\u043e\u0437\u0434\u0430\u043d\u0438\u0435 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0435\u0439 \u0432\u0435\u0434\u0443\u0449\u0435\u0433\u043e' },
+  'Magic Items': { order: 15, ru: '15. \u0412\u043e\u043b\u0448\u0435\u0431\u043d\u044b\u0435 \u043f\u0440\u0435\u0434\u043c\u0435\u0442\u044b' },
+  'Special Abilities': { order: 16, ru: '\u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 1: \u041e\u0441\u043e\u0431\u044b\u0435 \u0441\u043f\u043e\u0441\u043e\u0431\u043d\u043e\u0441\u0442\u0438' },
+  Conditions: { order: 17, ru: '\u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 2: \u0421\u043e\u0441\u0442\u043e\u044f\u043d\u0438\u044f' },
+  Other: { order: 999, ru: '\u041f\u0440\u043e\u0447\u0438\u0435 \u043f\u0440\u0430\u0432\u0438\u043b\u0430' },
+};
+
+const CR_SLUG_POS: Record<string, [string, number]> = {
+  common_dictionary: ['Getting Started', 10],
+  character_create: ['Getting Started', 20],
+  ability: ['Getting Started', 30],
+  game_example: ['Getting Started', 40],
+  rules_character_advancement: ['Classes', 10],
+  rules_class: ['Classes', 20],
+  bestiary_animal_companion_description: ['Classes', 30],
+  bestiary_familiar: ['Classes', 40],
+  rules_skill: ['Using Skills', 10],
+  rules_feat: ['Feats', 10],
+  wealth_and_money: ['Equipment', 10],
+  weapons_description: ['Equipment', 20],
+  armors_description: ['Equipment', 30],
+  special_materials: ['Equipment', 40],
+  alignment: ['Additional Rules', 10],
+  vital_statistics: ['Additional Rules', 20],
+  movement: ['Additional Rules', 30],
+  exploration: ['Additional Rules', 40],
+  how_combat_works: ['Combat', 10],
+  combat_statistics: ['Combat', 20],
+  actions_in_combat: ['Combat', 30],
+  injury_and_death: ['Combat', 40],
+  movement_and_distance: ['Combat', 50],
+  big_and_little_creatures: ['Combat', 60],
+  combat_modifiers: ['Combat', 70],
+  special_attacks: ['Combat', 80],
+  special_initiative_actions: ['Combat', 90],
+  rules_spell_casting_spells: ['Magic', 10],
+  rules_spell_description: ['Magic', 20],
+  rules_spell_spell_descriptions: ['Magic', 30],
+  rules_spell_schools: ['Magic', 40],
+  rules_spell_arcane_spells: ['Magic', 50],
+  rules_spell_divine_spells: ['Magic', 60],
+  rules_spell_special_abilities: ['Magic', 70],
+  starting_campaign: ['Gamemastering', 10],
+  building_adventure: ['Gamemastering', 20],
+  preparing_game: ['Gamemastering', 30],
+  during_game: ['Gamemastering', 40],
+  campaign_tips: ['Gamemastering', 50],
+  ending_campaign: ['Gamemastering', 60],
+  dungeons: ['Environment', 10],
+  traps_description: ['Environment', 20],
+  wilderness: ['Environment', 30],
+  urban_adventures: ['Environment', 40],
+  weather: ['Environment', 50],
+  the_planes: ['Environment', 60],
+  environmental_rules: ['Environment', 70],
+  environment_hazards: ['Environment', 80],
+  rules_npc: ['Creating NPCs', 10],
+  magic_items_using_items: ['Magic Items', 10],
+  magic_items_magic_items_on_the_body: ['Magic Items', 20],
+  magic_items_saving_throws_against_magic_item_powers: ['Magic Items', 30],
+  magic_items_damaging_magic_items: ['Magic Items', 40],
+  magic_items_purchasing_magic_items: ['Magic Items', 50],
+  magic_items_magic_item_descriptions: ['Magic Items', 60],
+  magic_items_armor: ['Magic Items', 70],
+  magic_items_weapons: ['Magic Items', 80],
+  magic_items_potions: ['Magic Items', 90],
+  magic_items_rings: ['Magic Items', 100],
+  magic_items_rods: ['Magic Items', 110],
+  magic_items_scrolls: ['Magic Items', 120],
+  magic_items_staves: ['Magic Items', 130],
+  magic_items_wands: ['Magic Items', 140],
+  magic_items_wondrous_items: ['Magic Items', 150],
+  magic_items_intelligent_items: ['Magic Items', 160],
+  magic_items_cursed_items: ['Magic Items', 170],
+  magic_items_specific_cursed_items: ['Magic Items', 180],
+  magic_items_artifacts: ['Magic Items', 190],
+  magic_items_magic_item_creation: ['Magic Items', 200],
+  special_abilities: ['Special Abilities', 10],
+  conditions: ['Conditions', 10],
+};
+type TocItem = {
+  order: number;
+  ruHref: string;
+  ruLabel: string;
+  engHref: string;
+  engLabel: string;
+};
+const groupedMap = new Map<string, { chOrder: number; chEng: string; chRu: string; items: TocItem[] }>();
+const ensureGroup = (chEng: string) => {
+  const m = CHAPTER_META[chEng] || CHAPTER_META.Other;
+  let grp = groupedMap.get(m.ru);
+  if (!grp) {
+    grp = { chOrder: m.order, chEng, chRu: m.ru, items: [] };
+    groupedMap.set(m.ru, grp);
+  }
+  return grp;
+};
+
+pairs.forEach((p, idx) => {
+  const hit = book === 'core_rulebook' ? CR_SLUG_POS[p.ru.slug] : undefined;
+  const chEng = hit ? hit[0] : 'Other';
+  const order = hit ? hit[1] : 500 + idx;
+  const engLabel =
+    p.eng.slug === 'magic_items_specific_cursed_items'
+      ? 'Specific Cursed Items'
+      : p.eng.title;
+  ensureGroup(chEng).items.push({
+    order,
+    ruHref: `/RU/${book}/rules/${p.ru.slug}`,
+    ruLabel: p.ru.title,
+    engHref: `/ENG/${book}/rules/${p.eng.slug}`,
+    engLabel,
+  });
+});
+
+if (book === 'core_rulebook') {
+  const SEC_CHAPTER: Record<string, { ch: string; baseOrder: number }> = {
+    race: { ch: 'Races', baseOrder: 100 },
+    class: { ch: 'Classes', baseOrder: 200 },
+    skill: { ch: 'Using Skills', baseOrder: 200 },
+    prestige: { ch: 'Prestige Classes', baseOrder: 100 },
+    npc: { ch: 'Creating NPCs', baseOrder: 200 },
+  };
+  const slugOf = (url: string) => String(url || '').split('/').filter(Boolean).pop() || '';
+  ensureGroup('Spells').items.push({
+    order: 10,
+    ruHref: `/RU/${book}/spell`,
+    ruLabel: '\u0417\u0430\u043a\u043b\u0438\u043d\u0430\u043d\u0438\u044f (Core Rulebook)',
+    engHref: `/ENG/${book}/spell`,
+    engLabel: 'Spells (Core Rulebook)',
+  });
+  ensureGroup('Feats').items.push({
+    order: 20,
+    ruHref: `/RU/${book}/feat`,
+    ruLabel: '\u0427\u0435\u0440\u0442\u044b (Core Rulebook)',
+    engHref: `/ENG/${book}/feat`,
+    engLabel: 'Feats (Core Rulebook)',
+  });
+  const CORE_RACES: Array<[string, string]> = [
+    ['dwarf', 'dwarves'],
+    ['elf', 'elves'],
+    ['gnome', 'gnomes'],
+    ['half_elf', 'half_elves'],
+    ['half_orc', 'half_orcs'],
+    ['halfling', 'halflings'],
+    ['human', 'humans'],
+  ];
+  const allSearch = getDbSearchIndex();
+  CORE_RACES.forEach(([ruSlug, engSlug], idx) => {
+    const ruHit = allSearch.find(
+      (it) => String(it.l).toUpperCase() === 'RU' && it.c === 'race' && slugOf(it.u) === ruSlug
+    );
+    const engHit = allSearch.find(
+      (it) =>
+        String(it.l).toUpperCase() === 'ENG' &&
+        it.c === 'race' &&
+        (slugOf(it.u) === engSlug || slugOf(it.u) === ruSlug)
+    );
+    if (ruHit && engHit) {
+      ensureGroup('Races').items.push({
+        order: 10 + idx,
+        ruHref: ruHit.u,
+        ruLabel: String(ruHit.t),
+        engHref: engHit.u,
+        engLabel: String(engHit.t),
+      });
+    }
+  });
+  const allRows = getDbSearchIndex().filter((it) => it.b === book && SEC_CHAPTER[it.c] && it.t && it.u);
+  const normEn = (s: string) => String(s || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const engBySlug = new Map<string, (typeof allRows)[number]>();
+  const engByName = new Map<string, (typeof allRows)[number]>();
+  for (const it of allRows) {
+    if (String(it.l).toUpperCase() !== 'ENG') continue;
+    engBySlug.set(`${it.c}::${slugOf(it.u)}`, it);
+    const nk = normEn(it.t);
+    if (nk) engByName.set(`${it.c}::${nk}`, it);
+  }
+  const matchedPairs: Array<{ ruIt: (typeof allRows)[number]; engIt: (typeof allRows)[number] }> = [];
+  const usedEng = new Set<string>();
+  for (const ruIt of allRows) {
+    if (String(ruIt.l).toUpperCase() !== 'RU') continue;
+    const engIt =
+      engBySlug.get(`${ruIt.c}::${slugOf(ruIt.u)}`) ||
+      (ruIt.e ? engByName.get(`${ruIt.c}::${normEn(ruIt.e)}`) : undefined);
+    if (!engIt || usedEng.has(engIt.u)) continue;
+    usedEng.add(engIt.u);
+    matchedPairs.push({ ruIt, engIt });
+  }
+  matchedPairs.sort((a, b) => String(a.ruIt.t).localeCompare(String(b.ruIt.t), 'ru'));
+  matchedPairs.forEach(({ ruIt, engIt }, idx) => {
+    const target = SEC_CHAPTER[ruIt.c];
+    ensureGroup(target.ch).items.push({
+      order: target.baseOrder + idx,
+      ruHref: ruIt.u,
+      ruLabel: String(ruIt.t),
+      engHref: engIt.u,
+      engLabel: String(engIt.t),
+    });
+  });
+}
+
+const groups = Array.from(groupedMap.values())
+  .sort((a, b) => a.chOrder - b.chOrder)
+  .map((g) => ({ ...g, items: g.items.sort((a, b) => a.order - b.order) }));
+const totalCount = groups.reduce((acc, g) => acc + g.items.length, 0);
 const meta = getBookMeta(book);
-const bookTitle = lang === 'RU' ? meta.ruTitle : meta.engTitle;
+const bookTitle = lang === 'RU' ? meta.ruTitle || meta.engTitle : meta.engTitle || meta.ruTitle;
+const TXT_HOME = '\u0413\u043b\u0430\u0432\u043d\u0430\u044f';
+const TXT_RULES = '\u041f\u0440\u0430\u0432\u0438\u043b\u0430';
 ---
-<Layout title={`Правила ? ${bookTitle}`}>
-  <div class="breadcrumbs">
-    <AppLink href="/">Главная</AppLink> /
+<Layout title={`${TXT_RULES} ? ${bookTitle}`}>
+  <div class="breadcrumbs" style="margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted);">
+    <AppLink href="/">{TXT_HOME}</AppLink> /
     <AppLink href={`/${lang}`}>{lang}</AppLink> /
     <span>{bookTitle}</span>
   </div>
-  <div class="card">
-    <h1>Правила ({items.length})</h1>
-    <ul>
-      {items.map((item) => (
-        <li>
-          <AppLink href={`/${lang}/${book}/rules/${item.slug}`}>{item.title}</AppLink>
-        </li>
-      ))}
-    </ul>
+  <div class="card rules-index-card" data-view={lang.toLowerCase() === 'eng' ? 'eng' : 'ru'}>
+    <div class="rules-grid">
+      <section class="col-ru">
+        <h1>{TXT_RULES} ({totalCount})</h1>
+        {groups.map((grp) => (
+          <div class="toc-group">
+            <h3>{grp.chRu}</h3>
+            <ul>
+              {grp.items.map((it) => (
+                <li><AppLink href={it.ruHref}>{it.ruLabel}</AppLink></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+      <section class="col-eng">
+        <h1>Rules ({totalCount})</h1>
+        {groups.map((grp) => (
+          <div class="toc-group">
+            <h3>{grp.chEng}</h3>
+            <ul>
+              {grp.items.map((it) => (
+                <li><AppLink href={it.engHref}>{it.engLabel}</AppLink></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+    </div>
   </div>
+  <style>
+    .rules-index-card[data-view="ru"] .col-eng,
+    .rules-index-card[data-view="eng"] .col-ru { display: none; }
+    .toc-group h3 {
+      margin: 1rem 0 0.35rem 0;
+      padding: 0.2rem 0.5rem;
+      border-top: 1px solid var(--accent);
+      border-bottom: 1px solid var(--gold);
+      background: rgba(63, 79, 42, 0.1);
+      font-size: 0.95rem;
+    }
+    .toc-group ul { margin: 0.25rem 0 0.5rem 0; }
+  </style>
 </Layout>

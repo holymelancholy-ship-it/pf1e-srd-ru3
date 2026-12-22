@@ -212,3 +212,62 @@ blockquote {
   font-family: var(--font-serif);
   font-style: italic;
 }
+
+html[data-global-lang="ru"] .sb-lvl-1[data-sb-lang="eng"],
+html[data-global-lang="eng"] .sb-lvl-1[data-sb-lang="ru"] {
+  display: none;
+}
+
+[data-view="both"] .rules-grid,
+[data-view="both"] .entry-grid,
+[data-view="both"] .ab-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  [data-view="both"] .rules-grid,
+  [data-view="both"] .entry-grid,
+  [data-view="both"] .ab-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.site-shell > main {
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0.45rem 0.5rem !important;
+}
+
+article.card p,
+.card p {
+  text-align: justify;
+  hyphens: auto;
+  text-indent: 1.5rem !important;
+}
+
+.card header,
+article header {
+  padding-bottom: 0.45rem !important;
+  margin-bottom: 0.55rem !important;
+}
+
+.card p,
+article.card p,
+.entry-body p {
+  line-height: 1.38 !important;
+  margin: 0.25rem 0 0.4rem 0 !important;
+}
+
+.card h2,
+.card h3,
+.card h4,
+.entry-body h2,
+.entry-body h3,
+.entry-body h4 {
+  margin: 0.65rem 0 0.25rem 0 !important;
+  padding-top: 0.12rem !important;
+  padding-bottom: 0.12rem !important;
+  line-height: 1.2 !important;
+}

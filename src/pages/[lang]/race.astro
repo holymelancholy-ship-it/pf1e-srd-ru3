@@ -1,0 +1,96 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../../lib/booksCatalog.ts';
+import { getDbSearchIndex } from '../../lib/psrdDb.ts';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'RU' } }, { params: { lang: 'ENG' } }];
+}
+
+const getAbbr = (bookSlug: string) => {
+  const meta = getBookMeta(bookSlug) as Record<string, any>;
+  return String(
+    meta?.abbr || meta?.abbreviation || meta?.shortTitle || meta?.short || meta?.code || bookSlug
+  ).trim();
+};
+
+const { lang = 'RU' } = Astro.params;
+const langKey = lang.toUpperCase() === 'ENG' ? 'ENG' : 'RU';
+const isEng = langKey === 'ENG';
+
+const introPath = path.join(process.cwd(), 'data', 'section_intros', 'race.json');
+let introBlock: { title?: string; before?: string[]; after?: string[] } = {};
+if (fs.existsSync(introPath)) {
+  const parsed = JSON.parse(fs.readFileSync(introPath, 'utf-8'));
+  introBlock = parsed?.[langKey] || {};
+}
+
+const pageTitle = String(introBlock.title || (isEng ? 'Races' : '\u041d\u0430\u0440\u043e\u0434\u044b'));
+const beforeParas = Array.isArray(introBlock.before) ? introBlock.before : [];
+const afterParas = Array.isArray(introBlock.after) ? introBlock.after : [];
+
+const bookRank = (b: string) =>
+  b === 'core_rulebook' ? 0 : b === 'advanced_race_guide' ? 1 : 2;
+const byTitle = new Map<string, { title: string; href: string; abbr: string; rank: number }>();
+for (const it of getDbSearchIndex()) {
+  if (String(it.l).toUpperCase() !== langKey || it.c !== 'race' || !it.t || !it.u) continue;
+  const title = String(it.t).trim();
+  const key = title.toLowerCase();
+  const rank = bookRank(it.b);
+  const prev = byTitle.get(key);
+  if (!prev || rank < prev.rank) {
+    byTitle.set(key, { title, href: it.u, abbr: getAbbr(it.b), rank });
+  }
+}
+const races = Array.from(byTitle.values()).sort((a, b) =>
+  a.title.localeCompare(b.title, isEng ? 'en' : 'ru')
+);
+
+const TXT_HOME = '\u0413\u043b\u0430\u0432\u043d\u0430\u044f';
+---
+<Layout title={pageTitle}>
+  <div class="breadcrumbs" style="margin: 0 0 0.35rem 0; font-size: 0.85rem; color: var(--muted);">
+    <AppLink href="/">{TXT_HOME}</AppLink> /
+    <AppLink href={`/${langKey}`}>{langKey}</AppLink> /
+    <span>{pageTitle}</span>
+  </div>
+  <article class="card">
+    <h1>{pageTitle}</h1>
+    {beforeParas.map((p) => <p set:html={p} />)}
+    <div class="race-badges">
+      {races.map((r) => (
+        <AppLink href={r.href} class="race-badge">
+          {r.title}<sup>{r.abbr}</sup>
+        </AppLink>
+      ))}
+    </div>
+    {afterParas.length > 0 && (
+      <div class="race-after">
+        {afterParas.map((p) => <p set:html={p} />)}
+      </div>
+    )}
+  </article>
+  <style>
+    .race-badges { display: flex; flex-wrap: wrap; gap: 0.28rem 0.35rem; margin: 0.65rem 0; }
+    .race-badge {
+      display: inline-flex; align-items: baseline; padding: 0.16rem 0.45rem; line-height: 1.25;
+      border-radius: 4px; background: var(--surface-alt, #e0d3b6);
+      border: 1px solid var(--gold-soft, #d5bc82); color: var(--text, #241c15);
+      text-decoration: none; font-family: var(--font-serif); font-size: 0.85rem; font-weight: 600;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .race-badge:hover { background: var(--accent, #3f4f2a); border-color: var(--accent, #3f4f2a); color: #f8efd9; }
+    .race-badge sup {
+      margin-left: 0.25rem; font-family: var(--font-ui); font-size: 0.64rem;
+      font-weight: 700; letter-spacing: 0.03em; color: var(--accent, #3f4f2a); line-height: 1;
+    }
+    .race-badge:hover sup { color: var(--gold-soft, #d5bc82); }
+    .race-after { margin-top: 0.65rem; } .race-after p { margin: 0 0 0.45rem 0; }
+    article.card { padding: 0.75rem 1.35rem 1rem 1.5rem; }
+    article.card p { text-align: justify; hyphens: auto; }
+    article.card > h1 { margin: 0 0 0.5rem 0; line-height: 1.15; }
+  </style>
+</Layout>

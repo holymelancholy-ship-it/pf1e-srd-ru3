@@ -544,6 +544,10 @@ function buildCreatureBodyFromFields(details, loreHtml) {
         if (row.entity_type === 'creature') {
           bodyEl.value = parseCreatureBodyToFields(bodyEl.value, mergedDetails);
         }
+        if (row.entity_type === 'rules') {
+          mergedDetails.rule_eng = String(row.eng_name || mergedDetails.rule_eng || '').trim();
+          mergedDetails.rule_translator = String(row.translator || mergedDetails.rule_translator || '').trim();
+        }
         if (row.entity_type === 'god' || row.entity_type === 'domain' || row.entity_type === 'order') {
           bodyEl.value = parseGodDomainOrderToFields(row.entity_type, row.subtype, bodyEl.value, mergedDetails);
         }
@@ -578,7 +582,12 @@ function buildCreatureBodyFromFields(details, loreHtml) {
       });
     });
 
-    const resp = await fetch(apiUrl, {
+    let resp;
+    try {
+      /* saveErrHandled */
+      const ITEM_PROFILES = typeof globalThis.ITEM_PROFILES !== 'undefined' ? globalThis.ITEM_PROFILES : new Set(['weapon', 'armor', 'magic_item', 'artifact', 'goods_services', 'mundane_item', 'item']);
+      
+      resp = await fetch(apiUrl, {
       method: keyEl.value ? 'PUT' : 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -642,5 +651,73 @@ function buildCreatureBodyFromFields(details, loreHtml) {
     statusEl.textContent = 'Сохранено в ru_sections';
     openLink.href = `${sitePrefix}${res.url}`;
     openLink.hidden = false;
+    } catch (err) {
+      /* saveErrClosed */
+      if (typeof statusEl !== 'undefined' && statusEl) {
+        statusEl.textContent = `\u041e\u0448\u0438\u0431\u043a\u0430 \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u044f: ${err?.message || err}`;
+      }
+    }
   });
+
+(() => {
+  const attachMoveButtons = (row) => {
+    if (!(row instanceof HTMLElement) || row.dataset.moveWired === '1') return;
+    const delBtn = Array.from(row.querySelectorAll('button')).find(
+      (b) => (b.textContent || '').trim() === '\u0423\u0434\u0430\u043b\u0438\u0442\u044c'
+    );
+    if (!delBtn || !delBtn.parentElement) return;
+    row.dataset.moveWired = '1';
+
+    const makeBtn = (label, title, dir) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = label;
+      b.title = title;
+      b.style.cssText =
+        'padding:0.06rem 0.36rem;margin:0;cursor:pointer;font-size:0.75rem;line-height:1.05;width:1.65rem;';
+      b.addEventListener('click', () => {
+        const list = row.parentElement;
+        if (!list) return;
+        if (dir < 0 && row.previousElementSibling) {
+          list.insertBefore(row, row.previousElementSibling);
+        } else if (dir > 0 && row.nextElementSibling) {
+          list.insertBefore(row.nextElementSibling, row);
+        }
+      });
+      return b;
+    };
+
+    const up = makeBtn('\u2191', '\u0412\u0432\u0435\u0440\u0445', -1);
+    const down = makeBtn('\u2193', '\u0412\u043d\u0438\u0437', 1);
+    const moveCol = document.createElement('div');
+    moveCol.style.cssText =
+      'display:inline-flex;flex-direction:column;gap:2px;margin-right:0.25rem;align-self:center;width:auto;';
+    moveCol.appendChild(up);
+    moveCol.appendChild(down);
+    delBtn.parentElement.insertBefore(moveCol, delBtn);
+  };
+
+  const scan = () => {
+    document.querySelectorAll('button').forEach((b) => {
+      if ((b.textContent || '').trim() !== '\u0423\u0434\u0430\u043b\u0438\u0442\u044c') return;
+      let box = b.parentElement;
+      while (box && box.parentElement && !box.querySelector('textarea')) {
+        box = box.parentElement;
+      }
+      if (box && box.querySelector('textarea')) attachMoveButtons(box);
+    });
+  };
+
+  const mo = new MutationObserver(scan);
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => {
+      scan();
+      mo.observe(document.body, { childList: true, subtree: true });
+    });
+  } else {
+    scan();
+    mo.observe(document.body, { childList: true, subtree: true });
+  }
+})();
+
 </script>

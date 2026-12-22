@@ -1,25 +1,185 @@
 ---
 import AppLink from './AppLink.astro';
 import { getBookMeta } from '../lib/booksCatalog.ts';
-import { CONTENT_CATEGORIES } from '../lib/contentSchema.ts';
-import { getDbHomeRows } from '../lib/psrdDb.ts';
+import { getDbHomeRows, getDbRules, getDbSearchIndex } from '../lib/psrdDb.ts';
 
-const HIDDEN_SECTIONS = new Set([
+const TXT_STATUS = '\u0421\u0442\u0430\u0442\u0443\u0441 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0430';
+const TXT_EDIT = '\u0420\u0435\u0434\u0430\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c';
+const TXT_NEW = '\u041d\u043e\u0432\u0430\u044f';
+const TXT_RULES = '\u041f\u0440\u0430\u0432\u0438\u043b\u0430';
+const TXT_LIBRARY = '\u0411\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0430';
+const TXT_CHARACTER = '\u041f\u0435\u0440\u0441\u043e\u043d\u0430\u0436';
+const SHOW_NEW_BTN = import.meta.env.DEV || process.env.GITHUB_ACTIONS !== 'true';
+
+const CR_CHAPTERS: Array<{ ru: string; eng: string; slugs: string[]; extra?: 'race' | 'class' | 'skill' | 'feat' | 'spell' | 'prestige' | 'npc' }> = [
+  { ru: '1. \u0412\u0432\u0435\u0434\u0435\u043d\u0438\u0435', eng: '1. Getting Started', slugs: ['common_dictionary', 'character_create', 'ability', 'game_example'] },
+  { ru: '2. \u041d\u0430\u0440\u043e\u0434\u044b', eng: '2. Races', slugs: [], extra: 'race' },
+  { ru: '3. \u041a\u043b\u0430\u0441\u0441\u044b', eng: '3. Classes', slugs: ['rules_character_advancement', 'rules_class', 'bestiary_animal_companion_description', 'bestiary_familiar'], extra: 'class' },
+  { ru: '4. \u041d\u0430\u0432\u044b\u043a\u0438', eng: '4. Using Skills', slugs: ['rules_skill'], extra: 'skill' },
+  { ru: '5. \u0427\u0435\u0440\u0442\u044b', eng: '5. Feats', slugs: ['rules_feat'], extra: 'feat' },
+  { ru: '6. \u0421\u043d\u0430\u0440\u044f\u0436\u0435\u043d\u0438\u0435', eng: '6. Equipment', slugs: ['wealth_and_money', 'weapons_description', 'armors_description', 'special_materials'] },
+  { ru: '7. \u0414\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0435 \u043f\u0440\u0430\u0432\u0438\u043b\u0430', eng: '7. Additional Rules', slugs: ['alignment', 'vital_statistics', 'movement', 'exploration'] },
+  { ru: '8. \u0411\u043e\u0439', eng: '8. Combat', slugs: ['how_combat_works', 'combat_statistics', 'actions_in_combat', 'injury_and_death', 'movement_and_distance', 'big_and_little_creatures', 'combat_modifiers', 'special_attacks', 'special_initiative_actions'] },
+  { ru: '9. \u041c\u0430\u0433\u0438\u044f', eng: '9. Magic', slugs: ['rules_spell_casting_spells', 'rules_spell_description', 'rules_spell_spell_descriptions', 'rules_spell_schools', 'rules_spell_arcane_spells', 'rules_spell_divine_spells', 'rules_spell_special_abilities'] },
+  { ru: '10. \u0417\u0430\u043a\u043b\u0438\u043d\u0430\u043d\u0438\u044f', eng: '10. Spells', slugs: [], extra: 'spell' },
+  { ru: '11. \u041f\u0440\u0435\u0441\u0442\u0438\u0436-\u043a\u043b\u0430\u0441\u0441\u044b', eng: '11. Prestige Classes', slugs: [], extra: 'prestige' },
+  { ru: '12. \u0412\u0435\u0434\u0435\u043d\u0438\u0435 \u0438\u0433\u0440\u044b', eng: '12. Gamemastering', slugs: ['starting_campaign', 'building_adventure', 'preparing_game', 'during_game', 'campaign_tips', 'ending_campaign'] },
+  { ru: '13. \u041e\u043a\u0440\u0443\u0436\u0430\u044e\u0449\u0438\u0439 \u043c\u0438\u0440', eng: '13. Environment', slugs: ['dungeons', 'traps_description', 'wilderness', 'urban_adventures', 'weather', 'the_planes', 'environmental_rules', 'environment_hazards'] },
+  { ru: '14. \u0421\u043e\u0437\u0434\u0430\u043d\u0438\u0435 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0435\u0439 \u0432\u0435\u0434\u0443\u0449\u0435\u0433\u043e', eng: '14. Creating NPCs', slugs: ['rules_npc'], extra: 'npc' },
+  { ru: '15. \u0412\u043e\u043b\u0448\u0435\u0431\u043d\u044b\u0435 \u043f\u0440\u0435\u0434\u043c\u0435\u0442\u044b', eng: '15. Magic Items', slugs: ['magic_items_using_items', 'magic_items_magic_items_on_the_body', 'magic_items_saving_throws_against_magic_item_powers', 'magic_items_damaging_magic_items', 'magic_items_purchasing_magic_items', 'magic_items_magic_item_descriptions', 'magic_items_armor', 'magic_items_weapons', 'magic_items_potions', 'magic_items_rings', 'magic_items_rods', 'magic_items_scrolls', 'magic_items_staves', 'magic_items_wands', 'magic_items_wondrous_items', 'magic_items_intelligent_items', 'magic_items_cursed_items', 'magic_items_specific_cursed_items', 'magic_items_artifacts', 'magic_items_magic_item_creation'] },
+  { ru: '\u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 1: \u041e\u0441\u043e\u0431\u044b\u0435 \u0441\u043f\u043e\u0441\u043e\u0431\u043d\u043e\u0441\u0442\u0438', eng: 'Appendix 1: Special Abilities', slugs: ['special_abilities'] },
+  { ru: '\u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 2: \u0421\u043e\u0441\u0442\u043e\u044f\u043d\u0438\u044f', eng: 'Appendix 2: Conditions', slugs: ['conditions'] },
+];
+
+const CORE_RACES: Array<[string, string]> = [
+  ['dwarf', 'dwarves'], ['elf', 'elves'], ['gnome', 'gnomes'],
+  ['half_elf', 'half_elves'], ['half_orc', 'half_orcs'],
+  ['halfling', 'halflings'], ['human', 'humans'],
+];
+
+const CHAR_SECTIONS: Array<{ key: string; ru: string; eng: string }> = [
+  { key: 'race', ru: '\u041d\u0430\u0440\u043e\u0434\u044b', eng: 'Races' },
+  { key: 'class', ru: '\u041a\u043b\u0430\u0441\u0441\u044b', eng: 'Classes' },
+  { key: 'class_archetype', ru: '\u0410\u0440\u0445\u0435\u0442\u0438\u043f\u044b', eng: 'Archetypes' },
+  { key: 'prestige', ru: '\u041f\u0440\u0435\u0441\u0442\u0438\u0436-\u043a\u043b\u0430\u0441\u0441\u044b', eng: 'Prestige Classes' },
+  { key: 'npc', ru: '\u041f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0438 \u0432\u0435\u0434\u0443\u0449\u0435\u0433\u043e', eng: 'NPC Classes' },
+  { key: 'skill', ru: '\u041d\u0430\u0432\u044b\u043a\u0438', eng: 'Skills' },
+  { key: 'feat', ru: '\u0427\u0435\u0440\u0442\u044b', eng: 'Feats' },
+  { key: 'trait', ru: '\u0428\u0442\u0440\u0438\u0445\u0438', eng: 'Traits' },
+];
+const allRules = getDbRules();
+const homeItems = getDbHomeRows().items;
+const searchItems = getDbSearchIndex();
+const slugOf = (u: string) => String(u || '').split('/').filter(Boolean).pop() || '';
+type LeafLink = { label: string; href: string };
+
+const buildLangTree = (lang: 'RU' | 'ENG') => {
+  const rulesByBook = new Map<string, typeof allRules>();
+  for (const r of allRules) {
+    if (r.lang.toUpperCase() !== lang) continue;
+    const list = rulesByBook.get(r.book) || [];
+    list.push(r);
+    rulesByBook.set(r.book, list);
+  }
+  const ruleBooks = Array.from(rulesByBook.entries())
+    .map(([bookSlug, rows]) => {
+      const meta = getBookMeta(bookSlug);
+      const bookTitle = lang === 'RU' ? meta.ruTitle || meta.engTitle : meta.engTitle || meta.ruTitle;
+      const bySlug = new Map(rows.map((r) => [r.slug, r]));
+      const chapters: Array<{ label: string; items: LeafLink[] }> =
+        bookSlug === 'core_rulebook'
+          ? CR_CHAPTERS.map((ch) => {
+              const items: LeafLink[] = [];
+              for (const sl of ch.slugs) {
+                const hit = bySlug.get(sl);
+                if (hit) items.push({ label: hit.title, href: `/${lang}/${bookSlug}/rules/${hit.slug}` });
+              }
+              if (ch.extra === 'race') {
+                for (const [ruS, enS] of CORE_RACES) {
+                  const targetSlug = lang === 'RU' ? ruS : enS;
+                  const hit = searchItems.find(
+                    (it) => String(it.l).toUpperCase() === lang && it.c === 'race' && (slugOf(it.u) === targetSlug || slugOf(it.u) === ruS)
+                  );
+                  if (hit) items.push({ label: String(hit.t), href: hit.u });
+                }
+              } else if (ch.extra === 'feat') {
+                items.push({
+                  label: lang === 'RU' ? '\u0427\u0435\u0440\u0442\u044b (Core Rulebook)' : 'Feats (Core Rulebook)',
+                  href: `/${lang}/${bookSlug}/feat`,
+                });
+              } else if (ch.extra === 'spell') {
+                items.push({
+                  label: lang === 'RU' ? '\u0417\u0430\u043a\u043b\u0438\u043d\u0430\u043d\u0438\u044f (Core Rulebook)' : 'Spells (Core Rulebook)',
+                  href: `/${lang}/${bookSlug}/spell`,
+                });
+              } else if (ch.extra) {
+                const extraRows = searchItems
+                  .filter((it) => String(it.l).toUpperCase() === lang && it.b === bookSlug && it.c === ch.extra && it.t && it.u)
+                  .sort((a, b) => String(a.t).localeCompare(String(b.t), lang === 'RU' ? 'ru' : 'en'));
+                for (const er of extraRows) items.push({ label: String(er.t), href: er.u });
+              }
+              return { label: lang === 'RU' ? ch.ru : ch.eng, items };
+            }).filter((c) => c.items.length > 0)
+          : [];
+      const flatItems: LeafLink[] =
+        bookSlug === 'core_rulebook'
+          ? []
+          : rows
+              .slice()
+              .sort((a, b) => a.title.localeCompare(b.title, lang === 'RU' ? 'ru' : 'en'))
+              .map((r) => ({ label: r.title, href: `/${lang}/${bookSlug}/rules/${r.slug}` }));
+      return { bookSlug, bookTitle: bookTitle || bookSlug, chapters, flatItems };
+    })
+    .sort((a, b) =>
+      a.bookSlug === 'core_rulebook' ? -1 : b.bookSlug === 'core_rulebook' ? 1 : a.bookTitle.localeCompare(b.bookTitle, lang === 'RU' ? 'ru' : 'en')
+    );
+
+  const charGroups = CHAR_SECTIONS.map((sec) => {
+    if (sec.key === 'race') {
+      const seenRace = new Set<string>();
+      const raceLinks = searchItems
+        .filter((it) => String(it.l).toUpperCase() === lang && it.c === 'race' && it.t && it.u)
+        .filter((it) => {
+          const k = String(it.t).trim().toLowerCase();
+          if (seenRace.has(k)) return false;
+          seenRace.add(k);
+          return true;
+        })
+        .map((it) => ({ slug: it.u, title: String(it.t), href: it.u }))
+        .sort((a, b) => a.title.localeCompare(b.title, lang === 'RU' ? 'ru' : 'en'));
+      return { key: sec.key, label: lang === 'RU' ? sec.ru : sec.eng, href: `/${lang}/race`, books: raceLinks };
+    }
+    const bookSet = new Set<string>();
+    for (const it of homeItems) {
+      if (it.lang.toUpperCase() === lang && String(it.section).toLowerCase() === sec.key) bookSet.add(it.book);
+    }
+    const books = Array.from(bookSet)
+      .map((slug) => {
+        const meta = getBookMeta(slug);
+        const title = lang === 'RU' ? meta.ruTitle || meta.engTitle : meta.engTitle || meta.ruTitle;
+        return { slug, title: title || slug, href: `/${lang}/${slug}/${sec.key}` };
+      })
+      .sort((a, b) => a.title.localeCompare(b.title, lang === 'RU' ? 'ru' : 'en'));
+    return { key: sec.key, label: lang === 'RU' ? sec.ru : sec.eng, href: '', books };
+  });
+
+  return { lang, ruleBooks, charGroups };
+};
+
+const langTrees = [buildLangTree('RU'), buildLangTree('ENG')];
+const baseUrlClean = import.meta.env.BASE_URL.replace(/\/+$/, '');
+const rawPathNow = Astro.url.pathname;
+const pathSegs = rawPathNow.replace(/^\/+|\/+$/g, '').split('/').filter(Boolean);
+const lIdx = pathSegs.findIndex((s) => s.toUpperCase() === 'RU' || s.toUpperCase() === 'ENG');
+const safeDec = (seg: string) => {
+  try {
+    return decodeURIComponent(seg);
+  } catch {
+    return seg;
+  }
+};
+let editBtnHref = `${baseUrlClean}/editor`;
+if (lIdx !== -1 && pathSegs.length - lIdx >= 4) {
+  const rest = pathSegs.slice(lIdx + 1).map(safeDec).join('/');
+  const jsonRel = `RU/${rest.endsWith('.json') ? rest : `${rest}.json`}`;
+  editBtnHref = `${baseUrlClean}/editor?path=${encodeURIComponent(jsonRel)}`;
+}
+const newBtnHref = `${baseUrlClean}/editor?mode=new`;
+const currentPath = rawPathNow.toLowerCase();
+const isEditorPage = currentPath.endsWith('/editor') || currentPath.endsWith('/editor/');
+const isNewMode = isEditorPage && Astro.url.searchParams.get('mode') === 'new';
+const isEditMode = isEditorPage && !isNewMode;
+const LEGACY_HIDDEN = new Set([
   'ability', 'mythic_spell', 'resource', 'kingdom_resource',
   'army', 'vehicle', 'drawback', 'settlement',
 ]);
-
-const SECTION_LABELS: Record<string, string> = {
-  ...Object.fromEntries(
-    Object.entries(CONTENT_CATEGORIES).map(([k, meta]) => [k, meta.label])
-  ),
+const LEGACY_LABELS: Record<string, string> = {
   class: '\u041a\u043b\u0430\u0441\u0441\u044b',
   prestige: '\u041f\u0440\u0435\u0441\u0442\u0438\u0436-\u043a\u043b\u0430\u0441\u0441\u044b',
   npc: '\u041f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0438 \u0432\u0435\u0434\u0443\u0449\u0435\u0433\u043e',
   class_archetype: '\u0410\u0440\u0445\u0435\u0442\u0438\u043f\u044b',
   race: '\u041d\u0430\u0440\u043e\u0434\u044b',
-  racial_trait: '\u041e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u0438 \u043d\u0430\u0440\u043e\u0434\u043e\u0432',
-  ability: '\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u0441\u043f\u043e\u0441\u043e\u0431\u043d\u043e\u0441\u0442\u0438',
+  racial_trait: '\u0428\u0442\u0440\u0438\u0445\u0438 \u043d\u0430\u0440\u043e\u0434\u0430',
   skill: '\u041d\u0430\u0432\u044b\u043a\u0438',
   feat: '\u0427\u0435\u0440\u0442\u044b',
   trait: '\u0428\u0442\u0440\u0438\u0445\u0438',
@@ -39,106 +199,149 @@ const SECTION_LABELS: Record<string, string> = {
   order: '\u041e\u0440\u0434\u0435\u043d\u044b',
   creature: '\u0421\u0443\u0449\u0435\u0441\u0442\u0432\u0430',
 };
-
-const TXT_HOME = '\u0413\u043b\u0430\u0432\u043d\u0430\u044f';
-const TXT_SEARCH = '\u0420\u0430\u0441\u0448\u0438\u0440\u0435\u043d\u043d\u044b\u0439 \u043f\u043e\u0438\u0441\u043a';
-const TXT_STATUS = '\u0421\u0442\u0430\u0442\u0443\u0441 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0430';
-const TXT_RU_ROOT = '\u0420\u0443\u0441\u0441\u043a\u0438\u0439 \u0441\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u0438\u043a (RU)';
-const { items } = getDbHomeRows();
-const treeMap: Record<'RU' | 'ENG', Map<string, Map<string, number>>> = {
-  RU: new Map(),
-  ENG: new Map(),
-};
-for (const it of items) {
-  const lang = it.lang.toUpperCase() === 'ENG' ? 'ENG' : 'RU';
-  const sec = String(it.section || '').toLowerCase();
-  if (!sec || HIDDEN_SECTIONS.has(sec)) continue;
-  const book = String(it.book || 'core_rulebook');
-  const secMap = treeMap[lang].get(sec) || new Map<string, number>();
-  secMap.set(book, (secMap.get(book) || 0) + 1);
-  treeMap[lang].set(sec, secMap);
-}
-const langNodes = (['RU', 'ENG'] as const).map((lang) => {
-  const sections = Array.from(treeMap[lang].entries())
-    .map(([key, booksMap]) => {
-      const books = Array.from(booksMap.entries())
-        .map(([slug, count]) => {
+const legacyTrees = (['RU', 'ENG'] as const).map((lang) => {
+  const secMap = new Map<string, Set<string>>();
+  for (const it of homeItems) {
+    if (it.lang.toUpperCase() !== lang) continue;
+    const sec = String(it.section || '').toLowerCase();
+    if (!sec || LEGACY_HIDDEN.has(sec)) continue;
+    const bset = secMap.get(sec) || new Set<string>();
+    bset.add(String(it.book || 'core_rulebook'));
+    secMap.set(sec, bset);
+  }
+  const sections = Array.from(secMap.entries())
+    .map(([key, bset]) => ({
+      key,
+      label: lang === 'RU' ? LEGACY_LABELS[key] || key : key,
+      books: Array.from(bset)
+        .map((slug) => {
           const meta = getBookMeta(slug);
           const title = lang === 'RU' ? meta.ruTitle || meta.engTitle : meta.engTitle || meta.ruTitle;
-          return { slug, title: title || slug, count };
+          return { slug, title: title || slug, href: `/${lang}/${slug}/${key}` };
         })
-        .sort((a, b) => a.title.localeCompare(b.title, lang === 'RU' ? 'ru' : 'en'));
-      return { key, label: SECTION_LABELS[key] || key, count: books.reduce((a, b) => a + b.count, 0), books };
-    })
+        .sort((a, b) => a.title.localeCompare(b.title, lang === 'RU' ? 'ru' : 'en')),
+    }))
     .sort((a, b) => a.label.localeCompare(b.label, 'ru'));
-  return { lang, title: lang === 'RU' ? TXT_RU_ROOT : 'English SRD (ENG)', total: sections.reduce((a, s) => a + s.count, 0), sections };
+  return {
+    lang,
+    title: lang === 'RU' ? '\u0420\u0443\u0441\u0441\u043a\u0438\u0439 \u0441\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u0438\u043a (RU)' : 'English SRD (ENG)',
+    sections,
+  };
 });
-const currentPath = Astro.url.pathname.toLowerCase();
 ---
 <aside class="site-sidebar" aria-label="Sidebar">
   <div class="sb-scroll">
-    <div class="sb-top-links">
-      <AppLink href="/" class="sb-link">{TXT_HOME}</AppLink>
-      <AppLink href="/search" class="sb-link">{TXT_SEARCH}</AppLink>
-      <AppLink href="/status" class="sb-link">{TXT_STATUS}</AppLink>
-    </div>
-    <div class="sb-tree">
-      {langNodes.map((ln) => {
-        const langOpen = currentPath.includes(`/${ln.lang.toLowerCase()}/`) || (ln.lang === 'RU' && !currentPath.includes('/eng/'));
-        return (
-          <details class="sb-lvl-1" open={langOpen}>
-            <summary><span>{ln.title}</span><span class="sb-cnt">{ln.total}</span></summary>
-            <div class="sb-children">
-              {ln.sections.map((sec) => (
-                <details class="sb-lvl-2" open={langOpen && currentPath.includes(`/${sec.key.toLowerCase()}`)}>
-                  <summary><span>{sec.label}</span><span class="sb-cnt">{sec.count}</span></summary>
-                  <ul class="sb-books">
-                    {sec.books.map((bk) => {
-                      const href = `/${ln.lang}/${bk.slug}/${sec.key}`;
-                      return (
-                        <li>
-                          <AppLink href={href} class={currentPath.includes(href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}>
-                            <span class="sb-book-title">{bk.title}</span>
-                            <span class="sb-cnt">{bk.count}</span>
-                          </AppLink>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </details>
-              ))}
-            </div>
-          </details>
-        );
-      })}
-    </div>
+    {langTrees.map((tree) => (
+      <div class="sb-lvl-1" data-sb-lang={tree.lang.toLowerCase()}>
+        <details class="sb-node" open={currentPath.includes('/rules')}>
+          <summary><span>{tree.lang === 'RU' ? TXT_RULES : 'Rules'}</span></summary>
+          <div class="sb-children">
+            {tree.ruleBooks.map((bk) => (
+              <details class="sb-node" open={currentPath.includes(`/${bk.bookSlug.toLowerCase()}/`)}>
+                <summary><span class="sb-book-title">{bk.bookTitle}</span></summary>
+                <div class="sb-children">
+                  {bk.chapters.map((ch) => (
+                    <details class="sb-node" open={ch.items.some((x) => currentPath.includes(x.href.toLowerCase()))}>
+                      <summary><span class="sb-book-title">{ch.label}</span></summary>
+                      <ul class="sb-books">
+                        {ch.items.map((en) => (
+                          <li><AppLink href={en.href} class={currentPath.includes(en.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}><span class="sb-book-title">{en.label}</span></AppLink></li>
+                        ))}
+                      </ul>
+                    </details>
+                  ))}
+                  {bk.flatItems.length > 0 && (
+                    <ul class="sb-books">
+                      {bk.flatItems.map((en) => (
+                        <li><AppLink href={en.href} class={currentPath.includes(en.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}><span class="sb-book-title">{en.label}</span></AppLink></li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              </details>
+            ))}
+          </div>
+        </details>
+        <details class="sb-node" open={!currentPath.includes('/rules')}>
+          <summary><span>{tree.lang === 'RU' ? TXT_LIBRARY : 'Library'}</span></summary>
+          <div class="sb-children">
+            <details class="sb-node" open>
+              <summary><span>{tree.lang === 'RU' ? TXT_CHARACTER : 'Character'}</span></summary>
+              <div class="sb-children">
+                {tree.charGroups.map((cg) => (
+                  <details class="sb-node" open={currentPath.includes(`/${cg.key}`)}>
+                    <summary>{cg.href ? <AppLink href={cg.href} class="sb-sum-link">{cg.label}</AppLink> : <span>{cg.label}</span>}</summary>
+                    <ul class="sb-books">
+                      {cg.books.map((bk) => (
+                        <li><AppLink href={bk.href} class={currentPath.includes(bk.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}><span class="sb-book-title">{bk.title}</span></AppLink></li>
+                      ))}
+                    </ul>
+                  </details>
+                ))}
+              </div>
+            </details>
+          </div>
+        </details>
+      </div>
+    ))}
+  </div>
+  <div class="sb-legacy-wrap" aria-label="All sections">
+    {legacyTrees.map((ln) => (
+      <details class="sb-node sb-legacy-root" data-sb-lang={ln.lang.toLowerCase()}>
+        <summary><span class="sb-book-title">{ln.title}</span></summary>
+        <div class="sb-children">
+          {ln.sections.map((sec) => (
+            <details class="sb-node">
+              <summary><span class="sb-book-title">{sec.label}</span></summary>
+              <ul class="sb-books">
+                {sec.books.map((bk) => (
+                  <li>
+                    <AppLink href={bk.href} class={currentPath.includes(bk.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}>
+                      <span class="sb-book-title">{bk.title}</span>
+                    </AppLink>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          ))}
+        </div>
+      </details>
+    ))}
   </div>
   <div class="sb-footer">
     <AppLink href="/ogl" class={currentPath.endsWith('/ogl') || currentPath.endsWith('/ogl/') ? 'sb-ogl active' : 'sb-ogl'}>OGL</AppLink>
+    <AppLink href="/status" class={currentPath.includes('/status') ? 'sb-sub-btn active' : 'sb-sub-btn'}>{TXT_STATUS}</AppLink>
+    {SHOW_NEW_BTN && (
+      <>
+        <a href={editBtnHref} class={isEditMode ? 'sb-sub-btn active' : 'sb-sub-btn'}>{TXT_EDIT}</a>
+        <a href={newBtnHref} class={isNewMode ? 'sb-sub-btn active' : 'sb-sub-btn'}>{TXT_NEW}</a>
+      </>
+    )}
   </div>
 </aside>
 <style>
-  .site-sidebar { width: 265px; flex-shrink: 0; background: #faf6ef; border-right: 1px solid var(--border, #d8cfc2); display: flex; flex-direction: column; justify-content: space-between; position: sticky; top: 0; height: calc(100vh - 56px); overflow: hidden; font-size: 0.87rem; box-sizing: border-box; }
-  .sb-scroll { overflow-y: auto; padding: 0.65rem; }
-  .sb-top-links { display: flex; flex-direction: column; gap: 0.2rem; padding-bottom: 0.55rem; margin-bottom: 0.55rem; border-bottom: 1px solid var(--border, #d8cfc2); }
-  .sb-link { display: block; padding: 0.3rem 0.45rem; border-radius: 4px; color: var(--accent, #6d1f1f); text-decoration: none; font-weight: 600; }
-  .sb-link:hover { background: #efe7da; }
-  .sb-lvl-1, .sb-lvl-2 { margin-bottom: 0.25rem; }
-  .sb-lvl-1 > summary, .sb-lvl-2 > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 0.35rem; padding: 0.32rem 0.45rem; border-radius: 4px; user-select: none; }
-  .sb-lvl-1 > summary::-webkit-details-marker, .sb-lvl-2 > summary::-webkit-details-marker { display: none; }
-  .sb-lvl-1 > summary::before, .sb-lvl-2 > summary::before { content: '\25b8'; font-size: 0.72rem; color: var(--muted, #6f6559); margin-right: 0.2rem; }
-  .sb-lvl-1[open] > summary::before, .sb-lvl-2[open] > summary::before { content: '\25be'; }
-  .sb-lvl-1 > summary { font-weight: 700; color: var(--text, #2b241d); background: #f1e9dc; }
-  .sb-lvl-2 > summary { font-weight: 600; color: var(--text, #2b241d); }
-  .sb-lvl-2 > summary:hover { background: #efe7da; }
-  .sb-children { padding-left: 0.5rem; margin-top: 0.2rem; border-left: 1px solid var(--border, #d8cfc2); }
-  .sb-books { list-style: none; margin: 0.15rem 0 0.35rem 0.4rem; padding: 0 0 0 0.4rem; border-left: 1px dashed var(--border, #d8cfc2); }
-  .sb-book-link { display: flex; justify-content: space-between; align-items: baseline; gap: 0.35rem; padding: 0.22rem 0.35rem; border-radius: 4px; text-decoration: none; color: var(--text, #2b241d); font-size: 0.81rem; }
-  .sb-book-link:hover, .sb-book-link.active { background: #e9dfd0; color: var(--accent, #6d1f1f); font-weight: 600; }
+  .site-sidebar { width: 265px; flex-shrink: 0; background: #faf6ef; border-right: 1px solid var(--border, #d8cfc2); display: flex; flex-direction: column; justify-content: space-between; position: sticky; top: 0; height: calc(100vh - 56px); overflow: hidden; font-size: 0.85rem; box-sizing: border-box; }
+  .sb-scroll { flex: 1; overflow-y: auto; padding: 0.6rem; }
+  .sb-legacy-wrap { max-height: 36vh; overflow-y: auto; padding: 0.45rem 0.6rem; border-top: 2px solid var(--gold-soft, #d5bc82); background: #efe5cf; }
+  .sb-legacy-root > summary { background: #e3d4b4; font-size: 0.8rem; }
+  .sb-node { margin-bottom: 0.22rem; }
+  .sb-node > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 0.25rem; padding: 0.28rem 0.42rem; border-radius: 4px; font-weight: 600; color: var(--text, #2b241d); user-select: none; }
+  .sb-node > summary::-webkit-details-marker { display: none; }
+  .sb-node > summary::before { content: '\25b8'; font-size: 0.7rem; color: var(--muted, #6f6559); margin-right: 0.15rem; flex-shrink: 0; }
+  .sb-node[open] > summary::before { content: '\25be'; }
+  .sb-node > summary:hover { background: #e8dcc2; }
+  .sb-lvl-1 > .sb-node > summary { background: #e6d8ba; border: 1px solid var(--gold-soft, #d5bc82); font-weight: 700; }
+  .sb-children { padding-left: 0.48rem; margin-top: 0.18rem; border-left: 1px solid var(--border, #d8cfc2); }
+  .sb-books { list-style: none; margin: 0.12rem 0 0.3rem 0.38rem; padding: 0 0 0 0.38rem; border-left: 1px dashed var(--border, #d8cfc2); }
+  .sb-book-link { display: block; padding: 0.2rem 0.32rem; border-radius: 4px; text-decoration: none; color: var(--text, #2b241d); font-size: 0.8rem; }
+  .sb-book-link:hover, .sb-book-link.active { background: #e2d4b5; color: var(--accent, #3f4f2a); font-weight: 600; }
   .sb-book-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .sb-cnt { font-size: 0.73rem; color: var(--muted, #6f6559); margin-left: auto; flex-shrink: 0; }
-  .sb-footer { border-top: 1px solid var(--border, #d8cfc2); padding: 0.5rem 0.65rem; background: #f3ece0; }
-  .sb-ogl { display: block; text-align: center; padding: 0.35rem 0.5rem; border-radius: 4px; font-weight: 700; letter-spacing: 0.04em; color: var(--accent, #6d1f1f); text-decoration: none; border: 1px solid var(--border, #d8cfc2); background: #fff; }
-  .sb-ogl:hover, .sb-ogl.active { background: var(--accent, #6d1f1f); color: #fff; }
+  .sb-footer { display: flex; flex-direction: column; gap: 0.3rem; border-top: 1px solid var(--border, #d8cfc2); padding: 0.5rem 0.65rem; background: #e5d8bc; }
+  .sb-ogl { display: block; text-align: center; padding: 0.35rem 0.5rem; border-radius: 4px; font-weight: 700; letter-spacing: 0.04em; color: var(--accent, #3f4f2a); text-decoration: none; border: 1px solid var(--gold, #b08d46); background: #efe6d2; }
+  .sb-ogl:hover, .sb-ogl.active { background: var(--accent, #3f4f2a); color: #fff; }
+  .sb-sub-btn { display: block; text-align: center; padding: 0.26rem 0.5rem; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: var(--accent, #3f4f2a); text-decoration: none; border: 1px solid var(--border, #d8cfc2); background: rgba(255,255,255,0.55); }
+  .sb-sub-btn:hover, .sb-sub-btn.active { background: var(--accent, #3f4f2a); color: #fff; }
   @media (max-width: 900px) { .site-sidebar { width: 100%; position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border, #d8cfc2); } }
+  .sb-sum-link { color: inherit; text-decoration: none; }
+  .sb-sum-link:hover { text-decoration: underline; color: var(--accent, #3f4f2a); }
 </style>

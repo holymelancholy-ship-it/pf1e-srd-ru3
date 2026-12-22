@@ -206,6 +206,13 @@ export const DB_ENTITY_SCHEMAS: Record<
       { key: 'order_class', label: '\u041a\u043b\u0430\u0441\u0441' },
     ],
   },
+  rules: {
+    label: '\u041f\u0440\u0430\u0432\u0438\u043b\u043e',
+    fields: [
+      { key: 'rule_eng', label: '\u0410\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u043e\u0435 \u043d\u0430\u0437\u0432\u0430\u043d\u0438\u0435' },
+      { key: 'rule_translator', label: '\u041f\u0435\u0440\u0435\u0432\u043e\u0434\u0447\u0438\u043a' },
+    ],
+  },
   creature: {
     label: '\u0421\u0443\u0449\u0435\u0441\u0442\u0432\u043e',
     fields: [

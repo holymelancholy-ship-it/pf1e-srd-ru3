@@ -79,10 +79,10 @@ const uniqueRaces = Array.from(
 ).sort((a, b) => a.localeCompare(b, 'ru'));
 ---
 
-<Layout title={`Особенности народов — ${book} (${lang})`}>
+<Layout title={`Штрихи народа — ${book} (${lang})`}>
   <div class="card">
     <AppLink href={`/${lang}/${book}`}>← К книге {book.replace(/_/g, ' ')} ({lang})</AppLink>
-    <h1 style="margin: 0.5rem 0;">Особенности народов: {book.replace(/_/g, ' ')} ({lang})</h1>
+    <h1 style="margin: 0.5rem 0;">Штрихи народа: {book.replace(/_/g, ' ')} ({lang})</h1>
     <p>Всего в разделе: <strong>{parsedRows.length}</strong></p>
 
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.75rem;">

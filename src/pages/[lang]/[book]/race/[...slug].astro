@@ -43,6 +43,158 @@ const ruTitle = ruData.title;
 const engTitle = engData.engName || engData.title;
 const initialMode = lang.toUpperCase() === 'ENG' ? 'eng' : 'ru';
 const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDITOR === '1';
+
+import __fs from 'node:fs';
+import __path from 'node:path';
+import __Database from 'better-sqlite3';
+
+function __formatRuRaceSections(bookSlug: string, raceSlug: string): string {
+  const dbPath = __path.join(process.cwd(), 'data', 'translations.db');
+  const booksPath = __path.join(process.cwd(), 'data', 'books.json');
+  if (!__fs.existsSync(dbPath)) return '';
+
+  const abbrBySlug: Record<string, string> = {};
+  if (__fs.existsSync(booksPath)) {
+    const rawBooks = (JSON.parse(__fs.readFileSync(booksPath, 'utf-8')).books || {}) as Record<string, any>;
+    for (const [slug, meta] of Object.entries(rawBooks)) {
+      abbrBySlug[slug.toLowerCase()] = String(
+        meta?.abbr || meta?.abbreviation || meta?.shortTitle || meta?.short || meta?.code || slug
+      ).trim();
+    }
+  }
+
+  const norm = (s: string) =>
+    String(s || '')
+      .replace(/<[^>]+>/g, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase();
+
+  const db = new __Database(dbPath, { readonly: true });
+  try {
+    const root = (db
+      .prepare(
+        `SELECT section_id, COALESCE(name, '') AS name FROM ru_sections
+         WHERE LOWER(TRIM(type)) = 'race'
+           AND LOWER(TRIM(source)) = LOWER(?)
+           AND LOWER(TRIM(url)) = LOWER(?)
+         LIMIT 1`
+      )
+      .get(bookSlug, raceSlug) ||
+      db
+        .prepare(
+          `SELECT section_id, COALESCE(name, '') AS name FROM ru_sections
+           WHERE LOWER(TRIM(type)) = 'race'
+             AND LOWER(TRIM(url)) = LOWER(?)
+           ORDER BY CASE WHEN LOWER(TRIM(source)) = 'advanced_race_guide' THEN 0 ELSE 1 END
+           LIMIT 1`
+        )
+        .get(raceSlug)) as { section_id: number; name: string } | undefined;
+    if (!root) return '';
+
+    const raceNameLow = norm(root.name);
+    const raceSlugLow = raceSlug.trim().toLowerCase();
+    const traitInfo = new Map<string, { href: string; book: string; score: number }>();
+    const traitRows = db
+      .prepare(
+        `SELECT COALESCE(source, '') AS source,
+                COALESCE(url, '') AS url,
+                COALESCE(source_key, '') AS source_key,
+                COALESCE(name, '') AS name,
+                COALESCE(body, '') || ' ' || COALESCE(description, '') AS meta_text
+         FROM ru_sections
+         WHERE LOWER(TRIM(type)) = 'racial_trait'
+           AND COALESCE(TRIM(url), '') <> ''
+           AND COALESCE(TRIM(name), '') <> ''`
+      )
+      .all() as Array<{ source: string; url: string; source_key: string; name: string; meta_text: string }>;
+    for (const tr of traitRows) {
+      const b = tr.source.trim().toLowerCase() || 'core_rulebook';
+      const u = tr.url.trim().replace(/^\/+|\/+$/g, '');
+      const k = norm(tr.name);
+      if (!k) continue;
+      const keyBlob = `${u} ${tr.source_key}`.toLowerCase();
+      const metaLow = norm(tr.meta_text);
+      const score =
+        (raceSlugLow && keyBlob.includes(raceSlugLow) ? 2 : 0) +
+        (raceNameLow && metaLow.includes(raceNameLow) ? 1 : 0);
+      const prev = traitInfo.get(k);
+      if (!prev || score > prev.score) {
+        traitInfo.set(k, { href: `/RU/${b}/racial_trait/${u}`, book: b, score });
+      }
+    }
+
+    const children = db
+      .prepare(
+        `SELECT subtype, COALESCE(name, '') AS name, COALESCE(source, '') AS source, COALESCE(body, '') AS body
+         FROM ru_sections
+         WHERE parent_id = ?
+         ORDER BY lft ASC, section_id ASC`
+      )
+      .all(root.section_id) as Array<{ subtype: string; name: string; source: string; body: string }>;
+
+    const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
+    const orderRank: Record<string, number> = {
+      race_intro: 10,
+      race_physical: 20,
+      race_society: 30,
+      race_relations: 40,
+      race_alignment: 50,
+      race_adventurers: 60,
+      race_names: 70,
+      race_traits: 80,
+      race_favored: 90,
+      race_alterTraits: 100,
+      race_advClasses: 110,
+    };
+    const labelMap: Record<string, string> = {
+      race_traits: '\u0428\u0442\u0440\u0438\u0445\u0438 \u043d\u0430\u0440\u043e\u0434\u0430',
+      race_favored: '\u041f\u0440\u0435\u0434\u043f\u043e\u0447\u0438\u0442\u0430\u0435\u043c\u044b\u0435 \u043a\u043b\u0430\u0441\u0441\u044b',
+      race_alterTraits: '\u0410\u043b\u044c\u0442\u0435\u0440\u043d\u0430\u0442\u0438\u0432\u043d\u044b\u0435 \u0448\u0442\u0440\u0438\u0445\u0438 \u043d\u0430\u0440\u043e\u0434\u0430',
+      race_advClasses: '\u0410\u0432\u0430\u043d\u0442\u044e\u0440\u0438\u0441\u0442\u044b',
+    };
+
+    const sorted = children;
+
+    return sorted
+      .map((ch) => {
+        const heading = labelMap[ch.subtype] || ch.name;
+        const secAbbr = abbrBySlug[ch.source.trim().toLowerCase()] || '';
+        let html = ch.body || '';
+        if (
+          ch.subtype === 'race_traits' ||
+          ch.subtype === 'race_favored' ||
+          ch.subtype === 'race_alterTraits' ||
+          ch.subtype === 'race_advClasses'
+        ) {
+          html = html.replace(
+            /(<li\b[^>]*>\s*(?:<p[^>]*>\s*)?)<(b|strong)>([^<]+)<\/\2>(\s*<sup>[^<]*<\/sup>)?/gi,
+            (_m, lead, tag, rawTitle, existingSup) => {
+              const clean = String(rawTitle).replace(/:$/, '').trim();
+              const colon = String(rawTitle).trim().endsWith(':') ? ':' : '';
+              const isTrait = ch.subtype === 'race_traits' || ch.subtype === 'race_alterTraits';
+              const target = isTrait ? traitInfo.get(norm(clean)) : undefined;
+              const itemAbbr = target ? abbrBySlug[target.book] || '' : '';
+              const sup = itemAbbr
+                ? `<sup>${itemAbbr}</sup>`
+                : existingSup || (secAbbr ? `<sup>${secAbbr}</sup>` : '');
+              const inner = target ? `<a href="${basePrefix}${target.href}">${clean}</a>` : clean;
+              return `${lead}<${tag}>${inner}</${tag}>${sup}${colon}`;
+            }
+          );
+        }
+        return `<section data-section="${ch.subtype}"><h3>${heading}</h3>${html}</section>`;
+      })
+      .join('\n');
+  } finally {
+    db.close();
+  }
+}
+
+const __ruRaceHtml = String(Astro.params.lang || '').toUpperCase() === 'RU'
+  ? __formatRuRaceSections(String(Astro.params.book || ''), String(Astro.params.slug || ''))
+  : '';
+
 ---
 <Layout title={`${ruTitle} (${engTitle})`}>
   <div class="breadcrumbs">
@@ -76,7 +228,7 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
 
     <div class="bilingual-grid">
       <div class="col-ru">
-        {ruData.body && <div set:html={ruData.body} />}
+        {ruData.body && <div set:html={__ruRaceHtml || (ruData.body)} />}
       </div>
       <div class="col-eng">
         {engData.body && <div set:html={engData.body} />}

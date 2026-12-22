@@ -251,11 +251,6 @@ const catLabels: Record<string, string> = Object.fromEntries(
       <nav class="header-nav" aria-label="Выбор раздела языка">
         <AppLink href="/RU" class={isRu ? 'active' : ''}>Русский (RU)</AppLink>
         <AppLink href="/ENG" class={isEng ? 'active' : ''}>English (ENG)</AppLink>
-        <AppLink href="/status" class={pathname.endsWith('/STATUS') ? 'active' : ''}>Статус</AppLink>
-        <AppLink href="/new" class={pathname.endsWith('/NEW') ? 'active' : ''}>Новая</AppLink>
-        {editorHref && (
-          <a href={editorHref} class="editor-nav-btn">Редактировать</a>
-        )}
       </nav>
     </header>
     <div class="site-shell"><SidebarMenu /><main>
@@ -379,5 +374,110 @@ const catLabels: Record<string, string> = Object.fromEntries(
         }
       });
     </script>
-  </body>
+  
+<script is:inline>
+  (() => {
+    const STORE_KEY = 'pf_global_lang';
+    const normalizeMode = (ruOn, engOn) => {
+      if (ruOn && engOn) return 'both';
+      if (engOn) return 'eng';
+      return 'ru';
+    };
+    const readState = () => {
+      const saved = localStorage.getItem(STORE_KEY) || 'ru';
+      if (saved === 'both') return { ru: true, eng: true };
+      if (saved === 'eng') return { ru: false, eng: true };
+      return { ru: true, eng: false };
+    };
+
+    const header = document.querySelector('body > header');
+    const langControls = header
+      ? Array.from(header.querySelectorAll('button, a, [data-lang]')).filter((el) => {
+          const dl = (el.getAttribute('data-lang') || '').trim().toLowerCase();
+          const txt = (el.textContent || '').trim().toUpperCase();
+          return (
+            dl === 'ru' ||
+            dl === 'eng' ||
+            dl === 'en' ||
+            txt.includes('(RU)') ||
+            txt.includes('(ENG)') ||
+            txt === 'RU' ||
+            txt === 'ENG' ||
+            txt === 'EN' ||
+            txt.includes('\u0420\u0423\u0421') ||
+            txt.includes('ENGLISH')
+          );
+        })
+      : [];
+
+    const classify = (el) => {
+      const dl = (el.getAttribute('data-lang') || '').trim().toLowerCase();
+      const txt = (el.textContent || '').trim().toUpperCase();
+      if (dl === 'eng' || dl === 'en' || txt.includes('(ENG)') || txt === 'ENG' || txt === 'EN' || txt.includes('ENGLISH')) return 'eng';
+      return 'ru';
+    };
+
+    let state = readState();
+
+    const applyMode = () => {
+      if (!state.ru && !state.eng) {
+        state = { ru: true, eng: false };
+      }
+      const mode = normalizeMode(state.ru, state.eng);
+      localStorage.setItem(STORE_KEY, mode);
+      document.documentElement.setAttribute('data-global-lang', mode);
+
+      for (const el of langControls) {
+        const kind = classify(el);
+        const on = kind === 'ru' ? state.ru : state.eng;
+        el.classList.toggle('active', on);
+        el.classList.toggle('is-active', on);
+        el.setAttribute('aria-pressed', on ? 'true' : 'false');
+      }
+
+      document.querySelectorAll('[data-view]').forEach((card) => {
+        const hasRu = Boolean(card.querySelector('.col-ru'));
+        const hasEng = Boolean(card.querySelector('.col-eng'));
+        const targetMode =
+          mode === 'both' && !(hasRu && hasEng)
+            ? hasEng && !hasRu
+              ? 'eng'
+              : 'ru'
+            : mode === 'eng' && !hasEng && hasRu
+              ? 'ru'
+              : mode === 'ru' && !hasRu && hasEng
+                ? 'eng'
+                : mode;
+        card.setAttribute('data-view', targetMode);
+        card.querySelectorAll('.lang-switcher button').forEach((b) => {
+          b.classList.toggle('active', (b.getAttribute('data-mode') || 'ru') === targetMode);
+        });
+      });
+
+      window.dispatchEvent(new CustomEvent('pf-lang-change', { detail: { mode, ...state } }));
+    };
+
+    for (const el of langControls) {
+      el.addEventListener(
+        'click',
+        (ev) => {
+          ev.preventDefault();
+          ev.stopPropagation();
+          const kind = classify(el);
+          state = { ...state, [kind]: !state[kind] };
+          applyMode();
+        },
+        true
+      );
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', applyMode, { once: true });
+    } else {
+      applyMode();
+    }
+  })();
+</script>
+
+</body>
 </html>

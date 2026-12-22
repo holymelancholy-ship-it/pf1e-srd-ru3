@@ -101,7 +101,7 @@ export const CONTENT_CATEGORIES: Record<string, CategoryMeta> = {
     subDirHint: 'core_race, featured_race, standard_race, uncommon_race, monster_race',
   },
   racial_trait: {
-    label: 'Особенности народов (racial_trait)',
+    label: 'Штрихи народа (racial_trait)',
     group: 'Народы и особенности',
     subDirHint: 'народ в единственном числе: dwarf, elf, human, gnome, halfling и т. д.',
   },
