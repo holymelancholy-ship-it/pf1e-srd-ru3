@@ -354,11 +354,101 @@ const legacyTrees = (['RU', 'ENG'] as const).map((lang) => {
                           rawSub.length > 0
                             ? rawSub
                             : /\/class\/bard(?:$|[/?#])/i.test(String(bk.href || ''))
-                              ? [{
-                                  slug: `/${lang}/core_rulebook/class/bard/masterpieces`,
-                                  title: lang === 'RU' ? '\u0428\u0435\u0434\u0435\u0432\u0440\u044b' : 'Masterpieces',
-                                  href: `/${lang}/core_rulebook/class/bard/masterpieces`,
-                                }]
+                            ? (() => {
+                                const isEngItem = /\/ENG(?:\/|$)/i.test(String(bk.href || currentPath || ''));
+                                const itemLang = isEngItem ? 'ENG' : 'RU';
+                                const mpHref = `/${itemLang}/core_rulebook/class/bard/masterpieces`;
+                                return [{
+                                  slug: mpHref,
+                                  title: isEngItem ? 'Masterpieces' : '\u0428\u0435\u0434\u0435\u0432\u0440\u044b',
+                                  href: mpHref,
+                                }];
+                              })()
+                            : /\/class\/witch(?:$|[/?#])/i.test(String(bk.href || ''))
+                              ? (() => {
+                                  const isEngItem = /\/ENG(?:\/|$)/i.test(String(bk.href || currentPath || ''));
+                                  return [
+                                    {
+                                      slug: `${bk.href}#witch-hex`,
+                                      title: isEngItem ? 'Hex' : '\u041d\u0430\u0433\u043e\u0432\u043e\u0440',
+                                      href: `${bk.href}#witch-hex`,
+                                    },
+                                    {
+                                      slug: `${bk.href}#witch-major-hex`,
+                                      title: isEngItem ? 'Major Hex' : '\u0421\u0442\u0430\u0440\u0448\u0438\u0439 \u043d\u0430\u0433\u043e\u0432\u043e\u0440',
+                                      href: `${bk.href}#witch-major-hex`,
+                                    },
+                                    {
+                                      slug: `${bk.href}#witch-grand-hex`,
+                                      title: isEngItem ? 'Grand Hex' : '\u0412\u0435\u043b\u0438\u043a\u0438\u0439 \u043d\u0430\u0433\u043e\u0432\u043e\u0440',
+                                      href: `${bk.href}#witch-grand-hex`,
+                                    },
+                                  ];
+                                })()
+                            : /\/class\/alchemist(?:$|[/?#])/i.test(String(bk.href || ''))
+                              ? (() => {
+                                  const isEngItem = /\/ENG(?:\/|$)/i.test(String(bk.href || currentPath || ''));
+                                  return [
+                                    {
+                                      slug: `${bk.href}#alchemist-discovery`,
+                                      title: isEngItem ? 'Discovery' : '\u041e\u0442\u043a\u0440\u044b\u0442\u0438\u0435',
+                                      href: `${bk.href}#alchemist-discovery`,
+                                    },
+                                    {
+                                      slug: `${bk.href}#alchemist-grand-discovery`,
+                                      title: isEngItem ? 'Grand Discoveries' : '\u0413\u0440\u0430\u043d\u0434\u0438\u043e\u0437\u043d\u044b\u0435 \u043e\u0442\u043a\u0440\u044b\u0442\u0438\u044f',
+                                      href: `${bk.href}#alchemist-grand-discovery`,
+                                    },
+                                  ];
+                                })()
+                            : /\/class\/antipaladin(?:$|[/?#])/i.test(String(bk.href || ''))
+                              ? (() => {
+                                  const isEngItem = /\/ENG(?:\/|$)/i.test(String(bk.href || currentPath || ''));
+                                  return [
+                                    {
+                                      slug: `${bk.href}#antipaladin-cruelty`,
+                                      title: isEngItem ? 'Cruelty' : '\u0416\u0435\u0441\u0442\u043e\u043a\u043e\u0441\u0442\u044c',
+                                      href: `${bk.href}#antipaladin-cruelty`,
+                                    },
+                                  ];
+                                })()
+                            : /\/class\/swashbuckler(?:$|[/?#])/i.test(String(bk.href || ''))
+                              ? (() => {
+                                  const isEngItem = /\/ENG(?:\/|$)/i.test(String(bk.href || currentPath || ''));
+                                  return [
+                                    {
+                                      slug: `${bk.href}#swashbuckler-deeds`,
+                                      title: isEngItem ? 'Deeds' : '\u0414\u0435\u044f\u043d\u0438\u044f',
+                                      href: `${bk.href}#swashbuckler-deeds`,
+                                    },
+                                  ];
+                                })()
+                            : /\/class\/barbarian(?:$|[/?#])/i.test(String(bk.href || ''))
+                              ? (() => {
+                                  const isEngItem = /\/ENG(?:\/|$)/i.test(String(bk.href || currentPath || ''));
+                                  return [
+                                    {
+                                      slug: `${bk.href}#barbarian-rage-offensive`,
+                                      title: isEngItem ? 'Offensive Rage Powers' : '\u0410\u0442\u0430\u043a\u0443\u044e\u0449\u0438\u0435 \u0434\u0430\u0440\u044b \u044f\u0440\u043e\u0441\u0442\u0438',
+                                      href: `${bk.href}#barbarian-rage-offensive`,
+                                    },
+                                    {
+                                      slug: `${bk.href}#barbarian-rage-defensive`,
+                                      title: isEngItem ? 'Defensive Rage Powers' : '\u0417\u0430\u0449\u0438\u0442\u043d\u044b\u0435 \u0434\u0430\u0440\u044b \u044f\u0440\u043e\u0441\u0442\u0438',
+                                      href: `${bk.href}#barbarian-rage-defensive`,
+                                    },
+                                    {
+                                      slug: `${bk.href}#barbarian-rage-misc`,
+                                      title: isEngItem ? 'Miscellaneous Rage Powers' : '\u041f\u0440\u043e\u0447\u0438\u0435 \u0434\u0430\u0440\u044b \u044f\u0440\u043e\u0441\u0442\u0438',
+                                      href: `${bk.href}#barbarian-rage-misc`,
+                                    },
+                                    {
+                                      slug: `${bk.href}#barbarian-rage-totem`,
+                                      title: isEngItem ? 'Totem Rage Powers' : '\u0422\u043e\u0442\u0435\u043c\u043d\u044b\u0435 \u0434\u0430\u0440\u044b \u044f\u0440\u043e\u0441\u0442\u0438',
+                                      href: `${bk.href}#barbarian-rage-totem`,
+                                    },
+                                  ];
+                                })()
                               : [];
                         if (subItems.length > 0) {
                           const isOpen =
@@ -418,12 +508,102 @@ const legacyTrees = (['RU', 'ENG'] as const).map((lang) => {
                     rawSub.length > 0
                       ? rawSub
                       : /\/class\/bard(?:$|[/?#])/i.test(String(bk.href || ''))
-                        ? [{
-                            slug: `/${lang}/core_rulebook/class/bard/masterpieces`,
-                            title: lang === 'RU' ? '\u0428\u0435\u0434\u0435\u0432\u0440\u044b' : 'Masterpieces',
-                            href: `/${lang}/core_rulebook/class/bard/masterpieces`,
-                          }]
-                        : [];
+                            ? (() => {
+                                const isEngItem = /\/ENG(?:\/|$)/i.test(String(bk.href || currentPath || ''));
+                                const itemLang = isEngItem ? 'ENG' : 'RU';
+                                const mpHref = `/${itemLang}/core_rulebook/class/bard/masterpieces`;
+                                return [{
+                                  slug: mpHref,
+                                  title: isEngItem ? 'Masterpieces' : '\u0428\u0435\u0434\u0435\u0432\u0440\u044b',
+                                  href: mpHref,
+                                }];
+                              })()
+                            : /\/class\/witch(?:$|[/?#])/i.test(String(bk.href || ''))
+                              ? (() => {
+                                  const isEngItem = /\/ENG(?:\/|$)/i.test(String(bk.href || currentPath || ''));
+                                  return [
+                                    {
+                                      slug: `${bk.href}#witch-hex`,
+                                      title: isEngItem ? 'Hex' : '\u041d\u0430\u0433\u043e\u0432\u043e\u0440',
+                                      href: `${bk.href}#witch-hex`,
+                                    },
+                                    {
+                                      slug: `${bk.href}#witch-major-hex`,
+                                      title: isEngItem ? 'Major Hex' : '\u0421\u0442\u0430\u0440\u0448\u0438\u0439 \u043d\u0430\u0433\u043e\u0432\u043e\u0440',
+                                      href: `${bk.href}#witch-major-hex`,
+                                    },
+                                    {
+                                      slug: `${bk.href}#witch-grand-hex`,
+                                      title: isEngItem ? 'Grand Hex' : '\u0412\u0435\u043b\u0438\u043a\u0438\u0439 \u043d\u0430\u0433\u043e\u0432\u043e\u0440',
+                                      href: `${bk.href}#witch-grand-hex`,
+                                    },
+                                  ];
+                                })()
+                            : /\/class\/alchemist(?:$|[/?#])/i.test(String(bk.href || ''))
+                              ? (() => {
+                                  const isEngItem = /\/ENG(?:\/|$)/i.test(String(bk.href || currentPath || ''));
+                                  return [
+                                    {
+                                      slug: `${bk.href}#alchemist-discovery`,
+                                      title: isEngItem ? 'Discovery' : '\u041e\u0442\u043a\u0440\u044b\u0442\u0438\u0435',
+                                      href: `${bk.href}#alchemist-discovery`,
+                                    },
+                                    {
+                                      slug: `${bk.href}#alchemist-grand-discovery`,
+                                      title: isEngItem ? 'Grand Discoveries' : '\u0413\u0440\u0430\u043d\u0434\u0438\u043e\u0437\u043d\u044b\u0435 \u043e\u0442\u043a\u0440\u044b\u0442\u0438\u044f',
+                                      href: `${bk.href}#alchemist-grand-discovery`,
+                                    },
+                                  ];
+                                })()
+                            : /\/class\/antipaladin(?:$|[/?#])/i.test(String(bk.href || ''))
+                              ? (() => {
+                                  const isEngItem = /\/ENG(?:\/|$)/i.test(String(bk.href || currentPath || ''));
+                                  return [
+                                    {
+                                      slug: `${bk.href}#antipaladin-cruelty`,
+                                      title: isEngItem ? 'Cruelty' : '\u0416\u0435\u0441\u0442\u043e\u043a\u043e\u0441\u0442\u044c',
+                                      href: `${bk.href}#antipaladin-cruelty`,
+                                    },
+                                  ];
+                                })()
+                            : /\/class\/swashbuckler(?:$|[/?#])/i.test(String(bk.href || ''))
+                              ? (() => {
+                                  const isEngItem = /\/ENG(?:\/|$)/i.test(String(bk.href || currentPath || ''));
+                                  return [
+                                    {
+                                      slug: `${bk.href}#swashbuckler-deeds`,
+                                      title: isEngItem ? 'Deeds' : '\u0414\u0435\u044f\u043d\u0438\u044f',
+                                      href: `${bk.href}#swashbuckler-deeds`,
+                                    },
+                                  ];
+                                })()
+                            : /\/class\/barbarian(?:$|[/?#])/i.test(String(bk.href || ''))
+                              ? (() => {
+                                  const isEngItem = /\/ENG(?:\/|$)/i.test(String(bk.href || currentPath || ''));
+                                  return [
+                                    {
+                                      slug: `${bk.href}#barbarian-rage-offensive`,
+                                      title: isEngItem ? 'Offensive Rage Powers' : '\u0410\u0442\u0430\u043a\u0443\u044e\u0449\u0438\u0435 \u0434\u0430\u0440\u044b \u044f\u0440\u043e\u0441\u0442\u0438',
+                                      href: `${bk.href}#barbarian-rage-offensive`,
+                                    },
+                                    {
+                                      slug: `${bk.href}#barbarian-rage-defensive`,
+                                      title: isEngItem ? 'Defensive Rage Powers' : '\u0417\u0430\u0449\u0438\u0442\u043d\u044b\u0435 \u0434\u0430\u0440\u044b \u044f\u0440\u043e\u0441\u0442\u0438',
+                                      href: `${bk.href}#barbarian-rage-defensive`,
+                                    },
+                                    {
+                                      slug: `${bk.href}#barbarian-rage-misc`,
+                                      title: isEngItem ? 'Miscellaneous Rage Powers' : '\u041f\u0440\u043e\u0447\u0438\u0435 \u0434\u0430\u0440\u044b \u044f\u0440\u043e\u0441\u0442\u0438',
+                                      href: `${bk.href}#barbarian-rage-misc`,
+                                    },
+                                    {
+                                      slug: `${bk.href}#barbarian-rage-totem`,
+                                      title: isEngItem ? 'Totem Rage Powers' : '\u0422\u043e\u0442\u0435\u043c\u043d\u044b\u0435 \u0434\u0430\u0440\u044b \u044f\u0440\u043e\u0441\u0442\u0438',
+                                      href: `${bk.href}#barbarian-rage-totem`,
+                                    },
+                                  ];
+                                })()
+                              : [];
                   if (subItems.length > 0) {
                     const isOpen =
                       currentPath.includes(bk.href.toLowerCase()) ||
