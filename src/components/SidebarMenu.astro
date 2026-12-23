@@ -180,6 +180,29 @@ const buildLangTree = (lang: 'RU' | 'ENG') => {
         })
         .map((it) => ({ slug: it.u, title: String(it.t), href: it.u }))
         .sort((a, b) => a.title.localeCompare(b.title, lang === 'RU' ? 'ru' : 'en'));
+
+    if (sec.key === 'class') {
+      const bardIdx = raceLinks.findIndex((lnk) => {
+        const t = String(lnk?.title || '').trim().toLowerCase();
+        const h = String(lnk?.href || '');
+        return (
+          t === '\u0431\u0430\u0440\u0434' ||
+          t === 'bard' ||
+          /\/class\/bard(?:$|[/?#])/i.test(h)
+        );
+      });
+      if (bardIdx !== -1) {
+        const mpHref = `/${lang}/core_rulebook/class/bard/masterpieces`;
+        (raceLinks[bardIdx] as any).subItems = [
+          {
+            slug: mpHref,
+            title: lang === 'RU' ? '\u0428\u0435\u0434\u0435\u0432\u0440\u044b' : 'Masterpieces',
+            href: mpHref,
+          },
+        ];
+      }
+    }
+
       return { key: sec.key, label: lang === 'RU' ? sec.ru : sec.eng, href: `/${lang}/${sec.key}`, books: raceLinks };
     }
     const bookSet = new Set<string>();
@@ -325,9 +348,51 @@ const legacyTrees = (['RU', 'ENG'] as const).map((lang) => {
                   <details class="sb-node" open={currentPath.includes(`/${cg.key}`)}>
                     <summary>{cg.href ? <AppLink href={cg.href} class="sb-sum-link">{cg.label}</AppLink> : <span>{cg.label}</span>}</summary>
                     <ul class="sb-books">
-                      {cg.books.map((bk) => (
-                        <li><AppLink href={bk.href} class={currentPath.includes(bk.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}><span class="sb-book-title">{bk.title}</span></AppLink></li>
-                      ))}
+                      {cg.books.map((bk) => {
+                        const rawSub = Array.isArray((bk as any).subItems) ? (bk as any).subItems : [];
+                        const subItems =
+                          rawSub.length > 0
+                            ? rawSub
+                            : /\/class\/bard(?:$|[/?#])/i.test(String(bk.href || ''))
+                              ? [{
+                                  slug: `/${lang}/core_rulebook/class/bard/masterpieces`,
+                                  title: lang === 'RU' ? '\u0428\u0435\u0434\u0435\u0432\u0440\u044b' : 'Masterpieces',
+                                  href: `/${lang}/core_rulebook/class/bard/masterpieces`,
+                                }]
+                              : [];
+                        if (subItems.length > 0) {
+                          const isOpen =
+                            currentPath.includes(bk.href.toLowerCase()) ||
+                            subItems.some((sub: any) => currentPath.includes(String(sub.href || '').toLowerCase()));
+                          return (
+                            <li>
+                              <details class="sb-item-details" open={isOpen}>
+                                <summary class="sb-item-summary">
+                                  <AppLink href={bk.href} class={currentPath.includes(bk.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}>
+                                    <span class="sb-book-title">{bk.title}</span>
+                                  </AppLink>
+                                </summary>
+                                <ul class="sb-books">
+                                  {subItems.map((sub: any) => (
+                                    <li>
+                                      <AppLink href={sub.href} class={currentPath.includes(String(sub.href || '').toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}>
+                                        <span class="sb-book-title">{sub.title}</span>
+                                      </AppLink>
+                                    </li>
+                                  ))}
+                                </ul>
+                              </details>
+                            </li>
+                          );
+                        }
+                        return (
+                          <li>
+                            <AppLink href={bk.href} class={currentPath.includes(bk.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}>
+                              <span class="sb-book-title">{bk.title}</span>
+                            </AppLink>
+                          </li>
+                        );
+                      })}
                     </ul>
                   </details>
                 ))}
@@ -347,13 +412,51 @@ const legacyTrees = (['RU', 'ENG'] as const).map((lang) => {
             <details class="sb-node">
               <summary><span class="sb-book-title">{sec.label}</span></summary>
               <ul class="sb-books">
-                {sec.books.map((bk) => (
-                  <li>
-                    <AppLink href={bk.href} class={currentPath.includes(bk.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}>
-                      <span class="sb-book-title">{bk.title}</span>
-                    </AppLink>
-                  </li>
-                ))}
+                {sec.books.map((bk) => {
+                  const rawSub = Array.isArray((bk as any).subItems) ? (bk as any).subItems : [];
+                  const subItems =
+                    rawSub.length > 0
+                      ? rawSub
+                      : /\/class\/bard(?:$|[/?#])/i.test(String(bk.href || ''))
+                        ? [{
+                            slug: `/${lang}/core_rulebook/class/bard/masterpieces`,
+                            title: lang === 'RU' ? '\u0428\u0435\u0434\u0435\u0432\u0440\u044b' : 'Masterpieces',
+                            href: `/${lang}/core_rulebook/class/bard/masterpieces`,
+                          }]
+                        : [];
+                  if (subItems.length > 0) {
+                    const isOpen =
+                      currentPath.includes(bk.href.toLowerCase()) ||
+                      subItems.some((sub: any) => currentPath.includes(String(sub.href || '').toLowerCase()));
+                    return (
+                      <li>
+                        <details class="sb-item-details" open={isOpen}>
+                          <summary class="sb-item-summary">
+                            <AppLink href={bk.href} class={currentPath.includes(bk.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}>
+                              <span class="sb-book-title">{bk.title}</span>
+                            </AppLink>
+                          </summary>
+                          <ul style="padding-left: 0.9rem; list-style: none; margin: 0.15rem 0;">
+                            {subItems.map((sub: any) => (
+                              <li>
+                                <AppLink href={sub.href} class={currentPath.includes(String(sub.href || '').toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}>
+                                  <span class="sb-book-title">{sub.title}</span>
+                                </AppLink>
+                              </li>
+                            ))}
+                          </ul>
+                        </details>
+                      </li>
+                    );
+                  }
+                  return (
+                    <li>
+                      <AppLink href={bk.href} class={currentPath.includes(bk.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}>
+                        <span class="sb-book-title">{bk.title}</span>
+                      </AppLink>
+                    </li>
+                  );
+                })}
               </ul>
             </details>
           ))}
@@ -397,4 +500,27 @@ const legacyTrees = (['RU', 'ENG'] as const).map((lang) => {
   @media (max-width: 900px) { .site-sidebar { width: 100%; position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border, #d8cfc2); } }
   .sb-sum-link { color: inherit; text-decoration: none; }
   .sb-sum-link:hover { text-decoration: underline; color: var(--accent, #3f4f2a); }
+
+  .sb-item-details > summary.sb-item-summary {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    cursor: pointer;
+    list-style: none;
+  }
+  .sb-item-details > summary.sb-item-summary::-webkit-details-marker {
+    display: none;
+  }
+  .sb-item-details > summary.sb-item-summary::before {
+    content: '\25b8';
+    font-size: 0.72rem;
+    color: var(--muted);
+    flex: 0 0 auto;
+    transition: transform 0.12s ease;
+  }
+  .sb-item-details[open] > summary.sb-item-summary::before {
+    transform: rotate(90deg);
+  }
 </style>
+<script is:inline>
+</script>

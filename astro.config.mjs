@@ -45,15 +45,15 @@ const DETAIL_TABLES = {
   },
   class: {
     table: 'ru_class_details',
-    cols: ['alignment', 'hit_die'],
+    cols: ['alignment', 'hit_die', 'startingWealth', 'skillRanksPerLevel', 'parentClasses'],
   },
   prestige: {
     table: 'ru_class_details',
-    cols: ['alignment', 'hit_die'],
+    cols: ['alignment', 'hit_die', 'startingWealth', 'skillRanksPerLevel', 'parentClasses'],
   },
   npc: {
     table: 'ru_class_details',
-    cols: ['alignment', 'hit_die'],
+    cols: ['alignment', 'hit_die', 'startingWealth', 'skillRanksPerLevel', 'parentClasses'],
   },
   animal_companion: {
     table: 'ru_animal_companion_details',

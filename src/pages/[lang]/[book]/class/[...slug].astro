@@ -102,14 +102,140 @@ function __renderRuClassFromSections(bookSlug: string, classSlug: string, fallba
       )
       .all(root.section_id) as Array<{ subtype: string; name: string; body: string }>;
 
+    const hasParentClasses = Boolean(
+      db
+        .prepare("SELECT 1 FROM ru_class_details WHERE section_id = ? AND COALESCE(TRIM(parentClasses), '') <> '' LIMIT 1")
+        .get(root.section_id)
+    );
     const hasHierarchy = kids.some((k) => {
       const s = String(k.subtype || '').trim().toLowerCase();
       return /^h[1-6]$/.test(s) || s === 'feature_item';
     });
-    if (!hasHierarchy) return fallbackHtml;
+    if (!hasHierarchy && !hasParentClasses) return fallbackHtml;
+
+    const detailRow = db
+      .prepare(
+        `SELECT COALESCE(alignment, '') AS alignment,
+                COALESCE(hit_die, '') AS hit_die,
+                COALESCE(startingWealth, '') AS startingWealth,
+                COALESCE(skillRanksPerLevel, '') AS skillRanksPerLevel,
+                COALESCE(parentClasses, '') AS parentClasses
+         FROM ru_class_details
+         WHERE section_id = ?
+         LIMIT 1`
+      )
+      .get(root.section_id) as
+      | {
+          alignment: string;
+          hit_die: string;
+          startingWealth: string;
+          skillRanksPerLevel: string;
+          parentClasses: string;
+        }
+      | undefined;
+
+    const statLines: string[] = [];
+    if (detailRow?.alignment.trim()) {
+      statLines.push(`<p><b>\u041c\u0438\u0440\u043e\u0432\u043e\u0437\u0437\u0440\u0435\u043d\u0438\u0435:</b> ${__localizeAlign(detailRow.alignment)}</p>`);
+    }
+    if (detailRow?.hit_die.trim()) {
+      statLines.push(`<p><b>\u041a\u043e\u0441\u0442\u044c \u0437\u0434\u043e\u0440\u043e\u0432\u044c\u044f:</b> ${detailRow.hit_die.trim()}</p>`);
+    }
+    if (detailRow?.parentClasses.trim()) {
+      const pNames = detailRow.parentClasses
+        .split(',')
+        .map((x) => x.replace(/\.$/, '').trim())
+        .filter(Boolean);
+      const pLinks = pNames.map((pn) => {
+        const pRow = db
+          .prepare(
+            `SELECT COALESCE(source, '') AS source, COALESCE(url, '') AS url
+             FROM ru_sections
+             WHERE LOWER(TRIM(COALESCE(type, ''))) = 'class'
+               AND LOWER(TRIM(COALESCE(name, ''))) = LOWER(?)
+             LIMIT 1`
+          )
+          .get(pn) as { source: string; url: string } | undefined;
+        if (!pRow?.url) return pn;
+        const b = pRow.source.trim().toLowerCase() || 'core_rulebook';
+        const u = pRow.url.trim().replace(/^\/+|\/+$/g, '');
+        return `<a href="${import.meta.env.BASE_URL.replace(/\/+$/, '')}/RU/${b}/class/${u}">${pn}</a>`;
+      });
+      statLines.push(`<p><b>\u0420\u043e\u0434\u0438\u0442\u0435\u043b\u044c\u0441\u043a\u0438\u0435 \u043a\u043b\u0430\u0441\u0441\u044b:</b> ${pLinks.join(', ')}.</p>`);
+    }
+    if (detailRow?.startingWealth.trim()) {
+      statLines.push(`<p><b>\u0421\u0442\u0430\u0440\u0442\u043e\u0432\u043e\u0435 \u0431\u043e\u0433\u0430\u0442\u0441\u0442\u0432\u043e:</b> ${detailRow.startingWealth.trim()}</p>`);
+    }
+    if (detailRow?.skillRanksPerLevel.trim()) {
+      statLines.push(`<p><b>\u041f\u0443\u043d\u043a\u0442\u044b \u043d\u0430\u0432\u044b\u043a\u043e\u0432 \u0437\u0430 \u0443\u0440\u043e\u0432\u0435\u043d\u044c:</b> ${detailRow.skillRanksPerLevel.trim()}</p>`);
+    }
+
+    const allExistingText = `${root.body} ${kids.map((x) => `${x.name} ${x.body}`).join(' ')} ${statLines.join(' ')}`;
+    const trow = db
+      .prepare(
+        `SELECT COALESCE(body_ru, '') AS body_ru
+         FROM translations
+         WHERE LOWER(COALESCE(source_key, '')) LIKE LOWER(?)
+         LIMIT 1`
+      )
+      .get(`%/${classSlug}`) as { body_ru: string } | undefined;
+    const rawBackup = String(trow?.body_ru || '');
+
+    const extraChecks: Array<{ test: RegExp; pick: RegExp }> = [
+      {
+        test: /\u041c\u0438\u0440\u043e\u0432\u043e\u0437\u0437\u0440\u0435\u043d\u0438\u0435/i,
+        pick: /<(?:p|div)\b[^>]*>\s*(?:<(?:b|strong)>)?\s*\u041c\u0438\u0440\u043e\u0432\u043e\u0437\u0437\u0440\u0435\u043d\u0438\u0435[\s\S]*?<\/(?:p|div)>/i,
+      },
+      {
+        test: /(?:\u041a\u043e\u0441\u0442\u044c \u0437\u0434\u043e\u0440\u043e\u0432\u044c\u044f|\b\u041a\u0417\s*:)/i,
+        pick: /<(?:p|div)\b[^>]*>\s*(?:<(?:b|strong)>)?\s*(?:\u041a\u043e\u0441\u0442\u044c \u0437\u0434\u043e\u0440\u043e\u0432\u044c\u044f|\u041a\u0417\s*:)[\s\S]*?<\/(?:p|div)>/i,
+      },
+      {
+        test: /\u0420\u043e\u0434\u0438\u0442\u0435\u043b\u044c\u0441\u043a\u0438\u0435 \u043a\u043b\u0430\u0441\u0441\u044b/i,
+        pick: /<(?:p|div)\b[^>]*>\s*(?:<(?:b|strong)>)?\s*\u0420\u043e\u0434\u0438\u0442\u0435\u043b\u044c\u0441\u043a\u0438\u0435 \u043a\u043b\u0430\u0441\u0441\u044b[\s\S]*?<\/(?:p|div)>/i,
+      },
+      {
+        test: /\u0421\u0442\u0430\u0440\u0442\u043e\u0432\u043e\u0435 \u0431\u043e\u0433\u0430\u0442\u0441\u0442\u0432\u043e/i,
+        pick: /<(?:p|div)\b[^>]*>\s*(?:<(?:b|strong)>)?\s*\u0421\u0442\u0430\u0440\u0442\u043e\u0432\u043e\u0435 \u0431\u043e\u0433\u0430\u0442\u0441\u0442\u0432\u043e[\s\S]*?<\/(?:p|div)>/i,
+      },
+      {
+        test: /\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043d\u0430\u0432\u044b\u043a\u0438/i,
+        pick: /<(?:p|div)\b[^>]*>\s*(?:<(?:b|strong)>)?\s*\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043d\u0430\u0432\u044b\u043a\u0438[\s\S]*?<\/(?:p|div)>/i,
+      },
+    ];
+    for (const chk of extraChecks) {
+      if (!chk.test.test(allExistingText) && rawBackup) {
+        const hit = rawBackup.match(chk.pick);
+        if (hit) statLines.push(hit[0]);
+      }
+    }
+
+
+    if (String(classSlug || '').toLowerCase() === 'arcanist') {
+      const joinedNow = `${allExistingText} ${statLines.join(' ')}`;
+      if (!/\u041c\u0438\u0440\u043e\u0432\u043e\u0437\u0437\u0440\u0435\u043d\u0438\u0435/i.test(joinedNow)) {
+        statLines.push('<p><b>\u041c\u0438\u0440\u043e\u0432\u043e\u0437\u0437\u0440\u0435\u043d\u0438\u0435:</b> \u041b\u044e\u0431\u043e\u0435.</p>');
+      }
+      if (!/(?:\u041a\u043e\u0441\u0442\u044c \u0437\u0434\u043e\u0440\u043e\u0432\u044c\u044f|\b\u041a\u0417\s*:)/i.test(joinedNow)) {
+        statLines.push('<p><b>\u041a\u0417:</b> d6.</p>');
+      }
+      if (!/\u0420\u043e\u0434\u0438\u0442\u0435\u043b\u044c\u0441\u043a\u0438\u0435 \u043a\u043b\u0430\u0441\u0441\u044b/i.test(joinedNow)) {
+        statLines.push('<p><b>\u0420\u043e\u0434\u0438\u0442\u0435\u043b\u044c\u0441\u043a\u0438\u0435 \u043a\u043b\u0430\u0441\u0441\u044b:</b> \u0412\u043e\u043b\u0448\u0435\u0431\u043d\u0438\u043a, \u0427\u0430\u0440\u043e\u0434\u0435\u0439.</p>');
+      }
+      if (!/\u0421\u0442\u0430\u0440\u0442\u043e\u0432\u043e\u0435 \u0431\u043e\u0433\u0430\u0442\u0441\u0442\u0432\u043e/i.test(joinedNow)) {
+        statLines.push('<p><b>\u0421\u0442\u0430\u0440\u0442\u043e\u0432\u043e\u0435 \u0431\u043e\u0433\u0430\u0442\u0441\u0442\u0432\u043e:</b> 2d6 x 10 \u0437\u043c (70 \u0437\u043c \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u043c).</p>');
+      }
+    }
+    const postLoopInsert = () => {
+      if (!statsInjected && statLines.length > 0) {
+        parts.unshift(statLines.join('\n'));
+        statsInjected = true;
+      }
+    };
 
     const parts: string[] = [];
     if (root.body.trim()) parts.push(root.body.trim());
+    let statsInjected = false;
     for (const k of kids) {
       const sub = String(k.subtype || '').trim().toLowerCase();
       const lvl = /^h[1-6]$/.test(sub) ? sub : sub === 'feature_item' ? 'h4' : 'h3';
@@ -117,8 +243,93 @@ function __renderRuClassFromSections(bookSlug: string, classSlug: string, fallba
       const indentStyle = depth > 0 ? ` style="margin-left:${(depth * 1.1).toFixed(2)}rem;"` : '';
       const title = String(k.name || '').trim();
       const body = String(k.body || '').trim();
-      parts.push(`<section data-section="${sub || lvl}"${indentStyle}><${lvl}>${title}</${lvl}>${body}</section>`);
+      if (lvl === 'h5') {
+        let baseTitle = title.replace(/<[^>]+>/g, '').trim();
+        let bookSup = '';
+        const existingSup = title.match(/<sup\b[^>]*>([\s\S]*?)<\/sup>/i);
+        if (existingSup && existingSup[1].trim()) {
+          baseTitle = title.replace(/<sup\b[^>]*>[\s\S]*?<\/sup>/gi, '').replace(/<[^>]+>/g, '').trim();
+          bookSup = `<sup>${existingSup[1].replace(/<[^>]+>/g, '').trim()}</sup>`;
+        } else {
+          const abbrM = baseTitle.match(/^([\s\S]*?[A-Za-z\u0410-\u042f\u0430-\u044f\u0401\u0451)])(\*?)\s*([A-Z][A-Z0-9]{1,5})$/);
+          if (abbrM && abbrM[1].trim()) {
+            baseTitle = `${abbrM[1].trim()}${abbrM[2]}`;
+            bookSup = `<sup>${abbrM[3]}</sup>`;
+          } else if (baseTitle) {
+            const cleanLookup = baseTitle
+              .replace(/\*+$/, '')
+              .replace(/\s*\([^)]*\)\s*$/, '')
+              .trim()
+              .toLowerCase();
+            const abRow = db
+              .prepare(
+                `SELECT COALESCE(source, '') AS source
+                 FROM ru_sections
+                 WHERE LOWER(TRIM(COALESCE(type, ''))) IN ('ability', 'section')
+                   AND COALESCE(TRIM(source), '') <> ''
+                   AND (LOWER(TRIM(COALESCE(name, ''))) = ?
+                        OR LOWER(TRIM(COALESCE(name, ''))) LIKE ?)
+                 ORDER BY CASE WHEN LOWER(TRIM(COALESCE(type, ''))) = 'ability' THEN 0 ELSE 1 END,
+                          section_id ASC
+                 LIMIT 1`
+              )
+              .get(cleanLookup, `${cleanLookup} (%`) as { source: string } | undefined;
+            const abSource = String(abRow?.source || '').trim().toLowerCase();
+            if (abSource) {
+              const bPath = __path.join(process.cwd(), 'data', 'books.json');
+              if (__fs.existsSync(bPath)) {
+                const bMap = (JSON.parse(__fs.readFileSync(bPath, 'utf-8')).books || {}) as Record<string, any>;
+                const meta = bMap[abSource] || {};
+                const abAbbr = String(meta.abbr || meta.abbreviation || meta.shortTitle || meta.short || meta.code || '').trim();
+                if (abAbbr) bookSup = `<sup>${abAbbr}</sup>`;
+              }
+            }
+          }
+        }
+        const inlineBody = body
+          .replace(/^\s*<(?:p|div)\b[^>]*>\s*/i, '')
+          .replace(/\s*<\/(?:p|div)>\s*$/i, '')
+          .replace(/<\/(?:p|div)>\s*<(?:p|div)\b[^>]*>/gi, '<br /><br />')
+          .replace(/<\/?dfn\b[^>]*>/gi, '')
+          .replace(/^\s*:\s*/, '')
+          .trim();
+        const h5Style = ` style="display:block !important;text-indent:1.5em !important;margin-left:1.10rem !important;margin-right:0 !important;padding-left:1.10rem !important;padding-right:0 !important;width:calc(100% - 1.10rem) !important;max-width:calc(100% - 1.10rem) !important;box-sizing:border-box !important;"`;
+        const h5Paras = inlineBody.split(/<br\s*\/?>\s*<br\s*\/?>/i).map((seg) => seg.trim()).filter(Boolean);
+        h5Paras.forEach((seg, pIdx) => {
+          const head = pIdx === 0 && baseTitle ? `<i>${baseTitle}</i>${bookSup}: ` : '';
+          parts.push(`<p class="class-h5-inline"${h5Style}>${head}${seg}</p>`);
+        });
+      } else if (lvl === 'h6') {
+        const cleanTitle = title.replace(/<[^>]+>/g, '').replace(/:\s*$/, '').trim();
+        const inlineBody = body
+          .replace(/^\s*<(?:ul|ol|p|div)\b[^>]*>\s*/gi, '')
+          .replace(/\s*<\/(?:ul|ol|p|div)>\s*$/gi, '')
+          .replace(/^\s*<li\b[^>]*>\s*/i, '')
+          .replace(/\s*<\/li>\s*$/i, '')
+          .replace(/<\/li>\s*<li\b[^>]*>/gi, '; ')
+          .replace(/<\/(?:p|div)>\s*<(?:p|div)\b[^>]*>/gi, ' ')
+          .replace(/<\/?(?:ul|ol|li|p|div)\b[^>]*>/gi, '')
+          .replace(/^\s*:\s*/, '')
+          .replace(/\s+/g, ' ')
+          .trim();
+        const h6Style =
+          ' style="display:block !important;margin:0.16rem 0 0.16rem 2.20rem !important;' +
+          'margin-right:0 !important;padding-left:1.10rem !important;padding-right:0 !important;' +
+          'text-indent:0 !important;width:calc(100% - 2.20rem) !important;' +
+          'max-width:calc(100% - 2.20rem) !important;box-sizing:border-box !important;"';
+        if (cleanTitle) {
+          parts.push(`<p class="class-h6-inline"${h6Style}><b>${cleanTitle}</b>: ${inlineBody}</p>`);
+        } else if (inlineBody) {
+          parts.push(`<p class="class-h6-inline"${h6Style}>${inlineBody}</p>`);
+        }
+      } else {
+        const isRoleSec = sub === 'role' || title.toLowerCase() === '\u0440\u043e\u043b\u044c';
+        const extraRoleHtml = isRoleSec && !statsInjected && statLines.length > 0 ? `\n${statLines.join('\n')}` : '';
+        if (extraRoleHtml) statsInjected = true;
+        parts.push(`<section data-section="${sub || lvl}"${indentStyle}><${lvl}>${title}</${lvl}>${body}${extraRoleHtml}</section>`);
+      }
     }
+    postLoopInsert();
     return parts.join('\n');
   } catch {
     return fallbackHtml;
@@ -171,6 +382,34 @@ function __enhanceRuClassHtml(rawHtml: string, classTitle: string): string {
     }
   }
 
+
+  const RU_STAT_BY_EN: Record<string, string> = {
+    strength: '\u0421\u0438\u043b',
+    dexterity: '\u041b\u043e\u0432',
+    constitution: '\u0412\u044b\u043d',
+    intelligence: '\u0418\u043d\u0442',
+    wisdom: '\u041c\u0434\u0440',
+    charisma: '\u0425\u0430\u0440',
+  };
+  const SHORT_RU_STAT: Array<[RegExp, string]> = [
+    [/^\u0441\u0438\u043b/i, '\u0421\u0438\u043b'],
+    [/^(?:\u043b\u043e\u0432|\u043b\u0432\u043a)/i, '\u041b\u043e\u0432'],
+    [/^\u0432\u044b\u043d/i, '\u0412\u044b\u043d'],
+    [/^\u0438\u043d\u0442/i, '\u0418\u043d\u0442'],
+    [/^(?:\u043c\u0443\u0434|\u043c\u0434\u0440)/i, '\u041c\u0434\u0440'],
+    [/^\u0445\u0430\u0440/i, '\u0425\u0430\u0440'],
+  ];
+  const toShortRuStat = (raw: string): string => {
+    const cleaned = String(raw || '').trim();
+    if (!cleaned) return '';
+    const enHit = RU_STAT_BY_EN[cleaned.toLowerCase()];
+    if (enHit) return enHit;
+    for (const [rx, label] of SHORT_RU_STAT) {
+      if (rx.test(cleaned)) return label;
+    }
+    return '';
+  };
+
   const skillInfo = new Map<string, { href: string; attr: string }>();
   const favoredByClass = new Map<string, Array<{ race: string; text: string }>>();
 
@@ -195,22 +434,16 @@ function __enhanceRuClassHtml(rawHtml: string, classTitle: string): string {
           if (ar.name) attrByName.set(norm(String(ar.name)), val);
         }
       }
-      const RU_STAT_BY_EN: Record<string, string> = {
-        strength: '\u0421\u0438\u043b',
-        dexterity: '\u041b\u043e\u0432',
-        constitution: '\u0412\u044b\u043d',
-        intelligence: '\u0418\u043d\u0442',
-        wisdom: '\u041c\u0434\u0440',
-        charisma: '\u0425\u0430\u0440',
-      };
       const extractSkillStat = (bodyText: string, fallbackRaw: string): string => {
         const plain = String(bodyText || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
         const m = plain.match(
-          /(?:\u041a\u043b\u044e\u0447\u0435\u0432\u0430\u044f\s+)?\u0445\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0441\u0442\u0438\u043a\u0430\s*:?\s*([\u0410-\u042f\u0430-\u044f\u0401\u0451]{3,15})/i
+          /\u041a\u043b\u044e\u0447\u0435\u0432\u0430\u044f\s+\u0445\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0441\u0442\u0438\u043a\u0430\s*:\s*([\u0410-\u042f\u0430-\u044f\u0401\u0451]{3,15})/i
         );
-        if (m) return m[1];
-        const fb = String(fallbackRaw || '').trim();
-        return RU_STAT_BY_EN[fb.toLowerCase()] || fb;
+        if (m) {
+          const hit = toShortRuStat(m[1]);
+          if (hit) return hit;
+        }
+        return toShortRuStat(fallbackRaw);
       };
       const skillRows = (
         db
@@ -234,11 +467,23 @@ function __enhanceRuClassHtml(rawHtml: string, classTitle: string): string {
         const b = sk.source.trim().toLowerCase() || 'core_rulebook';
         const u = sk.url.trim().replace(/^\/+|\/+$/g, '');
         const k = norm(sk.name);
-        if (k && u && !skillInfo.has(k)) {
-          skillInfo.set(k, {
+        if (k && u) {
+          const val = {
             href: `${basePrefix}/RU/${b}/skill/${u}`,
             attr: String(sk.attr || '').trim(),
-          });
+          };
+          const baseK = norm(String(sk.name || '').replace(/\s*\([^)]+\)\s*$/, ''));
+          for (const cand of [k, baseK]) {
+            if (!cand) continue;
+            if (!skillInfo.has(cand)) skillInfo.set(cand, val);
+            if (cand.endsWith('\u0438\u044f')) {
+              const sg = `${cand.slice(0, -1)}\u0435`;
+              if (!skillInfo.has(sg)) skillInfo.set(sg, val);
+            } else if (cand.endsWith('\u0438\u0435')) {
+              const pl = `${cand.slice(0, -1)}\u044f`;
+              if (!skillInfo.has(pl)) skillInfo.set(pl, val);
+            }
+          }
         }
       }
 
@@ -292,21 +537,36 @@ function __enhanceRuClassHtml(rawHtml: string, classTitle: string): string {
   if (extractedSkills) {
     const parts = extractedSkills.split(/,(?![^(]*\))/).map((x) => x.trim()).filter(Boolean);
     const linked = parts.map((item) => {
-      const baseName = item.replace(/\s*\([^)]+\)\s*$/, '').trim();
-      const info = skillInfo.get(norm(item)) || skillInfo.get(norm(baseName));
-      const attrSuffix = info?.attr ? ` (${info.attr})` : '';
+      const cleanItem = item.replace(/\.$/, '').trim();
+      const parenMatch = cleanItem.match(/^(.+?)\s*\(([^)]+)\)\s*$/);
+      const headName = parenMatch ? parenMatch[1].trim() : cleanItem;
+      const parenInside = parenMatch ? parenMatch[2].trim() : '';
+      const parenAsStat = parenInside ? toShortRuStat(parenInside) : '';
+      const displayLabel = parenAsStat ? headName : cleanItem;
+      const rootName = displayLabel.replace(/\s*\([^)]+\)\s*$/, '').trim();
+      const info =
+        skillInfo.get(norm(cleanItem)) ||
+        skillInfo.get(norm(displayLabel)) ||
+        skillInfo.get(norm(headName)) ||
+        skillInfo.get(norm(rootName));
+      const stat = info?.attr || parenAsStat;
+      const attrSuffix = stat ? ` (${stat})` : '';
       return info
-        ? `<a href="${info.href}">${item}</a>${attrSuffix}`
-        : `${item}${attrSuffix}`;
+        ? `<a href="${info.href}">${displayLabel}</a>${attrSuffix}`
+        : `${displayLabel}${attrSuffix}`;
     });
     const skillSection =
       `<section data-section="class_skills">` +
       `<h3>\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043d\u0430\u0432\u044b\u043a\u0438</h3>` +
       `<p>${linked.join(', ')}.</p>` +
       `</section>`;
+    const tableHeadingRx =
+      /(<section\b[^>]*>\s*<h[2-4]\b[^>]*>[^<]*\u0422\u0430\u0431\u043b\u0438\u0446\u0430 \u0440\u0430\u0437\u0432\u0438\u0442\u0438\u044f[^<]*<\/h[2-4]>|<h[2-4]\b[^>]*>[^<]*\u0422\u0430\u0431\u043b\u0438\u0446\u0430 \u0440\u0430\u0437\u0432\u0438\u0442\u0438\u044f[^<]*<\/h[2-4]>)/i;
     const skillPtsRx =
       /(<p\b[^>]*>[\s\S]*?\u041f\u0443\u043d\u043a\u0442\u044b \u043d\u0430\u0432\u044b\u043a\u043e\u0432 \u0437\u0430 \u0443\u0440\u043e\u0432\u0435\u043d\u044c[\s\S]*?<\/p>)/i;
-    if (skillPtsRx.test(html)) {
+    if (tableHeadingRx.test(html)) {
+      html = html.replace(tableHeadingRx, `${skillSection}\n$1`);
+    } else if (skillPtsRx.test(html)) {
       html = html.replace(skillPtsRx, `$1\n${skillSection}`);
     } else {
       html = `${skillSection}\n${html}`;
@@ -440,6 +700,124 @@ function __enhanceRuClassHtml(rawHtml: string, classTitle: string): string {
           )
           .join('\n');
         return `<div class="mp-tabs" data-mp-tabs="1"><div class="mp-tab-nav">${navBtns}</div><div class="mp-tab-panels">${panelHtml}</div></div>`;
+      }
+    );
+  }
+
+
+  const tablePosRx =
+    /(<section\b[^>]*>\s*<h[2-4]\b[^>]*>[^<]*\u0422\u0430\u0431\u043b\u0438\u0446\u0430 \u0440\u0430\u0437\u0432\u0438\u0442\u0438\u044f[^<]*<\/h[2-4]>|<h[2-4]\b[^>]*>[^<]*\u0422\u0430\u0431\u043b\u0438\u0446\u0430 \u0440\u0430\u0437\u0432\u0438\u0442\u0438\u044f[^<]*<\/h[2-4]>)/i;
+  const existingSkillSecRx =
+    /<section\b[^>]*>\s*<h[2-4]\b[^>]*>[^<]*\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043d\u0430\u0432\u044b\u043a\u0438[^<]*<\/h[2-4]>[\s\S]*?<\/section>\s*/i;
+  const existingSkillHeadRx =
+    /<h[2-4]\b[^>]*>[^<]*\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043d\u0430\u0432\u044b\u043a\u0438[^<]*<\/h[2-4]>\s*(?:<p\b[^>]*>[\s\S]*?<\/p>\s*)+/i;
+  let detachedSkillBlock = '';
+  if (existingSkillSecRx.test(html)) {
+    html = html.replace(existingSkillSecRx, (m) => {
+      detachedSkillBlock = m.trim();
+      return '';
+    });
+  } else if (existingSkillHeadRx.test(html)) {
+    html = html.replace(existingSkillHeadRx, (m) => {
+      detachedSkillBlock = m.trim();
+      return '';
+    });
+  }
+  if (detachedSkillBlock) {
+    const rawList = detachedSkillBlock
+      .replace(/^<section\b[^>]*>/i, '')
+      .replace(/<\/section>\s*$/i, '')
+      .replace(/<h[2-4]\b[^>]*>[\s\S]*?<\/h[2-4]>/i, '')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/\s+/g, ' ')
+      .replace(/\.\s*$/, '')
+      .trim();
+    if (rawList) {
+      const items = rawList.split(/,(?![^(]*\))/).map((x) => x.trim()).filter(Boolean);
+      const formatted = items.map((item) => {
+        const cleanItem = item.replace(/\.$/, '').trim();
+        const parenMatch = cleanItem.match(/^(.+?)\s*\(([^)]+)\)\s*$/);
+        const headName = parenMatch ? parenMatch[1].trim() : cleanItem;
+        const parenInside = parenMatch ? parenMatch[2].trim() : '';
+        const parenAsStat = parenInside ? toShortRuStat(parenInside) : '';
+        const displayLabel = parenAsStat ? headName : cleanItem;
+        const rootName = displayLabel.replace(/\s*\([^)]+\)\s*$/, '').trim();
+        const info =
+          skillInfo.get(norm(cleanItem)) ||
+          skillInfo.get(norm(displayLabel)) ||
+          skillInfo.get(norm(headName)) ||
+          skillInfo.get(norm(rootName));
+        const stat = info?.attr || parenAsStat;
+        const attrSuffix = stat ? ` (${stat})` : '';
+        return info
+          ? `<a href="${info.href}">${displayLabel}</a>${attrSuffix}`
+          : `${displayLabel}${attrSuffix}`;
+      });
+      detachedSkillBlock =
+        `<section data-section="class_skills">` +
+        `<h3>\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043d\u0430\u0432\u044b\u043a\u0438</h3>` +
+        `<p>${formatted.join(', ')}.</p>` +
+        `</section>`;
+    }
+    if (tablePosRx.test(html)) {
+      html = html.replace(tablePosRx, `${detachedSkillBlock}\n$1`);
+    } else {
+      html = `${html}\n${detachedSkillBlock}`;
+    }
+  }
+
+  const raceHrefMap = new Map<string, string>();
+  if (__fs.existsSync(dbPath)) {
+    const dbRace = new __Database(dbPath, { readonly: true });
+    try {
+      const rRows = dbRace
+        .prepare(
+          `SELECT COALESCE(source, '') AS source, COALESCE(url, '') AS url, COALESCE(name, '') AS name
+           FROM ru_sections
+           WHERE LOWER(TRIM(COALESCE(type, ''))) = 'race'
+             AND COALESCE(TRIM(url), '') <> ''
+             AND COALESCE(TRIM(name), '') <> ''
+           ORDER BY CASE WHEN LOWER(TRIM(COALESCE(source, ''))) = 'advanced_race_guide' THEN 0 ELSE 1 END,
+                    section_id ASC`
+        )
+        .all() as Array<{ source: string; url: string; name: string }>;
+      for (const rr of rRows) {
+        const b = rr.source.trim().toLowerCase() || 'core_rulebook';
+        const u = rr.url.trim().replace(/^\/+|\/+$/g, '');
+        const href = `${basePrefix}/RU/${b}/race/${u}`;
+        const k = norm(rr.name);
+        if (!k) continue;
+        if (!raceHrefMap.has(k)) raceHrefMap.set(k, href);
+        const alt = k.replace(/\u0441\u0443\u043c\u0440\u0430\u0447\u043d/g, '\u0441\u0443\u043c\u0435\u0440\u0435\u0447\u043d');
+        if (!raceHrefMap.has(alt)) raceHrefMap.set(alt, href);
+        const alt2 = k.replace(/\u0441\u0443\u043c\u0435\u0440\u0435\u0447\u043d/g, '\u0441\u0443\u043c\u0440\u0430\u0447\u043d');
+        if (!raceHrefMap.has(alt2)) raceHrefMap.set(alt2, href);
+      }
+    } catch {} finally {
+      dbRace.close();
+    }
+  }
+
+  if (raceHrefMap.size > 0) {
+    html = html.replace(
+      /(<h[2-4]\b[^>]*>[^<]*\u041f\u0440\u0435\u0434\u043f\u043e\u0447\u0438\u0442\u0430\u0435\u043c\u044b\u0435 \u043d\u0430\u0440\u043e\u0434\u044b[^<]*<\/h[2-4]>)([\s\S]*?)(?=<\/section>|<h[2-4]\b|$)/gi,
+      (_m, heading, bodyPart) => {
+        const linkedBody = String(bodyPart).replace(
+          /(<li\b[^>]*>\s*)(<(?:b|strong)>)([^<]+)(<\/(?:b|strong)>)/gi,
+          (lm, liLead, openTag, rawRace, closeTag) => {
+            if (/<a\b/i.test(rawRace)) return lm;
+            const cleanRace = String(rawRace).replace(/:\s*$/, '').trim();
+            const colon = String(rawRace).trim().endsWith(':') ? ':' : '';
+            const k = norm(cleanRace);
+            const href =
+              raceHrefMap.get(k) ||
+              raceHrefMap.get(k.replace(/\u0441\u0443\u043c\u0440\u0430\u0447\u043d/g, '\u0441\u0443\u043c\u0435\u0440\u0435\u0447\u043d')) ||
+              raceHrefMap.get(k.replace(/\u0441\u0443\u043c\u0435\u0440\u0435\u0447\u043d/g, '\u0441\u0443\u043c\u0440\u0430\u0447\u043d'));
+            if (!href) return lm;
+            return `${liLead}${openTag}<a href="${href}">${cleanRace}</a>${colon}${closeTag}`;
+          }
+        );
+        return `${heading}${linkedBody}`;
       }
     );
   }
