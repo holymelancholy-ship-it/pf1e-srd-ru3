@@ -1,3 +1,25 @@
+const __cachedRoDbs = new Map<string, any>();
+function __openCachedRoDb(Ctor: any, dbFile: string, opts?: any) {
+  if (opts && opts.readonly === false) return new Ctor(dbFile, opts);
+  const key = String(dbFile);
+  const hit = __cachedRoDbs.get(key);
+  if (hit && hit.open !== false) return hit;
+  const inst = opts ? new Ctor(dbFile, opts) : new Ctor(dbFile, { readonly: true });
+  try {
+    inst.pragma('mmap_size = 268435456');
+    inst.pragma('cache_size = -64000');
+  } catch {}
+  const origClose = typeof inst.close === 'function' ? inst.close.bind(inst) : null;
+  inst.close = () => {
+    if (process.env.NODE_ENV === 'development' && origClose) {
+      __cachedRoDbs.delete(key);
+      return origClose();
+    }
+  };
+  __cachedRoDbs.set(key, inst);
+  return inst;
+}
+
 import Database from "better-sqlite3";
 import fs from "node:fs";
 import path from "node:path";
@@ -197,7 +219,7 @@ function readEngBookRows(): EngBookRow[] {
 
   for (const file of files) {
     const fallbackBook = normalizeBookSlug(file);
-    const db = new Database(path.join(psrdDir, file), { readonly: true });
+    const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
     try {
       const hasSections = db
         .prepare(
@@ -344,7 +366,7 @@ export function getDbHomeRows(): {
 
   const translationsPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(translationsPath)) {
-    const db = new Database(translationsPath, { readonly: true });
+    const db = __openCachedRoDb(Database, translationsPath, { readonly: true });
     try {
       const hasRuSections = db
         .prepare(
@@ -533,7 +555,7 @@ export function getDbSearchIndex(): SearchIndexDoc[] {
 
   const translationsPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(translationsPath)) {
-    const db = new Database(translationsPath, { readonly: true });
+    const db = __openCachedRoDb(Database, translationsPath, { readonly: true });
     try {
       const hasRuSections = db
         .prepare(
@@ -599,7 +621,7 @@ export function getDbEntriesByCategory(category: string): DbPageEntry[] {
   const result: DbPageEntry[] = [];
   const translationsPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(translationsPath)) {
-    const db = new Database(translationsPath, { readonly: true });
+    const db = __openCachedRoDb(Database, translationsPath, { readonly: true });
     try {
       const hasRuSections = db
         .prepare(
@@ -695,7 +717,7 @@ export function getDbAfflictions(): DbAfflictionEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const hasTables = db
           .prepare(
@@ -756,7 +778,7 @@ export function getDbAfflictions(): DbAfflictionEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = new Database(tPath, { readonly: true });
+    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
     try {
       const hasTables = tdb
         .prepare(
@@ -881,7 +903,7 @@ export function getDbAnimalCompanions(): DbAnimalCompanionEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const hasTables = db
           .prepare(
@@ -943,7 +965,7 @@ export function getDbAnimalCompanions(): DbAnimalCompanionEntry[] {
 
   const translationsPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(translationsPath)) {
-    const db = new Database(translationsPath, { readonly: true });
+    const db = __openCachedRoDb(Database, translationsPath, { readonly: true });
     try {
       const hasRuAc = db
         .prepare(
@@ -1048,7 +1070,7 @@ export function getDbClasses(
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const hasTables = db
           .prepare(
@@ -1180,7 +1202,7 @@ export function getDbNpcs(): DbNpcEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const tableNames = new Set(
           (
@@ -1317,7 +1339,7 @@ export function getDbClassArchetypes(): DbClassArchetypeEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const hasSections = db
           .prepare(
@@ -1396,7 +1418,7 @@ export function getDbClassArchetypes(): DbClassArchetypeEntry[] {
   const ruSubtypeBySlug = new Map<string, string>();
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = new Database(tPath, { readonly: true });
+    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
     try {
       const rows = tdb
         .prepare(
@@ -1464,7 +1486,7 @@ export function getDbCreatures(): DbCreatureEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const tableNames = new Set(
           (
@@ -1573,7 +1595,7 @@ export function getDbCreatures(): DbCreatureEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = new Database(tPath, { readonly: true });
+    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
     try {
       const hasTables = tdb
         .prepare(
@@ -1672,7 +1694,7 @@ export function getDbItems(): DbItemEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const tableNames = new Set(
           (
@@ -1783,7 +1805,7 @@ export function getDbItems(): DbItemEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = new Database(tPath, { readonly: true });
+    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
     try {
       const hasTables = tdb
         .prepare(
@@ -1872,7 +1894,7 @@ export function getDbRaces(): DbRaceEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const hasSections = db
           .prepare(
@@ -1990,7 +2012,7 @@ export function getDbRacialTraits(): DbRacialTraitEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const hasSections = db
           .prepare(
@@ -2127,7 +2149,7 @@ export function getDbSkills(): DbSkillEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const tableNames = new Set(
           (
@@ -2205,7 +2227,7 @@ export function getDbSkills(): DbSkillEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = new Database(tPath, { readonly: true });
+    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
     try {
       const hasTables = tdb
         .prepare(
@@ -2309,7 +2331,7 @@ export function getDbSpells(): DbSpellEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const tableNames = new Set(
           (
@@ -2422,7 +2444,7 @@ export function getDbSpells(): DbSpellEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = new Database(tPath, { readonly: true });
+    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
     try {
       const hasTables = tdb
         .prepare(
@@ -2540,7 +2562,7 @@ export function getDbTraits(): DbTraitEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const hasSections = db
           .prepare(
@@ -2610,7 +2632,7 @@ export function getDbTraits(): DbTraitEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = new Database(tPath, { readonly: true });
+    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
     try {
       const hasRuSec = tdb
         .prepare(
@@ -2694,7 +2716,7 @@ export function getDbTraps(): DbTrapEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const hasTables = db
           .prepare(
@@ -2752,7 +2774,7 @@ export function getDbTraps(): DbTrapEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = new Database(tPath, { readonly: true });
+    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
     try {
       const hasTables = tdb
         .prepare(
@@ -2919,7 +2941,7 @@ export function getDbRules(): DbRuleEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const hasSec = db
           .prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='sections'")
@@ -3095,7 +3117,7 @@ export function getDbAbilities(): DbAbilityEntry[] {
 
     for (const file of files) {
       const fallbackBook = normalizeBookSlug(file);
-      const db = new Database(path.join(psrdDir, file), { readonly: true });
+      const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
       try {
         const hasSec = db
           .prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='sections'")
@@ -3256,7 +3278,7 @@ export function getEngDomainOrOrderPeer(
         .sort();
 
       for (const file of files) {
-        const db = new Database(path.join(psrdDir, file), { readonly: true });
+        const db = __openCachedRoDb(Database, path.join(psrdDir, file), { readonly: true });
         try {
           const hasSec = db
             .prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='sections'")

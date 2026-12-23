@@ -60,9 +60,11 @@ const CHAR_SECTIONS: Array<{ key: string; ru: string; eng: string }> = [
   { key: 'feat', ru: '\u0427\u0435\u0440\u0442\u044b', eng: 'Feats' },
   { key: 'trait', ru: '\u0428\u0442\u0440\u0438\u0445\u0438', eng: 'Traits' },
 ];
-const allRules = getDbRules();
-const homeItems = getDbHomeRows().items;
-const searchItems = getDbSearchIndex();
+const __sbBuildCache = (globalThis as any).__sbBuildCache || ((globalThis as any).__sbBuildCache = {});
+const __useSbCache = process.env.NODE_ENV !== 'development';
+const allRules = (__useSbCache && __sbBuildCache.allRules) || (__sbBuildCache.allRules = getDbRules());
+const homeItems = (__useSbCache && __sbBuildCache.homeItems) || (__sbBuildCache.homeItems = getDbHomeRows().items);
+const searchItems = (__useSbCache && __sbBuildCache.searchItems) || (__sbBuildCache.searchItems = getDbSearchIndex());
 const slugOf = (u: string) => String(u || '').split('/').filter(Boolean).pop() || '';
 const allowedRuClasses = new Set<string>();
 try {
@@ -222,7 +224,7 @@ const buildLangTree = (lang: 'RU' | 'ENG') => {
   return { lang, ruleBooks, charGroups };
 };
 
-const langTrees = [buildLangTree('RU'), buildLangTree('ENG')];
+const langTrees = (__useSbCache && __sbBuildCache.langTrees) || (__sbBuildCache.langTrees = [buildLangTree('RU'), buildLangTree('ENG')]);
 const baseUrlClean = import.meta.env.BASE_URL.replace(/\/+$/, '');
 const rawPathNow = Astro.url.pathname;
 const pathSegs = rawPathNow.replace(/^\/+|\/+$/g, '').split('/').filter(Boolean);
@@ -275,7 +277,7 @@ const LEGACY_LABELS: Record<string, string> = {
   order: '\u041e\u0440\u0434\u0435\u043d\u044b',
   creature: '\u0421\u0443\u0449\u0435\u0441\u0442\u0432\u0430',
 };
-const legacyTrees = (['RU', 'ENG'] as const).map((lang) => {
+const __buildLegacyTrees = () => (['RU', 'ENG'] as const).map((lang) => {
   const secMap = new Map<string, Set<string>>();
   for (const it of homeItems) {
     if (it.lang.toUpperCase() !== lang) continue;
@@ -304,6 +306,7 @@ const legacyTrees = (['RU', 'ENG'] as const).map((lang) => {
     sections,
   };
 });
+const legacyTrees = (__useSbCache && __sbBuildCache.legacyTrees) || (__sbBuildCache.legacyTrees = __buildLegacyTrees());
 ---
 <aside class="site-sidebar" aria-label="Sidebar">
   <div class="sb-scroll">

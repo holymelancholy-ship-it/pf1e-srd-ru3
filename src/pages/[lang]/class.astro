@@ -49,7 +49,7 @@ const slugOf = (u: string) => String(u || '').split('/').filter(Boolean).pop() |
 const excluded = new Set<string>();
 const dbPath = path.join(process.cwd(), 'data', 'translations.db');
 if (fs.existsSync(dbPath)) {
-  const db = new Database(dbPath, { readonly: true });
+  const db = __openPooledRoDb(Database, dbPath, { readonly: true });
   try {
     const bad = db
       .prepare(
@@ -94,7 +94,38 @@ const classes = Array.from(byTitle.values()).sort((a, b) =>
   a.title.localeCompare(b.title, isEng ? 'en' : 'ru')
 );
 
-const TXT_HOME = '\u0413\u043b\u0430\u0432\u043d\u0430\u044f';
+const TXT_HOME = '\u0413\u043b\u0430\u0432\u043d
+const __srdRoPool = new Map<string, any>();
+function __openPooledRoDb(Ctor: any, dbFile: string, opts?: any) {
+  if (opts && opts.readonly === false) return new Ctor(dbFile, opts);
+  const key = String(dbFile);
+  const hit = __srdRoPool.get(key);
+  if (hit && hit.open !== false) return hit;
+  const inst = opts ? new Ctor(dbFile, opts) : new Ctor(dbFile, { readonly: true });
+  try {
+    inst.pragma('mmap_size = 268435456');
+    inst.pragma('cache_size = -64000');
+  } catch {}
+  const origClose = typeof inst.close === 'function' ? inst.close.bind(inst) : null;
+  inst.close = () => {
+    if (process.env.NODE_ENV === 'development' && origClose) {
+      __srdRoPool.delete(key);
+      return origClose();
+    }
+  };
+  __srdRoPool.set(key, inst);
+  return inst;
+}
+let __cachedBooksJson: Record<string, any> | null = null;
+function __readBooksJsonCached(fsMod: any, filePath: string): Record<string, any> {
+  if (__cachedBooksJson && process.env.NODE_ENV !== 'development') return __cachedBooksJson;
+  const parsed = fsMod.existsSync(filePath)
+    ? (JSON.parse(fsMod.readFileSync(filePath, 'utf-8')).books || {})
+    : {};
+  __cachedBooksJson = parsed;
+  return parsed;
+}
+
 ---
 <Layout title={pageTitle}>
   <div class="breadcrumbs" style="margin: 0 0 0.35rem 0; font-size: 0.85rem; color: var(--muted);">

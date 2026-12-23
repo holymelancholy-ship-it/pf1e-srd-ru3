@@ -5,6 +5,10 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
   pages: write
@@ -13,14 +17,19 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      NODE_OPTIONS: --max-old-space-size=6144
+      ASTRO_TELEMETRY_DISABLED: '1'
     steps:
       - name: Checkout your repository using git
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
 
       - name: Install, build, and upload your site
         uses: withastro/action@v3
         with:
-          node-version: 22  # <-- ДОБАВИТЬ ЭТУ СТРОКУ! Astro 7 требует Node 22+
+          node-version: 22
 
   deploy:
     needs: build
