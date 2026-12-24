@@ -6,6 +6,7 @@ interface Props {
   nameEn?: string;
   book?: string;
   typeLabel?: string;
+  level?: string | number;
   tags?: string[];
   bodyHtml?: string;
   lang?: string;
@@ -16,12 +17,14 @@ const {
   nameEn = '',
   book = '',
   typeLabel = '',
+  level = '',
   tags = [],
   bodyHtml = '',
   lang = 'RU',
 } = Astro.props;
 
 const cleanTags = tags.map((t) => String(t || '').trim()).filter(Boolean);
+const levelText = String(level ?? '').trim();
 const safeBody = rewriteLegacyEntityLinks(String(bodyHtml || ''), lang);
 const bookLabel = String(book || '').replace(/_/g, ' ').trim();
 ---
@@ -35,6 +38,7 @@ const bookLabel = String(book || '').replace(/_/g, ' ').trim();
     </h1>
     <div style="display:flex;flex-wrap:wrap;gap:0.4rem;font-size:0.84rem;color:var(--muted);">
       {typeLabel && <span>{typeLabel}</span>}
+      {levelText && <span>&middot; {levelText}</span>}
       {bookLabel && <span>&middot; {bookLabel}</span>}
       {cleanTags.map((tag) => (
         <span style="padding:0.05rem 0.45rem;border:1px solid var(--border,#c9b796);border-radius:999px;">

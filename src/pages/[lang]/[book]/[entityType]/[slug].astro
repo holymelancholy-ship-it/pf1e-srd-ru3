@@ -21,7 +21,13 @@ export function getStaticPaths() {
                 TRIM(url) AS slug,
                 COALESCE(name, '') AS name,
                 COALESCE(description, '') AS description,
-                COALESCE(body, '') AS body
+                COALESCE(body, '') AS body,
+                COALESCE((
+                  SELECT t.name_en
+                  FROM translations t
+                  WHERE t.source_key = ru_sections.source_key
+                  LIMIT 1
+                ), '') AS nameEn
          FROM ru_sections
          WHERE LOWER(TRIM(type)) IN (${placeholders})
            AND TRIM(COALESCE(url, '')) <> ''`
@@ -34,6 +40,7 @@ export function getStaticPaths() {
         name: string;
         description: string;
         body: string;
+        nameEn: string;
       }>;
 
     const paths: any[] = [];
@@ -53,7 +60,7 @@ export function getStaticPaths() {
 
 const { lang = 'RU', book = 'core_rulebook', entityType = '' } = Astro.params;
 const { row } = Astro.props as {
-  row: { subtype: string; name: string; description: string; body: string };
+  row: { subtype: string; name: string; nameEn?: string; description: string; body: string };
 };
 const langKey = lang.toUpperCase() === 'ENG' ? 'ENG' : 'RU';
 const TYPE_LABELS: Record<string, { ru: string; eng: string }> = {
@@ -75,6 +82,7 @@ const sectionLabel =
   </div>
   <EntityCard
     nameRu={row.name}
+    nameEn={row.nameEn || ''}
     book={book}
     typeLabel={sectionLabel}
     tags={row.subtype ? [row.subtype] : []}

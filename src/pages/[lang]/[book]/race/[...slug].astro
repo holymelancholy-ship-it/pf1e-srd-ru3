@@ -1,4 +1,5 @@
 ---
+import { resolveEntityHref as __resolveEntityHref } from '../../../../lib/entityLinks.ts';
 const __srdRoPool = new Map<string, any>();
 function __openPooledRoDb(Ctor: any, dbFile: string, opts?: any) {
   if (opts && opts.readonly === false) return new Ctor(dbFile, opts);
@@ -154,27 +155,6 @@ function __formatRuRaceSections(bookSlug: string, raceSlug: string): string {
       }
     }
 
-    const classHref = new Map<string, string>();
-    const classRows = db
-      .prepare(
-        `SELECT COALESCE(source, '') AS source, COALESCE(url, '') AS url, COALESCE(name, '') AS name
-         FROM ru_sections
-         WHERE LOWER(TRIM(type)) = 'class'
-           AND COALESCE(TRIM(url), '') <> ''
-           AND COALESCE(TRIM(name), '') <> ''
-         ORDER BY CASE WHEN LOWER(TRIM(subtype)) IN ('prestige', 'npc') THEN 1 ELSE 0 END,
-                  section_id ASC`
-      )
-      .all() as Array<{ source: string; url: string; name: string }>;
-    for (const cr of classRows) {
-      const b = cr.source.trim().toLowerCase() || 'core_rulebook';
-      const u = cr.url.trim().replace(/^\/+|\/+$/g, '');
-      const k = norm(cr.name);
-      if (k && !classHref.has(k)) {
-        classHref.set(k, `/RU/${b}/class/${u}`);
-      }
-    }
-
     const children = db
       .prepare(
         `SELECT subtype, COALESCE(name, '') AS name, COALESCE(source, '') AS source, COALESCE(body, '') AS body
@@ -225,7 +205,7 @@ function __formatRuRaceSections(bookSlug: string, raceSlug: string): string {
               const colon = String(rawTitle).trim().endsWith(':') ? ':' : '';
               const isTrait = ch.subtype === 'race_traits' || ch.subtype === 'race_alterTraits';
               const target = isTrait ? traitInfo.get(norm(clean)) : undefined;
-              const favClassUrl = ch.subtype === 'race_favored' ? classHref.get(norm(clean)) : undefined;
+              const favClassUrl = ch.subtype === 'race_favored' ? __resolveEntityHref(langKey, 'class', norm(clean)) : undefined;
               const itemAbbr = target ? abbrBySlug[target.book] || '' : '';
               const sup = itemAbbr
                 ? `<sup>${itemAbbr}</sup>`
