@@ -6,8 +6,42 @@ import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import { rewriteLegacyEntityLinks } from '../../../lib/entityLinks.ts';
 
+interface SharedRow {
+  sectionId: number;
+  entityType: string;
+  subtype: string;
+  book: string;
+  slug: string;
+  name: string;
+  nameEn: string;
+  sourceKey: string;
+  description: string;
+  body: string;
+}
+
+interface CompanionDetailsRow {
+  section_id: number;
+  ac: string;
+  attack: string;
+  cmd: string;
+  ability_scores: string;
+  special_abilities: string;
+  special_qualities: string;
+  special_attacks: string;
+  size: string;
+  speed: string;
+  bonus_feat: string;
+  level: string;
+}
+
+interface IntroRow {
+  entityType: string;
+  subtype: string;
+  body: string;
+}
+
 export function getStaticPaths() {
-  const SHARED_TYPES = ['arcane_school', 'arcane_discovery', 'bardic_masterpiece'] as const;
+  const SHARED_TYPES = ['arcane_school', 'arcane_discovery', 'bardic_masterpiece', 'animal_companion'] as const;
   const dbPath = path.join(process.cwd(), 'data', 'translations.db');
   if (!fs.existsSync(dbPath)) return [];
   const db = new Database(dbPath, { readonly: true, fileMustExist: true });
@@ -15,27 +49,101 @@ export function getStaticPaths() {
     const placeholders = SHARED_TYPES.map(() => '?').join(',');
     const rows = db
       .prepare(
-        `SELECT LOWER(TRIM(type)) AS entityType,
+        `SELECT section_id AS sectionId,
+                LOWER(TRIM(type)) AS entityType,
                 COALESCE(NULLIF(TRIM(subtype), ''), 'general') AS subtype,
                 LOWER(TRIM(COALESCE(NULLIF(source, ''), 'core_rulebook'))) AS book,
                 TRIM(url) AS slug,
                 COALESCE(name, '') AS name,
+                COALESCE(source_key, '') AS sourceKey,
+                COALESCE((
+                  SELECT t.name_en
+                  FROM translations t
+                  WHERE t.source_key = ru_sections.source_key
+                  LIMIT 1
+                ), '') AS nameEn,
                 COALESCE(description, '') AS description,
                 COALESCE(body, '') AS body
          FROM ru_sections
          WHERE LOWER(TRIM(type)) IN (${placeholders})
+           AND LOWER(TRIM(COALESCE(subtype, ''))) <> 'advancement'
            AND TRIM(COALESCE(url, '')) <> ''
          ORDER BY subtype ASC, name ASC`
       )
-      .all(...SHARED_TYPES) as Array<{
-        entityType: string;
-        subtype: string;
-        book: string;
-        slug: string;
-        name: string;
-        description: string;
-        body: string;
-      }>;
+      .all(...SHARED_TYPES) as SharedRow[];
+
+    const stripTags = (s: string) =>
+      String(s || '')
+        .replace(/<a\b[^>]*>([\s\S]*?)<\/a>/gi, '$1')
+        .replace(/<[^>]+>/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+
+    const formatStatsLine = (d: CompanionDetailsRow | undefined, isEng: boolean): string => {
+      if (!d) return '';
+      const pairs: Array<[string, string]> = isEng
+        ? [
+            ['Size', d.size],
+            ['Speed', d.speed],
+            ['AC', d.ac],
+            ['Attack', d.attack],
+            ['CMD', d.cmd],
+            ['Ability Scores', d.ability_scores],
+            ['Special Qualities', d.special_qualities],
+            ['Special Attacks', d.special_attacks],
+            ['Special Abilities', d.special_abilities],
+            ['Bonus Feat', d.bonus_feat],
+          ]
+        : [
+            ['\u0420\u0430\u0437\u043c\u0435\u0440', d.size],
+            ['\u0421\u043a\u043e\u0440\u043e\u0441\u0442\u044c', d.speed],
+            ['\u041a\u0417', d.ac],
+            ['\u0410\u0442\u0430\u043a\u0430', d.attack],
+            ['\u0417\u0411\u041c', d.cmd],
+            ['\u0425\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0441\u0442\u0438\u043a\u0438', d.ability_scores],
+            ['\u041e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u0438', d.special_qualities],
+            ['\u041e\u0441\u043e\u0431\u044b\u0435 \u0430\u0442\u0430\u043a\u0438', d.special_attacks],
+            ['\u041e\u0441\u043e\u0431\u044b\u0435 \u0441\u043f\u043e\u0441\u043e\u0431\u043d\u043e\u0441\u0442\u0438', d.special_abilities],
+            ['\u0414\u043e\u043f. \u0447\u0435\u0440\u0442\u0430', d.bonus_feat],
+          ];
+      return pairs
+        .map(([lbl, val]) => [lbl, stripTags(val)] as const)
+        .filter(([, v]) => Boolean(v))
+        .map(([lbl, v]) => `<b>${lbl}:</b> ${v}`)
+        .join('; ');
+    };
+
+    const detailsBySection = new Map<number, CompanionDetailsRow>();
+    for (const d of db
+      .prepare(
+        `SELECT section_id, COALESCE(ac,'') AS ac, COALESCE(attack,'') AS attack,
+                COALESCE(cmd,'') AS cmd, COALESCE(ability_scores,'') AS ability_scores,
+                COALESCE(special_abilities,'') AS special_abilities,
+                COALESCE(special_qualities,'') AS special_qualities,
+                COALESCE(special_attacks,'') AS special_attacks,
+                COALESCE(size,'') AS size, COALESCE(speed,'') AS speed,
+                COALESCE(bonus_feat,'') AS bonus_feat, COALESCE(level,'') AS level
+         FROM ru_animal_companion_details`
+      )
+      .all() as CompanionDetailsRow[]) {
+      detailsBySection.set(d.section_id, d);
+    }
+
+    const advIdsByParent = new Map<number, number[]>();
+    for (const a of db
+      .prepare(
+        `SELECT parent_id, section_id
+         FROM ru_sections
+         WHERE LOWER(TRIM(type)) = 'animal_companion'
+           AND LOWER(TRIM(COALESCE(subtype, ''))) = 'advancement'
+           AND parent_id IS NOT NULL
+         ORDER BY section_id ASC`
+      )
+      .all() as Array<{ parent_id: number; section_id: number }>) {
+      const list = advIdsByParent.get(a.parent_id) || [];
+      list.push(a.section_id);
+      advIdsByParent.set(a.parent_id, list);
+    }
 
     const introRows = db
       .prepare(
@@ -46,11 +154,7 @@ export function getStaticPaths() {
          WHERE LOWER(TRIM(type)) = 'section_intro'
            AND LOWER(TRIM(COALESCE(url, ''))) IN (${placeholders})`
       )
-      .all(...SHARED_TYPES) as Array<{
-        entityType: string;
-        subtype: string;
-        body: string;
-      }>;
+      .all(...SHARED_TYPES) as IntroRow[];
 
     const introsByType = new Map<string, Record<string, string>>();
     for (const ir of introRows) {
@@ -59,7 +163,7 @@ export function getStaticPaths() {
       introsByType.set(ir.entityType, bucket);
     }
 
-    const byType = new Map<string, typeof rows>();
+    const byType = new Map<string, SharedRow[]>();
     for (const r of rows) {
       const list = byType.get(r.entityType) || [];
       list.push(r);
@@ -68,9 +172,52 @@ export function getStaticPaths() {
 
     const paths: any[] = [];
     for (const entityType of SHARED_TYPES) {
-      const items = byType.get(entityType) || [];
+      const rawItems = byType.get(entityType) || [];
       const intros = introsByType.get(entityType) || {};
       for (const lang of ['RU', 'ENG']) {
+        const isEngLang = lang === 'ENG';
+        const items =
+          entityType === 'animal_companion'
+            ? rawItems.map((r) => {
+                const blocks: string[] = [];
+                const baseLine = formatStatsLine(detailsBySection.get(r.sectionId), isEngLang);
+                if (baseLine) {
+                  blocks.push(
+                    `<p><b>${isEngLang ? 'Starting Statistics:' : '\u041d\u0430\u0447\u0430\u043b\u044c\u043d\u044b\u0435 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u044b:'}</b></p>` +
+                      `<p class="indent">${baseLine}</p>`
+                  );
+                }
+                for (const advId of advIdsByParent.get(r.sectionId) || []) {
+                  const ad = detailsBySection.get(advId);
+                  const advLine = formatStatsLine(ad, isEngLang);
+                  if (advLine) {
+                    const lvl = String(ad?.level || '').replace(/[^\d]/g, '').trim();
+                    const hdr = isEngLang
+                      ? `${lvl || '?'}th-Level Advancement:`
+                      : `\u0418\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f \u043d\u0430 ${lvl || '?'} \u0443\u0440\u043e\u0432\u043d\u0435:`;
+                    blocks.push(`<p><b>${hdr}</b></p><p class="indent">${advLine}</p>`);
+                  }
+                }
+                let en = String(r.nameEn || '').trim();
+                if (!en && r.sourceKey && !r.sourceKey.includes('#')) {
+                  const tail = r.sourceKey.split('/').pop() || '';
+                  if (tail && /^[A-Za-z0-9 _'-]+$/.test(tail)) {
+                    en = tail.replace(/_/g, ' ').trim();
+                  }
+                }
+                if (!en && r.slug) {
+                  en = r.slug
+                    .replace(/[_-]+/g, ' ')
+                    .replace(/\b\w/g, (ch) => ch.toUpperCase())
+                    .trim();
+                }
+                return {
+                  ...r,
+                  nameEn: en,
+                  body: blocks.join('\n') || r.body,
+                };
+              })
+            : rawItems;
         paths.push({
           params: { lang, entityType },
           props: { items, intros },
@@ -85,14 +232,7 @@ export function getStaticPaths() {
 
 const { lang = 'RU', entityType = '' } = Astro.params;
 const { items = [], intros = {} } = Astro.props as {
-  items: Array<{
-    subtype: string;
-    book: string;
-    slug: string;
-    name: string;
-    description: string;
-    body: string;
-  }>;
+  items: SharedRow[];
   intros: Record<string, string>;
 };
 const langKey = lang.toUpperCase() === 'ENG' ? 'ENG' : 'RU';
@@ -102,6 +242,7 @@ const TYPE_LABELS: Record<string, { ru: string; eng: string }> = {
   arcane_school: { ru: '\u0428\u043a\u043e\u043b\u044b \u043c\u0430\u0433\u0438\u0438', eng: 'Arcane Schools' },
   arcane_discovery: { ru: '\u041c\u0430\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043e\u0442\u043a\u0440\u044b\u0442\u0438\u044f', eng: 'Arcane Discoveries' },
   bardic_masterpiece: { ru: '\u0428\u0435\u0434\u0435\u0432\u0440\u044b \u0431\u0430\u0440\u0434\u0430', eng: 'Bardic Masterpieces' },
+  animal_companion: { ru: '\u0412\u0435\u0440\u043d\u044b\u0435 \u0437\u0432\u0435\u0440\u0438', eng: 'Animal Companions' },
 };
 const SUBTYPE_LABELS: Record<string, { ru: string; eng: string }> = {
   standard: { ru: '\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0435', eng: 'Standard' },
@@ -116,7 +257,64 @@ const pageTitle = isEng
   ? TYPE_LABELS[entityType]?.eng || entityType
   : TYPE_LABELS[entityType]?.ru || entityType;
 
-const groups = new Map<string, typeof items>();
+const isCompanionCatalog = entityType === 'animal_companion';
+
+function formatBookName(slug: string): string {
+  const s = String(slug || 'core_rulebook').trim();
+  const bm = s.match(/^bestiary_?(\d+)$/i);
+  if (bm) return `Bestiary ${bm[1]}`;
+  if (s.toLowerCase() === 'bestiary') return 'Bestiary 1';
+  return s
+    .split('_')
+    .filter(Boolean)
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(' ');
+}
+
+function classifyCompanionTab(it: { subtype: string; slug: string; name: string }): string {
+  const key = `${it.subtype} ${it.slug} ${it.name}`.toLowerCase();
+  if (it.subtype === 'base:verminCompanion') return 'vermin';
+  if (it.subtype === 'base:plantCompanion') return 'plant';
+  if (it.subtype === 'base:monstrousMount') return 'mount';
+  return 'animal';
+}
+
+const COMPANION_TABS = [
+  { id: 'animal', label: isEng ? 'Animal Companions' : '\u0412\u0435\u0440\u043d\u044b\u0435 \u0437\u0432\u0435\u0440\u0438' },
+  { id: 'vermin', label: isEng ? 'Vermin Companions' : '\u0412\u0435\u0440\u043d\u044b\u0435 \u0432\u0440\u0435\u0434\u0438\u0442\u0435\u043b\u0438' },
+  { id: 'plant', label: isEng ? 'Plant Companions' : '\u0412\u0435\u0440\u043d\u044b\u0435 \u0440\u0430\u0441\u0442\u0435\u043d\u0438\u044f' },
+  { id: 'mount', label: isEng ? 'Monstrous Mounts' : '\u0427\u0443\u0434\u043e\u0432\u0438\u0449\u043d\u044b\u0435 \u0441\u043a\u0430\u043a\u0443\u043d\u044b' },
+];
+
+const companionEntries = isCompanionCatalog
+  ? items
+      .map((it) => {
+        const displayName = (isEng && it.nameEn ? it.nameEn : it.name).trim();
+        const firstChar = (displayName.charAt(0) || '#').toUpperCase().replace('\u0401', '\u0415');
+        return {
+          ...it,
+          displayName,
+          tab: classifyCompanionTab(it),
+          letter: firstChar,
+          bookTitle: formatBookName(it.book),
+          bodyHtml: rewriteLegacyEntityLinks(it.body || '', langKey),
+        };
+      })
+      .sort((a, b) => a.displayName.localeCompare(b.displayName, isEng ? 'en' : 'ru'))
+  : [];
+
+const companionLetters = Array.from(new Set(companionEntries.map((e) => e.letter))).sort((a, b) =>
+  a.localeCompare(b, isEng ? 'en' : 'ru')
+);
+
+const DEFAULT_CLASS_BY_TYPE: Record<string, string> = {
+  arcane_school: 'wizard',
+  arcane_discovery: 'wizard',
+  bardic_masterpiece: 'bard',
+};
+const entityClassTag = DEFAULT_CLASS_BY_TYPE[entityType] || '';
+
+const groups = new Map<string, SharedRow[]>();
 for (const it of items) {
   const g = groups.get(it.subtype) || [];
   g.push(it);
@@ -131,12 +329,6 @@ const orderedGroups = Array.from(groups.entries()).sort(([a], [b]) => {
   return ia - ib;
 });
 const showGroupHeadings = orderedGroups.length > 1;
-const DEFAULT_CLASS_BY_TYPE: Record<string, string> = {
-  arcane_school: 'wizard',
-  arcane_discovery: 'wizard',
-  bardic_masterpiece: 'bard',
-};
-const entityClassTag = DEFAULT_CLASS_BY_TYPE[entityType] || '';
 const showInlineBodies = entityType === 'bardic_masterpiece' || entityType === 'arcane_discovery';
 const rootIntroHtml = rewriteLegacyEntityLinks(intros._root || '', langKey);
 ---
@@ -146,78 +338,275 @@ const rootIntroHtml = rewriteLegacyEntityLinks(intros._root || '', langKey);
     <AppLink href={`/${langKey}`}>{langKey}</AppLink> /
     <span>{pageTitle}</span>
   </div>
-  <article class="card">
-    <h1>{pageTitle}</h1>
-    <div data-entity-filter="1" style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;margin:0.65rem 0 0.9rem 0;">
-      <input
-        type="search"
-        data-filter-query
-        placeholder={isEng ? "Filter by name or text..." : "\u041f\u043e\u0438\u0441\u043a \u043f\u043e \u043d\u0430\u0437\u0432\u0430\u043d\u0438\u044e \u0438\u043b\u0438 \u0442\u0435\u043a\u0441\u0442\u0443..."}
-        style="flex:1 1 220px;min-width:180px;padding:0.4rem 0.65rem;border:1px solid var(--border,#c9b796);border-radius:4px;font:inherit;"
-      />
-      {showGroupHeadings && (
-        <select
-          data-filter-subtype
-          style="padding:0.4rem 0.65rem;border:1px solid var(--border,#c9b796);border-radius:4px;font:inherit;background:var(--surface,#fff);"
-        >
-          <option value="">{isEng ? "All groups" : "\u0412\u0441\u0435 \u0433\u0440\u0443\u043f\u043f\u044b"}</option>
-          {orderedGroups.map(([sub]) => (
-            <option value={sub}>
-              {isEng ? SUBTYPE_LABELS[sub]?.eng || sub : SUBTYPE_LABELS[sub]?.ru || sub}
-            </option>
-          ))}
-        </select>
-      )}
-      <span data-filter-count style="font-size:0.85rem;color:var(--muted);"></span>
-    </div>
-    {rootIntroHtml && <div class="entity-intro" set:html={rootIntroHtml} />}
-    {orderedGroups.map(([sub, list]) => {
-      const subIntro = rewriteLegacyEntityLinks(intros[sub] || '', langKey);
-      return (
-        <section data-group-section={sub} style="margin: 0.9rem 0 1.1rem 0;">
-          {showGroupHeadings && (
-            <h2>
-              {isEng
-                ? SUBTYPE_LABELS[sub]?.eng || sub
-                : SUBTYPE_LABELS[sub]?.ru || sub}
+
+  {isCompanionCatalog ? (
+    <article class="card ac-catalog" data-ac-catalog="1">
+      <h1 class="ac-catalog-title">{pageTitle.toUpperCase()}</h1>
+      <div class="ac-tabs" role="tablist">
+        {COMPANION_TABS.map((t, idx) => (
+          <button
+            type="button"
+            class={`ac-tab${idx === 0 ? ' is-active' : ''}`}
+            data-ac-tab={t.id}
+            role="tab"
+          >
+            {t.label}
+          </button>
+        ))}
+      </div>
+      <div class="ac-letters" data-ac-letters>
+        {companionLetters.map((ltr) => (
+          <button type="button" class="ac-letter" data-ac-letter={ltr}>
+            {ltr}
+          </button>
+        ))}
+      </div>
+      <div class="ac-list">
+        {companionEntries.map((en) => (
+          <section class="ac-entry" data-ac-item-tab={en.tab} data-ac-item-letter={en.letter}>
+            <h2 class="ac-entry-bar">
+              <AppLink href={`/${langKey}/${en.book}/animal_companion/${en.slug}`} class="ac-entry-link">
+                {en.displayName.toUpperCase()}
+                {en.nameEn && en.nameEn.toLowerCase() !== en.displayName.toLowerCase()
+                  ? ` (${en.nameEn.toUpperCase()})`
+                  : ''}
+              </AppLink>
             </h2>
-          )}
-          {subIntro && <div class="entity-group-intro" set:html={subIntro} />}
-          {showInlineBodies ? (
-            <>
+            <p class="ac-entry-source">
+              <b>{isEng ? 'Source:' : '\u0418\u0441\u0442\u043e\u0447\u043d\u0438\u043a:'}</b>{' '}
+              <span>{en.bookTitle}</span>
+            </p>
+            <div class="ac-entry-body" set:html={en.bodyHtml} />
+          </section>
+        ))}
+      </div>
+    </article>
+  ) : (
+    <article class="card">
+      <h1>{pageTitle}</h1>
+      <div data-entity-filter="1" style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;margin:0.65rem 0 0.9rem 0;">
+        <input
+          type="search"
+          data-filter-query
+          placeholder={isEng ? 'Filter by name or text...' : '\u041f\u043e\u0438\u0441\u043a \u043f\u043e \u043d\u0430\u0437\u0432\u0430\u043d\u0438\u044e \u0438\u043b\u0438 \u0442\u0435\u043a\u0441\u0442\u0443...'}
+          style="flex:1 1 220px;min-width:180px;padding:0.4rem 0.65rem;border:1px solid var(--border,#c9b796);border-radius:4px;font:inherit;"
+        />
+        {showGroupHeadings && (
+          <select
+            data-filter-subtype
+            style="padding:0.4rem 0.65rem;border:1px solid var(--border,#c9b796);border-radius:4px;font:inherit;background:var(--surface,#fff);"
+          >
+            <option value="">{isEng ? 'All groups' : '\u0412\u0441\u0435 \u0433\u0440\u0443\u043f\u043f\u044b'}</option>
+            {orderedGroups.map(([sub]) => (
+              <option value={sub}>
+                {isEng ? SUBTYPE_LABELS[sub]?.eng || sub : SUBTYPE_LABELS[sub]?.ru || sub}
+              </option>
+            ))}
+          </select>
+        )}
+        <span data-filter-count style="font-size:0.85rem;color:var(--muted);"></span>
+      </div>
+      {rootIntroHtml && <div class="entity-intro" set:html={rootIntroHtml} />}
+      {orderedGroups.map(([sub, list]) => {
+        const subIntro = rewriteLegacyEntityLinks(intros[sub] || '', langKey);
+        return (
+          <section data-group-section={sub} style="margin: 0.9rem 0 1.1rem 0;">
+            {showGroupHeadings && (
+              <h2>
+                {isEng ? SUBTYPE_LABELS[sub]?.eng || sub : SUBTYPE_LABELS[sub]?.ru || sub}
+              </h2>
+            )}
+            {subIntro && <div class="entity-group-intro" set:html={subIntro} />}
+            {showInlineBodies ? (
+              <>
+                <ul>
+                  {list.map((it) => (
+                    <li data-entry-slug={it.slug} data-entry-class={entityClassTag} data-entry-text={`${it.name} ${it.description}`.toLowerCase()}>
+                      <a href={`#${it.slug}`}>{it.name}</a>
+                    </li>
+                  ))}
+                </ul>
+                {list.map((it) => (
+                  <section id={it.slug} data-entry-card={it.slug} data-entry-text={`${it.name} ${it.description} ${(it.body || '').replace(/<[^>]+>/g, ' ')}`.toLowerCase()} style="margin: 1.1rem 0;">
+                    <h3>
+                      <AppLink href={`/${langKey}/${it.book}/${entityType}/${it.slug}`}>{it.name}</AppLink>
+                    </h3>
+                    <div set:html={rewriteLegacyEntityLinks(it.body || '', langKey)} />
+                  </section>
+                ))}
+              </>
+            ) : (
               <ul>
                 {list.map((it) => (
                   <li data-entry-slug={it.slug} data-entry-class={entityClassTag} data-entry-text={`${it.name} ${it.description}`.toLowerCase()}>
-                    <a href={`#${it.slug}`}>{it.name}</a>
+                    <AppLink href={`/${langKey}/${it.book}/${entityType}/${it.slug}`}>{it.name}</AppLink>
+                    {it.description ? ` \u2014 ${it.description}` : ''}
                   </li>
                 ))}
               </ul>
-              {list.map((it) => (
-                <section id={it.slug} data-entry-card={it.slug} data-entry-text={`${it.name} ${it.description} ${(it.body || "").replace(/<[^>]+>/g, " ")}`.toLowerCase()} style="margin: 1.1rem 0;">
-                  <h3>
-                    <AppLink href={`/${langKey}/${it.book}/${entityType}/${it.slug}`}>{it.name}</AppLink>
-                  </h3>
-                  <div set:html={rewriteLegacyEntityLinks(it.body || '', langKey)} />
-                </section>
-              ))}
-            </>
-          ) : (
-            <ul>
-              {list.map((it) => (
-                <li>
-                  <AppLink href={`/${langKey}/${it.book}/${entityType}/${it.slug}`}>{it.name}</AppLink>
-                  {it.description ? ` \u2014 ${it.description}` : ''}
-                </li>
-              ))}
-            </ul>
-          )}
-        </section>
-      );
-    })}
-  </article>
+            )}
+          </section>
+        );
+      })}
+    </article>
+  )}
+
+  <style>
+    .ac-catalog-title {
+      font-size: 1.25rem;
+      letter-spacing: 0.03em;
+      text-decoration: underline;
+      margin: 0 0 0.7rem 0;
+      border: none;
+    }
+    .ac-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+      border-bottom: 1px solid #d4d4d4;
+      margin-bottom: 0.85rem;
+    }
+    .ac-tab {
+      background: transparent;
+      border: 1px solid transparent;
+      border-bottom: none;
+      padding: 0.45rem 0.9rem;
+      font: inherit;
+      font-size: 0.92rem;
+      color: #2b547e;
+      cursor: pointer;
+      border-radius: 3px 3px 0 0;
+      margin-bottom: -1px;
+    }
+    .ac-tab.is-active {
+      background: #fff;
+      color: #111;
+      border-color: #222;
+      border-bottom: 1px solid #fff;
+    }
+    .ac-letters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.2rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #e2e2e2;
+      padding-bottom: 0.35rem;
+    }
+    .ac-letter {
+      background: transparent;
+      border: 1px solid transparent;
+      padding: 0.28rem 0.58rem;
+      font: inherit;
+      font-size: 0.88rem;
+      color: #2b547e;
+      cursor: pointer;
+      border-radius: 3px;
+    }
+    .ac-letter.is-active {
+      border-color: #d4d4d4;
+      background: #fff;
+      color: #333;
+      font-weight: 600;
+    }
+    .ac-entry {
+      margin: 0 0 1.35rem 0;
+    }
+    .ac-entry-bar {
+      background: #146c3a;
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 0.2rem 0.5rem;
+      margin: 0 0 0.35rem 0;
+      border: none;
+    }
+    .ac-entry-bar :global(a) {
+      color: #fff;
+      text-decoration: none;
+    }
+    .ac-entry-bar :global(a:hover) {
+      text-decoration: underline;
+    }
+    .ac-entry-source {
+      margin: 0 0 0.2rem 1.25rem;
+      font-size: 0.92rem;
+    }
+    .ac-entry-source span {
+      color: #b8860b;
+    }
+    .ac-entry-body {
+      margin-left: 1.25rem;
+      font-size: 0.93rem;
+      line-height: 1.45;
+    }
+    .ac-entry-body :global(p) {
+      margin: 0.12rem 0;
+    }
+    .ac-entry-body :global(p.indent) {
+      padding-left: 1.35rem;
+    }
+  </style>
 
   <script is:inline>
     (() => {
+      const cat = document.querySelector('[data-ac-catalog="1"]');
+      if (cat) {
+        const tabs = Array.from(cat.querySelectorAll('[data-ac-tab]'));
+        const letters = Array.from(cat.querySelectorAll('[data-ac-letter]'));
+        const entries = Array.from(cat.querySelectorAll('[data-ac-item-tab]'));
+        let activeTab = (tabs[0] && tabs[0].getAttribute('data-ac-tab')) || 'animal';
+        let activeLetter = '';
+
+        const availByTab = new Map();
+        for (const el of entries) {
+          const t = el.getAttribute('data-ac-item-tab') || 'animal';
+          const l = el.getAttribute('data-ac-item-letter') || '';
+          if (!availByTab.has(t)) availByTab.set(t, new Set());
+          if (l) availByTab.get(t).add(l);
+        }
+
+        const nonEmptyTab = tabs.find((b) => availByTab.has(b.getAttribute('data-ac-tab')));
+        if (nonEmptyTab) activeTab = nonEmptyTab.getAttribute('data-ac-tab');
+
+        const renderCatalog = () => {
+          const validLetters = availByTab.get(activeTab) || new Set();
+          if (activeLetter && !validLetters.has(activeLetter)) activeLetter = '';
+          for (const b of tabs) {
+            const id = b.getAttribute('data-ac-tab');
+            b.style.display = availByTab.has(id) ? '' : 'none';
+            b.classList.toggle('is-active', id === activeTab);
+          }
+          for (const lb of letters) {
+            const ltr = lb.getAttribute('data-ac-letter');
+            lb.style.display = validLetters.has(ltr) ? '' : 'none';
+            lb.classList.toggle('is-active', ltr === activeLetter);
+          }
+          for (const el of entries) {
+            const t = el.getAttribute('data-ac-item-tab');
+            const l = el.getAttribute('data-ac-item-letter');
+            el.style.display = t === activeTab && (!activeLetter || l === activeLetter) ? '' : 'none';
+          }
+        };
+
+        for (const b of tabs) {
+          b.addEventListener('click', () => {
+            activeTab = b.getAttribute('data-ac-tab') || 'animal';
+            activeLetter = '';
+            renderCatalog();
+          });
+        }
+        for (const lb of letters) {
+          lb.addEventListener('click', () => {
+            const clicked = lb.getAttribute('data-ac-letter') || '';
+            activeLetter = activeLetter === clicked ? '' : clicked;
+            renderCatalog();
+          });
+        }
+        renderCatalog();
+        return;
+      }
+
       const root = document.querySelector('[data-entity-filter="1"]');
       if (!root) return;
       const qInput = root.querySelector('[data-filter-query]');
@@ -226,16 +615,12 @@ const rootIntroHtml = rewriteLegacyEntityLinks(intros._root || '', langKey);
       const groups = Array.from(document.querySelectorAll('[data-group-section]'));
 
       const params = new URLSearchParams(location.search);
-      if (subSel && params.get('subtype')) {
-        subSel.value = params.get('subtype');
-      }
-      if (qInput && params.get('q')) {
-        qInput.value = params.get('q');
-      }
+      if (subSel && params.get('subtype')) subSel.value = params.get('subtype');
+      if (qInput && params.get('q')) qInput.value = params.get('q');
 
       const apply = () => {
-        const q = String(qInput?.value || '').trim().toLowerCase();
-        const sub = String(subSel?.value || '').trim().toLowerCase();
+        const q = String((qInput && qInput.value) || '').trim().toLowerCase();
+        const sub = String((subSel && subSel.value) || '').trim().toLowerCase();
         const clsFilter = String(params.get('class') || '').trim().toLowerCase();
         let visible = 0;
         let total = 0;
@@ -279,8 +664,8 @@ const rootIntroHtml = rewriteLegacyEntityLinks(intros._root || '', langKey);
         }
       };
 
-      qInput?.addEventListener('input', apply);
-      subSel?.addEventListener('change', apply);
+      if (qInput) qInput.addEventListener('input', apply);
+      if (subSel) subSel.addEventListener('change', apply);
       apply();
     })();
   </script>

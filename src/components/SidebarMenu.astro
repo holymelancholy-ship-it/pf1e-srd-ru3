@@ -424,7 +424,7 @@ function getClassSubItems(rawHref: string, activePath: string) {
                                   const isEngItem = /\/ENG(?:\/|$)/i.test(String(rawHref || activePath || ''));
                                   const itemLang = isEngItem ? 'ENG' : 'RU';
                                   const acHref = `/${itemLang}/core_rulebook/rules/bestiary_animal_companion_description`;
-                                  const allAcHref = `/${itemLang}/bestiary?type=animal_companion`;
+                                  const allAcHref = `/${itemLang}/animal_companion`;
                                   return [
                                     {
                                       slug: acHref,
