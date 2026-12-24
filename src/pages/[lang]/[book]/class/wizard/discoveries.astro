@@ -1,0 +1,121 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+import { getBookMeta } from '../../../../../lib/booksCatalog.ts';
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'RU', book: 'core_rulebook' } },
+    { params: { lang: 'ENG', book: 'core_rulebook' } },
+  ];
+}
+
+const { lang = 'RU', book = 'core_rulebook' } = Astro.params;
+const langKey = lang.toUpperCase() === 'ENG' ? 'ENG' : 'RU';
+const isEng = langKey === 'ENG';
+
+interface DiscoveryItem {
+  id: string;
+  title: string;
+  book: string;
+  abbr?: string;
+  body: string;
+}
+
+const dataPath = path.join(process.cwd(), 'data', 'section_intros', 'wizard_discoveries.json');
+const stored = fs.existsSync(dataPath)
+  ? (JSON.parse(fs.readFileSync(dataPath, 'utf-8')) as {
+      title?: string;
+      introHtml?: string;
+      items?: DiscoveryItem[];
+    })
+  : { items: [] };
+
+const pageTitle = isEng
+  ? 'Arcane Discoveries'
+  : String(stored.title || '\u041c\u0430\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043e\u0442\u043a\u0440\u044b\u0442\u0438\u044f');
+const items = Array.isArray(stored.items) ? stored.items : [];
+
+const groupsMap = new Map<
+  string,
+  { bookSlug: string; bookTitle: string; abbr: string; entries: DiscoveryItem[] }
+>();
+
+for (const it of items) {
+  const bSlug = String(it.book || 'ultimate_magic').trim().toLowerCase();
+  const meta = getBookMeta(bSlug) as Record<string, any>;
+  const abbr = String(
+    it.abbr || meta?.abbr || meta?.abbreviation || meta?.shortTitle || meta?.short || bSlug.toUpperCase()
+  ).trim();
+  const bookTitle = String(
+    (isEng ? meta?.engTitle : meta?.ruTitle || meta?.title) || meta?.engTitle || bSlug
+  ).trim();
+  if (!groupsMap.has(bSlug)) {
+    groupsMap.set(bSlug, { bookSlug: bSlug, bookTitle, abbr, entries: [] });
+  }
+  groupsMap.get(bSlug)!.entries.push(it);
+}
+const bookGroups = Array.from(groupsMap.values());
+const umMeta = getBookMeta('ultimate_magic') as Record<string, any>;
+const umTitle = String((isEng ? umMeta?.engTitle : umMeta?.ruTitle || umMeta?.title) || 'Ultimate Magic').trim();
+---
+<Layout title={pageTitle}>
+  <div class="breadcrumbs" style="margin: 0 0 0.5rem 0; font-size: 0.88rem; color: var(--muted);">
+    <AppLink href="/">{'\u0413\u043b\u0430\u0432\u043d\u0430\u044f'}</AppLink> /
+    <AppLink href={`/${langKey}`}>{langKey}</AppLink> /
+    <AppLink href={`/${langKey}/class`}>{'\u041a\u043b\u0430\u0441\u0441\u044b'}</AppLink> /
+    <AppLink href={`/${langKey}/${book}/class/wizard`}>{isEng ? 'Wizard' : '\u0412\u043e\u043b\u0448\u0435\u0431\u043d\u0438\u043a'}</AppLink> /
+    <span>{pageTitle}</span>
+  </div>
+
+  <article class="card">
+    <h1>{pageTitle} <sup>UM</sup></h1>
+    <p style="margin: 0 0 0.85rem 0; font-size: 0.92rem; color: var(--muted);">
+      {isEng ? 'Source book:' : '\u041a\u043d\u0438\u0433\u0430 \u043f\u0440\u0430\u0432\u0438\u043b:'}{' '}
+      <b>{umTitle}</b> <sup>UM</sup>
+    </p>
+    {stored.introHtml && <div class="wd-intro" set:html={stored.introHtml} />}
+
+    {bookGroups.map((grp) => (
+      <section class="wd-book-group" data-book={grp.bookSlug}>
+        <h2>
+          {grp.bookTitle} <sup>{grp.abbr}</sup>
+        </h2>
+        {grp.entries.map((entry) => (
+          <div class="wd-entry" id={entry.id}>
+            <h3>
+              {entry.title} <sup>{grp.abbr}</sup>
+            </h3>
+            <div class="wd-entry-body" set:html={entry.body} />
+          </div>
+        ))}
+      </section>
+    ))}
+  </article>
+
+  <style>
+    .wd-book-group { margin-top: 1.4rem; }
+    .wd-book-group > h2 {
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.25rem;
+    }
+    .wd-entry {
+      margin: 0.9rem 0 1.1rem 0;
+      padding-left: 0.85rem;
+      border-left: 2px solid var(--gold-soft, #d5bc82);
+    }
+    .wd-entry > h3 { margin: 0 0 0.3rem 0; font-size: 1.02rem; }
+    .wd-entry sup,
+    .wd-book-group h2 sup,
+    h1 sup {
+      font-family: var(--font-ui);
+      font-size: 0.65rem;
+      font-weight: 700;
+      margin-left: 0.2rem;
+      color: var(--accent);
+    }
+  </style>
+</Layout>

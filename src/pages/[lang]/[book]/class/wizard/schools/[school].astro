@@ -1,0 +1,44 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+
+export function getStaticPaths() {
+  const fp = path.join(process.cwd(), 'data', 'section_intros', 'wizard_schools.json');
+  const stored = fs.existsSync(fp) ? JSON.parse(fs.readFileSync(fp, 'utf-8')) : { tabs: [] };
+  const paths: any[] = [];
+  for (const tab of stored.tabs || []) {
+    for (const en of tab.entries || []) {
+      const slug = String(en.slug || '').trim();
+      const bk = String(en.book || 'core_rulebook').trim();
+      if (!slug) continue;
+      for (const lang of ['RU', 'ENG']) {
+        paths.push({
+          params: { lang, book: bk, school: slug },
+          props: { entry: en, tabTitle: tab.title },
+        });
+      }
+    }
+  }
+  return paths;
+}
+
+const { lang = 'RU', book = 'core_rulebook' } = Astro.params;
+const { entry, tabTitle } = Astro.props as { entry: any; tabTitle: string };
+const langKey = lang.toUpperCase() === 'ENG' ? 'ENG' : 'RU';
+---
+<Layout title={entry.name}>
+  <div class="breadcrumbs" style="margin: 0 0 0.5rem 0; font-size: 0.88rem; color: var(--muted);">
+    <AppLink href="/">{'\u0413\u043b\u0430\u0432\u043d\u0430\u044f'}</AppLink> /
+    <AppLink href={`/${langKey}`}>{langKey}</AppLink> /
+    <AppLink href={`/${langKey}/core_rulebook/class/wizard`}>{langKey === 'ENG' ? 'Wizard' : '\u0412\u043e\u043b\u0448\u0435\u0431\u043d\u0438\u043a'}</AppLink> /
+    <AppLink href={`/${langKey}/core_rulebook/class/wizard/schools`}>{langKey === 'ENG' ? 'Arcane Schools' : '\u0428\u043a\u043e\u043b\u044b \u043c\u0430\u0433\u0438\u0438'}</AppLink> /
+    <span>{entry.name}</span>
+  </div>
+  <article class="card">
+    <h1>{entry.name} <sup>{entry.abbr || 'CR'}</sup></h1>
+    <p style="font-size: 0.88rem; color: var(--muted); margin-top: -0.35rem;">{tabTitle} ({book.replace(/_/g, ' ')})</p>
+    {entry.bodyHtml ? <div class="ws-detail-body" set:html={entry.bodyHtml} /> : <p>{entry.text}</p>}
+  </article>
+</Layout>

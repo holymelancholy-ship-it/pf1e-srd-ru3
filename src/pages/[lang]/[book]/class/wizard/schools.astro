@@ -1,0 +1,78 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'RU', book: 'core_rulebook' } },
+    { params: { lang: 'ENG', book: 'core_rulebook' } },
+  ];
+}
+
+const { lang = 'RU', book = 'core_rulebook' } = Astro.params;
+const langKey = lang.toUpperCase() === 'ENG' ? 'ENG' : 'RU';
+const isEng = langKey === 'ENG';
+
+const dataPath = path.join(process.cwd(), 'data', 'section_intros', 'wizard_schools.json');
+const stored = fs.existsSync(dataPath)
+  ? JSON.parse(fs.readFileSync(dataPath, 'utf-8'))
+  : { tabs: [] };
+
+const pageTitle = isEng ? 'Wizard Arcane Schools' : String(stored.title || '\u0428\u043a\u043e\u043b\u044b \u043c\u0430\u0433\u0438\u0438 \u0432\u043e\u043b\u0448\u0435\u0431\u043d\u0438\u043a\u0430');
+const tabs = Array.isArray(stored.tabs) ? stored.tabs : [];
+---
+<Layout title={pageTitle}>
+  <div class="breadcrumbs" style="margin: 0 0 0.5rem 0; font-size: 0.88rem; color: var(--muted);">
+    <AppLink href="/">{'Главная'}</AppLink> /
+    <AppLink href={`/${langKey}`}>{langKey}</AppLink> /
+    <AppLink href={`/${langKey}/class`}>{'Классы'}</AppLink> /
+    <AppLink href={`/${langKey}/${book}/class/wizard`}>{isEng ? 'Wizard' : '\u0412\u043e\u043b\u0448\u0435\u0431\u043d\u0438\u043a'}</AppLink> /
+    <span>{pageTitle}</span>
+  </div>
+
+  <article class="card">
+    <h1>{pageTitle}</h1>
+    {stored.introHtml && <div set:html={stored.introHtml} />}
+
+    <div class="ws-tabs" role="tablist">
+      {tabs.map((tab: any, idx: number) => (
+        <button type="button" role="tab" class={idx === 0 ? 'ws-tab active' : 'ws-tab'} data-ws-tab={tab.id}>
+          {tab.title}
+        </button>
+      ))}
+    </div>
+
+    {tabs.map((tab: any, idx: number) => (
+      <section class={idx === 0 ? 'ws-pane active' : 'ws-pane'} data-ws-pane={tab.id}>
+        {tab.introHtml && <div set:html={tab.introHtml} />}
+        {(tab.entries || []).map((en: any) => (
+          <p class="ws-item">
+            <b><AppLink href={`/${langKey}/${en.book || 'core_rulebook'}/class/wizard/schools/${en.slug || 'universalism'}`}>{en.name}</AppLink><sup>{en.abbr || 'CR'}</sup>{en.text ? ':' : ''}</b>{en.text ? ` ${en.text}` : ''}
+          </p>
+        ))}
+      </section>
+    ))}
+  </article>
+
+  <style>
+    .ws-tabs { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.85rem 0 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+    .ws-tab { background: transparent; border: 1px solid transparent; border-radius: 4px; padding: 0.3rem 0.65rem; cursor: pointer; color: var(--text); }
+    .ws-tab.active { border-color: var(--border); background: var(--surface, #f5efe2); color: var(--accent); font-weight: 600; }
+    .ws-pane { display: none; }
+    .ws-pane.active { display: block; }
+    .ws-item { margin: 0.35rem 0; }
+    .ws-item sup { font-family: var(--font-ui); font-size: 0.65rem; font-weight: 700; margin-left: 0.12rem; color: var(--accent); }
+  </style>
+
+  <script is:inline>
+    document.querySelectorAll('[data-ws-tab]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-ws-tab');
+        document.querySelectorAll('[data-ws-tab]').forEach((b) => b.classList.toggle('active', b === btn));
+        document.querySelectorAll('[data-ws-pane]').forEach((p) => p.classList.toggle('active', p.getAttribute('data-ws-pane') === id));
+      });
+    });
+  </script>
+</Layout>
