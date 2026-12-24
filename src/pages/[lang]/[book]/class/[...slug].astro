@@ -1009,6 +1009,108 @@ function __enhanceRuClassHtml(rawHtml: string, classTitle: string): string {
       }
     );
   }
+
+  const __parentClassRoutes = new Map<string, string>([
+      ['агент аспидов', '/adventurers_guide/class/aspis_agent'],
+      ['адепт', '/core_rulebook/class/adept'],
+      ['алхимик', '/advanced_players_guide/class/alchemist'],
+      ['антипаладин', '/advanced_players_guide/class/antipaladin'],
+      ['аристократ', '/core_rulebook/class/aristocrat'],
+      ['арканист', '/advanced_class_guide/class/arcanist'],
+      ['асавир', '/adventurers_guide/class/asavir'],
+      ['ассасин', '/core_rulebook/class/assassin'],
+      ['ассасин красного богомола', '/inner_sea_world_guide/class/red_mantis_assassin'],
+      ['бард', '/core_rulebook/class/bard'],
+      ['боец', '/core_rulebook/class/warrior'],
+      ['бретёр', '/advanced_class_guide/class/swashbuckler'],
+      ['варвар', '/core_rulebook/class/barbarian'],
+      ['ведьма', '/advanced_players_guide/class/witch'],
+      ['воин', '/core_rulebook/class/fighter'],
+      ['волшебник', '/core_rulebook/class/wizard'],
+      ['гадатель', '/inner_sea_world_guide/class/harrower'],
+      ['гипнотизёр', '/occult_adventures/class/mesmerist'],
+      ['горизонтоход', '/advanced_players_guide/class/horizon_walker'],
+      ['дебошир', '/advanced_class_guide/class/brawler'],
+      ['демониак', '/book_of_the_damned/class/demoniac'],
+      ['драконий апостол', '/core_rulebook/class/dragon_disciple'],
+      ['друид', '/core_rulebook/class/druid'],
+      ['дуэлянт', '/core_rulebook/class/duelist'],
+      ['дьявол весткрауна', '/adventurers_guide/class/westcrown_devil'],
+      ['дьяволист', '/book_of_the_damned/class/diabolist'],
+      ['евангелист', '/inner_sea_gods/class/evangelist'],
+      ['жрец', '/core_rulebook/class/cleric'],
+      ['жрец войны', '/advanced_class_guide/class/warpriest'],
+      ['золотой легионер', '/adventurers_guide/class/golden_legionnaire'],
+      ['инквизитор', '/advanced_players_guide/class/inquisitor'],
+      ['кавалерист', '/advanced_players_guide/class/cavalier'],
+      ['кинетик', '/occult_adventures/class/kineticist'],
+      ['колдун', '/ultimate_magic/class/magus'],
+      ['кровавая ярость', '/advanced_class_guide/class/bloodrager'],
+      ['кроваво-красный ангел', '/adventurers_guide/class/sanguine_angel'],
+      ['легендарный медиум', '/legendary_mediums/class/legendary_medium'],
+      ['летописец искателей', '/core_rulebook/class/pathfinder_chronicler'],
+      ['линчеватель', '/ultimate_intrigue/class/vigilante'],
+      ['медиум', '/occult_adventures/class/medium'],
+      ['мистический лучник', '/core_rulebook/class/arcane_archer'],
+      ['мистический трикстер', '/core_rulebook/class/arcane_trickster'],
+      ['монах', '/core_rulebook/class/monk'],
+      ['нескованный призыватель', '/pathfinder_unchained/class/unchained_summoner'],
+      ['низший храмовник', '/inner_sea_world_guide/class/low_templar'],
+      ['ниндзя', '/ultimate_combat/class/ninja'],
+      ['оккультист', '/occult_adventures/class/occultist'],
+      ['омдура', '/niobe/class/omdura'],
+      ['оракул', '/advanced_players_guide/class/oracle'],
+      ['охотник', '/advanced_class_guide/class/hunter'],
+      ['охотник на вампиров', '/vampire_hunter_d/class/vampire_hunter'],
+      ['паладин', '/core_rulebook/class/paladin'],
+      ['пират внутреннего моря', '/pirates_of_the_inner_sea/class/inner_sea_pirate'],
+      ['пиявочник', '/city_of_strangers/class/bloatmage'],
+      ['плут', '/core_rulebook/class/rogue'],
+      ['повелитель меча алдори', '/adventurers_guide/class/aldori_swordlord'],
+      ['призыватель', '/advanced_players_guide/class/summoner'],
+      ['простолюдин', '/core_rulebook/class/commoner'],
+      ['рыцарь преисподней', '/inner_sea_world_guide/class/hellknight'],
+      ['рыцарь-колдун', '/core_rulebook/class/eldritch_knight'],
+      ['самурай', '/ultimate_combat/class/samurai'],
+      ['скальд', '/advanced_class_guide/class/skald'],
+      ['следователь', '/advanced_class_guide/class/investigator'],
+      ['следопыт', '/core_rulebook/class/ranger'],
+      ['спиритуалист', '/occult_adventures/class/spiritualist'],
+      ['стойкий защитник', '/advanced_players_guide/class/stalwart_defender'],
+      ['стрелок', '/ultimate_combat/class/gunslinger'],
+      ['танцор теней', '/core_rulebook/class/shadowdancer'],
+      ['теург', '/core_rulebook/class/mystic_theurge'],
+      ['убийца', '/advanced_class_guide/class/slayer'],
+      ['умелец', '/core_rulebook/class/expert'],
+      ['хранитель тайн', '/core_rulebook/class/loremaster'],
+      ['чародей', '/core_rulebook/class/sorcerer'],
+      ['шаман', '/advanced_class_guide/class/shaman'],
+      ['шифтер', '/ultimate_wilderness/class/shifter'],
+      ['экстрасенс', '/occult_adventures/class/psychic']
+  ]);
+  html = html.replace(
+    /(<h[2-4]\b[^>]*>[^<]*\u0420\u043e\u0434\u0438\u0442\u0435\u043b\u044c\u0441\u043a\u0438\u0435 \u043a\u043b\u0430\u0441\u0441\u044b[^<]*<\/h[2-4]>\s*<p\b[^>]*>)([\s\S]*?)(<\/p>)/gi,
+    (full, headOpen, inner, pClose) => {
+      if (/<a\b/i.test(inner)) return full;
+      const dot = /\.\s*$/.test(inner) ? '.' : '';
+      const parts = String(inner)
+        .replace(/\.\s*$/, '')
+        .split(/,(?![^(]*\))/)
+        .map((s) => s.trim())
+        .filter(Boolean);
+      if (!parts.length) return full;
+      let changed = false;
+      const linked = parts.map((item) => {
+        const plain = item.replace(/<[^>]+>/g, '').trim();
+        const key = plain.toLowerCase().replace(/\u0451/g, '\u0435');
+        const route = __parentClassRoutes.get(plain.toLowerCase()) || __parentClassRoutes.get(key);
+        if (!route) return item;
+        changed = true;
+        return `<a href="/RU${route}">${plain}</a>`;
+      });
+      return changed ? `${headOpen}${linked.join(', ')}${dot}${pClose}` : full;
+    }
+  );
   return html;
 }
 ---
