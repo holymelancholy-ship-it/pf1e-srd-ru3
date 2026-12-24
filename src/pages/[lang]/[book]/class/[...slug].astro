@@ -1,4 +1,6 @@
 ﻿---
+import { resolveEntityHref as __resolveEntityHref } from '../../../../lib/entityLinks.ts';
+import { renderInlineH5Section as __renderInlineH5Section, renderRuHeadingBlock as __renderRuHeadingBlock } from '../../../../lib/ruSectionRenderer.ts';
 const __srdRoPool = new Map<string, any>();
 function __openPooledRoDb(Ctor: any, dbFile: string, opts?: any) {
   if (opts && opts.readonly === false) return new Ctor(dbFile, opts);
@@ -279,85 +281,8 @@ function __renderRuClassFromSections(bookSlug: string, classSlug: string, fallba
       const indentStyle = depth > 0 ? ` style="margin-left:${(depth * 1.1).toFixed(2)}rem;"` : '';
       const title = String(k.name || '').trim();
       const body = String(k.body || '').trim();
-      if (lvl === 'h5') {
-        let baseTitle = title.replace(/<[^>]+>/g, '').trim();
-        let bookSup = '';
-        const existingSup = title.match(/<sup\b[^>]*>([\s\S]*?)<\/sup>/i);
-        if (existingSup && existingSup[1].trim()) {
-          baseTitle = title.replace(/<sup\b[^>]*>[\s\S]*?<\/sup>/gi, '').replace(/<[^>]+>/g, '').trim();
-          bookSup = `<sup>${existingSup[1].replace(/<[^>]+>/g, '').trim()}</sup>`;
-        } else {
-          const abbrM = baseTitle.match(/^([\s\S]*?[A-Za-z\u0410-\u042f\u0430-\u044f\u0401\u0451)])(\*?)\s*([A-Z][A-Z0-9]{1,5})$/);
-          if (abbrM && abbrM[1].trim()) {
-            baseTitle = `${abbrM[1].trim()}${abbrM[2]}`;
-            bookSup = `<sup>${abbrM[3]}</sup>`;
-          } else if (baseTitle) {
-            const cleanLookup = baseTitle
-              .replace(/\*+$/, '')
-              .replace(/\s*\([^)]*\)\s*$/, '')
-              .trim()
-              .toLowerCase();
-            const abRow = db
-              .prepare(
-                `SELECT COALESCE(source, '') AS source
-                 FROM ru_sections
-                 WHERE LOWER(TRIM(COALESCE(type, ''))) IN ('ability', 'section')
-                   AND COALESCE(TRIM(source), '') <> ''
-                   AND (LOWER(TRIM(COALESCE(name, ''))) = ?
-                        OR LOWER(TRIM(COALESCE(name, ''))) LIKE ?)
-                 ORDER BY CASE WHEN LOWER(TRIM(COALESCE(type, ''))) = 'ability' THEN 0 ELSE 1 END,
-                          section_id ASC
-                 LIMIT 1`
-              )
-              .get(cleanLookup, `${cleanLookup} (%`) as { source: string } | undefined;
-            const abSource = String(abRow?.source || '').trim().toLowerCase();
-            if (abSource) {
-              const bPath = __path.join(process.cwd(), 'data', 'books.json');
-              if (__fs.existsSync(bPath)) {
-                const bMap = __readBooksJsonCached(__fs, bPath) as Record<string, any>;
-                const meta = bMap[abSource] || {};
-                const abAbbr = String(meta.abbr || meta.abbreviation || meta.shortTitle || meta.short || meta.code || '').trim();
-                if (abAbbr) bookSup = `<sup>${abAbbr}</sup>`;
-              }
-            }
-          }
-        }
-        const inlineBody = body
-          .replace(/^\s*<(?:p|div)\b[^>]*>\s*/i, '')
-          .replace(/\s*<\/(?:p|div)>\s*$/i, '')
-          .replace(/<\/(?:p|div)>\s*<(?:p|div)\b[^>]*>/gi, '<br /><br />')
-          .replace(/<\/?dfn\b[^>]*>/gi, '')
-          .replace(/^\s*:\s*/, '')
-          .trim();
-        const h5Style = ` style="display:block !important;text-indent:1.5em !important;margin-left:1.10rem !important;margin-right:0 !important;padding-left:1.10rem !important;padding-right:0 !important;width:calc(100% - 1.10rem) !important;max-width:calc(100% - 1.10rem) !important;box-sizing:border-box !important;"`;
-        const h5Paras = inlineBody.split(/<br\s*\/?>\s*<br\s*\/?>/i).map((seg) => seg.trim()).filter(Boolean);
-        h5Paras.forEach((seg, pIdx) => {
-          const head = pIdx === 0 && baseTitle ? `<i>${baseTitle}</i>${bookSup}: ` : '';
-          parts.push(`<p class="class-h5-inline"${h5Style}>${head}${seg}</p>`);
-        });
-      } else if (lvl === 'h6') {
-        const cleanTitle = title.replace(/<[^>]+>/g, '').replace(/:\s*$/, '').trim();
-        const inlineBody = body
-          .replace(/^\s*<(?:ul|ol|p|div)\b[^>]*>\s*/gi, '')
-          .replace(/\s*<\/(?:ul|ol|p|div)>\s*$/gi, '')
-          .replace(/^\s*<li\b[^>]*>\s*/i, '')
-          .replace(/\s*<\/li>\s*$/i, '')
-          .replace(/<\/li>\s*<li\b[^>]*>/gi, '; ')
-          .replace(/<\/(?:p|div)>\s*<(?:p|div)\b[^>]*>/gi, ' ')
-          .replace(/<\/?(?:ul|ol|li|p|div)\b[^>]*>/gi, '')
-          .replace(/^\s*:\s*/, '')
-          .replace(/\s+/g, ' ')
-          .trim();
-        const h6Style =
-          ' style="display:block !important;margin:0.16rem 0 0.16rem 2.20rem !important;' +
-          'margin-right:0 !important;padding-left:1.10rem !important;padding-right:0 !important;' +
-          'text-indent:0 !important;width:calc(100% - 2.20rem) !important;' +
-          'max-width:calc(100% - 2.20rem) !important;box-sizing:border-box !important;"';
-        if (cleanTitle) {
-          parts.push(`<p class="class-h6-inline"${h6Style}><b>${cleanTitle}</b>: ${inlineBody}</p>`);
-        } else if (inlineBody) {
-          parts.push(`<p class="class-h6-inline"${h6Style}>${inlineBody}</p>`);
-        }
+      if (/^h[2-6]$/.test(lvl)) {
+        parts.push(...__renderRuHeadingBlock(lvl, title, body, db));
       } else {
         const isRoleSec = sub === 'role' || title.toLowerCase() === '\u0440\u043e\u043b\u044c';
         const extraRoleHtml = isRoleSec && !statsInjected && statLines.length > 0 ? `\n${statLines.join('\n')}` : '';
@@ -1010,84 +935,6 @@ function __enhanceRuClassHtml(rawHtml: string, classTitle: string): string {
     );
   }
 
-  const __parentClassRoutes = new Map<string, string>([
-      ['агент аспидов', '/adventurers_guide/class/aspis_agent'],
-      ['адепт', '/core_rulebook/class/adept'],
-      ['алхимик', '/advanced_players_guide/class/alchemist'],
-      ['антипаладин', '/advanced_players_guide/class/antipaladin'],
-      ['аристократ', '/core_rulebook/class/aristocrat'],
-      ['арканист', '/advanced_class_guide/class/arcanist'],
-      ['асавир', '/adventurers_guide/class/asavir'],
-      ['ассасин', '/core_rulebook/class/assassin'],
-      ['ассасин красного богомола', '/inner_sea_world_guide/class/red_mantis_assassin'],
-      ['бард', '/core_rulebook/class/bard'],
-      ['боец', '/core_rulebook/class/warrior'],
-      ['бретёр', '/advanced_class_guide/class/swashbuckler'],
-      ['варвар', '/core_rulebook/class/barbarian'],
-      ['ведьма', '/advanced_players_guide/class/witch'],
-      ['воин', '/core_rulebook/class/fighter'],
-      ['волшебник', '/core_rulebook/class/wizard'],
-      ['гадатель', '/inner_sea_world_guide/class/harrower'],
-      ['гипнотизёр', '/occult_adventures/class/mesmerist'],
-      ['горизонтоход', '/advanced_players_guide/class/horizon_walker'],
-      ['дебошир', '/advanced_class_guide/class/brawler'],
-      ['демониак', '/book_of_the_damned/class/demoniac'],
-      ['драконий апостол', '/core_rulebook/class/dragon_disciple'],
-      ['друид', '/core_rulebook/class/druid'],
-      ['дуэлянт', '/core_rulebook/class/duelist'],
-      ['дьявол весткрауна', '/adventurers_guide/class/westcrown_devil'],
-      ['дьяволист', '/book_of_the_damned/class/diabolist'],
-      ['евангелист', '/inner_sea_gods/class/evangelist'],
-      ['жрец', '/core_rulebook/class/cleric'],
-      ['жрец войны', '/advanced_class_guide/class/warpriest'],
-      ['золотой легионер', '/adventurers_guide/class/golden_legionnaire'],
-      ['инквизитор', '/advanced_players_guide/class/inquisitor'],
-      ['кавалерист', '/advanced_players_guide/class/cavalier'],
-      ['кинетик', '/occult_adventures/class/kineticist'],
-      ['колдун', '/ultimate_magic/class/magus'],
-      ['кровавая ярость', '/advanced_class_guide/class/bloodrager'],
-      ['кроваво-красный ангел', '/adventurers_guide/class/sanguine_angel'],
-      ['легендарный медиум', '/legendary_mediums/class/legendary_medium'],
-      ['летописец искателей', '/core_rulebook/class/pathfinder_chronicler'],
-      ['линчеватель', '/ultimate_intrigue/class/vigilante'],
-      ['медиум', '/occult_adventures/class/medium'],
-      ['мистический лучник', '/core_rulebook/class/arcane_archer'],
-      ['мистический трикстер', '/core_rulebook/class/arcane_trickster'],
-      ['монах', '/core_rulebook/class/monk'],
-      ['нескованный призыватель', '/pathfinder_unchained/class/unchained_summoner'],
-      ['низший храмовник', '/inner_sea_world_guide/class/low_templar'],
-      ['ниндзя', '/ultimate_combat/class/ninja'],
-      ['оккультист', '/occult_adventures/class/occultist'],
-      ['омдура', '/niobe/class/omdura'],
-      ['оракул', '/advanced_players_guide/class/oracle'],
-      ['охотник', '/advanced_class_guide/class/hunter'],
-      ['охотник на вампиров', '/vampire_hunter_d/class/vampire_hunter'],
-      ['паладин', '/core_rulebook/class/paladin'],
-      ['пират внутреннего моря', '/pirates_of_the_inner_sea/class/inner_sea_pirate'],
-      ['пиявочник', '/city_of_strangers/class/bloatmage'],
-      ['плут', '/core_rulebook/class/rogue'],
-      ['повелитель меча алдори', '/adventurers_guide/class/aldori_swordlord'],
-      ['призыватель', '/advanced_players_guide/class/summoner'],
-      ['простолюдин', '/core_rulebook/class/commoner'],
-      ['рыцарь преисподней', '/inner_sea_world_guide/class/hellknight'],
-      ['рыцарь-колдун', '/core_rulebook/class/eldritch_knight'],
-      ['самурай', '/ultimate_combat/class/samurai'],
-      ['скальд', '/advanced_class_guide/class/skald'],
-      ['следователь', '/advanced_class_guide/class/investigator'],
-      ['следопыт', '/core_rulebook/class/ranger'],
-      ['спиритуалист', '/occult_adventures/class/spiritualist'],
-      ['стойкий защитник', '/advanced_players_guide/class/stalwart_defender'],
-      ['стрелок', '/ultimate_combat/class/gunslinger'],
-      ['танцор теней', '/core_rulebook/class/shadowdancer'],
-      ['теург', '/core_rulebook/class/mystic_theurge'],
-      ['убийца', '/advanced_class_guide/class/slayer'],
-      ['умелец', '/core_rulebook/class/expert'],
-      ['хранитель тайн', '/core_rulebook/class/loremaster'],
-      ['чародей', '/core_rulebook/class/sorcerer'],
-      ['шаман', '/advanced_class_guide/class/shaman'],
-      ['шифтер', '/ultimate_wilderness/class/shifter'],
-      ['экстрасенс', '/occult_adventures/class/psychic']
-  ]);
   html = html.replace(
     /(<h[2-4]\b[^>]*>[^<]*\u0420\u043e\u0434\u0438\u0442\u0435\u043b\u044c\u0441\u043a\u0438\u0435 \u043a\u043b\u0430\u0441\u0441\u044b[^<]*<\/h[2-4]>\s*<p\b[^>]*>)([\s\S]*?)(<\/p>)/gi,
     (full, headOpen, inner, pClose) => {
@@ -1102,11 +949,10 @@ function __enhanceRuClassHtml(rawHtml: string, classTitle: string): string {
       let changed = false;
       const linked = parts.map((item) => {
         const plain = item.replace(/<[^>]+>/g, '').trim();
-        const key = plain.toLowerCase().replace(/\u0451/g, '\u0435');
-        const route = __parentClassRoutes.get(plain.toLowerCase()) || __parentClassRoutes.get(key);
-        if (!route) return item;
+        const href = __resolveEntityHref('RU', 'class', plain);
+        if (!href) return item;
         changed = true;
-        return `<a href="/RU${route}">${plain}</a>`;
+        return `<a href="${href}">${plain}</a>`;
       });
       return changed ? `${headOpen}${linked.join(', ')}${dot}${pClose}` : full;
     }
