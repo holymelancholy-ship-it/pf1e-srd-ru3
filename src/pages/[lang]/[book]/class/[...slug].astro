@@ -274,10 +274,7 @@ function __renderRuClassFromSections(bookSlug: string, classSlug: string, fallba
     const parts: string[] = [];
     if (root.body.trim()) parts.push(root.body.trim());
     let statsInjected = false;
-    const __booksJsonFile = __path.join(process.cwd(), 'data', 'books.json');
-    const __booksCatalog = __fs.existsSync(__booksJsonFile)
-      ? ((JSON.parse(__fs.readFileSync(__booksJsonFile, 'utf-8')).books || {}) as Record<string, any>)
-      : {};
+    const __booksCatalog = __readBooksJsonCached(__fs, __path.join(process.cwd(), 'data', 'books.json'));
     const __parentBookSlug = String(bookSlug || '').trim().toLowerCase();
     for (const k of kids) {
       const sub = String(k.subtype || '').trim().toLowerCase();

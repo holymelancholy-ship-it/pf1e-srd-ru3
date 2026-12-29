@@ -313,51 +313,58 @@ const __buildLegacyTrees = () => (['RU', 'ENG'] as const).map((lang) => {
 const legacyTrees = (__useSbCache && __sbBuildCache.legacyTrees) || (__sbBuildCache.legacyTrees = __buildLegacyTrees());
 
 
-const __ruleChildrenCache = new Map<string, Array<{ label: string; href: string }>>();
-function getRuleChildSubItems(rawHref: string): Array<{ label: string; href: string }> {
-  const m = String(rawHref || '').match(/^\/?(RU|ENG)\/([^/?#]+)\/rules\/([^/?#]+)$/i);
-  if (!m) return [];
-  const itemLang = m[1].toUpperCase();
-  const bookSlug = m[2].toLowerCase();
-  const ruleSlug = m[3].toLowerCase();
-  const cacheKey = `${itemLang}/${bookSlug}/${ruleSlug}`;
-  if (__ruleChildrenCache.has(cacheKey)) return __ruleChildrenCache.get(cacheKey)!;
-
-  let out: Array<{ label: string; href: string }> = [];
+let __allRuleChildrenMap: Map<string, Array<{ label: string; href: string }>> | null = null;
+function __getAllRuleChildrenMap(): Map<string, Array<{ label: string; href: string }>> {
+  if (__allRuleChildrenMap) return __allRuleChildrenMap;
+  const map = new Map<string, Array<{ label: string; href: string }>>();
   const dbPath = path.join(process.cwd(), 'data', 'translations.db');
   if (fs.existsSync(dbPath)) {
     const db = new Database(dbPath, { readonly: true, fileMustExist: true });
     try {
-      const root = db
+      const rows = db
         .prepare(
-          `SELECT section_id
-           FROM ru_sections
-           WHERE LOWER(TRIM(type)) = 'rules'
-             AND LOWER(TRIM(url)) = ?
-           ORDER BY CASE WHEN LOWER(TRIM(source)) = ? THEN 0 ELSE 1 END
-           LIMIT 1`
+          `SELECT LOWER(TRIM(COALESCE(p.source, ''))) AS p_book,
+                  LOWER(TRIM(COALESCE(p.url, ''))) AS p_slug,
+                  TRIM(COALESCE(c.url, '')) AS c_slug,
+                  TRIM(COALESCE(c.name, '')) AS c_name
+           FROM ru_sections p
+           JOIN ru_sections c ON c.parent_id = p.section_id
+           WHERE LOWER(TRIM(p.type)) = 'rules'
+             AND TRIM(COALESCE(p.url, '')) <> ''
+             AND TRIM(COALESCE(c.url, '')) <> ''
+             AND TRIM(COALESCE(c.name, '')) <> ''
+           ORDER BY p.section_id ASC, c.lft ASC, c.section_id ASC`
         )
-        .get(ruleSlug, bookSlug) as { section_id: number } | undefined;
-      if (root) {
-        const kids = db
-          .prepare(
-            `SELECT TRIM(COALESCE(url, '')) AS slug, TRIM(COALESCE(name, '')) AS name
-             FROM ru_sections
-             WHERE parent_id = ?
-               AND TRIM(COALESCE(url, '')) <> ''
-               AND TRIM(COALESCE(name, '')) <> ''
-             ORDER BY lft ASC, section_id ASC`
-          )
-          .all(root.section_id) as Array<{ slug: string; name: string }>;
-        out = kids.map((k) => ({
-          label: k.name,
-          href: `/${itemLang}/${bookSlug}/rules/${ruleSlug}#${k.slug}`,
-        }));
+        .all() as Array<{ p_book: string; p_slug: string; c_slug: string; c_name: string }>;
+      for (const r of rows) {
+        const key = `${r.p_book}/${r.p_slug}`;
+        const list = map.get(key) || [];
+        list.push({ label: r.c_name, href: `${r.p_slug}#${r.c_slug}` });
+        map.set(key, list);
       }
     } finally {
       db.close();
     }
   }
+  __allRuleChildrenMap = map;
+  return map;
+}
+
+const __ruleChildrenCache = new Map<string, Array<{ label: string; href: string }>>();
+function getRuleChildSubItems(rawHref: string): Array<{ label: string; href: string }> {
+  const m = String(rawHref || '').match(/\/?(RU|ENG)\/([^/?#]+)\/rules\/([^/?#]+)$/i);
+  if (!m) return [];
+  const itemLang = m[1].toUpperCase();
+  const bookSlug = m[2].toLowerCase();
+  const ruleSlug = m[3].toLowerCase();
+  const cacheKey = `${itemLang}/${bookSlug}/${ruleSlug}`;
+  const cached = __ruleChildrenCache.get(cacheKey);
+  if (cached) return cached;
+  const rawList = __getAllRuleChildrenMap().get(`${bookSlug}/${ruleSlug}`) || [];
+  const out = rawList.map((k) => ({
+    label: k.label,
+    href: `/${itemLang}/${bookSlug}/rules/${k.href}`,
+  }));
   __ruleChildrenCache.set(cacheKey, out);
   return out;
 }
