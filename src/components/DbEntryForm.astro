@@ -1,5 +1,12 @@
 ---
 import { DB_ENTITY_SCHEMAS } from '../lib/dbFormSchemas.ts';
+import { getBooksMap } from '../lib/srdBuildCache.ts';
+const __booksAbbrObj: Record<string, string> = {};
+for (const [slug, meta] of Object.entries(getBooksMap())) {
+  const code = String(meta?.abbr || meta?.abbreviation || meta?.shortTitle || meta?.short || meta?.code || '').trim().toUpperCase();
+  if (code) __booksAbbrObj[code] = slug.toLowerCase();
+}
+const booksAbbrJson = JSON.stringify(__booksAbbrObj).replace(/</g, '\\u003c');
 
 interface Props {
   mode: 'new' | 'edit';
@@ -81,109 +88,10 @@ const schemasJson = JSON.stringify(DB_ENTITY_SCHEMAS).replace(/</g, '\\u003c');
   </form>
 </div>
 
+<script id="dbf-books-abbr" type="application/json" set:html={booksAbbrJson}></script>
 <script type="application/json" id="dbf-schemas" set:html={schemasJson} />
 
-<style>
-  .dbf-wrap { max-width: 960px; margin: 0 auto; }
-  .dbf-wrap h1 { margin-top: 0; color: var(--accent); }
-  .dbf-form { display: grid; gap: 0.9rem; }
-  .dbf-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 0.75rem;
-  }
-  .dbf-wrap :global(.dbf-field) { display: grid; gap: 0.25rem; font-size: 0.9rem; font-weight: 600; }
-  .dbf-field input,
-  .dbf-field select,
-  .dbf-field textarea {
-    padding: 0.5rem 0.65rem;
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    font: inherit;
-    font-weight: 400;
-    background: #fff;
-    color: var(--text);
-  }
-  .dbf-children-block {
-    border-top: 1px solid var(--border);
-    padding-top: 0.75rem;
-    display: grid;
-    gap: 0.65rem;
-  }
-  .dbf-children-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 0.75rem;
-  }
-  .dbf-children-head h2 { margin: 0; font-size: 1.05rem; color: var(--accent); }
-  .dbf-children-list { display: grid; gap: 0.65rem; }
-  .dbf-wrap :global(.dbf-child-card) {
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    padding: 0.7rem;
-    background: #faf6ef;
-    display: grid;
-    gap: 0.5rem;
-  }
-  .dbf-wrap :global(.dbf-child-top) {
-    display: grid;
-    grid-template-columns: 1fr 160px auto;
-    gap: 0.5rem;
-    align-items: center;
-  }
-  .dbf-btn-sec {
-    background: transparent;
-    color: var(--accent);
-    border: 1px solid var(--accent);
-    border-radius: 4px;
-    padding: 0.35rem 0.75rem;
-    font: inherit;
-    font-size: 0.85rem;
-    font-weight: 600;
-    cursor: pointer;
-  }
-  .dbf-status { font-size: 0.9rem; font-weight: 600; color: var(--accent); min-height: 1.2rem; }
-  .dbf-actions { display: flex; align-items: center; gap: 1rem; }
-  .dbf-btn {
-    background: var(--accent);
-    color: #fff;
-    border: none;
-    border-radius: 4px;
-    padding: 0.55rem 1.2rem;
-    font: inherit;
-    font-weight: 600;
-    cursor: pointer;
-  }
-  .dbf-link { color: var(--accent); font-weight: 600; text-decoration: none; }
 
-    :global(.db-form-section-hdr) {
-      grid-column: 1 / -1;
-      margin: 0.75rem 0 0.15rem 0;
-      padding-bottom: 0.15rem;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.9rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-      color: var(--accent);
-    }
-  
-    :global(.dbf-field-wide) {
-      grid-column: 1 / -1;
-    }
-    :global(.dbf-field-wide textarea) {
-      width: 100%;
-      min-height: 5.5rem;
-      resize: vertical;
-      font-family: inherit;
-      font-size: 0.92rem;
-      padding: 0.45rem 0.6rem;
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      box-sizing: border-box;
-    }
-  </style>
 <script is:inline>
 function parseGodDomainOrderToFields(entityType, subtype, rawBody, details) {
   let html = String(rawBody || '').trim();
@@ -1160,7 +1068,7 @@ function buildCreatureBodyFromFields(details, loreHtml) {
 
 
   function ensureChildMetaInputs() {
-    const ABBR = {"ACG": "advanced_class_guide", "ACO": "advanced_class_origins", "APG": "advanced_players_guide", "ARG": "advanced_race_guide", "AG": "adventurers_guide", "AM": "alchemy_manual", "ANA": "animal_archive", "AH": "antihero_handbook", "AA": "arcane_anthology", "AMH": "armor_masters_handbook", "B1": "bestiary", "B2": "bestiary_2", "B3": "bestiary_3", "B4": "bestiary_4", "B5": "bestiary_5", "B6": "bestiary_6", "BM": "black_markets", "BOA": "blood_of_angels", "BOF": "blood_of_fiends", "BOS": "blood_of_shadows", "BOTA": "blood_of_the_ancients", "BOTB": "blood_of_beasts", "BOTE": "blood_of_the_elements", "BOTM": "blood_of_the_moon", "BOTN": "blood_of_the_night", "BOTS": "blood_of_the_sea", "BOTD": "book_of_the_damned", "CC": "carrion_crown", "LOF1": "legacy_of_fire_howl_of_the_carrion_king", "COP": "champions_of_purity", "CTWE": "character_traits_web_enhancement", "COL": "chronicle_of_legends", "COGD": "city_of_golden_death", "COS": "city_of_strangers", "CR": "core_rulebook", "COT": "council_of_thieves", "COTE": "crypt_of_the_everflame", "COTCT": "curse_of_the_crimson_throne", "DTT": "dirty_tactics_toolbox", "DR": "distant_realms", "DW": "distant_worlds", "DA": "divine_anthology", "DD": "dragons_demand", "EMH": "elemental_masters_handbook", "FF": "familiar_folio", "GMG": "gamemastery_guide", "GS": "giantslayer", "GOG": "goblins_of_golarion", "HH": "healers_handbook", "HOTJ": "heart_of_the_jungle", "HR": "hells_rebels", "HV": "hells_vengeance", "HOTS": "heroes_of_the_streets", "HLH": "hollows_last_hope", "HA": "horror_adventures", "ISB": "inner_sea_bestiary", "ISC": "inner_sea_combat", "ISG": "inner_sea_gods", "ISI": "inner_sea_intrigue", "ISM": "inner_sea_magic", "ISMC": "inner_sea_monster_codex", "ISR": "inner_sea_races", "ISWG": "inner_sea_world_guide", "IOTS": "ire_of_the_storm", "IG": "iron_gods", "II": "ironfang_invasion", "ILOEW": "irrisen_land_of_eternal_winter", "JR": "jade_regent", "JRHS": "jade_regent_the_hungry_storm", "JRTH": "jade_regent_tide_of_honor", "KM": "kingmaker", "KOG": "kobolds_of_golarion", "LOD": "legacy_of_dragons", "LOF": "legacy_of_fire", "LOTFW": "legacy_of_the_first_world", "LM": "legendary_mediums", "LCOG": "lost_cities_of_golarion", "MTT": "magic_tactics_toolbox", "MCOM": "magnimar_city_of_monuments", "MOTLG": "masks_of_the_living_god", "METT": "melee_tactics_toolbox", "MC": "monster_codex", "MHH": "monster_hunters_handbook", "MSH": "monster_summoners_handbook", "MM": "mummys_mask", "MA": "mythic_adventures", "MR": "mythic_realms", "NC": "npc_codex", "NLOFS": "numeria_land_of_fallen_stars", "OA": "occult_adventures", "OB": "occult_bestiary", "OO": "occult_origins", "PF19": "pathfinder_19_howl_of_the_carrion_king", "PFS4-26": "pathfinder_society_scenario_4_26", "PFS8-07": "pathfinder_society_scenario_8_7", "PU": "pathfinder_unchained", "POTR": "people_of_the_river", "PA": "planar_adventures", "PH": "planar_handbook", "POP": "planes_of_power", "PSA": "psychic_anthology", "RTT": "ranged_tactics_toolbox", "ROW": "reign_of_winter", "RETR": "return_of_the_runelords", "ROTR": "rise_of_the_runelords", "RPT": "the_ruby_phoenix_tournament", "ROA": "ruins_of_azlant", "SD": "second_darkness", "SS": "serpents_skull", "SHS": "shattered_star", "SHS4": "shattered_star_beyond_the_doomsday_door", "SHS2": "shattered_star_curse_of_the_lady_light", "SHS2W": "shattered_star_curse_of_the_lady_light_web_supplement", "SHS5": "shattered_star_into_the_nightmare_rift", "SHSPG": "shattered_star_players_guide", "SHS1": "shattered_star_shards_of_sin", "SHS3": "shattered_star_the_asylum_stone", "S&S": "skull_and_shackles", "BB": "starter", "SA": "strange_aeons", "TG": "technology_guide", "THH": "the_harrow_handbook", "TGP": "tyrants_grasp", "UCAM": "ultimate_campaign", "UC": "ultimate_combat", "UE": "ultimate_equipment", "UI": "ultimate_intrigue", "UM": "ultimate_magic", "UW": "ultimate_wilderness", "USH": "undead_slayers_handbook", "VHD": "vampire_hunter_d", "VBOL": "varisia_birthplace_of_legends", "WFTC": "war_for_the_crown", "WMH": "weapon_masters_handbook", "VC": "villain_codex", "CH": "construct_handbook", "POTH": "path_of_the_hellknight", "PSFG": "pathfinder_society_field_guide", "QJOE": "qadira_jewel_of_the_east", "BOTC": "blood_of_the_coven", "DEP": "dragon_empires_primer", "HHH": "haunted_heroes_handbook", "HFTF": "heroes_from_the_fringe", "HOG": "heroes_of_golarion", "HOTD": "heroes_of_the_darklands", "HOTHC": "heroes_of_the_high_court", "ISP": "inner_sea_premier", "PP": "potions_and_poisons", "EMIO": "everyman_minis_investigator_options", "WO": "wilderness_origins", "WOTR": "wrath_of_the_righteous", "PIS": "pirates_of_the_inner_sea", "N": "niobe", "AAL": "artifacts_and_legends", "KIS": "knights_of_the_inner_sea", "PSS4_26": "pathfinder_society_scenario_4_26_the_waking_rune", "SOS": "seekers_of_secrets", "PSS8_7": "pathfinder_society_scenario_8_07_from_the_tome_of_righteous_repose"};
+    const ABBR = JSON.parse(document.getElementById('dbf-books-abbr')?.textContent || '{}');
     const KNOWN_BOOKS = new Set(Object.values(ABBR));
     const CODE_RX = /^(.*?[^\sA-Za-z])?\s*(B[1-6]|CRB|APG|UM|UC|UCA|UE|MA|OA|ARG|ACG)(?:\s*\(([^()]+)\))?\s*$/;
 

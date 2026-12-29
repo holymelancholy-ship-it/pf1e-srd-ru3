@@ -1,3 +1,4 @@
+import { getReadonlyDb as __getCachedRoDb, getBooksMap as __getCachedBooksMap } from './srdBuildCache.ts';
 import fs from 'node:fs';
 import path from 'node:path';
 import { rewriteLegacyEntityLinks } from './entityLinks.ts';
@@ -62,7 +63,7 @@ export function splitTitleAndBookSup(
       if (!bMap) {
         const bPath = path.join(process.cwd(), 'data', 'books.json');
         if (fs.existsSync(bPath)) {
-          bMap = (JSON.parse(fs.readFileSync(bPath, 'utf-8')).books || {}) as Record<string, any>;
+          bMap = __getCachedBooksMap();
         }
       }
       const meta = (bMap && bMap[abSource]) || {};

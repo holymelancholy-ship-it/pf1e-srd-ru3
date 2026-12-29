@@ -1,3 +1,4 @@
+import { getReadonlyDb as __getCachedRoDb, getBooksMap as __getCachedBooksMap } from './srdBuildCache.ts';
 import fs from 'node:fs';
 import path from 'node:path';
 import Database from 'better-sqlite3';
@@ -43,7 +44,7 @@ export function getEntityLinkIndex(): LinkIndex {
   const dbPath = path.join(process.cwd(), 'data', 'translations.db');
 
   if (fs.existsSync(dbPath)) {
-    const db = new Database(dbPath, { readonly: true, fileMustExist: true });
+    const db = __getCachedRoDb();
     try {
       const rows = db
         .prepare(
@@ -76,7 +77,7 @@ export function getEntityLinkIndex(): LinkIndex {
         }
       }
     } finally {
-      db.close();
+      // shared cached readonly DB via srdBuildCache.ts
     }
   }
 

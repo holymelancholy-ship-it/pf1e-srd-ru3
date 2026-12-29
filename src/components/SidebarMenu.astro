@@ -725,53 +725,7 @@ function getClassSubItems(rawHref: string, activePath: string) {
     )}
   </div>
 </aside>
-<style>
-  .site-sidebar { width: 265px; flex-shrink: 0; background: #faf6ef; border-right: 1px solid var(--border, #d8cfc2); display: flex; flex-direction: column; justify-content: space-between; position: sticky; top: 0; height: calc(100vh - 56px); overflow: hidden; font-size: 0.85rem; box-sizing: border-box; }
-  .sb-scroll { flex: 1; overflow-y: auto; padding: 0.6rem; }
-  .sb-legacy-wrap { max-height: 36vh; overflow-y: auto; padding: 0.45rem 0.6rem; border-top: 2px solid var(--gold-soft, #d5bc82); background: #efe5cf; }
-  .sb-legacy-root > summary { background: #e3d4b4; font-size: 0.8rem; }
-  .sb-node { margin-bottom: 0.22rem; }
-  .sb-node > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 0.25rem; padding: 0.28rem 0.42rem; border-radius: 4px; font-weight: 600; color: var(--text, #2b241d); user-select: none; }
-  .sb-node > summary::-webkit-details-marker { display: none; }
-  .sb-node > summary::before { content: '\25b8'; font-size: 0.7rem; color: var(--muted, #6f6559); margin-right: 0.15rem; flex-shrink: 0; }
-  .sb-node[open] > summary::before { content: '\25be'; }
-  .sb-node > summary:hover { background: #e8dcc2; }
-  .sb-lvl-1 > .sb-node > summary { background: #e6d8ba; border: 1px solid var(--gold-soft, #d5bc82); font-weight: 700; }
-  .sb-children { padding-left: 0.48rem; margin-top: 0.18rem; border-left: 1px solid var(--border, #d8cfc2); }
-  .sb-books { list-style: none; margin: 0.12rem 0 0.3rem 0.38rem; padding: 0 0 0 0.38rem; border-left: 1px dashed var(--border, #d8cfc2); }
-  .sb-book-link { display: block; padding: 0.2rem 0.32rem; border-radius: 4px; text-decoration: none; color: var(--text, #2b241d); font-size: 0.8rem; }
-  .sb-book-link:hover, .sb-book-link.active { background: #e2d4b5; color: var(--accent, #3f4f2a); font-weight: 600; }
-  .sb-book-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .sb-footer { display: flex; flex-direction: column; gap: 0.3rem; border-top: 1px solid var(--border, #d8cfc2); padding: 0.5rem 0.65rem; background: #e5d8bc; }
-  .sb-ogl { display: block; text-align: center; padding: 0.35rem 0.5rem; border-radius: 4px; font-weight: 700; letter-spacing: 0.04em; color: var(--accent, #3f4f2a); text-decoration: none; border: 1px solid var(--gold, #b08d46); background: #efe6d2; }
-  .sb-ogl:hover, .sb-ogl.active { background: var(--accent, #3f4f2a); color: #fff; }
-  .sb-sub-btn { display: block; text-align: center; padding: 0.26rem 0.5rem; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: var(--accent, #3f4f2a); text-decoration: none; border: 1px solid var(--border, #d8cfc2); background: rgba(255,255,255,0.55); }
-  .sb-sub-btn:hover, .sb-sub-btn.active { background: var(--accent, #3f4f2a); color: #fff; }
-  @media (max-width: 900px) { .site-sidebar { width: 100%; position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border, #d8cfc2); } }
-  .sb-sum-link { color: inherit; text-decoration: none; }
-  .sb-sum-link:hover { text-decoration: underline; color: var(--accent, #3f4f2a); }
 
-  .sb-item-details > summary.sb-item-summary {
-    display: flex;
-    align-items: center;
-    gap: 0.3rem;
-    cursor: pointer;
-    list-style: none;
-  }
-  .sb-item-details > summary.sb-item-summary::-webkit-details-marker {
-    display: none;
-  }
-  .sb-item-details > summary.sb-item-summary::before {
-    content: '\25b8';
-    font-size: 0.72rem;
-    color: var(--muted);
-    flex: 0 0 auto;
-    transition: transform 0.12s ease;
-  }
-  .sb-item-details[open] > summary.sb-item-summary::before {
-    transform: rotate(90deg);
-  }
-</style>
 <script is:inline>
   (() => {
     const OPEN_KEY = 'srd_sb_open_details_v2';

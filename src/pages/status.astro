@@ -323,152 +323,7 @@ const issuePayloadJson = JSON.stringify(issueTuples).replace(/</g, '\\u003c');
     data-labels={JSON.stringify(CAT_LABELS)}
     set:html={issuePayloadJson}
   />
-  <style>
-    .st-summary {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 0.75rem;
-      margin: 1rem 0 1.25rem;
-    }
-    .st-box {
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 0.75rem 1rem;
-      background: #faf7f2;
-    }
-    .st-full { border-left: 4px solid #2e7d32; }
-    .st-partial { border-left: 4px solid #c97a16; }
-    .st-none { border-left: 4px solid #9e9589; }
-    .st-num { font-size: 1.2rem; font-weight: 700; color: var(--text); }
-    .st-lbl { font-size: 0.84rem; color: var(--muted); margin-top: 0.15rem; }
-    .st-controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.6rem;
-      margin: 0.75rem 0 1rem;
-      padding: 0.65rem 0.85rem;
-      background: #faf7f2;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-    }
-    .st-controls label { font-weight: 700; font-size: 0.92rem; }
-    .st-controls select {
-      flex: 1;
-      min-width: 210px;
-      max-width: 440px;
-      padding: 0.42rem 0.65rem;
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      background: #fff;
-      color: var(--text);
-      font-size: 0.9rem;
-    }
-    .st-reset {
-      background: transparent;
-      color: var(--accent);
-      border: 1px solid var(--accent);
-      border-radius: 4px;
-      padding: 0.38rem 0.75rem;
-      font-size: 0.85rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .st-sub {
-      font-size: 1.05rem;
-      color: var(--accent);
-      margin: 1.1rem 0 0.6rem;
-    }
-    .book-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-      gap: 0.65rem;
-      margin-bottom: 1.25rem;
-    }
-    .book-card {
-      text-align: left;
-      background: #faf7f2;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 0.65rem 0.8rem;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-      color: var(--text);
-      font-family: inherit;
-    }
-    .book-card:hover { background: #f2ece1; }
-    .book-card.active {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 2px rgba(122, 28, 28, 0.2);
-      background: #fff;
-    }
-    .book-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 0.5rem;
-    }
-    .book-name { font-weight: 700; font-size: 0.9rem; text-transform: capitalize; }
-    .book-pct { font-size: 0.84rem; font-weight: 700; color: var(--accent); }
-    .book-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      font-size: 0.76rem;
-      color: var(--muted);
-    }
-    .c-full { color: #2e7d32; font-weight: 600; }
-    .c-partial { color: #a8620a; font-weight: 600; }
-    .c-none { color: var(--muted); }
-    .bar-cell { min-width: 120px; }
-    .st-bar {
-      display: flex;
-      width: 100%;
-      height: 10px;
-      background: #e6dfd3;
-      border-radius: 4px;
-      overflow: hidden;
-    }
-    .seg-full { background: #2e7d32; display: block; }
-    .seg-partial { background: #e09a2b; display: block; }
-    .st-details { margin-top: 1.5rem; }
-    .st-details summary {
-      cursor: pointer;
-      font-weight: 700;
-      color: var(--accent);
-      padding: 0.4rem 0;
-    }
-    .st-filter-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin: 0.65rem 0;
-    }
-    .st-filter-row input,
-    .st-filter-row select {
-      padding: 0.45rem 0.7rem;
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      background: #fff;
-      color: var(--text);
-      font-size: 0.9rem;
-    }
-    .st-filter-row input {
-      width: 100%;
-      max-width: 420px;
-    }
-    .st-more-row { margin-top: 0.75rem; }
-    .mono { font-family: monospace; font-size: 0.82rem; overflow-wrap: anywhere; }
-    .ed-go {
-      color: var(--accent);
-      font-weight: 600;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .ed-go:hover { text-decoration: underline; }
-  </style>
+
   <script is:inline>
     const PAGE_SIZE = 100;
     const bookSelect = document.getElementById('book-filter');
@@ -526,7 +381,9 @@ const issuePayloadJson = JSON.stringify(issueTuples).replace(/</g, '\\u003c');
       const tdAct = document.createElement('td');
       const link = document.createElement('a');
       link.className = 'ed-go';
-      link.href = `${basePrefix}/editor?path=${encodeURIComponent(`RU/${item.rel}`)}`;
+      link.style.cssText = 'display:inline-block !important;visibility:visible !important;opacity:1 !important;color:#3f4f2a !important;font-weight:600;text-decoration:underline;white-space:nowrap;';
+      const relJson = String(item.rel || '').endsWith('.json') ? item.rel : `${item.rel}.json`;
+          link.href = `${basePrefix}/editor?path=${encodeURIComponent(`RU/${relJson}`)}`;
       link.textContent = 'Редактировать';
       tdAct.appendChild(link);
 

@@ -184,26 +184,5 @@ const ruleFieldLabels = Object.fromEntries(
       });
     });
   </script>
-  <style>
-    .rules-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 1rem;
-      padding-bottom: 0.75rem;
-      margin-bottom: 1rem;
-      border-bottom: 2px solid var(--accent);
-    }
-    .rules-header h1 { margin: 0; color: var(--accent); }
-    .eng-subtitle { color: var(--muted); font-style: italic; margin-top: 0.15rem; }
-    .translator-badge { font-size: 0.85rem; color: var(--muted); margin-top: 0.25rem; }
-    .lang-switcher { display: flex; gap: 0.25rem; border: 1px solid var(--border); border-radius: 4px; padding: 0.15rem; }
-    .lang-switcher button { border: none; background: transparent; color: var(--accent); padding: 0.25rem 0.6rem; cursor: pointer; border-radius: 3px; }
-    .lang-switcher button.active { background: var(--accent); color: #fff; }
-    .rules-card[data-view="ru"] .col-eng,
-    .rules-card[data-view="eng"] .col-ru { display: none; }
-    .rules-card[data-view="both"] .rules-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-    .rules-col :global(p) { text-align: justify; hyphens: auto; line-height: 1.65; }
-    .rules-col :global(h3) { margin: 1.1rem 0 0.45rem 0; color: var(--accent); }
-  </style>
+
 </Layout>

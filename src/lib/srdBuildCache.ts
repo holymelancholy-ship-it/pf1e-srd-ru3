@@ -11,12 +11,14 @@ let lookupMapsCache: {
 } | null = null;
 
 export function getReadonlyDb(): Database.Database | null {
-  if (dbInstance) return dbInstance;
+  if (dbInstance && dbInstance.open) return dbInstance;
   const dbPath = path.join(process.cwd(), 'data', 'translations.db');
   if (!fs.existsSync(dbPath)) return null;
-  dbInstance = new Database(dbPath, { readonly: true, fileMustExist: true });
-  dbInstance.pragma('mmap_size = 268435456');
-  dbInstance.pragma('cache_size = -64000');
+  const inst = new Database(dbPath, { readonly: true, fileMustExist: true });
+  inst.pragma('mmap_size = 268435456');
+  inst.pragma('cache_size = -64000');
+  inst.close = (() => inst) as typeof inst.close;
+  dbInstance = inst;
   return dbInstance;
 }
 

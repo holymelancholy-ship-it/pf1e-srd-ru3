@@ -1,3 +1,4 @@
+import { getReadonlyDb as __getCachedRoDb, getBooksMap as __getCachedBooksMap } from './srdBuildCache.ts';
 const __cachedRoDbs = new Map<string, any>();
 function __openCachedRoDb(Ctor: any, dbFile: string, opts?: any) {
   if (opts && opts.readonly === false) return new Ctor(dbFile, opts);
@@ -163,7 +164,7 @@ function getBookSlugMap(): Map<string, string> {
   const map = new Map<string, string>();
   const booksPath = path.join(DATA_DIR, "books.json");
   if (fs.existsSync(booksPath)) {
-    const parsed = JSON.parse(fs.readFileSync(booksPath, "utf-8"));
+    const parsed = { books: __getCachedBooksMap() };
     for (const [slug, info] of Object.entries<any>(parsed.books ?? {})) {
       const norm = toSlug(slug);
       map.set(slug.toLowerCase(), norm);
@@ -366,7 +367,7 @@ export function getDbHomeRows(): {
 
   const translationsPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(translationsPath)) {
-    const db = __openCachedRoDb(Database, translationsPath, { readonly: true });
+    const db = __getCachedRoDb()!;
     try {
       const hasRuSections = db
         .prepare(
@@ -555,7 +556,7 @@ export function getDbSearchIndex(): SearchIndexDoc[] {
 
   const translationsPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(translationsPath)) {
-    const db = __openCachedRoDb(Database, translationsPath, { readonly: true });
+    const db = __getCachedRoDb()!;
     try {
       const hasRuSections = db
         .prepare(
@@ -621,7 +622,7 @@ export function getDbEntriesByCategory(category: string): DbPageEntry[] {
   const result: DbPageEntry[] = [];
   const translationsPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(translationsPath)) {
-    const db = __openCachedRoDb(Database, translationsPath, { readonly: true });
+    const db = __getCachedRoDb()!;
     try {
       const hasRuSections = db
         .prepare(
@@ -778,7 +779,7 @@ export function getDbAfflictions(): DbAfflictionEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
+    const tdb = __getCachedRoDb()!;
     try {
       const hasTables = tdb
         .prepare(
@@ -965,7 +966,7 @@ export function getDbAnimalCompanions(): DbAnimalCompanionEntry[] {
 
   const translationsPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(translationsPath)) {
-    const db = __openCachedRoDb(Database, translationsPath, { readonly: true });
+    const db = __getCachedRoDb()!;
     try {
       const hasRuAc = db
         .prepare(
@@ -1418,7 +1419,7 @@ export function getDbClassArchetypes(): DbClassArchetypeEntry[] {
   const ruSubtypeBySlug = new Map<string, string>();
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
+    const tdb = __getCachedRoDb()!;
     try {
       const rows = tdb
         .prepare(
@@ -1595,7 +1596,7 @@ export function getDbCreatures(): DbCreatureEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
+    const tdb = __getCachedRoDb()!;
     try {
       const hasTables = tdb
         .prepare(
@@ -1805,7 +1806,7 @@ export function getDbItems(): DbItemEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
+    const tdb = __getCachedRoDb()!;
     try {
       const hasTables = tdb
         .prepare(
@@ -2227,7 +2228,7 @@ export function getDbSkills(): DbSkillEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
+    const tdb = __getCachedRoDb()!;
     try {
       const hasTables = tdb
         .prepare(
@@ -2444,7 +2445,7 @@ export function getDbSpells(): DbSpellEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
+    const tdb = __getCachedRoDb()!;
     try {
       const hasTables = tdb
         .prepare(
@@ -2632,7 +2633,7 @@ export function getDbTraits(): DbTraitEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
+    const tdb = __getCachedRoDb()!;
     try {
       const hasRuSec = tdb
         .prepare(
@@ -2774,7 +2775,7 @@ export function getDbTraps(): DbTrapEntry[] {
 
   const tPath = path.join(DATA_DIR, "translations.db");
   if (fs.existsSync(tPath)) {
-    const tdb = __openCachedRoDb(Database, tPath, { readonly: true });
+    const tdb = __getCachedRoDb()!;
     try {
       const hasTables = tdb
         .prepare(

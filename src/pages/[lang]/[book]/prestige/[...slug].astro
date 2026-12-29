@@ -88,36 +88,7 @@ const showLocalEditor = import.meta.env.DEV || import.meta.env.PUBLIC_LOCAL_EDIT
     </div>
   </article>
 
-  <style>
-    .breadcrumbs { margin-bottom: 1rem; font-size: 0.9rem; color: var(--muted); }
-    .breadcrumbs a { color: var(--accent); text-decoration: none; }
-    .pr-header {
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
-      gap: 1rem; padding-bottom: 1rem; margin-bottom: 1.25rem; border-bottom: 2px solid var(--accent);
-    }
-    .lang-switcher { display: inline-flex; border: 1px solid var(--accent); border-radius: 4px; overflow: hidden; }
-    .lang-switcher button { background: transparent; color: var(--accent); border: none; padding: 0.45rem 0.9rem; font-weight: 600; cursor: pointer; }
-    .lang-switcher button.active { background: var(--accent); color: #fff; }
-    .pr-card[data-view="ru"] .col-eng,
-    .pr-card[data-view="eng"] .col-ru { display: none; }
-    .pr-card[data-view="both"] .bilingual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-      .meta-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-top: 0.6rem;
-    }
-    .badge-translator {
-      display: inline-block;
-      font-size: 0.8rem;
-      padding: 0.2rem 0.6rem;
-      border-radius: 4px;
-      background: #f3e8e8;
-      border: 1px solid #d8bcbc;
-      color: var(--accent);
-      font-weight: 500;
-    }
-</style>
+
 
   <script>
     const card = document.querySelector('.pr-card');
