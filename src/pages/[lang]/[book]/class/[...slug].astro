@@ -133,12 +133,12 @@ function __renderRuClassFromSections(bookSlug: string, classSlug: string, fallba
 
     const kids = db
       .prepare(
-        `SELECT subtype, COALESCE(name, '') AS name, COALESCE(body, '') AS body
+        `SELECT COALESCE(url, '') AS url, subtype, COALESCE(name, '') AS name, COALESCE(source, '') AS source, COALESCE(body, '') AS body
          FROM ru_sections
          WHERE parent_id = ?
          ORDER BY lft ASC, section_id ASC`
       )
-      .all(root.section_id) as Array<{ subtype: string; name: string; body: string }>;
+      .all(root.section_id) as Array<{ url: string; subtype: string; name: string; source: string; body: string }>;
 
     const hasParentClasses = Boolean(
       db
@@ -274,20 +274,47 @@ function __renderRuClassFromSections(bookSlug: string, classSlug: string, fallba
     const parts: string[] = [];
     if (root.body.trim()) parts.push(root.body.trim());
     let statsInjected = false;
+    const __booksJsonFile = __path.join(process.cwd(), 'data', 'books.json');
+    const __booksCatalog = __fs.existsSync(__booksJsonFile)
+      ? ((JSON.parse(__fs.readFileSync(__booksJsonFile, 'utf-8')).books || {}) as Record<string, any>)
+      : {};
+    const __parentBookSlug = String(bookSlug || '').trim().toLowerCase();
     for (const k of kids) {
       const sub = String(k.subtype || '').trim().toLowerCase();
       const lvl = /^h[1-6]$/.test(sub) ? sub : sub === 'feature_item' ? 'h4' : 'h3';
       const depth = Math.max(0, Number(lvl.slice(1)) - 3);
       const indentStyle = depth > 0 ? ` style="margin-left:${(depth * 1.1).toFixed(2)}rem;"` : '';
-      const title = String(k.name || '').trim();
+      const rawTitle = String(k.name || '').trim();
+      const chSrc = String(k.source || '').trim().toLowerCase();
+      const chMeta = chSrc ? (__booksCatalog[chSrc] || null) : null;
+      const abbr =
+        chSrc && chSrc !== __parentBookSlug
+          ? String(
+              chMeta?.abbr ||
+                chMeta?.abbreviation ||
+                chMeta?.shortTitle ||
+                chMeta?.short ||
+                chMeta?.code ||
+                chSrc
+            ).trim()
+          : '';
+      const title = abbr && rawTitle && !rawTitle.includes('<sup') ? `${rawTitle}<sup>${abbr}</sup>` : rawTitle;
       const body = String(k.body || '').trim();
       if (/^h[2-6]$/.test(lvl)) {
-        parts.push(...__renderRuHeadingBlock(lvl, title, body, db));
+        const __rendered = __renderRuHeadingBlock(lvl, title, body, db);
+        const __kSlug = String(k.url || '').trim();
+        if (__kSlug) {
+          parts.push(`<section id="${__kSlug}">`, ...__rendered, '</section>');
+        } else {
+          parts.push(...__rendered);
+        }
       } else {
         const isRoleSec = sub === 'role' || title.toLowerCase() === '\u0440\u043e\u043b\u044c';
         const extraRoleHtml = isRoleSec && !statsInjected && statLines.length > 0 ? `\n${statLines.join('\n')}` : '';
         if (extraRoleHtml) statsInjected = true;
-        parts.push(`<section data-section="${sub || lvl}"${indentStyle}><${lvl}>${title}</${lvl}>${body}${extraRoleHtml}</section>`);
+        const __elseSlug = String(k.url || '').trim();
+        const __elseIdAttr = __elseSlug ? ` id="${__elseSlug}"` : '';
+        parts.push(`<section${__elseIdAttr} data-section="${sub || lvl}"${indentStyle}><${lvl}>${title}</${lvl}>${body}${extraRoleHtml}</section>`);
       }
     }
     postLoopInsert();

@@ -5,6 +5,7 @@ import Database from 'better-sqlite3';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import { rewriteLegacyEntityLinks } from '../../../lib/entityLinks.ts';
+import { renderAnimalCompanionBlocks } from '../../../lib/entitySchemas.ts';
 
 interface SharedRow {
   sectionId: number;
@@ -72,47 +73,6 @@ export function getStaticPaths() {
       )
       .all(...SHARED_TYPES) as SharedRow[];
 
-    const stripTags = (s: string) =>
-      String(s || '')
-        .replace(/<a\b[^>]*>([\s\S]*?)<\/a>/gi, '$1')
-        .replace(/<[^>]+>/g, '')
-        .replace(/\s+/g, ' ')
-        .trim();
-
-    const formatStatsLine = (d: CompanionDetailsRow | undefined, isEng: boolean): string => {
-      if (!d) return '';
-      const pairs: Array<[string, string]> = isEng
-        ? [
-            ['Size', d.size],
-            ['Speed', d.speed],
-            ['AC', d.ac],
-            ['Attack', d.attack],
-            ['CMD', d.cmd],
-            ['Ability Scores', d.ability_scores],
-            ['Special Qualities', d.special_qualities],
-            ['Special Attacks', d.special_attacks],
-            ['Special Abilities', d.special_abilities],
-            ['Bonus Feat', d.bonus_feat],
-          ]
-        : [
-            ['\u0420\u0430\u0437\u043c\u0435\u0440', d.size],
-            ['\u0421\u043a\u043e\u0440\u043e\u0441\u0442\u044c', d.speed],
-            ['\u041a\u0417', d.ac],
-            ['\u0410\u0442\u0430\u043a\u0430', d.attack],
-            ['\u0417\u0411\u041c', d.cmd],
-            ['\u0425\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0441\u0442\u0438\u043a\u0438', d.ability_scores],
-            ['\u041e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u0438', d.special_qualities],
-            ['\u041e\u0441\u043e\u0431\u044b\u0435 \u0430\u0442\u0430\u043a\u0438', d.special_attacks],
-            ['\u041e\u0441\u043e\u0431\u044b\u0435 \u0441\u043f\u043e\u0441\u043e\u0431\u043d\u043e\u0441\u0442\u0438', d.special_abilities],
-            ['\u0414\u043e\u043f. \u0447\u0435\u0440\u0442\u0430', d.bonus_feat],
-          ];
-      return pairs
-        .map(([lbl, val]) => [lbl, stripTags(val)] as const)
-        .filter(([, v]) => Boolean(v))
-        .map(([lbl, v]) => `<b>${lbl}:</b> ${v}`)
-        .join('; ');
-    };
-
     const detailsBySection = new Map<number, CompanionDetailsRow>();
     for (const d of db
       .prepare(
@@ -179,25 +139,11 @@ export function getStaticPaths() {
         const items =
           entityType === 'animal_companion'
             ? rawItems.map((r) => {
-                const blocks: string[] = [];
-                const baseLine = formatStatsLine(detailsBySection.get(r.sectionId), isEngLang);
-                if (baseLine) {
-                  blocks.push(
-                    `<p><b>${isEngLang ? 'Starting Statistics:' : '\u041d\u0430\u0447\u0430\u043b\u044c\u043d\u044b\u0435 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u044b:'}</b></p>` +
-                      `<p class="indent">${baseLine}</p>`
-                  );
-                }
-                for (const advId of advIdsByParent.get(r.sectionId) || []) {
-                  const ad = detailsBySection.get(advId);
-                  const advLine = formatStatsLine(ad, isEngLang);
-                  if (advLine) {
-                    const lvl = String(ad?.level || '').replace(/[^\d]/g, '').trim();
-                    const hdr = isEngLang
-                      ? `${lvl || '?'}th-Level Advancement:`
-                      : `\u0418\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f \u043d\u0430 ${lvl || '?'} \u0443\u0440\u043e\u0432\u043d\u0435:`;
-                    blocks.push(`<p><b>${hdr}</b></p><p class="indent">${advLine}</p>`);
-                  }
-                }
+                const baseDet = detailsBySection.get(r.sectionId) || null;
+                const advDets = (advIdsByParent.get(r.sectionId) || [])
+                  .map((id) => detailsBySection.get(id))
+                  .filter((x): x is CompanionDetailsRow => Boolean(x));
+                const statsHtml = renderAnimalCompanionBlocks(baseDet as any, advDets as any[], isEngLang);
                 let en = String(r.nameEn || '').trim();
                 if (!en && r.sourceKey && !r.sourceKey.includes('#')) {
                   const tail = r.sourceKey.split('/').pop() || '';
@@ -214,7 +160,7 @@ export function getStaticPaths() {
                 return {
                   ...r,
                   nameEn: en,
-                  body: blocks.join('\n') || r.body,
+                  body: statsHtml || r.body,
                 };
               })
             : rawItems;

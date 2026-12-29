@@ -5,9 +5,23 @@ import Database from 'better-sqlite3';
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import EntityCard from '@components/EntityCard.astro';
+import { renderAnimalCompanionBlocks } from '../../../../lib/entitySchemas.ts';
+
+interface SharedSlugRow {
+  sectionId: number;
+  entityType: string;
+  subtype: string;
+  book: string;
+  slug: string;
+  name: string;
+  nameEn: string;
+  sourceKey: string;
+  description: string;
+  body: string;
+}
 
 export function getStaticPaths() {
-  const SHARED_TYPES = ['arcane_school', 'arcane_discovery', 'bardic_masterpiece', 'animal_companion'] as const;
+  const SHARED_TYPES = ['arcane_school', 'arcane_discovery', 'bardic_masterpiece'] as const;
   const dbPath = path.join(process.cwd(), 'data', 'translations.db');
   if (!fs.existsSync(dbPath)) return [];
   const db = new Database(dbPath, { readonly: true, fileMustExist: true });
@@ -15,40 +29,82 @@ export function getStaticPaths() {
     const placeholders = SHARED_TYPES.map(() => '?').join(',');
     const rows = db
       .prepare(
-        `SELECT LOWER(TRIM(type)) AS entityType,
+        `SELECT section_id AS sectionId,
+                LOWER(TRIM(type)) AS entityType,
                 TRIM(COALESCE(subtype, '')) AS subtype,
                 LOWER(TRIM(COALESCE(NULLIF(source, ''), 'core_rulebook'))) AS book,
                 TRIM(url) AS slug,
                 COALESCE(name, '') AS name,
-                COALESCE(description, '') AS description,
-                COALESCE(body, '') AS body,
+                COALESCE(source_key, '') AS sourceKey,
                 COALESCE((
                   SELECT t.name_en
                   FROM translations t
                   WHERE t.source_key = ru_sections.source_key
                   LIMIT 1
-                ), '') AS nameEn
+                ), '') AS nameEn,
+                COALESCE(description, '') AS description,
+                COALESCE(body, '') AS body
          FROM ru_sections
          WHERE LOWER(TRIM(type)) IN (${placeholders})
+           AND LOWER(TRIM(COALESCE(subtype, ''))) <> 'advancement'
            AND TRIM(COALESCE(url, '')) <> ''`
       )
-      .all(...SHARED_TYPES) as Array<{
-        entityType: string;
-        subtype: string;
-        book: string;
-        slug: string;
-        name: string;
-        description: string;
-        body: string;
-        nameEn: string;
-      }>;
+      .all(...SHARED_TYPES) as SharedSlugRow[];
+
+    const acDetailsById = new Map<number, Record<string, unknown>>();
+    for (const d of db
+      .prepare('SELECT * FROM ru_animal_companion_details')
+      .all() as Array<Record<string, unknown>>) {
+      acDetailsById.set(Number(d.section_id), d);
+    }
+
+    const advIdsByParent = new Map<number, number[]>();
+    for (const a of db
+      .prepare(
+        `SELECT parent_id, section_id
+         FROM ru_sections
+         WHERE LOWER(TRIM(type)) = 'animal_companion'
+           AND LOWER(TRIM(COALESCE(subtype, ''))) = 'advancement'
+           AND parent_id IS NOT NULL
+         ORDER BY section_id ASC`
+      )
+      .all() as Array<{ parent_id: number; section_id: number }>) {
+      const list = advIdsByParent.get(a.parent_id) || [];
+      list.push(a.section_id);
+      advIdsByParent.set(a.parent_id, list);
+    }
 
     const paths: any[] = [];
     for (const row of rows) {
       for (const lang of ['RU', 'ENG']) {
+        const isEng = lang === 'ENG';
+        let finalBody = row.body || '';
+        let finalNameEn = String(row.nameEn || '').trim();
+        if (row.entityType === 'animal_companion') {
+          const baseDet = acDetailsById.get(row.sectionId) || null;
+          const advDets = (advIdsByParent.get(row.sectionId) || [])
+            .map((id) => acDetailsById.get(id))
+            .filter((x): x is Record<string, unknown> => Boolean(x));
+          const statsHtml = renderAnimalCompanionBlocks(baseDet, advDets, isEng);
+          if (statsHtml) {
+            finalBody = [statsHtml, row.body].filter(Boolean).join('\n');
+          }
+          if (!finalNameEn && row.sourceKey && !row.sourceKey.includes('#')) {
+            const tail = row.sourceKey.split('/').pop() || '';
+            if (tail && /^[A-Za-z0-9 _'-]+$/.test(tail)) {
+              finalNameEn = tail.replace(/_/g, ' ').trim();
+            }
+          }
+        }
         paths.push({
           params: { lang, book: row.book, entityType: row.entityType, slug: row.slug },
-          props: { row },
+          props: {
+            row: {
+              ...row,
+              nameEn: finalNameEn,
+              body: finalBody,
+            },
+          },
         });
       }
     }
@@ -59,9 +115,7 @@ export function getStaticPaths() {
 }
 
 const { lang = 'RU', book = 'core_rulebook', entityType = '' } = Astro.params;
-const { row } = Astro.props as {
-  row: { subtype: string; name: string; nameEn?: string; description: string; body: string };
-};
+const { row } = Astro.props as { row: SharedSlugRow };
 const langKey = lang.toUpperCase() === 'ENG' ? 'ENG' : 'RU';
 const TYPE_LABELS: Record<string, { ru: string; eng: string }> = {
   arcane_school: { ru: '\u0428\u043a\u043e\u043b\u044b \u043c\u0430\u0433\u0438\u0438', eng: 'Arcane Schools' },

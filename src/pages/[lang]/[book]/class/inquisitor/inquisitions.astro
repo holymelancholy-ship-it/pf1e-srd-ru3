@@ -1,0 +1,92 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Database from 'better-sqlite3';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'RU', book: 'advanced_players_guide' } },
+    { params: { lang: 'ENG', book: 'advanced_players_guide' } },
+  ];
+}
+
+const { lang = 'RU', book = 'advanced_players_guide' } = Astro.params;
+const isEng = lang.toUpperCase() === 'ENG';
+const homeLabel = isEng ? 'Home' : '\u0413\u043b\u0430\u0432\u043d\u0430\u044f';
+const inqClassLabel = isEng ? 'Inquisitor' : '\u0418\u043d\u043a\u0432\u0438\u0437\u0438\u0442\u043e\u0440';
+const pageTitle = isEng ? 'Inquisitions' : '\u0418\u043d\u043a\u0432\u0438\u0437\u0438\u0446\u0438\u0438';
+const crossLabel = isEng ? 'Domains & Subdomains' : '\u0421\u0444\u0435\u0440\u044b \u0438 \u041f\u043e\u0434\u0441\u0444\u0435\u0440\u044b';
+
+const booksFile = path.join(process.cwd(), 'data', 'books.json');
+const booksCatalog = fs.existsSync(booksFile)
+  ? ((JSON.parse(fs.readFileSync(booksFile, 'utf-8')).books || {}) as Record<string, any>)
+  : {};
+const getBookAbbr = (src: string) => {
+  const m = booksCatalog[String(src || '').trim().toLowerCase()];
+  return String(m?.abbr || m?.abbreviation || m?.shortTitle || m?.short || m?.code || '').trim();
+};
+const plainSnippet = (raw: string) =>
+  String(raw || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+
+type InqRow = { source: string; url: string; name: string; description: string; body: string };
+let inqIntroHtml = '';
+let inquisitions: InqRow[] = [];
+const dbPath = path.join(process.cwd(), 'data', 'translations.db');
+if (fs.existsSync(dbPath)) {
+  const db = new Database(dbPath, { readonly: true, fileMustExist: true });
+  try {
+    const ov = db.prepare(
+      "SELECT COALESCE(body, '') AS body FROM ru_sections WHERE source_key = 'pf://class/cleric/inquisitions_overview' LIMIT 1"
+    ).get() as { body: string } | undefined;
+    if (ov) inqIntroHtml = ov.body || '';
+    inquisitions = db.prepare(
+      `SELECT COALESCE(source, 'ultimate_magic') AS source, COALESCE(url, '') AS url,
+              COALESCE(name, '') AS name, COALESCE(description, '') AS description,
+              COALESCE(body, '') AS body
+       FROM ru_sections
+       WHERE LOWER(TRIM(type)) = 'domain'
+         AND LOWER(TRIM(COALESCE(subtype, ''))) = 'inquisition'
+         AND COALESCE(TRIM(name), '') <> ''
+         AND COALESCE(TRIM(url), '') <> ''
+       ORDER BY name COLLATE NOCASE ASC`
+    ).all() as InqRow[];
+  } finally {
+    db.close();
+  }
+}
+---
+<Layout title={pageTitle}>
+  <div class="breadcrumbs">
+    <AppLink href="/">{homeLabel}</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/class/inquisitor`}>{inqClassLabel}</AppLink>
+  </div>
+  <article class="card">
+    <h1>{pageTitle}</h1>
+    <p class="cross-link">
+      <AppLink href={`/${lang}/core_rulebook/class/cleric/domains`}>{crossLabel}</AppLink>
+    </p>
+    {inqIntroHtml && <div set:html={inqIntroHtml} />}
+    <section class="domains-tree">
+      {inquisitions.map((q) => {
+        const qAbbr = getBookAbbr(q.source);
+        const summary = plainSnippet(q.description) || plainSnippet(q.body);
+        return (
+          <div class="domain-entry">
+            <div class="domain-line">
+              <AppLink href={`/${lang}/${q.source}/domain/${q.url}`}><strong>{q.name}</strong></AppLink>{qAbbr && <sup>{qAbbr}</sup>}{summary ? `: ${summary}` : ''}
+            </div>
+          </div>
+        );
+      })}
+    </section>
+  </article>
+  <style>
+    .cross-link { margin: 0 0 0.5rem 0; font-weight: 600; text-indent: 0; }
+    .domains-tree { margin-top: 0.65rem; display: flex; flex-direction: column; gap: 0.2rem; }
+    .domain-entry { padding: 0.14rem 0.45rem; border-radius: 4px; line-height: 1.35; }
+    .domain-line { margin: 0; text-indent: 0; }
+  </style>
+</Layout>

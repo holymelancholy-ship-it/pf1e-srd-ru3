@@ -379,7 +379,7 @@ export function getDbHomeRows(): {
           .prepare(
             `SELECT type, subtype, source
              FROM ru_sections
-             WHERE parent_id IS NULL
+             WHERE (parent_id IS NULL OR (LOWER(TRIM(COALESCE(type, ''))) = 'domain' AND LOWER(TRIM(COALESCE(subtype, ''))) = 'subdomain'))
                AND COALESCE(TRIM(name), '') <> ''`
           )
           .all() as Array<{
@@ -569,7 +569,7 @@ export function getDbSearchIndex(): SearchIndexDoc[] {
           .prepare(
             `SELECT section_id, type, subtype, name, source, description, body, url, source_key
              FROM ru_sections
-             WHERE parent_id IS NULL
+             WHERE (parent_id IS NULL OR (LOWER(TRIM(COALESCE(type, ''))) = 'domain' AND LOWER(TRIM(COALESCE(subtype, ''))) = 'subdomain'))
                AND COALESCE(TRIM(name), '') <> ''`
           )
           .all() as Array<Record<string, any>>;
@@ -635,7 +635,7 @@ export function getDbEntriesByCategory(category: string): DbPageEntry[] {
           .prepare(
             `SELECT section_id, type, subtype, name, source, description, body, url, source_key, translator
              FROM ru_sections
-             WHERE parent_id IS NULL
+             WHERE (parent_id IS NULL OR (LOWER(TRIM(COALESCE(type, ''))) = 'domain' AND LOWER(TRIM(COALESCE(subtype, ''))) = 'subdomain'))
                AND COALESCE(TRIM(name), '') <> ''`
           )
           .all() as Array<Record<string, any>>;
@@ -797,7 +797,7 @@ export function getDbAfflictions(): DbAfflictionEntry[] {
              FROM ru_sections s
              LEFT JOIN ru_affliction_details d ON d.section_id = s.section_id
              WHERE LOWER(TRIM(s.type)) = 'affliction'
-               AND s.parent_id IS NULL
+               AND (s.parent_id IS NULL OR (LOWER(TRIM(COALESCE(s.type, ''))) = 'domain' AND LOWER(TRIM(COALESCE(s.subtype, ''))) = 'subdomain'))
                AND COALESCE(TRIM(s.name), '') <> ''`
           )
           .all() as Array<Record<string, any>>;
@@ -1425,7 +1425,7 @@ export function getDbClassArchetypes(): DbClassArchetypeEntry[] {
           `SELECT url, name, subtype
            FROM ru_sections
            WHERE type = 'class_archetype'
-             AND parent_id IS NULL
+             AND (parent_id IS NULL OR (LOWER(TRIM(COALESCE(type, ''))) = 'domain' AND LOWER(TRIM(COALESCE(subtype, ''))) = 'subdomain'))
              AND COALESCE(TRIM(subtype), '') <> ''`
         )
         .all() as Array<{ url: string | null; name: string | null; subtype: string }>;
@@ -1613,7 +1613,7 @@ export function getDbCreatures(): DbCreatureEntry[] {
              FROM ru_sections s
              LEFT JOIN ru_creature_details d ON d.section_id = s.section_id
              WHERE LOWER(TRIM(s.type)) = 'creature'
-               AND s.parent_id IS NULL
+               AND (s.parent_id IS NULL OR (LOWER(TRIM(COALESCE(s.type, ''))) = 'domain' AND LOWER(TRIM(COALESCE(s.subtype, ''))) = 'subdomain'))
                AND COALESCE(TRIM(s.name), '') <> ''`
           )
           .all() as Array<Record<string, any>>;
@@ -1823,7 +1823,7 @@ export function getDbItems(): DbItemEntry[] {
              FROM ru_sections s
              LEFT JOIN ru_item_details d ON d.section_id = s.section_id
              WHERE LOWER(TRIM(s.type)) = 'item'
-               AND s.parent_id IS NULL
+               AND (s.parent_id IS NULL OR (LOWER(TRIM(COALESCE(s.type, ''))) = 'domain' AND LOWER(TRIM(COALESCE(s.subtype, ''))) = 'subdomain'))
                AND COALESCE(TRIM(s.name), '') <> ''`
           )
           .all() as Array<Record<string, any>>;
@@ -2247,7 +2247,7 @@ export function getDbSkills(): DbSkillEntry[] {
              FROM ru_sections s
              LEFT JOIN ru_skill_attributes a ON a.section_id = s.section_id
              WHERE LOWER(TRIM(s.type)) = 'skill'
-               AND s.parent_id IS NULL
+               AND (s.parent_id IS NULL OR (LOWER(TRIM(COALESCE(s.type, ''))) = 'domain' AND LOWER(TRIM(COALESCE(s.subtype, ''))) = 'subdomain'))
                AND COALESCE(TRIM(s.name), '') <> ''`
           )
           .all() as Array<Record<string, any>>;
@@ -2464,7 +2464,7 @@ export function getDbSpells(): DbSpellEntry[] {
              FROM ru_sections s
              LEFT JOIN ru_spell_details d ON d.section_id = s.section_id
              WHERE LOWER(TRIM(s.type)) = 'spell'
-               AND s.parent_id IS NULL
+               AND (s.parent_id IS NULL OR (LOWER(TRIM(COALESCE(s.type, ''))) = 'domain' AND LOWER(TRIM(COALESCE(s.subtype, ''))) = 'subdomain'))
                AND COALESCE(TRIM(s.name), '') <> ''`
           )
           .all() as Array<Record<string, any>>;
@@ -2645,7 +2645,7 @@ export function getDbTraits(): DbTraitEntry[] {
             `SELECT subtype, name, source, description, body, url, source_key, translator
              FROM ru_sections
              WHERE LOWER(TRIM(type)) = 'trait'
-               AND parent_id IS NULL
+               AND (parent_id IS NULL OR (LOWER(TRIM(COALESCE(type, ''))) = 'domain' AND LOWER(TRIM(COALESCE(subtype, ''))) = 'subdomain'))
                AND COALESCE(TRIM(name), '') <> ''`
           )
           .all() as Array<Record<string, any>>;
@@ -2793,7 +2793,7 @@ export function getDbTraps(): DbTrapEntry[] {
              FROM ru_sections s
              LEFT JOIN ru_trap_details d ON d.section_id = s.section_id
              WHERE LOWER(TRIM(s.type)) = 'trap'
-               AND s.parent_id IS NULL
+               AND (s.parent_id IS NULL OR (LOWER(TRIM(COALESCE(s.type, ''))) = 'domain' AND LOWER(TRIM(COALESCE(s.subtype, ''))) = 'subdomain'))
                AND COALESCE(TRIM(s.name), '') <> ''`
           )
           .all() as Array<Record<string, any>>;

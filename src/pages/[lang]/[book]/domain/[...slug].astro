@@ -31,6 +31,79 @@ const { current } = Astro.props;
 const meta = getBookMeta(book);
 const bookTitle = lang === 'RU' ? meta.ruTitle : meta.engTitle;
 const engPeer = getEngDomainOrOrderPeer('domain', current.slug);
+
+
+
+import __subFs from 'node:fs';
+import __subPath from 'node:path';
+import __SubDb from 'better-sqlite3';
+
+function __formatSubdomainMeta(domainSlug: string, langCode: string): string {
+  const dbPath = __subPath.join(process.cwd(), 'data', 'translations.db');
+  if (!__subFs.existsSync(dbPath)) return '';
+  const db = new __SubDb(dbPath, { readonly: true, fileMustExist: true });
+  try {
+    const row = db
+      .prepare(
+        `SELECT LOWER(TRIM(COALESCE(s.subtype, 'domain'))) AS subtype,
+                COALESCE(d.deities, '') AS deities,
+                COALESCE(d.associated_subdomains, '') AS associated_subdomains,
+                COALESCE(d.associated_domains, '') AS associated_domains,
+                COALESCE(d.replacement_power, '') AS replacement_power
+         FROM ru_sections s
+         LEFT JOIN ru_domain_details d ON d.section_id = s.section_id
+         WHERE LOWER(TRIM(s.type)) = 'domain'
+           AND LOWER(TRIM(s.url)) = LOWER(TRIM(?))
+         LIMIT 1`
+      )
+      .get(domainSlug) as
+      | {
+          subtype: string;
+          deities: string;
+          associated_subdomains: string;
+          associated_domains: string;
+          replacement_power: string;
+        }
+      | undefined;
+    if (!row) return '';
+    const byName = new Map<string, { source: string; url: string }>();
+    for (const r of db
+      .prepare(
+        "SELECT COALESCE(name, '') AS name, COALESCE(source, 'core_rulebook') AS source, COALESCE(url, '') AS url FROM ru_sections WHERE LOWER(TRIM(type)) = 'domain'"
+      )
+      .all() as Array<{ name: string; source: string; url: string }>) {
+      if (r.name && r.url) byName.set(r.name.trim().toLowerCase(), { source: r.source, url: r.url });
+    }
+    const basePrefix = import.meta.env.BASE_URL.replace(/\/+$/, '');
+    const linkList = (csv: string) =>
+      csv
+        .split(',')
+        .map((x) => x.trim())
+        .filter(Boolean)
+        .map((name) => {
+          const hit = byName.get(name.toLowerCase());
+          return hit ? `<a href="${basePrefix}/${langCode}/${hit.source}/domain/${hit.url}">${name}</a>` : name;
+        })
+        .join(', ');
+    const out: string[] = [];
+    if (row.deities.trim()) {
+      out.push(`<p><b>\u0411\u043e\u0436\u0435\u0441\u0442\u0432\u0430:</b> ${row.deities.trim()}.</p>`);
+    }
+    if (row.subtype === 'domain' && row.associated_subdomains.trim()) {
+      out.push(`<p><b>\u0421\u0432\u044f\u0437\u0430\u043d\u043d\u044b\u0435 \u043f\u043e\u0434\u0441\u0444\u0435\u0440\u044b:</b> ${linkList(row.associated_subdomains)}.</p>`);
+    }
+    if (row.subtype === 'subdomain' && row.associated_domains.trim()) {
+      out.push(`<p><b>\u0421\u0432\u044f\u0437\u0430\u043d\u043d\u044b\u0435 \u0441\u0444\u0435\u0440\u044b:</b> ${linkList(row.associated_domains)}.</p>`);
+    }
+    if (row.subtype === 'subdomain' && row.replacement_power.trim()) {
+      out.push(`<p><b>\u0417\u0430\u043c\u0435\u043d\u044f\u0435\u043c\u0430\u044f \u0434\u0430\u0440\u043e\u0432\u0430\u043d\u043d\u0430\u044f \u0441\u0438\u043b\u0430:</b> ${row.replacement_power.trim()}.</p>`);
+    }
+    return out.join('\n');
+  } finally {
+    db.close();
+  }
+}
+
 ---
 <Layout title={`${current.title} ? ${bookTitle}`}>
   <div class="breadcrumbs">
@@ -55,6 +128,7 @@ const engPeer = getEngDomainOrOrderPeer('domain', current.slug);
         </div>
       )}
     </header>
+    <div class="subdomain-meta" set:html={__formatSubdomainMeta(String(Astro.params.slug || ''), String(Astro.params.lang || 'RU').toUpperCase())} />
     <div class="entry-grid">
       <div class="entry-body col-ru" set:html={current.body} />
       {engPeer && <div class="entry-body col-eng" set:html={engPeer.body} />}

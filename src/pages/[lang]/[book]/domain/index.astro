@@ -22,6 +22,8 @@ const items = getDbEntriesByCategory('domain')
   .sort((a, b) => a.title.localeCompare(b.title, 'ru'));
 const meta = getBookMeta(book);
 const bookTitle = lang === 'RU' ? meta.ruTitle : meta.engTitle;
+
+
 ---
 <Layout title={`Сферы ? ${bookTitle}`}>
   <div class="breadcrumbs">

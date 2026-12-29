@@ -6,6 +6,7 @@ import {
   type AnimalCompanionStats,
   type DbAnimalCompanionEntry,
 } from '../../../../lib/psrdDb.ts';
+import { ENTITY_SCHEMAS, stripInlineHtml } from '../../../../lib/entitySchemas.ts';
 
 export function getStaticPaths() {
   const items = getDbAnimalCompanions();
@@ -67,30 +68,10 @@ const engTitle = engData.engName || engData.title;
 const initialMode = lang?.toUpperCase() === 'ENG' ? 'eng' : 'ru';
 
 const buildRows = (s: AnimalCompanionStats, isRu: boolean) =>
-  (isRu
-    ? [
-        ['Размер', s.size],
-        ['Скорость', s.speed],
-        ['Класс брони', s.ac],
-        ['Атака', s.attack],
-        ['Характеристики', s.ability_scores],
-        ['Особые атаки', s.special_attacks],
-        ['Особые качества', s.special_qualities],
-        ['ЗБМ', s.cmd],
-        ['Дополнительная черта', s.bonus_feat],
-      ]
-    : [
-        ['Size', s.size],
-        ['Speed', s.speed],
-        ['AC', s.ac],
-        ['Attack', s.attack],
-        ['Ability Scores', s.ability_scores],
-        ['Special Attacks', s.special_attacks],
-        ['Special Qualities', s.special_qualities],
-        ['CMD', s.cmd],
-        ['Bonus Feat', s.bonus_feat],
-      ]
-  ).filter(([, val]) => Boolean(val));
+  ENTITY_SCHEMAS.animal_companion.fields
+    .filter((f) => !f.hideInSummary)
+    .map((f) => [isRu ? f.labelRu : f.labelEng, stripInlineHtml((s as Record<string, unknown>)[f.key])] as [string, unknown])
+    .filter(([, val]) => Boolean(val));
 
 const ruStart = buildRows(ruData.start, true);
 const ruUpdate = ruData.advancement ? buildRows(ruData.advancement, true) : [];

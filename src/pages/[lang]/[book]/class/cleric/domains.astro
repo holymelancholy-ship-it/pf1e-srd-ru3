@@ -1,0 +1,178 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Database from 'better-sqlite3';
+import Layout from '@layouts/Layout.astro';
+import AppLink from '@components/AppLink.astro';
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'RU', book: 'core_rulebook' } },
+    { params: { lang: 'ENG', book: 'core_rulebook' } },
+  ];
+}
+
+const { lang = 'RU', book = 'core_rulebook' } = Astro.params;
+const isEng = lang.toUpperCase() === 'ENG';
+const homeLabel = isEng ? 'Home' : 'Главная';
+const clericLabel = isEng ? 'Cleric' : 'Жрец';
+const pageTitle = isEng ? 'Domains & Subdomains' : 'Сферы и Подсферы';
+const crossLabel = isEng ? 'Inquisitions' : 'Инквизиции';
+const subLabel = isEng ? 'Subdomains:' : 'Подсферы:';
+
+const booksFile = path.join(process.cwd(), 'data', 'books.json');
+const booksCatalog = fs.existsSync(booksFile)
+  ? ((JSON.parse(fs.readFileSync(booksFile, 'utf-8')).books || {}) as Record<string, any>)
+  : {};
+const getBookAbbr = (src: string) => {
+  const m = booksCatalog[String(src || '').trim().toLowerCase()];
+  return String(m?.abbr || m?.abbreviation || m?.shortTitle || m?.short || m?.code || '').trim();
+};
+
+const plainSnippet = (raw: string) =>
+  String(raw || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+type DomainRow = {
+  section_id: number;
+  parent_id: number | null;
+  subtype: string;
+  source: string;
+  url: string;
+  name: string;
+  description: string;
+  body: string;
+  replacement_power: string;
+  replacement_spells: string;
+};
+
+let bodyHtml = '';
+let inqBook = 'advanced_players_guide';
+let allRows: DomainRow[] = [];
+const dbPath = path.join(process.cwd(), 'data', 'translations.db');
+if (fs.existsSync(dbPath)) {
+  const db = new Database(dbPath, { readonly: true, fileMustExist: true });
+  try {
+    const ov = db.prepare(
+      "SELECT COALESCE(body, '') AS body FROM ru_sections WHERE source_key = 'pf://class/cleric/domains_overview' LIMIT 1"
+    ).get() as { body: string } | undefined;
+    if (ov) bodyHtml = ov.body || '';
+    const inqCls = db.prepare(
+      "SELECT COALESCE(source, 'advanced_players_guide') AS source FROM ru_sections WHERE LOWER(TRIM(type)) = 'class' AND LOWER(TRIM(url)) = 'inquisitor' LIMIT 1"
+    ).get() as { source: string } | undefined;
+    if (inqCls?.source) inqBook = inqCls.source;
+    allRows = db.prepare(
+      `SELECT s.section_id, s.parent_id, LOWER(TRIM(COALESCE(s.subtype, ''))) AS subtype,
+              COALESCE(s.source, 'core_rulebook') AS source, COALESCE(s.url, '') AS url,
+              COALESCE(s.name, '') AS name, COALESCE(s.description, '') AS description,
+              COALESCE(s.body, '') AS body,
+              COALESCE(d.replacement_power, '') AS replacement_power,
+              COALESCE(d.replacement_spells, '') AS replacement_spells
+       FROM ru_sections s
+       LEFT JOIN ru_domain_details d ON d.section_id = s.section_id
+       WHERE LOWER(TRIM(s.type)) = 'domain'
+         AND COALESCE(TRIM(s.name), '') <> ''
+         AND COALESCE(TRIM(s.url), '') <> ''
+       ORDER BY s.name COLLATE NOCASE ASC`
+    ).all() as DomainRow[];
+  } finally {
+    db.close();
+  }
+}
+
+const getSummary = (r: DomainRow) => {
+  const d = plainSnippet(r.description);
+  if (d) return d;
+  const b = plainSnippet(r.body);
+  if (b) return b;
+  const parts: string[] = [];
+  if (r.replacement_power.trim()) {
+    parts.push(`${isEng ? 'Replaces' : 'заменяет'} ${r.replacement_power.trim()}`);
+  }
+  if (r.replacement_spells.trim()) {
+    parts.push(`${isEng ? 'spells' : 'заклинания'}: ${r.replacement_spells.trim()}`);
+  }
+  return parts.join('; ');
+};
+
+const mainDomains = allRows.filter((r) => r.subtype === 'domain');
+const childrenByParent = new Map<number, DomainRow[]>();
+for (const r of allRows) {
+  if (r.subtype === 'subdomain' && r.parent_id !== null) {
+    const list = childrenByParent.get(r.parent_id) || [];
+    list.push(r);
+    childrenByParent.set(r.parent_id, list);
+  }
+}
+---
+<Layout title={pageTitle}>
+  <div class="breadcrumbs">
+    <AppLink href="/">{homeLabel}</AppLink> /
+    <AppLink href={`/${lang}`}>{lang}</AppLink> /
+    <AppLink href={`/${lang}/${book}/class/cleric`}>{clericLabel}</AppLink>
+  </div>
+  <article class="card">
+    <h1>{pageTitle}</h1>
+    <p class="cross-link">
+      <AppLink href={`/${lang}/${inqBook}/class/inquisitor/inquisitions`}>{crossLabel}</AppLink>
+    </p>
+    <div set:html={bodyHtml} />
+    <section class="domains-tree">
+      {mainDomains.map((d) => {
+        const abbr = getBookAbbr(d.source);
+        const summary = getSummary(d);
+        const subs = childrenByParent.get(d.section_id) || [];
+        return (
+          <div class={subs.length > 0 ? 'domain-entry has-subs' : 'domain-entry'}>
+            <div class="domain-line">
+              <AppLink href={`/${lang}/${d.source}/domain/${d.url}`}><strong>{d.name}</strong></AppLink>{abbr && <sup>{abbr}</sup>}{summary ? `: ${summary}` : ''}
+            </div>
+            {subs.length > 0 && (
+              <div class="subdomain-group">
+                <span class="subdomain-label">{subLabel}</span>
+                <ul class="subdomain-list">
+                  {subs.map((s) => {
+                    const sAbbr = getBookAbbr(s.source);
+                    const sSummary = getSummary(s);
+                    return (
+                      <li>
+                        <AppLink href={`/${lang}/${s.source}/domain/${s.url}`}><strong>{s.name}</strong></AppLink>{sAbbr && <sup>{sAbbr}</sup>}{sSummary ? `: ${sSummary}` : ''}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            )}
+          </div>
+        );
+      })}
+    </section>
+  </article>
+  <style>
+    .cross-link { margin: 0 0 0.5rem 0; font-weight: 600; text-indent: 0; }
+    .domains-tree { margin-top: 0.65rem; display: flex; flex-direction: column; gap: 0.2rem; }
+    .domain-entry { padding: 0.14rem 0.45rem; border-radius: 4px; line-height: 1.35; }
+    .domain-entry.has-subs {
+      border-left: 3px solid var(--accent, #3f4f2a);
+      background: rgba(230, 216, 186, 0.22);
+      padding: 0.22rem 0.55rem;
+    }
+    .domain-line { margin: 0; text-indent: 0; }
+    .subdomain-group {
+      margin: 0.12rem 0 0 0.7rem;
+      padding-left: 0.55rem;
+      border-left: 1px dashed var(--border, #cbbba0);
+    }
+    .subdomain-label {
+      display: block;
+      font-size: 0.76rem;
+      line-height: 1.2;
+      color: var(--muted, #665a4c);
+      margin: 0;
+    }
+    .subdomain-list { margin: 0.06rem 0 0 0; padding-left: 1.05rem; }
+    .subdomain-list li { margin: 0.04rem 0; line-height: 1.32; }
+  </style>
+</Layout>

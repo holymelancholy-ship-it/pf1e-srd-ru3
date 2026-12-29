@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import AppLink from './AppLink.astro';
 import { getBookMeta } from '../lib/booksCatalog.ts';
+import Database from 'better-sqlite3';
 import { getDbHomeRows, getDbRules, getDbSearchIndex } from '../lib/psrdDb.ts';
 
 const TXT_STATUS = '\u0421\u0442\u0430\u0442\u0443\u0441 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0430';
@@ -245,6 +246,9 @@ if (lIdx !== -1 && pathSegs.length - lIdx >= 4) {
 const newBtnHref = `${baseUrlClean}/editor?mode=new`;
 const currentPath = rawPathNow.toLowerCase();
 const isEditorPage = currentPath.endsWith('/editor') || currentPath.endsWith('/editor/');
+if (isEditorPage && Astro.url.search) {
+  editBtnHref = `${baseUrlClean}/editor${Astro.url.search}`;
+}
 const isNewMode = isEditorPage && Astro.url.searchParams.get('mode') === 'new';
 const isEditMode = isEditorPage && !isNewMode;
 const LEGACY_HIDDEN = new Set([
@@ -308,7 +312,84 @@ const __buildLegacyTrees = () => (['RU', 'ENG'] as const).map((lang) => {
 });
 const legacyTrees = (__useSbCache && __sbBuildCache.legacyTrees) || (__sbBuildCache.legacyTrees = __buildLegacyTrees());
 
+
+const __ruleChildrenCache = new Map<string, Array<{ label: string; href: string }>>();
+function getRuleChildSubItems(rawHref: string): Array<{ label: string; href: string }> {
+  const m = String(rawHref || '').match(/^\/?(RU|ENG)\/([^/?#]+)\/rules\/([^/?#]+)$/i);
+  if (!m) return [];
+  const itemLang = m[1].toUpperCase();
+  const bookSlug = m[2].toLowerCase();
+  const ruleSlug = m[3].toLowerCase();
+  const cacheKey = `${itemLang}/${bookSlug}/${ruleSlug}`;
+  if (__ruleChildrenCache.has(cacheKey)) return __ruleChildrenCache.get(cacheKey)!;
+
+  let out: Array<{ label: string; href: string }> = [];
+  const dbPath = path.join(process.cwd(), 'data', 'translations.db');
+  if (fs.existsSync(dbPath)) {
+    const db = new Database(dbPath, { readonly: true, fileMustExist: true });
+    try {
+      const root = db
+        .prepare(
+          `SELECT section_id
+           FROM ru_sections
+           WHERE LOWER(TRIM(type)) = 'rules'
+             AND LOWER(TRIM(url)) = ?
+           ORDER BY CASE WHEN LOWER(TRIM(source)) = ? THEN 0 ELSE 1 END
+           LIMIT 1`
+        )
+        .get(ruleSlug, bookSlug) as { section_id: number } | undefined;
+      if (root) {
+        const kids = db
+          .prepare(
+            `SELECT TRIM(COALESCE(url, '')) AS slug, TRIM(COALESCE(name, '')) AS name
+             FROM ru_sections
+             WHERE parent_id = ?
+               AND TRIM(COALESCE(url, '')) <> ''
+               AND TRIM(COALESCE(name, '')) <> ''
+             ORDER BY lft ASC, section_id ASC`
+          )
+          .all(root.section_id) as Array<{ slug: string; name: string }>;
+        out = kids.map((k) => ({
+          label: k.name,
+          href: `/${itemLang}/${bookSlug}/rules/${ruleSlug}#${k.slug}`,
+        }));
+      }
+    } finally {
+      db.close();
+    }
+  }
+  __ruleChildrenCache.set(cacheKey, out);
+  return out;
+}
+
 function getClassSubItems(rawHref: string, activePath: string) {
+  const __ruleKids = getRuleChildSubItems(rawHref);
+  if (__ruleKids.length) return __ruleKids;
+  if (/\/(RU|ENG)\/[^/?#]+\/class\/inquisitor\/?(?:[?#].*)?$/i.test(String(rawHref || ''))) {
+    const isEng = /\/ENG\//i.test(String(rawHref || ''));
+    const mBook = String(rawHref || '').match(/\/(?:RU|ENG)\/([^/?#]+)\/class\/inquisitor/i);
+    const bSlug = mBook ? mBook[1] : 'advanced_players_guide';
+    return [
+      {
+        slug: 'inquisitions',
+        title: isEng ? 'Inquisitions' : '\u0418\u043d\u043a\u0432\u0438\u0437\u0438\u0446\u0438\u0438',
+        label: isEng ? 'Inquisitions' : '\u0418\u043d\u043a\u0432\u0438\u0437\u0438\u0446\u0438\u0438',
+        href: `/${isEng ? 'ENG' : 'RU'}/${bSlug}/class/inquisitor/inquisitions`,
+      },
+    ];
+  }
+  if (/\/(RU|ENG)\/core_rulebook\/class\/cleric\/?(?:[?#].*)?$/i.test(String(rawHref || ''))) {
+    const isEng = /\/ENG\//i.test(String(rawHref || ''));
+    return [
+      {
+        slug: 'domains_overview',
+        title: isEng ? 'Domains & Subdomains' : '\u0421\u0444\u0435\u0440\u044b \u0438 \u041f\u043e\u0434\u0441\u0444\u0435\u0440\u044b',
+        label: isEng ? 'Domains & Subdomains' : '\u0421\u0444\u0435\u0440\u044b \u0438 \u041f\u043e\u0434\u0441\u0444\u0435\u0440\u044b',
+        href: `/${isEng ? 'ENG' : 'RU'}/core_rulebook/class/cleric/domains`,
+      },
+    ];
+  }
+
   return /\/class\/witch(?:$|[/?#])/i.test(String(rawHref || ''))
                               ? (() => {
                                   const isEngItem = /\/ENG(?:\/|$)/i.test(String(rawHref || activePath || ''));
@@ -458,7 +539,22 @@ function getClassSubItems(rawHref: string, activePath: string) {
                       <summary><span class="sb-book-title">{ch.label}</span></summary>
                       <ul class="sb-books">
                         {ch.items.map((en) => (
-                          <li><AppLink href={en.href} class={currentPath.includes(en.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}><span class="sb-book-title">{en.label}</span></AppLink></li>
+                          <li>
+                            {getRuleChildSubItems(en.href).length > 0 ? (
+                              <details class="sb-node" open={currentPath.includes(en.href.toLowerCase())}>
+                                <summary>
+                                  <AppLink href={en.href} class={currentPath.includes(en.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}><span class="sb-book-title">{en.label}</span></AppLink>
+                                </summary>
+                                <ul class="sb-books" style="padding-left:0.85rem;margin-top:0.15rem;">
+                                  {getRuleChildSubItems(en.href).map((sub) => (
+                                    <li><AppLink href={sub.href} class="sb-book-link"><span class="sb-book-title">{sub.label}</span></AppLink></li>
+                                  ))}
+                                </ul>
+                              </details>
+                            ) : (
+                              <AppLink href={en.href} class={currentPath.includes(en.href.toLowerCase()) ? 'sb-book-link active' : 'sb-book-link'}><span class="sb-book-title">{en.label}</span></AppLink>
+                            )}
+                          </li>
                         ))}
                       </ul>
                     </details>
@@ -670,4 +766,148 @@ function getClassSubItems(rawHref: string, activePath: string) {
   }
 </style>
 <script is:inline>
+  (() => {
+    const OPEN_KEY = 'srd_sb_open_details_v2';
+    const ACTIVE_IDX_KEY = 'srd_sb_active_link_idx_v2';
+    const SCROLL_KEY = 'srd_sb_scroll_top_v2';
+
+    const sampleLink = document.querySelector('.sb-book-link, .sb-node a[href]');
+    const sidebar =
+      (sampleLink && sampleLink.closest('aside, nav, .sidebar, [class*="sidebar"]')) ||
+      document.querySelector('aside, .sidebar');
+    if (!sidebar) return;
+
+    const getDetails = () => Array.from(sidebar.querySelectorAll('details'));
+    const getLinks = () => Array.from(sidebar.querySelectorAll('a[href]'));
+    const findScroller = (el) => {
+      let cur = el;
+      while (cur && cur !== document.body) {
+        const st = getComputedStyle(cur);
+        if (/(auto|scroll)/.test(st.overflowY) && cur.scrollHeight > cur.clientHeight) {
+          return cur;
+        }
+        cur = cur.parentElement;
+      }
+      return el;
+    };
+
+    const isEditor = /\/editor\/?$/.test(location.pathname);
+
+    if (!isEditor) {
+      const pLow = location.pathname.toLowerCase();
+      let ruleJsonPath = '';
+      if (/\/class\/cleric\/domains\/?$/.test(pLow)) {
+        ruleJsonPath = 'RU/core_rulebook/rules/domains_overview.json';
+      } else if (/\/class\/inquisitor\/inquisitions\/?$/.test(pLow)) {
+        const mB = pLow.match(/\/(?:ru|eng)\/([^/]+)\/class\/inquisitor\/inquisitions/);
+        const bSlug = mB ? mB[1] : 'advanced_players_guide';
+        ruleJsonPath = `RU/${bSlug}/rules/inquisitions_overview.json`;
+      }
+      if (ruleJsonPath) {
+        const baseMatch = location.pathname.match(/^(.*?)\/(?:RU|ENG)\//i);
+        const prefix = baseMatch ? baseMatch[1] : '';
+        const targetHref = `${prefix}/editor?path=${encodeURIComponent(ruleJsonPath)}`;
+        document.querySelectorAll('a[href*="/editor"]').forEach((a) => {
+          const raw = String(a.getAttribute('href') || '');
+          if (raw.includes('mode=new')) return;
+          a.setAttribute('href', targetHref);
+        });
+      }
+      let lastClickedIdx = -1;
+      try {
+        const prev = sessionStorage.getItem(ACTIVE_IDX_KEY);
+        if (prev !== null && prev !== '') lastClickedIdx = Number(prev);
+      } catch {}
+
+      const snapshot = () => {
+        try {
+          const openIndexes = [];
+          getDetails().forEach((d, idx) => {
+            if (d.open) openIndexes.push(idx);
+          });
+          sessionStorage.setItem(OPEN_KEY, JSON.stringify(openIndexes));
+
+          const links = getLinks();
+          const activeEl = sidebar.querySelector('a.active');
+          const idxToSave =
+            lastClickedIdx >= 0 && links[lastClickedIdx]
+              ? lastClickedIdx
+              : activeEl
+                ? links.indexOf(activeEl)
+                : -1;
+          if (idxToSave >= 0) {
+            sessionStorage.setItem(ACTIVE_IDX_KEY, String(idxToSave));
+          }
+
+          const sc = findScroller(sidebar);
+          sessionStorage.setItem(SCROLL_KEY, String(sc.scrollTop || 0));
+        } catch {}
+      };
+
+      document.addEventListener(
+        'click',
+        (ev) => {
+          const a = ev.target && ev.target.closest && ev.target.closest('a[href]');
+          if (!a) return;
+          const href = String(a.getAttribute('href') || '');
+          if (href.includes('/editor')) {
+            snapshot();
+            return;
+          }
+          if (sidebar.contains(a)) {
+            const idx = getLinks().indexOf(a);
+            if (idx >= 0) {
+              lastClickedIdx = idx;
+              try {
+                sessionStorage.setItem(ACTIVE_IDX_KEY, String(idx));
+              } catch {}
+            }
+          }
+        },
+        true
+      );
+
+      window.addEventListener('pagehide', snapshot);
+      return;
+    }
+
+    // ????????? ??????? query (?path=... / ?category=...&slug=...) ?? ?????? ???????????????
+    if (location.search) {
+      const keepHref = `${location.pathname}${location.search}`;
+      document.querySelectorAll('a[href*="/editor"]').forEach((a) => {
+        const raw = String(a.getAttribute('href') || '');
+        if (raw.includes('mode=new')) return;
+        a.setAttribute('href', keepHref);
+        a.addEventListener('click', (ev) => {
+          ev.preventDefault();
+        });
+      });
+    }
+
+    // ???????? /editor: ??????????????? ?????? ?????? ???????? <details>, ???????? ?????? ? ??????
+    try {
+      const rawOpen = sessionStorage.getItem(OPEN_KEY);
+      if (rawOpen) {
+        const openSet = new Set(JSON.parse(rawOpen));
+        getDetails().forEach((d, idx) => {
+          d.open = openSet.has(idx);
+        });
+      }
+      const rawIdx = sessionStorage.getItem(ACTIVE_IDX_KEY);
+      if (rawIdx !== null && rawIdx !== '') {
+        const links = getLinks();
+        const hit = links[Number(rawIdx)];
+        if (hit) {
+          links.forEach((l) => l.classList.remove('active'));
+          hit.classList.add('active');
+        }
+      }
+      const savedScroll = Number(sessionStorage.getItem(SCROLL_KEY) || '0') || 0;
+      if (savedScroll > 0) {
+        requestAnimationFrame(() => {
+          findScroller(sidebar).scrollTop = savedScroll;
+        });
+      }
+    } catch {}
+  })();
 </script>

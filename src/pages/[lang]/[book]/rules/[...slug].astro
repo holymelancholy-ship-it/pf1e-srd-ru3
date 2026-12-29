@@ -2,7 +2,12 @@
 import Layout from '@layouts/Layout.astro';
 import AppLink from '@components/AppLink.astro';
 import { getBookMeta } from '../../../../lib/booksCatalog.ts';
+import fs from 'node:fs';
+import path from 'node:path';
+import Database from 'better-sqlite3';
 import { getDbRules, type DbRuleEntry } from '../../../../lib/psrdDb.ts';
+import { ENTITY_SCHEMAS } from '../../../../lib/entitySchemas.ts';
+import { renderRuHeadingBlock } from '../../../../lib/ruSectionRenderer.ts';
 
 export function getStaticPaths() {
   const seen = new Set<string>();
@@ -27,10 +32,113 @@ const { current } = Astro.props;
 const meta = getBookMeta(book);
 const bookTitle = lang === 'RU' ? meta.ruTitle : meta.engTitle;
 const isEngPage = lang.toUpperCase() === 'ENG';
-const ruHtml = isEngPage ? current.ruBody || '' : current.body || '';
+let childBlocksHtml = '';
+let dbRootBody: string | null = null;
+const childNamesSet = new Set<string>();
+const __rulesDbPath = path.join(process.cwd(), 'data', 'translations.db');
+if (fs.existsSync(__rulesDbPath)) {
+  const cdb = new Database(__rulesDbPath, { readonly: true, fileMustExist: true });
+  try {
+    const rootRow = cdb
+      .prepare(
+        `SELECT section_id, COALESCE(body, '') AS body
+         FROM ru_sections
+         WHERE LOWER(TRIM(type)) = 'rules'
+           AND LOWER(TRIM(url)) = LOWER(TRIM(?))
+         ORDER BY CASE WHEN LOWER(TRIM(source)) = LOWER(TRIM(?)) THEN 0 ELSE 1 END
+         LIMIT 1`
+      )
+      .get(current.slug, book) as { section_id: number; body: string } | undefined;
+    if (rootRow) {
+      dbRootBody = rootRow.body;
+      const kids = cdb
+        .prepare(
+          `SELECT COALESCE(url, '') AS url, COALESCE(subtype, 'h3') AS subtype,
+                  COALESCE(name, '') AS name, COALESCE(body, '') AS body
+           FROM ru_sections
+           WHERE parent_id = ?
+           ORDER BY lft ASC, section_id ASC`
+        )
+        .all(rootRow.section_id) as Array<{ url: string; subtype: string; name: string; body: string }>;
+      const parts: string[] = [];
+      for (const k of kids) {
+        const kn = String(k.name || '').replace(/[:.]+$/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+        if (kn) childNamesSet.add(kn);
+        const rendered = renderRuHeadingBlock(k.subtype || 'h3', k.name, k.body, cdb, null, isEngPage ? 'ENG' : 'RU');
+        const slugId = String(k.url || '').trim();
+        if (slugId) {
+          parts.push(`<section id="${slugId}">`, ...rendered, '</section>');
+        } else {
+          parts.push(...rendered);
+        }
+      }
+      childBlocksHtml = parts.join('\n');
+    }
+  } finally {
+    cdb.close();
+  }
+}
+const ruHtmlBase = !isEngPage && dbRootBody !== null ? dbRootBody : (isEngPage ? current.ruBody || '' : current.body || '');
+const normLead = (s: string) =>
+  String(s || '')
+    .replace(/<[^>]+>/g, '')
+    .replace(/[:.]+$/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+const dedupedRuBase =
+  childNamesSet.size > 0
+    ? ruHtmlBase.replace(
+        /<p\b[^>]*>\s*<(b|strong|em|i)\b[^>]*>([^<>]{2,140}?)[:.]?<\/\1>\s*[:.]?[\s\S]*?<\/p>/gi,
+        (full, _tag, lead) => (childNamesSet.has(normLead(lead)) ? '' : full)
+      )
+    : ruHtmlBase;
+const ruHtml = [dedupedRuBase, childBlocksHtml].filter(Boolean).join('\n');
 const engHtml = isEngPage ? current.body || current.engBody || '' : current.engBody || '';
 const hasBothLangs = Boolean(ruHtml.trim() && engHtml.trim());
 const initialMode = isEngPage ? 'eng' : 'ru';
+
+const CHAPTER_LABELS: Record<string, { ru: string; eng: string }> = {
+  core: { ru: '\u041e\u0441\u043d\u043e\u0432\u043d\u044b\u0435 \u043f\u0440\u0430\u0432\u0438\u043b\u0430', eng: 'Core Rules' },
+  magic: { ru: '\u041c\u0430\u0433\u0438\u044f \u0438 \u0437\u0430\u043a\u043b\u0438\u043d\u0430\u043d\u0438\u044f', eng: 'Magic & Spells' },
+  combat: { ru: '\u041f\u0440\u0430\u0432\u0438\u043b\u0430 \u0431\u043e\u044f', eng: 'Combat' },
+  equipment: { ru: '\u0421\u043d\u0430\u0440\u044f\u0436\u0435\u043d\u0438\u0435', eng: 'Equipment' },
+  bestiary: { ru: '\u0411\u0435\u0441\u0442\u0438\u0430\u0440\u0438\u0439', eng: 'Bestiary' },
+  gm: { ru: '\u0412\u0435\u0434\u0435\u043d\u0438\u0435 \u0438\u0433\u0440\u044b', eng: 'Game Mastering' },
+  mythic: { ru: '\u041c\u0438\u0444\u0438\u0447\u043d\u043e\u0441\u0442\u044c', eng: 'Mythic' },
+  world: { ru: '\u041c\u0438\u0440', eng: 'World' },
+};
+
+let ruleMeta = { subtype: '', description: '' };
+const ruleDbPath = path.join(process.cwd(), 'data', 'translations.db');
+if (fs.existsSync(ruleDbPath)) {
+  const rdb = new Database(ruleDbPath, { readonly: true, fileMustExist: true });
+  try {
+    const found = rdb
+      .prepare(
+        `SELECT COALESCE(subtype, '') AS subtype, COALESCE(description, '') AS description
+         FROM ru_sections
+         WHERE LOWER(TRIM(type)) = 'rules'
+           AND LOWER(TRIM(url)) = LOWER(TRIM(?))
+         ORDER BY CASE WHEN LOWER(TRIM(source)) = LOWER(TRIM(?)) THEN 0 ELSE 1 END
+         LIMIT 1`
+      )
+      .get(current.slug, book) as { subtype: string; description: string } | undefined;
+    if (found) ruleMeta = found;
+  } finally {
+    rdb.close();
+  }
+}
+
+const chapterEntry = CHAPTER_LABELS[ruleMeta.subtype];
+const chapterText = chapterEntry
+  ? isEngPage
+    ? chapterEntry.eng
+    : chapterEntry.ru
+  : ruleMeta.subtype;
+const ruleFieldLabels = Object.fromEntries(
+  ENTITY_SCHEMAS.rules.fields.map((f) => [f.key, isEngPage ? f.labelEng : f.labelRu])
+);
 ---
 <Layout title={`${current.title} ? ${bookTitle}`}>
   <div class="breadcrumbs">
@@ -44,6 +152,9 @@ const initialMode = isEngPage ? 'eng' : 'ru';
         <h1>{current.title}</h1>
         {current.engName && current.engName !== current.title && (
           <div class="eng-subtitle">{current.engName}</div>
+        )}
+        {chapterText && (
+          <div class="translator-badge">{ruleFieldLabels.chapter}: {chapterText}</div>
         )}
         {current.translator && (
           <div class="translator-badge">Перевод: {current.translator}</div>

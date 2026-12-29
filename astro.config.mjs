@@ -1,3 +1,4 @@
+import { ENTITY_SCHEMAS } from './src/lib/entitySchemas.ts';
 import { defineConfig } from 'astro/config';
 import Database from 'better-sqlite3';
 import path from 'node:path';
@@ -43,33 +44,33 @@ const DETAIL_TABLES = {
       'cure',
     ],
   },
+  domain: {
+    table: 'ru_domain_details',
+    cols: ['deities', 'associated_subdomains', 'associated_domains', 'replacement_power', 'replacement_spells'],
+  },
+  inquisition: {
+    table: 'ru_domain_details',
+    cols: ['deities'],
+  },
+  subdomain: {
+    table: ENTITY_SCHEMAS.subdomain.detailsTable,
+    cols: ENTITY_SCHEMAS.subdomain.fields.map((f) => f.key),
+  },
   class: {
-    table: 'ru_class_details',
-    cols: ['alignment', 'hit_die', 'startingWealth', 'skillRanksPerLevel', 'parentClasses'],
+    table: ENTITY_SCHEMAS.class.detailsTable,
+    cols: ENTITY_SCHEMAS.class.fields.map((f) => f.key),
   },
   prestige: {
-    table: 'ru_class_details',
-    cols: ['alignment', 'hit_die', 'startingWealth', 'skillRanksPerLevel', 'parentClasses'],
+    table: ENTITY_SCHEMAS.class.detailsTable,
+    cols: ENTITY_SCHEMAS.class.fields.map((f) => f.key),
   },
   npc: {
-    table: 'ru_class_details',
-    cols: ['alignment', 'hit_die', 'startingWealth', 'skillRanksPerLevel', 'parentClasses'],
+    table: ENTITY_SCHEMAS.class.detailsTable,
+    cols: ENTITY_SCHEMAS.class.fields.map((f) => f.key),
   },
   animal_companion: {
-    table: 'ru_animal_companion_details',
-    cols: [
-      'level',
-      'size',
-      'speed',
-      'ac',
-      'attack',
-      'ability_scores',
-      'special_attacks',
-      'special_qualities',
-      'special_abilities',
-      'cmd',
-      'bonus_feat',
-    ],
+    table: ENTITY_SCHEMAS.animal_companion.detailsTable,
+    cols: ENTITY_SCHEMAS.animal_companion.fields.map((f) => f.key),
   },
   spell: {
     table: 'ru_spell_details',
@@ -143,7 +144,7 @@ function localDbEditorPlugin() {
               if (!row && cat && slug) {
                 const candidates = db
                   .prepare(
-                    "SELECT * FROM ru_sections WHERE parent_id IS NULL AND COALESCE(TRIM(name), '') <> ''"
+                    "SELECT * FROM ru_sections WHERE (parent_id IS NULL OR (LOWER(TRIM(COALESCE(type, ''))) = 'domain' AND LOWER(TRIM(COALESCE(subtype, ''))) = 'subdomain')) AND COALESCE(TRIM(name), '') <> ''"
                   )
                   .all();
                 row =
@@ -173,9 +174,11 @@ function localDbEditorPlugin() {
 
               const children = db
                 .prepare(
-                  `SELECT section_id, subtype, name, body
+                  `SELECT section_id, subtype, name, COALESCE(source, '') AS source, body,
+                          COALESCE((SELECT t.name_en FROM translations t WHERE t.source_key = ru_sections.source_key LIMIT 1), '') AS name_en
                    FROM ru_sections
                    WHERE parent_id = ?
+                     AND LOWER(TRIM(COALESCE(type, ''))) <> 'domain'
                    ORDER BY lft ASC, section_id ASC`
                 )
                 .all(row.section_id)
@@ -194,6 +197,8 @@ function localDbEditorPlugin() {
                   return {
                     subtype: ch.subtype || 'feature',
                     name: ch.name || '',
+                    source: ch.source || '',
+                    name_en: ch.name_en || '',
                     body: ch.body || '',
                     details: chDetails,
                   };
@@ -310,7 +315,7 @@ function localDbEditorPlugin() {
                   ).run(parentId, ...vals);
                 }
 
-                db.prepare('DELETE FROM ru_sections WHERE parent_id = ?').run(
+                db.prepare("DELETE FROM ru_sections WHERE parent_id = ? AND LOWER(TRIM(COALESCE(type, ''))) <> 'domain'").run(
                   parentId
                 );
                 kids.forEach((ch, idx) => {
@@ -329,7 +334,7 @@ function localDbEditorPlugin() {
                     chRgt,
                     parentId,
                     String(ch.name || '').trim(),
-                    book,
+                    String(ch.source || '').trim() || book,
                     String(ch.body || '').trim(),
                     `${alias}_s${n}`,
                     chKey,
@@ -341,6 +346,16 @@ function localDbEditorPlugin() {
                       'SELECT section_id FROM ru_sections WHERE source_key = ?'
                     )
                     .get(chKey).section_id;
+                  const chNameEn = String(ch.name_en || '').trim();
+                  if (chNameEn) {
+                    db.prepare(
+                      `INSERT INTO translations (source_key, name_en, name_ru)
+                       VALUES (?, ?, ?)
+                       ON CONFLICT(source_key) DO UPDATE SET
+                         name_en = excluded.name_en,
+                         name_ru = excluded.name_ru`
+                    ).run(chKey, chNameEn, String(ch.name || '').trim());
+                  }
 
                   if (
                     spec &&

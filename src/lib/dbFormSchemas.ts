@@ -10,6 +10,21 @@ export const DB_ENTITY_SCHEMAS: Record<
   string,
   { label: string; fields: FormFieldDef[] }
 > = {
+  inquisition: {
+    label: 'Инквизиция',
+    fields: [
+      { key: 'deities', label: 'Божества' },
+    ],
+  },
+  subdomain: {
+    label: 'Подсфера',
+    fields: [
+      { key: 'deities', label: 'Божества' },
+      { key: 'associated_domains', label: 'Связанные сферы' },
+      { key: 'replacement_power', label: 'Заменяемая дарованная сила' },
+      { key: 'replacement_spells', label: 'Заменяемые заклинания сферы' },
+    ],
+  },
   class: {
     label: 'Класс',
     fields: [
@@ -198,9 +213,10 @@ export const DB_ENTITY_SCHEMAS: Record<
     ],
   },
   domain: {
-    label: '\u0421\u0444\u0435\u0440\u0430',
+    label: 'Сфера',
     fields: [
-      { key: 'domain_kind', label: '\u0422\u0438\u043f (domain / subdomain)' },
+      { key: 'deities', label: 'Божества' },
+      { key: 'associated_subdomains', label: 'Связанные подсферы' },
     ],
   },
   order: {

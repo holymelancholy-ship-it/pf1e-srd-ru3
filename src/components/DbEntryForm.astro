@@ -391,6 +391,8 @@ function buildCreatureBodyFromFields(details, loreHtml) {
     const nameInp = document.createElement('input');
     nameInp.placeholder = 'Заголовок подраздела';
     nameInp.value = ch.name || '';
+        if (ch.source) nameInp.setAttribute('data-init-source', String(ch.source));
+        if (ch.name_en) nameInp.setAttribute('data-init-name-en', String(ch.name_en));
     nameInp.setAttribute('data-child-name', '1');
 
     const subInp = document.createElement('input');
@@ -406,6 +408,9 @@ function buildCreatureBodyFromFields(details, loreHtml) {
 
     top.append(nameInp, subInp, delBtn);
     card.appendChild(top);
+    if (typeof ensureChildMetaInputs === 'function') {
+      requestAnimationFrame(() => ensureChildMetaInputs());
+    }
 
     const def = schemas[typeEl.value] || { fields: [] };
     if (ch.subtype === 'advancement' && def.fields.length > 0) {
@@ -477,6 +482,14 @@ function buildCreatureBodyFromFields(details, loreHtml) {
         keyEl.value = row.source_key || '';
         if (schemas[row.entity_type]) typeEl.value = row.entity_type;
         subtypeEl.value = row.subtype || '';
+      if (String(row.entity_type || '').toLowerCase() === 'domain' && String(row.subtype || '').toLowerCase() === 'subdomain') {
+        typeEl.value = 'subdomain';
+        typeEl.dispatchEvent(new Event('change'));
+      }
+      if (String(row.entity_type || '').toLowerCase() === 'domain' && String(row.subtype || '').toLowerCase() === 'inquisition') {
+        typeEl.value = 'inquisition';
+        typeEl.dispatchEvent(new Event('change'));
+      }
         bookEl.value = row.source_book || '';
         nameRuEl.value = row.name_ru || '';
         aliasEl.value = row.alias || '';
@@ -564,18 +577,22 @@ function buildCreatureBodyFromFields(details, loreHtml) {
     statusEl.textContent = 'Сохранение...';
 
     const details = {};
-    extraEl.querySelectorAll('input[data-detail-key]').forEach((inp) => {
+    extraEl.querySelectorAll('input[data-detail-key], textarea[data-detail-key]').forEach((inp) => {
       details[inp.getAttribute('data-detail-key')] = inp.value.trim();
     });
 
     const children = [];
     childrenEl.querySelectorAll('.dbf-child-card').forEach((card) => {
       const chDetails = {};
-      card.querySelectorAll('input[data-child-detail-key]').forEach((inp) => {
+      card.querySelectorAll('input[data-child-detail-key], textarea[data-child-detail-key]').forEach((inp) => {
         chDetails[inp.getAttribute('data-child-detail-key')] = inp.value.trim();
       });
+      const chSource = card.querySelector('[data-child-source]')?.value.trim() || '';
+      const chNameEn = card.querySelector('[data-child-name-en]')?.value.trim() || '';
       children.push({
         name: card.querySelector('[data-child-name]').value.trim(),
+        ...(chSource ? { source: chSource } : {}),
+        ...(chNameEn ? { name_en: chNameEn } : {}),
         subtype: card.querySelector('[data-child-subtype]').value.trim() || 'feature',
         body: card.querySelector('[data-child-body]').value.trim(),
         details: chDetails,
@@ -592,8 +609,8 @@ function buildCreatureBodyFromFields(details, loreHtml) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         source_key: keyEl.value,
-        entity_type: ITEM_PROFILES.has(typeEl.value) ? 'item' : typeEl.value,
-        subtype: ITEM_PROFILES.has(typeEl.value) ? profileToItemSubtype(typeEl.value) : typeEl.value === 'racial_trait' ? buildRacialTraitBodyFromFields(details, bodyEl.value).kindKey : (details.parent_class || details.trait_type || subtypeEl.value),
+        entity_type: ITEM_PROFILES.has(typeEl.value) ? 'item' : (typeEl.value === 'subdomain' || typeEl.value === 'inquisition') ? 'domain' : typeEl.value,
+        subtype: ITEM_PROFILES.has(typeEl.value) ? profileToItemSubtype(typeEl.value) : typeEl.value === 'subdomain' ? 'subdomain' : typeEl.value === 'inquisition' ? 'inquisition' : typeEl.value === 'racial_trait' ? buildRacialTraitBodyFromFields(details, bodyEl.value).kindKey : (details.parent_class || details.trait_type || subtypeEl.value),
         source_book: bookEl.value,
         name_ru: nameRuEl.value,
         alias: aliasEl.value,
@@ -912,5 +929,576 @@ function buildCreatureBodyFromFields(details, loreHtml) {
     mo.observe(document.body, { childList: true, subtree: true });
   }
 })();
+
+
+  function applyCompanionFieldScopes() {
+    if (typeEl.value !== 'animal_companion') return;
+    extraEl.querySelectorAll('[data-detail-key="level"]').forEach((inp) => {
+      const wrap = inp.closest('label, .dbf-field, div');
+      if (wrap && wrap !== extraEl) wrap.style.display = 'none';
+    });
+    document.querySelectorAll('[data-child-subtype]').forEach((subInp) => {
+      if (String(subInp.value || '').trim().toLowerCase() !== 'advancement') return;
+      const card = subInp.closest('[data-child-card], .dbf-child, div')?.parentElement || subInp.parentElement?.parentElement;
+      if (!card || card.getAttribute('data-adv-scoped') === '1') return;
+      card.setAttribute('data-adv-scoped', '1');
+      const lvlInp = card.querySelector('[data-child-detail-key="level"]');
+      const advBanner = document.createElement('div');
+      advBanner.style.cssText = 'font-weight:600;color:#146c3a;margin:0.15rem 0 0.45rem 0;font-size:0.92rem;';
+      const updateAdvBanner = () => {
+        const lv = String((lvlInp && lvlInp.value) || '').replace(/[^\d]/g, '').trim();
+        advBanner.textContent = lv
+          ? '\u041f\u043e\u0432\u044b\u0448\u0435\u043d\u0438\u0435 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u043e\u0432 (\u043d\u0430 ' + lv + ' \u0443\u0440\u043e\u0432\u043d\u0435)'
+          : '\u041f\u043e\u0432\u044b\u0448\u0435\u043d\u0438\u0435 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u043e\u0432 \u043f\u0440\u0438 \u0440\u043e\u0441\u0442\u0435 \u0443\u0440\u043e\u0432\u043d\u044f';
+      };
+      updateAdvBanner();
+      if (lvlInp) lvlInp.addEventListener('input', updateAdvBanner);
+      card.insertBefore(advBanner, card.firstChild);
+      const hiddenWraps = [];
+      card.querySelectorAll('[data-child-detail-key]').forEach((inp) => {
+        const k = inp.getAttribute('data-child-detail-key') || '';
+        const val = String(inp.value || '').trim();
+        const wrap = inp.closest('label, .dbf-field, div');
+        if (!wrap || wrap === card) return;
+        if (k !== 'level' && !val) {
+          wrap.style.display = 'none';
+          const lblText = (wrap.querySelector('span, label')?.textContent || wrap.textContent || k).trim() || k;
+          hiddenWraps.push({ key: k, label: lblText.slice(0, 40), wrap, inp });
+        }
+      });
+      if (hiddenWraps.length) {
+        const bar = document.createElement('div');
+        bar.style.cssText = 'display:flex;gap:0.4rem;align-items:center;margin:0.4rem 0;';
+        const sel = document.createElement('select');
+        sel.style.cssText = 'font:inherit;padding:0.2rem 0.4rem;';
+        const emptyOpt = document.createElement('option');
+        emptyOpt.value = '';
+        emptyOpt.textContent = '+ \u0414\u043e\u0431\u0430\u0432\u0438\u0442\u044c \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440 \u043f\u043e\u0432\u044b\u0448\u0435\u043d\u0438\u044f\u2026';
+        sel.appendChild(emptyOpt);
+        hiddenWraps.forEach((h, idx) => {
+          const opt = document.createElement('option');
+          opt.value = String(idx);
+          opt.textContent = h.label;
+          sel.appendChild(opt);
+        });
+        sel.addEventListener('change', () => {
+          const idx = sel.value === '' ? -1 : Number(sel.value);
+          if (idx >= 0 && hiddenWraps[idx]) {
+            hiddenWraps[idx].wrap.style.display = '';
+            hiddenWraps[idx].inp.focus();
+            sel.querySelector(`option[value="${idx}"]`)?.remove();
+            sel.value = '';
+          }
+        });
+        bar.appendChild(sel);
+        card.appendChild(bar);
+      }
+    });
+  }
+  const __scopeObserver = new MutationObserver(() => applyCompanionFieldScopes());
+  __scopeObserver.observe(document.body, { childList: true, subtree: true });
+  applyCompanionFieldScopes();
+
+
+  function attachRulesHeadingSplitter() {
+    if (document.getElementById('dbf-split-headings-btn')) return;
+    const addChildBtn = Array.from(document.querySelectorAll('button')).find(
+      (b) => (b.textContent || '').includes('\u0414\u043e\u0431\u0430\u0432\u0438\u0442\u044c \u043f\u043e\u0434\u0440\u0430\u0437\u0434\u0435\u043b')
+    );
+    if (!addChildBtn || !addChildBtn.parentElement) return;
+
+    const btn = document.createElement('button');
+    btn.id = 'dbf-split-headings-btn';
+    btn.type = 'button';
+    btn.className = addChildBtn.className || 'dbf-btn';
+    btn.style.marginRight = '0.45rem';
+    btn.textContent = '\u0420\u0430\u0437\u0431\u0438\u0442\u044c body \u043f\u043e h2\u2013h4';
+
+    const LEAD_RX = /<p\b[^>]*>\s*<b>([^<>]{2,140}?)[:.]<\/b>\s*([\s\S]*?)<\/p>/gi;
+    const syncVisibility = () => {
+      const v = String((bodyEl && bodyEl.value) || '').trim();
+      const isRules = String((typeEl && typeEl.value) || '').toLowerCase() === 'rules';
+      const hasHeadings = /<h[2-4]\b/i.test(v);
+      LEAD_RX.lastIndex = 0;
+      const hasLeadTerms = LEAD_RX.test(v);
+      btn.style.display = (isRules && Boolean(v)) || hasHeadings || hasLeadTerms ? '' : 'none';
+      btn.textContent = hasHeadings
+        ? '\u0420\u0430\u0437\u0431\u0438\u0442\u044c body \u043f\u043e h2\u2013h4'
+        : '\u0420\u0430\u0437\u0431\u0438\u0442\u044c body \u043d\u0430 \u043f\u043e\u0434\u0431\u043b\u043e\u043a\u0438';
+    };
+
+    btn.addEventListener('click', () => {
+      const raw = String((bodyEl && bodyEl.value) || '');
+      const rx = /<(h[2-4])\b[^>]*>([\s\S]*?)<\/\1>/gi;
+      const matches = Array.from(raw.matchAll(rx));
+      let intro = '';
+      let blocks = [];
+      if (!matches.length) {
+        LEAD_RX.lastIndex = 0;
+        const termMatches = Array.from(raw.matchAll(LEAD_RX));
+        if (termMatches.length) {
+          intro = raw.slice(0, termMatches[0].index).trim();
+          blocks = termMatches.map((m) => ({
+            level: 'h5',
+            title: m[1].replace(/\s+/g, ' ').trim(),
+            bookSlug: '',
+            engName: '',
+            body: `<p>${m[2].trim()}</p>`,
+          }));
+        } else {
+          const pMatches = Array.from(raw.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/gi));
+          if (!pMatches.length) return;
+          blocks = pMatches.map((m, i) => ({
+            level: 'p',
+            title: `\u0410\u0431\u0437\u0430\u0446 ${i + 1}`,
+            bookSlug: '',
+            engName: '',
+            body: m[0].trim(),
+          }));
+        }
+      }
+
+      if (matches.length) intro = raw.slice(0, matches[0].index).trim();
+      const ABBR_TO_BOOK = {
+        B1: 'bestiary', B2: 'bestiary_2', B3: 'bestiary_3', B4: 'bestiary_4', B5: 'bestiary_5', B6: 'bestiary_6',
+        CRB: 'core_rulebook', APG: 'advanced_players_guide', UM: 'ultimate_magic', UC: 'ultimate_combat',
+        UCA: 'ultimate_campaign', UE: 'ultimate_equipment', MA: 'mythic_adventures', OA: 'occult_adventures',
+      };
+      if (matches.length) blocks = matches.map((m, idx) => {
+        const level = m[1].toLowerCase();
+        let rawHead = m[2];
+        let bookCode = '';
+        rawHead = rawHead.replace(/<sup\b[^>]*>([\s\S]*?)<\/sup>/i, (_, code) => {
+          bookCode = String(code || '').replace(/<[^>]+>/g, '').trim().toUpperCase();
+          return ' ';
+        });
+        let engName = '';
+        rawHead = rawHead.replace(/<em\b[^>]*>\s*\(?([^<>()]+?)\)?\s*<\/em>/i, (_, en) => {
+          engName = String(en || '').trim();
+          return ' ';
+        });
+        const title = rawHead.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+        const bookSlug = ABBR_TO_BOOK[bookCode] || bookCode.toLowerCase();
+        const start = (m.index || 0) + m[0].length;
+        const end = idx + 1 < matches.length ? (matches[idx + 1].index || raw.length) : raw.length;
+        const partBody = raw.slice(start, end).trim();
+        return { level, title, bookSlug, engName, body: partBody };
+      });
+
+      const beforeCount = document.querySelectorAll('[data-child-name]').length;
+      blocks.forEach((blk, idx) => {
+        addChildBtn.click();
+        const nameInputs = document.querySelectorAll('[data-child-name]');
+        const nameInp = nameInputs[beforeCount + idx];
+        if (!nameInp) return;
+        const card = nameInp.closest('[data-child-card], .dbf-child') || nameInp.parentElement?.parentElement;
+        nameInp.value = blk.title;
+        if (card && (blk.bookSlug || blk.engName)) {
+          let metaBar = card.querySelector('[data-child-meta-row]');
+          if (!metaBar) {
+            metaBar = document.createElement('div');
+            metaBar.setAttribute('data-child-meta-row', '1');
+            metaBar.style.cssText = 'display:flex;gap:0.4rem;margin:0.25rem 0;';
+            const srcEl = document.createElement('input');
+            srcEl.type = 'text';
+            srcEl.setAttribute('data-child-source', '1');
+            srcEl.placeholder = 'source';
+            srcEl.style.cssText = 'flex:0 1 180px;font:inherit;padding:0.15rem 0.35rem;';
+            const enEl = document.createElement('input');
+            enEl.type = 'text';
+            enEl.setAttribute('data-child-name-en', '1');
+            enEl.placeholder = 'name_en';
+            enEl.style.cssText = 'flex:1 1 200px;font:inherit;padding:0.15rem 0.35rem;';
+            metaBar.appendChild(srcEl);
+            metaBar.appendChild(enEl);
+            card.insertBefore(metaBar, card.firstChild);
+          }
+          const sEl = metaBar.querySelector('[data-child-source]');
+          const eEl = metaBar.querySelector('[data-child-name-en]');
+          if (sEl) sEl.value = blk.bookSlug || '';
+          if (eEl) eEl.value = blk.engName || '';
+        }
+        const subInp = card && card.querySelector('[data-child-subtype]');
+        if (subInp) subInp.value = blk.level;
+        const bodyInp = card && card.querySelector('[data-child-body]');
+        if (bodyInp) bodyInp.value = blk.body;
+        const lvlSel = card && Array.from(card.querySelectorAll('select')).find((s) =>
+          Array.from(s.options).some((o) => String(o.value).toLowerCase() === blk.level)
+        );
+        if (lvlSel) lvlSel.value = blk.level;
+      });
+
+      if (bodyEl) bodyEl.value = intro;
+      syncVisibility();
+    });
+
+    const bodyWrap = bodyEl && (bodyEl.closest('label, .dbf-field') || bodyEl.parentElement);
+    if (bodyWrap && bodyWrap.parentElement) {
+      const headRow = document.createElement('div');
+      headRow.style.cssText = 'display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.25rem;';
+      const lblNode = bodyWrap.querySelector('span, label');
+      if (lblNode && lblNode !== bodyWrap) {
+        headRow.appendChild(lblNode);
+      } else {
+        const titleSpan = document.createElement('span');
+        titleSpan.textContent = '\u0412\u0432\u043e\u0434\u043d\u044b\u0439 / \u043e\u0441\u043d\u043e\u0432\u043d\u043e\u0439 \u0442\u0435\u043a\u0441\u0442 (body)';
+        headRow.appendChild(titleSpan);
+      }
+      btn.style.marginRight = '0';
+      headRow.appendChild(btn);
+      bodyWrap.insertBefore(headRow, bodyWrap.firstChild);
+    } else {
+      addChildBtn.parentElement.insertBefore(btn, addChildBtn);
+    }
+    if (bodyEl) bodyEl.addEventListener('input', syncVisibility);
+    const obs = new MutationObserver(syncVisibility);
+    if (bodyEl) obs.observe(bodyEl, { attributes: true });
+    setInterval(syncVisibility, 600);
+    syncVisibility();
+  }
+  attachRulesHeadingSplitter();
+
+
+  function ensureChildMetaInputs() {
+    const ABBR = {"ACG": "advanced_class_guide", "ACO": "advanced_class_origins", "APG": "advanced_players_guide", "ARG": "advanced_race_guide", "AG": "adventurers_guide", "AM": "alchemy_manual", "ANA": "animal_archive", "AH": "antihero_handbook", "AA": "arcane_anthology", "AMH": "armor_masters_handbook", "B1": "bestiary", "B2": "bestiary_2", "B3": "bestiary_3", "B4": "bestiary_4", "B5": "bestiary_5", "B6": "bestiary_6", "BM": "black_markets", "BOA": "blood_of_angels", "BOF": "blood_of_fiends", "BOS": "blood_of_shadows", "BOTA": "blood_of_the_ancients", "BOTB": "blood_of_beasts", "BOTE": "blood_of_the_elements", "BOTM": "blood_of_the_moon", "BOTN": "blood_of_the_night", "BOTS": "blood_of_the_sea", "BOTD": "book_of_the_damned", "CC": "carrion_crown", "LOF1": "legacy_of_fire_howl_of_the_carrion_king", "COP": "champions_of_purity", "CTWE": "character_traits_web_enhancement", "COL": "chronicle_of_legends", "COGD": "city_of_golden_death", "COS": "city_of_strangers", "CR": "core_rulebook", "COT": "council_of_thieves", "COTE": "crypt_of_the_everflame", "COTCT": "curse_of_the_crimson_throne", "DTT": "dirty_tactics_toolbox", "DR": "distant_realms", "DW": "distant_worlds", "DA": "divine_anthology", "DD": "dragons_demand", "EMH": "elemental_masters_handbook", "FF": "familiar_folio", "GMG": "gamemastery_guide", "GS": "giantslayer", "GOG": "goblins_of_golarion", "HH": "healers_handbook", "HOTJ": "heart_of_the_jungle", "HR": "hells_rebels", "HV": "hells_vengeance", "HOTS": "heroes_of_the_streets", "HLH": "hollows_last_hope", "HA": "horror_adventures", "ISB": "inner_sea_bestiary", "ISC": "inner_sea_combat", "ISG": "inner_sea_gods", "ISI": "inner_sea_intrigue", "ISM": "inner_sea_magic", "ISMC": "inner_sea_monster_codex", "ISR": "inner_sea_races", "ISWG": "inner_sea_world_guide", "IOTS": "ire_of_the_storm", "IG": "iron_gods", "II": "ironfang_invasion", "ILOEW": "irrisen_land_of_eternal_winter", "JR": "jade_regent", "JRHS": "jade_regent_the_hungry_storm", "JRTH": "jade_regent_tide_of_honor", "KM": "kingmaker", "KOG": "kobolds_of_golarion", "LOD": "legacy_of_dragons", "LOF": "legacy_of_fire", "LOTFW": "legacy_of_the_first_world", "LM": "legendary_mediums", "LCOG": "lost_cities_of_golarion", "MTT": "magic_tactics_toolbox", "MCOM": "magnimar_city_of_monuments", "MOTLG": "masks_of_the_living_god", "METT": "melee_tactics_toolbox", "MC": "monster_codex", "MHH": "monster_hunters_handbook", "MSH": "monster_summoners_handbook", "MM": "mummys_mask", "MA": "mythic_adventures", "MR": "mythic_realms", "NC": "npc_codex", "NLOFS": "numeria_land_of_fallen_stars", "OA": "occult_adventures", "OB": "occult_bestiary", "OO": "occult_origins", "PF19": "pathfinder_19_howl_of_the_carrion_king", "PFS4-26": "pathfinder_society_scenario_4_26", "PFS8-07": "pathfinder_society_scenario_8_7", "PU": "pathfinder_unchained", "POTR": "people_of_the_river", "PA": "planar_adventures", "PH": "planar_handbook", "POP": "planes_of_power", "PSA": "psychic_anthology", "RTT": "ranged_tactics_toolbox", "ROW": "reign_of_winter", "RETR": "return_of_the_runelords", "ROTR": "rise_of_the_runelords", "RPT": "the_ruby_phoenix_tournament", "ROA": "ruins_of_azlant", "SD": "second_darkness", "SS": "serpents_skull", "SHS": "shattered_star", "SHS4": "shattered_star_beyond_the_doomsday_door", "SHS2": "shattered_star_curse_of_the_lady_light", "SHS2W": "shattered_star_curse_of_the_lady_light_web_supplement", "SHS5": "shattered_star_into_the_nightmare_rift", "SHSPG": "shattered_star_players_guide", "SHS1": "shattered_star_shards_of_sin", "SHS3": "shattered_star_the_asylum_stone", "S&S": "skull_and_shackles", "BB": "starter", "SA": "strange_aeons", "TG": "technology_guide", "THH": "the_harrow_handbook", "TGP": "tyrants_grasp", "UCAM": "ultimate_campaign", "UC": "ultimate_combat", "UE": "ultimate_equipment", "UI": "ultimate_intrigue", "UM": "ultimate_magic", "UW": "ultimate_wilderness", "USH": "undead_slayers_handbook", "VHD": "vampire_hunter_d", "VBOL": "varisia_birthplace_of_legends", "WFTC": "war_for_the_crown", "WMH": "weapon_masters_handbook", "VC": "villain_codex", "CH": "construct_handbook", "POTH": "path_of_the_hellknight", "PSFG": "pathfinder_society_field_guide", "QJOE": "qadira_jewel_of_the_east", "BOTC": "blood_of_the_coven", "DEP": "dragon_empires_primer", "HHH": "haunted_heroes_handbook", "HFTF": "heroes_from_the_fringe", "HOG": "heroes_of_golarion", "HOTD": "heroes_of_the_darklands", "HOTHC": "heroes_of_the_high_court", "ISP": "inner_sea_premier", "PP": "potions_and_poisons", "EMIO": "everyman_minis_investigator_options", "WO": "wilderness_origins", "WOTR": "wrath_of_the_righteous", "PIS": "pirates_of_the_inner_sea", "N": "niobe", "AAL": "artifacts_and_legends", "KIS": "knights_of_the_inner_sea", "PSS4_26": "pathfinder_society_scenario_4_26_the_waking_rune", "SOS": "seekers_of_secrets", "PSS8_7": "pathfinder_society_scenario_8_07_from_the_tome_of_righteous_repose"};
+    const KNOWN_BOOKS = new Set(Object.values(ABBR));
+    const CODE_RX = /^(.*?[^\sA-Za-z])?\s*(B[1-6]|CRB|APG|UM|UC|UCA|UE|MA|OA|ARG|ACG)(?:\s*\(([^()]+)\))?\s*$/;
+
+    const parseTitleAndMeta = (raw) => {
+      let title = String(raw || '').trim();
+      let src = '';
+      let en = '';
+      const mCode = title.match(CODE_RX);
+      if (mCode && mCode[1] && mCode[1].trim()) {
+        title = mCode[1].trim();
+        const code = mCode[2].toUpperCase();
+        src = ABBR[code] || code.toLowerCase();
+        if (mCode[3]) en = mCode[3].trim();
+      } else {
+        const mEn = title.match(/^(.*?)\s*\(([A-Za-z][A-Za-z0-9\s,'?/-]+)\)\s*$/);
+        if (mEn && mEn[1].trim()) {
+          title = mEn[1].trim();
+          en = mEn[2].trim();
+        }
+      }
+      return { title, src, en };
+    };
+
+    document.querySelectorAll('[data-child-name]').forEach((nameInp) => {
+      const card = nameInp.closest('[data-child-card], .dbf-child') || nameInp.parentElement?.parentElement;
+      if (!card) return;
+
+      let row = card.querySelector('[data-child-meta-row]');
+      let srcInp = row && row.querySelector('[data-child-source]');
+      let enInp = row && row.querySelector('[data-child-name-en]');
+
+      if (!row) {
+        row = document.createElement('div');
+        row.setAttribute('data-child-meta-row', '1');
+        row.style.cssText = 'display:flex;flex-wrap:wrap;gap:0.4rem;margin:0.25rem 0;align-items:center;';
+
+        srcInp = document.createElement('input');
+        srcInp.type = 'text';
+        srcInp.setAttribute('data-child-source', '1');
+        srcInp.placeholder = 'source (bestiary, ultimate_magic...)';
+        srcInp.value = nameInp.getAttribute('data-init-source') || '';
+        srcInp.style.cssText = 'flex:none;width:100%;box-sizing:border-box;height:auto;font:inherit;padding:0.2rem 0.45rem;';
+
+        enInp = document.createElement('input');
+        enInp.type = 'text';
+        enInp.setAttribute('data-child-name-en', '1');
+        enInp.placeholder = 'English name (name_en)';
+        enInp.value = nameInp.getAttribute('data-init-name-en') || '';
+        enInp.style.cssText = 'flex:none;width:100%;box-sizing:border-box;height:auto;font:inherit;padding:0.2rem 0.45rem;';
+
+        const makeLabeled = (labelText, inputEl, flexCss) => {
+          const box = document.createElement('label');
+          box.style.cssText = `display:flex;flex-direction:column;gap:0.15rem;font-size:0.78rem;color:var(--muted,#665a4c);${flexCss}`;
+          const cap = document.createElement('span');
+          cap.textContent = labelText;
+          box.appendChild(cap);
+          box.appendChild(inputEl);
+          return box;
+        };
+        row.appendChild(makeLabeled('\u0418\u0441\u0442\u043e\u0447\u043d\u0438\u043a (source)', srcInp, 'flex:0 1 210px;'));
+        row.appendChild(makeLabeled('\u0410\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u043e\u0435 \u043d\u0430\u0437\u0432\u0430\u043d\u0438\u0435 (name_en)', enInp, 'flex:1 1 220px;'));
+        card.insertBefore(row, card.firstChild);
+
+        if (nameInp.parentElement && nameInp.parentElement.parentElement && !card.querySelector('[data-child-name-cap]')) {
+          const nCap = document.createElement('div');
+          nCap.setAttribute('data-child-name-cap', '1');
+          nCap.style.cssText = 'font-size:0.78rem;color:var(--muted,#665a4c);margin:0.25rem 0 0.1rem 0;';
+          nCap.textContent = '\u041d\u0430\u0437\u0432\u0430\u043d\u0438\u0435 \u043f\u043e\u0434\u0431\u043b\u043e\u043a\u0430 (name)';
+          nameInp.parentElement.parentElement.insertBefore(nCap, nameInp.parentElement);
+        }
+      }
+
+      // ???? ?????? ?????? ???????? ?? ????????? ???????? ????????? ??????????? ? ?????? input (srcInp), ?????????? ??? ? nameInp
+      if (srcInp && !srcInp.value && nameInp.getAttribute('data-init-source')) {
+        srcInp.value = nameInp.getAttribute('data-init-source') || '';
+      }
+      if (enInp && !enInp.value && nameInp.getAttribute('data-init-name-en')) {
+        enInp.value = nameInp.getAttribute('data-init-name-en') || '';
+      }
+      const initSrc = nameInp.getAttribute('data-init-source') || '';
+      const initEn = nameInp.getAttribute('data-init-name-en') || '';
+      if (srcInp && !srcInp.dataset.userEdited && !srcInp.value.trim() && initSrc) {
+        srcInp.value = initSrc;
+      }
+      if (enInp && !enInp.dataset.userEdited && !enInp.value.trim() && initEn) {
+        enInp.value = initEn;
+      }
+      if (srcInp && !srcInp.dataset.editHook) {
+        srcInp.dataset.editHook = '1';
+        srcInp.addEventListener('input', () => { srcInp.dataset.userEdited = '1'; });
+      }
+      if (enInp && !enInp.dataset.editHook) {
+        enInp.dataset.editHook = '1';
+        enInp.addEventListener('input', () => { enInp.dataset.userEdited = '1'; });
+      }
+      const curSrc = String((srcInp && srcInp.value) || '').trim();
+      const curName = String(nameInp.value || '').trim();
+      const isBookSlug = !curSrc || KNOWN_BOOKS.has(curSrc.toLowerCase()) || /^[a-z0-9_]+$/.test(curSrc);
+      if (curSrc && !isBookSlug && (!curName || curName === '\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u0438')) {
+        const parsed = parseTitleAndMeta(curSrc);
+        nameInp.value = parsed.title;
+        srcInp.value = parsed.src;
+        if (parsed.en && enInp && !enInp.value.trim()) enInp.value = parsed.en;
+      } else if (curName) {
+        const parsed = parseTitleAndMeta(curName);
+        if (parsed.title !== curName) nameInp.value = parsed.title;
+        if (parsed.src && srcInp && !srcInp.value.trim()) srcInp.value = parsed.src;
+        if (parsed.en && enInp && !enInp.value.trim()) enInp.value = parsed.en;
+      }
+    });
+  }
+  const __childMetaObs = new MutationObserver(() => ensureChildMetaInputs());
+  __childMetaObs.observe(document.body, { childList: true, subtree: true });
+  setInterval(ensureChildMetaInputs, 500);
+  ensureChildMetaInputs();
+
+
+  function dedupeChildLevelControls() {
+    document.querySelectorAll('[data-child-subtype]').forEach((subInp) => {
+      const card = subInp.closest('[data-child-card], .dbf-child') || subInp.parentElement?.parentElement;
+      if (!card || card.getAttribute('data-lvl-deduped') === '1') return;
+      const lvlSel = Array.from(card.querySelectorAll('select')).find((s) =>
+        Array.from(s.options).some((o) => /^h[2-6]$/i.test(String(o.value || '')))
+      );
+      if (!lvlSel) return;
+      card.setAttribute('data-lvl-deduped', '1');
+      const cur = String(subInp.value || '').trim().toLowerCase();
+      if (cur && Array.from(lvlSel.options).some((o) => String(o.value).toLowerCase() === cur)) {
+        lvlSel.value = cur;
+      }
+      lvlSel.addEventListener('change', () => {
+        subInp.value = String(lvlSel.value || '').toLowerCase();
+      });
+      subInp.style.display = 'none';
+    });
+  }
+  const __lvlObs = new MutationObserver(() => dedupeChildLevelControls());
+  __lvlObs.observe(document.body, { childList: true, subtree: true });
+  setInterval(dedupeChildLevelControls, 500);
+  dedupeChildLevelControls();
+
+
+  function attachClassSectionButtons() {
+    const addChildBtn = Array.from(document.querySelectorAll('button')).find(
+      (b) => (b.textContent || '').includes('\u0414\u043e\u0431\u0430\u0432\u0438\u0442\u044c \u043f\u043e\u0434\u0440\u0430\u0437\u0434\u0435\u043b')
+    );
+    if (!addChildBtn || !addChildBtn.parentElement) return;
+
+    let bar = document.getElementById('dbf-class-sections-bar');
+    if (!bar) {
+      bar = document.createElement('div');
+      bar.id = 'dbf-class-sections-bar';
+      bar.style.cssText = 'display:flex;flex-wrap:wrap;gap:0.35rem;margin:0.45rem 0;';
+      addChildBtn.parentElement.parentElement?.insertBefore(bar, addChildBtn.parentElement.nextSibling);
+    }
+
+    const CLASS_SECTIONS = [
+      { key: 'role', label: '\u0420\u043e\u043b\u044c', aliases: ['\u0440\u043e\u043b\u044c', 'role'] },
+      { key: 'class_skills', label: '\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043d\u0430\u0432\u044b\u043a\u0438', aliases: ['\u043a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043d\u0430\u0432\u044b\u043a\u0438', 'class skills'] },
+      { key: 'table', label: '\u0422\u0430\u0431\u043b\u0438\u0446\u0430 \u0440\u0430\u0437\u0432\u0438\u0442\u0438\u044f', aliases: ['\u0442\u0430\u0431\u043b\u0438\u0446\u0430 \u0440\u0430\u0437\u0432\u0438\u0442\u0438\u044f', 'class table'] },
+      { key: 'class_feature', label: '\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u0438', aliases: ['\u043a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u0438', '\u043a\u043b\u0430\u0441\u0441\u043e\u0432\u0430\u044f \u043e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u044c', 'class features'] },
+      { key: 'favored_races', label: '\u041f\u0440\u0435\u0434\u043f\u043e\u0447\u0438\u0442\u0430\u0435\u043c\u044b\u0435 \u043d\u0430\u0440\u043e\u0434\u044b', aliases: ['\u043f\u0440\u0435\u0434\u043f\u043e\u0447\u0438\u0442\u0430\u0435\u043c\u044b\u0435 \u043d\u0430\u0440\u043e\u0434\u044b', 'favored class'] },
+      { key: 'ex_class', label: '\u0411\u044b\u0432\u0448\u0438\u0435 \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u0438\u0442\u0435\u043b\u0438 \u043a\u043b\u0430\u0441\u0441\u0430', aliases: ['\u0431\u044b\u0432\u0448\u0438\u0435 '] },
+    ];
+
+    const SKILLS_RX = /<p\b[^>]*>\s*<b>\s*(?:\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043d\u0430\u0432\u044b\u043a\u0438|Class Skills)\s*:\s*<\/b>[\s\S]*?<\/p>/i;
+
+    const findInlineSkills = () => {
+      for (const el of document.querySelectorAll('[data-child-body]')) {
+        const val = String(el.value || '');
+        const m = val.match(SKILLS_RX);
+        if (m) return { el, html: m[0].trim() };
+      }
+      return null;
+    };
+
+    const hasSectionCard = (sec) => {
+      const subs = Array.from(document.querySelectorAll('[data-child-subtype]')).map((el) =>
+        String(el.value || '').trim().toLowerCase()
+      );
+      if (subs.includes(sec.key)) return true;
+      const names = Array.from(document.querySelectorAll('[data-child-name]')).map((el) =>
+        String(el.value || '').trim().toLowerCase()
+      );
+      return names.some((n) => sec.aliases.some((a) => n === a || n.startsWith(a)));
+    };
+
+    let lastSig = '';
+    const renderBar = () => {
+      const curType = String((typeEl && typeEl.value) || '').trim().toLowerCase();
+      if (!['class', 'prestige', 'npc'].includes(curType)) {
+        if (lastSig !== 'hidden') {
+          bar.style.display = 'none';
+          lastSig = 'hidden';
+        }
+        return;
+      }
+      const inlineSkills = findInlineSkills();
+      const needed = CLASS_SECTIONS.filter((sec) => !hasSectionCard(sec));
+      const sig = curType + ':' + needed.map((s) => s.key + (s.key === 'class_skills' && inlineSkills ? '*' : '')).join(',');
+      if (sig === lastSig) return;
+      lastSig = sig;
+
+      bar.innerHTML = '';
+      for (const sec of needed) {
+        const isExtract = sec.key === 'class_skills' && Boolean(inlineSkills);
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = addChildBtn.className || 'dbf-btn';
+        b.style.cssText = 'font-size:0.82rem;padding:0.2rem 0.5rem;';
+        b.textContent = isExtract ? `\u0412\u044b\u043d\u0435\u0441\u0442\u0438 \u00ab${sec.label}\u00bb` : `+ ${sec.label}`;
+        b.addEventListener('click', () => {
+          let extracted = '';
+          if (sec.key === 'class_skills') {
+            const hit = findInlineSkills();
+            if (hit) {
+              extracted = hit.html;
+              hit.el.value = String(hit.el.value || '').replace(SKILLS_RX, '').replace(/\n{3,}/g, '\n\n').trim();
+            }
+          }
+          const before = document.querySelectorAll('[data-child-name]').length;
+          addChildBtn.click();
+          const nameInps = document.querySelectorAll('[data-child-name]');
+          const nameInp = nameInps[before];
+          if (!nameInp) return;
+          nameInp.value = sec.label;
+          const card = nameInp.closest('[data-child-card], .dbf-child') || nameInp.parentElement?.parentElement;
+          const subInp = card && card.querySelector('[data-child-subtype]');
+          if (subInp) subInp.value = sec.key;
+          const bodyInp = card && card.querySelector('[data-child-body]');
+          if (bodyInp && extracted) bodyInp.value = extracted;
+          lastSig = '';
+          renderBar();
+        });
+        bar.appendChild(b);
+      }
+      bar.style.display = needed.length > 0 ? 'flex' : 'none';
+    };
+
+    if (typeEl) typeEl.addEventListener('change', renderBar);
+    setInterval(renderBar, 700);
+    renderBar();
+  }
+  attachClassSectionButtons();
+
+
+  function enableChildDragAndDrop() {
+    let draggedCard = null;
+    let overCard = null;
+    let insertAfter = false;
+
+    const getCard = (nameInp) =>
+      nameInp.closest('[data-child-card], .dbf-child') || nameInp.parentElement?.parentElement;
+
+    const clearIndicator = () => {
+      if (overCard) {
+        overCard.style.boxShadow = '';
+        overCard = null;
+      }
+    };
+
+    const attachHandles = () => {
+      document.querySelectorAll('[data-child-name]').forEach((nameInp) => {
+        const card = getCard(nameInp);
+        if (!card || card.getAttribute('data-dnd-ready') === '1') return;
+        card.setAttribute('data-dnd-ready', '1');
+
+        const handle = document.createElement('button');
+        handle.type = 'button';
+        handle.setAttribute('data-child-drag-handle', '1');
+        handle.title = '\u041f\u0435\u0440\u0435\u0442\u0430\u0449\u0438\u0442\u044c \u043f\u043e\u0434\u0431\u043b\u043e\u043a';
+        handle.textContent = '\u283f \u041f\u0435\u0440\u0435\u0442\u0430\u0449\u0438\u0442\u044c';
+        handle.style.cssText =
+          'display:inline-flex;align-items:center;gap:0.25rem;cursor:grab;user-select:none;' +
+          'font:inherit;font-size:0.76rem;padding:0.12rem 0.45rem;margin-bottom:0.25rem;' +
+          'border:1px dashed var(--border,#cbbba0);border-radius:4px;background:#f7f2e7;color:var(--muted,#665a4c);';
+
+        handle.addEventListener('pointerdown', () => {
+          card.setAttribute('draggable', 'true');
+        });
+        handle.addEventListener('pointerup', () => {
+          if (!draggedCard) card.removeAttribute('draggable');
+        });
+
+        card.addEventListener('dragstart', (ev) => {
+          if (card.getAttribute('draggable') !== 'true') {
+            ev.preventDefault();
+            return;
+          }
+          draggedCard = card;
+          card.style.opacity = '0.55';
+          handle.style.cursor = 'grabbing';
+          if (ev.dataTransfer) {
+            ev.dataTransfer.effectAllowed = 'move';
+            ev.dataTransfer.setData('text/plain', 'child-card');
+          }
+        });
+
+        card.addEventListener('dragend', () => {
+          card.style.opacity = '';
+          card.removeAttribute('draggable');
+          handle.style.cursor = 'grab';
+          clearIndicator();
+          draggedCard = null;
+        });
+
+        card.addEventListener('dragover', (ev) => {
+          if (!draggedCard || draggedCard === card || draggedCard.parentElement !== card.parentElement) return;
+          ev.preventDefault();
+          if (ev.dataTransfer) ev.dataTransfer.dropEffect = 'move';
+          const rect = card.getBoundingClientRect();
+          const after = ev.clientY > rect.top + rect.height / 2;
+          if (overCard !== card || insertAfter !== after) {
+            clearIndicator();
+            overCard = card;
+            insertAfter = after;
+            card.style.boxShadow = after
+              ? 'inset 0 -3px 0 var(--accent, #3f4f2a)'
+              : 'inset 0 3px 0 var(--accent, #3f4f2a)';
+          }
+        });
+
+        card.addEventListener('drop', (ev) => {
+          if (!draggedCard || draggedCard === card || draggedCard.parentElement !== card.parentElement) return;
+          ev.preventDefault();
+          const container = card.parentElement;
+          const refNode = insertAfter ? card.nextSibling : card;
+          container.insertBefore(draggedCard, refNode);
+          clearIndicator();
+        });
+
+        card.insertBefore(handle, card.firstChild);
+      });
+    };
+
+    attachHandles();
+    setInterval(attachHandles, 600);
+  }
+  enableChildDragAndDrop();
 
 </script>
